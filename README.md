@@ -9,7 +9,7 @@ The application includes a public recipe experience and an admin area for managi
 - Browse, search, and view recipes.
 - Explore recipes by category.
 - Scale ingredient quantities and follow grouped ingredients and instructions.
-- Save and view favorite recipes.
+- Save and view favorites.
 - Subscribe to the newsletter.
 - Manage recipes, categories, and subscribers through the admin area.
 - Generate site metadata and a sitemap for search engines.
@@ -57,7 +57,7 @@ Open http://localhost:3000.
 | --- | --- | --- |
 | `DATABASE_URL` | Yes | PostgreSQL connection string used by Prisma. |
 | `ADMIN_PASSWORD` | Yes for admin login | Password used by the admin login endpoint. |
-| `ADMIN_SESSION_SECRET` | Yes for secure admin sessions | Secret used to sign admin session cookies. Use a long, random value. |
+| `ADMIN_SESSION_SECRET` | Yes for admin login and rate limiting | Secret used to sign admin session cookies and HMAC-hash rate-limit identifiers. Use a long, random value. |
 | `NEXT_PUBLIC_SITE_URL` | Recommended | Canonical public site URL used for metadata and sitemap generation. |
 
 Generate a session secret locally, for example:
@@ -72,7 +72,7 @@ Do not use the example placeholder values in a deployed environment. Keep `.env`
 
 The Prisma schema is in `prisma/schema.prisma`, and migration files are in `prisma/migrations`.
 
-For a local development database, review the pending migrations and apply them with:
+For a local development database, review pending migrations and apply them with:
 
 ```bash
 npx prisma migrate dev
@@ -117,7 +117,7 @@ It also resolves relative recipe image paths against the companion repository's 
 
 ## Deployment
 
-The application can be deployed to a Node.js hosting platform such as Vercel. Configure the environment variables in the hosting provider, ensure the PostgreSQL database is reachable, and review the migration behavior before deploying. The configured build script runs `prisma migrate deploy` before `next build`.
+The application can be deployed to a Node.js hosting platform such as Vercel. Configure the environment variables in the hosting provider, ensure the PostgreSQL database is reachable, and review migration behavior before deploying. The configured build script runs `prisma migrate deploy` before `next build`.
 
 ## Security notes
 
@@ -125,7 +125,7 @@ The application can be deployed to a Node.js hosting platform such as Vercel. Co
 - Store production secrets in your hosting provider's environment-variable manager.
 - Never commit `.env`, database credentials, or session secrets.
 - Back up the database before production schema changes or data imports.
-- The current login and subscription rate limits are process-local; they are not a substitute for shared rate limiting in a multi-instance production deployment.
+- Login and subscription rate limits use PostgreSQL-backed atomic counters shared across application instances. Client addresses are HMAC-hashed; raw IP addresses are not stored. If the database or rate-limit secret is unavailable, these endpoints fail closed with a temporary-unavailable response.
 
 ## License
 
