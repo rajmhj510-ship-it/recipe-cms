@@ -6,10 +6,10 @@ Recipe CMS is the main application for managing and publishing recipes. The cook
 
 Requirements: Node.js 20+, npm, and a PostgreSQL database.
 
+Create a local `.env` file in the project root and set `DATABASE_URL` to your PostgreSQL connection string. Do not commit the file.
+
 ```bash
 npm install
-cp .env.example .env
-# Set DATABASE_URL in .env
 npm run dev
 ```
 
@@ -34,7 +34,7 @@ The original `recipe-cookbook` repository is retained as an archival backup. The
 
 ## Importing cookbook recipes
 
-After setting `DATABASE_URL`, generating the Prisma client, and installing the TypeScript runner if it is not already available, run:
+After setting `DATABASE_URL`, generating the Prisma client, and ensuring the `tsx` runner is available, run:
 
 ```bash
 npx prisma generate

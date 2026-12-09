@@ -51,12 +51,11 @@ jobs:
           - JSON files copied: ${json_count}
           - Image files copied: ${image_count}
 
-          The JSON files are stored in `data/`; image paths are preserved under `public/cookbook/images/`.
+          The JSON files are stored in data/; image paths are preserved under public/cookbook/images/.
           EOF
 
       - name: Commit migrated content to this branch
         env:
-          GH_TOKEN: ${{ github.token }}
           BRANCH_NAME: ${{ github.ref_name }}
         shell: bash
         run: |
