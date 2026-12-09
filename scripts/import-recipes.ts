@@ -126,9 +126,12 @@ async function main() {
       if (existing) {
         const sourceImage =
           typeof recipe.image === "string" ? recipe.image : undefined;
+        const isRemoteImage =
+          sourceImage?.startsWith("http://") ||
+          sourceImage?.startsWith("https://");
         const legacyImage =
-          sourceImage && !/^https?:\\/\\//i.test(sourceImage)
-            ? LEGACY_IMAGE_BASE_URL + sourceImage.replace(/^\\/+/, "")
+          sourceImage && !isRemoteImage
+            ? LEGACY_IMAGE_BASE_URL + sourceImage.replace(/^[/]+/, "")
             : undefined;
 
         // Migrate only images that still point at this cookbook's old raw URL.
