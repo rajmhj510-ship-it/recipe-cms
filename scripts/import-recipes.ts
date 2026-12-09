@@ -10,16 +10,11 @@ if (!connectionString) {
   throw new Error("DATABASE_URL is not set.");
 }
 
-const adapter = new PrismaPg({
-  connectionString,
-});
-
+const adapter = new PrismaPg({ connectionString });
 const prisma = new PrismaClient({ adapter });
 
-const RECIPES_DIR = "/tmp/recipe-cookbook/data";
-
-const IMAGE_BASE_URL =
-  "https://raw.githubusercontent.com/rajmhj510-ship-it/recipe-cookbook/main/";
+const RECIPES_DIR = path.resolve(process.cwd(), "content/cookbook/data");
+const IMAGE_PUBLIC_PREFIX = "/cookbook/images/";
 
 function makeSlug(title: string) {
   return title
@@ -33,14 +28,29 @@ function makeSlug(title: string) {
 function imageUrl(imagePath: string | undefined) {
   if (!imagePath) return undefined;
 
-  if (imagePath.startsWith("http://") || imagePath.startsWith("https://")) {
+  if (/^https?:\/\//i.test(imagePath)) {
     return imagePath;
   }
 
-  return IMAGE_BASE_URL + imagePath.replace(/^\/+/, "");
+  const normalized = imagePath.replace(/\\/g, "/").replace(/^\/+/, "");
+  const imageMarker = "assets/images/";
+  const relativePath = normalized.startsWith(imageMarker)
+    ? normalized.slice(imageMarker.length)
+    : normalized;
+
+  return (
+    IMAGE_PUBLIC_PREFIX +
+    relativePath.split("/").map(encodeURIComponent).join("/")
+  );
 }
 
 function findJsonFiles(dir: string): string[] {
+  if (!fs.existsSync(dir)) {
+    throw new Error(
+      `Cookbook data directory not found: ${dir}. Ensure content/cookbook/data was copied from recipe-cookbook.`,
+    );
+  }
+
   const results: string[] = [];
 
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -57,10 +67,9 @@ function findJsonFiles(dir: string): string[] {
 }
 
 async function main() {
-  console.log("Starting recipe import...");
+  console.log("Starting local cookbook import...");
 
   const files = findJsonFiles(RECIPES_DIR);
-
   console.log(`Found ${files.length} JSON files.`);
 
   let imported = 0;
@@ -71,7 +80,7 @@ async function main() {
       const raw = fs.readFileSync(file, "utf8");
       const recipe = JSON.parse(raw);
 
-      // Category JSON files contain arrays, not individual recipes.
+      // Category index files contain arrays, not individual recipes.
       if (!recipe || Array.isArray(recipe) || typeof recipe !== "object") {
         skipped++;
         continue;
@@ -93,29 +102,21 @@ async function main() {
       const sourceId =
         typeof recipe.id === "number" ? recipe.id : undefined;
 
-      // First check by source GitHub ID.
       let existing = null;
 
       if (sourceId !== undefined) {
         existing = await prisma.recipe.findUnique({
-          where: {
-            githubId: sourceId,
-          },
+          where: { githubId: sourceId },
         });
 
-        // If the same source ID belongs to a different recipe,
-        // we allow this recipe to be imported without githubId.
         if (existing && existing.slug !== baseSlug) {
           existing = null;
         }
       }
 
-      // Always check the slug as well.
       if (!existing) {
         existing = await prisma.recipe.findUnique({
-          where: {
-            slug: baseSlug,
-          },
+          where: { slug: baseSlug },
         });
       }
 
@@ -124,31 +125,14 @@ async function main() {
         continue;
       }
 
-      // Make sure the slug is unique.
       let slug = baseSlug;
+      let counter = 2;
 
-      const slugExists = await prisma.recipe.findUnique({
-        where: {
-          slug,
-        },
-      });
-
-      if (slugExists) {
-        let counter = 2;
-
-        while (
-          await prisma.recipe.findUnique({
-            where: {
-              slug,
-            },
-          })
-        ) {
-          slug = `${baseSlug}-${counter}`;
-          counter++;
-        }
+      while (await prisma.recipe.findUnique({ where: { slug } })) {
+        slug = `${baseSlug}-${counter}`;
+        counter++;
       }
 
-      // Find or create the cuisine category.
       let categoryId: number | undefined;
 
       if (typeof recipe.category === "string" && recipe.category.trim()) {
@@ -156,16 +140,9 @@ async function main() {
         const categorySlug = makeSlug(categoryName);
 
         const category = await prisma.category.upsert({
-          where: {
-            slug: categorySlug,
-          },
-          update: {
-            name: categoryName,
-          },
-          create: {
-            name: categoryName,
-            slug: categorySlug,
-          },
+          where: { slug: categorySlug },
+          update: { name: categoryName },
+          create: { name: categoryName, slug: categorySlug },
         });
 
         categoryId = category.id;
@@ -174,67 +151,52 @@ async function main() {
       const created = await prisma.recipe.create({
         data: {
           ...(sourceId !== undefined &&
-          !(await prisma.recipe.findUnique({
-            where: { githubId: sourceId },
-          }))
+          !(await prisma.recipe.findUnique({ where: { githubId: sourceId } }))
             ? { githubId: sourceId }
             : {}),
-
           title,
           slug,
           description:
             typeof recipe.description === "string"
               ? recipe.description
               : undefined,
-
           image: imageUrl(recipe.image),
           imagePath:
-            typeof recipe.image === "string"
-              ? recipe.image
-              : undefined,
-
+            typeof recipe.image === "string" ? recipe.image : undefined,
           time:
-            typeof recipe.time === "string"
-              ? recipe.time
-              : undefined,
-
+            typeof recipe.time === "string" ? recipe.time : undefined,
           difficulty:
             typeof recipe.difficulty === "string"
               ? recipe.difficulty
               : undefined,
-
           categoryId,
-
-          servingSuggestions:
-            recipe.servingSuggestions ?? undefined,
-
-          chefTips:
-            recipe.chefTips ?? undefined,
+          servingSuggestions: recipe.servingSuggestions ?? undefined,
+          chefTips: recipe.chefTips ?? undefined,
         },
       });
 
-      // Import ingredients.
       if (Array.isArray(recipe.ingredients)) {
-        for (let sectionIndex = 0; sectionIndex < recipe.ingredients.length; sectionIndex++) {
+        for (
+          let sectionIndex = 0;
+          sectionIndex < recipe.ingredients.length;
+          sectionIndex++
+        ) {
           const section = recipe.ingredients[sectionIndex];
 
-          if (!section || typeof section !== "object") {
-            continue;
-          }
+          if (!section || typeof section !== "object") continue;
 
           const sectionTitle =
             typeof section.title === "string"
               ? section.title
               : `Ingredients ${sectionIndex + 1}`;
 
-          const ingredientSection =
-            await prisma.ingredientSection.create({
-              data: {
-                title: sectionTitle,
-                position: sectionIndex,
-                recipeId: created.id,
-              },
-            });
+          const ingredientSection = await prisma.ingredientSection.create({
+            data: {
+              title: sectionTitle,
+              position: sectionIndex,
+              recipeId: created.id,
+            },
+          });
 
           if (Array.isArray(section.items)) {
             for (
@@ -243,10 +205,7 @@ async function main() {
               itemIndex++
             ) {
               const item = section.items[itemIndex];
-
-              if (typeof item !== "string") {
-                continue;
-              }
+              if (typeof item !== "string") continue;
 
               await prisma.ingredientItem.create({
                 data: {
@@ -260,7 +219,6 @@ async function main() {
         }
       }
 
-      // Import instructions.
       if (Array.isArray(recipe.instruction)) {
         for (
           let sectionIndex = 0;
@@ -269,23 +227,20 @@ async function main() {
         ) {
           const section = recipe.instruction[sectionIndex];
 
-          if (!section || typeof section !== "object") {
-            continue;
-          }
+          if (!section || typeof section !== "object") continue;
 
           const sectionTitle =
             typeof section.title === "string"
               ? section.title
               : `Instructions ${sectionIndex + 1}`;
 
-          const instructionSection =
-            await prisma.instructionSection.create({
-              data: {
-                title: sectionTitle,
-                position: sectionIndex,
-                recipeId: created.id,
-              },
-            });
+          const instructionSection = await prisma.instructionSection.create({
+            data: {
+              title: sectionTitle,
+              position: sectionIndex,
+              recipeId: created.id,
+            },
+          });
 
           if (Array.isArray(section.steps)) {
             for (
@@ -294,10 +249,7 @@ async function main() {
               stepIndex++
             ) {
               const step = section.steps[stepIndex];
-
-              if (typeof step !== "string") {
-                continue;
-              }
+              if (typeof step !== "string") continue;
 
               await prisma.instructionStep.create({
                 data: {
@@ -312,7 +264,6 @@ async function main() {
       }
 
       imported++;
-
       console.log(`Imported: ${title}`);
     } catch (error) {
       console.error(`Failed: ${file}`);

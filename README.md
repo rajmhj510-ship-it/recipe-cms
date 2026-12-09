@@ -1,30 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [create-next-app](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Recipe CMS
 
-## Getting Started
+Recipe CMS is the main application for managing and publishing recipes. The cookbook's structured JSON and image library are maintained in this same repository so the application no longer depends on a separate recipe-content checkout or raw GitHub image URLs.
 
-First, run the development server:
+## Development
+
+Requirements: Node.js 20+, npm, and a PostgreSQL database.
 
 ```bash
+npm install
+cp .env.example .env
+# Set DATABASE_URL in .env
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-This project uses `next/font` to automatically optimize and load Geist.
+The production build runs Prisma migrations before building:
 
-## Learn More
+```bash
+npm run build
+```
 
-To learn more about Next.js, take a look at the [Next.js Documentation](https://nextjs.org/docs).
+Only run the build against a database whose migration target is configured intentionally.
 
-## Deploy on Vercel
+## Cookbook content
 
-The easiest way to deploy this app is with the [Vercel Platform](https://vercel.com).
+The consolidated source content lives here:
 
-<!-- Production deployment trigger -->
+- `content/cookbook/data/` — recipe JSON and category indexes.
+- `public/cookbook/images/` — recipe images served by the Next.js app at `/cookbook/images/...`.
 
+The original `recipe-cookbook` repository is retained as an archival backup. The one-time GitHub Actions migration copies its `data/` and `assets/images/` directories into these locations. It does not delete or modify the source repository.
+
+## Importing cookbook recipes
+
+After setting `DATABASE_URL`, generating the Prisma client, and installing the TypeScript runner if it is not already available, run:
+
+```bash
+npx prisma generate
+npx tsx scripts/import-recipes.ts
+```
+
+The importer reads only local JSON files from `content/cookbook/data/`. Category index arrays are skipped; individual recipe records are imported. Existing records are skipped rather than overwritten. Imported image URLs are local paths under `/cookbook/images/`.
+
+Review the importer output and database contents before treating the import as complete. The importer is not automatically run during deployment.
+
+## Deployment
+
+Deploy the CMS application through the connected Vercel project. The cookbook images are public static assets in `public/`; recipe records remain in PostgreSQL. Configure production environment variables in Vercel. Do not commit `.env` files or database credentials.
+
+## Source and preservation
+
+The migration records its source repository and commit in `content/cookbook/README.md`. Keep the original cookbook repository until the consolidated site, images, and database import have been checked in production.
