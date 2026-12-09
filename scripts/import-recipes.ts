@@ -15,6 +15,8 @@ const prisma = new PrismaClient({ adapter });
 
 const RECIPES_DIR = path.resolve(process.cwd(), "content/cookbook/data");
 const IMAGE_PUBLIC_PREFIX = "/cookbook/images/";
+const LEGACY_IMAGE_BASE_URL =
+  "https://raw.githubusercontent.com/rajmhj510-ship-it/recipe-cookbook/main/";
 
 function makeSlug(title: string) {
   return title
@@ -73,6 +75,7 @@ async function main() {
   console.log(`Found ${files.length} JSON files.`);
 
   let imported = 0;
+  let updatedImages = 0;
   let skipped = 0;
 
   for (const file of files) {
@@ -121,6 +124,30 @@ async function main() {
       }
 
       if (existing) {
+        const sourceImage =
+          typeof recipe.image === "string" ? recipe.image : undefined;
+        const legacyImage =
+          sourceImage && !/^https?:\\/\\//i.test(sourceImage)
+            ? LEGACY_IMAGE_BASE_URL + sourceImage.replace(/^\\/+/, "")
+            : undefined;
+
+        // Migrate only images that still point at this cookbook's old raw URL.
+        // Never replace a custom image that an editor has since selected.
+        if (
+          sourceImage &&
+          existing.image === legacyImage &&
+          imageUrl(sourceImage)
+        ) {
+          await prisma.recipe.update({
+            where: { id: existing.id },
+            data: {
+              image: imageUrl(sourceImage),
+              imagePath: sourceImage,
+            },
+          });
+          updatedImages++;
+        }
+
         skipped++;
         continue;
       }
@@ -275,6 +302,7 @@ async function main() {
   console.log("");
   console.log("Import complete!");
   console.log(`Imported: ${imported}`);
+  console.log(`Existing images migrated: ${updatedImages}`);
   console.log(`Skipped: ${skipped}`);
 }
 
