@@ -5,6 +5,7 @@ import { requireAdmin } from "@/lib/require-admin";
 import { prisma } from "../../../../lib/prisma";
 import RecipeTitleSlugFields from "./RecipeTitleSlugFields";
 import ImageUrlPreview from "../ImageUrlPreview";
+import { isValidRecipeImage } from "@/lib/recipe-image";
 
 async function createRecipe(formData: FormData) {
   "use server";
@@ -45,15 +46,8 @@ async function createRecipe(formData: FormData) {
     throw new Error("Title or description is too long.");
   }
 
-  if (image) {
-    try {
-      const url = new URL(image);
-      if (url.protocol !== "http:" && url.protocol !== "https:") {
-        throw new Error("Image must be a valid HTTP(S) URL.");
-      }
-    } catch {
-      throw new Error("Image must be a valid HTTP(S) URL.");
-    }
+  if (image && !isValidRecipeImage(image)) {
+    throw new Error("Image must be a valid HTTP(S) URL or a local path beginning with /.");
   }
 
   if (
