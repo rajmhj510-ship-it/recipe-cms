@@ -39,7 +39,6 @@ export default async function AdminRecipesPage({
   const params = await searchParams;
   const query = (params.q || "").trim();
   const categoryFilter = (params.category || "").trim();
-  const searchPattern = query ? `%\${query}%` : undefined;
 
   const [recipes, categoryOptions] = await Promise.all([
     prisma.recipe.findMany({
