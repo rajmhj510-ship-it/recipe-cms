@@ -19,6 +19,10 @@ async function updateRecipe(id: number, formData: FormData) {
   const image = String(formData.get("image") || "").trim();
   const ingredientsText = String(formData.get("ingredients") || "").trim();
   const instructionsText = String(formData.get("instructions") || "").trim();
+  const chefTipsText = String(formData.get("chefTips") || "").trim();
+  const servingSuggestionsText = String(
+    formData.get("servingSuggestions") || "",
+  ).trim();
 
   const categoryIdValue = String(formData.get("categoryId") || "");
   const prepTimeValue = String(formData.get("prepTime") || "");
@@ -73,6 +77,18 @@ async function updateRecipe(id: number, formData: FormData) {
     .split("\n")
     .map((item) => item.trim())
     .filter(Boolean);
+  const chefTips = chefTipsText
+    .split("\n")
+    .map((item) => item.trim())
+    .filter(Boolean);
+  const servingSuggestions = servingSuggestionsText
+    .split("\n")
+    .map((item) => item.trim())
+    .filter(Boolean);
+
+  if (chefTipsText.length > 3000 || servingSuggestionsText.length > 3000) {
+    throw new Error("Chef tips or serving suggestions are too long.");
+  }
 
   if (ingredients.length === 0 || instructions.length === 0) {
     throw new Error("At least one ingredient and instruction are required.");
@@ -114,6 +130,8 @@ async function updateRecipe(id: number, formData: FormData) {
       featured: formData.get("featured") === "on",
       favorite: formData.get("favorite") === "on",
       categoryId,
+      chefTips,
+      servingSuggestions: { items: servingSuggestions },
       },
     });
 
@@ -411,6 +429,50 @@ export default async function EditRecipePage({
               rows={8}
               defaultValue={instructionText}
               required
+              className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none focus:border-black"
+            />
+          </div>
+
+          <div>
+            <label className="mb-2 block text-sm font-medium text-gray-700">
+              Chef Tips (optional)
+            </label>
+            <p className="mb-2 text-sm text-gray-500">
+              Enter one tip per line. These appear in a Chef Tips section on the recipe page.
+            </p>
+            <textarea
+              name="chefTips"
+              rows={4}
+              defaultValue={
+                Array.isArray(recipe.chefTips)
+                  ? recipe.chefTips.map(String).join("\n")
+                  : ""
+              }
+              placeholder={"Use fresh ingredients.\nTaste and adjust seasoning."}
+              className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none focus:border-black"
+            />
+          </div>
+
+          <div>
+            <label className="mb-2 block text-sm font-medium text-gray-700">
+              Serving Suggestions (optional)
+            </label>
+            <p className="mb-2 text-sm text-gray-500">
+              Enter one suggestion per line.
+            </p>
+            <textarea
+              name="servingSuggestions"
+              rows={4}
+              defaultValue={
+                recipe.servingSuggestions &&
+                typeof recipe.servingSuggestions === "object" &&
+                !Array.isArray(recipe.servingSuggestions) &&
+                "items" in recipe.servingSuggestions &&
+                Array.isArray(recipe.servingSuggestions.items)
+                  ? recipe.servingSuggestions.items.map(String).join("\n")
+                  : ""
+              }
+              placeholder={"Serve with a fresh salad.\nGarnish with chopped herbs."}
               className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none focus:border-black"
             />
           </div>

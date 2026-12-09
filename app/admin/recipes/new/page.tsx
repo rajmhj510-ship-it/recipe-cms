@@ -16,6 +16,10 @@ async function createRecipe(formData: FormData) {
   const image = String(formData.get("image") || "").trim();
   const ingredientsText = String(formData.get("ingredients") || "").trim();
   const instructionsText = String(formData.get("instructions") || "").trim();
+  const chefTipsText = String(formData.get("chefTips") || "").trim();
+  const servingSuggestionsText = String(
+    formData.get("servingSuggestions") || "",
+  ).trim();
 
   const categoryIdValue = String(formData.get("categoryId") || "");
   const prepTimeValue = String(formData.get("prepTime") || "");
@@ -70,6 +74,18 @@ async function createRecipe(formData: FormData) {
     .split("\n")
     .map((item) => item.trim())
     .filter(Boolean);
+  const chefTips = chefTipsText
+    .split("\n")
+    .map((item) => item.trim())
+    .filter(Boolean);
+  const servingSuggestions = servingSuggestionsText
+    .split("\n")
+    .map((item) => item.trim())
+    .filter(Boolean);
+
+  if (chefTipsText.length > 3000 || servingSuggestionsText.length > 3000) {
+    throw new Error("Chef tips or serving suggestions are too long.");
+  }
 
   await prisma.$transaction(async (tx) => {
     if (categoryId !== null) {
@@ -99,6 +115,8 @@ async function createRecipe(formData: FormData) {
         featured: formData.get("featured") === "on",
         favorite: formData.get("favorite") === "on",
         categoryId,
+        chefTips,
+        servingSuggestions: { items: servingSuggestions },
       },
     });
 
@@ -276,6 +294,36 @@ export default async function NewRecipePage() {
                 "Prepare the ingredients.\nCook according to the recipe.\nServe and enjoy."
               }
               required
+              className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none focus:border-black"
+            />
+          </div>
+
+          <div>
+            <label className="mb-2 block text-sm font-medium text-gray-700">
+              Chef Tips (optional)
+            </label>
+            <p className="mb-2 text-sm text-gray-500">
+              Enter one tip per line. These appear in a Chef Tips section on the recipe page.
+            </p>
+            <textarea
+              name="chefTips"
+              rows={4}
+              placeholder={"Use fresh ingredients.\nTaste and adjust seasoning."}
+              className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none focus:border-black"
+            />
+          </div>
+
+          <div>
+            <label className="mb-2 block text-sm font-medium text-gray-700">
+              Serving Suggestions (optional)
+            </label>
+            <p className="mb-2 text-sm text-gray-500">
+              Enter one suggestion per line.
+            </p>
+            <textarea
+              name="servingSuggestions"
+              rows={4}
+              placeholder={"Serve with a fresh salad.\nGarnish with chopped herbs."}
               className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none focus:border-black"
             />
           </div>
