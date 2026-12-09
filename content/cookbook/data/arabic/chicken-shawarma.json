@@ -1,0 +1,107 @@
+{
+  "id": 103,
+  "title": "Chicken Shawarma",
+  "description": "Chicken Shawarma is one of the Middle East's most popular street foods, featuring tender, spice-marinated chicken roasted until lightly charred and juicy. Traditionally served in warm pita bread with garlic sauce, fresh vegetables, and pickles, it delivers bold flavors in every bite.",
+
+  "category": "Arabic",
+  "time": "4 hr 30 min (including marination)",
+  "difficulty": "Easy",
+  "image": "assets/images/arabic/chicken-shawarma.jpg",
+
+  "ingredients": [
+    {
+      "title": "Ingredients (Serves 4–6)",
+      "items": [
+        "1 kg (2.2 lbs) boneless chicken thighs (juicier) or breast"
+      ]
+    },
+    {
+      "title": "For the Marinade:",
+      "items": [
+        "4 cloves garlic, minced",
+        "1 tbsp ground cumin",
+        "1 tbsp ground coriander",
+        "1 tsp ground paprika",
+        "1 tsp ground turmeric",
+        "½ tsp ground cinnamon",
+        "½ tsp ground allspice",
+        "¼ tsp ground cardamom (optional, for authentic aroma)",
+        "1 tsp chili powder (optional, adjust to taste)",
+        "1 tsp salt (or to taste)",
+        "½ tsp black pepper",
+        "4 tbsp plain yogurt (adds tenderness)",
+        "3 tbsp olive oil",
+        "Juice of 1 lemon"
+      ]
+    },
+    {
+      "title": "Optional Aromatics:",
+      "items": [
+        "1 small onion, grated",
+        "2 tbsp white vinegar or apple cider vinegar"
+      ]
+    },
+    {
+      "title": "For Serving:",
+      "items": [
+        "Pita bread or flatbreads",
+        "Garlic sauce (toum) or tahini sauce",
+        "Pickled vegetables (turnips, cucumbers)",
+        "Fresh parsley, chopped",
+        "Sliced tomatoes, cucumbers, onions"
+      ]
+    }
+  ],
+
+  "instruction": [
+    {
+      "title": "Marinate the Chicken",
+      "steps": [
+        "Slice chicken thighs into thin strips (or leave whole if you’ll slice after cooking).",
+        "In a large bowl, combine garlic, spices, yogurt, olive oil, lemon juice, onion, and vinegar.",
+        "Add chicken and coat well. Cover and refrigerate for at least 4 hours, preferably overnight. This ensures maximum flavor infusion."
+      ]
+    },
+    {
+      "title": "Cooking - Option A: Oven (best for even cooking)",
+      "steps": [
+        "Preheat oven to 200°C (400°F).",
+        "Place chicken on a lined baking sheet or roasting pan.",
+        "Roast for 20–25 minutes, turning halfway, until fully cooked and slightly charred on edges."
+      ]
+    },
+    {
+      "title": "Cooking - Option B: Skillet / Grill",
+      "steps": [
+        "Heat a non-stick pan or grill over medium-high heat.",
+        "Cook chicken in batches, 4–5 minutes per side, until golden brown and cooked through.",
+        "Optional: After cooking, broil for 2–3 minutes to get a charred, restaurant-style look."
+      ]
+    },
+    {
+      "title": "Serving",
+      "steps": [
+        "Slice the chicken thinly if not already done.",
+        "Serve wrapped in pita with garlic sauce, pickles, fresh veggies, and a sprinkle of parsley.",
+        "Can also serve over rice for a plate-style shawarma."
+      ]
+    }
+  ],
+
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Wrap in warm pita bread with garlic sauce (toum), lettuce, tomatoes, cucumbers, onions, and pickled turnips.",
+      "Serve as a shawarma plate with fragrant rice, salad, hummus, and pita bread.",
+      "Pair with crispy fries, pickles, and a side of tahini or garlic sauce.",
+      "Garnish with chopped parsley and a squeeze of fresh lemon before serving."
+    ]
+  },
+
+  "chefTips": [
+    "Chicken Choice: Thighs are juicier and more forgiving than breast.",
+    "Marination: Overnight marination is key for tender, flavorful shawarma.",
+    "Char Flavor: Finish under the broiler or on a hot skillet for authentic restaurant char.",
+    "Sauce: Homemade garlic sauce elevates the dish dramatically."
+  ]
+}

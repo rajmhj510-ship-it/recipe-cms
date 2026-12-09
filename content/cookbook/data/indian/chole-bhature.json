@@ -1,0 +1,139 @@
+{
+  "id": "516",
+  "title": "Chole Bhature",
+  "description": "Chole Bhature is a beloved North Indian combination of spicy, tangy chickpea curry served with hot, fluffy, deep-fried bhature. Slow-simmered chole is enriched with whole spices, chole masala, and a finishing touch of butter or ghee, while the bhature are made with yogurt-leavened dough for a soft, puffy texture.",
+  "category": "Indian",
+  "time": "10 hr 30 min",
+  "difficulty": "Medium",
+  "image": "assets/images/indian/chole-bhature.jpg",
+
+  "ingredients": [
+    {
+      "title": "For the Chole (Chickpea Curry)",
+      "items": [
+        "Chickpeas (Kabuli Chana) – 1½ cups, soaked overnight for about 8 hours",
+        "Onions – 2 medium, finely chopped",
+        "Tomatoes – 3 medium, pureed",
+        "Ginger-garlic paste – 2 tsp",
+        "Green chilies – 2, slit",
+        "Tea bag – 1 (optional, for color)",
+        "Oil or ghee – 4 tbsp",
+        "Butter – 1 tbsp (optional, for richness)"
+      ]
+    },
+    {
+      "title": "Whole Spices",
+      "items": [
+        "Bay leaf – 1",
+        "Black cardamom – 1",
+        "Green cardamom – 2",
+        "Cinnamon stick – 1 inch",
+        "Cloves – 3",
+        "Cumin seeds – 1 tsp"
+      ]
+    },
+    {
+      "title": "Ground Spices",
+      "items": [
+        "Kashmiri red chili powder – 1 tsp",
+        "Regular red chili powder – ½ tsp",
+        "Coriander powder – 2 tsp",
+        "Turmeric powder – ½ tsp",
+        "Roasted cumin powder – 1 tsp",
+        "Amchur (dry mango powder) – 1 tsp",
+        "Chole masala – 2 tsp, store-bought or homemade",
+        "Garam masala – ½ tsp",
+        "Salt – to taste",
+        "Fresh coriander leaves – for garnish"
+      ]
+    },
+    {
+      "title": "For the Bhature",
+      "items": [
+        "All-purpose flour (maida) – 2 cups",
+        "Semolina (sooji/rava) – 2 tbsp",
+        "Yogurt – ½ cup, whisked",
+        "Baking powder – ½ tsp",
+        "Baking soda – ¼ tsp",
+        "Salt – ½ tsp",
+        "Sugar – ½ tsp",
+        "Oil – 2 tsp, plus more for frying",
+        "Warm water – as needed"
+      ]
+    }
+  ],
+
+  "instruction": [
+    {
+      "title": "Step 1 – Cooking the Chole",
+      "steps": [
+        "Drain the soaked chickpeas and add them to a pressure cooker or Instant Pot with fresh water, the tea bag, and salt.",
+        "Cook until the chickpeas are soft but still hold their shape.",
+        "Discard the tea bag after cooking.",
+        "Heat oil or ghee in a deep pan and add the bay leaf, black cardamom, green cardamoms, cinnamon, cloves, and cumin seeds. Let them crackle.",
+        "Add chopped onions and sauté until golden brown.",
+        "Add ginger-garlic paste and slit green chilies. Sauté for about 1 minute.",
+        "Add tomato puree and cook until the oil separates from the masala."
+      ]
+    },
+    {
+      "title": "Step 2 – Building the Chole Masala",
+      "steps": [
+        "Add Kashmiri red chili powder, regular red chili powder, coriander powder, turmeric powder, roasted cumin powder, and chole masala.",
+        "Cook the spices for 3–4 minutes, stirring regularly.",
+        "Add the boiled chickpeas along with some of their cooking water.",
+        "Simmer for 20–25 minutes until the curry becomes thick, glossy, and flavorful.",
+        "Finish with butter, garam masala, amchur, and fresh coriander leaves."
+      ]
+    },
+    {
+      "title": "Step 3 – Preparing the Bhature Dough",
+      "steps": [
+        "Combine maida, sooji, salt, sugar, baking powder, and baking soda in a large bowl.",
+        "Add whisked yogurt and oil and mix well.",
+        "Gradually add warm water and knead into a soft dough.",
+        "Knead for 8–10 minutes until the dough becomes smooth.",
+        "Cover and let the dough rest for at least 2 hours."
+      ]
+    },
+    {
+      "title": "Step 4 – Rolling and Frying the Bhature",
+      "steps": [
+        "Divide the rested dough into equal-sized balls.",
+        "Roll each ball into an oval or round disc.",
+        "Heat oil to about 190°C (375°F).",
+        "Carefully slide the rolled dough into the hot oil.",
+        "Fry until the bhatura puffs up and becomes golden brown, turning as needed.",
+        "Remove and drain excess oil."
+      ]
+    },
+    {
+      "title": "Step 5 – Plating and Serving",
+      "steps": [
+        "Serve hot chole in a deep bowl.",
+        "Top or garnish with onion rings, green chili, a lemon wedge, and fresh coriander.",
+        "Serve freshly fried bhature alongside the chole.",
+        "Optionally serve with pickled onions, mint chutney, or boondi raita."
+      ]
+    }
+  ],
+
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot chole with freshly fried, fluffy bhature.",
+      "Garnish with onion rings, green chilies, lemon wedges, and fresh coriander.",
+      "Pair with pickled onions, mint chutney, or boondi raita.",
+      "For a restaurant-style finish, add a spoonful of ghee and a squeeze of lime to the chole just before serving."
+    ]
+  },
+
+  "chefTips": [
+    "Soak the chickpeas overnight to ensure they cook evenly and become tender.",
+    "The optional tea bag gives the chole its characteristic deep color; remove it after pressure cooking.",
+    "Cook the onion-tomato masala until the oil separates before adding the chickpeas for deeper flavor.",
+    "Rest the bhatura dough for at least 2 hours to achieve a soft and puffy texture.",
+    "Maintain the frying oil around 190°C (375°F) so the bhature puff properly without becoming greasy.",
+    "Finish the chole with ghee and fresh lime juice for a richer restaurant-style flavor."
+  ]
+}

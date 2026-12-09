@@ -1,0 +1,242 @@
+[
+  {
+    "id": 601,
+    "title": "Chimichanga",
+    "category": "Mexican",
+    "file": "data/mexican/chimichanga.json",
+    "image": "assets/images/mexican/chimichanga.jpg",
+    "description": "A crispy, golden-fried Mexican tortilla filled with a savory mixture of seasoned meat, beans, cheese, and flavorful vegetables.",
+    "time": "1 hr 20 min",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 602,
+    "title": "Salsa Roja",
+    "category": "Mexican",
+    "file": "data/mexican/salsa-roja.json",
+    "image": "assets/images/mexican/salsa-roja.jpg",
+    "description": "A vibrant Mexican red salsa made with ripe tomatoes, chilies, onion, garlic, and fresh herbs for a rich and spicy flavor.",
+    "time": "1 hr 20 min",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 603,
+    "title": "Salsa Verde",
+    "category": "Mexican",
+    "file": "data/mexican/salsa-verde.json",
+    "image": "assets/images/mexican/salsa-verde.jpg",
+    "description": "A fresh and tangy green salsa made with tomatillos, chilies, onion, garlic, and cilantro.",
+    "time": "20 min",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 604,
+    "title": "Guacamole",
+    "category": "Mexican",
+    "file": "data/mexican/guacamole.json",
+    "image": "assets/images/mexican/guacamole.jpg",
+    "description": "Creamy avocado dip blended with lime, onion, tomato, cilantro, and a touch of chili for a classic Mexican flavor.",
+    "time": "15 min",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 605,
+    "title": "Mexican Sour Cream",
+    "category": "Mexican",
+    "file": "data/mexican/sour-cream.json",
+    "image": "assets/images/mexican/sour-cream.jpg",
+    "description": "A smooth, creamy, and mildly tangy homemade sour cream that pairs perfectly with tacos, nachos, burritos, and other Mexican dishes.",
+    "time": "12–24 hrs",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 606,
+    "title": "Flour Tortillas (Soft & Chewy)",
+    "category": "Mexican",
+    "file": "data/mexican/flour-tortillas.json",
+    "image": "assets/images/mexican/flour-tortillas.jpg",
+    "description": "Soft and chewy homemade flour tortillas with a tender texture, perfect for tacos, burritos, quesadillas, and wraps.",
+    "time": "70 min",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 607,
+    "title": "Corn Tortillas (Gluten-Free)",
+    "category": "Mexican",
+    "file": "data/mexican/corn-tortillas-.json",
+    "image": "assets/images/mexican/corn-tortillas.jpg",
+    "description": "Authentic gluten-free corn tortillas made with masa harina, offering a soft, pliable texture and traditional corn flavor.",
+    "time": "50 min",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 608,
+    "title": "Homemade Tortilla Chips (Totopos)",
+    "category": "Mexican",
+    "file": "data/mexican/tortilla-chips.json",
+    "image": "assets/images/mexican/tortilla-chips.jpg",
+    "description": "Crispy golden tortilla chips made from corn tortillas, perfect for dipping into salsa, guacamole, or serving with Mexican appetizers.",
+    "time": "35 min",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 609,
+    "title": "Nachos with Fresh Tomato Salsa",
+    "category": "Mexican",
+    "file": "data/mexican/nachos-with-fresh-tomato-salsa.json",
+    "image": "assets/images/mexican/nachos-with-Fresh-tomato-salsa.jpg",
+    "description": "Crunchy tortilla chips layered with melted cheese and bright fresh tomato salsa for a simple and flavorful Mexican appetizer.",
+    "time": "35 min",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 610,
+    "title": "Classic Loaded Nachos",
+    "category": "Mexican",
+    "file": "data/mexican/classic-loaded-nachos.json",
+    "image": "assets/images/mexican/classic-loaded-nachos.jpg",
+    "description": "Crispy tortilla chips loaded with seasoned beef, melted cheese, beans, and fresh toppings for a satisfying restaurant-style appetizer.",
+    "time": "35 min",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 611,
+    "title": "Fully Loaded Nachos",
+    "category": "Mexican",
+    "file": "data/mexican/fully-loaded-nachos.json",
+    "image": "assets/images/mexican/loaded-nachos.jpg",
+    "description": "An indulgent plate of crispy nachos topped with seasoned meat, melted cheese, beans, fresh vegetables, and flavorful sauces.",
+    "time": "35 min",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 612,
+    "title": "Nachos with Corn Salsa",
+    "category": "Mexican",
+    "file": "data/mexican/nachos-with-corn-salsa.json",
+    "image": "assets/images/mexican/nachos-with-corn-salsa.jpg",
+    "description": "Crispy tortilla chips topped with melted cheese and fresh corn salsa, combining creamy, crunchy, sweet, and savory flavors.",
+    "time": "30 min",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 613,
+    "title": "Mexican Chopped Salad",
+    "category": "Mexican",
+    "file": "data/mexican/mexican-chopped-salad.json",
+    "image": "assets/images/mexican/mexican-chopped-salad.jpg",
+    "description": "A colorful Mexican-inspired salad featuring crisp vegetables, black beans, corn, Cotija cheese, and a refreshing lime dressing.",
+    "time": "30 min",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 614,
+    "title": "Mexican Chicken Salad",
+    "category": "Mexican",
+    "file": "data/mexican/mexican-chicken-salad.json",
+    "image": "assets/images/mexican/mexican-chicken-salad.jpg",
+    "description": "A fresh and hearty salad combining seasoned chicken, mixed greens, vegetables, black beans, and a creamy lime dressing.",
+    "time": "35 min",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 615,
+    "title": "Spicy Beans with Tortilla Chips",
+    "category": "Mexican",
+    "file": "data/mexican/spicy-beans-with-tortilla-chips.json",
+    "image": "assets/images/mexican/spicy-beans-with-tortilla-chips.jpg",
+    "description": "Creamy and spicy seasoned black beans served with crispy homemade tortilla chips and fresh Mexican-inspired toppings.",
+    "time": "30 min",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 616,
+    "title": "Chicken Tacos",
+    "category": "Mexican",
+    "file": "data/mexican/chicken-tacos.json",
+    "image": "assets/images/mexican/chicken-tacos.jpg",
+    "description": "Juicy seasoned chicken tucked into warm corn tortillas and topped with fresh salsa, crunchy cabbage, queso fresco, and zesty garnishes.",
+    "time": "35 min",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 617,
+    "title": "Chicken Quesadillas",
+    "category": "Mexican",
+    "file": "data/mexican/chicken-quesadillas.json",
+    "image": "assets/images/mexican/chicken-quesadillas.jpg",
+    "description": "Golden flour tortillas filled with seasoned chicken, vegetables, and melted cheese, then grilled until crisp and delicious.",
+    "time": "40 min",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 618,
+    "title": "Chicken Fajitas",
+    "category": "Mexican",
+    "file": "data/mexican/chicken-fajitas.json",
+    "image": "assets/images/mexican/chicken-fajitas.jpg",
+    "description": "Tender marinated chicken cooked with colorful bell peppers and onions, served sizzling with warm tortillas and classic toppings.",
+    "time": "50 min",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 619,
+    "title": "Mexican Rice (Arroz Rojo)",
+    "category": "Mexican",
+    "file": "data/mexican/mexican-rice.json",
+    "image": "assets/images/mexican/mexican-rice.jpg",
+    "description": "Fluffy Mexican red rice cooked with tomatoes, garlic, onion, and aromatic spices for a flavorful side dish.",
+    "time": "40 min",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 620,
+    "title": "Chicken Enchiladas (Enchiladas de Pollo)",
+    "category": "Mexican",
+    "file": "data/mexican/chicken-enchiladas.json",
+    "image": "assets/images/mexican/chicken-enchiladas.jpg",
+    "description": "Soft corn tortillas filled with tender shredded chicken, smothered in homemade red enchilada sauce, topped with cheese, and baked until bubbly.",
+    "time": "60 min",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 621,
+    "title": "Paneer Enchiladas",
+    "category": "Mexican",
+    "file": "data/mexican/paneer-enchiladas.json",
+    "image": "assets/images/mexican/paneer-enchiladas.jpg",
+    "description": "A delicious Mexican-Indian fusion dish featuring seasoned paneer wrapped in tortillas and baked with rich enchilada sauce and melted cheese.",
+    "time": "50 min",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 622,
+    "title": "Mushroom Burrito",
+    "category": "Mexican",
+    "file": "data/mexican/mushroom-burrito.json",
+    "image": "assets/images/mexican/mushroom-burrito.jpg",
+    "description": "A hearty flour tortilla filled with savory seasoned mushrooms, vegetables, beans, and flavorful toppings for a satisfying vegetarian burrito.",
+    "time": "35 min",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 623,
+    "title": "Entomatado de Pollo (Pollo en Salsa de Tomate)",
+    "category": "Mexican",
+    "file": "data/mexican/entomatado-de-pollo.json",
+    "image": "assets/images/mexican/entomatado-de-pollo.jpg",
+    "description": "Tender chicken simmered in a rich tomato sauce infused with garlic, onion, chilies, and aromatic Mexican spices.",
+    "time": "60 min",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 624,
+    "title": "Mushroom Tostadas",
+    "category": "Mexican",
+    "file": "data/mexican/mushroom-tostadas.json",
+    "image": "assets/images/mexican/mushroom-tostadas.jpg",
+    "description": "Crispy tostadas topped with savory sautéed mushrooms, creamy lime dressing, queso fresco, and fresh Mexican garnishes.",
+    "time": "35 min",
+    "difficulty": "Easy"
+  }
+]

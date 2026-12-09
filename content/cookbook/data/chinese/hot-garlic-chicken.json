@@ -1,0 +1,102 @@
+{
+  "id": 213,
+  "title": "Hot Garlic Chicken",
+  "category": "Chinese",
+  "time": "Servings: 4 portions | Time: Prep: 20 mins | Cooking: 15 mins",
+  "difficulty": "Medium",
+  "Servings": "4 portions",
+  "image": "assets/images/chinese/hot-garlic-chicken.jpg",
+
+  "ingredients": [
+    {
+      "title": "For Chicken",
+      "items": [
+        "500 g boneless chicken breast or thigh, cut into bite-sized cubes",
+        "1 tbsp light soy sauce",
+        "1 tbsp Shaoxing wine (or dry sherry)",
+        "1 tsp ginger-garlic paste",
+        "½ tsp white pepper",
+        "1 tbsp cornstarch"
+      ]
+    },
+    {
+      "title": "For Sauce",
+      "items": [
+        "3 tbsp oil (neutral, e.g., peanut or canola)",
+        "10–12 cloves garlic, finely chopped",
+        "3–4 dried red chilies, broken (optional: soaked in warm water for softer texture)",
+        "1 tbsp ginger, finely chopped",
+        "1 medium onion, diced into large cubes",
+        "1 medium red bell pepper, diced into large cubes",
+        "2–3 fresh red/green chilies, slit",
+        "2 tbsp chili paste (Sichuan or homemade chili-garlic paste)",
+        "2 tbsp tomato ketchup",
+        "2 tbsp dark soy sauce",
+        "2 tbsp light soy sauce",
+        "1 tbsp rice vinegar (or white vinegar)",
+        "1½ tbsp sugar (balance to taste)",
+        "1 cup chicken stock",
+        "2 tsp cornstarch mixed with 3 tbsp water (slurry)",
+        "Salt to taste",
+        "1 tsp sesame oil"
+      ]
+    },
+    {
+      "title": "Garnish",
+      "items": [
+        "Spring onions, finely chopped",
+        "Toasted sesame seeds (optional)"
+      ]
+    }
+  ],
+
+  "instruction": [
+    {
+      "title": "Marinate & Prep Chicken",
+      "steps": [
+        "In a bowl, mix chicken cubes with light soy sauce, Shaoxing wine, ginger-garlic paste, white pepper, and cornstarch.",
+        "Let it rest for 15 minutes."
+      ]
+    },
+    {
+      "title": "Fry Chicken",
+      "steps": [
+        "Heat a wok with 2 tbsp oil until smoking hot.",
+        "Sear chicken pieces on high heat until golden and 80% cooked. Remove and set aside."
+      ]
+    },
+    {
+      "title": "Build Hot Garlic Sauce",
+      "steps": [
+        "In the same wok, add 1 tbsp oil.",
+        "Stir-fry chopped garlic until fragrant but not burnt.",
+        "Add dried red chilies, chopped ginger, fresh chilies, onion, and bell pepper. Toss on high heat for 30–40 seconds (should remain crunchy).",
+        "Stir in chili paste, ketchup, dark soy, light soy, vinegar, and sugar. Cook until the sauce bubbles.",
+        "Add chicken stock and bring to a simmer."
+      ]
+    },
+    {
+      "title": "Thicken & Finish",
+      "steps": [
+        "Return chicken to wok, toss well.",
+        "Stir in cornstarch slurry gradually to get a glossy, thick sauce that coats the chicken.",
+        "Adjust seasoning with salt and a touch of sesame oil for aroma."
+      ]
+    },
+    {
+      "title": "Garnish & Serve",
+      "steps": [
+        "Sprinkle spring onions (and sesame seeds if using).",
+        "Serve piping hot with fried rice, noodles, or steamed jasmine rice."
+      ]
+    }
+  ],
+
+  "chefTips": [
+    "High heat wok cooking is essential for the smoky \"wok hei\" flavor.",
+    "Balance spicy, tangy, sweet, and umami elements carefully.",
+    "Use Shaoxing wine for authentic depth of flavor.",
+    "Keep vegetables crunchy; don’t overcook.",
+    "Sauce should be thick, glossy, and cling to chicken, not watery."
+  ]
+}

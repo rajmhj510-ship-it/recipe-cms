@@ -1,0 +1,109 @@
+{
+  "id": 102,
+  "title": "Hummus",
+  "description": "Hummus is one of the most iconic dishes of the Middle East, loved for its silky texture, rich sesame flavor, and bright citrus notes. Made from chickpeas, tahini, lemon, and garlic, it is a versatile dip, spread, or mezze centerpiece enjoyed throughout the Arabic world.",
+
+  "category": "Arabic",
+  "time": "1 hr 45 min",
+  "difficulty": "Easy",
+  "image": "assets/images/arabic/hummus.jpg",
+
+  "ingredients": [
+    {
+      "title": "Ingredients (for 6 servings)",
+      "items": [
+        "Dried chickpeas – 250 g (1¼ cups)",
+        "Baking soda – 1 tsp",
+        "Tahini (high-quality sesame paste) – 120 g (½ cup)",
+        "Fresh lemon juice – 80 ml (⅓ cup), strained",
+        "Garlic – 1 large clove, crushed with a pinch of salt",
+        "Ice water – 80–100 ml (⅓–½ cup), very cold",
+        "Salt – to taste",
+        "Extra virgin olive oil – for serving"
+      ]
+    },
+    {
+      "title": "Garnish (classic Arabic style)",
+      "items": [
+        "Extra virgin olive oil (fruity, rich)",
+        "Sweet paprika or Aleppo pepper",
+        "Chopped flat-leaf parsley",
+        "Optional: whole cooked chickpeas, toasted pine nuts, sumac"
+      ]
+    }
+  ],
+
+  "instruction": [
+    {
+      "title": "Soak the Chickpeas",
+      "steps": [
+        "Rinse and soak chickpeas in plenty of cold water with ½ tsp baking soda overnight (at least 12 hours).",
+        "They should triple in size."
+      ]
+    },
+    {
+      "title": "Cook the Chickpeas",
+      "steps": [
+        "Drain and rinse. Place in a pot with fresh water and ½ tsp baking soda.",
+        "Bring to a boil, skimming off foam.",
+        "Reduce to a simmer and cook until very soft (about 1–1.5 hours).",
+        "Chickpeas should be almost falling apart – this creaminess is key."
+      ]
+    },
+    {
+      "title": "Prepare Garlic-Lemon Base",
+      "steps": [
+        "In a small bowl, mix lemon juice with crushed garlic and a pinch of salt.",
+        "Let sit 10 minutes, then strain to remove solids (for a refined flavor)."
+      ]
+    },
+    {
+      "title": "Make the Tahini Sauce",
+      "steps": [
+        "In a food processor, blend tahini with strained lemon juice.",
+        "Slowly drizzle in ice water while blending until light, pale, and creamy."
+      ]
+    },
+    {
+      "title": "Blend the Hummus",
+      "steps": [
+        "Add warm chickpeas and salt to the tahini mixture.",
+        "Process until completely smooth, adding a little more ice water as needed.",
+        "The texture should be airy, silky, and spreadable – not heavy."
+      ]
+    },
+    {
+      "title": "Taste and Adjust",
+      "steps": [
+        "Balance salt, lemon, and tahini.",
+        "The flavor should be nutty, tangy, and deeply savory."
+      ]
+    },
+    {
+      "title": "Serve",
+      "steps": [
+        "Spread hummus in a shallow bowl with the back of a spoon, creating a swirl.",
+        "Drizzle generously with top-quality olive oil.",
+        "Garnish with paprika, parsley, and optional toppings (pine nuts, whole chickpeas, or sumac)."
+      ]
+    }
+  ],
+
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with warm pita bread or freshly baked Arabic bread.",
+      "Include on a mezze platter with falafel, baba ghanoush, tabbouleh, olives, and pickles.",
+      "Use as a spread for wraps, sandwiches, or shawarma.",
+      "Serve with fresh vegetable sticks such as cucumber, carrots, celery, and bell peppers."
+    ]
+  },
+
+  "chefTips": [
+    "Always use dried chickpeas (canned won’t achieve the same texture).",
+    "Ice water is the secret to extra creamy, whipped hummus.",
+    "Warm chickpeas blend more smoothly.",
+    "Quality tahini makes or breaks the recipe – choose a Lebanese, Palestinian, or Israeli brand.",
+    "Serve at room temperature, never cold from the fridge."
+  ]
+}

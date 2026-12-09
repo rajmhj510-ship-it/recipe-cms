@@ -1,0 +1,92 @@
+{
+  "id": 468,
+  "title": "Mixed Vegetable Salad",
+  "category": "Indian",
+  "image": "assets/images/indian/mixed-vegetable-salad.jpg",
+  "time": "",
+  "difficulty": "",
+  "servings": "Serves: 4",
+  "ingredients": [
+    {
+      "title": "For the Salad",
+      "items": [
+        "Cucumber – 1 medium, finely chopped or diced",
+        "Carrot – 1 medium, grated or finely chopped",
+        "Tomato – 1 medium, finely chopped",
+        "Onion – 1 small, finely chopped (optional)",
+        "Green peas – ½ cup, boiled",
+        "Potato – 1 small, boiled and diced (optional)",
+        "Capsicum (bell pepper) – ½, finely chopped",
+        "Raw mango – 1 small, finely chopped (optional)"
+      ]
+    },
+    {
+      "title": "For Dressing & Seasoning",
+      "items": [
+        "Green chilies – 1–2, finely chopped",
+        "Fresh coriander leaves – 1 tbsp, finely chopped",
+        "Fresh lemon juice – 1 tbsp",
+        "Roasted cumin powder (bhuna jeera) – ½ tsp",
+        "Chaat masala – ½ tsp",
+        "Black salt (kala namak) or regular salt – ¼ tsp, or to taste",
+        "Freshly ground black pepper – to taste"
+      ]
+    },
+    {
+      "title": "Optional Garnishes",
+      "items": [
+        "Pomegranate seeds – as needed",
+        "Roasted peanuts – as needed"
+      ]
+    }
+  ],
+  "instruction": [
+    {
+      "title": "Prepare the Vegetables",
+      "steps": [
+        "Wash all the vegetables thoroughly.",
+        "Finely chop or dice the cucumber, carrot, tomato, onion, capsicum, and raw mango if using.",
+        "Boil the green peas and potato if using.",
+        "Drain the peas and potato thoroughly and allow them to cool before adding to the salad."
+      ]
+    },
+    {
+      "title": "Combine the Vegetables",
+      "steps": [
+        "Add cucumber, carrot, tomato, onion, green peas, potato, capsicum, and raw mango if using to a large mixing bowl.",
+        "Toss gently to distribute the vegetables evenly."
+      ]
+    },
+    {
+      "title": "Add the Seasoning",
+      "steps": [
+        "Add chopped green chilies and fresh coriander.",
+        "Pour in the fresh lemon juice.",
+        "Add roasted cumin powder, chaat masala, black salt, and freshly ground black pepper."
+      ]
+    },
+    {
+      "title": "Toss & Adjust",
+      "steps": [
+        "Gently toss the salad until all the vegetables are evenly coated with the lemon juice and seasonings.",
+        "Taste and adjust salt, lemon juice, or chaat masala according to preference."
+      ]
+    },
+    {
+      "title": "Chill & Serve",
+      "steps": [
+        "Serve the salad immediately for maximum freshness.",
+        "Alternatively, refrigerate for 15–20 minutes before serving for a refreshing chilled salad.",
+        "Garnish with pomegranate seeds or roasted peanuts if desired."
+      ]
+    }
+  ],
+  "chefTips": [
+    "Vegetables: Use fresh, crisp vegetables for the best texture and flavor.",
+    "Cumin: Dry roast whole cumin seeds until fragrant, then grind them for a more aromatic bhuna jeera.",
+    "Crunch: Add pomegranate seeds or roasted peanuts for extra texture and flavor.",
+    "Mango: Raw mango adds a naturally tangy element and can be adjusted according to its sourness.",
+    "Serving: Dress the salad shortly before serving to prevent the vegetables from becoming watery.",
+    "Chilling: A brief 15–20 minute chill makes the salad especially refreshing while keeping the vegetables crisp."
+  ]
+}

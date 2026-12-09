@@ -1,0 +1,46 @@
+[
+  {
+    "category": "Arabic",
+    "file": "data/arabic.json"
+  },
+  {
+    "category": "Chinese",
+    "file": "data/chinese.json"
+  },
+  {
+    "category": "Indian",
+    "file": "data/indian.json"
+  },
+  {
+    "category": "Continental",
+    "file": "data/continental.json"
+  },
+  {
+    "category": "Mexican",
+    "file": "data/mexican.json"
+  },
+  {
+    "category": "Nepali",
+    "file": "data/nepali.json"
+  },
+  {
+    "category": "Thai",
+    "file": "data/thai.json"
+  },
+  {
+    "category": "Italian",
+    "file": "data/italian.json"
+  },
+  {
+    "category": "Indo-Chinese",
+    "file": "data/indo-chinese.json"
+  },
+    {
+    "category": "Spanish",
+    "file": "data/spanish.json"
+  },
+  {
+    "category": "Turkish",
+    "file": "data/turkish.json"
+  }
+]

@@ -1,0 +1,133 @@
+{
+  "id": "506",
+  "title": "Special Masala Fish Curry",
+  "description": "Special Masala Fish Curry is a rich and flavorful Indian-style curry made with fried fish pieces simmered in a spiced masala gravy. It combines aromatic whole spices, a bold spice paste, and a perfectly balanced curry base for deep restaurant-style taste.",
+
+  "category": "Indian",
+  "time": "Prep: 30 min | Cook: 40 min",
+  "difficulty": "Medium",
+  "servings": "Serves: 4",
+  "image": "assets/images/indian/special-fish-curry.jpg",
+
+  "ingredients": [
+    {
+      "title": "For the Fish Marinade",
+      "items": [
+        "700 g firm fish fillets (sea bass, kingfish, halibut, or cod)",
+        "1 tsp turmeric powder",
+        "½ tbsp Kashmiri chili powder (for color & mild heat)",
+        "Salt – to taste",
+        "1 tbsp ginger-garlic paste",
+        "1 tsp lemon juice",
+        "1 tbsp mustard oil (or vegetable oil)",
+        "½ tsp kasuri methi (dried fenugreek leaves, crushed)"
+      ]
+    },
+    {
+      "title": "For Fish Fry",
+      "items": [
+        "3 tbsp mustard oil (or vegetable oil)"
+      ]
+    },
+    {
+      "title": "For the Spice Paste",
+      "items": [
+        "½ tbsp coriander seeds",
+        "1 tsp cumin seeds",
+        "1 tsp black peppercorns",
+        "2–3 dried red chilies",
+        "1 bay leaf",
+        "1 tbsp poppy seeds",
+        "1-inch piece ginger",
+        "7–8 garlic cloves",
+        "½ cup water (for grinding)"
+      ]
+    },
+    {
+      "title": "For the Curry Base",
+      "items": [
+        "2 tbsp mustard oil (or vegetable oil)",
+        "1 tbsp oil from fish frying",
+        "1 tsp mixed seeds (fenugreek + cumin + nigella + black mustard + fennel)",
+        "2 medium tomatoes (pureed)",
+        "1 tsp turmeric powder",
+        "1 tsp Kashmiri chili powder",
+        "3 green chilies, slit lengthwise (optional)",
+        "1½ cups water",
+        "Salt – to taste"
+      ]
+    }
+  ],
+
+  "instruction": [
+    {
+      "title": "Step 1: Marinate the Fish",
+      "steps": [
+        "Cut fish into medium-sized pieces.",
+        "Mix turmeric, Kashmiri chili powder, salt, ginger-garlic paste, lemon juice, oil, and kasuri methi.",
+        "Coat fish evenly and marinate for 20–30 minutes."
+      ]
+    },
+    {
+      "title": "Step 2: Fry the Fish",
+      "steps": [
+        "Heat oil in a pan.",
+        "Shallow fry fish until golden brown on both sides.",
+        "Remove and set aside."
+      ]
+    },
+    {
+      "title": "Step 3: Prepare Spice Paste",
+      "steps": [
+        "Dry roast whole spices until aromatic.",
+        "Grind with ginger, garlic, and water into a smooth paste."
+      ]
+    },
+    {
+      "title": "Step 4: Cook Curry Base",
+      "steps": [
+        "Heat oil and add mixed seeds.",
+        "Add spice paste and sauté until raw smell disappears.",
+        "Add tomato puree, turmeric, and chili powder.",
+        "Cook until oil separates."
+      ]
+    },
+    {
+      "title": "Step 5: Add Water & Simmer",
+      "steps": [
+        "Add water and green chilies.",
+        "Simmer for 5–7 minutes."
+      ]
+    },
+    {
+      "title": "Step 6: Add Fish",
+      "steps": [
+        "Add fried fish carefully.",
+        "Simmer 6–8 minutes on low heat."
+      ]
+    },
+    {
+      "title": "Step 7: Finish",
+      "steps": [
+        "Adjust salt and seasoning.",
+        "Let rest for 10 minutes before serving."
+      ]
+    }
+  ],
+
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with steamed basmati rice.",
+      "Pairs well with roti or paratha.",
+      "Garnish lightly with fresh coriander leaves."
+    ]
+  },
+
+  "chefTips": [
+    "Do not stir aggressively after adding fish to keep pieces intact.",
+    "Use mustard oil for authentic flavor.",
+    "Oil separation indicates perfect cooking.",
+    "Letting it rest improves flavor depth."
+  ]
+}
