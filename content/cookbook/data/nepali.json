@@ -1,0 +1,82 @@
+[
+  {
+    "id": 701,
+    "title": "Jhol Mo:Mo",
+    "category": "Nepali",
+    "file": "data/nepali/jhol-momo.json",
+    "image": "assets/images/nepali/jhol-momo.jpg",
+    "description": "",
+    "time": "1 hr 20 min",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 702,
+    "title": "Buff Steamed Mo:Mo",
+    "category": "Nepali",
+    "file": "data/nepali/buff-steamed-momo.json",
+    "image": "assets/images/nepali/buff-steamed-momo.jpg",
+    "description": "",
+    "time": "1 hr 20 min",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 703,
+    "title": "Chicken Kurkure",
+    "category": "Nepali",
+    "file": "data/nepali/chicken-kurkure.json",
+    "image": "assets/images/nepali/chicken-kurkure.jpg",
+    "description": "",
+    "time": "",
+    "difficulty": ""
+  },
+  {
+    "id": 704,
+    "title": "Ultimate-Chicken Kurkure",
+    "category": "Nepali",
+    "file": "data/nepali/ultimate-restaurant-style-chicken-kurkure.json",
+    "image": "assets/images/nepali/ultimate-restaurant-style-chicken-kurkure.jpg",
+    "description": "",
+    "time": "",
+    "difficulty": ""
+  },
+  {
+    "id": 705,
+    "title": "Lal Mohan",
+    "category": "Nepali",
+    "file": "data/nepali/lal-mohan.json",
+    "image": "assets/images/nepali/lal-mohan.jpg",
+    "description": "",
+    "time": "50 min",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 706,
+    "title": "Malpua",
+    "category": "Nepali",
+    "file": "data/nepali/malpuwa.json",
+    "image": "assets/images/nepali/malpuwa.jpg",
+    "description": "",
+    "time": "60 min",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 707,
+    "title": "Jeri",
+    "category": "Nepali",
+    "file": "data/nepali/jeri.json",
+    "image": "assets/images/nepali/jeri.jpg",
+    "description": "",
+    "time": "16 hrs",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 708,
+    "title": "Mustang Aloo",
+    "category": "Nepali",
+    "file": "data/nepali/mustang-aloo.json",
+    "image": "assets/images/nepali/mustang-aloo.jpg",
+    "description": "",
+    "time": "40 min",
+    "difficulty": "Easy"
+  }
+]

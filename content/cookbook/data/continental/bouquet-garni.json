@@ -1,0 +1,49 @@
+{
+  "id": "384",
+  "title": "Bouquet Garni",
+  "description": "A classic French bundle of aromatic herbs used to infuse stocks, soups, sauces, and stews with subtle herbal flavor before being removed prior to serving.",
+
+  "category": "Continental",
+  "time": "5 min",
+  "difficulty": "Easy",
+  "image": "assets/images/continental/bouquet-garni.jpg",
+
+  "ingredients": [
+    {
+      "title": "Classic Bouquet Garni",
+      "items": [
+        "Bay leaf – 1",
+        "Fresh thyme – 2–3 sprigs",
+        "Parsley stems – 4–5",
+        "Leek – 1 small piece (optional)",
+        "Celery – 1 small stalk (optional)",
+        "Fresh rosemary – 1 small sprig (optional)"
+      ]
+    }
+  ],
+
+  "instruction": [
+    {
+      "title": "Step 1 – Prepare the Bouquet Garni",
+      "steps": [
+        "Gather the bay leaf, thyme, parsley stems, and any optional herbs or vegetables.",
+        "Tie the herbs together securely with kitchen twine, or wrap them in cheesecloth and tie into a compact bundle."
+      ]
+    },
+    {
+      "title": "Step 2 – Use in Cooking",
+      "steps": [
+        "Add the bouquet garni to stocks, soups, sauces, braises, or stews at the beginning of cooking.",
+        "Allow it to simmer gently, releasing its aromatic flavors throughout the cooking process.",
+        "Remove and discard the bouquet garni before serving."
+      ]
+    }
+  ],
+
+  "chefTips": [
+    "Use fresh herbs whenever possible for the best aroma and flavor.",
+    "Parsley stems are highly aromatic and should always be included.",
+    "Customize the bouquet with rosemary, tarragon, savory, or leek depending on the dish.",
+    "Always remove the bouquet garni before serving."
+  ]
+}

@@ -1,0 +1,71 @@
+name: Migrate cookbook content
+
+on:
+  push:
+    branches:
+      - chore/merge-recipe-cookbook-into-cms
+    paths:
+      - .github/workflows/migrate-cookbook.yml
+
+permissions:
+  contents: write
+
+jobs:
+  copy-cookbook:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out CMS branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+          path: cms
+
+      - name: Check out cookbook source
+        uses: actions/checkout@v4
+        with:
+          repository: rajmhj510-ship-it/recipe-cookbook
+          ref: main
+          path: cookbook
+          persist-credentials: false
+
+      - name: Copy recipe data and images
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p cms/content/cookbook/data cms/public/cookbook/images
+          rsync -a --delete cookbook/data/ cms/content/cookbook/data/
+          rsync -a --delete cookbook/assets/images/ cms/public/cookbook/images/
+
+          json_count="$(find cms/content/cookbook/data -type f -name '*.json' | wc -l)"
+          image_count="$(find cms/public/cookbook/images -type f | wc -l)"
+          test "$json_count" -eq 375
+          test "$image_count" -eq 385
+
+          source_sha="$(git -C cookbook rev-parse HEAD)"
+          cat > cms/content/cookbook/README.md <<EOF
+          # Cookbook content source
+
+          - Source repository: https://github.com/rajmhj510-ship-it/recipe-cookbook
+          - Source branch: main
+          - Source commit: ${source_sha}
+          - JSON files copied: ${json_count}
+          - Image files copied: ${image_count}
+
+          The JSON files are stored in data/; image paths are preserved under public/cookbook/images/.
+          EOF
+
+      - name: Commit migrated content to this branch
+        env:
+          BRANCH_NAME: ${{ github.ref_name }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git -C cms config user.name "github-actions[bot]"
+          git -C cms config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C cms add content/cookbook public/cookbook/images
+          if git -C cms diff --cached --quiet; then
+            echo "No cookbook content changes to commit."
+            exit 0
+          fi
+          git -C cms commit -m "chore: migrate cookbook recipes and images"
+          git -C cms push origin "HEAD:${BRANCH_NAME}"

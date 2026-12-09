@@ -1,0 +1,64 @@
+{
+  "id": 604,
+  "title": "Guacamole",
+  "category": "Mexican",
+  "time": "15 min",
+  "difficulty": "Easy",
+  "image": "assets/images/mexican/guacamole.jpg",
+
+  "ingredients": [
+    {
+      "title": "Ingredients (Yield: About 2 cups)",
+      "items": [
+        "3 ripe Hass avocados",
+        "1 small white onion, finely minced",
+        "1–2 serrano or jalapeño chiles, deseeded and finely minced",
+        "1 medium ripe tomato, deseeded and finely diced",
+        "1/4 cup fresh cilantro, finely chopped",
+        "Juice of 1–2 limes (to taste)",
+        "1/2 tsp sea salt (adjust to taste)",
+        "1/4 tsp freshly ground black pepper",
+        "Optional: 1/4 tsp ground cumin for depth"
+      ]
+    }
+  ],
+
+  "instruction": [
+    {
+      "title": "Prepare the Avocados",
+      "steps": [
+        "Cut avocados in half, remove pit, and scoop flesh into a bowl.",
+        "Mash using fork or potato masher to desired texture (chunky or smooth)."
+      ]
+    },
+    {
+      "title": "Mix Aromatics",
+      "steps": [
+        "Add onion, chiles, tomato, and cilantro to mashed avocado.",
+        "Gently fold everything together without overmixing."
+      ]
+    },
+    {
+      "title": "Season",
+      "steps": [
+        "Add lime juice, salt, pepper, and optional cumin.",
+        "Taste and adjust seasoning as needed."
+      ]
+    },
+    {
+      "title": "Rest & Serve",
+      "steps": [
+        "Let sit for 5–10 minutes for flavors to blend.",
+        "Serve immediately for best freshness."
+      ]
+    }
+  ],
+
+  "chefTips": [
+    "Use ripe Hass avocados for best creaminess.",
+    "Do not over-mash—texture is important.",
+    "Balance lime carefully to avoid overpowering flavor.",
+    "Serve fresh to prevent browning and oxidation.",
+    "Optional garnish: olive oil drizzle or cilantro topping."
+  ]
+}

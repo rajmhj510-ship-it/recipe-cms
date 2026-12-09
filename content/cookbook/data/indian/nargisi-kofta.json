@@ -1,0 +1,121 @@
+{
+  "id": 507,
+  "title": "Nargisi Kofta",
+  "category": "Indian",
+  "image": "assets/images/indian/nargisi-kofta.jpg",
+  "time": "1 hr 30 min",
+  "difficulty": "",
+  "servings": "Serves: 4",
+  "ingredients": [
+    {
+      "title": "For the Kofta",
+      "items": [
+        "Large eggs – 4, hard-boiled and peeled",
+        "Minced lamb or beef – 500 g, lean",
+        "Onion – 1 medium, finely grated",
+        "Ginger-garlic paste – 2 tbsp",
+        "Green chilies – 2, finely chopped",
+        "Red chili powder – 1 tsp",
+        "Garam masala – 1 tsp",
+        "Turmeric powder – ½ tsp",
+        "Fresh coriander – 2 tbsp, finely chopped",
+        "Besan (gram flour) – 1 tbsp (optional, for binding)",
+        "Salt – to taste",
+        "Oil – 2–3 tbsp, for shallow frying"
+      ]
+    },
+    {
+      "title": "For the Gravy",
+      "items": [
+        "Oil or ghee – 3 tbsp",
+        "Onions – 2 medium, finely sliced",
+        "Ginger-garlic paste – 1 tbsp",
+        "Tomatoes – 3 medium, pureed",
+        "Cumin seeds – 1 tsp",
+        "Coriander powder – 1 tsp",
+        "Turmeric powder – ½ tsp",
+        "Red chili powder – 1 tsp",
+        "Garam masala – ½ tsp",
+        "Fresh cream or whisked yogurt – 200 ml",
+        "Water or stock – 1 cup",
+        "Salt – to taste",
+        "Fresh coriander leaves – for garnish",
+        "Saffron soaked in warm milk – a pinch (optional)"
+      ]
+    }
+  ],
+  "instruction": [
+    {
+      "title": "Prepare the Eggs",
+      "steps": [
+        "Boil the eggs for 8–10 minutes until hard-boiled.",
+        "Cool, peel, and set aside.",
+        "Slice a very thin layer from the bottom of each egg if desired so they can sit flat when serving."
+      ]
+    },
+    {
+      "title": "Prepare the Kofta Mixture",
+      "steps": [
+        "In a mixing bowl, combine minced meat, grated onion, ginger-garlic paste, green chilies, red chili powder, turmeric, garam masala, coriander, and salt.",
+        "Knead the mixture thoroughly for 3–4 minutes until it becomes cohesive.",
+        "Add besan if the mixture feels too soft to wrap around the eggs."
+      ]
+    },
+    {
+      "title": "Shape the Nargisi Kofta",
+      "steps": [
+        "Divide the meat mixture into 4 equal portions.",
+        "Flatten one portion in your palm into an even layer.",
+        "Place a boiled egg in the center.",
+        "Carefully wrap the meat completely around the egg, sealing all edges.",
+        "Repeat with the remaining eggs and meat mixture, ensuring there are no gaps."
+      ]
+    },
+    {
+      "title": "Fry the Kofta",
+      "steps": [
+        "Heat oil in a deep, heavy-bottomed pan over medium heat.",
+        "Shallow fry the koftas, turning gently, until golden brown on all sides and cooked through.",
+        "Remove and drain on paper towels."
+      ]
+    },
+    {
+      "title": "Prepare the Gravy",
+      "steps": [
+        "Heat oil or ghee in a pan over medium heat.",
+        "Add cumin seeds and let them sizzle.",
+        "Add sliced onions and sauté until golden brown.",
+        "Add ginger-garlic paste and cook until the raw aroma disappears.",
+        "Add tomato puree, coriander powder, turmeric, and red chili powder.",
+        "Cook until the tomato mixture thickens and the oil begins to separate.",
+        "Add water or stock and bring the gravy to a gentle simmer.",
+        "Lower the heat and slowly add cream or whisked yogurt while stirring continuously to prevent curdling.",
+        "Add garam masala and adjust the salt."
+      ]
+    },
+    {
+      "title": "Simmer the Koftas",
+      "steps": [
+        "Gently place the fried koftas into the simmering gravy.",
+        "Cover and cook on low heat for 8–10 minutes so the koftas absorb the flavors.",
+        "If using saffron, add the warm saffron milk during the final few minutes."
+      ]
+    },
+    {
+      "title": "Garnish & Serve",
+      "steps": [
+        "Garnish with freshly chopped coriander leaves.",
+        "Slice the koftas in half to reveal the egg center.",
+        "Serve hot with naan, roti, or steamed basmati rice."
+      ]
+    }
+  ],
+  "chefTips": [
+    "Meat: Use fresh, lean minced meat for a soft but firm kofta coating.",
+    "Binding: Knead the meat mixture thoroughly so it becomes sticky and adheres securely around the eggs.",
+    "Sealing: Wrap each egg completely with an even layer of meat and eliminate any gaps to prevent splitting during frying.",
+    "Gravy: Keep the heat low when adding cream or yogurt; high heat can cause the dairy to split.",
+    "Presentation: Slice the koftas in half just before serving to showcase the distinctive egg center.",
+    "Luxury finish: A small pinch of saffron infused in warm milk adds a refined aroma and color to the gravy."
+  ]
+}

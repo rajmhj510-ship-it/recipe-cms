@@ -1,0 +1,86 @@
+{
+  "id": 425,
+  "title": "Tomato Shorba",
+  "category": "Indian",
+  "image": "assets/images/indian/tomato-shorba.jpg",
+  "time": "",
+  "difficulty": "",
+  "servings": "Serves: 2–3",
+  "ingredients": [
+    {
+      "title": "For the Shorba",
+      "items": [
+        "Ripe tomatoes – 300 g (about 2–3 medium), pureed",
+        "Neutral oil – ½ tbsp",
+        "Cumin seeds – ½ tsp",
+        "Bay leaf (tej patta) – 1",
+        "Ginger-garlic paste – ½ tsp",
+        "Water or vegetable stock – 2 cups",
+        "Salt – to taste",
+        "Fresh coriander leaves – chopped, for garnish"
+      ]
+    },
+    {
+      "title": "For the Spice Blend",
+      "items": [
+        "Turmeric powder – ⅛ tsp",
+        "Red chili powder – ¼ tsp",
+        "Coriander powder – ¼ tsp",
+        "Garam masala – ¼ tsp",
+        "Black pepper powder – ¼ tsp"
+      ]
+    }
+  ],
+  "instruction": [
+    {
+      "title": "Blend the Tomatoes",
+      "steps": [
+        "Wash and roughly chop the ripe tomatoes.",
+        "Blend the tomatoes into a smooth puree without adding water.",
+        "Set the puree aside."
+      ]
+    },
+    {
+      "title": "Temper the Spices",
+      "steps": [
+        "Heat the oil in a saucepan over medium heat.",
+        "Add cumin seeds and let them splutter.",
+        "Add the bay leaf.",
+        "Add ginger-garlic paste and sauté until fragrant."
+      ]
+    },
+    {
+      "title": "Build the Flavor",
+      "steps": [
+        "Pour the tomato puree into the pan.",
+        "Cook briefly while stirring occasionally.",
+        "Add turmeric powder, red chili powder, coriander powder, garam masala, and black pepper powder.",
+        "Mix well and cook until the spices are evenly incorporated."
+      ]
+    },
+    {
+      "title": "Simmer & Season",
+      "steps": [
+        "Add water or vegetable stock and stir well.",
+        "Bring the shorba to a gentle simmer.",
+        "Cook for about 4–5 minutes to allow the flavors to blend.",
+        "Season with salt and adjust the spices to taste."
+      ]
+    },
+    {
+      "title": "Finish & Serve",
+      "steps": [
+        "Remove the bay leaf before serving.",
+        "Stir in chopped fresh coriander leaves.",
+        "Serve hot as a light soup or alongside pulao, jeera rice, or other rice dishes."
+      ]
+    }
+  ],
+  "chefTips": [
+    "Tomatoes: Use ripe, flavorful tomatoes for natural sweetness and depth; avoid underripe or excessively sour tomatoes.",
+    "Classic style: Traditional tomato shorba does not require cream, keeping the soup light and aromatic.",
+    "Richness: For a creamier variation, add a small splash of fresh cream just before serving.",
+    "Roasted variation: Roast tomatoes with red pepper and garlic before blending for a deeper, more complex flavor.",
+    "Mughlai touch: Add whole spices such as a small piece of cinnamon or a cardamom pod while simmering for additional aromatic depth."
+  ]
+}
