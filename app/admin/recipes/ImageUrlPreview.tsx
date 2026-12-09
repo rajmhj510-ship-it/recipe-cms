@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 
 type ImageUrlPreviewProps = {
@@ -32,9 +33,12 @@ export default function ImageUrlPreview({
 
       {imageUrl.trim() && (
         <div className="mt-4 overflow-hidden rounded-lg border border-gray-200 bg-gray-100">
-          <img
+          <Image
             src={imageUrl}
             alt="Recipe preview"
+            width={640}
+            height={360}
+            unoptimized
             className="aspect-video w-full object-cover"
             onError={(event) => {
               event.currentTarget.style.display = "none";
