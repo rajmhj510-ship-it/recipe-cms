@@ -20,7 +20,9 @@ async function updateRecipe(id: number, formData: FormData) {
   const ingredientsText = String(formData.get("ingredients") || "").trim();
   const instructionsText = String(formData.get("instructions") || "").trim();
   const chefTipsText = String(formData.get("chefTips") || "").trim();
-  const servingSuggestionsText = String(formData.get("servingSuggestions") || "").trim();
+  const servingSuggestionsText = String(
+    formData.get("servingSuggestions") || "",
+  ).trim();
 
   const categoryIdValue = String(formData.get("categoryId") || "");
   const prepTimeValue = String(formData.get("prepTime") || "");
@@ -441,8 +443,12 @@ export default async function EditRecipePage({
             <textarea
               name="chefTips"
               rows={4}
-              defaultValue={Array.isArray(recipe.chefTips) ? recipe.chefTips.map(String).join("\n") : ""}
-              placeholder={"Use fresh ingredients.\\nTaste and adjust seasoning."}
+              defaultValue={
+                Array.isArray(recipe.chefTips)
+                  ? recipe.chefTips.map(String).join("\n")
+                  : ""
+              }
+              placeholder={"Use fresh ingredients.\nTaste and adjust seasoning."}
               className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none focus:border-black"
             />
           </div>
@@ -466,7 +472,7 @@ export default async function EditRecipePage({
                   ? recipe.servingSuggestions.items.map(String).join("\n")
                   : ""
               }
-              placeholder={"Serve with a fresh salad.\\nGarnish with chopped herbs."}
+              placeholder={"Serve with a fresh salad.\nGarnish with chopped herbs."}
               className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none focus:border-black"
             />
           </div>
