@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element -- Native img elements are required by ImageResponse for generated social images. */
 import { ImageResponse } from "next/og";
 import { prisma } from "../../../../lib/prisma";
 
