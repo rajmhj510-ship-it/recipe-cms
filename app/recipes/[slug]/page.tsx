@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
@@ -110,7 +111,7 @@ export default async function RecipePage({ params }: RecipePageProps) {
 
           <article className="mt-8 overflow-hidden rounded-3xl bg-white shadow-sm print:mt-0 print:rounded-none print:shadow-none print:overflow-visible print:[width:100%]" id="print-recipe">
             {recipe.image ? (
-              <img src={recipe.image} alt={recipe.title} className="h-64 w-full object-cover sm:h-80 md:h-[28rem] print:h-[26mm] print:block print:w-full print:object-cover" />
+              <Image src={recipe.image} alt={recipe.title} width={1600} height={1200} unoptimized={!recipe.image.startsWith("/")} className="h-64 w-full object-cover sm:h-80 md:h-[28rem] print:h-[26mm] print:block print:w-full print:object-cover" />
             ) : (
               <div className="flex h-64 items-center justify-center bg-gray-200 text-gray-500 sm:h-80 md:h-[28rem]">
                 No image
@@ -304,7 +305,7 @@ export default async function RecipePage({ params }: RecipePageProps) {
                     {relatedRecipes.map((related) => (
                       <Link key={related.slug} href={`/recipes/${related.slug}`} className="group overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
                         {related.image ? (
-                          <img src={related.image} alt="" className="h-36 w-full object-cover transition duration-300 group-hover:scale-[1.02]" />
+                          <Image src={related.image} alt="" width={640} height={360} unoptimized={!related.image.startsWith("/")} className="h-36 w-full object-cover transition duration-300 group-hover:scale-[1.02]" />
                         ) : (
                           <div className="flex h-36 items-center justify-center bg-gray-100 text-sm text-gray-400">No image</div>
                         )}
