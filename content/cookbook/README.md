@@ -6,4 +6,4 @@
 - JSON files copied: 375
 - Image files copied: 385
 
-The JSON files are stored in ; image paths are preserved under .
+The JSON files are stored in data/; image paths are preserved under public/cookbook/images/.
