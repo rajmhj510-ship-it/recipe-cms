@@ -1,4 +1,5 @@
 export const dynamic = "force-dynamic";
+import Image from "next/image";
 import Link from "next/link";
 import { prisma } from "../../lib/prisma";
 
@@ -61,10 +62,9 @@ export default async function FavoritesPage() {
                 className="block overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
               >
                 {recipe.image ? (
-                  <img
+                  <Image
                     src={recipe.image}
-                    alt={recipe.title}
-                    className="h-56 w-full object-cover"
+                    alt={recipe.title} width={800} height={600} unoptimized={!recipe.image.startsWith("/")} className="h-56 w-full object-cover"
                   />
                 ) : (
                   <div className="flex h-56 items-center justify-center bg-gray-200 text-gray-500">
