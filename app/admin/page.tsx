@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { prisma } from "@/lib/prisma";
 import { requireAdmin } from "@/lib/require-admin";
 
@@ -24,7 +25,7 @@ export default async function AdminDashboard() {
       <header className="border-b border-orange-100/80 bg-white/90 shadow-sm backdrop-blur">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 sm:py-5">
           <Link href="/admin" className="flex items-center gap-3" aria-label="Recipe CMS admin home">
-            <img src="/logo.png" alt="" className="h-11 w-11 rounded-xl object-cover shadow-sm" />
+            <Image src="/logo.png" alt="" width={44} height={44} className="h-11 w-11 rounded-xl object-cover shadow-sm" />
           </Link>
 
           <div className="flex items-center gap-3">
