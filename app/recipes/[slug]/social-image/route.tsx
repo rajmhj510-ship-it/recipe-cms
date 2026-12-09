@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element -- Native img elements are required by ImageResponse for generated social images. */
 import { ImageResponse } from "next/og";
 import { prisma } from "../../../../lib/prisma";
 
@@ -34,12 +35,12 @@ export async function GET(request: Request, { params }: { params: Promise<{ slug
   return new ImageResponse(
     <div style={{ width: "100%", height: "100%", display: "flex", position: "relative", background: "#fff7ed", color: "#111827", fontFamily: "Arial" }}>
       {recipe.image ? (
-        <img src={recipe.image} width="1080" height="1080" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} />
+        <img src={recipe.image} alt={recipe.title} width="1080" height="1080" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} />
       ) : null}
       <div style={{ position: "absolute", inset: 0, display: "flex", background: "rgba(0,0,0,0.42)" }} />
       <div style={{ position: "absolute", left: 72, right: 72, bottom: 72, display: "flex", flexDirection: "column" }}>
         <div style={{ display: "flex", alignItems: "center", gap: 18, marginBottom: 24 }}>
-          <img src={logoData} width="72" height="72" style={{ width: 72, height: 72, objectFit: "cover", borderRadius: 18 }} />
+          <img src={logoData} alt="Recipe CMS logo" width="72" height="72" style={{ width: 72, height: 72, objectFit: "cover", borderRadius: 18 }} />
           {recipe.category ? <div style={{ color: "white", fontSize: 26, fontWeight: 600 }}>{recipe.category.name}</div> : null}
         </div>
         <div style={{ color: "white", fontSize: 66, lineHeight: 1.05, fontWeight: 800, maxWidth: 900 }}>{recipe.title}</div>

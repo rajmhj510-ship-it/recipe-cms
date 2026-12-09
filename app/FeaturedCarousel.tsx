@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 
@@ -116,10 +117,9 @@ export default function FeaturedCarousel({ recipes }: Props) {
                     aria-label={`Preview ${recipe.title}`}
                   >
                     {recipe.image ? (
-                      <img
+                      <Image
                         src={recipe.image}
-                        alt={recipe.title}
-                        className="h-full w-full object-cover"
+                        alt={recipe.title} width={1200} height={800} unoptimized={!recipe.image.startsWith("/")} className="h-full w-full object-cover"
                       />
                     ) : (
                       <div className="flex h-full w-full items-center justify-center bg-gray-200 text-xs text-gray-500">
@@ -135,10 +135,9 @@ export default function FeaturedCarousel({ recipes }: Props) {
                     aria-label={`Show ${recipe.title}`}
                   >
                     {recipe.image ? (
-                      <img
+                      <Image
                         src={recipe.image}
-                        alt={recipe.title}
-                        className="h-full w-full object-cover"
+                        alt={recipe.title} width={1200} height={800} unoptimized={!recipe.image.startsWith("/")} className="h-full w-full object-cover"
                       />
                     ) : (
                       <div className="flex h-full w-full items-center justify-center bg-gray-200 text-xs text-gray-500">
@@ -194,10 +193,9 @@ export default function FeaturedCarousel({ recipes }: Props) {
 
             <div className="h-56 bg-gray-100 sm:h-72">
               {currentRecipe.image ? (
-                <img
+                <Image
                   src={currentRecipe.image}
-                  alt={currentRecipe.title}
-                  className="h-full w-full object-cover"
+                  alt={currentRecipe.title} width={1200} height={800} unoptimized={!currentRecipe.image.startsWith("/")} className="h-full w-full object-cover"
                 />
               ) : (
                 <div className="flex h-full items-center justify-center text-gray-400">

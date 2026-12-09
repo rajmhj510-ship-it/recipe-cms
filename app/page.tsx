@@ -1,3 +1,4 @@
+import Image from "next/image";
 import NewsletterForm from "./NewsletterForm";
 import FeaturedCarousel from "./FeaturedCarousel";
 import Link from "next/link";
@@ -104,7 +105,7 @@ export default async function Home() {
                 <Link href={`/recipes/${recipe.slug}`} key={recipe.id} className="group overflow-hidden rounded-2xl border border-gray-200/80 bg-white shadow-[0_8px_30px_rgba(17,24,39,0.06)] transition duration-300 hover:-translate-y-1 hover:shadow-xl">
                   <div className="aspect-[4/3] overflow-hidden bg-gray-100">
                     {recipe.image ? (
-                      <img src={recipe.image} alt={recipe.title} className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+                      <Image src={recipe.image} alt={recipe.title} width={800} height={600} unoptimized={!recipe.image.startsWith("/")} className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
                     ) : (
                       <div className="flex h-full items-center justify-center text-xs text-gray-400">No image</div>
                     )}
@@ -142,7 +143,7 @@ export default async function Home() {
                 >
                   <div className="h-28 w-28 shrink-0 overflow-hidden bg-gray-100 sm:h-32 sm:w-32">
                     {recipe.image ? (
-                      <img src={recipe.image} alt={recipe.title} className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+                      <Image src={recipe.image} alt={recipe.title} width={128} height={128} unoptimized={!recipe.image.startsWith("/")} className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
                     ) : (
                       <div className="flex h-full items-center justify-center text-xs text-gray-400">No image</div>
                     )}

@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 import Link from "next/link";
 
@@ -60,7 +61,6 @@ export default function HomeSearch({ recipes }: { recipes: Recipe[] }) {
           enterKeyHint="search"
           className="min-w-0 flex-1 px-5 py-4 text-gray-900 outline-none sm:px-6"
           aria-controls="home-search-results"
-          aria-expanded={Boolean(search.trim())}
         />
         <button
           type="submit"
@@ -85,7 +85,7 @@ export default function HomeSearch({ recipes }: { recipes: Recipe[] }) {
               >
                 <div className="h-14 w-14 shrink-0 overflow-hidden rounded-xl bg-gray-100">
                   {recipe.image ? (
-                    <img src={recipe.image} alt="" className="h-full w-full object-cover" />
+                    <Image src={recipe.image} alt="" width={56} height={56} unoptimized={!recipe.image.startsWith("/")} className="h-full w-full object-cover" />
                   ) : (
                     <div className="flex h-full items-center justify-center text-xs text-gray-400">
                       No image
