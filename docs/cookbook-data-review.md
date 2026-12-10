@@ -1,0 +1,608 @@
+# Cookbook JSON review
+
+- Recipe records scanned: 363
+- JSON files found: 375
+- Files changed by safe cleanup: 1
+- Findings: 584
+
+## Finding counts
+
+- fixed:removed-empty-ingredient-section: 1
+- review:duplicate-source-id: 21
+- review:missing-or-unsafe-image: 11
+- review:missing-required-field: 234
+- review:noninteger-source-id: 194
+- review:nonstandard-difficulty: 75
+- review:short-description: 10
+- review:unparseable-total-time: 38
+
+## Findings
+
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/bean-curd-soup.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/bean-curd-soup.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/chinese/bean-curd-soup.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/bok-choy-black-mushrooms.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/bok-choy-black-mushrooms.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/bok-choy-black-mushrooms.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/chinese/bok-choy-black-mushrooms.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/chinese/bok-choy-black-mushrooms.json`: 
+- **REVIEW — noninteger-source-id** `content/cookbook/data/chinese/bok-choy-black-mushrooms.json`: 223
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/braised-chicken-drumsticks.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/braised-chicken-drumsticks.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/chinese/braised-chicken-drumsticks.json`: 
+- **REVIEW — noninteger-source-id** `content/cookbook/data/chinese/cabbage-salad.json`: 246
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/chicken-bao.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/chicken-bao.json`: time
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/chinese/chicken-bao.json`: Advanced
+- **REVIEW — unparseable-total-time** `content/cookbook/data/chinese/chicken-bao.json`: 
+- **REVIEW — missing-or-unsafe-image** `content/cookbook/data/chinese/chicken-chili.json`: assets/images/chinese/chicken-chili.jpg
+- **REVIEW — noninteger-source-id** `content/cookbook/data/chinese/chicken-chili.json`: 228
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/chicken-fried-rice.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/chicken-fried-rice.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/chicken-fried-rice.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/chinese/chicken-fried-rice.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/chinese/chicken-fried-rice.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/chili-oil.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/chili-oil.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/chili-oil.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/chinese/chili-oil.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/chinese/chili-oil.json`: 
+- **FIXED — removed-empty-ingredient-section** `content/cookbook/data/chinese/chili-oil.json`: ingredients[0]
+- **REVIEW — noninteger-source-id** `content/cookbook/data/chinese/chinese-chicken-salad-with-sesame-dressing.json`: 247
+- **REVIEW — noninteger-source-id** `content/cookbook/data/chinese/chinese-cucumber-salad.json`: 234
+- **REVIEW — noninteger-source-id** `content/cookbook/data/chinese/crispy-fried-lettuce.json`: 236
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/chinese/dan-dan-noodles.json`: Professional
+- **REVIEW — noninteger-source-id** `content/cookbook/data/chinese/dan-dan-noodles.json`: 245
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/fish-flavored-eggplant.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/fish-flavored-eggplant.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/fish-flavored-eggplant.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/chinese/fish-flavored-eggplant.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/chinese/fish-flavored-eggplant.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/glass-noodle-salad.json`: description
+- **REVIEW — noninteger-source-id** `content/cookbook/data/chinese/glass-noodle-salad.json`: 225
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/chinese/homemade-chinese-noodles-stir-fried-vegetables.json`: Professional
+- **REVIEW — noninteger-source-id** `content/cookbook/data/chinese/homemade-chinese-noodles-stir-fried-vegetables.json`: 244
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/honey-chili-vegetable-balls.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/honey-chili-vegetable-balls.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/honey-chili-vegetable-balls.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/chinese/honey-chili-vegetable-balls.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/chinese/honey-chili-vegetable-balls.json`: 
+- **REVIEW — noninteger-source-id** `content/cookbook/data/chinese/honey-chili-vegetable-balls.json`: 224
+- **REVIEW — noninteger-source-id** `content/cookbook/data/chinese/honey-glazed-mushrooms.json`: 235
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/chinese/hot-and-sour-soup.json`: Professional
+- **REVIEW — noninteger-source-id** `content/cookbook/data/chinese/hot-and-sour-soup.json`: 237
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/hot-chili-sauce.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/hot-garlic-chicken.json`: description
+- **REVIEW — noninteger-source-id** `content/cookbook/data/chinese/hot-garlic-chinese-vegetables.json`: 230
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/hot-garlic-sauce.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/hot-garlic-sauce.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/hot-garlic-sauce.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/chinese/hot-garlic-sauce.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/chinese/hot-garlic-sauce.json`: 
+- **REVIEW — noninteger-source-id** `content/cookbook/data/chinese/julienne-carrot-salad.json`: 233
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/chinese/kung-pao-chicken.json`: Professional
+- **REVIEW — noninteger-source-id** `content/cookbook/data/chinese/kung-pao-chicken.json`: 202
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/mala-chili-oil.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/mantou.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/mantou.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/mantou.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/chinese/mantou.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/chinese/mantou.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/potato-chili.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/potato-chili.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/potato-chili.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/chinese/potato-chili.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/chinese/potato-chili.json`: 
+- **REVIEW — noninteger-source-id** `content/cookbook/data/chinese/potato-chili.json`: 221
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/chinese/premium-vegetable-fried-rice.json`: Professional
+- **REVIEW — noninteger-source-id** `content/cookbook/data/chinese/premium-vegetable-fried-rice.json`: 232
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/shredded-chicken-with-black-bean-sauce.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/shredded-chicken-with-black-bean-sauce.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/shredded-chicken-with-black-bean-sauce.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/chinese/shredded-chicken-with-black-bean-sauce.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/chinese/shredded-chicken-with-black-bean-sauce.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/sichuan-chicken-chili.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/sichuan-chicken-chili.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/chinese/sichuan-chicken-chili.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/soft-fried-chicken-with-hot-bean-sauce.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/soft-fried-chicken-with-hot-bean-sauce.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/soft-fried-chicken-with-hot-bean-sauce.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/chinese/soft-fried-chicken-with-hot-bean-sauce.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/chinese/soft-fried-chicken-with-hot-bean-sauce.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/spring-rolls.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/spring-rolls.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/spring-rolls.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/chinese/spring-rolls.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/chinese/spring-rolls.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/stir-fried-vegetables-oyster-noodles.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/stir-fried-vegetables-oyster-noodles.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/stir-fried-vegetables-oyster-noodles.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/chinese/stir-fried-vegetables-oyster-noodles.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/chinese/stir-fried-vegetables-oyster-noodles.json`: 
+- **REVIEW — duplicate-source-id** `content/cookbook/data/chinese/stir-fried-vegetables-oyster-noodles.json`: content/cookbook/data/chinese/bean-curd-soup.json and content/cookbook/data/chinese/stir-fried-vegetables-oyster-noodles.json
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/sweet-and-sour-chicken.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/sweet-and-sour-chicken.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/sweet-and-sour-chicken.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/chinese/sweet-and-sour-chicken.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/chinese/sweet-and-sour-chicken.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/szechuan-fish.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/szechuan-fish.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/szechuan-fish.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/chinese/szechuan-fish.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/chinese/szechuan-fish.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/thenthuk.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/thenthuk.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/thenthuk.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/chinese/thenthuk.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/chinese/thenthuk.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/tomato-egg-drop-soup.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/tomato-egg-drop-soup.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/chinese/tomato-egg-drop-soup.json`: 
+- **REVIEW — noninteger-source-id** `content/cookbook/data/chinese/vegetable-fried-rice.json`: 231
+- **REVIEW — missing-required-field** `content/cookbook/data/chinese/vegetable-manchurian.json`: description
+- **REVIEW — noninteger-source-id** `content/cookbook/data/chinese/vegetable-manchurian.json`: 226
+- **REVIEW — noninteger-source-id** `content/cookbook/data/chinese/vegetable-noodle-soup.json`: 239
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/chinese/vegetarian-vegan-hot-and-sour-soup.json`: Professional
+- **REVIEW — noninteger-source-id** `content/cookbook/data/chinese/vegetarian-vegan-hot-and-sour-soup.json`: 238
+- **REVIEW — noninteger-source-id** `content/cookbook/data/chinese/wonton-soup.json`: 243
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/baked-fish-with-orange-ginger-gel.json`: 318
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/bechamel-sauce-white-sauce.json`: 387
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/boiled-eggs.json`: 309
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/bouquet-garni.json`: 384
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/buffalo-wings.json`: 376
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/cheese-and-potato-balls.json`: 332
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/chicken-a-la-kiev.json`: 380
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/continental/chicken-a-la-king.json`: Intermediate
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/chicken-a-la-king.json`: 375
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/chicken-broth.json`: 346
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/continental/chicken-cordon-bleu.json`: Professional
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/chicken-cordon-bleu.json`: 369
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/chicken-goulash.json`: 372
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/chicken-hawaii-salad.json`: 328
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/chicken-schnitzel.json`: 371
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/chicken-soup.json`: 379
+- **REVIEW — missing-or-unsafe-image** `content/cookbook/data/continental/chicken-supreme-with-supreme-sauce.json`: assets/images/continental/chicken-supreme-with-supreme-sauce.jpg
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/chicken-supreme-with-supreme-sauce.json`: 324
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/chilled-watermelon-feta-soup.json`: 368
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/cilantro-yogurt-chicken.json`: 335
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/classic-caesar-salad.json`: 367
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/continental/classic-chicken-ballotine.json`: Professional
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/classic-chicken-ballotine.json`: 366
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/classic-french-style-omelet.json`: 306
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/classic-french-toast.json`: 310
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/classic-hamburger.json`: 315
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/club-sandwich.json`: 313
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/cornflakes-coated-chicken.json`: 351
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/court-bouillon-for-poaching-fish.json`: 357
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/cream-of-green-peas-soup.json`: 329
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/continental/cream-of-mushroom-soup.json`: Moderate
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/cream-of-mushroom-soup.json`: 377
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/cream-of-spinach-soup.json`: 342
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/cream-of-tomato-soup.json`: 323
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/creamy-cauliflower-soup.json`: 334
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/crispy-chicken-strips-with-garlic-herb-aioli.json`: 382
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/egg-mayonnaise.json`: 378
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/continental/eggs-benedict.json`: Advanced
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/eggs-benedict.json`: 308
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/espagnole-sauce-brown-sauce.json`: 389
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/fish-fingers.json`: 340
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/fish-florentine.json`: 355
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/french-onion-soup.json`: 354
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/fried-eggs.json`: 307
+- **REVIEW — missing-required-field** `content/cookbook/data/continental/fried-fish-with-tartar-sauce.json`: description
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/fried-ravioli.json`: 358
+- **REVIEW — missing-or-unsafe-image** `content/cookbook/data/continental/greek-salad-horiatiki.json`: assets/images/continental/greek-salad-horiatiki.jpg
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/greek-salad-horiatiki.json`: 370
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/grilled-chicken-avocado-club-sandwich.json`: 312
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/grilled-chicken-breast-hasselback-potato-glazed-carrot-beetroot-puree.json`: 374
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/grilled-chicken-sizzler.json`: 347
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/grilled-chicken-tuscan-potatoes-buttered-vegetables-chicken-jus.json`: 373
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/grilled-eggplant-salad.json`: 353
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/grilled-pork-chops-with-mustard-and-sage.json`: 331
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/continental/grilled-steaks-with-hollandaise-sauce.json`: Professional
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/grilled-steaks-with-hollandaise-sauce.json`: 364
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/hamburger.json`: 314
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/hash-brown-potato.json`: 311
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/hollandaise-sauce.json`: 391
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/kentucky-fried-chicken.json`: 350
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/lamb-stew-printaniere.json`: 339
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/mayonnaise.json`: 392
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/meat-balls-deep-fried-ketchup-glazed.json`: 321
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/meatballs-with-tomato-sauce.json`: 320
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/mexican-corn-salad.json`: 349
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/mini-chicken-sashlics.json`: 348
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/mirepoix.json`: 385
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/mixed-green-julienne-salad.json`: 341
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/mutton-broth.json`: 338
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/nicoise-salad.json`: 381
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/omelet.json`: 305
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/onion-rings.json`: 336
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/pan-seared-pork-chops-with-mustard-cream-sauce.json`: 330
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/pan-seared-seabass-with-lemon-butter-beurre-blanc.json`: 317
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/pan-seared-seabass-with-lemon-butter-sauce.json`: 316
+- **REVIEW — missing-required-field** `content/cookbook/data/continental/pancakes.json`: description
+- **REVIEW — missing-or-unsafe-image** `content/cookbook/data/continental/pasta-salad.json`: assets/images/salad/pasta-salad.jpg
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/pasta-salad.json`: 360
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/pineapple-cheese-cherry-sticks.json`: 327
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/continental/pineapple-gazpacho.json`: Professional
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/pineapple-gazpacho.json`: 365
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/poached-egg.json`: 303
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/poached-fish-florentine.json`: 356
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/pomme-puree-french-mashed-potatoes.json`: 326
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/potato-and-leek-soup-potage-parmentier.json`: 349
+- **REVIEW — duplicate-source-id** `content/cookbook/data/continental/potato-and-leek-soup-potage-parmentier.json`: content/cookbook/data/continental/mexican-corn-salad.json and content/cookbook/data/continental/potato-and-leek-soup-potage-parmentier.json
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/potato-croquettes.json`: 344
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/potato-egg-salad.json`: 333
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/potato-leek-soup.json`: 348
+- **REVIEW — duplicate-source-id** `content/cookbook/data/continental/potato-leek-soup.json`: content/cookbook/data/continental/mini-chicken-sashlics.json and content/cookbook/data/continental/potato-leek-soup.json
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/continental/prawn-bisque.json`: Professional
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/prawn-bisque.json`: 363
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/prawn-shrimp-cocktail.json`: 362
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/roasted-white-fish-with-orange-ginger-gel.json`: 319
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/russian-salad.json`: 337
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/scrambled-eggs.json`: 304
+- **REVIEW — missing-or-unsafe-image** `content/cookbook/data/continental/spaghetti-bolognese.json`: assets/images/pasta/spaghetti-bolognese.jpg
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/spaghetti-bolognese.json`: 361
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/steam-fish-with-hollandaise-sauce.json`: 352
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/supreme-of-chicken-with-mushroom-veloute-and-truffle-mash.json`: 325
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/tomato-sauce.json`: 390
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/vegetable-rice-salad.json`: 345
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/veloute-sauce.json`: 388
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/waffle.json`: 383
+- **REVIEW — noninteger-source-id** `content/cookbook/data/continental/waldorf-salad.json`: 322
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/advanced-kitchen-king-masala.json`: 530
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/aloo-chaat.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/aloo-chaat.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/aloo-chaat.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/aloo-chop.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/aloo-chop.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/aloo-chop.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/aloo-dum.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/aloo-gobi.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/aloo-matar-bhaji.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/aloo-matar-bhaji.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/aloo-matar-bhaji.json`: 
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/aloo-paratha.json`: 516
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/aloo-tikki.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/aloo-tikki.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/aloo-tikki.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/badam-barfi.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/baingan-bharta.json`: description
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/balushahi.json`: 525
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/bengali-chenna-rasgulla.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/besan-barfi.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/boondi-raita.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/bread-pakoda.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/bread-pakoda.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/bread-pakoda.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/bread-pakoda.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/indian/bread-pakoda.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/brown-gravy.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chana-masala.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chicken-biryani.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chicken-biryani.json`: difficulty
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chicken-boti-kabab.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chicken-boti-kabab.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chicken-boti-kabab.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/chicken-boti-kabab.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/indian/chicken-boti-kabab.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chicken-chettinad.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chicken-curry.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chicken-curry.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chicken-curry.json`: difficulty
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chicken-seekh-kabab.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chicken-seekh-kabab.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chicken-seekh-kabab.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/chicken-seekh-kabab.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/indian/chicken-seekh-kabab.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chicken-sorba.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chicken-sorba.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chicken-sorba.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/chicken-sorba.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/indian/chicken-sorba.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chicken-tandoori.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chicken-tandoori.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chicken-tandoori.json`: difficulty
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chicken-tikka-masala.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chicken-tikka-masala.json`: difficulty
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chicken-tikka.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chicken-tikka.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chicken-tikka.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/chicken-tikka.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/indian/chicken-tikka.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chicken-vindaloo.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chicken-vindaloo.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/chicken-vindaloo.json`: difficulty
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/chole-bhature.json`: 516
+- **REVIEW — duplicate-source-id** `content/cookbook/data/indian/chole-bhature.json`: content/cookbook/data/indian/aloo-paratha.json and content/cookbook/data/indian/chole-bhature.json
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/churma-ladoo.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/classic-bengali-sandesh.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/classic-chole.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/classic-chole.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/classic-chole.json`: 
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/coconut-based-gravy.json`: 526
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/coconut-chutney.json`: description
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/curd-rice.json`: 519
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/dahi-aloo.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/dal-makhani.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/dal-makhani.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/dal-makhani.json`: 
+- **REVIEW — duplicate-source-id** `content/cookbook/data/indian/dal-makhani.json`: content/cookbook/data/indian/chana-masala.json and content/cookbook/data/indian/dal-makhani.json
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/dal-tadka.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/dal-tadka.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/dal-tadka.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/dhaniya-chutney.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/dhaniya-chutney.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/dhaniya-chutney.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/dhaniya-chutney.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/indian/dhaniya-chutney.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/doodh-barfi.json`: description
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/dosa.json`: 513
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/fried-green-chili.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/gajar-ka-halwa.json`: description
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/goan-sannas.json`: 511
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/gobi-masala.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/gulab-jamun.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/hara-bhara-kebab.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/hara-bhara-kebab.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/hara-bhara-kebab.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/hyderabadi-dum-biryani.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/hyderabadi-dum-biryani.json`: difficulty
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/idiyappam.json`: 510
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/idli.json`: 509
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/jalebi.json`: description
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/jeera-rice.json`: 524
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/kachumber-salad.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/kachumber-salad.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/kachumber-salad.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/kadai-mushroom.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/kadai-mushroom.json`: difficulty
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/kaju-katli.json`: description
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/kaju-katli.json`: Intermediate
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/kalakand.json`: description
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/kashmiri-pulao.json`: 522
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/kheer.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/kopra-paak.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/kori-gassi.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/kori-gassi.json`: difficulty
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/kulfi.json`: description
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/lemon-rice.json`: 521
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/makhani-gravy.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/makhani-gravy.json`: time
+- **REVIEW — unparseable-total-time** `content/cookbook/data/indian/makhani-gravy.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/malai-kofta-curry.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/malai-kofta-curry.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/malai-kofta-curry.json`: difficulty
+- **REVIEW — duplicate-source-id** `content/cookbook/data/indian/malai-kofta-curry.json`: content/cookbook/data/indian/chicken-shahi-korma.json and content/cookbook/data/indian/malai-kofta-curry.json
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/masala-dosa.json`: 513
+- **REVIEW — duplicate-source-id** `content/cookbook/data/indian/masala-dosa.json`: content/cookbook/data/indian/dosa.json and content/cookbook/data/indian/masala-dosa.json
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/matar-paneer.json`: 486
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/medu-vada.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/mint-chutney.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/mint-chutney.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/mint-chutney.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/mixed-vegetable-salad.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/mixed-vegetable-salad.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/mixed-vegetable-salad.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/mixed-vegetable-salad.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/indian/mixed-vegetable-salad.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/motichoor-ladoo.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/mulligatawny-soup.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/mulligatawny-soup.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/mulligatawny-soup.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/mulligatawny-soup.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/indian/mulligatawny-soup.json`: 
+- **REVIEW — duplicate-source-id** `content/cookbook/data/indian/mutton-rogan-josh.json`: content/cookbook/data/indian/chicken-biryani.json and content/cookbook/data/indian/mutton-rogan-josh.json
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/mysore-pak.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/nargisi-kofta.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/nargisi-kofta.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/nargisi-kofta.json`: 
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/neer-dosa.json`: 512
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/pakoda-onion-base.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/pakoda-onion-base.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/pakoda-onion-base.json`: 
+- **REVIEW — duplicate-source-id** `content/cookbook/data/indian/pakoda-onion-base.json`: content/cookbook/data/indian/bread-pakoda.json and content/cookbook/data/indian/pakoda-onion-base.json
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/palak-paneer.json`: 487
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/paneer-butter-masala.json`: 488
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/paneer-shami-kebab.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/paneer-shami-kebab.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/paneer-shami-kebab.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/paneer-shami-kebab.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/indian/paneer-shami-kebab.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/paneer-tikka.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/paneer-tikka.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/paneer-tikka.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/paneer-tikka.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/indian/paneer-tikka.json`: 
+- **REVIEW — duplicate-source-id** `content/cookbook/data/indian/paneer-tikka.json`: content/cookbook/data/indian/aloo-chop.json and content/cookbook/data/indian/paneer-tikka.json
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/pani-puri-golgappa.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/pani-puri-masala.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/paya-sorba.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/paya-sorba.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/paya-sorba.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/paya-sorba.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/indian/paya-sorba.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/peda.json`: description
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/plain-rice.json`: 525
+- **REVIEW — duplicate-source-id** `content/cookbook/data/indian/plain-rice.json`: content/cookbook/data/indian/balushahi.json and content/cookbook/data/indian/plain-rice.json
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/poriyal-michelin-style.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/poriyal.json`: description
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/puri-bhaji.json`: 517
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/puri.json`: description
+- **REVIEW — short-description** `content/cookbook/data/indian/ragi-mudde.json`: 37 characters
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/ragi-mudde.json`: 508
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/raita.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/raita.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/raita.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/rajma-masala.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/rajma-masala.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/rajma-masala.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/rasam.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/rasam.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/rasam.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/rasam.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/indian/rasam.json`: 
+- **REVIEW — duplicate-source-id** `content/cookbook/data/indian/rasam.json`: content/cookbook/data/indian/pani-puri-golgappa.json and content/cookbook/data/indian/rasam.json
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/rasmalai.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/rava-coconut-laddu.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/rava-kesari.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/red-gravy.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/reshmi-kabab.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/reshmi-kabab.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/reshmi-kabab.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/reshmi-kabab.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/indian/reshmi-kabab.json`: 
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/sambar.json`: 518
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/samosa.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/samosa.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/samosa.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/samosa.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/indian/samosa.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/sandesh.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/seekh-kebab.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/seekh-kebab.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/seekh-kebab.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/seekh-kebab.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/indian/seekh-kebab.json`: 
+- **REVIEW — duplicate-source-id** `content/cookbook/data/indian/seekh-kebab.json`: content/cookbook/data/indian/chicken-tikka.json and content/cookbook/data/indian/seekh-kebab.json
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/shahi-tukda.json`: description
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/signature-curry-formula.json`: 529
+- **REVIEW — missing-or-unsafe-image** `content/cookbook/data/indian/south-indian-coconut-based-gravy.json`: assets/images/indian/south-indian-coconut-based-gravy.jpg
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/south-indian-coconut-based-gravy.json`: 527
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/special-fish-curry.json`: 506
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/suji-halawa.json`: description
+- **REVIEW — duplicate-source-id** `content/cookbook/data/indian/tandoori-chicken.json`: content/cookbook/data/indian/chicken-tandoori.json and content/cookbook/data/indian/tandoori-chicken.json
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/tomato-chutney.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/tomato-chutney.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/tomato-chutney.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/tomato-chutney.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/indian/tomato-chutney.json`: 
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/tomato-rice.json`: 520
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/tomato-shorba.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/tomato-shorba.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/tomato-shorba.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/tomato-shorba.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/indian/tomato-shorba.json`: 
+- **REVIEW — duplicate-source-id** `content/cookbook/data/indian/tomato-shorba.json`: content/cookbook/data/indian/paneer-shami-kebab.json and content/cookbook/data/indian/tomato-shorba.json
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/vegetable-cutlets.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/vegetable-cutlets.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/vegetable-cutlets.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/vegetable-cutlets.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/indian/vegetable-cutlets.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/vegetable-jhalfrezi.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/vegetable-jhalfrezi.json`: difficulty
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/vegetable-korma.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/vegetable-korma.json`: difficulty
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/vegetable-pakoda-fritters.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/vegetable-pakoda-fritters.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/vegetable-pakoda-fritters.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/vegetable-pakoda.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/vegetable-pakoda.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/vegetable-pakoda.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/indian/vegetable-pakoda.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/indian/vegetable-pakoda.json`: 
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/vegetable-pulao.json`: 523
+- **REVIEW — missing-required-field** `content/cookbook/data/indian/ven-pongal.json`: description
+- **REVIEW — missing-or-unsafe-image** `content/cookbook/data/indian/white-gravy-cco.json`: assets/images/indian/white-gravy-cco.jpg
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/white-gravy-cco.json`: 529
+- **REVIEW — duplicate-source-id** `content/cookbook/data/indian/white-gravy-cco.json`: content/cookbook/data/indian/signature-curry-formula.json and content/cookbook/data/indian/white-gravy-cco.json
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indian/yellow-gravy.json`: 525
+- **REVIEW — duplicate-source-id** `content/cookbook/data/indian/yellow-gravy.json`: content/cookbook/data/indian/balushahi.json and content/cookbook/data/indian/yellow-gravy.json
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indo-chinese/chicken-manchow-soup.json`: 1002
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indo-chinese/manchow-soup.json`: 1004
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indo-chinese/potato-chili.json`: 1005
+- **REVIEW — noninteger-source-id** `content/cookbook/data/indo-chinese/vegetable-manchow-soup.json`: 1003
+- **REVIEW — noninteger-source-id** `content/cookbook/data/italian/caprese-salad.json`: 911
+- **REVIEW — missing-required-field** `content/cookbook/data/italian/chicken-cacciatore.json`: description
+- **REVIEW — noninteger-source-id** `content/cookbook/data/italian/chicken-parmigiana.json`: 919
+- **REVIEW — noninteger-source-id** `content/cookbook/data/italian/chicken-piccata.json`: 920
+- **REVIEW — short-description** `content/cookbook/data/italian/enriched-pizza-dough.json`: 20 characters
+- **REVIEW — noninteger-source-id** `content/cookbook/data/italian/enriched-pizza-dough.json`: 905
+- **REVIEW — noninteger-source-id** `content/cookbook/data/italian/fettuccine-alfredo-sauce.json`: 917
+- **REVIEW — noninteger-source-id** `content/cookbook/data/italian/fettuccine-with-basil-pesto.json`: 918
+- **REVIEW — noninteger-source-id** `content/cookbook/data/italian/fresh-pasta-dough.json`: 915
+- **REVIEW — short-description** `content/cookbook/data/italian/hawaiian-pizza.json`: 14 characters
+- **REVIEW — noninteger-source-id** `content/cookbook/data/italian/hawaiian-pizza.json`: 906
+- **REVIEW — noninteger-source-id** `content/cookbook/data/italian/italian-seasoning.json`: 921
+- **REVIEW — noninteger-source-id** `content/cookbook/data/italian/mac-and-cheese.json`: 913
+- **REVIEW — noninteger-source-id** `content/cookbook/data/italian/mushroom-ravioli-with-cream-sauce.json`: 916
+- **REVIEW — short-description** `content/cookbook/data/italian/neapolitan-pizza.json`: 16 characters
+- **REVIEW — noninteger-source-id** `content/cookbook/data/italian/neapolitan-pizza.json`: 909
+- **REVIEW — short-description** `content/cookbook/data/italian/pizza-alla-funghi.json`: 34 characters
+- **REVIEW — noninteger-source-id** `content/cookbook/data/italian/pizza-alla-funghi.json`: 907
+- **REVIEW — short-description** `content/cookbook/data/italian/pizza-dough.json`: 11 characters
+- **REVIEW — noninteger-source-id** `content/cookbook/data/italian/pizza-dough.json`: 904
+- **REVIEW — short-description** `content/cookbook/data/italian/pizza-margherita.json`: 16 characters
+- **REVIEW — noninteger-source-id** `content/cookbook/data/italian/pizza-margherita.json`: 908
+- **REVIEW — short-description** `content/cookbook/data/italian/pizza-sauce.json`: 11 characters
+- **REVIEW — noninteger-source-id** `content/cookbook/data/italian/pizza-sauce.json`: 902
+- **REVIEW — short-description** `content/cookbook/data/italian/poulet-a-la-pizza.json`: 33 characters
+- **REVIEW — noninteger-source-id** `content/cookbook/data/italian/poulet-a-la-pizza.json`: 910
+- **REVIEW — noninteger-source-id** `content/cookbook/data/italian/spaghetti-aglio-e-olio.json`: 914
+- **REVIEW — noninteger-source-id** `content/cookbook/data/italian/spaghetti-carbonara.json`: 912
+- **REVIEW — short-description** `content/cookbook/data/italian/tomato-sauce.json`: 12 characters
+- **REVIEW — noninteger-source-id** `content/cookbook/data/italian/tomato-sauce.json`: 903
+- **REVIEW — noninteger-source-id** `content/cookbook/data/mexican/chicken-enchiladas.json`: 620
+- **REVIEW — noninteger-source-id** `content/cookbook/data/mexican/chicken-fajitas.json`: 618
+- **REVIEW — noninteger-source-id** `content/cookbook/data/mexican/chicken-quesadillas.json`: 617
+- **REVIEW — noninteger-source-id** `content/cookbook/data/mexican/chicken-tacos.json`: 616
+- **REVIEW — missing-required-field** `content/cookbook/data/mexican/chimichanga.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/mexican/chimichanga.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/mexican/chimichanga.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/mexican/chimichanga.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/mexican/chimichanga.json`: 
+- **REVIEW — noninteger-source-id** `content/cookbook/data/mexican/classic-loaded-nachos.json`: 610
+- **REVIEW — noninteger-source-id** `content/cookbook/data/mexican/corn-tortillas.json`: 607
+- **REVIEW — noninteger-source-id** `content/cookbook/data/mexican/entomatado-de-pollo.json`: 623
+- **REVIEW — noninteger-source-id** `content/cookbook/data/mexican/flour-tortillas.json`: 606
+- **REVIEW — noninteger-source-id** `content/cookbook/data/mexican/fully-loaded-nachos.json`: 611
+- **REVIEW — missing-required-field** `content/cookbook/data/mexican/guacamole.json`: description
+- **REVIEW — noninteger-source-id** `content/cookbook/data/mexican/mexican-chicken-salad.json`: 614
+- **REVIEW — noninteger-source-id** `content/cookbook/data/mexican/mexican-chopped-salad.json`: 613
+- **REVIEW — noninteger-source-id** `content/cookbook/data/mexican/mexican-rice.json`: 619
+- **REVIEW — noninteger-source-id** `content/cookbook/data/mexican/mushroom-burrito.json`: 622
+- **REVIEW — noninteger-source-id** `content/cookbook/data/mexican/mushroom-tostadas.json`: 624
+- **REVIEW — noninteger-source-id** `content/cookbook/data/mexican/nachos-with-corn-salsa.json`: 612
+- **REVIEW — noninteger-source-id** `content/cookbook/data/mexican/nachos-with-fresh-tomato-salsa.json`: 609
+- **REVIEW — noninteger-source-id** `content/cookbook/data/mexican/paneer-enchiladas.json`: 621
+- **REVIEW — missing-required-field** `content/cookbook/data/mexican/salsa-roja.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/mexican/salsa-verde.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/mexican/sour-cream.json`: description
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/mexican/sour-cream.json`: Professional / Restaurant Quality
+- **REVIEW — noninteger-source-id** `content/cookbook/data/mexican/spicy-beans-with-tortilla-chips.json`: 615
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/mexican/tortilla-chips.json`: Easy–Intermediate
+- **REVIEW — noninteger-source-id** `content/cookbook/data/mexican/tortilla-chips.json`: 608
+- **REVIEW — missing-required-field** `content/cookbook/data/nepali/buff-steamed-momo.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/nepali/buff-steamed-momo.json`: time
+- **REVIEW — missing-required-field** `content/cookbook/data/nepali/buff-steamed-momo.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/nepali/buff-steamed-momo.json`: 
+- **REVIEW — unparseable-total-time** `content/cookbook/data/nepali/buff-steamed-momo.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/nepali/jhol-momo.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/nepali/jhol-momo.json`: difficulty
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/nepali/jhol-momo.json`: 
+- **REVIEW — missing-required-field** `content/cookbook/data/nepali/lal-mohan.json`: description
+- **REVIEW — missing-required-field** `content/cookbook/data/nepali/malpuwa.json`: description
+- **REVIEW — duplicate-source-id** `content/cookbook/data/nepali/mustang-aloo.json`: content/cookbook/data/indian/nargisi-kofta.json and content/cookbook/data/nepali/mustang-aloo.json
+- **REVIEW — noninteger-source-id** `content/cookbook/data/nepali/ultimate-restaurant-style-chicken-kurkure.json`: 704
+- **REVIEW — noninteger-source-id** `content/cookbook/data/spanish/churros.json`: 2001
+- **REVIEW — noninteger-source-id** `content/cookbook/data/thai/chicken-satay-with-peanut-sauce.json`: 804
+- **REVIEW — noninteger-source-id** `content/cookbook/data/thai/fresh-thai-spring-rolls.json`: 809
+- **REVIEW — noninteger-source-id** `content/cookbook/data/thai/gaeng-garee.json`: 802
+- **REVIEW — duplicate-source-id** `content/cookbook/data/thai/hokkien-mee.json`: content/cookbook/data/thai/fresh-thai-spring-rolls.json and content/cookbook/data/thai/hokkien-mee.json
+- **REVIEW — duplicate-source-id** `content/cookbook/data/thai/khao-soi-kai.json`: content/cookbook/data/thai/gai-thod.json and content/cookbook/data/thai/khao-soi-kai.json
+- **REVIEW — noninteger-source-id** `content/cookbook/data/thai/nam-prik-gaeng-kiew-wan.json`: 803
+- **REVIEW — noninteger-source-id** `content/cookbook/data/thai/por-pia-tod.json`: 808
+- **REVIEW — missing-or-unsafe-image** `content/cookbook/data/thai/red-curry-paste.json`: assets/images/thai/red-curry-paste.jpg
+- **REVIEW — noninteger-source-id** `content/cookbook/data/thai/red-curry-paste.json`: 802
+- **REVIEW — duplicate-source-id** `content/cookbook/data/thai/red-curry-paste.json`: content/cookbook/data/thai/gaeng-garee.json and content/cookbook/data/thai/red-curry-paste.json
+- **REVIEW — noninteger-source-id** `content/cookbook/data/thai/sweet-eggplant-and-oyster-mushroom-stir-fry.json`: 806
+- **REVIEW — noninteger-source-id** `content/cookbook/data/thai/tom-kha-gai.json`: 807
+- **REVIEW — noninteger-source-id** `content/cookbook/data/thai/tom-yam-kai.json`: 805
+- **REVIEW — missing-or-unsafe-image** `content/cookbook/data/turkish/adana-kebab.json`: assets/images/turkish/adana-kebab.jpg
+- **REVIEW — missing-or-unsafe-image** `content/cookbook/data/turkish/iskender-kebab.json`: assets/images/turkish/iskender-kebab.jpg
+- **REVIEW — missing-or-unsafe-image** `content/cookbook/data/turkish/kunefe.json`: assets/images/turkish/kunefe.jpg
+- **REVIEW — nonstandard-difficulty** `content/cookbook/data/turkish/tulumba.json`: Professional
+
+## Review policy
+
+Only mechanical cleanup is applied: whitespace normalization, standard difficulty capitalization, removal of blank/placeholder list items, exact duplicate list items within one section, and empty optional sections. Missing recipe facts, questionable timing values, duplicate recipe records, and broken image references are reported rather than guessed or silently rewritten.
