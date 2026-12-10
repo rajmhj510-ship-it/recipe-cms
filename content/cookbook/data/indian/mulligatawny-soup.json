@@ -3,8 +3,8 @@
   "title": "Mulligatawny Soup",
   "category": "Indian",
   "image": "assets/images/indian/mulligatawny-soup.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 47 min (estimated)",
+  "difficulty": "Hard",
   "servings": "Serves: 6 as a starter or 4 as a main course",
   "ingredients": [
     {
@@ -110,5 +110,9 @@
     "Extra depth: Add about 1 tsp tamarind paste or mango chutney for an additional sweet-tangy layer.",
     "Protein: Cooked chicken works well for a non-vegetarian version, while cubed tofu makes a suitable vegetarian option.",
     "Serving: Warm naan or crusty bread pairs especially well with the rich, aromatic soup."
-  ]
+  ],
+  "prepTime": 9,
+  "cookTime": 38,
+  "timeIsEstimated": true,
+  "description": "Mulligatawny Soup is a indian recipe featuring Ghee or vegetable oil, Onion, and Garlic. It is simmered using the ingredients and steps provided in this recipe."
 }

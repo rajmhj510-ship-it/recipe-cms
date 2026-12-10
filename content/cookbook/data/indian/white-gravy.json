@@ -2,12 +2,10 @@
   "id": 407,
   "title": "White Gravy (Shahi/Korma Base)",
   "description": "A neutral, mildly sweet, rich Mughlai gravy with a signature creamy white-beige color. This luxurious sauce forms the foundation of classic dishes such as Shahi Paneer, Navratan Korma, Chicken Korma, and Malai Kofta.",
-
   "category": "Indian",
   "time": "90 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/white-gravy.jpg",
-
   "ingredients": [
     {
       "title": "Main Ingredients",
@@ -41,7 +39,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prepare Nuts & Seeds",
@@ -91,7 +88,6 @@
       ]
     }
   ],
-
   "chefTips": [
     "Keep onions pale and translucent; browning will darken the gravy.",
     "For an ultra-smooth restaurant texture, strain after blending.",
@@ -100,5 +96,8 @@
     "Store refrigerated for up to 3 days and reheat gently.",
     "Freeze in portions for up to 2 months.",
     "Ideal as a base for Shahi Paneer, Chicken Korma, Malai Kofta, Navratan Korma, and Mughlai vegetable curries."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 15,
+  "timeIsEstimated": true
 }

@@ -3,9 +3,8 @@
   "title": "Tomato Egg Drop Soup",
   "category": "Chinese",
   "time": "10 min + 15 min",
-  "difficulty": "",
+  "difficulty": "Medium",
   "image": "assets/images/chinese/tomato-egg-drop-soup.jpg",
-
   "ingredients": [
     {
       "title": "Soup Base",
@@ -37,7 +36,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Tomatoes",
@@ -72,12 +70,15 @@
       ]
     }
   ],
-
   "chefTips": [
     "Use ripe tomatoes for natural sweetness and better color.",
     "Strain soup if you prefer a smoother texture.",
     "Pour eggs slowly while stirring to create silky ribbons.",
     "Adjust acidity with a pinch of sugar if tomatoes are too sour.",
     "Homemade chicken stock significantly improves flavor."
-  ]
+  ],
+  "prepTime": 18,
+  "cookTime": 10,
+  "timeIsEstimated": true,
+  "description": "Tomato Egg Drop Soup is a chinese recipe featuring medium ripe tomatoes, chicken stock, and cloves garlic. It is stir-fried using the ingredients and steps provided in this recipe."
 }

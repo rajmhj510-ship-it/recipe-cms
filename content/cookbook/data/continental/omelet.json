@@ -1,13 +1,11 @@
 {
-  "id": "305",
+  "id": 305,
   "title": "Omelet",
   "description": "Omelet is a classic breakfast dish made by gently cooking whisked eggs until tender and fluffy, then folding them around a variety of delicious fillings. This continental-style recipe creates a soft, creamy omelet with a delicate texture and perfectly melted cheese.",
-
   "category": "Continental",
   "time": "15 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/omelet.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients (per omelet)",
@@ -37,7 +35,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prep the Eggs",
@@ -83,7 +80,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -92,11 +88,13 @@
       "Enjoy with freshly brewed coffee or orange juice for a complete continental breakfast."
     ]
   },
-
   "chefTips": [
     "Eggs: Use fresh eggs at room temperature for the fluffiest texture.",
     "Heat: Medium-low heat is key; high heat can brown the eggs and ruin the creamy texture.",
     "Fillings: Pre-cook or pre-warm heavier ingredients (mushrooms, ham, sausage) to avoid releasing water and making the omelet soggy.",
     "Presentation: Keep the fold clean, and serve immediately for that glossy, silky finish."
-  ]
+  ],
+  "prepTime": 16,
+  "cookTime": 0,
+  "timeIsEstimated": true
 }

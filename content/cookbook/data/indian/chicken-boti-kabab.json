@@ -3,8 +3,8 @@
   "title": "Chicken Boti Kabab",
   "category": "Indian",
   "image": "assets/images/indian/chicken-boti-kabab.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 35 min (estimated)",
+  "difficulty": "Hard",
   "servings": "Serves: 4",
   "ingredients": [
     {
@@ -127,5 +127,9 @@
     "Smoky flavor: The dhungar method adds tandoori-style smokiness when cooking without charcoal.",
     "Cooking: Avoid overcooking the chicken; boti kababs are best served immediately while hot and juicy.",
     "Char: Finish over high heat briefly to develop flavorful charred edges without drying the center."
-  ]
+  ],
+  "prepTime": 5,
+  "cookTime": 30,
+  "timeIsEstimated": true,
+  "description": "Chicken Boti Kabab is a indian recipe featuring Boneless chicken thighs, Thick strained yogurt, and Fresh cream. It is roasted using the ingredients and steps provided in this recipe."
 }

@@ -1,10 +1,9 @@
 {
-  "id": 420,
   "title": "Seekh Kebab",
   "category": "Indian",
   "image": "assets/images/indian/seekh-kebab.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 32 min (estimated)",
+  "difficulty": "Hard",
   "servings": "Serves: 6–8",
   "ingredients": [
     {
@@ -110,5 +109,9 @@
     "Temperature: Keep the meat mixture cold while shaping; warm meat is more likely to break apart on the skewers.",
     "Cooking: High heat creates the characteristic smoky, charred exterior while keeping the center juicy.",
     "Chicken variation: If using lean chicken mince, add 1 tbsp cream and an additional 1 tbsp besan to improve moisture and binding."
-  ]
+  ],
+  "prepTime": 9,
+  "cookTime": 23,
+  "timeIsEstimated": true,
+  "description": "Seekh Kebab is a indian recipe featuring Minced lamb or beef, Red onions, and Fresh ginger paste. It is roasted using the ingredients and steps provided in this recipe."
 }

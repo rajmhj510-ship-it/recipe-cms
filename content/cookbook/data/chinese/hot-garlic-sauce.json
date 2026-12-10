@@ -2,10 +2,9 @@
   "id": 206,
   "title": "Hot Garlic Sauce",
   "category": "Chinese",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 18 min (estimated)",
+  "difficulty": "Medium",
   "image": "assets/images/chinese/hot-garlic-sauce.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients (makes ~1 cup / 240 ml)",
@@ -24,7 +23,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare aromatics",
@@ -71,11 +69,14 @@
       ]
     }
   ],
-
   "chefTips": [
     "Avoid browning garlic — it becomes bitter.",
     "Mix fresh chilies + chili paste for better depth of heat.",
     "Add MSG (optional) for restaurant-style umami boost.",
     "Works great as stir-fry sauce or dumpling dip."
-  ]
+  ],
+  "prepTime": 16,
+  "cookTime": 2,
+  "timeIsEstimated": true,
+  "description": "Hot Garlic Sauce is a chinese recipe featuring –8 cloves garlic, vegetable oil, and –3 fresh red chilies. It is stir-fried using the ingredients and steps provided in this recipe."
 }

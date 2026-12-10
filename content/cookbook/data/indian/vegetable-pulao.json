@@ -1,13 +1,11 @@
 {
-  "id": "523",
+  "id": 523,
   "title": "Vegetable Pulao",
   "description": "A fragrant one-pot rice dish made with basmati rice, aromatic whole spices, and colorful mixed vegetables. Light, flavorful, and perfect for everyday meals or festive occasions.",
-
   "category": "Indian",
   "time": "45 min",
   "difficulty": "Easy",
   "image": "assets/images/indian/vegetable-pulao.jpg",
-
   "ingredients": [
     {
       "title": "For Rice",
@@ -46,7 +44,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1: Prepare the Rice",
@@ -85,7 +82,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -94,11 +90,13 @@
       "Garnish with fried cashews and fresh coriander."
     ]
   },
-
   "chefTips": [
     "Rice texture: Always parboil rice separately for perfect grain separation.",
     "Vegetable choice: Seasonal vegetables enhance aroma and color.",
     "Ghee vs Oil: Ghee adds richness; for vegan pulao, use vegetable oil or coconut oil.",
     "Dum cooking: Wrapping the lid with a kitchen towel prevents steam from escaping, ensuring aromatic infusion."
-  ]
+  ],
+  "prepTime": 5,
+  "cookTime": 9,
+  "timeIsEstimated": true
 }

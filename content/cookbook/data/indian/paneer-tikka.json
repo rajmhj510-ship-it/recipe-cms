@@ -1,10 +1,9 @@
 {
-  "id": 418,
   "title": "Paneer Tikka",
   "category": "Indian",
   "image": "assets/images/indian/paneer-tikka.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 54 min (estimated)",
+  "difficulty": "Hard",
   "servings": "Serves: 4",
   "ingredients": [
     {
@@ -113,5 +112,9 @@
     "Spacing: Do not overcrowd the skewers or pan; leave space between pieces for even cooking.",
     "Paneer texture: Avoid overcooking, as paneer can become firm and chewy.",
     "Smoky effect: For an optional dhungar effect, place a small piece of hot charcoal in a heatproof bowl with the marinated paneer, drizzle a little ghee over the charcoal, and cover briefly to infuse a smoky aroma."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 32,
+  "timeIsEstimated": true,
+  "description": "Paneer Tikka is a indian recipe featuring Paneer, Thick yogurt or hung curd, and Ginger-garlic paste. It is baked using the ingredients and steps provided in this recipe."
 }

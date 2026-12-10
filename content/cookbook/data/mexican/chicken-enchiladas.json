@@ -1,13 +1,11 @@
 {
-  "id": "620",
+  "id": 620,
   "title": "Chicken Enchiladas (Enchiladas de Pollo)",
   "description": "Chicken Enchiladas (Enchiladas de Pollo) are tender corn tortillas filled with shredded chicken, rolled in a rich homemade red chile sauce, topped with melted cheese, and baked until bubbly. A classic Mexican comfort dish perfect for a restaurant-quality meal at home.",
-
   "category": "Mexican",
   "time": "75 min",
   "difficulty": "Medium",
   "image": "assets/images/mexican/chicken-enchiladas.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken",
@@ -45,7 +43,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Cook the Chicken",
@@ -83,7 +80,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -92,11 +88,13 @@
       "Garnish with extra cilantro, crema, and lime wedges before serving."
     ]
   },
-
   "chefTips": [
     "Tortillas: Use fresh corn tortillas and lightly fry or steam before rolling to prevent cracking.",
     "Sauce Depth: Toasting chiles and simmering the sauce develops complex flavors.",
     "Cheese: Oaxaca cheese melts beautifully and adds an authentic Mexican touch.",
     "Presentation: Drizzle crema in a zig-zag, sprinkle finely chopped cilantro, and place avocado slices symmetrically for a professional finish."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 54,
+  "timeIsEstimated": true
 }

@@ -1,5 +1,5 @@
 {
-  "id": "388",
+  "id": 388,
   "title": "Velouté Sauce",
   "description": "A classic French mother sauce prepared with a blond roux and white stock, creating a smooth, delicate sauce that serves as the foundation for many refined poultry, seafood, and veal sauces.",
   "category": "Continental",
@@ -63,5 +63,8 @@
     "Whisk continuously while adding the stock to prevent lumps.",
     "Strain the finished sauce for a smooth, restaurant-quality texture.",
     "Velouté is one of the five classic French mother sauces and forms the base for many elegant derivative sauces."
-  ]
+  ],
+  "prepTime": 5,
+  "cookTime": 25,
+  "timeIsEstimated": true
 }

@@ -2,10 +2,9 @@
   "id": 209,
   "title": "Mantou (Chinese Steamed Buns)",
   "category": "Chinese",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 25 min (estimated)",
+  "difficulty": "Medium",
   "image": "assets/images/chinese/mantou.jpg",
-
   "ingredients": [
     {
       "title": "For the Dough:",
@@ -26,7 +25,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Activating the Yeast",
@@ -82,11 +80,14 @@
       ]
     }
   ],
-
   "chefTips": [
     "For extra fluffy buns, replace 50g of water with milk.",
     "Smooth buns create a cloud-like appearance; avoid cracks.",
     "Do not overcrowd the steamer; buns expand during cooking.",
     "Add condensed milk or pumpkin puree for flavor variations."
-  ]
+  ],
+  "prepTime": 11,
+  "cookTime": 14,
+  "timeIsEstimated": true,
+  "description": "Mantou (Chinese Steamed Buns) is a chinese recipe featuring all-purpose flour, warm water, and granulated sugar. It is steamed using the ingredients and steps provided in this recipe."
 }

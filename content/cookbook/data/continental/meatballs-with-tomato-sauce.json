@@ -1,13 +1,11 @@
 {
-  "id": "320",
+  "id": 320,
   "title": "Meatballs with Tomato Sauce",
   "description": "Meatballs with Tomato Sauce is a classic continental comfort dish featuring tender, juicy beef meatballs gently simmered in a rich, aromatic tomato sauce. Finished with Parmesan and fresh parsley, this restaurant-style recipe pairs perfectly with pasta, mashed potatoes, or crusty artisan bread.",
-
   "category": "Continental",
   "time": "45 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/meatballs-with-tomato-sauce.jpg",
-
   "ingredients": [
     {
       "title": "For the Meatballs",
@@ -39,7 +37,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prepare the Meatball Mixture",
@@ -86,7 +83,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -95,11 +91,13 @@
       "Enjoy with warm crusty artisan bread to soak up the rich tomato sauce."
     ]
   },
-
   "chefTips": [
     "Mix the meat gently to keep the meatballs tender and juicy.",
     "Brown the meatballs well before simmering to develop deep flavor.",
     "Allow the meatballs to finish cooking slowly in the tomato sauce for maximum tenderness.",
     "Finish with freshly grated Parmesan and chopped parsley just before serving for restaurant-quality presentation."
-  ]
+  ],
+  "prepTime": 6,
+  "cookTime": 23,
+  "timeIsEstimated": true
 }

@@ -1,13 +1,11 @@
 {
-  "id": "353",
+  "id": 353,
   "title": "Grilled Eggplant Salad",
   "description": "Grilled Eggplant Salad is a Continental salad featuring tender grilled eggplants, fresh vegetables, Kalamata olives, basil, and arugula, tossed in a classic chef's vinaigrette and finished with crumbled feta cheese for a refined restaurant-style presentation.",
-
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/grilled-eggplant-salad.jpg",
-
   "ingredients": [
     {
       "title": "For the Eggplants",
@@ -50,7 +48,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Eggplants",
@@ -91,7 +88,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -100,10 +96,12 @@
       "Enjoy with a crisp Sauvignon Blanc or a light rosé."
     ]
   },
-
   "chefTips": [
     "For a fine-dining touch, serve with a balsamic reduction drizzle around the plate.",
     "Smoked paprika or chili flakes can be added for depth of flavor.",
     "Pair with a crisp Sauvignon Blanc or a light rosé."
-  ]
+  ],
+  "prepTime": 10,
+  "cookTime": 3,
+  "timeIsEstimated": true
 }

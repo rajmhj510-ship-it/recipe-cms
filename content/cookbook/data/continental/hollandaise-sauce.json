@@ -1,5 +1,5 @@
 {
-  "id": "391",
+  "id": 391,
   "title": "Hollandaise Sauce",
   "description": "One of the five classic French mother sauces, made by emulsifying egg yolks with warm clarified butter and brightened with lemon juice, creating a rich, velvety sauce for eggs, fish, and vegetables.",
   "category": "Continental",
@@ -64,5 +64,8 @@
     "If the sauce becomes too thick, whisk in a teaspoon of warm water to loosen it.",
     "Serve immediately for the best texture and flavor, as Hollandaise does not reheat well.",
     "Avoid overheating the finished sauce, as excessive heat can cause it to split."
-  ]
+  ],
+  "prepTime": 12,
+  "cookTime": 16,
+  "timeIsEstimated": true
 }

@@ -1,13 +1,10 @@
 {
-  "id": "513",
   "title": "Masala Dosa",
   "description": "Masala Dosa is one of South India's most iconic dishes, featuring a crispy fermented rice and lentil crêpe filled with a lightly spiced potato masala. Served with coconut chutney, tomato chutney, and sambar, it is a beloved breakfast and restaurant favorite.",
-
   "category": "Indian",
   "time": "9 hr 30 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/masala-dosa.jpg",
-
   "ingredients": [
     {
       "title": "For the Dosa Batter",
@@ -39,7 +36,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prepare the Dosa Batter",
@@ -78,7 +74,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "Chutneys": [
       "Fresh coconut chutney",
@@ -92,7 +87,6 @@
       "Brush the dosa lightly with butter or ghee before serving for extra richness."
     ]
   },
-
   "chefTips": [
     "Maintain a 4:1 ratio of rice to urad dal for crisp and flavorful dosas.",
     "The batter should remain slightly thick; thin it only when making dosas if needed.",
@@ -100,5 +94,8 @@
     "Cook on medium-high heat. A low flame makes the dosa pale, while excessive heat may burn it before it crisps.",
     "Keep the potato masala soft and mildly seasoned so it complements the crispy dosa.",
     "For restaurant-quality results, use a well-seasoned cast iron tawa."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 3,
+  "timeIsEstimated": true
 }

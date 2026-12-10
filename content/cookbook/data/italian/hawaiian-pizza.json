@@ -1,13 +1,11 @@
 {
-  "id": "906",
+  "id": 906,
   "title": "Hawaiian Pizza",
   "description": "Hawaiian Pizza",
-
   "category": "Italian",
   "time": "24 hr",
   "difficulty": "Medium",
   "image": "assets/images/italian/hawaiian-pizza.jpg",
-
   "ingredients": [
     {
       "title": "Dough (Neapolitan-Style)",
@@ -40,7 +38,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Dough Preparation (24 hrs fermentation for best flavor)",
@@ -85,7 +82,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Yield",
     "items": [
@@ -93,9 +89,11 @@
       "Serves: 2–3"
     ]
   },
-
   "chefTips": [
     "Lightly grilling pineapple caramelizes sugars, avoiding excess sweetness and giving balance with the savory ham and creamy mozzarella.",
     "Use fior di latte mozzarella instead of pre-shredded cheese for authentic texture and flavor."
-  ]
+  ],
+  "prepTime": 150,
+  "cookTime": 17,
+  "timeIsEstimated": true
 }

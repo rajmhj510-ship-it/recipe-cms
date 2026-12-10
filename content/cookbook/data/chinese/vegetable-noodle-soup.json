@@ -1,13 +1,11 @@
 {
-  "id": "239",
+  "id": 239,
   "title": "Vegetable Noodle Soup",
   "description": "Vegetable Noodle Soup is a comforting Chinese-style bowl featuring springy noodles, crisp seasonal vegetables, and a fragrant vegetable broth infused with ginger, garlic, green onion, soy sauce, and sesame oil. Light yet deeply savory, the soup balances tender vegetables with fresh garnishes and optional chili oil for a warm, aromatic finish.",
-
   "category": "Chinese",
   "time": "45 min",
   "difficulty": "Medium",
   "image": "assets/images/chinese/vegetable-noodle-soup.jpg",
-
   "ingredients": [
     {
       "title": "For the Broth",
@@ -52,7 +50,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Broth",
@@ -99,7 +96,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -109,7 +105,6 @@
       "Serve in pre-warmed bowls to maintain the soup's temperature."
     ]
   },
-
   "chefTips": [
     "Use homemade vegetable stock whenever possible for greater depth and natural sweetness.",
     "Cut all vegetables uniformly for even cooking and a polished restaurant-style presentation.",
@@ -117,5 +112,8 @@
     "Keep the broth gently simmering rather than boiling aggressively to maintain a clean, clear flavor.",
     "For an upscale variation, add a few drops of white truffle oil or a small amount of mushroom powder just before serving.",
     "Pre-warm the serving bowls so the hot broth stays at an ideal temperature throughout the meal."
-  ]
+  ],
+  "prepTime": 5,
+  "cookTime": 18,
+  "timeIsEstimated": true
 }

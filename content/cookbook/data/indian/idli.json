@@ -1,13 +1,11 @@
 {
-  "id": "509",
+  "id": 509,
   "title": "Idli",
   "description": "Soft, fluffy, steamed South Indian rice cakes prepared by fermenting rice and urad dal batter. A classic breakfast served with chutney and sambar.",
-
   "category": "Indian",
   "time": "12 hr 30 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/idli.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients (for ~25 idlis)",
@@ -21,7 +19,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Soaking",
@@ -58,12 +55,14 @@
       ]
     }
   ],
-
   "chefTips": [
     "Urad dal ratio: High-quality restaurants use 1:3 urad-to-rice ratio for maximum fluffiness.",
     "Poha trick: Adds softness (optional but recommended for restaurant-style).",
     "Water quality: Always use filtered water; chlorine can hinder fermentation.",
     "Fermentation booster (if climate is cold): Place the vessel inside an oven with the light on or near a warm spot.",
     "Serving style: Serve with coconut chutney, tomato chutney, and hotel-style sambar. Garnish chutneys with tempered curry leaves, mustard seeds, and dry red chilies for an authentic restaurant feel."
-  ]
+  ],
+  "prepTime": 236,
+  "cookTime": 4,
+  "timeIsEstimated": true
 }

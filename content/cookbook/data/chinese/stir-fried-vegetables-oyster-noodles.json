@@ -1,9 +1,8 @@
 {
-  "id": 211,
   "title": "Stir-Fried Vegetables with Oyster Sauce & Noodles",
   "category": "Chinese",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 28 min (estimated)",
+  "difficulty": "Hard",
   "image": "assets/images/chinese/stir-fried-vegetables-oyster-noodles.jpg",
   "ingredients": [
     {
@@ -91,5 +90,9 @@
     "Use fresh oyster sauce: Gives a natural umami punch, better than the cheaper dark, thick sauces.",
     "Noodle texture: Slightly undercook noodles so they don’t go mushy when stir-fried.",
     "Optional protein: Add thinly sliced beef, chicken, or tofu for a more substantial dish."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 6,
+  "timeIsEstimated": true,
+  "description": "Stir-Fried Vegetables with Oyster Sauce & Noodles is a chinese recipe featuring fresh egg noodles or thin wheat noodles, sesame oil, and vegetable oil. It is stir-fried using the ingredients and steps provided in this recipe."
 }

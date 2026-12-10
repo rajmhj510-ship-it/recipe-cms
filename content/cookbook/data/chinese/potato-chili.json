@@ -1,11 +1,10 @@
 {
-  "id": "221",
+  "id": 221,
   "title": "Potato Chili (Tǔdòu làjiāo chǎo)",
   "category": "Chinese",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 24 min (estimated)",
+  "difficulty": "Hard",
   "image": "assets/images/chinese/potato-chili.jpg",
-  
   "ingredients": [
     {
       "title": "Main",
@@ -85,5 +84,9 @@
   "chefTips": [
     "Plate immediately while hot.",
     "Serve as a standalone side, with steamed jasmine rice, or next to stir-fried tofu or meat."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 2,
+  "timeIsEstimated": true,
+  "description": "Potato Chili (Tǔdòu làjiāo chǎo) is a chinese recipe featuring large potato, –4 fresh green chilies, and dried red chili. It is stir-fried using the ingredients and steps provided in this recipe."
 }

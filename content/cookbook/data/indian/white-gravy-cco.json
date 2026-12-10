@@ -1,13 +1,10 @@
 {
-  "id": "529",
   "title": "White Gravy-cashew, cream, onion",
   "description": "White Gravy is a rich, creamy curry base made with cashews, onions, cream, and milk. It is perfect for paneer, chicken, kofta, and other mildly spiced Indian dishes.",
-
   "category": "Indian",
   "time": "50 min",
   "difficulty": "Medium",
-  "image": "assets/images/indian/white-gravy-cco.jpg",
-
+  "image": "assets/images/indian/white-gravy-cc.jpg",
   "ingredients": [
     {
       "title": "For the Base",
@@ -41,7 +38,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1: Prepare Cashew-Onion Paste",
@@ -83,19 +79,20 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "Serving Suggestions": [
       "Serve hot with vegetable kofta, paneer, or malai chicken.",
       "Garnish with a swirl of cream and finely chopped coriander (optional)."
     ]
   },
-
   "chefTips": [
     "Use heavy cream for richness and silky texture.",
     "Do not brown the paste—keep the heat low to maintain a white color.",
     "Blanch cashews in hot water for 10 minutes before blending to make a smooth paste.",
     "Strain the gravy if you want an ultra-smooth restaurant finish.",
     "Slow cooking enhances flavor; avoid high heat."
-  ]
+  ],
+  "prepTime": 6,
+  "cookTime": 11,
+  "timeIsEstimated": true
 }

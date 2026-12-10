@@ -1,11 +1,10 @@
 {
-  "id": "225",
+  "id": 225,
   "title": "Glass Noodle Salad",
   "category": "Chinese",
   "time": "30 mins",
   "difficulty": "Easy",
   "image": "assets/images/chinese/glass-noodle-salad.jpg",
-
   "ingredients": [
     {
       "title": "Noodles",
@@ -53,7 +52,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Cook the Glass Noodles",
@@ -92,12 +90,15 @@
       ]
     }
   ],
-
   "chefTips": [
     "Glass noodles should be firm but slippery, not mushy.",
     "Rinse noodles with cold water after cooking.",
     "Toss noodles with sesame oil to prevent sticking.",
     "Balance savory, sweet, tangy, and spicy flavors carefully.",
     "For best texture, serve immediately after dressing."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 3,
+  "timeIsEstimated": true,
+  "description": "Glass Noodle Salad is a chinese recipe featuring glass noodles, sesame oil, and small cucumber. It is boiled using the ingredients and steps provided in this recipe."
 }

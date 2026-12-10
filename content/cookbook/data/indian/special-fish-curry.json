@@ -1,14 +1,12 @@
 {
-  "id": "506",
+  "id": 506,
   "title": "Special Masala Fish Curry",
   "description": "Special Masala Fish Curry is a rich and flavorful Indian-style curry made with fried fish pieces simmered in a spiced masala gravy. It combines aromatic whole spices, a bold spice paste, and a perfectly balanced curry base for deep restaurant-style taste.",
-
   "category": "Indian",
   "time": "Prep: 30 min | Cook: 40 min",
   "difficulty": "Medium",
   "servings": "Serves: 4",
   "image": "assets/images/indian/special-fish-curry.jpg",
-
   "ingredients": [
     {
       "title": "For the Fish Marinade",
@@ -58,7 +56,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1: Marinate the Fish",
@@ -114,7 +111,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -123,11 +119,13 @@
       "Garnish lightly with fresh coriander leaves."
     ]
   },
-
   "chefTips": [
     "Do not stir aggressively after adding fish to keep pieces intact.",
     "Use mustard oil for authentic flavor.",
     "Oil separation indicates perfect cooking.",
     "Letting it rest improves flavor depth."
-  ]
+  ],
+  "prepTime": 26,
+  "cookTime": 13,
+  "timeIsEstimated": true
 }

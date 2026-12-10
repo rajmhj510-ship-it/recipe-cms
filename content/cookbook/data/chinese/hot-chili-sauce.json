@@ -5,7 +5,6 @@
   "time": "30 min",
   "difficulty": "Medium",
   "image": "assets/images/chinese/hot-chili-sauce.jpg",
-
   "ingredients": [
     {
       "title": "Main Base",
@@ -37,7 +36,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1: Prep the Chilies",
@@ -79,15 +77,16 @@
       ]
     }
   ],
-
   "chefTips": [
     "Use enough oil to fully preserve and mellow the chili paste.",
     "Pixian doubanjiang gives authentic Sichuan depth.",
     "Flavor improves significantly after 1 day resting.",
     "Do not burn aromatics during oil infusion.",
-
     "───────── Culinary Uses ─────────",
     "This sauce pairs perfectly with dim sum, noodles, dumplings, stir-fries, or grilled meats."
-    
-  ]
+  ],
+  "prepTime": 6,
+  "cookTime": 10,
+  "timeIsEstimated": true,
+  "description": "Hot Chili Sauce (Làjiāo Jiàng) is a chinese recipe featuring dried red chilies, fresh red chilies, and neutral oil. It is simmered using the ingredients and steps provided in this recipe."
 }

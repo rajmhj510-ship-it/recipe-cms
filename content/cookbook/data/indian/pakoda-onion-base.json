@@ -1,10 +1,9 @@
 {
-  "id": 411,
   "title": "Pakoda (Onion Base)",
   "category": "Indian",
   "image": "assets/images/indian/pakoda-onion-base.jpg",
   "time": "4–5 | Prep Time: 15 min | Cooking Time: 15 min",
-  "difficulty": "",
+  "difficulty": "Medium",
   "servings": "Servings: 4–5 | Prep Time: 15 min | Cooking Time: 15 min",
   "ingredients": [
     {
@@ -76,5 +75,9 @@
     "Oil Temperature Control: Too hot = burnt outside, raw inside; too low = soggy pakodas.",
     "Veggie Variations: Replace onions with shredded cabbage, grated potato, spinach, cauliflower florets, or mixed vegetables.",
     "Serving Suggestion: Pair with mint-coriander chutney or tamarind chutney, plus hot masala chai for a true street-food vibe."
-  ]
+  ],
+  "prepTime": 5,
+  "cookTime": 5,
+  "timeIsEstimated": true,
+  "description": "Pakoda (Onion Base) is a indian recipe featuring medium onions, green chili, and fresh coriander leaves. It is stir-fried using the ingredients and steps provided in this recipe."
 }

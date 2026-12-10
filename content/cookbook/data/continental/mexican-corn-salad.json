@@ -1,13 +1,10 @@
 {
-  "id": "349",
   "title": "Mexican Corn Salad",
   "description": "Mexican Corn Salad is a vibrant dish made with charred sweet corn, creamy mayonnaise and Mexican crema, Cotija cheese, lime, and aromatic spices. Finished with fresh cilantro, it delivers a perfect balance of smoky, tangy, and creamy flavors.",
-
   "category": "Continental",
   "time": "30 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/mexican-corn-salad (esquites-style).jpg",
-
   "ingredients": [
     {
       "title": "For the Salad",
@@ -40,7 +37,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Corn",
@@ -83,7 +79,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -92,12 +87,14 @@
       "Enjoy with grilled meats or as part of a continental buffet."
     ]
   },
-
   "chefTips": [
     "Grill the corn until lightly charred for the best smoky flavor.",
     "Serve warm rather than chilled to enhance the sweetness of the corn.",
     "Use freshly squeezed lime juice for a brighter flavor.",
     "Add crispy tortilla strips or puffed quinoa for extra texture.",
     "Finish with finely grated Cotija cheese for an elegant presentation."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 9,
+  "timeIsEstimated": true
 }

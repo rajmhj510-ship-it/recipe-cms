@@ -1,13 +1,11 @@
 {
-  "id": "341",
+  "id": 341,
   "title": "Mixed Green Julienne Salad",
   "description": "Mixed Green Julienne Salad is a refined Continental salad featuring crisp mixed greens, finely julienned vegetables, toasted pine nuts, and Parmesan shavings, lightly dressed with a classic vinaigrette. Fresh, colorful, and elegantly plated, it is perfect as a fine dining starter.",
-
   "category": "Continental",
   "time": "20 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/mixed-green-julienne-salad.jpg",
-
   "ingredients": [
     {
       "title": "For the Salad Base",
@@ -42,7 +40,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Vegetables",
@@ -82,7 +79,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -91,11 +87,13 @@
       "Enjoy with Sauvignon Blanc or Pinot Grigio, or sparkling water with citrus zest."
     ]
   },
-
   "chefTips": [
     "Keep all vegetables uniformly julienned for a refined presentation.",
     "Dress the salad just before serving to maintain freshness and crispness.",
     "Use chilled plates for a professional restaurant-style presentation.",
     "Finish with edible flowers and microgreens for an elegant fine dining touch."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 0,
+  "timeIsEstimated": true
 }

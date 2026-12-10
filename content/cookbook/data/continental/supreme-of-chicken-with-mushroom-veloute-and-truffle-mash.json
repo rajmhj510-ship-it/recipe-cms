@@ -1,13 +1,11 @@
 {
-  "id": "325",
+  "id": 325,
   "title": "Supreme of Chicken with Mushroom Velouté & Truffle Mash",
   "description": "Supreme of Chicken with Mushroom Velouté & Truffle Mash is a refined Continental main course featuring pan-seared chicken supreme served with a silky mushroom velouté, creamy truffle mashed potatoes, and glazed seasonal vegetables. This elegant dish is perfect for fine dining and special occasions.",
-
   "category": "Continental",
   "time": "60 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/supreme-of-chicken-with-mushroom-velouté-&-Truffle-mash.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken Supreme",
@@ -54,7 +52,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Chicken Supreme",
@@ -105,7 +102,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -114,11 +110,13 @@
       "Finish with a light drizzle of truffle oil before serving."
     ]
   },
-
   "chefTips": [
     "Rest the chicken for 5 minutes before slicing to retain its juices.",
     "Strain the mushroom velouté for an extra smooth, restaurant-quality finish.",
     "Use warm cream when preparing mashed potatoes for a silky texture.",
     "For a Michelin-style touch, brush the plate edge with a streak of mushroom purée or a drop of parsley oil before service."
-  ]
+  ],
+  "prepTime": 24,
+  "cookTime": 15,
+  "timeIsEstimated": true
 }

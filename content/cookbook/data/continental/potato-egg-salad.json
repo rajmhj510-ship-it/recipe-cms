@@ -1,13 +1,11 @@
 {
-  "id": "333",
+  "id": 333,
   "title": "Potato Egg Salad",
   "description": "Potato Egg Salad is a classic Continental salad made with tender baby potatoes, hard-boiled eggs, fresh herbs, and a creamy Dijon dressing. It is a refreshing and flavorful dish, perfect as a light meal, side dish, or appetizer.",
-
   "category": "Continental",
   "time": "30 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/potato-egg-salad.jpg",
-
   "ingredients": [
     {
       "title": "For the Salad Base",
@@ -43,7 +41,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Potatoes",
@@ -85,7 +82,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -94,11 +90,13 @@
       "Accompany with crusty bread or toasted baguette slices."
     ]
   },
-
   "chefTips": [
     "Keep potatoes slightly firm; overcooked potatoes make the salad mushy.",
     "Use Dijon mustard and a hint of vinegar to balance the richness of eggs and mayonnaise.",
     "Serve on a chilled plate or platter, adding microgreens for a fresh, upscale look.",
     "Add a few slices of smoked salmon or roasted bell peppers for a premium variation."
-  ]
+  ],
+  "prepTime": 10,
+  "cookTime": 14,
+  "timeIsEstimated": true
 }

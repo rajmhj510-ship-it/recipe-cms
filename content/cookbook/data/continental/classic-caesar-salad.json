@@ -1,13 +1,11 @@
 {
-  "id": "367",
+  "id": 367,
   "title": "Classic Caesar Salad",
   "description": "A timeless Continental salad made with crisp romaine lettuce, homemade croutons, authentic Caesar dressing, and freshly shaved Parmesan cheese. Perfect as an appetizer or with optional grilled chicken for a main course.",
-
   "category": "Continental",
   "time": "30 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/cassic-caesar-salad.jpg",
-
   "ingredients": [
     {
       "title": "For the Salad",
@@ -43,7 +41,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Croutons",
@@ -79,7 +76,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -88,11 +84,13 @@
       "Serve on chilled plates for a fine-dining presentation."
     ]
   },
-
   "chefTips": [
     "Always use fresh, crisp romaine hearts — soggy leaves ruin the texture.",
     "Anchovies are essential for the authentic Caesar umami flavor; don't skip them.",
     "Use wooden salad bowls when possible to maintain temperature and aesthetic.",
     "Chill your plates for fine-dining presentation."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 9,
+  "timeIsEstimated": true
 }

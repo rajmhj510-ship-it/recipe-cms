@@ -1,13 +1,11 @@
 {
-  "id": "313",
+  "id": 313,
   "title": "Club Sandwich",
   "description": "Club Sandwich is a classic continental favorite made with three layers of toasted bread, tender chicken, crispy bacon, fresh vegetables, and creamy mayonnaise. This hotel-style sandwich is served with golden French fries and a fresh salad for a satisfying restaurant-quality meal.",
-
   "category": "Continental",
   "time": "20 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/club-sandwich.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients",
@@ -32,7 +30,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prepare Ingredients",
@@ -73,7 +70,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -81,11 +77,13 @@
       "Small salad (coleslaw or mixed greens)."
     ]
   },
-
   "chefTips": [
     "Use farm-fresh eggs for brighter color.",
     "Grill chicken with a touch of paprika & olive oil for flavor.",
     "Keep fillings balanced and not too heavy, so layers stay neat.",
     "Plate with a small ramekin of ketchup or aioli beside the fries."
-  ]
+  ],
+  "prepTime": 16,
+  "cookTime": 24,
+  "timeIsEstimated": true
 }

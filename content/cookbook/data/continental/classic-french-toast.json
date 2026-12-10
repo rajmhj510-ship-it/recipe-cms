@@ -1,13 +1,11 @@
 {
-  "id": "310",
+  "id": 310,
   "title": "Classic French Toast (Pain Perdu)",
   "description": "Classic French Toast (Pain Perdu) is a timeless French breakfast made by soaking thick slices of brioche or challah in a rich vanilla custard before pan-frying to golden perfection. Crisp on the outside and soft, custardy within, it is elegantly finished with powdered sugar, maple syrup, and seasonal berries.",
-
   "category": "Continental",
   "time": "20 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/classic-french-toast.jpg",
-
   "ingredients": [
     {
       "title": "For the Custard Base",
@@ -40,7 +38,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prepare the Custard",
@@ -81,7 +78,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestion",
     "items": [
@@ -91,12 +87,14 @@
       "Espresso or cappuccino on the side for a full Continental brunch experience."
     ]
   },
-
   "chefTips": [
     "Chef's Notes",
     "Flavor Variations:",
     "Add a splash of Grand Marnier, Cointreau, or dark rum to the custard for a French bistro twist.",
     "Infuse the milk with a split vanilla bean or orange zest before whisking.",
     "Texture Tip: The perfect French toast is crisp outside, custardy inside, never soggy."
-  ]
+  ],
+  "prepTime": 18,
+  "cookTime": 7,
+  "timeIsEstimated": true
 }

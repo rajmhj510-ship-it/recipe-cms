@@ -1,13 +1,11 @@
 {
-  "id": "383",
+  "id": 383,
   "title": "Waffle",
   "description": "Light and crisp homemade waffles with a fluffy interior, perfect for breakfast or dessert. Serve warm with your favorite toppings for a classic Continental treat.",
-
   "category": "Continental",
   "time": "27 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/waffle.jpg",
-
   "ingredients": [
     {
       "title": "For the Waffle Batter",
@@ -24,7 +22,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Dry Ingredients",
@@ -67,7 +64,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -76,11 +72,13 @@
       "Finish with a dusting of powdered sugar."
     ]
   },
-
   "chefTips": [
     "For crispier waffles, use a bit more melted butter or a touch of cornstarch in the flour.",
     "Folding in the whipped egg whites at the end makes a noticeably fluffier interior.",
     "Keep cooked waffles warm in a 90°C (200°F) oven on a rack to keep them crisp without steaming.",
     "Serve with a small quenelle of butter or a drizzle of sauce for restaurant-quality plating."
-  ]
+  ],
+  "prepTime": 14,
+  "cookTime": 5,
+  "timeIsEstimated": true
 }

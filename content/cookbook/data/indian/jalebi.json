@@ -77,5 +77,9 @@
     "Oil temperature: Medium heat ensures crispy outside and cooked inside. Too hot = brown outside, raw inside.",
     "Sugar syrup: Must be warm, not hot, when adding jalebis; this allows proper absorption.",
     "Serving: Serve hot for the perfect texture and shine."
-  ]
+  ],
+  "prepTime": 16,
+  "cookTime": 6,
+  "timeIsEstimated": true,
+  "description": "Jalebi is a indian recipe featuring all-purpose flour, cornflour, and plain yogurt. It is fried using the ingredients and steps provided in this recipe."
 }

@@ -5,7 +5,6 @@
   "time": "15 min",
   "difficulty": "Easy",
   "image": "assets/images/mexican/salsa-roja.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients (About 2 cups)",
@@ -22,7 +21,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Roast the Vegetables (Optional but recommended)",
@@ -56,11 +54,14 @@
       ]
     }
   ],
-
   "chefTips": [
     "Roma or vine-ripened tomatoes give better flavor and less wateriness.",
     "Roasting enhances sweetness and smoky depth.",
     "Lime juice balances acidity and brightens flavor.",
     "Straining gives restaurant-style smooth salsa, but texture feels more homemade."
-  ]
+  ],
+  "prepTime": 14,
+  "cookTime": 9,
+  "timeIsEstimated": true,
+  "description": "Salsa Roja (Red Salsa) is a mexican recipe featuring ripe medium tomatoes, –3 medium red jalapeños or serrano chiles, and small white onion. It is roasted using the ingredients and steps provided in this recipe."
 }

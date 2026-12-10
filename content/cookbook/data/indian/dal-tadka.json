@@ -4,7 +4,7 @@
   "category": "Indian",
   "image": "assets/images/indian/dal-tadka.jpg",
   "time": "45–55 min",
-  "difficulty": "",
+  "difficulty": "Hard",
   "servings": "Serves: 4–5",
   "ingredients": [
     {
@@ -115,5 +115,9 @@
     "Ghee: Using ghee in both tadkas provides the characteristic rich, buttery aroma of restaurant-style dal.",
     "Consistency: Dal thickens as it sits, so adjust with hot water immediately before serving if needed.",
     "Dhaba-style flavor: For a smoky finish, use the dhungar method with a hot charcoal piece, a little ghee, and a covered pot for about 2 minutes."
-  ]
+  ],
+  "prepTime": 28,
+  "cookTime": 6,
+  "timeIsEstimated": true,
+  "description": "Dal Tadka is a indian recipe featuring Toor dal, Masoor dal, and Turmeric powder. It is simmered using the ingredients and steps provided in this recipe."
 }

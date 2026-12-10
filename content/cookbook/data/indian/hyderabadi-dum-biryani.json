@@ -5,7 +5,6 @@
   "image": "assets/images/indian/hyderabadi-dum-biryani.jpg",
   "servings": "4–5",
   "time": "Preparation Time: 30–40 minutes | Cooking Time: 1–1.5 hours",
-
   "ingredients": [
     {
       "title": "For the Chicken Marinade",
@@ -56,7 +55,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Marinate the Chicken",
@@ -109,12 +107,16 @@
       ]
     }
   ],
-
   "chefTips": [
     "Use aged basmati rice for long, separate grains.",
     "Marinate chicken overnight for maximum flavor.",
     "Fry onions until deeply golden brown for sweetness and crunch.",
     "Slow-cook (dum) gently; avoid lifting the lid too early.",
     "Saffron soaked in warm milk gives authentic aroma and color."
-  ]
+  ],
+  "prepTime": 48,
+  "cookTime": 36,
+  "timeIsEstimated": true,
+  "description": "Hyderabadi Dum Biryani (Chicken) is a indian recipe featuring chicken, thick yogurt, and ginger-garlic paste. It is steamed using the ingredients and steps provided in this recipe.",
+  "difficulty": "Hard"
 }

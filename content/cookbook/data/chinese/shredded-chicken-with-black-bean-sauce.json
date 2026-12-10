@@ -2,10 +2,9 @@
   "id": 218,
   "title": "Shredded Chicken with Black Bean Sauce",
   "category": "Chinese",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 18 min (estimated)",
+  "difficulty": "Hard",
   "image": "assets/images/chinese/shredded-chicken-with-black-bean-sauce.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken",
@@ -42,7 +41,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Poach and Shred the Chicken",
@@ -83,12 +81,15 @@
       ]
     }
   ],
-
   "chefTips": [
     "Poaching in ice water ensures chicken remains moist and tender.",
     "Rinse fermented black beans to balance saltiness.",
     "Shred finely: thin, uniform pieces absorb sauce better and create elegant texture.",
     "Wok heat control: Keep it medium to avoid burning garlic/ginger but hot enough to bring out aroma.",
     "Balance flavors: Black bean sauce should be savory, slightly sweet, and aromatic—not overpowering."
-  ]
+  ],
+  "prepTime": 5,
+  "cookTime": 13,
+  "timeIsEstimated": true,
+  "description": "Shredded Chicken with Black Bean Sauce is a chinese recipe featuring large boneless, salt, and white pepper. It is stir-fried using the ingredients and steps provided in this recipe."
 }

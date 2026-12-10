@@ -1,13 +1,11 @@
 {
-  "id": "234",
+  "id": 234,
   "title": "Chinese Cucumber Salad",
   "description": "Chinese Cucumber Salad is a refreshing Sichuan-style cold dish made with smashed cucumbers tossed in a bright, aromatic dressing of fresh garlic, light soy sauce, Chinese black vinegar, sesame oil, sugar, and chili oil. The smashed cucumber technique creates a rustic texture with plenty of cracks for the savory, tangy, and spicy dressing to cling to.",
-
   "category": "Chinese",
   "time": "30 min",
   "difficulty": "Easy",
   "image": "assets/images/chinese/chinese-cucumber-salad.jpg",
-
   "ingredients": [
     {
       "title": "For the Cucumbers",
@@ -36,7 +34,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Cucumbers",
@@ -77,7 +74,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -86,7 +82,6 @@
       "Serve on a chilled shallow plate and garnish immediately before serving for a professional presentation."
     ]
   },
-
   "chefTips": [
     "Smashing the cucumbers instead of thinly slicing them creates a rustic texture and provides more surface area for the dressing to cling to.",
     "Taste the dressing before combining and adjust the sweetness, saltiness, acidity, and heat for a balanced flavor.",
@@ -94,5 +89,8 @@
     "Drizzle chili oil lightly for a more controlled level of heat and an attractive presentation.",
     "Salting the cucumbers before dressing helps remove excess water and prevents the finished salad from becoming watery.",
     "Keep the salad chilled and add the final sesame seeds and fresh herbs just before serving."
-  ]
+  ],
+  "prepTime": 13,
+  "cookTime": 0,
+  "timeIsEstimated": true
 }

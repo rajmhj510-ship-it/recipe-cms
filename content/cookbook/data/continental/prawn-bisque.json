@@ -1,13 +1,11 @@
 {
-  "id": "363",
+  "id": 363,
   "title": "Prawn Bisque",
   "description": "A classic French-style prawn bisque made with a rich homemade prawn stock, aromatic vegetables, cream, and finished with perfectly seared prawns. Smooth, velvety, and full of deep seafood flavor.",
-
   "category": "Continental",
   "time": "1 hr 45 min",
-  "difficulty": "Professional",
+  "difficulty": "Hard",
   "image": "assets/images/continental/prawn-bisque.jpg",
-
   "ingredients": [
     {
       "title": "For the Prawn Stock",
@@ -52,7 +50,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Prawn Stock",
@@ -99,7 +96,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Wine Pairing",
     "items": [
@@ -107,10 +103,12 @@
       "Dry Riesling or Pouilly-Fumé."
     ]
   },
-
   "chefTips": [
     "Depth of flavor: Roast shells well; don't rush the stock.",
     "Texture: The double-straining step gives that signature silky French bisque finish.",
     "Umami lift: A few drops of shellfish reduction or a dab of butter right before service enriches the mouthfeel."
-  ]
+  ],
+  "prepTime": 7,
+  "cookTime": 71,
+  "timeIsEstimated": true
 }

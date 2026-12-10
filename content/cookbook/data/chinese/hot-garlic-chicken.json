@@ -6,7 +6,6 @@
   "difficulty": "Medium",
   "Servings": "4 portions",
   "image": "assets/images/chinese/hot-garlic-chicken.jpg",
-
   "ingredients": [
     {
       "title": "For Chicken",
@@ -49,7 +48,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Marinate & Prep Chicken",
@@ -91,12 +89,15 @@
       ]
     }
   ],
-
   "chefTips": [
     "High heat wok cooking is essential for the smoky \"wok hei\" flavor.",
     "Balance spicy, tangy, sweet, and umami elements carefully.",
     "Use Shaoxing wine for authentic depth of flavor.",
     "Keep vegetables crunchy; don’t overcook.",
     "Sauce should be thick, glossy, and cling to chicken, not watery."
-  ]
+  ],
+  "prepTime": 26,
+  "cookTime": 32,
+  "timeIsEstimated": true,
+  "description": "Hot Garlic Chicken is a chinese recipe featuring boneless chicken breast or thigh, light soy sauce, and Shaoxing wine. It is stir-fried using the ingredients and steps provided in this recipe."
 }

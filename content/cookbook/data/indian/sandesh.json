@@ -69,5 +69,9 @@
     "Do not overcook the chhena with sugar; it should remain soft and melt-in-mouth.",
     "For extra finesse, some chefs fold in a little khoya/mawa for richness.",
     "Experiment with flavors: pistachio, mango, chocolate, or saffron for a gourmet touch."
-  ]
+  ],
+  "prepTime": 30,
+  "cookTime": 6,
+  "timeIsEstimated": true,
+  "description": "Sandesh is a indian recipe featuring Full-fat milk, Lemon juice or vinegar, and Sugar. It is boiled using the ingredients and steps provided in this recipe."
 }

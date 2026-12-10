@@ -1,13 +1,11 @@
 {
-  "id": "704",
+  "id": 704,
   "title": "Ultimate-Chicken Kurkure",
   "description": "Chicken Kurkure is a crispy, restaurant-style chicken appetizer with a crunchy golden coating, juicy flavorful chicken inside, and perfectly balanced spices. It is served hot with mint chutney, spicy mayo, or ketchup for a delicious restaurant-style experience.",
-
   "category": "Nepali",
   "time": "90 min",
   "difficulty": "Medium",
   "image": "assets/images/nepali/ultimate-restaurant-style-chicken-kurkure.jpg",
-
   "ingredients": [
     {
       "title": "For Marination",
@@ -52,7 +50,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1: Marinate the Chicken",
@@ -100,7 +97,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -111,7 +107,6 @@
       "Garnish with fresh coriander and a light sprinkle of chaat masala."
     ]
   },
-
   "chefTips": [
     "Yogurt trick – Add 1 tbsp yogurt to the marinade to keep the chicken tender and juicy.",
     "Double coating – Dip the first-coated chicken lightly in water or yogurt and coat again for a thicker, crunchier crust.",
@@ -121,5 +116,8 @@
     "Avoid overcrowding – Fry in small batches so the oil temperature stays stable and the chicken becomes evenly crisp.",
     "Juicy chicken – Chicken thigh strips are naturally more tender, while breast strips should not be overcooked.",
     "Serve immediately – Chicken Kurkure is at its crispiest when served hot and fresh."
-  ]
+  ],
+  "prepTime": 24,
+  "cookTime": 4,
+  "timeIsEstimated": true
 }

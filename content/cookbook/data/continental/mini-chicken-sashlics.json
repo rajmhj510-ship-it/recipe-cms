@@ -1,13 +1,10 @@
 {
-  "id": "348",
   "title": "Mini Chicken Sashlics",
   "description": "Mini Chicken Sashlics are flavorful Continental-style grilled chicken skewers marinated in yogurt, herbs, and mustard, paired with colorful vegetables and finished with a buttery balsamic glaze. They make an elegant appetizer for parties and fine dining.",
-
   "category": "Continental",
   "time": "150 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/mini-chicken-sashlics.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken Marinade",
@@ -46,7 +43,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Marinate the Chicken",
@@ -90,7 +86,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -99,12 +94,14 @@
       "Arrange on a slate platter for an elegant continental presentation."
     ]
   },
-
   "chefTips": [
     "Marinate the chicken overnight for maximum tenderness and flavor.",
     "Use a charcoal grill for an authentic smoky taste.",
     "Baste with butter during grilling to keep the chicken juicy.",
     "Brush the glaze over the skewers just before serving for a glossy finish.",
     "Alternate colorful vegetables for an attractive presentation."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 9,
+  "timeIsEstimated": true
 }

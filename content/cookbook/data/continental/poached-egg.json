@@ -1,13 +1,11 @@
 {
-  "id": "303",
+  "id": 303,
   "title": "Poached Egg",
   "description": "Poached Egg is a classic preparation where fresh eggs are gently cooked in simmering water until the whites are delicately set while the yolk remains perfectly runny. A staple of professional kitchens, it is commonly served with toasted sourdough, seasonal vegetables, or as the centerpiece of Eggs Benedict.",
-
   "category": "Continental",
   "time": "10 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/poached-egg.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients",
@@ -28,7 +26,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prepare the Poaching Liquid",
@@ -63,7 +60,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -73,11 +69,13 @@
       "Poached eggs are central to Eggs Benedict, Florentine, or served atop seasonal vegetables."
     ]
   },
-
   "chefTips": [
     "Egg freshness is critical: older eggs spread and won’t hold shape.",
     "Temperature control ensures delicate whites and runny yolk.",
     "Vinegar type: White wine vinegar gives a clean finish; champagne vinegar adds elegance.",
     "Serving suggestion: Poached eggs are central to Eggs Benedict, Florentine, or served atop seasonal vegetables."
-  ]
+  ],
+  "prepTime": 14,
+  "cookTime": 3,
+  "timeIsEstimated": true
 }

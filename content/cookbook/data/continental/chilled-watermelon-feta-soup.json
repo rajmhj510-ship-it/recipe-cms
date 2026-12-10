@@ -1,13 +1,11 @@
 {
-  "id": "368",
+  "id": 368,
   "title": "Chilled Watermelon & Feta Soup",
   "description": "A refreshing chilled Continental soup made with fresh watermelon, cucumber, bell pepper, and mint, finished with crumbled feta and elegant garnishes. Perfect as a light appetizer or cold summer soup.",
-
   "category": "Continental",
   "time": "3 hr",
   "difficulty": "Medium",
   "image": "assets/images/continental/chilled-watermelon-&-feta-soup.jpg",
-
   "ingredients": [
     {
       "title": "For the Soup Base",
@@ -35,7 +33,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Base",
@@ -67,7 +64,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -76,10 +72,12 @@
       "Best enjoyed immediately after garnishing."
     ]
   },
-
   "chefTips": [
     "Use very ripe watermelon for natural sweetness — no need for added sugar.",
     "A hint of chili or pink peppercorn adds an exciting gourmet twist.",
     "Serve with a small brioche crisp or toasted baguette slice on the side."
-  ]
+  ],
+  "prepTime": 18,
+  "cookTime": 0,
+  "timeIsEstimated": true
 }

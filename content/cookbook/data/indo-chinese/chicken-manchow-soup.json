@@ -1,13 +1,11 @@
 {
-  "id": "1002",
+  "id": 1002,
   "title": "Chicken Manchow Soup",
   "description": "Chicken Manchow Soup is a bold Indo-Chinese restaurant-style soup combining tender chicken, finely chopped vegetables, aromatic garlic, ginger, green chilies, soy sauce, and chili sauce in a rich chicken broth. Lightly thickened for a silky texture and finished with crispy fried noodles, garlic, and chicken, it delivers a satisfying contrast of heat, crunch, and savory depth.",
-
   "category": "Indo-Chinese",
   "time": "35 min",
   "difficulty": "Medium",
   "image": "assets/images/indo-chinese/chicken-manchow-soup.jpg",
-
   "ingredients": [
     {
       "title": "For the Soup Base",
@@ -46,7 +44,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Vegetables & Chicken",
@@ -115,7 +112,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -125,7 +121,6 @@
       "Offer additional chili sauce or chili oil on the side for guests who prefer extra heat."
     ]
   },
-
   "chefTips": [
     "Keep the vegetables slightly crunchy rather than fully soft for the characteristic Manchow Soup texture.",
     "Use homemade chicken stock whenever possible for greater depth and richness.",
@@ -135,5 +130,8 @@
     "Keep crispy noodles separate until plating so they retain maximum crunch.",
     "For a spicier restaurant-style version, replace or supplement the chili sauce with Schezwan sauce.",
     "For professional presentation, use a wide white bowl and arrange the chicken and garnishes centrally rather than scattering them randomly."
-  ]
+  ],
+  "prepTime": 5,
+  "cookTime": 6,
+  "timeIsEstimated": true
 }

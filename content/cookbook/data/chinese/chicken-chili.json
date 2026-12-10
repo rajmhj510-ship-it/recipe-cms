@@ -1,13 +1,11 @@
 {
-  "id": "228",
+  "id": 228,
   "title": "Chicken Chili",
   "description": "Chicken Chili is a vibrant Indo-Chinese stir-fry featuring tender, marinated chicken tossed with crisp bell peppers, onions, aromatic ginger and garlic, and dried red chilies in a glossy, balanced sauce. High-heat wok cooking gives the dish a smoky, savory character with layers of spicy, sweet, tangy, and umami flavors.",
-
   "category": "Chinese",
   "time": "40 min",
   "difficulty": "Medium",
-  "image": "assets/images/chinese/chicken-chili.jpg",
-
+  "image": "assets/images/chinese/chicken-chili-la-zi-ji-inspired.jpg",
   "ingredients": [
     {
       "title": "For the Chicken",
@@ -53,7 +51,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Marinating the Chicken",
@@ -110,7 +107,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -119,7 +115,6 @@
       "Present in a wide-rim white plate or shallow bowl for an elegant restaurant-style appearance."
     ]
   },
-
   "chefTips": [
     "Use high heat throughout the stir-frying process to develop wok hei, the characteristic smoky aroma of wok cooking.",
     "Balance the sauce carefully between spicy, savory, sweet, and tangy flavors.",
@@ -127,5 +122,8 @@
     "Keep the vegetables slightly crisp and vibrant to create a contrast with the tender chicken.",
     "For the best texture, the chicken should be tender inside with a lightly crisp, seared exterior.",
     "For an elegant presentation, use a shallow bowl or wide-rim white plate and place the garnish precisely."
-  ]
+  ],
+  "prepTime": 5,
+  "cookTime": 5,
+  "timeIsEstimated": true
 }

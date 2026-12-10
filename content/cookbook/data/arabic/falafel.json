@@ -2,12 +2,10 @@
   "id": 101,
   "title": "Falafel",
   "description": "Falafel is a beloved Middle Eastern street food made from soaked chickpeas, fresh herbs, and aromatic spices. Crispy on the outside and tender inside, it is traditionally served in warm pita bread or as part of a mezze platter with tahini and fresh vegetables.",
-
   "category": "Arabic",
   "time": "45 min",
   "difficulty": "Medium",
   "image": "assets/images/arabic/falafel.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients (Makes ~20 falafel balls)",
@@ -31,7 +29,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Soak Chickpeas",
@@ -66,7 +63,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -75,12 +71,14 @@
       "Modern touch: Garnish with microgreens, pomegranate seeds, or sumac onions for elevated presentation."
     ]
   },
-
   "chefTips": [
     "Never use canned chickpeas – they make falafel mushy.",
     "Chill the mixture before frying to avoid breaking apart.",
     "Control oil temperature – too hot burns outside, too cold makes falafel greasy.",
     "Double fry for extra crispness (short first fry, rest, then quick re-fry before serving).",
     "Experiment with herbs – adding a touch of dill or mint can set your falafel apart."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 4,
+  "timeIsEstimated": true
 }

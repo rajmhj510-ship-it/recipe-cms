@@ -1,13 +1,11 @@
 {
-  "id": "373",
+  "id": 373,
   "title": "Grilled Chicken with Tuscan Potatoes, Buttered Vegetables & Chicken Jus",
   "description": "A classic Continental main course featuring herb-marinated grilled chicken served with crispy Tuscan potatoes, buttered seasonal vegetables, and a rich chicken jus.",
-
   "category": "Continental",
   "time": "2 hr 45 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/grilled-chicken-with-tuscan-potatoes-buttered-vegetables-&-chicken-jus.jpg",
-
   "ingredients": [
     {
       "title": "For the Grilled Chicken",
@@ -59,7 +57,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Grilled Chicken",
@@ -108,7 +105,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -117,10 +113,12 @@
       "Enjoy with a glass of dry white wine or light red wine."
     ]
   },
-
   "chefTips": [
     "For a smoky note, grill over charcoal instead of a grill pan.",
     "Keep the jus glossy by whisking in cold butter just before service (classic monter au beurre technique).",
     "Always rest grilled meats to retain juices."
-  ]
+  ],
+  "prepTime": 28,
+  "cookTime": 5,
+  "timeIsEstimated": true
 }

@@ -1,13 +1,11 @@
 {
-  "id": "246",
+  "id": 246,
   "title": "Cabbage Salad",
   "description": "Cabbage Salad is a fresh and colorful Chinese-inspired salad combining finely shredded green and purple cabbage, crisp carrots, bell peppers, and spring onions with a savory, tangy, lightly spicy sesame dressing. Toasted sesame seeds and roasted nuts add an elegant crunch, making it a refreshing restaurant-style side dish.",
-
   "category": "Chinese",
   "time": "20 min",
   "difficulty": "Easy",
   "image": "assets/images/chinese/cabbage-salad.jpg",
-
   "ingredients": [
     {
       "title": "For the Salad",
@@ -37,7 +35,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Vegetables",
@@ -76,7 +73,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -86,7 +82,6 @@
       "Add the nuts just before serving so they retain their crisp texture."
     ]
   },
-
   "chefTips": [
     "Use a sharp knife or mandoline to achieve fine, uniform cabbage and carrot slices for better texture and presentation.",
     "Taste the dressing before combining it with the vegetables; it should have a balanced salty, sweet, tangy, and spicy profile.",
@@ -95,5 +90,8 @@
     "Add toasted sesame seeds and nuts at the last moment to maintain their aroma and crispness.",
     "Use a shallow bowl and arrange the purple cabbage, carrots, and bell peppers visibly for a professional restaurant presentation.",
     "For a vegetarian version, omit the optional fish sauce."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 0,
+  "timeIsEstimated": true
 }

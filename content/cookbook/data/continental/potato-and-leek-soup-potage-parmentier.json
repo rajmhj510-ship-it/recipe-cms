@@ -1,13 +1,10 @@
 {
-  "id": "349",
   "title": "Potato and Leek Soup (Potage Parmentier)",
   "description": "Potage Parmentier is a classic French Continental soup made with sweet leeks, floury potatoes, and rich stock, blended into a silky smooth purée and finished with cream. Elegant and comforting, it can be served hot as a refined starter or chilled as the classic Vichyssoise.",
-
   "category": "Continental",
   "time": "55 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/potato-and-leek-soup(potage-parmentier).jpg",
-
   "ingredients": [
     {
       "title": "For the Soup",
@@ -36,7 +33,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Leeks",
@@ -81,7 +77,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -90,12 +85,14 @@
       "Serve chilled as Vichyssoise during summer, garnished with crème fraîche and fresh chives."
     ]
   },
-
   "chefTips": [
     "Sweat the leeks gently without browning to preserve their delicate sweetness and pale colour.",
     "Use homemade chicken or vegetable stock for the best depth of flavour.",
     "Pass the blended soup through a fine chinois for a luxurious restaurant-quality texture.",
     "Do not boil after adding the cream to maintain a smooth finish.",
     "For an elegant variation, chill the soup and serve as Vichyssoise with crème fraîche and caviar."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 32,
+  "timeIsEstimated": true
 }

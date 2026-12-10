@@ -3,7 +3,6 @@
   "title": "Chicken Curry",
   "category": "Indian",
   "image": "assets/images/indian/chicken-curry.jpg",
-
   "ingredients": [
     {
       "title": "For the Marinade",
@@ -45,7 +44,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Marinate the Chicken",
@@ -88,16 +86,20 @@
       ]
     }
   ],
-
   "serving_suggestion": [
     "Serve hot with basmati rice, naan, or roti.",
     "Pair with a side of raita or pickles for a restaurant-style experience."
   ],
-
   "chefTips": [
     "Onion Caramelization: Don’t rush it; golden brown onions create the curry’s backbone.",
     "Spice Blooming: Roast spices in oil to release full aroma before adding liquids.",
     "Chicken Quality: Bone-in chicken yields richer taste; remove bones later if desired.",
     "Resting: Let the curry rest for 10–15 minutes before serving—it allows flavors to meld beautifully."
-  ]
+  ],
+  "prepTime": 5,
+  "cookTime": 35,
+  "timeIsEstimated": true,
+  "description": "Chicken Curry is a indian recipe featuring chicken, yogurt, and ginger paste. It is simmered using the ingredients and steps provided in this recipe.",
+  "difficulty": "Hard",
+  "time": "Approx. 40 min (estimated)"
 }

@@ -1,12 +1,11 @@
 {
-  "id": "488",
+  "id": 488,
   "title": "Paneer Butter Masala",
   "description": "Paneer Butter Masala is a classic North Indian dish that combines soft paneer cubes with a rich, creamy, mildly spiced tomato-cashew gravy. Butter, cream, and aromatic spices give this curry its signature luxurious flavor.",
   "category": "Indian",
   "time": "45 min",
   "difficulty": "Easy",
   "image": "assets/images/indian/paneer-butter-masala.jpg",
-
   "ingredients": [
     {
       "title": "For the Gravy",
@@ -43,7 +42,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Cashew Paste",
@@ -94,7 +92,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -103,11 +100,13 @@
       "For a festive presentation, garnish with a swirl of cream and fresh coriander."
     ]
   },
-
   "chefTips": [
     "For a smoother gravy, strain the tomato-cashew mixture before cooking it further.",
     "Use fresh, soft paneer for the best texture.",
     "Adjust the amount of butter and cream to make the curry richer or lighter according to taste.",
     "Avoid overcooking the paneer so that the cubes remain soft and tender."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 25,
+  "timeIsEstimated": true
 }

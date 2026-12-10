@@ -1,10 +1,9 @@
 {
-  "id": 411,
   "title": "Bread Pakoda",
   "category": "Indian",
   "image": "assets/images/indian/bread-pakoda.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 8 min (estimated)",
+  "difficulty": "Hard",
   "servings": "Yield: 8–10 bread pakodas",
   "ingredients": [
     {
@@ -99,5 +98,9 @@
     "Frying temperature: Maintain medium heat so the coating becomes crisp and golden without burning.",
     "Bread: Regular white bread works well; slightly thick slices are easier to handle and hold more filling.",
     "Serving: Bread pakodas are best served immediately while hot and crisp."
-  ]
+  ],
+  "prepTime": 5,
+  "cookTime": 3,
+  "timeIsEstimated": true,
+  "description": "Bread Pakoda is a indian recipe featuring Potatoes, Green chili, and Ginger. It is fried using the ingredients and steps provided in this recipe."
 }

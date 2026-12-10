@@ -2,10 +2,9 @@
   "id": 406,
   "title": "Makhani Gravy",
   "category": "Indian",
-  "time": "",
+  "time": "Approx. 61 min (estimated)",
   "difficulty": "Medium",
   "image": "assets/images/indian/makhani-gravy.jpg",
-
   "ingredients": [
     {
       "title": "Base Cooking",
@@ -40,7 +39,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Heat & Temper",
@@ -95,7 +93,6 @@
       ]
     }
   ],
-
   "chefTips": [
     "Tomato quality is crucial; use ripe, naturally sweet tomatoes for the best flavor.",
     "Avoid boiling the gravy after adding cream to prevent splitting.",
@@ -105,5 +102,9 @@
     "Freeze in portions for up to 2 months.",
     "Use as a base for Butter Chicken, Paneer Makhani, Butter Paneer Masala, Dal Makhani, or vegetable makhani curries.",
     "For extra richness, finish with a touch of butter and cream just before service."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 41,
+  "timeIsEstimated": true,
+  "description": "Makhani Gravy is a indian recipe featuring Oil, Butter, and Green cardamom. It is simmered using the ingredients and steps provided in this recipe."
 }

@@ -86,5 +86,9 @@
     "Continue cooking on low heat until mixture leaves sides of the pan and comes together.",
     "Spread evenly to ~1-inch thickness and allow it to set properly before cutting.",
     "Serve with pistachio dust, saffron strand, and a micro mint leaf or rose petal for restaurant-style presentation."
-  ]
+  ],
+  "prepTime": 90,
+  "cookTime": 20,
+  "timeIsEstimated": true,
+  "description": "Kalakand (Milk Cake) is a indian recipe featuring Full-fat milk, Paneer, and Condensed milk. It is simmered using the ingredients and steps provided in this recipe."
 }

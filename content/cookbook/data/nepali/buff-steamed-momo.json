@@ -2,10 +2,9 @@
   "id": 702,
   "title": "Buff Steamed Mo:Mo",
   "category": "Nepali",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 33 min (estimated)",
+  "difficulty": "Hard",
   "image": "assets/images/nepali/buff-steamed-momo.jpg",
-
   "ingredients": [
     {
       "title": "Buff Filling",
@@ -39,7 +38,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Dough",
@@ -78,11 +76,14 @@
       ]
     }
   ],
-
   "chefTips": [
     "Keep dough stiff and roll wrappers fresh for best texture.",
     "Add a little water or stock in filling for juiciness.",
     "Use Timur for authentic Nepali flavor.",
     "Never over-steam — momos should be glossy, not wrinkled."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 11,
+  "timeIsEstimated": true,
+  "description": "Buff Steamed Mo:Mo is a nepali recipe featuring Buff mince, Onion, and Spring onion greens. It is steamed using the ingredients and steps provided in this recipe."
 }

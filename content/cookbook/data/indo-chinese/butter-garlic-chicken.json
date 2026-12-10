@@ -2,12 +2,10 @@
   "id": 1001,
   "title": "Butter Garlic Chicken",
   "description": "Butter Garlic Chicken is a popular Indo-Chinese dish featuring crispy fried chicken tossed in a rich, buttery garlic sauce with green chilies, aromatic herbs, and black pepper. Creamy, savory, and packed with bold garlic flavor, it pairs perfectly with fried rice, noodles, or Indian breads.",
-
   "category": "Indo-Chinese",
   "time": "50 min",
   "difficulty": "Medium",
   "image": "assets/images/indo-chinese/butter-garlic-chicken.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken Marinade",
@@ -42,7 +40,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Marinate the Chicken",
@@ -83,7 +80,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -94,12 +90,14 @@
       "Warm naan or flaky parathas"
     ]
   },
-
   "chefTips": [
     "Use unsalted butter and adjust the seasoning at the end for better flavor control.",
     "For a richer restaurant-style sauce, stir in 1–2 tbsp fresh cream before adding the chicken.",
     "Cook the garlic until lightly golden—not dark brown—to avoid bitterness.",
     "Freshly prepared chicken stock provides the best flavor and body.",
     "Serve immediately after tossing to keep the chicken crispy."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 10,
+  "timeIsEstimated": true
 }

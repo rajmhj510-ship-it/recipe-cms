@@ -1,13 +1,11 @@
 {
-  "id": "617",
+  "id": 617,
   "title": "Chicken Quesadillas",
   "description": "Chicken Quesadillas are filled with juicy seasoned chicken, sautéed peppers, onions, and melted cheese inside crispy golden flour tortillas. Served with salsa, guacamole, and sour cream, they make a classic Mexican favorite that's perfect for lunch, dinner, or sharing.",
-
   "category": "Mexican",
   "time": "40 min",
   "difficulty": "Easy",
   "image": "assets/images/mexican/chicken-quesadillas.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken",
@@ -43,7 +41,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Chicken",
@@ -84,7 +81,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -93,11 +89,13 @@
       "Enjoy with lime wedges for an extra burst of freshness."
     ]
   },
-
   "chefTips": [
     "Use a mix of cheeses: a mild melting cheese (like Oaxaca or mozzarella) and a sharper cheese for depth of flavor.",
     "Don't overload the quesadilla—too much filling prevents proper browning.",
     "Finish with a squeeze of lime and a sprinkle of fresh cilantro for a fresh, vibrant finish.",
     "For an extra touch, lightly butter the skillet or brush the tortilla with oil before cooking for a perfectly golden, crispy exterior."
-  ]
+  ],
+  "prepTime": 5,
+  "cookTime": 7,
+  "timeIsEstimated": true
 }

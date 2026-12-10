@@ -1,13 +1,11 @@
 {
-  "id": "623",
+  "id": 623,
   "title": "Entomatado de Pollo (Pollo en Salsa de Tomate)",
   "description": "Entomatado de Pollo (Pollo en Salsa de Tomate) is a traditional Mexican chicken dish featuring tender bone-in chicken simmered in a rich tomato sauce flavored with garlic, onion, oregano, and cumin. Finished with fresh cilantro and optional crema, it is comforting, flavorful, and perfect with rice or warm tortillas.",
-
   "category": "Mexican",
   "time": "60 min",
   "difficulty": "Medium",
   "image": "assets/images/mexican/entomatado-de-pollo.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken",
@@ -43,7 +41,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Chicken",
@@ -86,7 +83,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -95,11 +91,13 @@
       "Garnish with extra cilantro and a drizzle of Mexican crema before serving."
     ]
   },
-
   "chefTips": [
     "Tomatoes: Roasting the tomatoes before blending adds a smoky depth.",
     "Chicken: Bone-in chicken ensures more flavor; remove skin for a cleaner presentation.",
     "Sauce: Straining the sauce is optional but gives a restaurant-level smoothness.",
     "Garnish: A drizzle of crema and a sprig of cilantro elevates the visual appeal."
-  ]
+  ],
+  "prepTime": 6,
+  "cookTime": 44,
+  "timeIsEstimated": true
 }

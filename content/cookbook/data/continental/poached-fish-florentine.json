@@ -1,13 +1,11 @@
 {
-  "id": "356",
+  "id": 356,
   "title": "Poached Fish Florentine",
   "description": "Poached Fish Florentine is a classic Continental dish featuring delicately poached white fish served on a Florentine spinach base and finished with a rich Mornay sauce for an elegant restaurant-style presentation.",
-
   "category": "Continental",
   "time": "55 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/poached-fish-florentine.jpg",
-
   "ingredients": [
     {
       "title": "Fish & Court Bouillon",
@@ -56,7 +54,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Court Bouillon",
@@ -105,7 +102,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -113,12 +109,14 @@
       "Pair with a crisp Sancerre or Chablis."
     ]
   },
-
   "chefTips": [
     "Temperature control: Gentle poaching avoids tough, dry fish.",
     "Color balance: Shocked spinach ensures a vibrant green base.",
     "Sauce refinement: Always strain sauces for a professional silky finish.",
     "Plating: Use clean lines; fish centered, spinach as base, sauce draped with control (not drowning).",
     "Wine pairing: A crisp Sancerre or Chablis complements beautifully."
-  ]
+  ],
+  "prepTime": 26,
+  "cookTime": 32,
+  "timeIsEstimated": true
 }

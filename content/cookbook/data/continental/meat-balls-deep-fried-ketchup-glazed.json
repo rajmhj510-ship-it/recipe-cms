@@ -1,13 +1,11 @@
 {
-  "id": "321",
+  "id": 321,
   "title": "Meat Balls (Deep-Fried, Ketchup-Glazed)",
   "description": "Meat Balls (Deep-Fried, Ketchup-Glazed) are crisp, golden meatballs with a tender, juicy center, finished in a warm tomato ketchup glaze. This classic continental-style appetizer is ideal for buffets, cocktail parties, or as a hearty main course served with mashed potatoes and seasonal vegetables.",
-
   "category": "Continental",
   "time": "40 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/meat-balls (deep-fried- ketchup-glazed).jpg",
-
   "ingredients": [
     {
       "title": "Ingredients",
@@ -35,7 +33,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prepare the Meatball Mix",
@@ -76,7 +73,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -85,11 +81,13 @@
       "Ideal for buffets or hors d’oeuvres service with a small herb garnish such as parsley or chive."
     ]
   },
-
   "chefTips": [
     "Lightly sautéing the onion before mixing adds sweetness and improves flavor.",
     "For extra tenderness, soak breadcrumbs in 30 ml milk before mixing.",
     "To elevate the glaze, mix ketchup with a dash of Worcestershire sauce, honey, or Dijon mustard.",
     "Fry in small batches to maintain the oil temperature and ensure even browning."
-  ]
+  ],
+  "prepTime": 16,
+  "cookTime": 4,
+  "timeIsEstimated": true
 }

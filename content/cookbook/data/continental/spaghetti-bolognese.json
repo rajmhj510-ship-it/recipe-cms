@@ -1,13 +1,11 @@
 {
-  "id": "361",
+  "id": 361,
   "title": "Spaghetti Bolognese",
   "description": "A classic Italian pasta dish featuring slow-cooked Bolognese sauce made with beef and pork mince, San Marzano tomatoes, red wine, and milk, tossed with perfectly cooked spaghetti and finished with Parmigiano Reggiano.",
-
   "category": "Pasta",
   "time": "3 hr 30 min",
   "difficulty": "Medium",
-  "image": "assets/images/pasta/spaghetti-bolognese.jpg",
-
+  "image": "assets/images/continental/spaghetti-bolognese.jpg",
   "ingredients": [
     {
       "title": "For the Bolognese Sauce",
@@ -47,7 +45,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Base Preparation",
@@ -98,7 +95,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Plating & Presentation",
     "items": [
@@ -108,12 +104,14 @@
       "Garnish with a few parsley leaves and a drizzle of fine olive oil."
     ]
   },
-
   "chefTips": [
     "Meat Balance: The mix of beef + pork creates depth and richness. Some chefs also add veal for delicacy.",
     "Milk: Essential for softening the acidity of tomatoes and wine, giving a silky texture.",
     "Slow Cooking: The hallmark of a true Bolognese. Flavors should meld into a deep, rich, almost sweet-savory sauce.",
     "Wine Selection: Always cook with a wine you'd happily drink—its character defines the sauce.",
     "Stock Quality: Homemade beef stock elevates the dish to restaurant-grade."
-  ]
+  ],
+  "prepTime": 10,
+  "cookTime": 167,
+  "timeIsEstimated": true
 }

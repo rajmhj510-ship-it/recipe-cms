@@ -15,6 +15,7 @@ model Recipe {
   image               String?
   prepTime            Int?
   cookTime            Int?
+  timeIsEstimated     Boolean              @default(false)
   servings            Int?
   featured            Boolean              @default(false)
   favorite            Boolean              @default(false)

@@ -1,11 +1,10 @@
 {
-  "id": "224",
+  "id": 224,
   "title": "Honey Chili Vegetable Balls",
   "category": "Chinese",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 28 min (estimated)",
+  "difficulty": "Hard",
   "image": "assets/images/chinese/honey-chili-vegetable-balls.jpg",
-  
   "ingredients": [
     {
       "title": "For the Vegetable Balls",
@@ -94,5 +93,9 @@
     "Even Frying: Keep oil at medium heat to ensure balls cook through without burning.",
     "Sauce Consistency: Use a cornstarch slurry to get that glossy, clingy sauce just like in restaurants.",
     "Flavor Balance: Honey for sweetness, soy sauce for umami, vinegar for tang, and chili for heat – adjust to taste."
-  ]
+  ],
+  "prepTime": 24,
+  "cookTime": 4,
+  "timeIsEstimated": true,
+  "description": "Honey Chili Vegetable Balls is a chinese recipe featuring cabbage, carrot, and capsicum. It is stir-fried using the ingredients and steps provided in this recipe."
 }

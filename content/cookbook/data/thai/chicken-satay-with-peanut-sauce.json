@@ -1,13 +1,11 @@
 {
-  "id": "804",
+  "id": 804,
   "title": "Chicken Satay with Peanut Sauce",
   "description": "Chicken Satay is a classic Thai street food featuring tender marinated chicken skewers grilled over high heat and served with a rich, creamy peanut sauce. Balanced with sweet, savory, tangy, and smoky flavors, it is perfect as an appetizer or main course.",
-
   "category": "Thai",
   "time": "4 hr 30 min",
   "difficulty": "Medium",
   "image": "assets/images/thai/thai-chicken-satay-with-peanut-sauce.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken Satay",
@@ -50,7 +48,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Method",
@@ -62,7 +59,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -72,11 +68,13 @@
       "Enjoy with fresh lime wedges and toasted peanuts."
     ]
   },
-
   "chefTips": [
     "Char is key: Aim for light caramelization without burning, which deepens flavor.",
     "Balance flavors: Thai cooking is about harmony—taste the peanut sauce and adjust: add sugar if too sour, tamarind if too sweet, or fish sauce if flat.",
     "Texture contrast: Always serve with something refreshing (ajard, cucumber relish) to cut through richness.",
     "Presentation: Keep skewers neatly aligned, sauce cleanly plated, and garnish intentionally."
-  ]
+  ],
+  "prepTime": 5,
+  "cookTime": 9,
+  "timeIsEstimated": true
 }

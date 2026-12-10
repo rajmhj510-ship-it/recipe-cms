@@ -1,13 +1,11 @@
 {
-  "id": "913",
+  "id": 913,
   "title": "Mac and Cheese",
   "description": "Mac and Cheese is a comforting baked pasta dish featuring tender macaroni coated in a rich, velvety cheese sauce made with Parmigiano-Reggiano, Fontina, and mozzarella. Finished with a golden, crispy panko topping, this restaurant-quality version delivers the perfect balance of creamy, cheesy, and crunchy textures.",
-
   "category": "Italian",
   "time": "45 min",
   "difficulty": "Easy",
   "image": "assets/images/italian/mac-and-cheese.jpg",
-
   "ingredients": [
     {
       "title": "Pasta",
@@ -42,7 +40,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Cook the Pasta",
@@ -91,7 +88,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -100,11 +96,13 @@
       "Enjoy with garlic bread for a complete meal."
     ]
   },
-
   "chefTips": [
     "Cheese selection: Fontina gives creaminess, Parmigiano adds sharpness, mozzarella ensures stretchiness, Pecorino Romano adds bold flavor.",
     "Roux care: Don't let it brown; keep it pale for a silky sauce.",
     "Texture: Use panko for crunch—freshly made breadcrumbs give the best results.",
     "Finishing touch: A light drizzle of truffle oil before serving elevates it to gourmet level."
-  ]
+  ],
+  "prepTime": 6,
+  "cookTime": 27,
+  "timeIsEstimated": true
 }

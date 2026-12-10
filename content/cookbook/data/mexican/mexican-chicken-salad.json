@@ -1,13 +1,11 @@
 {
-  "id": "614",
+  "id": 614,
   "title": "Mexican Chicken Salad",
   "description": "Mexican Chicken Salad is a fresh, colorful combination of seasoned chicken, crisp greens, black beans, sweet corn, creamy avocado, and a smoky lime dressing. Finished with crunchy tortilla strips, it's perfect as a light lunch or satisfying main course.",
-
   "category": "Mexican",
   "time": "35 min",
   "difficulty": "Easy",
   "image": "assets/images/mexican/mexican-chicken-salad.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken",
@@ -56,7 +54,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Cook the Chicken",
@@ -96,7 +93,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -105,11 +101,13 @@
       "Enjoy as a light lunch or a satisfying main course."
     ]
   },
-
   "chefTips": [
     "Roasting the corn adds a subtle smoky sweetness.",
     "Marinating chicken for 30 minutes in a bit of lime juice and olive oil enhances flavor.",
     "Make it ahead: Keep dressing separate until serving to prevent greens from wilting.",
     "Presentation: Use a ring mold to stack salad for a clean, high-end look."
-  ]
+  ],
+  "prepTime": 26,
+  "cookTime": 5,
+  "timeIsEstimated": true
 }

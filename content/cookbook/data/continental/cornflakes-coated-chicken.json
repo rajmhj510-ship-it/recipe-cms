@@ -1,13 +1,11 @@
 {
-  "id": "351",
+  "id": 351,
   "title": "Cornflakes Coated Chicken",
   "description": "Cornflakes Coated Chicken is a crispy Continental classic featuring tender chicken breast fillets coated in crunchy cornflakes and lightly seasoned for maximum flavor. Golden and crisp on the outside while juicy inside, it is elegantly served with fresh greens, garlic aioli, and lemon wedges for a restaurant-quality presentation.",
-
   "category": "Continental",
   "time": "55 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/cornflakes-coated-chicken.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken",
@@ -49,7 +47,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Marinate the Chicken",
@@ -93,7 +90,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -103,12 +99,14 @@
       "Enjoy with iced tea, sparkling lemonade, or a crisp white wine."
     ]
   },
-
   "chefTips": [
     "Lightly crush the cornflakes by hand to create a rustic, crunchy coating.",
     "Rest the coated chicken for 5–10 minutes before cooking to help the crust adhere better.",
     "Do not overcrowd the pan while frying to maintain a crisp texture.",
     "For extra flavor, drizzle a small amount of truffle oil over the finished dish before serving.",
     "Always serve immediately for the best crunch and restaurant-quality presentation."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 27,
+  "timeIsEstimated": true
 }

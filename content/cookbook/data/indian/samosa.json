@@ -3,8 +3,8 @@
   "title": "Samosa",
   "category": "Indian",
   "image": "assets/images/indian/samosa.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 31 min (estimated)",
+  "difficulty": "Hard",
   "servings": "Yield: 8–10 medium samosas",
   "ingredients": [
     {
@@ -90,5 +90,9 @@
     "Frying temperature: Low-and-slow ensures blistered, crisp shells.",
     "Spice bloom: Always roast whole spices for depth of flavor.",
     "Storage: Par-fry at 150°C for 4–5 minutes, cool, freeze; refry from frozen at 170°C for service."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 9,
+  "timeIsEstimated": true,
+  "description": "Samosa is a indian recipe featuring All-purpose flour, Carom seeds, and Fine salt. It is roasted using the ingredients and steps provided in this recipe."
 }

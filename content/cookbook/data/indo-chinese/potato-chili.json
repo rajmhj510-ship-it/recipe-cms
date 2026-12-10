@@ -1,13 +1,11 @@
 {
-  "id": "1005",
+  "id": 1005,
   "title": "Potato Chili",
   "description": "Potato Chili is a crispy and flavorful Indo-Chinese style dish featuring golden potatoes tossed in a spicy, tangy, savory chili sauce. Fragrant dried chilies, Sichuan peppercorns, garlic, ginger, and fermented chili bean paste create layers of heat and umami, while vinegar and sugar provide a balanced sweet-sour finish.",
-
   "category": "Indo-Chinese",
   "time": "50 min",
   "difficulty": "Medium",
   "image": "assets/images/indo-chinese/potato-chili.jpg",
-
   "ingredients": [
     {
       "title": "For the Potato",
@@ -35,7 +33,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Potatoes",
@@ -74,7 +71,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -84,7 +80,6 @@
       "For a protein-rich version, add thinly sliced chicken, beef, or tofu."
     ]
   },
-
   "chefTips": [
     "Double-frying the potatoes, or frying them and briefly tossing them in a very hot pan, helps maintain their crisp texture after adding the sauce.",
     "Balance the sweet, sour, spicy, and umami flavors carefully by adjusting the sugar, vinegar, soy sauce, and chili paste.",
@@ -92,5 +87,8 @@
     "Do not overcook the potatoes after adding the sauce, as prolonged cooking will make them soft.",
     "Use Sichuan peppercorns for an authentic numbing, aromatic character, but omit them if a cleaner chili flavor is preferred.",
     "Add garnishes just before serving to preserve their freshness and presentation."
-  ]
+  ],
+  "prepTime": 18,
+  "cookTime": 24,
+  "timeIsEstimated": true
 }

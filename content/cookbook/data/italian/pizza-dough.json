@@ -1,13 +1,11 @@
 {
-  "id": "904",
+  "id": 904,
   "title": "Pizza Dough",
   "description": "Pizza Dough",
-
   "category": "Italian",
   "time": "48 hr",
   "difficulty": "Medium",
   "image": "assets/images/italian/pizza-dough.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients",
@@ -20,7 +18,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Mixing",
@@ -61,7 +58,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -69,12 +65,14 @@
       "Best baked on a preheated pizza stone or steel for an authentic crust."
     ]
   },
-
   "chefTips": [
     "Flour: Italian “00” with high W value (280–320) gives elasticity and chew.",
     "Water: Cold water slows fermentation and strengthens gluten.",
     "Yeast: Minimal yeast, long fermentation = better flavor and digestibility.",
     "Hydration: This recipe is ~65% hydration (water-to-flour ratio) for softness and airy texture.",
     "Fermentation: 24–48 hours cold ferment is the secret to top pizzerias."
-  ]
+  ],
+  "prepTime": 45,
+  "cookTime": 7,
+  "timeIsEstimated": true
 }

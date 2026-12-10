@@ -1,13 +1,10 @@
 {
-  "id": "809",
   "title": "Fresh Thai Spring Rolls",
   "description": "Fresh Thai Spring Rolls are light, refreshing, and packed with crisp vegetables, fresh herbs, rice vermicelli, and your choice of shrimp, chicken, or tofu. Wrapped in delicate rice paper and served with a rich peanut dipping sauce or sweet chili sauce, they are a perfect appetizer or light meal.",
-
   "category": "Thai",
   "time": "35 min",
   "difficulty": "Medium",
   "image": "assets/images/thai/fresh-thai-spring-rolls.jpg",
-
   "ingredients": [
     {
       "title": "For the Rolls",
@@ -54,7 +51,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Noodles",
@@ -96,7 +92,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -105,9 +100,11 @@
       "Garnish with extra herbs, crushed peanuts, or a lime wedge on the side."
     ]
   },
-
   "chefTips": [
     "Drink: Thai iced tea, lemongrass iced green tea, or a crisp white wine like Sauvignon Blanc.",
     "Side: Pair with Tom Yum soup or Papaya Salad (Som Tum) for a full Thai meal."
-  ]
+  ],
+  "prepTime": 24,
+  "cookTime": 4,
+  "timeIsEstimated": true
 }

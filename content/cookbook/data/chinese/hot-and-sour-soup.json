@@ -1,13 +1,11 @@
 {
-  "id": "237",
+  "id": 237,
   "title": "Hot and Sour Soup (Suān Là Tāng)",
   "description": "Hot and Sour Soup is a classic Chinese soup known for its bold contrast of sourness, peppery heat, savory broth, tender mushrooms, bamboo shoots, tofu, and delicate egg ribbons. A rich clear stock combined with Chinkiang black vinegar and white pepper creates the characteristic balanced flavor, while cornstarch gives the soup a silky restaurant-style texture.",
-
   "category": "Chinese",
   "time": "45 min",
-  "difficulty": "Professional",
+  "difficulty": "Hard",
   "image": "assets/images/chinese/hot-and-sour-soup.jpg",
-
   "ingredients": [
     {
       "title": "For the Broth Base",
@@ -55,7 +53,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Protein",
@@ -123,7 +120,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -133,7 +129,6 @@
       "For a vegetarian version, replace chicken stock and meat with vegetable stock and additional tofu or mushrooms."
     ]
   },
-
   "chefTips": [
     "Use a rich, clear stock for the best foundation; chicken bones simmered with ginger and scallions can produce an excellent homemade stock.",
     "Adjust sourness primarily with black vinegar and heat primarily with white pepper for a traditional flavor profile.",
@@ -142,5 +137,8 @@
     "For delicate egg ribbons, keep the soup at a gentle simmer and stir slowly in one direction while adding the beaten egg.",
     "Add sesame oil at the very end so its fragrance remains fresh.",
     "For a vegetarian or vegan version, use vegetable stock, omit the pork or chicken, and replace the egg with additional tofu or another plant-based protein."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 8,
+  "timeIsEstimated": true
 }

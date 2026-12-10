@@ -4,7 +4,7 @@
   "category": "Indian",
   "image": "assets/images/indian/kajukatli.jpg",
   "time": "1 hr",
-  "difficulty": "Intermediate",
+  "difficulty": "Medium",
   "servings": 24,
   "ingredients": [
     {
@@ -63,5 +63,9 @@
     "Syrup Consistency: Too thin → mixture won’t set; too thick → dough becomes hard.",
     "Rolling: Work quickly while warm; once cool, it hardens and cracks.",
     "Luxury Twist: Add a pinch of saffron or cardamom powder to the syrup for a premium restaurant flavor."
-  ]
+  ],
+  "prepTime": 30,
+  "cookTime": 9,
+  "timeIsEstimated": true,
+  "description": "Kaju Katli (Cashew Fudge) is a indian recipe featuring Cashews : 250 g, Sugar: 125 g, and Water: 60 ml. It is boiled using the ingredients and steps provided in this recipe."
 }

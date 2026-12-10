@@ -1,13 +1,11 @@
 {
-  "id": "365",
+  "id": 365,
   "title": "Pineapple Gazpacho (Chilled Pineapple and Vegetable Soup)",
   "description": "A refreshing chilled Continental soup made with fresh pineapple, vegetables, olive oil, and citrus. Served cold with elegant fine-dining garnishes for a bright and tropical appetizer.",
-
   "category": "Continental",
   "time": "2 hr 20 min",
-  "difficulty": "Professional",
+  "difficulty": "Hard",
   "image": "assets/images/continental/pineapple-gazpacho.jpg",
-
   "ingredients": [
     {
       "title": "Gazpacho Base",
@@ -40,7 +38,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Base",
@@ -78,7 +75,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Wine Pairing",
     "items": [
@@ -87,11 +83,13 @@
       "Serve well chilled as an appetizer or amuse-bouche."
     ]
   },
-
   "chefTips": [
     "Flavor balance: The key is harmony between pineapple sweetness, cucumber freshness, and citrus-lime acidity.",
     "Add ice cubes while blending to maintain a bright, fresh color and prevent oxidation.",
     "Pass the gazpacho through a fine chinois for a silky, restaurant-quality texture.",
     "Gazpacho base can be stored refrigerated (airtight) for up to 48 hours; stir before serving."
-  ]
+  ],
+  "prepTime": 5,
+  "cookTime": 0,
+  "timeIsEstimated": true
 }

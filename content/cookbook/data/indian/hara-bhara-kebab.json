@@ -4,9 +4,8 @@
   "category": "Indian",
   "image": "assets/images/indian/hara-bhara-kebab.jpg",
   "time": "15-20 minutes",
-  "difficulty": "",
+  "difficulty": "Medium",
   "servings": "makes about 12-15 medium-sized kebabs, which typically serves 4 people as an appetizer",
-
   "ingredients": [
     {
       "title": "Main Ingredients",
@@ -41,7 +40,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prep Greens & Peas",
@@ -95,11 +93,14 @@
       ]
     }
   ],
-
   "chefTips": [
     "Ensure spinach is well-drained before mixing to avoid soggy kebabs.",
     "You can bake the kebabs at 375°F (190°C) for 20 minutes for a healthier version, flipping halfway through.",
     "Paneer adds richness but is optional; you can replace with extra mashed potato or peas.",
     "Adjust spices as per your heat tolerance."
-  ]
+  ],
+  "prepTime": 5,
+  "cookTime": 4,
+  "timeIsEstimated": true,
+  "description": "Hara Bhara Kebab (Green Veggie Patties) is a indian recipe featuring Spinach, Green peas, and Potato. It is fried using the ingredients and steps provided in this recipe."
 }

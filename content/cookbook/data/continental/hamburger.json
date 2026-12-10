@@ -1,13 +1,11 @@
 {
-  "id": "314",
+  "id": 314,
   "title": "Hamburger",
   "description": "Hamburger is a timeless continental classic featuring a juicy, perfectly seasoned beef patty served on a toasted brioche bun with melted cheese, fresh vegetables, and a rich herb aioli. This professional chef's recipe delivers restaurant-quality flavor, texture, and presentation.",
-
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/hamburger.jpg",
-
   "ingredients": [
     {
       "title": "For the Patties",
@@ -48,7 +46,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prepare the Patties",
@@ -87,16 +84,17 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
       "Serve with truffle-parmesan fries or a small mesclun salad with vinaigrette."
     ]
   },
-
   "chefTips": [
     "For added refinement, brush patties with a touch of beef jus or red wine glaze before assembling.",
     "Always rest patties before serving—this is what keeps them juicy in fine-dining kitchens."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 4,
+  "timeIsEstimated": true
 }

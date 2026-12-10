@@ -6,7 +6,6 @@
   "time": "35 min",
   "difficulty": "Medium",
   "image": "assets/images/thai/pad-thai.jpg",
-
   "ingredients": [
     {
       "title": "For the Pad Thai Sauce",
@@ -37,7 +36,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Rice Noodles",
@@ -101,7 +99,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -110,12 +107,14 @@
       "Pair with Thai iced tea or a refreshing cucumber salad for a complete meal."
     ]
   },
-
   "chefTips": [
     "Use good-quality tamarind paste for authentic Pad Thai flavor and natural acidity.",
     "Balance the sauce carefully — sweetness from palm sugar, sourness from tamarind and lime, and saltiness from fish sauce should work together.",
     "Avoid over-soaking noodles; slightly firm noodles absorb sauce better and maintain the ideal chewy texture.",
     "Cook quickly over high heat to create authentic wok hei and prevent soggy noodles.",
     "Prepare all ingredients before cooking because Pad Thai comes together very quickly in the wok."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 2,
+  "timeIsEstimated": true
 }

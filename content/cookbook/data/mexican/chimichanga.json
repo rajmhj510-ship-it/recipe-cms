@@ -2,10 +2,9 @@
   "id": 601,
   "title": "Chimichanga",
   "category": "Mexican",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 8 min (estimated)",
+  "difficulty": "Medium",
   "image": "assets/images/mexican/chimichanga.jpg",
-
   "ingredients": [
     {
       "title": "For the Filling:",
@@ -47,7 +46,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Filling",
@@ -81,10 +79,13 @@
       ]
     }
   ],
-
   "chefTips": [
     "For extra flavor, marinate the chicken in lime juice, garlic, and spices before cooking.",
     "To reduce oil absorption, lightly brush with oil and bake at 400°F for 15–20 minutes instead of deep-frying.",
     "Use high-quality tortillas; fresh, large flour tortillas hold the filling better."
-  ]
+  ],
+  "prepTime": 5,
+  "cookTime": 3,
+  "timeIsEstimated": true,
+  "description": "Chimichanga is a mexican recipe featuring cooked, sautéed onions and bell peppers, and cloves garlic. It is fried using the ingredients and steps provided in this recipe."
 }

@@ -1,13 +1,11 @@
 {
-  "id": "803",
+  "id": 803,
   "title": "Green Curry Paste (Nam Prik Gaeng Kiew Wan)",
   "description": "Green Curry Paste (Nam Prik Gaeng Kiew Wan) is a classic Thai curry paste made with fresh green chilies, fragrant herbs, roasted spices, and shrimp paste. It is the foundation of authentic Thai green curry, offering a vibrant color, fresh aroma, and balanced heat.",
-
   "category": "Thai",
   "time": "30 min",
   "difficulty": "Medium",
   "image": "assets/images/thai/nam-prik-gaeng-kiew-wan.jpg",
-
   "ingredients": [
     {
       "title": "Spices (dry-roasted)",
@@ -39,7 +37,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Method",
@@ -50,7 +47,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Storage",
     "items": [
@@ -59,12 +55,14 @@
       "About ½ cup, suitable for 2–3 dishes."
     ]
   },
-
   "chefTips": [
     "Use the freshest green chilies for the brightest color.",
     "Thai sweet basil adds a deeper herbal aroma.",
     "A mortar and pestle produces the most authentic texture.",
     "Adjust the number of Thai chilies to control heat.",
     "Freeze in small portions for convenient cooking."
-  ]
+  ],
+  "prepTime": 18,
+  "cookTime": 2,
+  "timeIsEstimated": true
 }

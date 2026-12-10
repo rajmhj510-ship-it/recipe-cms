@@ -1,12 +1,10 @@
 {
-  "id": 507,
   "title": "Authentic Nepali Mustang Aloo",
   "description": "Mustang Aloo is a traditional Nepali potato dish from the high-altitude Mustang region, famous for its bold Himalayan flavors. Made with locally grown potatoes, mustard oil, timur, garlic, and aromatic spices, this dish delivers a perfect balance of crispy texture, spicy heat, and earthy mountain flavors.",
   "category": "Nepali",
   "time": "40 min",
   "difficulty": "Easy",
   "image": "assets/images/nepali/mustang-aloo.jpg",
-
   "ingredients": [
     {
       "title": "For the Potatoes",
@@ -47,7 +45,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Potatoes",
@@ -90,7 +87,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -100,12 +96,14 @@
       "Serve as a rustic side dish for a Nepali mountain-style meal."
     ]
   },
-
   "chefTips": [
     "Use firm potatoes like Mustang potatoes because they hold their shape and become crispy outside.",
     "Mustard oil should be heated properly before cooking to remove its raw pungency.",
     "Timur is the signature spice that gives authentic Nepali mountain flavor.",
     "Keep potato pieces slightly large to achieve a rustic traditional texture.",
     "For deeper flavor, rest the cooked Mustang Aloo for 10–15 minutes before serving."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 10,
+  "timeIsEstimated": true
 }

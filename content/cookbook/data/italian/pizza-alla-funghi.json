@@ -1,13 +1,11 @@
 {
-  "id": "907",
+  "id": 907,
   "title": "Pizza alla Funghi (Mushroom Pizza)",
   "description": "Pizza alla Funghi (Mushroom Pizza)",
-
   "category": "Italian",
   "time": "2 hr",
   "difficulty": "Medium",
   "image": "assets/images/italian/pizza-alla-funghi.jpg",
-
   "ingredients": [
     {
       "title": "Dough (Classic Neapolitan Style)",
@@ -40,7 +38,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Dough",
@@ -85,7 +82,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Yield",
     "items": [
@@ -93,11 +89,13 @@
       "Serves: 2"
     ]
   },
-
   "chefTips": [
     "Mushroom mix: Porcini add earthiness, cremini for body, champignon for freshness.",
     "Cheese balance: Avoid overloading mozzarella—less is more for proper melt and flavor clarity.",
     "Stone-baking: A hot stone or steel ensures authentic restaurant-quality blistered crust.",
     "Pairing: Best enjoyed with a glass of Chianti or Barbera red wine."
-  ]
+  ],
+  "prepTime": 10,
+  "cookTime": 11,
+  "timeIsEstimated": true
 }

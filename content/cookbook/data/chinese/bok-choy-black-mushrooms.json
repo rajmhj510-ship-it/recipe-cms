@@ -1,11 +1,10 @@
 {
-  "id": "223",
+  "id": 223,
   "title": "Bok Choy with Black Mushrooms",
   "category": "Chinese",
-  "time": "",
-  "difficulty": "",  
+  "time": "Approx. 18 min (estimated)",
+  "difficulty": "Medium",
   "image": "assets/images/chinese/bok-choy-black-mushrooms.jpg",
- 
   "ingredients": [
     {
       "title": "Main",
@@ -82,5 +81,9 @@
     "Ensure high heat stir-frying to preserve color and crunch.",
     "Mushroom soaking liquid can be used to enhance the umami depth of the sauce.",
     "For a luxury version, drizzle a few drops of sesame oil or add a touch of Shaoxing wine while stir-frying."
-  ]
+  ],
+  "prepTime": 16,
+  "cookTime": 2,
+  "timeIsEstimated": true,
+  "description": "Bok Choy with Black Mushrooms is a chinese recipe featuring baby bok choy, –15 dried black mushrooms, and vegetable or peanut oil. It is stir-fried using the ingredients and steps provided in this recipe."
 }

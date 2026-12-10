@@ -1,10 +1,9 @@
 {
-  "id": 420,
   "title": "Chicken Tikka",
   "category": "Indian",
   "image": "assets/images/indian/chicken-tikka.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 46 min (estimated)",
+  "difficulty": "Medium",
   "servings": "Serves: 4–6",
   "ingredients": [
     {
@@ -71,5 +70,9 @@
     "Boneless thighs are juicier than breast meat.",
     "Using mustard oil in marinade gives authentic North Indian flavor.",
     "For smoky aroma, do a dhungar (charcoal smoke infusion) before serving"
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 26,
+  "timeIsEstimated": true,
+  "description": "Chicken Tikka is a indian recipe featuring Chicken : 800g, Thick yogurt : 250g, and Ginger-garlic paste: 2 tbsp. It is roasted using the ingredients and steps provided in this recipe."
 }

@@ -1,13 +1,11 @@
 {
-  "id": "510",
+  "id": 510,
   "title": "Idiyappam (String Hoppers)",
   "description": "is a traditional South Indian (especially Kerala & Tamil Nadu) and Sri Lankan dish made from rice flour",
-
   "category": "Indian",
   "time": "30 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/idiyappam.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients (Serves 4)",
@@ -20,7 +18,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prepare the Dough",
@@ -63,12 +60,14 @@
       ]
     }
   ],
-
   "chefTips": [
     "Use idiyappam flour (rice roasted and ground extra fine) instead of regular rice flour.",
     "Always use boiling hot water; lukewarm water won’t bind properly.",
     "Knead quickly but gently – over-kneading makes the idiyappam dense.",
     "For an elegant plating, twist idiyappam strands into neat bird’s nest–style spirals.",
     "Serve immediately; idiyappam tends to dry out if left uncovered."
-  ]
+  ],
+  "prepTime": 12,
+  "cookTime": 9,
+  "timeIsEstimated": true
 }

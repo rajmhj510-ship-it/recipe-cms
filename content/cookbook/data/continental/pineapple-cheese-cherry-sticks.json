@@ -1,13 +1,11 @@
 {
-  "id": "327",
+  "id": 327,
   "title": "Pineapple, Cheese & Cherry Sticks",
   "description": "Pineapple, Cheese & Cherry Sticks are a classic Continental canapé featuring juicy pineapple, mild cheese, and bright maraschino cherries. Quick to prepare and visually appealing, they make an ideal appetizer for buffets, cocktail parties, and festive occasions.",
-
   "category": "Continental",
   "time": "15 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/pineapple-cheese-&-cherry-sticks.jpg",
-
   "ingredients": [
     {
       "title": "For the Canapés",
@@ -28,7 +26,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Ingredients",
@@ -61,7 +58,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -70,11 +66,13 @@
       "Garnish with microgreens or edible flowers for an elegant presentation."
     ]
   },
-
   "chefTips": [
     "Pat the pineapple dry to prevent the cheese from becoming slippery.",
     "Use smoked cheese for a deeper flavor.",
     "For a gourmet twist, briefly torch the cheese surface before skewering.",
     "Assemble shortly before serving to maintain freshness and appearance."
-  ]
+  ],
+  "prepTime": 90,
+  "cookTime": 0,
+  "timeIsEstimated": true
 }

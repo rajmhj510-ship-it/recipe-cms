@@ -67,5 +67,9 @@
     "Texture: Chenna must be silky; kneading is key.",
     "Flavors: Infuse with saffron, rose, or even seasonal fruit (mango, strawberry puree) for gourmet variations.",
     "Presentation: Serve on a chilled plate, garnished with silver leaf, microgreens, or edible flowers for a restaurant-style finish."
-  ]
+  ],
+  "prepTime": 30,
+  "cookTime": 20,
+  "timeIsEstimated": true,
+  "description": "Classic Bengali Sandesh is a indian recipe featuring Full-fat cow’s milk, Fresh lemon juice, and Powdered sugar. It is boiled using the ingredients and steps provided in this recipe."
 }

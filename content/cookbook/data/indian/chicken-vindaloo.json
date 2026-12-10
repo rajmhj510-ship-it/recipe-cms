@@ -3,7 +3,6 @@
   "title": "Chicken Vindaloo (Goan-Style)",
   "category": "Indian",
   "image": "assets/images/indian/chicken-vindaloo.jpg",
-
   "ingredients": [
     {
       "title": "For the Marinade",
@@ -44,7 +43,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Marinate the Chicken",
@@ -86,11 +84,16 @@
       ]
     }
   ],
-
   "chefTips": [
     "Caramelized onions + coconut: gives a deep, luxurious flavor without heaviness.",
     "Vinegar punch: Goan-style vindaloo always has a sharp but balanced tang.",
     "Low, slow simmer: ensures chicken stays juicy and absorbs the masala fully.",
     "Optional finishing oil drizzle: a teaspoon of ghee on top just before serving adds that restaurant finish."
-  ]
+  ],
+  "prepTime": 5,
+  "cookTime": 58,
+  "timeIsEstimated": true,
+  "description": "Chicken Vindaloo (Goan-Style) is a indian recipe featuring chicken, Goan-style vinegar, and turmeric powder. It is simmered using the ingredients and steps provided in this recipe.",
+  "difficulty": "Hard",
+  "time": "Approx. 63 min (estimated)"
 }

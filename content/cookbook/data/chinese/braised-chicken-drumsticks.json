@@ -3,9 +3,8 @@
   "title": "Braised Chicken Drumsticks",
   "category": "Chinese",
   "time": "45 min",
-  "difficulty": "",
+  "difficulty": "Hard",
   "image": "assets/images/chinese/braised-chicken-drumsticks.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients (4 servings / 8 drumsticks)",
@@ -45,7 +44,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Marinate the Chicken",
@@ -93,12 +91,15 @@
       ]
     }
   ],
-
   "chefTips": [
     "Use bone-in chicken: Gives better flavor and moistness.",
     "Caramelize sugar properly: Adds depth of color and a subtle sweetness.",
     "Low and slow braising: Ensures tender, juicy meat.",
     "Finish with sesame oil: Adds that signature Chinese aroma.",
     "Optional: Add a few dried chili peppers or star anise during braising for aromatic complexity."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 32,
+  "timeIsEstimated": true,
+  "description": "Braised Chicken Drumsticks is a chinese recipe featuring chicken drumsticks, vegetable oil, and slices fresh ginger. It is stir-fried using the ingredients and steps provided in this recipe."
 }

@@ -1,13 +1,11 @@
 {
-  "id": "377",
+  "id": 377,
   "title": "Cream of Mushroom Soup",
   "description": "A rich and velvety Continental soup made with fresh mushrooms, aromatics, cream, and stock, finished with elegant garnishes for a classic restaurant-style presentation.",
-
   "category": "Continental",
   "time": "30 min",
-  "difficulty": "Moderate",
+  "difficulty": "Medium",
   "image": "assets/images/continental/cream-of-mushroom-soup.jpg",
-
   "ingredients": [
     {
       "title": "For the Soup Base",
@@ -33,7 +31,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Sauté the Aromatics",
@@ -80,7 +77,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -89,10 +85,12 @@
       "Best enjoyed immediately while warm."
     ]
   },
-
   "chefTips": [
     "For deeper flavor, mix wild mushrooms (porcini, morels) with button mushrooms.",
     "Add a splash of dry white wine before adding stock for a gourmet touch.",
     "For a vegan variation, use plant-based cream and vegetable stock."
-  ]
+  ],
+  "prepTime": 9,
+  "cookTime": 15,
+  "timeIsEstimated": true
 }

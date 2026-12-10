@@ -1,13 +1,11 @@
 {
-  "id": "380",
+  "id": 380,
   "title": "Chicken à la Kiev",
   "description": "A classic Continental dish featuring tender chicken breast stuffed with herb butter, coated in crisp breadcrumbs, and cooked until golden with a rich molten center.",
-
   "category": "Continental",
   "time": "65 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/chicken-a-la-kiev.jpg",
-
   "ingredients": [
     {
       "title": "For the Herb Butter Filling (Beurre Maître d’Hôtel)",
@@ -34,7 +32,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Compound Butter",
@@ -73,7 +70,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -83,11 +79,13 @@
       "Garnish with microgreens and a lemon wedge for brightness."
     ]
   },
-
   "chefTips": [
     "Seal well: Any gaps in the chicken will cause the butter to leak during cooking.",
     "Freeze before frying: This helps keep the butter intact and ensures a perfect molten center.",
     "Double-crumbing ensures a crisp, restaurant-style crust.",
     "Use clarified butter for finishing—it adds richness and a golden sheen."
-  ]
+  ],
+  "prepTime": 30,
+  "cookTime": 6,
+  "timeIsEstimated": true
 }

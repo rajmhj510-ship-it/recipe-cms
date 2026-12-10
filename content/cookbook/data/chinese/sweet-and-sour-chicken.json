@@ -2,10 +2,9 @@
   "id": 215,
   "title": "Sweet and Sour Chicken",
   "category": "Chinese",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 29 min (estimated)",
+  "difficulty": "Medium",
   "image": "assets/images/chinese/sweet-and-sour-chicken.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients",
@@ -40,7 +39,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Chicken",
@@ -83,11 +81,14 @@
       ]
     }
   ],
-
   "chefTips": [
     "Use chicken thighs for juicier meat.",
     "Fry chicken twice for extra crispiness.",
     "Don’t overcook vegetables—they should remain vibrant and crunchy.",
     "Balance sweetness and tanginess by adjusting sugar and vinegar to taste."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 9,
+  "timeIsEstimated": true,
+  "description": "Sweet and Sour Chicken is a chinese recipe featuring boneless chicken breast or thighs, large egg, and cornstarch. It is stir-fried using the ingredients and steps provided in this recipe."
 }

@@ -1,13 +1,11 @@
 {
-  "id": "519",
+  "id": 519,
   "title": "Curd Rice (Thayir Sadam)",
   "description": "Curd Rice (Thayir Sadam) is a comforting South Indian rice dish made with cooked rice, fresh curd, and a flavorful tempering of spices. Creamy, refreshing, and easy to digest, it is often served as the final course of a traditional meal.",
-
   "category": "Indian",
   "time": "30 min",
   "difficulty": "Easy",
   "image": "assets/images/indian/curd-rice.jpg",
-
   "ingredients": [
     {
       "title": "For the Rice",
@@ -50,7 +48,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1: Cook the Rice",
@@ -88,7 +85,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -97,12 +93,14 @@
       "Pairs well with mango pickle, fried chilies, or potato fry."
     ]
   },
-
   "chefTips": [
     "Use freshly homemade curd for best flavor.",
     "Slightly warm the rice before mixing with curd so it absorbs the yogurt evenly.",
     "Tempering in ghee gives a richer aroma than oil.",
     "Garnishes like pomegranate and lightly fried curry leaves add visual appeal.",
     "Serve with pickle or papad for a complete meal."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 28,
+  "timeIsEstimated": true
 }

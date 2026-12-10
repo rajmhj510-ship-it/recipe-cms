@@ -1,13 +1,11 @@
 {
-  "id": "919",
+  "id": 919,
   "title": "Chicken Parmigiana",
   "description": "Chicken Parmigiana is a beloved Italian-American classic featuring tender breaded chicken breasts, crispy on the outside and topped with rich San Marzano tomato sauce, fresh mozzarella, and Parmesan cheese. Baked until golden and bubbling, this restaurant-quality dish is comforting, flavorful, and perfect when served with pasta or crusty bread.",
-
   "category": "Italian",
   "time": "1 hr",
   "difficulty": "Medium",
   "image": "assets/images/italian/chicken-parmigiana.jpg",
-
   "ingredients": [
     {
       "title": "Chicken",
@@ -47,7 +45,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Chicken",
@@ -100,7 +97,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -109,11 +105,13 @@
       "Finish with extra grated Parmesan and fresh basil for restaurant-style presentation."
     ]
   },
-
   "chefTips": [
     "Breadcrumbs: Use fresh, panko-style Italian breadcrumbs for a crispier crust. Toast them lightly before breading.",
     "Chicken: Pounding ensures even cooking and tenderness.",
     "Cheese: Fresh mozzarella gives creamy, melty perfection. Avoid pre-shredded mozzarella—it has anti-caking agents that affect melt.",
     "Sauce: San Marzano tomatoes give authentic Italian flavor. Simmer slowly for depth."
-  ]
+  ],
+  "prepTime": 5,
+  "cookTime": 41,
+  "timeIsEstimated": true
 }

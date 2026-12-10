@@ -4,7 +4,7 @@
   "category": "Indian",
   "image": "assets/images/indian/mint-chutney.jpg",
   "time": "10 min",
-  "difficulty": "",
+  "difficulty": "Medium",
   "servings": "Yield: 1 cup",
   "ingredients": [
     {
@@ -75,5 +75,9 @@
     "Balance: Lemon provides acidity, sugar balances mint bitterness, and roasted cumin adds earthy depth.",
     "Creamy variation: For chaat or street-food applications, mix the chutney with an equal amount of yogurt for a milder, creamier dip.",
     "Storage: Avoid reactive metal containers; glass or food-grade plastic is preferable for storing fresh chutney."
-  ]
+  ],
+  "prepTime": 16,
+  "cookTime": 0,
+  "timeIsEstimated": true,
+  "description": "Mint Chutney (Pudina Chutney) is a indian recipe featuring Fresh mint leaves, Fresh coriander leaves, and Green chilies. It is roasted using the ingredients and steps provided in this recipe."
 }

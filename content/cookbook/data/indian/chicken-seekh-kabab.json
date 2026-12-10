@@ -3,8 +3,8 @@
   "title": "Chicken Seekh Kabab",
   "category": "Indian",
   "image": "assets/images/indian/chicken-seekh-kabab.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 26 min (estimated)",
+  "difficulty": "Hard",
   "servings": "Yield: 8–10 kababs",
   "ingredients": [
     {
@@ -117,5 +117,9 @@
     "Resting: Chilling the mixture allows the flavors to develop and makes shaping easier.",
     "Cooking: Avoid overcooking chicken seekh kababs, as they can become dry.",
     "Skewers: If using wooden skewers, soak them in water for 30 minutes before cooking to reduce the risk of burning."
-  ]
+  ],
+  "prepTime": 9,
+  "cookTime": 17,
+  "timeIsEstimated": true,
+  "description": "Chicken Seekh Kabab is a indian recipe featuring Chicken mince, Onion, and Ginger-garlic paste. It is roasted using the ingredients and steps provided in this recipe."
 }

@@ -2,10 +2,9 @@
   "id": 217,
   "title": "Soft Fried Chicken with Hot Bean Sauce",
   "category": "Chinese",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 22 min (estimated)",
+  "difficulty": "Medium",
   "image": "assets/images/chinese/soft-fried-chicken-with-hot-bean-sauce.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken",
@@ -40,7 +39,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Marinate the Chicken",
@@ -88,11 +86,14 @@
       ]
     }
   ],
-
   "chefTips": [
     "Soft chicken texture: Marinate with egg white and cornstarch to get silky, tender restaurant-style mouthfeel.",
     "Control spice: Doubanjiang is very salty and spicy — adjust according to taste.",
     "Double frying: Fry chicken twice (160°C then 180°C) for extra crispiness outside while keeping inside soft.",
     "Sauce consistency: It should cling lightly to the chicken. If too thin, add ½ tsp cornstarch slurry."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 2,
+  "timeIsEstimated": true,
+  "description": "Soft Fried Chicken with Hot Bean Sauce is a chinese recipe featuring chicken breast or thigh, Shaoxing wine, and light soy sauce. It is stir-fried using the ingredients and steps provided in this recipe."
 }

@@ -1,13 +1,11 @@
 {
-  "id": "376",
+  "id": 376,
   "title": "Buffalo Wings",
   "description": "Classic crispy Buffalo Wings made using the double-fry technique and tossed in a rich buttery hot sauce. Served with blue cheese dressing, celery, and carrot sticks for the authentic restaurant-style experience.",
-
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/buffalo-wings.jpg",
-
   "ingredients": [
     {
       "title": "For the Wings",
@@ -48,7 +46,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Dry and Season the Wings",
@@ -85,7 +82,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -94,12 +90,14 @@
       "Serve immediately while hot and crispy."
     ]
   },
-
   "chefTips": [
     "Pat wings completely dry before seasoning for maximum crispiness.",
     "Double-frying gives the restaurant-level crispy texture without overcooking the meat.",
     "Balance the sauce by adding more butter for a milder flavor or more hot sauce for extra heat.",
     "Use clarified butter for an extra smooth, glossy sauce.",
     "After saucing, flash the wings in a 425°F (220°C) oven for 2 minutes to lock in the glaze."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 11,
+  "timeIsEstimated": true
 }

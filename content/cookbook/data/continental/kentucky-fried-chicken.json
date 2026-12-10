@@ -1,13 +1,11 @@
 {
-  "id": "350",
+  "id": 350,
   "title": "Kentucky Fried Chicken",
   "description": "Kentucky Fried Chicken is a classic Continental-style crispy fried chicken featuring tender, buttermilk-marinated chicken coated in a flavorful seasoned crust and deep-fried until perfectly golden. Served with creamy mashed potatoes, charred vegetables, and a spiced aioli, it delivers a refined restaurant-quality dining experience.",
-
   "category": "Continental",
   "time": "50 min (plus marination)",
   "difficulty": "Medium",
   "image": "assets/images/continental/kentucky-fried-chicken.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken Marinade",
@@ -58,7 +56,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Marinate the Chicken",
@@ -105,7 +102,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -115,12 +111,14 @@
       "Pair with Chardonnay, sparkling wine, or iced lemonade."
     ]
   },
-
   "chefTips": [
     "Double dredge the chicken by dipping it back into the buttermilk and flour for an extra crispy crust.",
     "Maintain the oil temperature between 165–170°C to ensure even cooking and a crisp coating.",
     "Drain fried chicken on a wire rack instead of paper towels to preserve its crunch.",
     "Allow the chicken to marinate overnight for maximum tenderness and flavor.",
     "Serve immediately after frying for the best texture and restaurant-quality presentation."
-  ]
+  ],
+  "prepTime": 28,
+  "cookTime": 36,
+  "timeIsEstimated": true
 }

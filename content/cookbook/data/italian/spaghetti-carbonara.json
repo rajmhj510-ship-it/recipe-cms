@@ -1,13 +1,11 @@
 {
-  "id": "912",
+  "id": 912,
   "title": "Spaghetti Carbonara",
   "description": "Spaghetti Carbonara is one of Rome’s most iconic pasta dishes, celebrated for its rich yet simple combination of eggs, Pecorino Romano, guanciale, and freshly cracked black pepper. Made without cream, authentic Carbonara relies on proper technique to create a silky, glossy sauce that perfectly coats every strand of spaghetti.",
-
   "category": "Italian",
   "time": "25 min",
   "difficulty": "Medium",
   "image": "assets/images/italian/spaghetti-carbonara.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients",
@@ -22,7 +20,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Guanciale",
@@ -64,7 +61,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -73,12 +69,14 @@
       "Pair with crusty Italian bread and a fresh green salad."
     ]
   },
-
   "chefTips": [
     "Guanciale is key – it gives authentic depth of flavor that pancetta cannot match.",
     "Never add cream – true Roman carbonara relies on eggs, cheese, and technique.",
     "Control the heat – emulsify off the flame to avoid scrambled eggs.",
     "Use Pecorino Romano – its sharpness balances the richness.",
     "Work fast – the sauce should be silky, not clumpy."
-  ]
+  ],
+  "prepTime": 14,
+  "cookTime": 1,
+  "timeIsEstimated": true
 }

@@ -5,7 +5,6 @@
   "time": "2 hrs 15 min",
   "difficulty": "Medium",
   "image": "assets/images/turkish/hunkar-begendi.jpg",
-
   "ingredients": [
     {
       "title": "Lamb Stew",
@@ -46,7 +45,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Eggplant",
@@ -98,7 +96,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Ottoman-Style Presentation",
     "items": [
@@ -109,7 +106,6 @@
       "A simple shepherd salad with tomato, cucumber, onion, and herbs makes a refreshing accompaniment."
     ]
   },
-
   "chefTips": [
     "Char the eggplant thoroughly—the smoky flavor is the defining character of the dish.",
     "Drain the roasted eggplant well before making the purée so it does not become watery.",
@@ -119,5 +115,8 @@
     "Add the cheese gradually and stir continuously to create a silky, glossy purée.",
     "Do not overpower the eggplant with spices; its smoky flavor should remain the star.",
     "Serve immediately after plating for the best contrast between the hot lamb and creamy eggplant."
-  ]
+  ],
+  "prepTime": 5,
+  "cookTime": 126,
+  "timeIsEstimated": true
 }

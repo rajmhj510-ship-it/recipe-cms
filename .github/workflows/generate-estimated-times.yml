@@ -1,0 +1,37 @@
+name: Generate estimated recipe times
+
+on:
+  push:
+    branches:
+      - feat/estimated-recipe-prep-cook-times
+    paths:
+      - scripts/estimate-recipe-times.mjs
+
+permissions:
+  contents: write
+
+jobs:
+  estimate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out feature branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Generate missing estimates
+        run: node scripts/estimate-recipe-times.mjs --write
+      - name: Commit generated recipe JSON values
+        run: |
+          if [ -z "$(git status --porcelain -- content/cookbook/data)" ]; then
+            echo "No recipe timing changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/cookbook/data
+          git commit -m "data: add estimated recipe preparation and cook times"
+          git push

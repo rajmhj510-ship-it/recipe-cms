@@ -1,13 +1,11 @@
 {
-  "id": "378",
+  "id": 378,
   "title": "Egg Mayonnaise",
   "description": "A classic Continental appetizer featuring perfectly cooked eggs served with silky homemade mayonnaise, finished with capers, herbs, and elegant garnishes for a refined restaurant-style presentation.",
-
   "category": "Continental",
   "time": "30 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/egg-mayonnaise.jpg",
-
   "ingredients": [
     {
       "title": "For the Eggs",
@@ -41,7 +39,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Cook the Eggs",
@@ -81,7 +78,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -90,11 +86,13 @@
       "Accompany with a crisp green salad for a light meal."
     ]
   },
-
   "chefTips": [
     "Add a splash of vinegar to the boiling water — it helps prevent egg whites from seeping if any shells crack.",
     "The mayonnaise should coat a spoon and hold a soft peak — silky, not greasy.",
     "For a luxurious finish, whisk in a few drops of truffle oil or lemon zest.",
     "Try variations such as smoked salmon, caviar, or herbed mayonnaise for an elevated presentation."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 28,
+  "timeIsEstimated": true
 }

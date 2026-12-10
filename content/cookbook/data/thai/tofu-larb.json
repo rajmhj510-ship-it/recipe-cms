@@ -6,7 +6,6 @@
   "time": "20 min",
   "difficulty": "Easy",
   "image": "assets/images/thai/tofu-larb.jpg",
-
   "ingredients": [
     {
       "title": "For the Tofu & Larb Base",
@@ -40,7 +39,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Tofu",
@@ -75,7 +73,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -84,12 +81,14 @@
       "Garnish with extra toasted rice powder and fresh herbs for a restaurant-style presentation."
     ]
   },
-
   "chefTips": [
     "Make authentic toasted rice powder by dry-toasting sticky rice until golden and grinding it into a coarse powder for a nutty aroma.",
     "Use roasted chili flakes instead of raw chili powder for deeper flavor and a more balanced heat.",
     "Keep tofu slightly crisp before mixing with herbs to create the ideal texture contrast.",
     "Add fresh herbs at the end and toss lightly to preserve their fragrance.",
     "A great larb should balance spicy, sour, salty, and lightly sweet flavors rather than overpowering heat."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 7,
+  "timeIsEstimated": true
 }

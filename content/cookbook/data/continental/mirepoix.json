@@ -1,13 +1,11 @@
 {
-  "id": "385",
+  "id": 385,
   "title": "Mirepoix",
   "description": "A classic French aromatic vegetable base made from onion, carrot, and celery, used to build depth of flavor in stocks, soups, sauces, stews, braises, and roasts.",
-
   "category": "Continental",
   "time": "15 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/mirepoix.jpg",
-
   "ingredients": [
     {
       "title": "Classic Mirepoix",
@@ -19,7 +17,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Vegetables",
@@ -44,11 +41,13 @@
       ]
     }
   ],
-
   "chefTips": [
     "Maintain the classic French 2:1:1 ratio of onion, carrot, and celery for balanced flavor.",
     "Sweat the vegetables gently to extract sweetness without browning.",
     "Cut all vegetables into uniform pieces for even cooking and flavor extraction.",
     "Pair mirepoix with a bouquet garni for authentic Continental and French cooking."
-  ]
+  ],
+  "prepTime": 12,
+  "cookTime": 8,
+  "timeIsEstimated": true
 }

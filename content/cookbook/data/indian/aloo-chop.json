@@ -1,10 +1,9 @@
 {
-  "id": 418,
   "title": "Aloo Chop",
   "category": "Indian",
   "image": "assets/images/indian/aloo-chop.jpg",
   "time": "25 minutes",
-  "difficulty": "",
+  "difficulty": "Hard",
   "servings": "Yield: 12–15 chops",
   "ingredients": [
     {
@@ -86,5 +85,9 @@
     "For a smokier, street-style flavor, add a pinch of black salt to the filling.",
     "Using panch phoron makes this distinctly Bengali, but you can use cumin seeds for a simpler version.",
     "Control oil temperature — too low and the chops absorb oil; too high and the exterior burns before the inside heats."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 4,
+  "timeIsEstimated": true,
+  "description": "Aloo Chop is a indian recipe featuring potatoes, ½ tbsp mustard oil, and panch phoron. It is stir-fried using the ingredients and steps provided in this recipe."
 }

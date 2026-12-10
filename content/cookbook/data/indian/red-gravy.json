@@ -5,7 +5,6 @@
   "time": "90 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/red-gravy.jpg",
-
   "ingredients": [
     {
       "title": "Main Ingredients",
@@ -42,7 +41,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Roast & Blend Tomatoes",
@@ -90,7 +88,6 @@
       ]
     }
   ],
-
   "chefTips": [
     "Cook onions slowly and patiently for maximum flavor depth.",
     "Replace part of the oil with ghee for a richer restaurant-style taste.",
@@ -100,5 +97,9 @@
     "Refrigerate for 3–4 days in an airtight container.",
     "Freeze for up to 1 month in portion-sized containers or ice-cube trays.",
     "Use as a base for paneer, chicken, vegetable, kofta, or curry dishes."
-  ]
+  ],
+  "prepTime": 5,
+  "cookTime": 13,
+  "timeIsEstimated": true,
+  "description": "Red Gravy is a indian recipe featuring Tomatoes, Onions, and Ginger-garlic paste. It is simmered using the ingredients and steps provided in this recipe."
 }

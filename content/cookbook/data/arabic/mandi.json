@@ -2,12 +2,10 @@
   "id": 118,
   "title": "Mandi – Spiced Rice with Meat",
   "description": "Mandi is a traditional Yemeni Arabic dish made with fragrant basmati rice and tender slow-cooked chicken or lamb, infused with aromatic spices and finished with a signature charcoal-smoked aroma. It is a celebratory dish known for its depth of flavor and restaurant-style presentation.",
-
   "category": "Arabic",
   "time": "3 hr",
   "difficulty": "Hard",
   "image": "assets/images/arabic/mandi.jpg",
-
   "ingredients": [
     {
       "title": "For the Meat (Chicken or Lamb)",
@@ -57,22 +55,17 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Method",
       "steps": [
         "1. Prepare the Meat:\n• Rub chicken or lamb with 2 tbsp spice mix and salt. Marinate at least 1 hour.\n• Heat ghee in a large pot and sauté onions, garlic, and tomatoes until golden.\n• Add whole spices, dried lime, and meat. Sear until browned.\n• Add water, bring to boil, skim impurities, then simmer until tender (45 min chicken, ~2 hrs lamb).\n• Remove meat and reserve strained stock.",
-
         "2. Cook the Rice:\n• Heat ghee in a wide pot and sauté onions until golden.\n• Add garlic, whole spices, and soaked rice. Stir gently.\n• Pour in hot stock, add 1 tbsp spice mix, and salt.\n• Cover and cook on low heat for 15–20 minutes until fluffy.",
-
         "3. Final Smoking (Dum Technique):\n• Place cooked meat over rice.\n• Heat charcoal until red hot and place in a small foil cup on rice.\n• Drizzle ghee over charcoal and immediately cover tightly.\n• Let smoke infuse for 10–15 minutes.",
-
         "4. Garnish & Serve:\n• Fluff rice gently and arrange meat on top.\n• Drizzle saffron milk.\n• Garnish with fried nuts and raisins.\n• Serve hot with tomato chutney or yogurt."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -82,12 +75,14 @@
       "Serve as a centerpiece dish for gatherings"
     ]
   },
-
   "chefTips": [
     "Use aged basmati rice for best fluffy texture.",
     "Lamb shoulder adds richer, deeper flavor than lean cuts.",
     "Charcoal smoking (dum) is essential for authentic restaurant aroma.",
     "Do not over-stir rice to maintain grain separation.",
     "Ghee enhances aroma and traditional authenticity."
-  ]
+  ],
+  "prepTime": 13,
+  "cookTime": 183,
+  "timeIsEstimated": true
 }

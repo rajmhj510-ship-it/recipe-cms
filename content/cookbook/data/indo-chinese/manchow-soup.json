@@ -1,13 +1,11 @@
 {
-  "id": "1004",
+  "id": 1004,
   "title": "Manchow Soup",
   "description": "Manchow Soup is a popular Indo-Chinese restaurant-style soup packed with finely chopped vegetables, aromatic garlic, ginger, green chilies, soy sauce, and chili sauce. A lightly thickened savory broth is finished with spring onions, crispy fried garlic, and crunchy fried noodles for the signature contrast of textures and flavors.",
-
   "category": "Indo-Chinese",
   "time": "30 min",
   "difficulty": "Medium",
   "image": "assets/images/indo-chinese/manchow-soup.jpg",
-
   "ingredients": [
     {
       "title": "For the Soup Base",
@@ -44,7 +42,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Vegetables",
@@ -107,7 +104,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -117,7 +113,6 @@
       "Serve in warm bowls to maintain the soup's temperature."
     ]
   },
-
   "chefTips": [
     "Keep the vegetables slightly crunchy; overcooking will make the soup lose its characteristic texture.",
     "Use a flavorful homemade stock instead of water whenever possible for greater depth.",
@@ -126,5 +121,8 @@
     "Fry the garlic carefully and remove it as soon as it turns golden, as it continues cooking briefly after removal.",
     "Add crispy noodles only at the time of serving so they retain their texture.",
     "For a spicier restaurant-style version, replace or supplement the chili sauce with Schezwan sauce."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 3,
+  "timeIsEstimated": true
 }

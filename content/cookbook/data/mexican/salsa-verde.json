@@ -5,7 +5,6 @@
   "time": "20 min",
   "difficulty": "Easy",
   "image": "assets/images/mexican/salsa-verde.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients (serves 6–8)",
@@ -23,7 +22,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Roast or Boil the Tomatillos & Chilies",
@@ -54,12 +52,15 @@
       ]
     }
   ],
-
   "chefTips": [
     "Choose firm, bright green tomatillos for best flavor.",
     "Roasting reduces acidity and adds depth.",
     "Serrano chiles increase heat; remove seeds for milder version.",
     "Add cilantro at the end to preserve color and freshness.",
     "Oil makes the sauce more restaurant-style and smooth."
-  ]
+  ],
+  "prepTime": 16,
+  "cookTime": 16,
+  "timeIsEstimated": true,
+  "description": "Salsa Verde (Green Sauce) is a mexican recipe featuring tomatillos, –3 serrano chiles, and small white onion. It is roasted using the ingredients and steps provided in this recipe."
 }

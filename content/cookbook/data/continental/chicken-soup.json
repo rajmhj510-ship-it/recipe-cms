@@ -1,13 +1,11 @@
 {
-  "id": "379",
+  "id": 379,
   "title": "Chicken Soup",
   "description": "A classic Continental chicken soup made with a clear homemade stock, tender shredded chicken, and delicate vegetables. Light, refined, and perfect as a comforting starter or light main course.",
-
   "category": "Continental",
   "time": "95 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/chicken-soup.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken Stock (Base)",
@@ -45,7 +43,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Chicken Stock",
@@ -79,7 +76,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -88,12 +84,14 @@
       "Enjoy as a light main course or elegant starter."
     ]
   },
-
   "chefTips": [
     "A crystal-clear stock is the hallmark of a professional Continental soup.",
     "Clarity and depth of flavor define Continental soups — avoid over-seasoning.",
     "Use fresh herbs only; dried herbs dull the refined flavor profile.",
     "A dash of sherry or white wine before serving adds sophistication.",
     "For a luxury variant, add a poached quail egg or a few drops of truffle oil just before serving."
-  ]
+  ],
+  "prepTime": 15,
+  "cookTime": 74,
+  "timeIsEstimated": true
 }

@@ -1,13 +1,11 @@
 {
-  "id": "354",
+  "id": 354,
   "title": "French Onion Soup (Soupe à l’Oignon Gratinée)",
   "description": "French Onion Soup (Soupe à l’Oignon Gratinée) is a classic French Continental soup made with slowly caramelized onions simmered in rich beef stock, finished with toasted baguette slices topped with Gruyère cheese and broiled until golden and bubbling.",
-
   "category": "Continental",
   "time": "1 hr 30 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/french-onion-soup.jpg",
-
   "ingredients": [
     {
       "title": "For the Soup",
@@ -33,7 +31,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Caramelize the Onions",
@@ -68,7 +65,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -77,11 +73,13 @@
       "Enjoy with a glass of dry white wine."
     ]
   },
-
   "chefTips": [
     "Keep the heat low and steady—patience creates sweetness and depth.",
     "Serve in traditional French onion soup bowls with handles.",
     "Garnish with a small thyme sprig or a drizzle of extra virgin olive oil.",
     "Ensure cheese slightly overflows the bowl’s rim for that authentic restaurant look."
-  ]
+  ],
+  "prepTime": 18,
+  "cookTime": 68,
+  "timeIsEstimated": true
 }

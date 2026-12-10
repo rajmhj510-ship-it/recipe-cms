@@ -1,13 +1,10 @@
 {
-  "id": "348",
   "title": "Potato & Leek Soup",
   "description": "Potato & Leek Soup is a classic Continental soup featuring sweet leeks, tender potatoes, and a rich, velvety broth finished with milk and cream. Smooth, elegant, and comforting, it is ideal as a refined starter served with crispy leek garnish and fresh chives.",
-
   "category": "Continental",
   "time": "55 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/potato-&-leek-soup.jpg",
-
   "ingredients": [
     {
       "title": "For the Soup Base",
@@ -36,7 +33,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Sweat the Aromatics",
@@ -84,7 +80,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -93,12 +88,14 @@
       "Garnish with crispy leek, fresh chives, and a drizzle of herb or truffle oil for a fine dining presentation."
     ]
   },
-
   "chefTips": [
     "Sweat the leeks gently without browning to preserve their delicate sweetness and colour.",
     "Use a high-quality stock for the best depth of flavour.",
     "Blend while the soup is still hot and strain through a fine chinois for a silky-smooth texture.",
     "Do not boil after adding the milk and cream to prevent splitting.",
     "The soup base can be prepared in advance; add the milk, cream, and garnishes just before serving."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 32,
+  "timeIsEstimated": true
 }

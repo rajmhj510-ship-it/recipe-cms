@@ -1,13 +1,11 @@
 {
-  "id": "244",
+  "id": 244,
   "title": "Homemade Chinese Noodles with Stir-Fried Vegetables",
   "description": "Homemade Chinese Noodles with Stir-Fried Vegetables combines fresh hand-cut noodles with crisp colorful vegetables tossed in a savory soy and oyster sauce glaze. The noodles are kneaded, rested, rolled, and cut by hand before being quickly stir-fried over high heat for a glossy restaurant-style finish with authentic wok hei.",
-
   "category": "Chinese",
   "time": "60 min",
-  "difficulty": "Professional",
+  "difficulty": "Hard",
   "image": "assets/images/chinese/homemade-chinese-noodles-with-stir-fried-vegetables.jpg",
-
   "ingredients": [
     {
       "title": "For the Homemade Noodles",
@@ -52,7 +50,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Making the Noodle Dough",
@@ -122,7 +119,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -132,7 +128,6 @@
       "Serve immediately after stir-frying to preserve the glossy noodles and crisp vegetables."
     ]
   },
-
   "chefTips": [
     "Use high-protein flour when possible for noodles with a pleasantly chewy, elastic texture.",
     "Resting the dough is essential because it relaxes the gluten and makes rolling and cutting easier.",
@@ -142,5 +137,8 @@
     "Maintain a balance between crisp vegetables and chewy noodles by avoiding prolonged stir-frying.",
     "For additional depth, add a small splash of Shaoxing wine immediately after stir-frying the vegetables.",
     "Serve on a warm plate and garnish immediately for the best restaurant-style presentation."
-  ]
+  ],
+  "prepTime": 10,
+  "cookTime": 7,
+  "timeIsEstimated": true
 }

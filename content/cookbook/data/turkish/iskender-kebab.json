@@ -5,8 +5,7 @@
   "description": "A legendary Bursa specialty featuring thinly sliced seasoned lamb and beef over toasted pide, rich tomato sauce, silky garlic yogurt, and sizzling browned butter.",
   "time": "1 hr 30 min",
   "difficulty": "Medium",
-  "image": "assets/images/turkish/iskender-kebab.jpg",
-
+  "image": "assets/images/placeholder.png",
   "ingredients": [
     {
       "title": "Kebab Meat",
@@ -53,7 +52,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Marinate the Meat",
@@ -97,7 +95,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Restaurant-Style Presentation",
     "items": [
@@ -108,7 +105,6 @@
       "Use freshly toasted pide so it absorbs the sauce without becoming soggy."
     ]
   },
-
   "chefTips": [
     "Partially freeze the meat for 20 to 30 minutes before slicing for ultra-thin pieces.",
     "Never overcrowd the pan when searing.",
@@ -116,5 +112,8 @@
     "Use thick strained yogurt for a luxurious texture.",
     "Brown the butter gently; burnt butter will overpower the dish.",
     "Warm the plates before assembly to maintain the restaurant-quality presentation."
-  ]
+  ],
+  "prepTime": 24,
+  "cookTime": 16,
+  "timeIsEstimated": true
 }

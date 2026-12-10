@@ -1,9 +1,7 @@
 {
-  "id": 500,
   "title": "Chicken Tandoori",
   "category": "Indian",
   "image": "assets/images/indian/chicken-tandoori.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken",
@@ -38,7 +36,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prep the Chicken",
@@ -77,12 +74,17 @@
       ]
     }
   ],
-
   "chefTips": [
     "Yogurt: Thick, unsweetened yogurt ensures a creamy, flavorful marinade.",
     "Marination: Don’t rush it—overnight marination tenderizes and intensifies flavor.",
     "Char: A quick broil or grill step gives authentic tandoori char marks.",
     "Oil: Mustard oil gives a slightly pungent, traditional flavor; neutral oils work fine too.",
     "Kashmiri chili powder: Adds vibrant color without overpowering heat."
-  ]
+  ],
+  "prepTime": 18,
+  "cookTime": 52,
+  "timeIsEstimated": true,
+  "description": "Chicken Tandoori is a indian recipe featuring whole chicken, lemon juice, and salt. It is baked using the ingredients and steps provided in this recipe.",
+  "difficulty": "Medium",
+  "time": "Approx. 70 min (estimated)"
 }

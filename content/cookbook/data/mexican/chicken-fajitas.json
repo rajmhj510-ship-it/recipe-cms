@@ -1,13 +1,11 @@
 {
-  "id": "618",
+  "id": 618,
   "title": "Chicken Fajitas",
   "description": "Chicken Fajitas feature juicy marinated chicken, colorful sautéed peppers, and onions served on warm tortillas with fresh toppings. This sizzling Mexican classic is packed with smoky flavors and is perfect for a family meal or casual gathering.",
-
   "category": "Mexican",
   "time": "50 min",
   "difficulty": "Easy",
   "image": "assets/images/mexican/chicken-fajitas.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken Marinade",
@@ -48,7 +46,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Marinate the Chicken",
@@ -84,7 +81,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -93,12 +89,14 @@
       "Offer salsa, guacamole, sour cream, and lime wedges on the side."
     ]
   },
-
   "chefTips": [
     "Use a cast-iron skillet for the best sear and flavor.",
     "Slice chicken and peppers thinly for quick, even cooking.",
     "Don't overcrowd the pan; cook in batches if necessary.",
     "Finish with a squeeze of fresh lime just before serving for brightness.",
     "Serve on a hot, slightly charred tortilla for an authentic touch."
-  ]
+  ],
+  "prepTime": 6,
+  "cookTime": 6,
+  "timeIsEstimated": true
 }

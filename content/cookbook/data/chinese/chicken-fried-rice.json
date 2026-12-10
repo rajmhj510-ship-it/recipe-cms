@@ -3,9 +3,8 @@
   "title": "Chicken Fried Rice",
   "category": "Chinese",
   "image": "assets/images/chinese/chicken-fried-rice.jpg",
-  "time": "",
-  "difficulty": "",
-
+  "time": "Approx. 28 min (estimated)",
+  "difficulty": "Hard",
   "ingredients": [
     {
       "title": "For the chicken:",
@@ -41,7 +40,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Chicken:",
@@ -101,12 +99,15 @@
       ]
     }
   ],
-
   "chefTips": [
     "Rice Texture: Use day-old rice. Fresh rice is too soft and becomes mushy.",
     "High Heat: Use a wok over high heat to get that “wok hei” smoky flavor.",
     "Oil Distribution: Coat rice grains evenly with oil to prevent sticking and to achieve a slightly glossy look.",
     "Layering Flavors: Cook chicken, eggs, and vegetables separately, then combine, to maintain distinct textures.",
     "Optional Extras: Add a few drops of soy sauce for color or a dash of Shaoxing wine while stir-frying for depth."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 8,
+  "timeIsEstimated": true,
+  "description": "Chicken Fried Rice is a chinese recipe featuring boneless chicken breast, soy sauce, and cornstarch. It is stir-fried using the ingredients and steps provided in this recipe."
 }

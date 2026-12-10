@@ -1,13 +1,10 @@
 {
-  "id": 498,
   "title": "Mutton Rogan Josh",
   "description": "Rogan Josh is a signature dish of Kashmiri cuisine, celebrated for its deep red hue, aromatic spices, and rich flavor. Traditionally slow-cooked, it balances tender mutton with layers of spices and yogurt for a velvety, luxurious curry.",
-
   "category": "Indian",
   "time": "100 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/mutton-rogan-josh.jpg",
-
   "ingredients": [
     {
       "title": "For the Mutton",
@@ -55,7 +52,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Mutton",
@@ -96,7 +92,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -105,11 +100,13 @@
       "Garnish lightly with coriander leaves; avoid heavy cream to keep authenticity."
     ]
   },
-
   "chefTips": [
     "Use bone-in mutton – bones enrich the curry with depth.",
     "Do not rush the simmering – slow cooking extracts flavor and tenderizes meat naturally.",
     "Balance color & flavor – Kashmiri chili gives rich red color without too much heat.",
     "Oil separation is key – the dish is ready when the oil floats on top of the gravy."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 80,
+  "timeIsEstimated": true
 }

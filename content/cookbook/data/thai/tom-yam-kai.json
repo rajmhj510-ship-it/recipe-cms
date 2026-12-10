@@ -1,13 +1,11 @@
 {
-  "id": "805",
+  "id": 805,
   "title": "Tom Yam Kai—Spicy & Sour Chicken Soup",
   "description": "Tom Yam Kai is one of Thailand’s most iconic soups, celebrated for its bold balance of sour, spicy, salty, and aromatic flavors. Infused with lemongrass, galangal, kaffir lime leaves, and fresh chilies, this comforting chicken soup delivers restaurant-quality taste with every spoonful.",
-
   "category": "Thai",
   "time": "35 min",
   "difficulty": "Medium",
   "image": "assets/images/thai/tom-yam-kai.jpg",
-
   "ingredients": [
     {
       "title": "A. Aromatics & Herbs",
@@ -47,7 +45,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Broth",
@@ -88,7 +85,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -97,10 +93,12 @@
       "Garnish with fresh cilantro and lime wedges for extra freshness."
     ]
   },
-
   "chefTips": [
     "Do not overcook the chicken—it should remain tender.",
     "Balance is everything: Tom Yam should hit sour, spicy, salty, and a little sweet.",
     "Freshness matters: use fresh herbs, especially kaffir lime leaves and lemongrass."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 16,
+  "timeIsEstimated": true
 }

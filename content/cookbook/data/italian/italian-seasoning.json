@@ -1,13 +1,11 @@
 {
-  "id": "921",
+  "id": 921,
   "title": "Italian Seasoning",
   "description": "Italian Seasoning is a classic herb blend that combines fragrant Mediterranean herbs into a versatile, restaurant-quality seasoning. Balanced, aromatic, and herb-forward, this blend enhances pasta sauces, pizzas, roasted vegetables, marinades, dressings, and grilled meats while delivering authentic Italian flavor without overpowering the dish.",
-
   "category": "Italian",
   "time": "10 min",
   "difficulty": "Easy",
   "image": "assets/images/italian/italian-seasoning.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients (by weight—chef standard for accuracy)",
@@ -24,7 +22,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Crush the Robust Herbs",
@@ -54,7 +51,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "How Chefs Use This Blend (Pro Tips)",
     "items": [
@@ -64,11 +60,13 @@
       "Add fresh herbs at the end (restaurant secret): A pinch of fresh basil, parsley, or thyme at plating elevates the dried blend into fine dining territory."
     ]
   },
-
   "chefTips": [
     "High-end kitchens avoid strong powdered garlic/onion. They use a touch only for balance.",
     "Balanced, aromatic, herb-forward, not overly “Americanized,” with professional subtlety.",
     "Works exceptionally well for pasta sauces, pizza, roasted vegetables, pasta salads, dressings & marinades.",
     "Excellent as an Italian-style rub for chicken, pork, or fish."
-  ]
+  ],
+  "prepTime": 240,
+  "cookTime": 0,
+  "timeIsEstimated": true
 }

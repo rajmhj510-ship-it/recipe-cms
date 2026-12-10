@@ -83,5 +83,9 @@
     "Tempering oil: Use coconut oil for authentic South Indian flavor; olive or vegetable oil will taste different.",
     "Coconut: Fresh is best; if using frozen, thaw completely and squeeze excess water.",
     "Visual appeal: Mix vegetables of different colors for a vibrant, restaurant-worthy look."
-  ]
+  ],
+  "prepTime": 5,
+  "cookTime": 24,
+  "timeIsEstimated": true,
+  "description": "Poriyal is a indian recipe featuring finely chopped green beans, medium carrot, and grated coconut. It is steamed using the ingredients and steps provided in this recipe."
 }

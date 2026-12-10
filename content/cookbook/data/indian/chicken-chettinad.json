@@ -6,7 +6,6 @@
   "time": "1 hr",
   "difficulty": "Medium",
   "servings": 4,
-
   "ingredients": [
     {
       "title": "For Chicken Marinade:",
@@ -44,7 +43,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Marinate the Chicken",
@@ -80,12 +78,15 @@
       ]
     }
   ],
-
   "chefTips": [
     "Freshly roasted spices make a huge difference; avoid using pre-ground powders for authenticity.",
     "Bone-in chicken absorbs flavors better and makes the curry richer.",
     "Use coconut oil for that authentic South Indian aroma, but you can substitute with vegetable oil if unavailable.",
     "Let the curry rest for 10 minutes before serving to deepen the flavors.",
     "Fresh coriander leaves, chopped (for garnish)"
-  ]
+  ],
+  "prepTime": 25,
+  "cookTime": 28,
+  "timeIsEstimated": true,
+  "description": "Chicken Chettinad is a indian recipe featuring chicken, turmeric powder, and red chili powder. It is simmered using the ingredients and steps provided in this recipe."
 }

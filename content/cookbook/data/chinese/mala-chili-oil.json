@@ -5,7 +5,6 @@
   "time": "30 min",
   "difficulty": "Medium",
   "image": "assets/images/chinese/mala-chili-oil.jpg",
-
   "ingredients": [
     {
       "title": "Chili Oil Base",
@@ -33,7 +32,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Toast Sichuan Peppercorns",
@@ -75,11 +73,14 @@
       ]
     }
   ],
-
   "chefTips": [
     "Use a mix of coarse and fine chili flakes for depth of heat.",
     "Adjust Sichuan peppercorn quantity for numbing effect.",
     "Fried garlic or shallots increase aroma significantly.",
     "A tiny drizzle of sesame oil enhances fragrance."
-  ]
+  ],
+  "prepTime": 13,
+  "cookTime": 2,
+  "timeIsEstimated": true,
+  "description": "Mala Chili Oil (Sichuan Style) is a chinese recipe featuring neutral oil, Chinese chili flakes, and Sichuan peppercorns. It is mixed and chilled using the ingredients and steps provided in this recipe."
 }

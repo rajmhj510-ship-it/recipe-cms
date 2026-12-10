@@ -1,13 +1,11 @@
 {
-  "id": "606",
+  "id": 606,
   "title": "Flour Tortillas (Soft & Chewy)",
   "description": "Soft, chewy, and beautifully pliable, these traditional flour tortillas are made using a simple dough of flour, fat, and warm water. Resting the dough and cooking on a hot skillet creates tender tortillas perfect for tacos, burritos, wraps, and quesadillas.",
-
   "category": "Mexican",
   "time": "70 min",
   "difficulty": "Easy",
   "image": "assets/images/mexican/flour-tortillas.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients",
@@ -20,7 +18,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Mix the Dough",
@@ -64,7 +61,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -73,12 +69,14 @@
       "Brush lightly with butter for extra richness if serving on their own."
     ]
   },
-
   "chefTips": [
     "Fat choice matters: Lard = authentic flavor + chew; shortening = neutral; butter = richer but slightly less chewy.",
     "Hydration is key: Slightly wetter dough makes softer tortillas. Adjust water if flour is very dry.",
     "Resting twice: First rest builds extensibility; second rest ensures thin rolling without shrinkage.",
     "Keep warm: Stacking in a towel keeps tortillas pliable for hours.",
     "Reheat properly: Briefly on a hot skillet, never microwave uncovered (they’ll dry out)."
-  ]
+  ],
+  "prepTime": 9,
+  "cookTime": 16,
+  "timeIsEstimated": true
 }

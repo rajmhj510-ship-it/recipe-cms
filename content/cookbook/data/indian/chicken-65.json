@@ -6,7 +6,6 @@
   "time": "7 hr",
   "difficulty": "Medium",
   "image": "assets/images/indian/chicken-65.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken & Marinade",
@@ -46,7 +45,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Marinating the Chicken",
@@ -87,7 +85,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -96,7 +93,6 @@
       "Pair with onion rings or a cooling mint yogurt dip."
     ]
   },
-
   "chefTips": [
     "Rice flour combined with egg white helps maintain a crisp coating for longer.",
     "Use boneless chicken thighs for juicy, tender results during high-heat frying.",
@@ -104,5 +100,8 @@
     "Keep the tempering fast and hot so the fried chicken gets coated without becoming soggy.",
     "Rest fried chicken on a wire rack rather than paper towels to help preserve its crisp exterior.",
     "Marinating for 6–8 hours gives the chicken deeper flavor while keeping the texture tender."
-  ]
+  ],
+  "prepTime": 5,
+  "cookTime": 5,
+  "timeIsEstimated": true
 }

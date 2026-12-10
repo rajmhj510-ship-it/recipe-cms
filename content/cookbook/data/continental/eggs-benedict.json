@@ -1,13 +1,11 @@
 {
-  "id": "308",
+  "id": 308,
   "title": "Eggs Benedict",
   "description": "Eggs Benedict is a classic continental breakfast featuring toasted English muffins topped with Canadian bacon, perfectly poached eggs, and silky Hollandaise sauce. This elegant brunch favorite is finished with refined garnishes for a restaurant-quality presentation.",
-
   "category": "Continental",
   "time": "35 min",
-  "difficulty": "Advanced",
+  "difficulty": "Hard",
   "image": "assets/images/continental/eggs-benedict.jpg",
-
   "ingredients": [
     {
       "title": "For the Hollandaise Sauce",
@@ -45,7 +43,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Make the Hollandaise",
@@ -88,7 +85,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Suggested Pairing",
     "items": [
@@ -96,11 +92,13 @@
       "Side: Sautéed asparagus tips or truffled potato rösti."
     ]
   },
-
   "chefTips": [
     "Serve on a pre-warmed white porcelain plate.",
     "Spoon the sauce in a controlled pour — don't drown the egg.",
     "Add a few dots of chive oil or balsamic glaze on the side for visual contrast.",
     "A small salad of baby greens dressed with lemon vinaigrette pairs beautifully."
-  ]
+  ],
+  "prepTime": 18,
+  "cookTime": 3,
+  "timeIsEstimated": true
 }

@@ -1,13 +1,11 @@
 {
-  "id": "370",
+  "id": 370,
   "title": "Greek Salad (Horiatiki)",
   "description": "A classic Mediterranean salad made with ripe tomatoes, cucumber, bell pepper, red onion, Kalamata olives, and a slab of authentic Greek feta, finished with a traditional Greek vinaigrette.",
-
   "category": "Continental",
   "time": "20 min",
   "difficulty": "Easy",
-  "image": "assets/images/continental/greek-salad-horiatiki.jpg",
-
+  "image": "assets/images/continental/greek-salad.jpg",
   "ingredients": [
     {
       "title": "Fresh Vegetables",
@@ -45,7 +43,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Vegetables",
@@ -86,7 +83,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -95,11 +91,13 @@
       "Best enjoyed fresh after dressing."
     ]
   },
-
   "chefTips": [
     "Always use ripe but firm tomatoes and cold, crisp cucumbers.",
     "Never crumble the feta in an authentic Greek salad—serve it as a slab.",
     "Chill the serving plate slightly before plating for a refined presentation.",
     "For an elevated version, use PDO (Protected Designation of Origin) feta and single-estate olive oil."
-  ]
+  ],
+  "prepTime": 18,
+  "cookTime": 0,
+  "timeIsEstimated": true
 }

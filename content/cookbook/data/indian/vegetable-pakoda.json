@@ -3,10 +3,9 @@
   "title": "Vegetable Pakoda (Restaurant Style)",
   "category": "Indian",
   "image": "assets/images/indian/vegetable-pakoda.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 24 min (estimated)",
+  "difficulty": "Medium",
   "servings": "Ingredients (Serves ~4) (roughly 18–22 medium-size pakodas)",
-
   "ingredients": [
     {
       "title": "For the batter:",
@@ -42,7 +41,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prep the vegetables",
@@ -86,9 +84,12 @@
       ]
     }
   ],
-
   "chefTips": [
     "Serve hot with green chutney or tamarind chutney.",
     "Pair with hot masala chai for a street-food vibe."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 4,
+  "timeIsEstimated": true,
+  "description": "Vegetable Pakoda (Restaurant Style) is a indian recipe featuring chickpea flour, rice flour, and ajwain seeds. It is fried using the ingredients and steps provided in this recipe."
 }

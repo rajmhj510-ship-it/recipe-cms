@@ -85,5 +85,9 @@
     "Khoya quality: Fresh, full-fat khoya gives soft and melt-in-the-mouth gulab jamuns.",
     "Frying: Low, slow frying is crucial. High heat will brown the exterior but leave the center raw.",
     "Syrup consistency: Should be slightly sticky, not watery, to coat the gulab jamun perfectly."
-  ]
+  ],
+  "prepTime": 16,
+  "cookTime": 6,
+  "timeIsEstimated": true,
+  "description": "Gulab Jamun is a indian recipe featuring khoya, all-purpose flour, and baking soda. It is simmered using the ingredients and steps provided in this recipe."
 }

@@ -1,13 +1,11 @@
 {
-  "id": "616",
+  "id": 616,
   "title": "Chicken Tacos",
   "description": "Chicken Tacos are made with juicy marinated chicken, smoky roasted salsa, crisp cabbage, and crumbled queso fresco wrapped in warm corn tortillas. Fresh, flavorful, and perfect for a restaurant-quality Mexican meal at home.",
-
   "category": "Mexican",
   "time": "90 min",
   "difficulty": "Easy",
   "image": "assets/images/mexican/chicken-tacos.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken Marinade",
@@ -45,7 +43,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Marinate the Chicken",
@@ -83,7 +80,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -92,11 +88,13 @@
       "Enjoy with guacamole and tortilla chips for a complete meal."
     ]
   },
-
   "chefTips": [
     "Chicken: Thighs are juicier than breasts; char marks add authentic flavor.",
     "Tortillas: Use fresh, high-quality corn tortillas, and heat them just before serving.",
     "Salsa: Char tomatoes and jalapeño for smoky depth.",
     "Presentation: Serve on a long wooden board or slate with lime wedges and extra salsa on the side."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 5,
+  "timeIsEstimated": true
 }

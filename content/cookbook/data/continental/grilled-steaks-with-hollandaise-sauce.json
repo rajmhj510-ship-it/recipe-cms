@@ -1,13 +1,11 @@
 {
-  "id": "364",
+  "id": 364,
   "title": "Grilled Steaks with Hollandaise Sauce",
   "description": "Premium grilled beef steaks cooked to your preferred doneness and served with a classic French Hollandaise sauce. Finished with elegant garnishes for a true Continental fine-dining experience.",
-
   "category": "Continental",
   "time": "45 min",
-  "difficulty": "Professional",
+  "difficulty": "Hard",
   "image": "assets/images/continental/grilled-steaks-with-hollandaise-sauce.jpg",
-
   "ingredients": [
     {
       "title": "For the Steaks",
@@ -42,7 +40,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Steaks",
@@ -88,7 +85,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Chef's Signature Touch",
     "items": [
@@ -97,12 +93,14 @@
       "Serve with Dauphinoise potatoes or Pommes Anna for a true Continental fine-dining pairing."
     ]
   },
-
   "chefTips": [
     "Bring steaks to room temperature before grilling for even cooking.",
     "Do not move the steaks too early to achieve perfect grill marks.",
     "Rest the steaks before serving to retain their juices.",
     "Keep the Hollandaise warm, not hot, to prevent splitting.",
     "If the Hollandaise splits, whisk in a teaspoon of hot water or a fresh egg yolk to restore the emulsion."
-  ]
+  ],
+  "prepTime": 30,
+  "cookTime": 3,
+  "timeIsEstimated": true
 }

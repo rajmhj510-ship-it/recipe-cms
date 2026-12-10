@@ -1,13 +1,11 @@
 {
-  "id": "526",
+  "id": 526,
   "title": "Coconut-Based Gravy (Thengai Kuzhambu Style)",
   "description": "Coconut-Based Gravy is rich, flavorful, and perfect for pairing with rice, idli, dosa, or even parathas.",
-
   "category": "Indian",
   "time": "30 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/coconut-based-gravy.jpg",
-
   "ingredients": [
     {
       "title": "For the Gravy Paste",
@@ -44,7 +42,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1: Prepare the Paste",
@@ -77,19 +74,20 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "Serving Suggestions": [
       "Serve hot with steamed rice, idli, dosa, or chapati.",
       "This gravy goes wonderfully with South Indian meals and is great for lunch or dinner."
     ]
   },
-
   "chefTips": [
     "Roast the spices gently to enhance their aroma without burning them.",
     "Use fresh coconut for the richest flavor and texture.",
     "Adjust the amount of tamarind to balance the tanginess to your taste.",
     "Simmer the gravy gently to allow the flavors to blend well.",
     "Coconut oil gives the most authentic South Indian flavor."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 18,
+  "timeIsEstimated": true
 }

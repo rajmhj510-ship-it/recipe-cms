@@ -1,13 +1,11 @@
 {
-  "id": "317",
+  "id": 317,
   "title": "Pan-Seared Seabass with Lemon Butter Beurre Blanc",
   "description": "Pan-Seared Seabass with Lemon Butter Beurre Blanc is a refined continental seafood dish featuring perfectly crisp skin, tender flaky flesh, and a silky French beurre blanc enriched with fresh lemon and herbs. Elegant accompaniments and precise technique make it a signature fine-dining restaurant classic.",
-
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/pan-seared-seabass-with-lemon-butter-beurre-blanc.jpg",
-
   "ingredients": [
     {
       "title": "For the Seabass",
@@ -41,7 +39,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prepare the Seabass",
@@ -80,16 +77,17 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
       "Wine pairing: Sauvignon Blanc (citrusy, crisp) or lightly oaked Chardonnay."
     ]
   },
-
   "chefTips": [
     "Variation: For more depth, infuse the beurre blanc with a touch of saffron or a sprig of tarragon.",
     "Texture balance: Crisp skin, velvety sauce, and creamy purée create contrast."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 7,
+  "timeIsEstimated": true
 }

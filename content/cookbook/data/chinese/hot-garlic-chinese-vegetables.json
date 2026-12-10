@@ -1,13 +1,11 @@
 {
-  "id": "230",
+  "id": 230,
   "title": "Hot Garlic with Chinese Vegetables",
   "description": "Hot Garlic with Chinese Vegetables is a vibrant restaurant-style stir-fry combining crisp bok choy, Chinese broccoli, snow peas, shiitake mushrooms, and carrots with an aromatic hot garlic sauce. Fresh garlic, ginger, and chilies provide bold heat, while soy and oyster sauces create a rich savory glaze that coats the vegetables while keeping them tender-crisp.",
-
   "category": "Chinese",
   "time": "25 min",
   "difficulty": "Medium",
   "image": "assets/images/chinese/hot-garlic-with-chinese-vegetables.jpg",
-
   "ingredients": [
     {
       "title": "For the Vegetables",
@@ -47,7 +45,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Vegetables",
@@ -107,7 +104,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -116,7 +112,6 @@
       "Add tofu, baby corn, or bell peppers for a more substantial vegetarian meal."
     ]
   },
-
   "chefTips": [
     "Use a very hot wok and keep the vegetables moving to develop the characteristic smoky wok hei flavor.",
     "Avoid overcooking the vegetables; tender-crisp texture, vibrant color, and fresh flavor are key.",
@@ -124,5 +119,8 @@
     "For an extra garlic-forward flavor, lightly smash several garlic cloves and sauté them gently before adding the minced garlic.",
     "Add the sauce near the end of cooking so the vegetables remain crisp and the sauce forms a light glossy coating.",
     "Adjust the fresh chilies according to the desired level of heat."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 4,
+  "timeIsEstimated": true
 }

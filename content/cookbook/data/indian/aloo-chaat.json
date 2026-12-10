@@ -4,7 +4,7 @@
   "category": "Indian",
   "image": "assets/images/indian/aloo-chaat.jpg",
   "time": "15 min",
-  "difficulty": "",
+  "difficulty": "Hard",
   "servings": "Servings: 4",
   "ingredients": [
     {
@@ -76,5 +76,9 @@
     "Balance sweet, sour, spicy, and salty — chutneys bring sweetness and tang, chaat masala adds a zesty punch, chili gives heat.",
     "Advance prep — Chutneys can be made up to 3 days ahead and refrigerated.",
     "Professional plating — Use a shallow bowl, arrange potatoes in a nest, drizzle chutneys in a zigzag pattern, top with micro herbs and sev for a refined look."
-  ]
+  ],
+  "prepTime": 7,
+  "cookTime": 9,
+  "timeIsEstimated": true,
+  "description": "Aloo Chaat is a indian recipe featuring potatoes, salt, and ghee or neutral oil. It is roasted using the ingredients and steps provided in this recipe."
 }

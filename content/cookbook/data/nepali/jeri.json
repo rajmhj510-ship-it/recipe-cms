@@ -2,12 +2,10 @@
   "id": 707,
   "title": "Jeri",
   "description": "Authentic Nepali Jeri is a traditional deep-fried fermented sweet with a distinctive thick flower-shaped pattern, crisp exterior, light chewy interior, and delicate sugar glaze. Commonly enjoyed with fresh buffalo-milk dahi, this classic Nepali mithai is a popular breakfast and festive delicacy throughout Nepal.",
-
   "category": "Nepali",
   "time": "16 hrs",
   "difficulty": "Hard",
   "image": "assets/images/nepali/jeri.jpg",
-
   "ingredients": [
     {
       "title": "For the Batter",
@@ -50,7 +48,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Batter",
@@ -96,7 +93,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -106,7 +102,6 @@
       "Ideal for breakfast, festivals, and special occasions."
     ]
   },
-
   "chefTips": [
     "Natural fermentation develops the authentic flavor and airy interior.",
     "Use a thick batter and a large piping opening (8–10 mm) to achieve the traditional flower-shaped Nepali jeri.",
@@ -114,5 +109,8 @@
     "Do not over-soak in syrup—20–30 seconds is enough for a light glossy coating.",
     "One-thread sugar syrup produces the perfect balance of sweetness without making the jeri soggy.",
     "Allow the jeri to rest for 2–3 minutes after draining so the syrup sets into a delicate glaze."
-  ]
+  ],
+  "prepTime": 9,
+  "cookTime": 7,
+  "timeIsEstimated": true
 }

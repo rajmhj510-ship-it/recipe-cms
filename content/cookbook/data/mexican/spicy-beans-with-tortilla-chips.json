@@ -1,13 +1,11 @@
 {
-  "id": "615",
+  "id": 615,
   "title": "Spicy Beans with Tortilla Chips",
   "description": "Spicy Beans with Tortilla Chips is a hearty Mexican appetizer featuring creamy, smoky black beans served with crispy homemade tortilla chips and topped with queso fresco, avocado, cilantro, and sour cream. Perfect for sharing as a snack or starter.",
-
   "category": "Mexican",
   "time": "30 min",
   "difficulty": "Easy",
   "image": "assets/images/mexican/spicy-beans-with-tortilla-chips.jpg",
-
   "ingredients": [
     {
       "title": "For the Beans",
@@ -46,7 +44,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Tortilla Chips (homemade for best texture)",
@@ -79,7 +76,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -88,11 +84,13 @@
       "Enjoy as a shared appetizer or a light meal."
     ]
   },
-
   "chefTips": [
     "Beans: Use freshly cooked beans for deeper flavor; canned is fine but rinse well to reduce excess salt.",
     "Texture: Slightly mashing the beans keeps a rustic, creamy texture. Over-mashing makes it paste-like.",
     "Spice Balance: Adjust jalapeño and chipotle powder to your desired heat level; add a pinch of sugar if beans taste too acidic.",
     "Presentation: Serve in a shallow bowl with chips arranged around the edges and toppings artfully scattered."
-  ]
+  ],
+  "prepTime": 5,
+  "cookTime": 18,
+  "timeIsEstimated": true
 }

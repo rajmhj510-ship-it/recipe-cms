@@ -1,13 +1,11 @@
 {
-  "id": "915",
+  "id": 915,
   "title": "Fresh Pasta Dough",
   "description": "Fresh Pasta Dough is the foundation of authentic Italian pasta, prized for its silky texture, delicate bite, and rich flavor. Made with finely milled \"00\" flour and fresh eggs, this classic dough can be rolled into tagliatelle, fettuccine, lasagna sheets, ravioli, and countless other handmade pasta shapes. Proper kneading and resting create a smooth, elastic dough that cooks in just minutes.",
-
   "category": "Italian",
   "time": "1 hr",
   "difficulty": "Medium",
   "image": "assets/images/italian/fresh-pasta-dough.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients (Classic Egg Pasta)",
@@ -19,7 +17,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Flour",
@@ -68,7 +65,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Notes on Gluten",
     "items": [
@@ -77,7 +73,6 @@
       "Hydration: Eggs provide moisture and protein; if dough is too stiff, a teaspoon of water can help, but avoid over-hydrating—it weakens gluten."
     ]
   },
-
   "chefTips": [
     "Use high-quality, fresh eggs. For richer pasta, you can use 3 whole eggs + 1 yolk.",
     "Flour choice: “00” flour for silkiness; semolina can add bite for rustic pasta.",
@@ -85,5 +80,8 @@
     "Resting: Never skip resting; it prevents tearing and keeps texture tender.",
     "Cooking: Fresh pasta cooks faster than dried—watch closely.",
     "Serving: Toss immediately with sauce—never let it sit plain for long, or it will dry."
-  ]
+  ],
+  "prepTime": 11,
+  "cookTime": 3,
+  "timeIsEstimated": true
 }

@@ -1,12 +1,10 @@
 {
-  "id": 812,
   "title": "Khao Soi Kai (Northern Thai Coconut Curry Noodle Soup with Chicken)",
   "description": "Khao Soi Kai is a signature dish of Northern Thai cuisine, featuring tender chicken simmered in a rich coconut curry broth served over soft egg noodles. Finished with crispy fried noodles, pickled mustard greens, fresh herbs, and lime, this dish combines creamy, spicy, tangy, and crunchy elements into a perfectly balanced bowl of Thai comfort food.",
   "category": "Thai",
   "time": "55 min",
   "difficulty": "Medium",
   "image": "assets/images/thai/khao-soi-kai.jpg",
-
   "ingredients": [
     {
       "title": "For the Curry Paste",
@@ -49,7 +47,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Curry Paste",
@@ -96,7 +93,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -105,12 +101,14 @@
       "Pair with extra pickled mustard greens and chili oil for a traditional Northern Thai experience."
     ]
   },
-
   "chefTips": [
     "The curry paste must be fried properly until aromatic and the oil separates — this creates the foundation of authentic Khao Soi flavor.",
     "Balance the broth carefully: fish sauce adds depth, palm sugar rounds the spice, coconut milk provides richness, and lime adds freshness.",
     "Fry crispy noodles in small batches to maintain a light, crunchy texture.",
     "Bone-in chicken creates a deeper, more flavorful broth compared with boneless meat.",
     "For restaurant-style presentation, arrange noodles neatly and layer garnishes instead of mixing everything together."
-  ]
+  ],
+  "prepTime": 26,
+  "cookTime": 32,
+  "timeIsEstimated": true
 }

@@ -2,12 +2,10 @@
   "id": 102,
   "title": "Hummus",
   "description": "Hummus is one of the most iconic dishes of the Middle East, loved for its silky texture, rich sesame flavor, and bright citrus notes. Made from chickpeas, tahini, lemon, and garlic, it is a versatile dip, spread, or mezze centerpiece enjoyed throughout the Arabic world.",
-
   "category": "Arabic",
   "time": "1 hr 45 min",
   "difficulty": "Easy",
   "image": "assets/images/arabic/hummus.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients (for 6 servings)",
@@ -32,7 +30,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Soak the Chickpeas",
@@ -88,7 +85,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -98,12 +94,14 @@
       "Serve with fresh vegetable sticks such as cucumber, carrots, celery, and bell peppers."
     ]
   },
-
   "chefTips": [
     "Always use dried chickpeas (canned won’t achieve the same texture).",
     "Ice water is the secret to extra creamy, whipped hummus.",
     "Warm chickpeas blend more smoothly.",
     "Quality tahini makes or breaks the recipe – choose a Lebanese, Palestinian, or Israeli brand.",
     "Serve at room temperature, never cold from the fridge."
-  ]
+  ],
+  "prepTime": 10,
+  "cookTime": 75,
+  "timeIsEstimated": true
 }

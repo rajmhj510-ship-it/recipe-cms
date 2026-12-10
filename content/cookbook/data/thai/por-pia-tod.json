@@ -1,13 +1,11 @@
 {
-  "id": "808",
+  "id": 808,
   "title": "Por Pia Tod (Thai Crispy Spring Rolls)",
   "description": "Por Pia Tod is a popular Thai appetizer featuring crispy golden spring rolls filled with savory meat, vegetables, and glass noodles. Served with a sweet-sour dipping sauce, these rolls are a favorite at Thai restaurants and make a perfect snack or starter.",
-
   "category": "Thai",
   "time": "45 min",
   "difficulty": "Medium",
   "image": "assets/images/thai/por-pia-tod.jpg",
-
   "ingredients": [
     {
       "title": "Filling",
@@ -48,7 +46,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Filling",
@@ -88,7 +85,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Plating (Restaurant Style)",
     "items": [
@@ -97,10 +93,12 @@
       "Garnish with microgreens, carved vegetables, or a banana leaf accent for Thai elegance."
     ]
   },
-
   "chefTips": [
     "Keep filling dry: excess moisture makes rolls soggy.",
     "Fry twice (at 160°C then finish at 180°C) for extra crunch if prepping ahead.",
     "Pair with Thai iced tea or a crisp lager for a complete dining experience."
-  ]
+  ],
+  "prepTime": 24,
+  "cookTime": 4,
+  "timeIsEstimated": true
 }

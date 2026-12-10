@@ -1,13 +1,11 @@
 {
-  "id": "527",
+  "id": 527,
   "title": "South Indian Coconut-Based Gravy",
   "description": "South Indian coconut-based gravy that works beautifully as a base or accompaniment for Fish Curry, Vegetable Stew, and Prawns. This gravy is creamy, aromatic, and balanced with traditional spices.",
-
   "category": "Indian",
   "time": "35 min",
   "difficulty": "Easy",
-  "image": "assets/images/indian/south-indian-coconut-based-gravy.jpg",
-
+  "image": "assets/images/indian/coconut-based-gravy.jpg",
   "ingredients": [
     {
       "title": "Ingredients",
@@ -32,7 +30,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1: Prepare the Coconut Paste",
@@ -73,7 +70,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "Serving Suggestions": [
       "Use this gravy as a base for fish or prawn curry by adding your choice of seafood at the simmering stage.",
@@ -81,12 +77,14 @@
       "Serve hot with steamed rice, appam, or idiyappam."
     ]
   },
-
   "chefTips": [
     "Use fresh grated coconut for the best flavor and creamy texture.",
     "Cook the coconut paste over medium-low heat to prevent it from sticking or separating.",
     "Adjust the amount of tamarind depending on the dish you are preparing.",
     "Coconut oil gives the gravy its authentic South Indian aroma.",
     "This gravy can be used as a base for fish, prawns, vegetables, or even eggs."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 14,
+  "timeIsEstimated": true
 }

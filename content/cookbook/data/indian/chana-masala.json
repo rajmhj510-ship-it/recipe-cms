@@ -1,5 +1,4 @@
 {
-  "id": 479,
   "title": "Chana Masala",
   "category": "Indian",
   "image": "assets/images/indian/chana-masala.jpg",
@@ -90,5 +89,9 @@
     "Stock use: Always add chickpea cooking liquid for extra flavor instead of plain water.",
     "Oil float: A slight layer of oil on top signals the masala is perfectly cooked.",
     "Overnight flavor: Tastes even better the next day, as spices mature."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 126,
+  "timeIsEstimated": true,
+  "description": "Chana Masala is a indian recipe featuring dried chickpeas, black tea bag or 2 black cardamom pods, and salt. It is simmered using the ingredients and steps provided in this recipe."
 }

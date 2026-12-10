@@ -3,8 +3,8 @@
   "title": "Mixed Vegetable Salad",
   "category": "Indian",
   "image": "assets/images/indian/mixed-vegetable-salad.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 48 min (estimated)",
+  "difficulty": "Medium",
   "servings": "Serves: 4",
   "ingredients": [
     {
@@ -88,5 +88,9 @@
     "Mango: Raw mango adds a naturally tangy element and can be adjusted according to its sourness.",
     "Serving: Dress the salad shortly before serving to prevent the vegetables from becoming watery.",
     "Chilling: A brief 15–20 minute chill makes the salad especially refreshing while keeping the vegetables crisp."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 28,
+  "timeIsEstimated": true,
+  "description": "Mixed Vegetable Salad is a indian recipe featuring Cucumber, Carrot, and Tomato. It is roasted using the ingredients and steps provided in this recipe."
 }

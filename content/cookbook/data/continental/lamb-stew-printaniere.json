@@ -1,13 +1,11 @@
 {
-  "id": "339",
+  "id": 339,
   "title": "Lamb Stew Printanière",
   "description": "Lamb Stew Printanière is a classic Continental dish featuring slow-braised lamb cooked in a rich white wine and stock-based sauce, complemented by colorful spring vegetables. Tender, flavorful, and elegantly presented, it is a refined main course perfect for fine dining.",
-
   "category": "Continental",
   "time": "150 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/lamb-stew-printanière.jpg",
-
   "ingredients": [
     {
       "title": "For the Lamb",
@@ -47,7 +45,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Lamb",
@@ -95,7 +92,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -105,11 +101,13 @@
       "Pair with crusty bread, buttered potatoes, or steamed rice."
     ]
   },
-
   "chefTips": [
     "Use lamb shoulder or neck for rich flavor and tenderness.",
     "Blanch the vegetables just before serving to maintain their vibrant color.",
     "For a silky sauce, strain the braising liquid and reduce it slightly before combining with the lamb.",
     "Serve in pre-warmed deep plates for a restaurant-style presentation."
-  ]
+  ],
+  "prepTime": 5,
+  "cookTime": 107,
+  "timeIsEstimated": true
 }

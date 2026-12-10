@@ -3,9 +3,8 @@
   "title": "Jhol Mo:Mo (Soup Mo:Mo)",
   "category": "Nepali",
   "time": "45 min",
-  "difficulty": "",
+  "difficulty": "Medium",
   "image": "assets/images/nepali/jhol-momo.jpg",
-
   "ingredients": [
     {
       "title": "For the Jhol (Soup Broth)",
@@ -27,7 +26,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Roast Base Ingredients",
@@ -73,11 +71,14 @@
       ]
     }
   ],
-
   "chefTips": [
     "Roasting sesame seeds and chilies deeply enhances flavor.",
     "Mustard oil gives authentic Nepali aroma—don’t skip if possible.",
     "Adjust thickness: jhol should coat momos but still be drinkable.",
     "Fresh timur is key for authentic tingling spice flavor."
-  ]
+  ],
+  "prepTime": 18,
+  "cookTime": 13,
+  "timeIsEstimated": true,
+  "description": "Jhol Mo:Mo (Soup Mo:Mo) is a nepali recipe featuring Tomatoes, Onion, and Garlic. It is simmered using the ingredients and steps provided in this recipe."
 }

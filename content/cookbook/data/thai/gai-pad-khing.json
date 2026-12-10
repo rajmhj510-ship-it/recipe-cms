@@ -6,7 +6,6 @@
   "time": "20 min",
   "difficulty": "Easy",
   "image": "assets/images/thai/gai-pad-khing.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken & Vegetables",
@@ -40,7 +39,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Sauce",
@@ -92,7 +90,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -101,7 +98,6 @@
       "Serve immediately after cooking to enjoy the fresh ginger aroma and wok-fired texture."
     ]
   },
-
   "chefTips": [
     "Slice ginger into thin, even matchsticks rather than chunks for the best texture and flavor release.",
     "Add ginger in two stages — early cooking creates deep warmth, while late addition preserves freshness and spice.",
@@ -109,5 +105,8 @@
     "Avoid overcrowding the wok, as excess moisture will steam the ingredients instead of stir-frying them.",
     "For extra tender chicken, marinate with a little cornstarch and light soy sauce for 10 minutes before cooking.",
     "Balance the sauce carefully — fish sauce adds saltiness, while sugar rounds out the flavors."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 28,
+  "timeIsEstimated": true
 }

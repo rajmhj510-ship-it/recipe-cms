@@ -1,13 +1,11 @@
 {
-  "id": "910",
+  "id": 910,
   "title": "Poulet à la Pizza (Chicken Pizza)",
   "description": "Poulet à la Pizza (Chicken Pizza)",
-
   "category": "Italian",
   "time": "24 hr",
   "difficulty": "Medium",
   "image": "assets/images/italian/poulet-à-la-pizza.jpg",
-
   "ingredients": [
     {
       "title": "Pizza Dough (Classic Neapolitan Style)",
@@ -48,7 +46,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Dough Preparation (24 hrs ahead)",
@@ -105,17 +102,18 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving",
     "items": [
       "Servings: 2 (individual pizzas)"
     ]
   },
-
   "chefTips": [
     "For extra depth, marinate chicken with a splash of white wine & rosemary before searing.",
     "Use smoked mozzarella (scamorza affumicata) for a gourmet variation.",
     "A drizzle of chili oil at service adds a professional touch."
-  ]
+  ],
+  "prepTime": 120,
+  "cookTime": 7,
+  "timeIsEstimated": true
 }

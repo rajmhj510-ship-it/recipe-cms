@@ -1,13 +1,11 @@
 {
-  "id": "331",
+  "id": 331,
   "title": "Grilled Pork Chops with Mustard & Sage",
   "description": "Grilled Pork Chops with Mustard & Sage is a classic Continental dish featuring tender pork chops marinated with Dijon mustard, Worcestershire sauce, garlic, and fresh sage, then grilled to perfection. Served with brown sauce, seasonal vegetables, grilled tomato, and French fries, it makes a hearty and flavorful main course.",
-
   "category": "Continental",
   "time": "140 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/grilled-pork-chops-with-mustard-&-sage.jpg",
-
   "ingredients": [
     {
       "title": "For the Pork Chops",
@@ -32,7 +30,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparation of Chops",
@@ -66,7 +63,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -75,10 +71,12 @@
       "Pair with a medium-bodied red wine or a crisp lager."
     ]
   },
-
   "chefTips": [
     "Allow the grilled chops to rest for 2–3 minutes before serving for maximum juiciness.",
     "Fresh herbs such as thyme or rosemary can be substituted for sage for variation.",
     "Ensure the griddle is sufficiently hot before placing the chops to achieve a good sear and lock in juices."
-  ]
+  ],
+  "prepTime": 16,
+  "cookTime": 4,
+  "timeIsEstimated": true
 }

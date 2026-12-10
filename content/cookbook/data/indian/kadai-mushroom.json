@@ -5,7 +5,6 @@
   "image": "assets/images/indian/kadai-mushroom.jpg",
   "time": "15-20 minutes",
   "servings": "3–4 | Prep Time: 15 mins | Cook Time: 25 mins",
-
   "ingredients": [
     {
       "title": "For the Masala Paste",
@@ -35,7 +34,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Masala Paste",
@@ -69,10 +67,14 @@
       ]
     }
   ],
-
   "chefTips": [
     "Roast the dry spices (coriander, cumin, fennel) before grinding for a more aromatic masala.",
     "Use a mix of butter and oil for a richer taste.",
     "Slightly char the mushrooms on high heat before adding to the curry for a smoky flavor."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 15,
+  "timeIsEstimated": true,
+  "description": "Kadai Mushroom is a indian recipe featuring medium onions, medium tomatoes, and –3 green chilies. It is steamed using the ingredients and steps provided in this recipe.",
+  "difficulty": "Medium"
 }
