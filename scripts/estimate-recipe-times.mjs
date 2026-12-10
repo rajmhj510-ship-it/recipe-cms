@@ -3,7 +3,7 @@ import path from "node:path";
 
 const root = path.resolve(process.cwd(), "content/cookbook/data");
 const write = process.argv.includes("--write");
-const heatWords = /\b(bake|roast|fry|deep[- ]?fry|simmer|boil|grill|broil|steam|poach|sear|saute|sauté|toast|cook|pressure cook|air[- ]?fry|microwave|reduce\\w*)\b/i;
+const heatWords = /\b(bake|roast|fry|deep[- ]?fry|simmer|boil|grill|broil|steam|poach|sear|saute|sauté|toast|cook|pressure cook|air[- ]?fry|microwave|reduce\w*)\b/i;
 
 function collectJson(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
@@ -75,7 +75,7 @@ function estimate(recipe) {
       for (const kind of ["cook", "prep"]) {
         const values = timed.filter((entry) => entry.kind === kind).map((entry) => entry.minutes);
         if (!values.length) continue;
-        const alternativeMethods = /\\b(or|either|alternatively|option)\\b/i.test(step) ||
+        const alternativeMethods = /\b(or|either|alternatively|option)\b/i.test(step) ||
           /chicken.*lamb|lamb.*chicken/i.test(step);
         const duration = alternativeMethods ? Math.max(...values) : values.reduce((sum, value) => sum + value, 0);
         if (kind === "cook" && hasPressurePotAlternatives && /pressure cooker|regular pot/i.test(step)) {
