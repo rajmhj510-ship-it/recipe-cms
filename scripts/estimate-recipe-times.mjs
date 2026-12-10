@@ -33,14 +33,14 @@ function timedSteps(text) {
       ? Math.round(amount * 60)
       : Math.round(amount);
     const before = text.slice(0, match.index);
-    const heatIndex = lastCueIndex(before, /\b(bake|roast|fry|deep[- ]?fry|simmer|boil|grill|broil|steam|poach|sear|saute|sauté|toast|cook|pressure cook|air[- ]?fry|microwave|dehydrat\w*|reduce\w*)\b/i);
-    const passiveIndex = lastCueIndex(before, /\b(soak\w*|marinat\w*|refrigerat\w*|fridge|chill\w*|cool\w*|rest(?:ed|ing)?|rise\w*|proof\w*|ferment\w*|drain\w*|stand(?:ing)?|sit(?:ting)?|overnight|freez\w*|room temperature|culture\w*|doubles?|triples?)\b/i);
-    const passiveAnywhere = /\\b(soak\\w*|marinat\\w*|refrigerat\\w*|fridge|chill\\w*|cool\\w*|rest(?:ed|ing)?|rise\\w*|proof\\w*|ferment\\w*|drain\\w*|stand(?:ing)?|sit(?:ting)?|overnight|freez\\w*|room temperature|culture\\w*|batter.{0,40}(?:double|triple)|before baking)\\b/i.test(text);
-    const kind = heatIndex > passiveIndex
-      ? "cook"
-      : passiveIndex >= 0 || passiveAnywhere
-        ? "passive"
-        : "prep";
+    const after = text.slice(match.index + match[0].length);
+    const heatIndex = lastCueIndex(before, /\b(bake|roast|fry|deep[- ]?fry|simmer|boil|grill|broil|steam|poach|sear|saute|sauté|toast|cook|pressure cook|air[- ]?fry|microwave|reduce\w*)\b/i);
+    const passiveIndex = lastCueIndex(before, /\b(soak\w*|marinat\w*|refrigerat\w*|fridge|chill\w*|cool\w*|rest(?:ed|ing)?|rise\w*|proof\w*|ferment\w*|drain\w*|stand(?:ing)?|sit(?:ting)?|overnight|freez\w*|room temperature|culture\w*|doubles?|triples?|dehydrat\w*|drying)\b/i);
+    const passiveFollowUp = /\bbefore\s+(?:baking|cooking)\b/i.test(after) &&
+      /\b(rise\w*|proof\w*|ferment\w*)\b/i.test(after);
+    const kind = passiveFollowUp || passiveIndex >= heatIndex && passiveIndex >= 0
+      ? "passive"
+      : heatIndex >= 0 ? "cook" : "prep";
     entries.push({ minutes, kind });
   }
   return entries;
