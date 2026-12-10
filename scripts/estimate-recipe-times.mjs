@@ -14,16 +14,32 @@ function collectJson(dir) {
   });
 }
 
-function minutesIn(text) {
-  const value = String(text).toLowerCase();
-  let total = 0;
-  for (const match of value.matchAll(/(\d+(?:\.\d+)?)\s*(hours?|hrs?|hr|h)\b/g)) {
-    total += Math.round(Number(match[1]) * 60);
+function lastCueIndex(text, pattern) {
+  const flags = pattern.flags.includes("g") ? pattern.flags : pattern.flags + "g";
+  const matcher = new RegExp(pattern.source, flags);
+  let last = -1;
+  for (const match of text.matchAll(matcher)) last = match.index;
+  return last;
+}
+
+function timedSteps(text) {
+  const entries = [];
+  const pattern = /(\\d+(?:\\.\\d+)?)(?:\\s*[-–]\\s*(\\d+(?:\\.\\d+)?))?\\s*(hours?|hrs?|hr|h|minutes?|mins?|min|m)\\b/gi;
+  for (const match of text.matchAll(pattern)) {
+    const amount = match[2]
+      ? (Number(match[1]) + Number(match[2])) / 2
+      : Number(match[1]);
+    const unit = match[3].toLowerCase();
+    const minutes = /^(hours?|hrs?|hr|h)$/.test(unit)
+      ? Math.round(amount * 60)
+      : Math.round(amount);
+    const before = text.slice(0, match.index);
+    const heatIndex = lastCueIndex(before, /\\b(bake|roast|fry|deep[- ]?fry|simmer|boil|grill|broil|steam|poach|sear|saute|sauté|toast|cook|pressure cook|air[- ]?fry|microwave)\\b/i);
+    const passiveIndex = lastCueIndex(before, /\\b(soak|marinat|refrigerat|chill|cool|rest|rise|proof|ferment|drain|stand|overnight)\\b/i);
+    const kind = heatIndex > passiveIndex ? "cook" : passiveIndex >= 0 ? "passive" : "prep";
+    entries.push({ minutes, kind });
   }
-  for (const match of value.matchAll(/(\d+(?:\.\d+)?)\s*(minutes?|mins?|min|m)\b/g)) {
-    total += Math.round(Number(match[1]));
-  }
-  return total;
+  return entries;
 }
 
 function recipeText(recipe) {
@@ -44,12 +60,10 @@ function estimate(recipe) {
 
   for (const rawStep of steps) {
     const step = String(rawStep);
-    const duration = minutesIn(step);
-    if (heatWords.test(step)) {
-      hasCookingMethod = true;
-      if (duration > 0 && !passiveWords.test(step)) cookDurations.push(duration);
-    } else if (duration > 0 && !passiveWords.test(step)) {
-      prepDurations.push(duration);
+    if (heatWords.test(step)) hasCookingMethod = true;
+    for (const entry of timedSteps(step)) {
+      if (entry.kind === "cook") cookDurations.push(entry.minutes);
+      if (entry.kind === "prep") prepDurations.push(entry.minutes);
     }
   }
 
