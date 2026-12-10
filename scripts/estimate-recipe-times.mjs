@@ -4,7 +4,6 @@ import path from "node:path";
 const root = path.resolve(process.cwd(), "content/cookbook/data");
 const write = process.argv.includes("--write");
 const heatWords = /\b(bake|roast|fry|deep[- ]?fry|simmer|boil|grill|broil|steam|poach|sear|saute|sauté|toast|cook|pressure cook|air[- ]?fry|microwave)\b/i;
-const passiveWords = /\b(soak|marinat|refrigerat|chill|cool|rest|rise|proof|ferment|drain|stand|overnight|for best results)\b/i;
 
 function collectJson(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
@@ -117,11 +116,12 @@ for (const file of collectJson(root)) {
   scanned++;
   const missingPrep = !Number.isInteger(recipe.prepTime) || recipe.prepTime < 0;
   const missingCook = !Number.isInteger(recipe.cookTime) || recipe.cookTime < 0;
-  if (!missingPrep && !missingCook) continue;
+  const previouslyEstimated = recipe.timeIsEstimated === true;
+  if (!missingPrep && !missingCook && !previouslyEstimated) continue;
 
   const estimateValues = estimate(recipe);
-  if (missingPrep) recipe.prepTime = estimateValues.prepTime;
-  if (missingCook) recipe.cookTime = estimateValues.cookTime;
+  if (missingPrep || previouslyEstimated) recipe.prepTime = estimateValues.prepTime;
+  if (missingCook || previouslyEstimated) recipe.cookTime = estimateValues.cookTime;
   recipe.timeIsEstimated = true;
 
   if (write) {
