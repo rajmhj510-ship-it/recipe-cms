@@ -106,13 +106,13 @@ function normalizeSections(recipe, field, childField, label) {
       warnings.push(`${label}: added an empty "${field}[${index}].${childField}" list; no recipe content was invented.`);
     }
 
-    section[childField] = section[childField]
-      .map((item) => {
-        if (typeof item === "string") return item.trim();
-        if (typeof item === "number" && Number.isFinite(item)) return String(item);
-        return "";
-      })
+    const originalItems = section[childField];
+    section[childField] = originalItems
+      .map((item) => typeof item === "string" ? item.trim() : "")
       .filter(Boolean);
+    if (section[childField].length !== originalItems.length) {
+      warnings.push(`${label}: removed blank or invalid values from "${field}[${index}].${childField}".`);
+    }
   });
 
   if (sections.length === 0 || sections.every((section) =>
