@@ -81,13 +81,26 @@ function generatedDescription(recipe) {
     ["marinating", /\bmarinat\w*\b/],
     ["mixing", /\b(mix\w*|combin\w*|whisk\w*)\b/],
   ];
-  const method = title.includes("dough") && /\b(knead\w*|proof\w*|ferment\w*|rise\w*)\b/.test(steps)
-    ? "kneading and proofing"
-    : (title.includes("momo") || title.includes("idli")) && /\bsteam\w*\b/.test(steps)
-      ? "steaming"
-      : title.includes("oil") && /\binfus\w*\b/.test(steps)
-        ? "infusing"
-        : methods.find(([, pattern]) => pattern.test(steps))?.[0] || "combining and seasoning";
+  const has = (pattern) => pattern.test(steps);
+  const method = /\b(pizza|bread|cake|cookie|pie|tart|pastry|biscuit)\b/i.test(title) && has(/\bbake\w*\b/)
+    ? "baking"
+    : /\b(dal|curry|soup|stew|broth|gravy)\b/i.test(title) && has(/\b(simmer\w*|pressure cook|boil\w*)\b/)
+      ? "slow simmering"
+      : /\b(masala|seasoning|spice blend|spice mix|powder)\b/i.test(title) &&
+        has(/\b(roast\w*|toast\w*)\b/) && has(/\b(grind\w*|powder\w*)\b/)
+        ? "dry-roasting and grinding"
+        : /\b(salad|raita)\b/i.test(title)
+          ? "chopping and mixing"
+          : /\b(chutney|pesto|paste)\b/i.test(title) && has(/\b(blend\w*|grind\w*|pound\w*)\b/)
+            ? "blending"
+            : /\b(stir[- ]?fry|pad\s+\w+|fried rice)\b/i.test(title) && has(/\b(stir[- ]?fry|wok)\b/)
+              ? "stir-frying"
+              : title.includes("momo") && has(/\bsteam\w*\b/)
+                ? "steaming"
+                : title.includes("dough") && has(/\b(knead\w*|proof\w*|ferment\w*|rise\w*)\b/)
+                  ? "kneading and proofing"
+                  : methods.find(([, pattern]) => pattern.test(steps))?.[0] || "combining and seasoning";
+
   const list = names.length === 1 ? names[0] :
     names.length === 2 ? names.join(" and ") :
     names[0] + ", " + names[1] + ", and " + names[2];
