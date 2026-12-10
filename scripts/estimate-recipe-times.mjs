@@ -3,7 +3,7 @@ import path from "node:path";
 
 const root = path.resolve(process.cwd(), "content/cookbook/data");
 const write = process.argv.includes("--write");
-const heatWords = /\b(bake|roast|fry|deep[- ]?fry|simmer|boil|grill|broil|steam|poach|sear|saute|sauté|toast|cook|pressure cook|air[- ]?fry|microwave)\b/i;
+const heatWords = /\b(bake|roast|fry|deep[- ]?fry|simmer|boil|grill|broil|steam|poach|sear|saute|sauté|toast|cook|pressure cook|air[- ]?fry|microwave|reduce\\w*)\b/i;
 
 function collectJson(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
