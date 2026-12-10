@@ -83,6 +83,26 @@ try {
   assert.match(invalidSections.stderr, /must be a non-empty string/);
   console.log("PASS: invalid ingredient values are rejected.");
 
+
+  const missingIngredients = validate({ ...baseRecipe, ingredients: undefined });
+  assert.equal(missingIngredients.status, 1);
+  assert.match(missingIngredients.stderr, /"ingredients" must be a non-empty array/);
+  console.log("PASS: recipes without ingredient sections are rejected.");
+
+  const emptyInstructions = validate({ ...baseRecipe, instruction: [] });
+  assert.equal(emptyInstructions.status, 1);
+  assert.match(emptyInstructions.stderr, /"instruction" must be a non-empty array/);
+  console.log("PASS: recipes without instruction sections are rejected.");
+
+  const unnamedSection = validate({ ...baseRecipe, ingredients: [{ items: ["1 test item"] }] });
+  assert.equal(unnamedSection.status, 1);
+  assert.match(unnamedSection.stderr, /ingredients\\[0\\]\\.title.*non-empty string/);
+  console.log("PASS: unnamed recipe sections are rejected.");
+
+  const emptySteps = validate({ ...baseRecipe, instruction: [{ title: "Method", steps: [] }] });
+  assert.equal(emptySteps.status, 1);
+  assert.match(emptySteps.stderr, /instruction\\[0\\]\\.steps.*non-empty array/);
+  console.log("PASS: empty instruction sections are rejected.");
   console.log("All cookbook validator tests passed.");
 } finally {
   rmSync(root, { recursive: true, force: true });
