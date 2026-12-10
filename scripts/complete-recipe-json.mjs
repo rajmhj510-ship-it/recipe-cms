@@ -67,23 +67,27 @@ function generatedDescription(recipe) {
   const steps = stepList(recipe).join(" ").toLowerCase();
   const title = recipe.title.toLowerCase();
   const methods = [
-    ["kneading and proofing", /knead|proof|ferment|rise/],
-    ["stir-frying", /stir[- ]?fry|wok/],
-    ["simmering", /simmer|stew/],
-    ["roasting", /roast/],
-    ["baking", /bake/],
-    ["steaming", /steam/],
-    ["grilling", /grill|broil/],
-    ["frying", /deep[- ]?fry|shallow fry|fry/],
-    ["boiling", /boil/],
-    ["infusing", /infus/],
-    ["blending or pounding", /blend|puree|pound/],
-    ["marinating", /marinat/],
-    ["mixing", /mix|combine|whisk/],
+    ["stir-frying", /\\bstir[- ]?fry|wok\\b/],
+    ["simmering", /\\bsimmer|stew\\b/],
+    ["roasting", /\\broast\\b/],
+    ["baking", /\\bbake\\b/],
+    ["steaming", /\\bsteam\\w*\\b/],
+    ["grilling", /\\bgrill|broil\\b/],
+    ["frying", /\\bdeep[- ]?fry|shallow fry|fry\\b/],
+    ["boiling", /\\bboil\\w*\\b/],
+    ["infusing", /\\binfus\\w*\\b/],
+    ["kneading and proofing", /\\bknead\\w*|proof\\w*|ferment\\w*|rising\\b/],
+    ["blending or pounding", /\\bblend\\w*|puree|pound\\w*\\b/],
+    ["marinating", /\\bmarinat\\w*\\b/],
+    ["mixing", /\\bmix\\w*|combin\\w*|whisk\\w*\\b/],
   ];
-  const method = title.includes("dough") && /knead|proof|ferment|rise/.test(steps)
+  const method = title.includes("dough") && /\\bknead|proof|ferment|rise\\b/.test(steps)
     ? "kneading and proofing"
-    : methods.find(([, pattern]) => pattern.test(steps))?.[0] || "combining and seasoning";
+    : (title.includes("momo") || title.includes("idli")) && /\\bsteam\\w*\\b/.test(steps)
+      ? "steaming"
+      : title.includes("oil") && /\\binfus\\w*\\b/.test(steps)
+        ? "infusing"
+        : methods.find(([, pattern]) => pattern.test(steps))?.[0] || "combining and seasoning";
   const list = names.length === 1 ? names[0] :
     names.length === 2 ? names.join(" and ") :
     names[0] + ", " + names[1] + ", and " + names[2];
@@ -92,8 +96,7 @@ function generatedDescription(recipe) {
     : "regional";
   const article = /^[aeiou]/i.test(category) ? "an" : "a";
   return recipe.title + " is " + article + " " + category +
-    " recipe featuring " + list + ". The method centers on " + method +
-    " to develop the dish's flavor and texture.";
+    " recipe featuring " + list + ". Its main technique is " + method + ".";
 }
 
 function inferDifficulty(recipe) {
