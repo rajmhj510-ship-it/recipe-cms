@@ -12,6 +12,7 @@ type Recipe = {
   description: string | null;
   prepTime: number | null;
   cookTime: number | null;
+  timeIsEstimated: boolean;
   difficulty: string | null;
   category: { name: string } | null;
 };
@@ -131,8 +132,8 @@ export default function RecipeListSearch({
                   <p className="mt-2 line-clamp-3 text-sm text-gray-600">{recipe.description}</p>
                 )}
                 <div className="mt-4 flex gap-4 text-sm text-gray-500">
-                  {recipe.prepTime !== null && <span>Prep: {recipe.prepTime} min</span>}
-                  {recipe.cookTime !== null && <span>Cook: {recipe.cookTime} min</span>}
+                  {recipe.prepTime !== null && <span>Prep{recipe.timeIsEstimated ? " (est.)" : ""}: {recipe.prepTime} min</span>}
+                  {recipe.cookTime !== null && <span>Cook{recipe.timeIsEstimated ? " (est.)" : ""}: {recipe.cookTime} min</span>}
                 </div>
               </div>
             </Link>
