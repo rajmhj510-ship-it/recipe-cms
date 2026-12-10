@@ -42,7 +42,7 @@ function timedSteps(text) {
       (/\bbefore\s+(?:baking|cooking)\b/i.test(after) &&
         /\b(rise\w*|proof\w*|ferment\w*|rest(?:ed|ing)?)\b/i.test(after)) ||
       /\bbatter.{0,40}(?:double|triple)/i.test(after);
-    const bestBeforeWindow = /\\bbest consumed within\\b/i.test(before);
+    const bestBeforeWindow = /\bbest consumed within\b/i.test(before);
     const kind = bestBeforeWindow || passiveFollowUp || passiveIndex >= heatIndex && passiveIndex >= 0
       ? "passive"
       : heatIndex >= 0 ? "cook" : "prep";
