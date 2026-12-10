@@ -2,7 +2,7 @@
 
 import { upload } from "@vercel/blob/client";
 import Image from "next/image";
-import { useRef, useState } from "react";
+import { useRef, useState, type ChangeEvent } from "react";
 import { isValidRecipeImage } from "@/lib/recipe-image";
 
 type ImageUrlPreviewProps = {
@@ -25,7 +25,7 @@ export default function ImageUrlPreview({
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   async function handleFileChange(
-    event: React.ChangeEvent<HTMLInputElement>,
+    event: ChangeEvent<HTMLInputElement>,
   ) {
     const file = event.target.files?.[0];
 
