@@ -42,7 +42,7 @@
     "Customize the bouquet with rosemary, tarragon, savory, or leek depending on the dish.",
     "Always remove the bouquet garni before serving."
   ],
-  "prepTime": 1,
-  "cookTime": 3,
+  "prepTime": 2,
+  "cookTime": 2,
   "timeIsEstimated": true
 }
