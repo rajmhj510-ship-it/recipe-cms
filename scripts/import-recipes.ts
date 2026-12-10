@@ -77,6 +77,7 @@ async function main() {
   let imported = 0;
   let updatedImages = 0;
   let skipped = 0;
+  let failed = 0;
 
   for (const file of files) {
     try {
@@ -178,10 +179,11 @@ async function main() {
         categoryId = category.id;
       }
 
-      const created = await prisma.recipe.create({
+      await prisma.$transaction(async (tx) => {
+      const created = await tx.recipe.create({
         data: {
           ...(sourceId !== undefined &&
-          !(await prisma.recipe.findUnique({ where: { githubId: sourceId } }))
+          !(await tx.recipe.findUnique({ where: { githubId: sourceId } }))
             ? { githubId: sourceId }
             : {}),
           title,
@@ -220,7 +222,7 @@ async function main() {
               ? section.title
               : `Ingredients ${sectionIndex + 1}`;
 
-          const ingredientSection = await prisma.ingredientSection.create({
+          const ingredientSection = await tx.ingredientSection.create({
             data: {
               title: sectionTitle,
               position: sectionIndex,
@@ -237,7 +239,7 @@ async function main() {
               const item = section.items[itemIndex];
               if (typeof item !== "string") continue;
 
-              await prisma.ingredientItem.create({
+              await tx.ingredientItem.create({
                 data: {
                   text: item,
                   position: itemIndex,
@@ -264,7 +266,7 @@ async function main() {
               ? section.title
               : `Instructions ${sectionIndex + 1}`;
 
-          const instructionSection = await prisma.instructionSection.create({
+          const instructionSection = await tx.instructionSection.create({
             data: {
               title: sectionTitle,
               position: sectionIndex,
@@ -281,7 +283,7 @@ async function main() {
               const step = section.steps[stepIndex];
               if (typeof step !== "string") continue;
 
-              await prisma.instructionStep.create({
+              await tx.instructionStep.create({
                 data: {
                   text: step,
                   position: stepIndex,
@@ -293,12 +295,14 @@ async function main() {
         }
       }
 
+      });
+
       imported++;
       console.log(`Imported: ${title}`);
     } catch (error) {
       console.error(`Failed: ${file}`);
       console.error(error);
-      skipped++;
+      failed++;
     }
   }
 
@@ -307,6 +311,8 @@ async function main() {
   console.log(`Imported: ${imported}`);
   console.log(`Existing images migrated: ${updatedImages}`);
   console.log(`Skipped: ${skipped}`);
+  console.log(`Failed: ${failed}`);
+  if (failed > 0) process.exitCode = 1;
 }
 
 main()
