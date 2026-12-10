@@ -8,6 +8,7 @@ on:
       - "content/cookbook/data/**/*.json"
       - "public/cookbook/images/**"
       - "scripts/validate-cookbook.mjs"
+      - "scripts/test-validate-cookbook.mjs"
       - ".github/workflows/validate-cookbook.yml"
   workflow_dispatch:
 
@@ -29,3 +30,6 @@ jobs:
 
       - name: Validate cookbook JSON and images
         run: node scripts/validate-cookbook.mjs
+
+      - name: Test validator failure cases
+        run: node scripts/test-validate-cookbook.mjs
