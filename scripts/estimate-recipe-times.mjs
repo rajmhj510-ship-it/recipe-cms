@@ -42,7 +42,8 @@ function timedSteps(text) {
       (/\bbefore\s+(?:baking|cooking)\b/i.test(after) &&
         /\b(rise\w*|proof\w*|ferment\w*|rest(?:ed|ing)?)\b/i.test(after)) ||
       /\bbatter.{0,40}(?:double|triple)/i.test(after);
-    const kind = passiveFollowUp || passiveIndex >= heatIndex && passiveIndex >= 0
+    const bestBeforeWindow = /\\bbest consumed within\\b/i.test(before);
+    const kind = bestBeforeWindow || passiveFollowUp || passiveIndex >= heatIndex && passiveIndex >= 0
       ? "passive"
       : heatIndex >= 0 ? "cook" : "prep";
     entries.push({ minutes, kind });
@@ -94,7 +95,7 @@ function estimate(recipe) {
         if (!values.length) continue;
         const alternativeMethods = /\b(or|either|alternatively|option)\b/i.test(step) ||
           /chicken.*lamb|lamb.*chicken/i.test(step);
-        const duration = alternativeMethods ? Math.max(...values) : values.reduce((sum, value) => sum + value, 0);
+        const duration = alternativeMethods ? Math.min(...values) : values.reduce((sum, value) => sum + value, 0);
         if (kind === "cook" && hasPressurePotAlternatives && /pressure cooker|regular pot/i.test(step)) {
           alternativeCookDurations.push(duration);
         } else if (kind === "cook") {
@@ -112,11 +113,11 @@ function estimate(recipe) {
   // Timed directions are stronger evidence than a generic total-time string.
   let prepTime = prepDurations.length
     ? Math.max(5, ...prepDurations)
-    : Math.max(5, Math.min(45, 8 + Math.ceil(ingredients.length / 3) * 2));
+    : Math.max(5, Math.min(30, 5 + Math.ceil(ingredients.length / 4) * 2));
   let cookTime = cookDurations.length
     ? Math.min(360, cookDurations.reduce((sum, value) => sum + value, 0))
     : hasCookingMethod
-      ? Math.max(10, Math.min(90, 12 + Math.ceil(ingredients.length / 5) * 4))
+      ? Math.max(5, Math.min(60, 8 + Math.ceil(ingredients.length / 8) * 3))
       : 0;
 
   // Do not let generated active-time components exceed the recipe's stated
