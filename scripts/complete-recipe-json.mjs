@@ -147,7 +147,7 @@ for (const [id, group] of idGroups) {
 }
 for (const entry of entries) {
   const { file, recipe } = entry;
-  if (typeof recipe.description !== "string" || !recipe.description.trim()) {
+  if (typeof recipe.description !== "string" || !recipe.description.trim() || recipe.description.trim().length < 50) {
     const description = generatedDescription(recipe);
     if (description) {
       recipe.description = description;
@@ -179,7 +179,7 @@ for (const entry of entries) {
   if (entry.changed && fix) writeJson(file, recipe);
 }
 console.log("Recipe records reviewed: " + entries.length);
-console.log("Descriptions added from recipe ingredients/method: " + descriptions);
+console.log("Descriptions added or expanded from recipe ingredients/method: " + descriptions);
 console.log("Missing total-time strings filled from estimated active times: " + totalTimes);
 console.log("Difficulty values normalized/inferred: " + difficulties);
 console.log("Broken image references corrected: " + images);
