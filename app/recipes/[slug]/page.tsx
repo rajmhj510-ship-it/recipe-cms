@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
@@ -10,6 +9,7 @@ import RecipeActions from "./RecipeActions";
 import { COOKIE_NAME, verifyAdminSession } from "../../../lib/admin-auth";
 import PublicHeader from "../../components/PublicHeader";
 import PublicFooter from "../../components/PublicFooter";
+import RecipeImage from "../../components/RecipeImage";
 
 type RecipePageProps = {
   params: Promise<{ slug: string }>;
@@ -110,13 +110,7 @@ export default async function RecipePage({ params }: RecipePageProps) {
           </Link>
 
           <article className="mt-8 overflow-hidden rounded-3xl bg-white shadow-sm print:mt-0 print:rounded-none print:shadow-none print:overflow-visible print:[width:100%]" id="print-recipe">
-            {recipe.image ? (
-              <Image src={recipe.image} alt={recipe.title} width={1600} height={1200} unoptimized={!recipe.image.startsWith("/")} className="h-64 w-full object-cover sm:h-80 md:h-[28rem] print:h-[26mm] print:block print:w-full print:object-cover" />
-            ) : (
-              <div className="flex h-64 items-center justify-center bg-gray-200 text-gray-500 sm:h-80 md:h-[28rem]">
-                No image
-              </div>
-            )}
+            <RecipeImage src={recipe.image} alt={recipe.title} width={1600} height={1200} className="h-64 w-full object-cover sm:h-80 md:h-[28rem] print:h-[26mm] print:block print:w-full print:object-cover" />
 
             <div className="p-5 sm:p-8 md:p-12 print:p-[2.5mm]">
               {recipe.category && (
@@ -304,11 +298,7 @@ export default async function RecipePage({ params }: RecipePageProps) {
                   <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
                     {relatedRecipes.map((related) => (
                       <Link key={related.slug} href={`/recipes/${related.slug}`} className="group overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
-                        {related.image ? (
-                          <Image src={related.image} alt="" width={640} height={360} unoptimized={!related.image.startsWith("/")} className="h-36 w-full object-cover transition duration-300 group-hover:scale-[1.02]" />
-                        ) : (
-                          <div className="flex h-36 items-center justify-center bg-gray-100 text-sm text-gray-400">No image</div>
-                        )}
+                        <RecipeImage src={related.image} alt={related.title} width={640} height={360} className="h-36 w-full object-cover transition duration-300 group-hover:scale-[1.02]" />
                         <div className="p-4">
                           <h3 className="font-bold text-gray-900 group-hover:text-orange-700">{related.title}</h3>
                           {related.description && <p className="mt-1 line-clamp-2 text-sm text-gray-500">{related.description}</p>}
