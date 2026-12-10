@@ -36,6 +36,11 @@ writeFileSync(
   JSON.stringify(fixture, null, 2),
 );
 
+writeFileSync(
+  path.join(fixtureDir, "incomplete-recipe.json"),
+  JSON.stringify({ id: 900002, title: "Incomplete Recipe", category: "Test", ingredients: [], instruction: [] }, null, 2),
+);
+
 const client = new Client({ connectionString: databaseUrl });
 
 function runImporter(args = []) {
@@ -99,6 +104,10 @@ try {
   const dryRun = runImporter();
   assert.equal(dryRun.status, 0, dryRun.output);
   assert.match(dryRun.output, /Would import: Atomic Import Rollback Fixture/);
+  assert.match(dryRun.output, /Needs recipe content before import: Incomplete Recipe/);
+  assert.match(dryRun.output, /Pending content review: 1/);
+  const incompleteCount = await client.query('SELECT COUNT(*)::int AS total FROM "Recipe" WHERE slug = $1', ["incomplete-recipe"]);
+  assert.equal(incompleteCount.rows[0].total, 0);
   assert.match(dryRun.output, /No database changes were made\./);
   assert.deepEqual(await counts(), {
     recipes: 0,
