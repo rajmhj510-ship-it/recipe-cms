@@ -39,7 +39,7 @@ function validateImage(image, file) {
     return;
   }
 
-  let relative = image.replace(/\\/g, "/").replace(/^\\/+/, "");
+  let relative = image.replace(/\\/g, "/").replace(/^\/+/, "");
   if (relative.startsWith("assets/images/")) {
     relative = relative.slice("assets/images/".length);
   } else if (relative.startsWith("cookbook/images/")) {
