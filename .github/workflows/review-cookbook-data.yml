@@ -4,6 +4,8 @@ on:
   push:
     branches:
       - feat/estimated-recipe-prep-cook-times
+    paths:
+      - content/cookbook/data/**
 
 permissions:
   contents: write
