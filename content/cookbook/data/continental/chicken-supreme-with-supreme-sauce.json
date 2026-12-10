@@ -124,7 +124,7 @@
     "Allow the chicken to rest before slicing to retain its juices.",
     "Blanch and refresh vegetables in ice water to preserve their vibrant color."
   ],
-  "prepTime": 60,
+  "prepTime": 22,
   "cookTime": 6,
   "timeIsEstimated": true
 }
