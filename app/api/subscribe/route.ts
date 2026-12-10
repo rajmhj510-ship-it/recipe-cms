@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { checkRateLimit, clearRateLimit } from "@/lib/rate-limit";
 
-const emailRegex = /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/;
+const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export async function POST(request: Request) {
   let rateLimit: Awaited<ReturnType<typeof checkRateLimit>>;
