@@ -39,7 +39,7 @@ function cleanIngredient(raw) {
   const quantity = /^\s*(?:\d+(?:\.\d+)?(?:\s*\/\s*\d+)?|[¼½¾⅓⅔⅛⅜⅝⅞]+)(?:\s*[–—-]\s*(?:\d+(?:\.\d+)?|[¼½¾⅓⅔⅛⅜⅝⅞]+))?\s*(?:cups?|tbsp|tablespoons?|tsp|teaspoons?|kg|g|grams?|ml|litres?|liters?|oz|lbs?|pounds?)?\s*/iu;
   value = value.replace(quantity, "");
   const parts = value.split(/\s+[–—]\s+/);
-  if (parts.length > 1 && /^(?:\d|to taste|as needed|for serving|for garnish)/i.test(parts.slice(1).join(" — ").trim())) {
+  if (parts.length > 1 && /^(?:\d|[¼½¾⅓⅔⅛⅜⅝⅞]|to taste|as needed|for serving|for garnish)/i.test(parts.slice(1).join(" — ").trim())) {
     value = parts[0];
   }
   value = value
@@ -58,7 +58,9 @@ function generatedDescription(recipe) {
   const names = [];
   for (const item of ingredients) {
     const name = cleanIngredient(item);
-    if (name && !names.some((existing) => existing.toLowerCase() === name.toLowerCase())) {
+    const genericIngredients = new Set(["water", "salt", "oil", "vegetable oil", "neutral oil", "cooking oil"]);
+    if (name && !genericIngredients.has(name.toLowerCase()) &&
+        !names.some((existing) => existing.toLowerCase() === name.toLowerCase())) {
       names.push(name);
     }
     if (names.length === 3) break;
