@@ -120,10 +120,6 @@ async function main() {
         existing = await prisma.recipe.findUnique({
           where: { githubId: sourceId },
         });
-
-        if (existing && existing.slug !== baseSlug) {
-          existing = null;
-        }
       }
 
       if (!existing) {
