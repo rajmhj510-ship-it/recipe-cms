@@ -164,6 +164,7 @@ for (const entry of entries) {
   const totalTimeCorrections = {
     "content/cookbook/data/indian/advanced-kitchen-king-masala.json": "Approx. 5 hr 45 min (estimated; includes drying)",
     "content/cookbook/data/italian/italian-seasoning.json": "12–24 hr (including resting)",
+    "content/cookbook/data/indian/dal-makhani.json": "Approx. 3 hr 25 min (estimated; excludes overnight soaking)",
   };
   if (totalTimeCorrections[relativeFile] && recipe.time !== totalTimeCorrections[relativeFile]) {
     recipe.time = totalTimeCorrections[relativeFile];
