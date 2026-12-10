@@ -4,7 +4,7 @@
   "category": "Indian",
   "image": "assets/images/indian/aloo-tikki.jpg",
   "time": "20 minutes",
-  "difficulty": "",
+  "difficulty": "Medium",
   "servings": "Servings: 10 medium tikkis",
   "ingredients": [
     {
@@ -81,5 +81,6 @@
   ],
   "prepTime": 18,
   "cookTime": 6,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Aloo Tikki is a indian recipe featuring Potatoes, Green chilies, and Fresh coriander leaves. It is roasted using the ingredients and steps provided in this recipe."
 }

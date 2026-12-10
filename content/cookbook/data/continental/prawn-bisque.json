@@ -1,10 +1,10 @@
 {
-  "id": "363",
+  "id": 363,
   "title": "Prawn Bisque",
   "description": "A classic French-style prawn bisque made with a rich homemade prawn stock, aromatic vegetables, cream, and finished with perfectly seared prawns. Smooth, velvety, and full of deep seafood flavor.",
   "category": "Continental",
   "time": "1 hr 45 min",
-  "difficulty": "Professional",
+  "difficulty": "Hard",
   "image": "assets/images/continental/prawn-bisque.jpg",
   "ingredients": [
     {

@@ -4,7 +4,7 @@
   "category": "Indian",
   "image": "assets/images/indian/aloo-matar-bhaji.jpg",
   "time": "40 min",
-  "difficulty": "",
+  "difficulty": "Hard",
   "servings": "Serves: 4",
   "ingredients": [
     {
@@ -109,5 +109,6 @@
   ],
   "prepTime": 6,
   "cookTime": 19,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Aloo Matar Bhaji is a indian recipe featuring Potatoes, Green peas, and Oil. It is steamed using the ingredients and steps provided in this recipe."
 }

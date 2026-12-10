@@ -1,10 +1,10 @@
 {
-  "id": "202",
+  "id": 202,
   "title": "Kung Pao Chicken",
   "description": "Kung Pao Chicken is a classic Sichuan dish featuring tender diced chicken tossed with dried red chilies, fragrant Sichuan peppercorns, roasted peanuts, and scallions in a glossy sweet, savory, and tangy sauce. High-heat wok cooking creates an aromatic, smoky finish characteristic of professional restaurant-style preparation.",
   "category": "Chinese",
   "time": "35 min",
-  "difficulty": "Professional",
+  "difficulty": "Hard",
   "image": "assets/images/chinese/kung-pao-chicken.jpg",
   "ingredients": [
     {

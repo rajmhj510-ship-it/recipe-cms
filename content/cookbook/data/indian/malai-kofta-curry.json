@@ -1,5 +1,4 @@
 {
-  "id": 492,
   "title": "Malai Kofta Curry",
   "category": "Indian",
   "image": "assets/images/indian/malai-kofta-curry.jpg",
@@ -71,5 +70,8 @@
   ],
   "prepTime": 5,
   "cookTime": 10,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Malai Kofta Curry is a indian recipe featuring paneer, large boiled potato, and all-purpose flour or cornstarch. It is simmered using the ingredients and steps provided in this recipe.",
+  "difficulty": "Hard",
+  "time": "Approx. 15 min (estimated)"
 }

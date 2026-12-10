@@ -98,5 +98,8 @@
   ],
   "prepTime": 5,
   "cookTime": 35,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Chicken Curry is a indian recipe featuring chicken, yogurt, and ginger paste. It is simmered using the ingredients and steps provided in this recipe.",
+  "difficulty": "Hard",
+  "time": "Approx. 40 min (estimated)"
 }

@@ -1,11 +1,11 @@
 {
-  "id": "361",
+  "id": 361,
   "title": "Spaghetti Bolognese",
   "description": "A classic Italian pasta dish featuring slow-cooked Bolognese sauce made with beef and pork mince, San Marzano tomatoes, red wine, and milk, tossed with perfectly cooked spaghetti and finished with Parmigiano Reggiano.",
   "category": "Pasta",
   "time": "3 hr 30 min",
   "difficulty": "Medium",
-  "image": "assets/images/pasta/spaghetti-bolognese.jpg",
+  "image": "assets/images/continental/spaghetti-bolognese.jpg",
   "ingredients": [
     {
       "title": "For the Bolognese Sauce",

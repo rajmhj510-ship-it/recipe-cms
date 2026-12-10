@@ -1,10 +1,9 @@
 {
-  "id": 429,
   "title": "Rasam",
   "category": "Indian",
   "image": "assets/images/indian/rasam.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 33 min (estimated)",
+  "difficulty": "Hard",
   "servings": "Serves: 3–4",
   "ingredients": [
     {
@@ -124,5 +123,6 @@
   ],
   "prepTime": 22,
   "cookTime": 11,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Rasam is a indian recipe featuring Tamarind pulp, Tomato, and Toor dal. It is simmered using the ingredients and steps provided in this recipe."
 }

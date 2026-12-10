@@ -4,7 +4,7 @@
   "category": "Indian",
   "image": "assets/images/indian/rajma-masala.jpg",
   "time": "1 hr 15 min",
-  "difficulty": "",
+  "difficulty": "Hard",
   "servings": "Serves: 4",
   "ingredients": [
     {
@@ -97,5 +97,6 @@
   ],
   "prepTime": 22,
   "cookTime": 63,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Rajma Masala is a indian recipe featuring Red kidney beans, Water, and Salt. It is simmered using the ingredients and steps provided in this recipe."
 }

@@ -3,8 +3,8 @@
   "title": "Chicken Seekh Kabab",
   "category": "Indian",
   "image": "assets/images/indian/chicken-seekh-kabab.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 26 min (estimated)",
+  "difficulty": "Hard",
   "servings": "Yield: 8–10 kababs",
   "ingredients": [
     {
@@ -120,5 +120,6 @@
   ],
   "prepTime": 9,
   "cookTime": 17,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Chicken Seekh Kabab is a indian recipe featuring Chicken mince, Onion, and Ginger-garlic paste. It is roasted using the ingredients and steps provided in this recipe."
 }

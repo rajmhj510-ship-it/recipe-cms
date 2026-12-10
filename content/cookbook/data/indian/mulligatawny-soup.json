@@ -3,8 +3,8 @@
   "title": "Mulligatawny Soup",
   "category": "Indian",
   "image": "assets/images/indian/mulligatawny-soup.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 47 min (estimated)",
+  "difficulty": "Hard",
   "servings": "Serves: 6 as a starter or 4 as a main course",
   "ingredients": [
     {
@@ -113,5 +113,6 @@
   ],
   "prepTime": 9,
   "cookTime": 38,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Mulligatawny Soup is a indian recipe featuring Ghee or vegetable oil, Onion, and Garlic. It is simmered using the ingredients and steps provided in this recipe."
 }

@@ -1,10 +1,10 @@
 {
-  "id": "238",
+  "id": 238,
   "title": "Vegetarian / Vegan Hot and Sour Soup",
   "description": "Vegetarian and Vegan Hot and Sour Soup is a rich, aromatic plant-based interpretation of the classic Chinese soup. A deeply savory kombu and shiitake stock is combined with wood ear mushrooms, shiitake, bamboo shoots, and tofu, then balanced with black vinegar, white pepper, soy sauce, and optional chili oil. A soy milk and cornstarch mixture can create delicate vegan egg-style ribbons while maintaining a silky restaurant-quality texture.",
   "category": "Chinese",
   "time": "45 min",
-  "difficulty": "Professional",
+  "difficulty": "Hard",
   "image": "assets/images/chinese/vegetarian-vegan-hot-and-sour-soup.jpg",
   "ingredients": [
     {

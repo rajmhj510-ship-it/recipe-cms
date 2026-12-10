@@ -3,8 +3,8 @@
   "title": "Samosa",
   "category": "Indian",
   "image": "assets/images/indian/samosa.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 31 min (estimated)",
+  "difficulty": "Hard",
   "servings": "Yield: 8–10 medium samosas",
   "ingredients": [
     {
@@ -93,5 +93,6 @@
   ],
   "prepTime": 22,
   "cookTime": 9,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Samosa is a indian recipe featuring All-purpose flour, Carom seeds, and Fine salt. It is roasted using the ingredients and steps provided in this recipe."
 }

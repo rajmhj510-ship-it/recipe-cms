@@ -1,9 +1,8 @@
 {
-  "id": 211,
   "title": "Bean Curd Soup (Doufu Tang)-Chinese Tofu Soup",
   "category": "Chinese",
   "time": "15 min + 25 min",
-  "difficulty": "",
+  "difficulty": "Medium",
   "image": "assets/images/chinese/bean-curd-soup.jpg",
   "ingredients": [
     {
@@ -78,5 +77,6 @@
   ],
   "prepTime": 18,
   "cookTime": 19,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Bean Curd Soup (Doufu Tang)-Chinese Tofu Soup is a chinese recipe featuring chicken stock or vegetable stock, slice ginger, and cloves garlic. It is simmered using the ingredients and steps provided in this recipe."
 }

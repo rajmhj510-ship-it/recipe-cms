@@ -1,10 +1,10 @@
 {
-  "id": "375",
+  "id": 375,
   "title": "Chicken à la King",
   "description": "A classic Continental chicken dish featuring tender poached chicken, mushrooms, and bell peppers in a rich velouté cream sauce, traditionally served over puff pastry, rice pilaf, or fresh egg noodles.",
   "category": "Continental",
   "time": "50 min",
-  "difficulty": "Intermediate",
+  "difficulty": "Medium",
   "image": "assets/images/continental/chicken-à-la-king.jpg",
   "ingredients": [
     {

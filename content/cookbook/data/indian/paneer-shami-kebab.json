@@ -1,10 +1,9 @@
 {
-  "id": 425,
   "title": "Paneer Shami Kebab",
   "category": "Indian",
   "image": "assets/images/indian/paneer-shami-kebab.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 50 min (estimated)",
+  "difficulty": "Hard",
   "servings": "Servings: 8–10 kebabs",
   "ingredients": [
     {
@@ -88,5 +87,6 @@
   ],
   "prepTime": 22,
   "cookTime": 28,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Paneer Shami Kebab is a indian recipe featuring Paneer, Chana dal, and Onion. It is fried using the ingredients and steps provided in this recipe."
 }

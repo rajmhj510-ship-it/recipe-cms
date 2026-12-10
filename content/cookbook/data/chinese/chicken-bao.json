@@ -2,8 +2,8 @@
   "id": 219,
   "title": "Chicken Bao",
   "category": "Chinese",
-  "time": "",
-  "difficulty": "Advanced",
+  "time": "Approx. 22 min (estimated)",
+  "difficulty": "Hard",
   "image": "assets/images/chinese/chicken-bao.jpg",
   "ingredients": [
     {
@@ -90,5 +90,6 @@
   ],
   "prepTime": 9,
   "cookTime": 13,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Chicken Bao is a chinese recipe featuring all-purpose flour, instant yeast, and warm water. It is steamed using the ingredients and steps provided in this recipe."
 }

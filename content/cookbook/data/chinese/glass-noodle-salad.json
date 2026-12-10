@@ -1,5 +1,5 @@
 {
-  "id": "225",
+  "id": 225,
   "title": "Glass Noodle Salad",
   "category": "Chinese",
   "time": "30 mins",
@@ -99,5 +99,6 @@
   ],
   "prepTime": 22,
   "cookTime": 3,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Glass Noodle Salad is a chinese recipe featuring glass noodles, sesame oil, and small cucumber. It is boiled using the ingredients and steps provided in this recipe."
 }

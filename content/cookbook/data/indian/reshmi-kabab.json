@@ -3,8 +3,8 @@
   "title": "Reshmi Kabab",
   "category": "Indian",
   "image": "assets/images/indian/reshmi-kabab.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 37 min (estimated)",
+  "difficulty": "Hard",
   "servings": "Serves: 4–5",
   "ingredients": [
     {
@@ -138,5 +138,6 @@
   ],
   "prepTime": 20,
   "cookTime": 17,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Reshmi Kabab is a indian recipe featuring Boneless chicken thigh or breast, Lemon juice, and Salt. It is grilled using the ingredients and steps provided in this recipe."
 }

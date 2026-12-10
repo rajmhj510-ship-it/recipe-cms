@@ -2,8 +2,8 @@
   "id": 209,
   "title": "Mantou (Chinese Steamed Buns)",
   "category": "Chinese",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 25 min (estimated)",
+  "difficulty": "Medium",
   "image": "assets/images/chinese/mantou.jpg",
   "ingredients": [
     {
@@ -88,5 +88,6 @@
   ],
   "prepTime": 11,
   "cookTime": 14,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Mantou (Chinese Steamed Buns) is a chinese recipe featuring all-purpose flour, warm water, and granulated sugar. It is steamed using the ingredients and steps provided in this recipe."
 }

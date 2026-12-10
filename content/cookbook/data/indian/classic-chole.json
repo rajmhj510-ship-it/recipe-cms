@@ -4,7 +4,7 @@
   "category": "Indian",
   "image": "assets/images/indian/classic-chole.jpg",
   "time": "1 hr",
-  "difficulty": "",
+  "difficulty": "Hard",
   "servings": "Serves: 4",
   "ingredients": [
     {
@@ -112,5 +112,6 @@
   ],
   "prepTime": 5,
   "cookTime": 144,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Classic Indian Chole is a indian recipe featuring Dried chickpeas, Water, and Salt. It is simmered using the ingredients and steps provided in this recipe."
 }

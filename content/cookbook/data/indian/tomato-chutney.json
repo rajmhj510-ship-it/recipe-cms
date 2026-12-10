@@ -3,8 +3,8 @@
   "title": "Tomato Chutney",
   "category": "Indian",
   "image": "assets/images/indian/tomato-chutney.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 20 min (estimated)",
+  "difficulty": "Hard",
   "servings": "Yield: about 500 g chutney",
   "ingredients": [
     {
@@ -92,5 +92,6 @@
   ],
   "prepTime": 5,
   "cookTime": 15,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Tomato Chutney is a indian recipe featuring Ripe tomatoes, Onion, and Fresh ginger. It is fried using the ingredients and steps provided in this recipe."
 }

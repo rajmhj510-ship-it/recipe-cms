@@ -1,11 +1,11 @@
 {
-  "id": "360",
+  "id": 360,
   "title": "Pasta Salad",
   "description": "A refreshing pasta salad made with al dente pasta, fresh vegetables, feta cheese, and a light homemade dressing. Perfect as a side dish or a main course with optional protein upgrades.",
   "category": "Salad",
   "time": "30 min",
   "difficulty": "Easy",
-  "image": "assets/images/salad/pasta-salad.jpg",
+  "image": "assets/images/continental/pasta-salad.jpg",
   "ingredients": [
     {
       "title": "For the Pasta Base",

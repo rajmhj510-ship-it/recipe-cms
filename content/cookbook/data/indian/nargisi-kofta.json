@@ -1,10 +1,9 @@
 {
-  "id": 507,
   "title": "Nargisi Kofta",
   "category": "Indian",
   "image": "assets/images/indian/nargisi-kofta.jpg",
   "time": "1 hr 30 min",
-  "difficulty": "",
+  "difficulty": "Hard",
   "servings": "Serves: 4",
   "ingredients": [
     {
@@ -120,5 +119,6 @@
   ],
   "prepTime": 5,
   "cookTime": 18,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Nargisi Kofta is a indian recipe featuring Large eggs, Minced lamb or beef, and Onion. It is simmered using the ingredients and steps provided in this recipe."
 }

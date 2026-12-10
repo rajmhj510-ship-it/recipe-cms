@@ -1,9 +1,9 @@
 {
-  "id": "224",
+  "id": 224,
   "title": "Honey Chili Vegetable Balls",
   "category": "Chinese",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 28 min (estimated)",
+  "difficulty": "Hard",
   "image": "assets/images/chinese/honey-chili-vegetable-balls.jpg",
   "ingredients": [
     {
@@ -96,5 +96,6 @@
   ],
   "prepTime": 24,
   "cookTime": 4,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Honey Chili Vegetable Balls is a chinese recipe featuring cabbage, carrot, and capsicum. It is stir-fried using the ingredients and steps provided in this recipe."
 }

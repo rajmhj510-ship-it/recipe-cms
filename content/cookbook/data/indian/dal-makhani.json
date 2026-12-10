@@ -1,10 +1,9 @@
 {
-  "id": 479,
   "title": "Dal Makhani",
   "category": "Indian",
   "image": "assets/images/indian/dal-makhani.jpg",
   "time": "2 hr 30 min",
-  "difficulty": "",
+  "difficulty": "Hard",
   "servings": "Serves: 4–6",
   "ingredients": [
     {
@@ -94,5 +93,6 @@
   ],
   "prepTime": 20,
   "cookTime": 183,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Dal Makhani is a indian recipe featuring Whole black urad dal, Red kidney beans, and Water. It is simmered using the ingredients and steps provided in this recipe."
 }

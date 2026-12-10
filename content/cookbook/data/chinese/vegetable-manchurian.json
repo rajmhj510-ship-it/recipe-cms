@@ -1,5 +1,5 @@
 {
-  "id": "226",
+  "id": 226,
   "title": "Vegetable Manchurian",
   "category": "Chinese",
   "time": "35 mins",
@@ -87,5 +87,6 @@
   ],
   "prepTime": 24,
   "cookTime": 4,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Vegetable Manchurian is a chinese recipe featuring finely chopped cabbage, carrot, and capsicum. It is stir-fried using the ingredients and steps provided in this recipe."
 }

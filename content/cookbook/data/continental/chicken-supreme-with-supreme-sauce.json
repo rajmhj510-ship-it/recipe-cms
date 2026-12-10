@@ -1,11 +1,11 @@
 {
-  "id": "324",
+  "id": 324,
   "title": "Chicken Supreme with Supreme Sauce, Sautéed Potatoes & Seasonal Vegetables",
   "description": "Chicken Supreme is a classic Continental dish featuring succulent chicken breasts served with a rich Supreme sauce, golden sautéed potatoes, and butter-finished seasonal vegetables. This elegant preparation is ideal for fine dining and special occasions.",
   "category": "Continental",
   "time": "90 min",
   "difficulty": "Medium",
-  "image": "assets/images/continental/chicken-supreme-with-supreme-sauce.jpg",
+  "image": "assets/images/continental/chicken-supreme.jpg",
   "ingredients": [
     {
       "title": "For the Chicken Supreme",

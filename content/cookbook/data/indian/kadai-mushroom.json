@@ -74,5 +74,7 @@
   ],
   "prepTime": 20,
   "cookTime": 15,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Kadai Mushroom is a indian recipe featuring medium onions, medium tomatoes, and –3 green chilies. It is steamed using the ingredients and steps provided in this recipe.",
+  "difficulty": "Medium"
 }

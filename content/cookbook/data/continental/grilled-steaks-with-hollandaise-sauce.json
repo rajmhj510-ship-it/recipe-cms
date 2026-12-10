@@ -1,10 +1,10 @@
 {
-  "id": "364",
+  "id": 364,
   "title": "Grilled Steaks with Hollandaise Sauce",
   "description": "Premium grilled beef steaks cooked to your preferred doneness and served with a classic French Hollandaise sauce. Finished with elegant garnishes for a true Continental fine-dining experience.",
   "category": "Continental",
   "time": "45 min",
-  "difficulty": "Professional",
+  "difficulty": "Hard",
   "image": "assets/images/continental/grilled-steaks-with-hollandaise-sauce.jpg",
   "ingredients": [
     {

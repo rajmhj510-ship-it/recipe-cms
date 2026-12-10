@@ -3,8 +3,8 @@
   "title": "Chicken Sorba",
   "category": "Indian",
   "image": "assets/images/indian/chicken-sorba.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 62 min (estimated)",
+  "difficulty": "Hard",
   "servings": "Serves: 4–6",
   "ingredients": [
     {
@@ -95,5 +95,6 @@
   ],
   "prepTime": 20,
   "cookTime": 42,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Chicken Sorba is a indian recipe featuring Chicken, Water, and Onion. It is simmered using the ingredients and steps provided in this recipe."
 }

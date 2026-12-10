@@ -3,8 +3,8 @@
   "title": "Paya Sorba",
   "category": "Indian",
   "image": "assets/images/indian/paya-sorba.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 240 min (estimated)",
+  "difficulty": "Hard",
   "servings": "Serves: 4",
   "ingredients": [
     {
@@ -113,5 +113,6 @@
   ],
   "prepTime": 12,
   "cookTime": 228,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Paya Sorba is a indian recipe featuring Goat or lamb trotters, Onions, and Tomatoes. It is simmered using the ingredients and steps provided in this recipe."
 }

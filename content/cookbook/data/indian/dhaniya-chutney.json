@@ -3,8 +3,8 @@
   "title": "Dhaniya Chutney (Coriander Chutney)",
   "category": "Indian",
   "image": "assets/images/indian/dhaniya-chutney.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 17 min (estimated)",
+  "difficulty": "Medium",
   "servings": "Yield: about 1 cup",
   "ingredients": [
     {
@@ -87,5 +87,6 @@
   ],
   "prepTime": 16,
   "cookTime": 1,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Dhaniya Chutney (Coriander Chutney) is a indian recipe featuring Fresh coriander leaves, Green chilies, and Fresh ginger. It is roasted using the ingredients and steps provided in this recipe."
 }

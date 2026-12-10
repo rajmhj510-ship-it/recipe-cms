@@ -4,7 +4,7 @@
   "category": "Indian",
   "image": "assets/images/indian/raita.jpg",
   "time": "10 min",
-  "difficulty": "",
+  "difficulty": "Medium",
   "servings": "Serves: 4–6",
   "ingredients": [
     {
@@ -88,5 +88,6 @@
   ],
   "prepTime": 18,
   "cookTime": 0,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Raita is a indian recipe featuring Thick yogurt, Chilled water or milk, and Cucumber. It is roasted using the ingredients and steps provided in this recipe."
 }

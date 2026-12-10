@@ -1,10 +1,10 @@
 {
-  "id": "377",
+  "id": 377,
   "title": "Cream of Mushroom Soup",
   "description": "A rich and velvety Continental soup made with fresh mushrooms, aromatics, cream, and stock, finished with elegant garnishes for a classic restaurant-style presentation.",
   "category": "Continental",
   "time": "30 min",
-  "difficulty": "Moderate",
+  "difficulty": "Medium",
   "image": "assets/images/continental/cream-of-mushroom-soup.jpg",
   "ingredients": [
     {

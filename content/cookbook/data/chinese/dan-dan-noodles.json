@@ -1,10 +1,10 @@
 {
-  "id": "245",
+  "id": 245,
   "title": "Dan Dan Noodles",
   "description": "Dan Dan Noodles are a classic Sichuan dish featuring springy Chinese wheat noodles coated in a rich, spicy, nutty sauce made with sesame paste, Sichuan chili oil, black vinegar, and fragrant Sichuan pepper. Topped with savory crispy ground pork, spring onions, peanuts, and sesame seeds, this restaurant-style preparation delivers a layered balance of heat, umami, acidity, and aromatic richness.",
   "category": "Sichuan, China",
   "time": "35 min",
-  "difficulty": "Professional",
+  "difficulty": "Hard",
   "image": "assets/images/chinese/dan-dan-noodles.jpg",
   "ingredients": [
     {

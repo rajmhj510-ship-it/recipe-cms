@@ -2,8 +2,8 @@
   "id": 601,
   "title": "Chimichanga",
   "category": "Mexican",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 8 min (estimated)",
+  "difficulty": "Medium",
   "image": "assets/images/mexican/chimichanga.jpg",
   "ingredients": [
     {
@@ -86,5 +86,6 @@
   ],
   "prepTime": 5,
   "cookTime": 3,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Chimichanga is a mexican recipe featuring cooked, sautéed onions and bell peppers, and cloves garlic. It is fried using the ingredients and steps provided in this recipe."
 }

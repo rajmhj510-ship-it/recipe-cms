@@ -1,10 +1,10 @@
 {
-  "id": "237",
+  "id": 237,
   "title": "Hot and Sour Soup (Suān Là Tāng)",
   "description": "Hot and Sour Soup is a classic Chinese soup known for its bold contrast of sourness, peppery heat, savory broth, tender mushrooms, bamboo shoots, tofu, and delicate egg ribbons. A rich clear stock combined with Chinkiang black vinegar and white pepper creates the characteristic balanced flavor, while cornstarch gives the soup a silky restaurant-style texture.",
   "category": "Chinese",
   "time": "45 min",
-  "difficulty": "Professional",
+  "difficulty": "Hard",
   "image": "assets/images/chinese/hot-and-sour-soup.jpg",
   "ingredients": [
     {

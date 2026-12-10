@@ -3,7 +3,7 @@
   "title": "Mexican-Sour Cream (Crema Mexicana)",
   "category": "Mexican",
   "time": "12–24 hrs",
-  "difficulty": "Professional / Restaurant Quality",
+  "difficulty": "Hard",
   "image": "assets/images/mexican/sour-cream.jpg",
   "ingredients": [
     {
@@ -63,5 +63,6 @@
   ],
   "prepTime": 240,
   "cookTime": 0,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Mexican-Sour Cream (Crema Mexicana) is a mexican recipe featuring heavy cream, sour cream or buttermilk, and fresh lime juice. It is blended or pounded using the ingredients and steps provided in this recipe."
 }

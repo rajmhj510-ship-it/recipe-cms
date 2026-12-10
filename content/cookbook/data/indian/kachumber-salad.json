@@ -4,7 +4,7 @@
   "category": "Indian",
   "image": "assets/images/indian/kachumber-salad.jpg",
   "time": "15 min",
-  "difficulty": "",
+  "difficulty": "Medium",
   "servings": "Serves: 4",
   "ingredients": [
     {
@@ -79,5 +79,6 @@
   ],
   "prepTime": 18,
   "cookTime": 0,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Kachumber Salad is a indian recipe featuring Cucumber, Tomato, and Red onion. It is roasted using the ingredients and steps provided in this recipe."
 }

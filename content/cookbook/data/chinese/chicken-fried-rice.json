@@ -3,8 +3,8 @@
   "title": "Chicken Fried Rice",
   "category": "Chinese",
   "image": "assets/images/chinese/chicken-fried-rice.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 28 min (estimated)",
+  "difficulty": "Hard",
   "ingredients": [
     {
       "title": "For the chicken:",
@@ -108,5 +108,6 @@
   ],
   "prepTime": 20,
   "cookTime": 8,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Chicken Fried Rice is a chinese recipe featuring boneless chicken breast, soy sauce, and cornstarch. It is stir-fried using the ingredients and steps provided in this recipe."
 }

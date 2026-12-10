@@ -3,7 +3,7 @@
   "title": "Braised Chicken Drumsticks",
   "category": "Chinese",
   "time": "45 min",
-  "difficulty": "",
+  "difficulty": "Hard",
   "image": "assets/images/chinese/braised-chicken-drumsticks.jpg",
   "ingredients": [
     {
@@ -100,5 +100,6 @@
   ],
   "prepTime": 20,
   "cookTime": 32,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Braised Chicken Drumsticks is a chinese recipe featuring chicken drumsticks, vegetable oil, and slices fresh ginger. It is stir-fried using the ingredients and steps provided in this recipe."
 }

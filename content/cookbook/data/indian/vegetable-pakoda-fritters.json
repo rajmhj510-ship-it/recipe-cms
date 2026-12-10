@@ -4,7 +4,7 @@
   "category": "Indian",
   "image": "assets/images/indian/vegetable-pakoda-fritters.jpg",
   "time": "15 minutes",
-  "difficulty": "",
+  "difficulty": "Medium",
   "servings": "Yield: 4 servings (roughly 18–22 medium-size pakodas)",
   "ingredients": [
     {
@@ -91,5 +91,6 @@
   ],
   "prepTime": 18,
   "cookTime": 4,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Vegetable Pakoda (Vegetable Fritters) is a indian recipe featuring Onion, Potato, and Carrot. It is stir-fried using the ingredients and steps provided in this recipe."
 }

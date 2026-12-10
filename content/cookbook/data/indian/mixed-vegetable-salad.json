@@ -3,8 +3,8 @@
   "title": "Mixed Vegetable Salad",
   "category": "Indian",
   "image": "assets/images/indian/mixed-vegetable-salad.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 48 min (estimated)",
+  "difficulty": "Medium",
   "servings": "Serves: 4",
   "ingredients": [
     {
@@ -91,5 +91,6 @@
   ],
   "prepTime": 20,
   "cookTime": 28,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Mixed Vegetable Salad is a indian recipe featuring Cucumber, Carrot, and Tomato. It is roasted using the ingredients and steps provided in this recipe."
 }

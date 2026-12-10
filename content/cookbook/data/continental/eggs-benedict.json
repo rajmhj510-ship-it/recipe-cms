@@ -1,10 +1,10 @@
 {
-  "id": "308",
+  "id": 308,
   "title": "Eggs Benedict",
   "description": "Eggs Benedict is a classic continental breakfast featuring toasted English muffins topped with Canadian bacon, perfectly poached eggs, and silky Hollandaise sauce. This elegant brunch favorite is finished with refined garnishes for a restaurant-quality presentation.",
   "category": "Continental",
   "time": "35 min",
-  "difficulty": "Advanced",
+  "difficulty": "Hard",
   "image": "assets/images/continental/eggs-benedict.jpg",
   "ingredients": [
     {

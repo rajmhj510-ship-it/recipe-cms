@@ -3,7 +3,7 @@
   "title": "Jhol Mo:Mo (Soup Mo:Mo)",
   "category": "Nepali",
   "time": "45 min",
-  "difficulty": "",
+  "difficulty": "Medium",
   "image": "assets/images/nepali/jhol-momo.jpg",
   "ingredients": [
     {
@@ -79,5 +79,6 @@
   ],
   "prepTime": 18,
   "cookTime": 13,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Jhol Mo:Mo (Soup Mo:Mo) is a nepali recipe featuring Tomatoes, Onion, and Garlic. It is simmered using the ingredients and steps provided in this recipe."
 }

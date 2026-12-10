@@ -110,5 +110,7 @@
   ],
   "prepTime": 5,
   "cookTime": 19,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Vegetable Korma is a indian recipe featuring carrots, French beans, and cauliflower florets. It is simmered using the ingredients and steps provided in this recipe.",
+  "difficulty": "Hard"
 }

@@ -1,9 +1,8 @@
 {
-  "id": 211,
   "title": "Stir-Fried Vegetables with Oyster Sauce & Noodles",
   "category": "Chinese",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 28 min (estimated)",
+  "difficulty": "Hard",
   "image": "assets/images/chinese/stir-fried-vegetables-oyster-noodles.jpg",
   "ingredients": [
     {
@@ -94,5 +93,6 @@
   ],
   "prepTime": 22,
   "cookTime": 6,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Stir-Fried Vegetables with Oyster Sauce & Noodles is a chinese recipe featuring fresh egg noodles or thin wheat noodles, sesame oil, and vegetable oil. It is stir-fried using the ingredients and steps provided in this recipe."
 }

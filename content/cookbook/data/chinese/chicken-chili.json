@@ -1,11 +1,11 @@
 {
-  "id": "228",
+  "id": 228,
   "title": "Chicken Chili",
   "description": "Chicken Chili is a vibrant Indo-Chinese stir-fry featuring tender, marinated chicken tossed with crisp bell peppers, onions, aromatic ginger and garlic, and dried red chilies in a glossy, balanced sauce. High-heat wok cooking gives the dish a smoky, savory character with layers of spicy, sweet, tangy, and umami flavors.",
   "category": "Chinese",
   "time": "40 min",
   "difficulty": "Medium",
-  "image": "assets/images/chinese/chicken-chili.jpg",
+  "image": "assets/images/chinese/chicken-chili-la-zi-ji-inspired.jpg",
   "ingredients": [
     {
       "title": "For the Chicken",

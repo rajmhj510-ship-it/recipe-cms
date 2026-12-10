@@ -3,8 +3,8 @@
   "title": "Vegetable Cutlets",
   "category": "Indian",
   "image": "assets/images/indian/vegetable-cutlets.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 30 min (estimated)",
+  "difficulty": "Hard",
   "servings": "Yield: 12–15 medium cutlets",
   "ingredients": [
     {
@@ -105,5 +105,6 @@
   ],
   "prepTime": 22,
   "cookTime": 8,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Vegetable Cutlets is a indian recipe featuring Potatoes, Carrots, and Green peas. It is fried using the ingredients and steps provided in this recipe."
 }

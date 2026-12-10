@@ -1,5 +1,4 @@
 {
-  "id": 498,
   "title": "Chicken Biryani",
   "category": "Indian",
   "image": "assets/images/indian/chicken-biryani.jpg",
@@ -119,5 +118,7 @@
   ],
   "prepTime": 28,
   "cookTime": 69,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Chicken Biryani is a indian recipe featuring chicken, plain full-fat yogurt, and ginger-garlic paste. It is baked using the ingredients and steps provided in this recipe.",
+  "difficulty": "Hard"
 }

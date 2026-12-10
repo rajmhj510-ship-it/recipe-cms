@@ -3,7 +3,7 @@
   "title": "Tomato Egg Drop Soup",
   "category": "Chinese",
   "time": "10 min + 15 min",
-  "difficulty": "",
+  "difficulty": "Medium",
   "image": "assets/images/chinese/tomato-egg-drop-soup.jpg",
   "ingredients": [
     {
@@ -79,5 +79,6 @@
   ],
   "prepTime": 18,
   "cookTime": 10,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Tomato Egg Drop Soup is a chinese recipe featuring medium ripe tomatoes, chicken stock, and cloves garlic. It is stir-fried using the ingredients and steps provided in this recipe."
 }

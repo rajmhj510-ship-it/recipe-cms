@@ -2,8 +2,8 @@
   "id": 218,
   "title": "Shredded Chicken with Black Bean Sauce",
   "category": "Chinese",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 18 min (estimated)",
+  "difficulty": "Hard",
   "image": "assets/images/chinese/shredded-chicken-with-black-bean-sauce.jpg",
   "ingredients": [
     {
@@ -90,5 +90,6 @@
   ],
   "prepTime": 5,
   "cookTime": 13,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Shredded Chicken with Black Bean Sauce is a chinese recipe featuring large boneless, salt, and white pepper. It is stir-fried using the ingredients and steps provided in this recipe."
 }

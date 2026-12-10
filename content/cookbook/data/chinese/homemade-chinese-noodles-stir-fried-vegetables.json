@@ -1,10 +1,10 @@
 {
-  "id": "244",
+  "id": 244,
   "title": "Homemade Chinese Noodles with Stir-Fried Vegetables",
   "description": "Homemade Chinese Noodles with Stir-Fried Vegetables combines fresh hand-cut noodles with crisp colorful vegetables tossed in a savory soy and oyster sauce glaze. The noodles are kneaded, rested, rolled, and cut by hand before being quickly stir-fried over high heat for a glossy restaurant-style finish with authentic wok hei.",
   "category": "Chinese",
   "time": "60 min",
-  "difficulty": "Professional",
+  "difficulty": "Hard",
   "image": "assets/images/chinese/homemade-chinese-noodles-with-stir-fried-vegetables.jpg",
   "ingredients": [
     {

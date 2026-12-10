@@ -2,8 +2,8 @@
   "id": 201,
   "title": "Fish Szechuan Sauce",
   "category": "Chinese",
-  "time": "",
-  "difficulty": "",
+  "time": "Approx. 27 min (estimated)",
+  "difficulty": "Hard",
   "image": "assets/images/chinese/fish-szechuan-sauce.jpg",
   "ingredients": [
     {
@@ -83,5 +83,6 @@
   ],
   "prepTime": 22,
   "cookTime": 5,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "description": "Fish Szechuan Sauce is a chinese recipe featuring white fish fillets, salt, and white pepper. It is stir-fried using the ingredients and steps provided in this recipe."
 }

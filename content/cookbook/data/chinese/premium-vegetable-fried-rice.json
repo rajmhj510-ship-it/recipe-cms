@@ -1,10 +1,10 @@
 {
-  "id": "232",
+  "id": 232,
   "title": "Premium Vegetable Fried Rice",
   "description": "Premium Vegetable Fried Rice is an elevated restaurant-style fried rice featuring fragrant jasmine or basmati rice tossed with colorful crisp vegetables, earthy mushrooms, sweet baby corn, and roasted cashews. High-heat wok cooking develops a smoky wok hei character, while soy sauce, sesame oil, and aromatic garlic and ginger create a rich and balanced finish.",
   "category": "Chinese",
   "time": "30 min",
-  "difficulty": "Professional",
+  "difficulty": "Hard",
   "image": "assets/images/chinese/premium-vegetable-fried-rice.jpg",
   "ingredients": [
     {
