@@ -10,6 +10,8 @@ type ImageUrlPreviewProps = {
   cookbookImages: CookbookImage[];
 };
 
+const IMAGE_PAGE_SIZE = 48;
+
 export default function ImageUrlPreview({
   defaultValue,
   cookbookImages,
@@ -17,6 +19,7 @@ export default function ImageUrlPreview({
   const [imageUrl, setImageUrl] = useState(defaultValue);
   const [search, setSearch] = useState("");
   const [category, setCategory] = useState("all");
+  const [visibleCount, setVisibleCount] = useState(IMAGE_PAGE_SIZE);
   const trimmedImageUrl = imageUrl.trim();
   const isValidImage = !trimmedImageUrl || isValidRecipeImage(trimmedImageUrl);
 
@@ -39,7 +42,7 @@ export default function ImageUrlPreview({
     });
   }, [cookbookImages, category, search]);
 
-  const visibleImages = filteredImages.slice(0, 48);
+  const visibleImages = filteredImages.slice(0, visibleCount);
 
   return (
     <div>
@@ -79,6 +82,7 @@ export default function ImageUrlPreview({
       {trimmedImageUrl && isValidImage && (
         <div className="mt-4 overflow-hidden rounded-lg border border-gray-200 bg-gray-100">
           <Image
+            key={trimmedImageUrl}
             src={trimmedImageUrl}
             alt="Recipe image preview"
             width={640}
@@ -117,7 +121,10 @@ export default function ImageUrlPreview({
                 id="cookbook-image-search"
                 type="search"
                 value={search}
-                onChange={(event) => setSearch(event.target.value)}
+                onChange={(event) => {
+                  setSearch(event.target.value);
+                  setVisibleCount(IMAGE_PAGE_SIZE);
+                }}
                 placeholder="Search image names..."
                 className="w-full rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-gray-900"
               />
@@ -129,7 +136,10 @@ export default function ImageUrlPreview({
               <select
                 id="cookbook-image-category"
                 value={category}
-                onChange={(event) => setCategory(event.target.value)}
+                onChange={(event) => {
+                  setCategory(event.target.value);
+                  setVisibleCount(IMAGE_PAGE_SIZE);
+                }}
                 className="w-full rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-gray-900"
               >
                 <option value="all">All cuisines</option>
@@ -176,6 +186,20 @@ export default function ImageUrlPreview({
               </button>
             ))}
           </div>
+
+          {visibleImages.length < filteredImages.length && (
+            <button
+              type="button"
+              onClick={() =>
+                setVisibleCount((count) =>
+                  Math.min(count + IMAGE_PAGE_SIZE, filteredImages.length),
+                )
+              }
+              className="w-full rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm font-medium text-gray-700 transition hover:border-gray-500 hover:text-black"
+            >
+              Show more images ({filteredImages.length - visibleImages.length} remaining)
+            </button>
+          )}
         </div>
       </details>
     </div>
