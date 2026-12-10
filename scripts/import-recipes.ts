@@ -165,135 +165,135 @@ async function main() {
       }
 
       await prisma.$transaction(async (tx) => {
-        let categoryId: number | undefined;
+          let categoryId: number | undefined;
 
-        if (typeof recipe.category === "string" && recipe.category.trim()) {
-          const categoryName = recipe.category.trim();
-          const categorySlug = makeSlug(categoryName);
+          if (typeof recipe.category === "string" && recipe.category.trim()) {
+            const categoryName = recipe.category.trim();
+            const categorySlug = makeSlug(categoryName);
 
-          const category = await tx.category.upsert({
-            where: { slug: categorySlug },
-            update: { name: categoryName },
-            create: { name: categoryName, slug: categorySlug },
-          });
+            const category = await tx.category.upsert({
+              where: { slug: categorySlug },
+              update: { name: categoryName },
+              create: { name: categoryName, slug: categorySlug },
+            });
 
-          categoryId = category.id;
-        }
+            categoryId = category.id;
+          }
 
-      const created = await tx.recipe.create({
-        data: {
-          ...(sourceId !== undefined &&
-          !(await tx.recipe.findUnique({ where: { githubId: sourceId } }))
-            ? { githubId: sourceId }
-            : {}),
-          title,
-          slug,
-          description:
-            typeof recipe.description === "string"
-              ? recipe.description
-              : undefined,
-          image: imageUrl(recipe.image),
-          imagePath:
-            typeof recipe.image === "string" ? recipe.image : undefined,
-          time:
-            typeof recipe.time === "string" ? recipe.time : undefined,
-          difficulty:
-            typeof recipe.difficulty === "string"
-              ? recipe.difficulty
-              : undefined,
-          categoryId,
-          servingSuggestions: recipe.servingSuggestions ?? undefined,
-          chefTips: recipe.chefTips ?? undefined,
-        },
-      });
+        const created = await tx.recipe.create({
+          data: {
+            ...(sourceId !== undefined &&
+            !(await tx.recipe.findUnique({ where: { githubId: sourceId } }))
+              ? { githubId: sourceId }
+              : {}),
+            title,
+            slug,
+            description:
+              typeof recipe.description === "string"
+                ? recipe.description
+                : undefined,
+            image: imageUrl(recipe.image),
+            imagePath:
+              typeof recipe.image === "string" ? recipe.image : undefined,
+            time:
+              typeof recipe.time === "string" ? recipe.time : undefined,
+            difficulty:
+              typeof recipe.difficulty === "string"
+                ? recipe.difficulty
+                : undefined,
+            categoryId,
+            servingSuggestions: recipe.servingSuggestions ?? undefined,
+            chefTips: recipe.chefTips ?? undefined,
+          },
+        });
 
-      if (Array.isArray(recipe.ingredients)) {
-        for (
-          let sectionIndex = 0;
-          sectionIndex < recipe.ingredients.length;
-          sectionIndex++
-        ) {
-          const section = recipe.ingredients[sectionIndex];
+        if (Array.isArray(recipe.ingredients)) {
+          for (
+            let sectionIndex = 0;
+            sectionIndex < recipe.ingredients.length;
+            sectionIndex++
+          ) {
+            const section = recipe.ingredients[sectionIndex];
 
-          if (!section || typeof section !== "object") continue;
+            if (!section || typeof section !== "object") continue;
 
-          const sectionTitle =
-            typeof section.title === "string"
-              ? section.title
-              : `Ingredients ${sectionIndex + 1}`;
+            const sectionTitle =
+              typeof section.title === "string"
+                ? section.title
+                : `Ingredients ${sectionIndex + 1}`;
 
-          const ingredientSection = await tx.ingredientSection.create({
-            data: {
-              title: sectionTitle,
-              position: sectionIndex,
-              recipeId: created.id,
-            },
-          });
+            const ingredientSection = await tx.ingredientSection.create({
+              data: {
+                title: sectionTitle,
+                position: sectionIndex,
+                recipeId: created.id,
+              },
+            });
 
-          if (Array.isArray(section.items)) {
-            for (
-              let itemIndex = 0;
-              itemIndex < section.items.length;
-              itemIndex++
-            ) {
-              const item = section.items[itemIndex];
-              if (typeof item !== "string") continue;
+            if (Array.isArray(section.items)) {
+              for (
+                let itemIndex = 0;
+                itemIndex < section.items.length;
+                itemIndex++
+              ) {
+                const item = section.items[itemIndex];
+                if (typeof item !== "string") continue;
 
-              await tx.ingredientItem.create({
-                data: {
-                  text: item,
-                  position: itemIndex,
-                  sectionId: ingredientSection.id,
-                },
-              });
+                await tx.ingredientItem.create({
+                  data: {
+                    text: item,
+                    position: itemIndex,
+                    sectionId: ingredientSection.id,
+                  },
+                });
+              }
             }
           }
         }
-      }
 
-      if (Array.isArray(recipe.instruction)) {
-        for (
-          let sectionIndex = 0;
-          sectionIndex < recipe.instruction.length;
-          sectionIndex++
-        ) {
-          const section = recipe.instruction[sectionIndex];
+        if (Array.isArray(recipe.instruction)) {
+          for (
+            let sectionIndex = 0;
+            sectionIndex < recipe.instruction.length;
+            sectionIndex++
+          ) {
+            const section = recipe.instruction[sectionIndex];
 
-          if (!section || typeof section !== "object") continue;
+            if (!section || typeof section !== "object") continue;
 
-          const sectionTitle =
-            typeof section.title === "string"
-              ? section.title
-              : `Instructions ${sectionIndex + 1}`;
+            const sectionTitle =
+              typeof section.title === "string"
+                ? section.title
+                : `Instructions ${sectionIndex + 1}`;
 
-          const instructionSection = await tx.instructionSection.create({
-            data: {
-              title: sectionTitle,
-              position: sectionIndex,
-              recipeId: created.id,
-            },
-          });
+            const instructionSection = await tx.instructionSection.create({
+              data: {
+                title: sectionTitle,
+                position: sectionIndex,
+                recipeId: created.id,
+              },
+            });
 
-          if (Array.isArray(section.steps)) {
-            for (
-              let stepIndex = 0;
-              stepIndex < section.steps.length;
-              stepIndex++
-            ) {
-              const step = section.steps[stepIndex];
-              if (typeof step !== "string") continue;
+            if (Array.isArray(section.steps)) {
+              for (
+                let stepIndex = 0;
+                stepIndex < section.steps.length;
+                stepIndex++
+              ) {
+                const step = section.steps[stepIndex];
+                if (typeof step !== "string") continue;
 
-              await tx.instructionStep.create({
-                data: {
-                  text: step,
-                  position: stepIndex,
-                  sectionId: instructionSection.id,
-                },
-              });
+                await tx.instructionStep.create({
+                  data: {
+                    text: step,
+                    position: stepIndex,
+                    sectionId: instructionSection.id,
+                  },
+                });
+              }
             }
           }
         }
-      }
 
       });
 
