@@ -2,12 +2,10 @@
   "id": "329",
   "title": "Cream of Green Peas Soup",
   "description": "Cream of Green Peas Soup is a smooth and velvety Continental soup made with tender green peas, aromatic vegetables, and finished with fresh cream. It offers a delicate sweetness, vibrant green color, and a rich, creamy texture, making it an elegant appetizer.",
-
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/cream-of-green-peas-soup.jpg",
-
   "ingredients": [
     {
       "title": "For the Soup",
@@ -26,7 +24,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Aromatics",
@@ -68,7 +65,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -77,11 +73,13 @@
       "Enjoy as an elegant appetizer or a light meal."
     ]
   },
-
   "chefTips": [
     "Add a pinch of baking soda to the cooking water or stock to keep the peas bright green.",
     "Strain the blended soup through a fine mesh sieve for an extra-smooth texture.",
     "For a lighter version, replace part of the cream with milk or omit it entirely for a Potage Saint-Germain style.",
     "Do not boil the soup after adding the cream to prevent curdling."
-  ]
+  ],
+  "prepTime": 3,
+  "cookTime": 12,
+  "timeIsEstimated": true
 }

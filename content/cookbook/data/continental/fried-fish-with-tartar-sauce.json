@@ -5,7 +5,6 @@
   "time": "50 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/fried-fish-with-tartar-sauce.jpg",
-
   "ingredients": [
     {
       "title": "For the Fish",
@@ -44,7 +43,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Tartar Sauce",
@@ -90,11 +88,13 @@
       ]
     }
   ],
-
   "chefTips": [
     "Use sparkling water/beer ice cold—it ensures a light, airy batter.",
     "Do not overcrowd the fryer; fry in batches for even cooking.",
     "Rest fish on a rack instead of paper towels to keep it crisp.",
     "For extra refinement: add a touch of finely grated lemon zest into the tartar sauce."
-  ]
+  ],
+  "prepTime": 30,
+  "cookTime": 6,
+  "timeIsEstimated": true
 }

@@ -86,5 +86,8 @@
     "Continue cooking on low heat until mixture leaves sides of the pan and comes together.",
     "Spread evenly to ~1-inch thickness and allow it to set properly before cutting.",
     "Serve with pistachio dust, saffron strand, and a micro mint leaf or rose petal for restaurant-style presentation."
-  ]
+  ],
+  "prepTime": 165,
+  "cookTime": 20,
+  "timeIsEstimated": true
 }

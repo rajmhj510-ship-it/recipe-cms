@@ -69,5 +69,8 @@
     "Always cook on medium-low heat to avoid crystallization.",
     "Adding a hint of rose water at the end gives a royal Mughlai essence.",
     "For a vegan twist, substitute ghee with almond oil."
-  ]
+  ],
+  "prepTime": 14,
+  "cookTime": 20,
+  "timeIsEstimated": true
 }

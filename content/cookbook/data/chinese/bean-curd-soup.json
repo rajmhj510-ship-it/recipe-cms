@@ -5,7 +5,6 @@
   "time": "15 min + 25 min",
   "difficulty": "",
   "image": "assets/images/chinese/bean-curd-soup.jpg",
-
   "ingredients": [
     {
       "title": "Soup Base",
@@ -37,7 +36,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare Stock",
@@ -71,12 +69,14 @@
       ]
     }
   ],
-
   "chefTips": [
     "Use high-quality stock – it’s the backbone of the soup.",
     "Silken tofu gives a silky, luxurious texture; medium-firm works if you prefer more bite.",
     "Gentle simmering is key – avoid boiling after adding tofu to prevent breaking.",
     "Layer flavors: ginger, garlic, mushrooms, and a hint of soy create depth without overpowering tofu.",
     "For presentation, arrange vegetables and tofu evenly and add herbs just before serving."
-  ]
+  ],
+  "prepTime": 18,
+  "cookTime": 22,
+  "timeIsEstimated": true
 }

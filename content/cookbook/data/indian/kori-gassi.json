@@ -5,7 +5,6 @@
   "image": "assets/images/indian/kori-gassi.jpg",
   "servings": "4",
   "time": "Prep Time: 20 min | Cook Time: 50 min",
-
   "ingredients": [
     {
       "title": "For the Chicken",
@@ -45,7 +44,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Roast the Spices",
@@ -95,12 +93,14 @@
       ]
     }
   ],
-
   "chefTips": [
     "Use bone-in chicken for depth of flavor.",
     "Freshly grated coconut gives a creamy texture and authentic aroma.",
     "Slow roasting spices enhances fragrance and layers of flavor.",
     "A few drops of coconut oil at the end elevates the curry to top-restaurant richness.",
     "Pair with Neer Dosa, steamed rice, or Ragi Mudde for an authentic South Indian experience."
-  ]
+  ],
+  "prepTime": 24,
+  "cookTime": 47,
+  "timeIsEstimated": true
 }

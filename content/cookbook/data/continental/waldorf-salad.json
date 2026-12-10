@@ -2,12 +2,10 @@
   "id": "322",
   "title": "Waldorf Salad",
   "description": "Waldorf Salad is a timeless continental classic featuring crisp apples, celery, grapes, toasted walnuts, and a creamy mayonnaise dressing. Served over fresh lettuce and finished with parsley, this elegant salad offers the perfect balance of sweetness, crunch, and richness.",
-
   "category": "Continental",
   "time": "20 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/waldorf-salad.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients",
@@ -23,7 +21,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prepare the Ingredients",
@@ -57,7 +54,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -65,11 +61,13 @@
       "Pair with grilled chicken, roasted turkey, or freshly baked artisan bread for a light continental meal."
     ]
   },
-
   "chefTips": [
     "Use crisp apples such as Gala, Fuji, or Granny Smith for the best texture.",
     "Toast the walnuts lightly to enhance their flavor and crunch.",
     "For a lighter version, replace half of the mayonnaise with Greek yogurt.",
     "Add a teaspoon of lemon juice to prevent the apples from browning."
-  ]
+  ],
+  "prepTime": 30,
+  "cookTime": 20,
+  "timeIsEstimated": true
 }

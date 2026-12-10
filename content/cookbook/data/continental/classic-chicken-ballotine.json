@@ -2,12 +2,10 @@
   "id": "366",
   "title": "Classic Chicken Ballotine",
   "description": "A classic French chicken ballotine featuring tender chicken thighs stuffed with a light chicken mousse, gently poached, finished with a golden sear, and served with a velouté or jus.",
-
   "category": "Continental",
   "time": "1 hr 30 min",
   "difficulty": "Professional",
   "image": "assets/images/continental/classic-chicken-ballotine.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken",
@@ -49,7 +47,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Chicken",
@@ -104,7 +101,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Plating Suggestion (Fine Dining Style)",
     "items": [
@@ -114,11 +110,13 @@
       "Garnish with microgreens or chervil sprigs."
     ]
   },
-
   "chefTips": [
     "Keep all mousse ingredients cold to prevent splitting.",
     "You can sous-vide the ballotines at 75°C for 1 hour for perfect texture.",
     "Add truffle oil or diced foie gras to the mousse for luxury.",
     "Always rest the meat before slicing for clean presentation."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 25,
+  "timeIsEstimated": true
 }

@@ -91,5 +91,8 @@
     "Use fresh oyster sauce: Gives a natural umami punch, better than the cheaper dark, thick sauces.",
     "Noodle texture: Slightly undercook noodles so they don’t go mushy when stir-fried.",
     "Optional protein: Add thinly sliced beef, chicken, or tofu for a more substantial dish."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 6,
+  "timeIsEstimated": true
 }

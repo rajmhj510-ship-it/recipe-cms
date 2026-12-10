@@ -2,12 +2,10 @@
   "id": "318",
   "title": "Baked Fish with Orange-Ginger Gel",
   "description": "Baked Fish with Orange-Ginger Gel is a contemporary continental seafood dish featuring perfectly baked fish complemented by a vibrant citrus-ginger gel and an optional silky beurre blanc. Finished with seasonal vegetables and elegant garnishes, this fine-dining recipe delivers delicate flavors with refined restaurant-style presentation.",
-
   "category": "Continental",
   "time": "45 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/baked-fish-with-orange-ginger-gel.jpg",
-
   "ingredients": [
     {
       "title": "For the Fish",
@@ -47,7 +45,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Orange-Ginger Gel",
@@ -94,18 +91,19 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
       "Serve immediately with the orange-ginger gel, beurre blanc, and seasonal vegetables for an elegant fine-dining presentation."
     ]
   },
-
   "chefTips": [
     "The balance of the dish comes from the citrus freshness, the subtle heat of ginger, and the richness of the beurre blanc.",
     "Do not overpower the fish—keep flavors delicate and precise.",
     "Blend and strain the gel thoroughly for a perfectly smooth restaurant-quality finish.",
     "Serve on warm plates to maintain the ideal serving temperature."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 22,
+  "timeIsEstimated": true
 }

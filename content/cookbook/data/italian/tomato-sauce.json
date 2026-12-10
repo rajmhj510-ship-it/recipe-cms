@@ -2,12 +2,10 @@
   "id": "903",
   "title": "Tomato Sauce",
   "description": "Tomato Sauce",
-
   "category": "Italian",
   "time": "90 min",
   "difficulty": "Easy",
   "image": "assets/images/italian/tomato-sauce.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients",
@@ -29,7 +27,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Build the soffritto (foundation)",
@@ -76,7 +73,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Storage",
     "items": [
@@ -85,10 +81,12 @@
       "Improves after a day’s rest."
     ]
   },
-
   "chefTips": [
     "Tomatoes matter: Always use San Marzano DOP or high-quality canned plum tomatoes. They define the depth and balance of true Italian sauces.",
     "Texture choice: For a rustic feel, leave it chunky. For fine dining, pass the sauce through a chinois or blend until silky.",
     "No shortcuts: Resist adding oregano, heavy spices, or sugar (except a tiny pinch if tomatoes are overly acidic). True Italian sauces are about purity and restraint."
-  ]
+  ],
+  "prepTime": 12,
+  "cookTime": 94,
+  "timeIsEstimated": true
 }

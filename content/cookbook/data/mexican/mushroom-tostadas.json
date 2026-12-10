@@ -2,12 +2,10 @@
   "id": "624",
   "title": "Mushroom Tostadas",
   "description": "Mushroom Tostadas feature crispy corn tortillas topped with savory sautéed mixed mushrooms, a creamy lime topping, crumbled queso fresco, and fresh garnishes. This vegetarian Mexican dish is full of earthy flavors, vibrant textures, and restaurant-quality presentation.",
-
   "category": "Mexican",
   "time": "35 min",
   "difficulty": "Easy",
   "image": "assets/images/mexican/mushroom-tostadas.jpg",
-
   "ingredients": [
     {
       "title": "For the Tostadas",
@@ -50,7 +48,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Tostadas",
@@ -86,7 +83,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -95,12 +91,14 @@
       "Enjoy with salsa verde, guacamole, and lime wedges."
     ]
   },
-
   "chefTips": [
     "Use a mix of mushrooms for earthy depth and visual appeal.",
     "Don't overcrowd the pan while sautéing mushrooms; you want them to brown, not steam.",
     "Make the tostadas just before serving for maximum crunch.",
     "Garnish with microgreens and a drizzle of olive oil for elevated plating.",
     "For extra flavor, lightly toast the tortillas on an open flame before frying or baking—they gain a smoky aroma."
-  ]
+  ],
+  "prepTime": 8,
+  "cookTime": 12,
+  "timeIsEstimated": true
 }

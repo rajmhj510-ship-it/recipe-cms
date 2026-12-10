@@ -2,12 +2,10 @@
   "id": "613",
   "title": "Mexican Chopped Salad",
   "description": "A fresh and colorful Mexican chopped salad packed with crisp vegetables, roasted corn, black beans, Cotija cheese, and crunchy tortilla strips, all tossed in a zesty lime vinaigrette. Perfect as a refreshing side dish or a satisfying main with your favorite protein.",
-
   "category": "Mexican",
   "time": "30 min",
   "difficulty": "Easy",
   "image": "assets/images/mexican/mexican-chopped-salad.jpg",
-
   "ingredients": [
     {
       "title": "Salad Base",
@@ -49,7 +47,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prep the Vegetables",
@@ -91,7 +88,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -100,11 +96,13 @@
       "Top with grilled shrimp, chicken, or skirt steak for a complete meal."
     ]
   },
-
   "chefTips": [
     "Knife Skills: Uniform, fine chopping ensures each bite has every flavor.",
     "Layer Textures: Combine crisp, soft, creamy, and crunchy elements.",
     "Balance Flavors: Sweet (corn), tangy (lime), smoky (paprika), salty (Cotija) – all should be present.",
     "Freshness: Assemble just before serving; dressing too early wilts the greens."
-  ]
+  ],
+  "prepTime": 24,
+  "cookTime": 12,
+  "timeIsEstimated": true
 }

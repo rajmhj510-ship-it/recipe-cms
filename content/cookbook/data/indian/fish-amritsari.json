@@ -6,7 +6,6 @@
   "time": "40 min",
   "difficulty": "Easy",
   "image": "assets/images/indian/fish-amritsari.jpg",
-
   "ingredients": [
     {
       "title": "For the Marinade",
@@ -47,7 +46,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – First Marinade",
@@ -86,7 +84,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -95,12 +92,14 @@
       "For fine-dining presentation, serve on a banana leaf over a stone platter with chutney in a small katori."
     ]
   },
-
   "chefTips": [
     "Ajwain is essential for the signature Fish Amritsari aroma and helps balance the richness of the fried fish.",
     "For extra restaurant-style crispness, double-fry the fish: first at 160°C until almost cooked, rest for 1 minute, then fry again at 190°C for 30–40 seconds.",
     "Mustard oil adds authentic Punjabi depth; heat it until smoking and allow it to cool slightly before frying to mellow its pungency.",
     "Keep the batter thick enough to cling to the fish and create a crisp, even coating.",
     "Fry in small batches so the oil temperature stays high and the coating remains crisp."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 4,
+  "timeIsEstimated": true
 }

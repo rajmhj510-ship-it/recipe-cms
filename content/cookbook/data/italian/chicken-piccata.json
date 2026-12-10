@@ -2,12 +2,10 @@
   "id": "920",
   "title": "Chicken Piccata",
   "description": "Chicken Piccata is a classic Italian dish featuring tender pan-seared chicken breasts finished in a bright, velvety sauce made with white wine, fresh lemon juice, capers, and butter. Elegant yet simple, this restaurant-quality recipe delivers the perfect balance of richness, citrus, and briny flavors, making it an ideal choice for both casual dinners and fine dining.",
-
   "category": "Italian",
   "time": "35 min",
   "difficulty": "Medium",
   "image": "assets/images/italian/chicken-piccata.jpg",
-
   "ingredients": [
     {
       "title": "Chicken",
@@ -38,7 +36,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Chicken",
@@ -85,7 +82,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -94,12 +90,14 @@
       "Garnish with fresh parsley and lemon slices for an elegant presentation."
     ]
   },
-
   "chefTips": [
     "Pound evenly: Ensures the chicken cooks uniformly without drying out.",
     "Deglaze with wine: Adds depth and acidity; never skip it.",
     "Finish with cold butter: Emulsifies the sauce for a silky, glossy texture.",
     "Capers: Rinse to remove excess salt; they provide a briny punch.",
     "Heat management: Medium-high for searing, medium for sauce to avoid burning butter."
-  ]
+  ],
+  "prepTime": 4,
+  "cookTime": 8,
+  "timeIsEstimated": true
 }

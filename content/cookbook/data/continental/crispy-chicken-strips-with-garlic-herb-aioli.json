@@ -2,12 +2,10 @@
   "id": "382",
   "title": "Crispy Chicken Strips with Garlic-Herb Aioli",
   "description": "Crispy golden chicken strips marinated in buttermilk, coated with a light double crust, and served with a rich garlic-herb aioli. Perfect as a Continental appetizer or main course.",
-
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/crispy-chicken-strips-with-garlic-herb-aioli.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken Strips",
@@ -55,7 +53,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Marinate the Chicken",
@@ -100,7 +97,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -109,11 +105,13 @@
       "Garnish with a lemon wedge for extra freshness."
     ]
   },
-
   "chefTips": [
     "Sparkling water keeps the batter light and airy.",
     "Double dredge ensures crunch without greasiness.",
     "Always rest the fried chicken for 2–3 minutes on a rack for oil to drain evenly.",
     "For a refined twist, pair with a light herb salad or grilled asparagus."
-  ]
+  ],
+  "prepTime": 26,
+  "cookTime": 5,
+  "timeIsEstimated": true
 }

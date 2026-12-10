@@ -85,5 +85,8 @@
     "Fat Choice: Ghee adds luxurious aroma—restaurants often use a 50:50 oil-ghee mix for balance.",
     "Make Ahead: Shape kebabs and refrigerate (up to 24 hrs); fry just before serving.",
     "Smoky Touch: For a tandoor-like flavor, briefly smoke mixture with a hot charcoal piece before shaping."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 28,
+  "timeIsEstimated": true
 }

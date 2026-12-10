@@ -3,7 +3,6 @@
   "title": "Chicken Tandoori",
   "category": "Indian",
   "image": "assets/images/indian/chicken-tandoori.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken",
@@ -38,7 +37,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prep the Chicken",
@@ -77,12 +75,14 @@
       ]
     }
   ],
-
   "chefTips": [
     "Yogurt: Thick, unsweetened yogurt ensures a creamy, flavorful marinade.",
     "Marination: Don’t rush it—overnight marination tenderizes and intensifies flavor.",
     "Char: A quick broil or grill step gives authentic tandoori char marks.",
     "Oil: Mustard oil gives a slightly pungent, traditional flavor; neutral oils work fine too.",
     "Kashmiri chili powder: Adds vibrant color without overpowering heat."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 55,
+  "timeIsEstimated": true
 }

@@ -2,12 +2,10 @@
   "id": "372",
   "title": "Chicken Goulash",
   "description": "A rich and comforting Continental chicken goulash made with tender marinated chicken, slow-cooked onions, paprika, bell peppers, and a creamy sour cream finish. Perfect served with spaetzle, mashed potatoes, or herbed rice.",
-
   "category": "Continental",
   "time": "1 hr 40 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/chicken-goulash.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken & Marinade",
@@ -50,7 +48,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Marinate the Chicken",
@@ -96,7 +93,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -105,10 +101,12 @@
       "Serve hot with a drizzle of sour cream."
     ]
   },
-
   "chefTips": [
     "Depth of flavor: Use smoked paprika and slow caramelized onions—they are key to a deep, authentic goulash flavor.",
     "For a luxurious touch: Add a small knob of butter and a dash of cream just before serving.",
     "Wine pairing: Serve with a crisp Chardonnay or a light Pinot Noir."
-  ]
+  ],
+  "prepTime": 197,
+  "cookTime": 43,
+  "timeIsEstimated": true
 }

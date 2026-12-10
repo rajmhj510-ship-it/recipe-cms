@@ -75,5 +75,8 @@
     "Keep rabri slightly thick but pourable; it will soak into the chenna.",
     "Saffron soaked in warm milk enhances both flavor and color.",
     "Chill well; Rasmalai tastes best cold."
-  ]
+  ],
+  "prepTime": 30,
+  "cookTime": 15,
+  "timeIsEstimated": true
 }

@@ -5,7 +5,6 @@
   "time": "50 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/pancakes.jpg",
-
   "ingredients": [
     {
       "title": "Main Ingredients",
@@ -33,7 +32,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Dry Mix",
@@ -77,8 +75,10 @@
       ]
     }
   ],
-
   "chefTips": [
     "For extra fluffiness, separate the eggs — whisk the egg whites to soft peaks and fold gently into the batter at the end. This creates an airy, soufflé-like texture perfect for high-end service."
-  ]
+  ],
+  "prepTime": 18,
+  "cookTime": 5,
+  "timeIsEstimated": true
 }

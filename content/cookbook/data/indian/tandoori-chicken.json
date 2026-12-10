@@ -6,7 +6,6 @@
   "time": "8 hr 45 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/tandoori-chicken.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken",
@@ -50,7 +49,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Chicken",
@@ -111,7 +109,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -120,7 +117,6 @@
       "Pair with naan, roti, or a fresh Indian salad for a complete meal."
     ]
   },
-
   "chefTips": [
     "Heat mustard oil lightly until smoking, then cool it before adding it to the marinade to remove its raw smell and enhance its smoky flavor.",
     "Use thick hung curd so the marinade clings properly to the chicken instead of dripping off.",
@@ -128,5 +124,8 @@
     "Make deep slits in the chicken so the marinades penetrate beyond the surface.",
     "For an extra smoky restaurant-style aroma without a tandoor, use the dhungar method with hot charcoal and a drop of ghee.",
     "Longer marination, preferably overnight, produces more flavorful and tender chicken."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 58,
+  "timeIsEstimated": true
 }

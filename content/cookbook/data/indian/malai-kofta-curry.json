@@ -4,7 +4,6 @@
   "category": "Indian",
   "image": "assets/images/indian/malai-kofta-curry.jpg",
   "serves": "about 4 | North Indian",
-
   "ingredients": [
     {
       "title": "For the Kofta (dumplings)",
@@ -41,7 +40,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prepare the Koftas",
@@ -68,8 +66,10 @@
       ]
     }
   ],
-
   "serving_suggestion": [
     "Serve hot Malai Kofta Curry with steamed basmati rice, naan, or roti."
-  ]
+  ],
+  "prepTime": 2,
+  "cookTime": 10,
+  "timeIsEstimated": true
 }

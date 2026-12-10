@@ -88,5 +88,8 @@
     "Mango: Raw mango adds a naturally tangy element and can be adjusted according to its sourness.",
     "Serving: Dress the salad shortly before serving to prevent the vegetables from becoming watery.",
     "Chilling: A brief 15–20 minute chill makes the salad especially refreshing while keeping the vegetables crisp."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 28,
+  "timeIsEstimated": true
 }

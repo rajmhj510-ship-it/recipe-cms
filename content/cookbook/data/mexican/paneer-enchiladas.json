@@ -2,12 +2,10 @@
   "id": "621",
   "title": "Paneer Enchiladas",
   "description": "Paneer Enchiladas combine flavorful spiced paneer wrapped in soft tortillas, topped with a rich homemade enchilada sauce and melted cheese, then baked until golden. A delicious vegetarian fusion of Mexican flavors with Indian paneer.",
-
   "category": "Mexican",
   "time": "50 min",
   "difficulty": "Medium",
   "image": "assets/images/mexican/paneer-enchiladas.jpg",
-
   "ingredients": [
     {
       "title": "For the Paneer Filling",
@@ -49,7 +47,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Filling",
@@ -90,7 +87,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -99,11 +95,13 @@
       "Finish with sour cream or yogurt and extra fresh coriander."
     ]
   },
-
   "chefTips": [
     "Use fresh, high-quality paneer and sauté lightly to retain its texture.",
     "Homemade enchilada sauce tastes richer than canned – simmer slowly for depth.",
     "Toast tortillas lightly on a skillet to prevent sogginess after baking.",
     "Add a touch of lime juice to the sauce before baking for bright acidity."
-  ]
+  ],
+  "prepTime": 24,
+  "cookTime": 40,
+  "timeIsEstimated": true
 }

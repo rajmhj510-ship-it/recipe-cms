@@ -6,7 +6,6 @@
   "time": "1 hr 45 min",
   "difficulty": "Medium",
   "image": "assets/images/turkish/baklava.jpg",
-
   "ingredients": [
     {
       "title": "Baklava",
@@ -27,7 +26,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Syrup",
@@ -76,7 +74,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Luxury Dessert Presentation",
     "items": [
@@ -87,7 +84,6 @@
       "Add a small scoop of plain kaymak for an elevated presentation."
     ]
   },
-
   "chefTips": [
     "Keep filo covered with a slightly damp towel while working so it does not dry out.",
     "Use clarified butter for a cleaner, richer flavor and crispier layers.",
@@ -96,5 +92,8 @@
     "Allow several hours of resting time for the syrup to distribute properly.",
     "Premium pistachios make a major difference in flavor and appearance.",
     "Bake until deeply golden; pale baklava will lack the desired caramelized flavor."
-  ]
+  ],
+  "prepTime": 14,
+  "cookTime": 62,
+  "timeIsEstimated": true
 }

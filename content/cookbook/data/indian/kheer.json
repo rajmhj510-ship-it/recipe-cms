@@ -74,5 +74,8 @@
     "Don’t skip side-scraping — the malai (milk cream) scraped from the sides enriches texture.",
     "Balance saffron — too much can overpower the delicate sweetness.",
     "Age improves flavor — kheer tastes even better the next day as the spices infuse."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 25,
+  "timeIsEstimated": true
 }

@@ -2,12 +2,10 @@
   "id": "911",
   "title": "Caprese Salad",
   "description": "Caprese Salad is a timeless Italian classic that celebrates the beauty of simplicity. Juicy ripe tomatoes, creamy buffalo mozzarella, fragrant fresh basil, and premium extra virgin olive oil come together to create a light yet elegant dish. Finished with aged balsamic vinegar, sea salt, and freshly ground black pepper, this refreshing salad showcases the quality of each ingredient and is a staple of fine Italian dining.",
-
   "category": "Italian",
   "time": "15 min",
   "difficulty": "Easy",
   "image": "assets/images/italian/caprese-salad.jpg",
-
   "ingredients": [
     {
       "title": "Main Ingredients",
@@ -31,7 +29,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Tomatoes",
@@ -63,7 +60,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -72,12 +68,14 @@
       "Enjoy alongside grilled meats, seafood, or a glass of chilled white wine."
     ]
   },
-
   "chefTips": [
     "Use tomatoes at room temperature (never refrigerated) for maximum flavor.",
     "If possible, source PDO-certified Buffalo Mozzarella from Campania.",
     "For dramatic plating, serve on a black slate or white porcelain plate to contrast colors.",
     "Balance flavors: sweet tomatoes, creamy mozzarella, bright basil, umami balsamic.",
     "Apply olive oil just before serving so it glistens, not soggy."
-  ]
+  ],
+  "prepTime": 16,
+  "cookTime": 0,
+  "timeIsEstimated": true
 }

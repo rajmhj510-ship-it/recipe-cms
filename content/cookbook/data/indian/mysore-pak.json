@@ -61,5 +61,8 @@
     "Low Heat Cooking: Crucial to avoid burning; slow and steady gives the soft texture.",
     "Consistency Check: The right point is when the mixture leaves the sides and makes a spongy sound when stirred.",
     "Storage: Keep in an airtight container for up to 7–10 days; it stays soft longer if stored in a cool, dry place."
-  ]
+  ],
+  "prepTime": 12,
+  "cookTime": 3,
+  "timeIsEstimated": true
 }

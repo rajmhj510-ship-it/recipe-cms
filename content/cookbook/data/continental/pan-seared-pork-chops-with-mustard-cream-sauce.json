@@ -2,12 +2,10 @@
   "id": "330",
   "title": "Pan-Seared Pork Chops with Mustard Cream Sauce",
   "description": "Pan-Seared Pork Chops with Mustard Cream Sauce is a classic Continental main course featuring juicy, golden-brown pork chops served with a rich Dijon mustard cream sauce. Paired with buttery mashed potatoes and seasonal vegetables, it is a comforting yet elegant dish.",
-
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/pan-seared-pork-chops-with-mustard-cream-sauce.jpg",
-
   "ingredients": [
     {
       "title": "For the Pork Chops",
@@ -41,7 +39,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Pork Chops",
@@ -80,7 +77,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -89,11 +85,13 @@
       "Enjoy with a glass of dry white wine such as Sauvignon Blanc."
     ]
   },
-
   "chefTips": [
     "Pat the pork chops dry before searing for a perfect golden crust.",
     "Allow the pork to rest for a few minutes after cooking to retain its juices.",
     "For deeper flavor, brine pork chops in a 5% salt solution (50 g salt per liter of water) for 2–4 hours before cooking. Pat dry before searing.",
     "Do not boil the cream sauce after adding the mustard to maintain its smooth texture."
-  ]
+  ],
+  "prepTime": 2,
+  "cookTime": 4,
+  "timeIsEstimated": true
 }

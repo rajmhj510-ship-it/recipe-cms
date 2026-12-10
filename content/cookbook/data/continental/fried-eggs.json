@@ -2,12 +2,10 @@
   "id": "307",
   "title": "Fried Eggs",
   "description": "Fried Eggs are a timeless breakfast favorite featuring perfectly set whites and rich, runny yolks. Cooked gently over low heat with butter or olive oil, they deliver a delicate texture and are ideal for a classic continental breakfast or brunch.",
-
   "category": "Continental",
   "time": "10 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/fried-eggs.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients (per serving)",
@@ -29,7 +27,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Preheat the Pan",
@@ -73,18 +70,19 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
       "Serve immediately with toasted artisan bread, sautéed mushrooms, or as part of a continental breakfast plate."
     ]
   },
-
   "chefTips": [
     "Use fresh, high-quality eggs—this is the most important factor.",
     "Cook low and slow; high heat makes whites rubbery.",
     "For restaurant plating, use a ring mold to shape toast or sautéed vegetables elegantly around the eggs.",
     "Experiment with finishing salts like fleur de sel for that delicate crunch."
-  ]
+  ],
+  "prepTime": 14,
+  "cookTime": 3,
+  "timeIsEstimated": true
 }

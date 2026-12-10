@@ -2,12 +2,10 @@
   "id": "247",
   "title": "Chinese Chicken Salad with Sesame Dressing",
   "description": "Chinese Chicken Salad with Sesame Dressing is a fresh, colorful restaurant-style salad featuring tender poached chicken, crisp mixed greens, shredded cabbage, carrots, cucumber, and bell peppers. A fragrant sesame dressing brings together savory soy sauce, tangy rice vinegar, toasted sesame oil, ginger, garlic, and a touch of sweetness, while toasted nuts and sesame seeds add satisfying crunch.",
-
   "category": "Chinese",
   "time": "35 min",
   "difficulty": "Easy",
   "image": "assets/images/chinese/chinese-chicken-salad-with-sesame-dressing.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken",
@@ -48,7 +46,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Poaching the Chicken",
@@ -108,7 +105,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -118,7 +114,6 @@
       "For a more substantial meal, add crispy wonton strips or extra roasted cashews."
     ]
   },
-
   "chefTips": [
     "Poach the chicken at a gentle simmer rather than a rolling boil to keep the meat tender and juicy.",
     "Use an instant-read thermometer to ensure the chicken reaches 165°F (74°C) without overcooking.",
@@ -128,5 +123,8 @@
     "Balance the dressing carefully; the ideal profile combines salty, sweet, tangy, nutty, and lightly spicy flavors.",
     "For professional plating, use a shallow wide plate and arrange the chicken slices over the colorful vegetables rather than mixing everything completely.",
     "For a lighter dressing, omit the mayonnaise or Greek yogurt; for a richer creamy version, whisk either one in until smooth."
-  ]
+  ],
+  "prepTime": 24,
+  "cookTime": 18,
+  "timeIsEstimated": true
 }

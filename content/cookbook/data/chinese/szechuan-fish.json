@@ -5,7 +5,6 @@
   "time": "",
   "difficulty": "",
   "image": "assets/images/chinese/fish-szechuan-sauce.jpg",
-
   "ingredients": [
     {
       "title": "For the Fish:",
@@ -44,7 +43,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Fish",
@@ -77,11 +75,13 @@
       ]
     }
   ],
-
   "chefTips": [
     "Crisp Fish: Ensure the fish is patted dry and the pan is hot enough before frying. This keeps the fish tender inside but crisp outside.",
     "Flavor Balance: Doubanjiang is salty and spicy; taste and adjust soy or sugar to achieve a balanced heat and umami.",
     "Optional Aromatics: For a richer aroma, add a few thin slices of red bell pepper or carrot for color and crunch.",
     "Szechuan Peppercorns: Lightly toast them to release the numbing aroma, but don’t over-toast—they’ll become bitter."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 5,
+  "timeIsEstimated": true
 }

@@ -2,12 +2,10 @@
   "id": "328",
   "title": "Chicken Hawaii Salad",
   "description": "Chicken Hawaii Salad is a refreshing Continental salad featuring tender chicken breast, crisp vegetables, sweet pineapple, and a creamy Hawaiian-inspired dressing. It is a colorful and light dish, perfect as an appetizer or healthy main course.",
-
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/chicken-hawaii-salad.jpg",
-
   "ingredients": [
     {
       "title": "For the Salad",
@@ -41,7 +39,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Chicken",
@@ -77,7 +74,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -86,11 +82,13 @@
       "Accompany with a light white wine like Sauvignon Blanc or Chardonnay."
     ]
   },
-
   "chefTips": [
     "Plate in layers so each ingredient is visible, not just tossed.",
     "Use white or neutral-colored plates to make colors pop.",
     "Chill salad plates before serving to keep freshness.",
     "Sprinkle toasted cashews or almonds just before serving to retain their crunch."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 5,
+  "timeIsEstimated": true
 }

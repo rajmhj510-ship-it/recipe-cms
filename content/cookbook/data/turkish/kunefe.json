@@ -6,7 +6,6 @@
   "time": "45 min",
   "difficulty": "Medium",
   "image": "assets/images/turkish/kunefe.jpg",
-
   "ingredients": [
     {
       "title": "Künefe",
@@ -28,7 +27,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Syrup",
@@ -77,7 +75,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Restaurant-Style Presentation",
     "items": [
@@ -88,7 +85,6 @@
       "Pair with Turkish tea or strong Turkish coffee."
     ]
   },
-
   "chefTips": [
     "Use fresh kadayıf whenever possible for the best texture.",
     "Butter the pastry thoroughly so every strand becomes crisp.",
@@ -98,5 +94,8 @@
     "The key contrast is a deeply crisp exterior with molten cheese inside.",
     "Pour cool syrup over hot künefe for maximum crispness.",
     "Serve immediately; künefe loses its signature texture as it cools."
-  ]
+  ],
+  "prepTime": 2,
+  "cookTime": 10,
+  "timeIsEstimated": true
 }

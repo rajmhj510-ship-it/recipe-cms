@@ -5,7 +5,6 @@
   "image": "assets/images/indian/vegetable-korma.jpg",
   "servings": "4–6",
   "time": "Prep Time: 25 min | Cook Time: 35 min",
-
   "ingredients": [
     {
       "title": "For the vegetables",
@@ -58,7 +57,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the vegetables",
@@ -104,11 +102,13 @@
       ]
     }
   ],
-
   "chefTips": [
     "Boiling onions first gives a sweeter, creamier base without bitterness.",
     "Coconut milk + cream balance richness and aroma.",
     "Use low heat after adding yogurt to keep the sauce silky, not split.",
     "For banquets, keep sauce and vegetables separate until final reheating, so colors stay bright."
-  ]
+  ],
+  "prepTime": 4,
+  "cookTime": 19,
+  "timeIsEstimated": true
 }

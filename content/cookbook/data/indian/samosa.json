@@ -90,5 +90,8 @@
     "Frying temperature: Low-and-slow ensures blistered, crisp shells.",
     "Spice bloom: Always roast whole spices for depth of flavor.",
     "Storage: Par-fry at 150°C for 4–5 minutes, cool, freeze; refry from frozen at 170°C for service."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 10,
+  "timeIsEstimated": true
 }

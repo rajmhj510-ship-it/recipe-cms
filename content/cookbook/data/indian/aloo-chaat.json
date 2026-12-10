@@ -76,5 +76,8 @@
     "Balance sweet, sour, spicy, and salty — chutneys bring sweetness and tang, chaat masala adds a zesty punch, chili gives heat.",
     "Advance prep — Chutneys can be made up to 3 days ahead and refrigerated.",
     "Professional plating — Use a shallow bowl, arrange potatoes in a nest, drizzle chutneys in a zigzag pattern, top with micro herbs and sev for a refined look."
-  ]
+  ],
+  "prepTime": 8,
+  "cookTime": 10,
+  "timeIsEstimated": true
 }

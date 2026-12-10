@@ -113,5 +113,8 @@
     "Always serve pani ice cold (add ice cubes just before service).",
     "Fry puris just before plating for crispness.",
     "Balance tang, spice, and sweetness for restaurant-level finesse."
-  ]
+  ],
+  "prepTime": 30,
+  "cookTime": 40,
+  "timeIsEstimated": true
 }

@@ -85,5 +85,8 @@
     "No Excess Water: Adding too much water makes the batter heavy and vadas oily.",
     "Uniform Oil Temperature: If oil is too hot, vadas will brown outside but stay raw inside. Too cold, they’ll soak up oil.",
     "Banana Leaf Shaping: Traditional South Indian chefs often shape vadas on banana leaves for perfect roundness."
-  ]
+  ],
+  "prepTime": 16,
+  "cookTime": 5,
+  "timeIsEstimated": true
 }

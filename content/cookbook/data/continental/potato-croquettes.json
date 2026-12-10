@@ -2,12 +2,10 @@
   "id": "344",
   "title": "Potato Croquettes",
   "description": "Potato Croquettes are a classic Continental appetizer made with creamy mashed potatoes, Parmesan cheese, and herbs, coated in crispy panko breadcrumbs and deep-fried until golden brown. Crisp on the outside and soft on the inside, they are perfect with aioli or herb cream sauce.",
-
   "category": "Continental",
   "time": "70 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/potato-croquettes.jpg",
-
   "ingredients": [
     {
       "title": "For the Croquette Base",
@@ -45,7 +43,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Potato Mixture",
@@ -90,7 +87,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -99,12 +95,14 @@
       "Garnish with microgreens and a drizzle of truffle oil for a fine dining presentation."
     ]
   },
-
   "chefTips": [
     "Ensure the potatoes are completely dry before mixing to prevent soggy croquettes.",
     "Use a potato ricer for a smooth, lump-free texture.",
     "Double breading creates an extra crispy crust.",
     "Maintain the oil temperature between 175–180°C for even frying.",
     "Serve immediately to enjoy maximum crispness."
-  ]
+  ],
+  "prepTime": 40,
+  "cookTime": 3,
+  "timeIsEstimated": true
 }

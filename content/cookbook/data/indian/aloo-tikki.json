@@ -78,5 +78,8 @@
     "Crispness secret: Fry on medium heat first to cook through, then increase heat for the last 30 seconds for a crunchy crust.",
     "Holding shape: Refrigerate shaped tikkis for 20 minutes before frying.",
     "Serving suggestion: Plate with tamarind chutney, mint chutney, a dollop of yogurt, sev, and pomegranate pearls for a chaat-style presentation."
-  ]
+  ],
+  "prepTime": 18,
+  "cookTime": 4,
+  "timeIsEstimated": true
 }

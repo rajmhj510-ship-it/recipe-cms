@@ -2,12 +2,10 @@
   "id": "304",
   "title": "Scrambled Eggs",
   "description": "Scrambled Eggs are a breakfast classic made by gently cooking whisked eggs over low heat until soft, creamy, and delicately set. This professional chef's method creates rich, velvety curds with exceptional texture and flavor.",
-
   "category": "Continental",
   "time": "10 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/scrambled-eggs.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients (serves 2)",
@@ -30,7 +28,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prep the eggs",
@@ -74,7 +71,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -85,11 +81,13 @@
       "Thinly sliced smoked salmon or prosciutto."
     ]
   },
-
   "chefTips": [
     "Low and slow is the secret; never rush.",
     "Use fresh, high-quality eggs for the best flavor and color.",
     "Butter and cream make the texture luxurious; don’t skimp.",
     "Serve immediately; scrambled eggs lose their texture quickly."
-  ]
+  ],
+  "prepTime": 16,
+  "cookTime": 0,
+  "timeIsEstimated": true
 }

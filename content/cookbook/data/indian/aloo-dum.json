@@ -87,5 +87,8 @@
     "For extra depth, roast the spices (cumin, cardamom, cinnamon) lightly before adding onions.",
     "Using baby potatoes gives a creamier texture; regular potatoes work fine too.",
     "Adjust chili powder to taste; smoky paprika can give a milder, aromatic heat."
-  ]
+  ],
+  "prepTime": 24,
+  "cookTime": 12,
+  "timeIsEstimated": true
 }

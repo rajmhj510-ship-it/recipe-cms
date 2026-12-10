@@ -2,12 +2,10 @@
   "id": "525",
   "title": "Plain Rice",
   "description": "A simple and fluffy basmati rice recipe that pairs perfectly with curries, dals, and gravies. Lightly scented with optional whole spices for a subtle aroma.",
-
   "category": "Indian",
   "time": "30 min",
   "difficulty": "Easy",
   "image": "assets/images/indian/plain-rice.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients",
@@ -28,7 +26,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1: Rinse the Rice",
@@ -88,7 +85,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -97,10 +93,12 @@
       "Enjoy with pickle, papad, or yogurt for a simple meal."
     ]
   },
-
   "chefTips": [
     "Use aged basmati rice for the best aroma and texture.",
     "Avoid stirring too much during cooking to prevent breaking the grains.",
     "Adjust water slightly if you prefer softer or firmer rice."
-  ]
+  ],
+  "prepTime": 2,
+  "cookTime": 15,
+  "timeIsEstimated": true
 }

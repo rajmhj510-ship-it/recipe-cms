@@ -2,12 +2,10 @@
   "id": "916",
   "title": "Mushroom Ravioli with Cream Sauce",
   "description": "Mushroom Ravioli with Cream Sauce is a gourmet Italian pasta dish featuring delicate handmade ravioli filled with a rich blend of mushrooms, Parmesan, and fresh herbs. Finished with a silky cream sauce infused with white wine and Parmesan, this elegant restaurant-quality recipe delivers luxurious flavors and a beautifully balanced texture.",
-
   "category": "Italian",
   "time": "1 hr 30 min",
   "difficulty": "Hard",
   "image": "assets/images/italian/mushroom-ravioli-with-cream-sauce.jpg",
-
   "ingredients": [
     {
       "title": "For the Pasta Dough (yields ~4 servings)",
@@ -45,7 +43,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Make the Pasta Dough",
@@ -102,7 +99,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -111,11 +107,13 @@
       "Enjoy with a glass of dry white wine for an authentic Italian dining experience."
     ]
   },
-
   "chefTips": [
     "Use a combination of mushrooms for depth of flavor.",
     "Dry mushrooms slightly before filling to avoid soggy pasta.",
     "Make pasta and filling ahead of time; assemble just before cooking.",
     "Finish with a drizzle of truffle oil for a luxurious touch."
-  ]
+  ],
+  "prepTime": 10,
+  "cookTime": 15,
+  "timeIsEstimated": true
 }

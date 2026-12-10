@@ -75,5 +75,8 @@
     "Texture: Mash the eggplant by hand rather than in a blender to maintain a fibrous, rustic texture.",
     "Flavor Depth: Slow-cook the tomato-onion masala until oil separates—it builds a rich, layered flavor.",
     "Optional Twist: A teaspoon of roasted cumin powder or smoked paprika can elevate the aroma for fine dining."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 72,
+  "timeIsEstimated": true
 }

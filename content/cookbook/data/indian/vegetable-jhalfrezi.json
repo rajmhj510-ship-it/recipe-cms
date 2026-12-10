@@ -5,7 +5,6 @@
   "image": "assets/images/indian/vegetable-jhalfrezi.jpg",
   "servings": "4",
   "time": "Prep Time: 20 mins | Cook Time: 25 mins",
-
   "ingredients": [
     {
       "title": "For the base sauce",
@@ -47,7 +46,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prepare the base masala",
@@ -91,11 +89,13 @@
       ]
     }
   ],
-
   "chefTips": [
     "High heat stir-fry: The “jhalfrezi” style is essentially a quick toss over high heat to keep vegetables vibrant and slightly crisp.",
     "Tomato balance: Fresh tomatoes give acidity, while tomato purée deepens umami.",
     "Layer spices: Bloom whole spices in oil first, then ground spices in cooked onion–tomato masala for complexity.",
     "Paneer option: For a richer dish, lightly fry paneer cubes until golden before adding at the end."
-  ]
+  ],
+  "prepTime": 8,
+  "cookTime": 8,
+  "timeIsEstimated": true
 }

@@ -2,12 +2,10 @@
   "id": "619",
   "title": "Mexican Rice (Arroz Rojo)",
   "description": "Mexican Rice (Arroz Rojo) is a classic side dish made with toasted long-grain rice simmered in a flavorful tomato and stock base. Light, fluffy, and aromatic, it pairs beautifully with tacos, enchiladas, grilled meats, and many traditional Mexican dishes.",
-
   "category": "Mexican",
   "time": "40 min",
   "difficulty": "Easy",
   "image": "assets/images/mexican/mexican-rice.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients",
@@ -27,7 +25,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prep the Base",
@@ -64,7 +61,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -72,12 +68,14 @@
       "For a fine-dining plating: mold rice into a ring mold or ramekin for elegant presentation, topped with micro-cilantro."
     ]
   },
-
   "chefTips": [
     "Rice selection matters: Use long-grain rice, never short-grain. Rinse 2–3 times until water runs clear to remove excess starch.",
     "Oil-toasting step is key: Creates separation of grains.",
     "Stock vs. water: Always use a flavorful stock for depth, but ensure it's low sodium so salt can be controlled.",
     "Whole chile infusion: Traditional in top kitchens for subtle heat & aroma. Remove before serving.",
     "No peeking while cooking: Steam escapes and rice becomes uneven."
-  ]
+  ],
+  "prepTime": 16,
+  "cookTime": 30,
+  "timeIsEstimated": true
 }

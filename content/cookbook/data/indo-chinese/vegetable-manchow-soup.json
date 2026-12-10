@@ -2,12 +2,10 @@
   "id": "1003",
   "title": "Vegetable Manchow Soup",
   "description": "Vegetable Manchow Soup is a vibrant Indo-Chinese soup packed with crisp vegetables, aromatic seasoning, and a lightly thickened savory broth. Finished with fresh bean sprouts, spring onions, and crunchy fried noodles, it delivers the signature combination of silky soup and crisp textures found in restaurant-style Manchow Soup.",
-
   "category": "Indo-Chinese",
   "time": "45 min",
   "difficulty": "Medium",
   "image": "assets/images/indo-chinese/vegetable-manchow-soup.jpg",
-
   "ingredients": [
     {
       "title": "For the Soup Base",
@@ -52,7 +50,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Vegetables",
@@ -114,7 +111,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -124,7 +120,6 @@
       "Offer chili sauce or chili oil on the side for guests who prefer additional heat."
     ]
   },
-
   "chefTips": [
     "Use fresh, colorful vegetables for better flavor, texture, and visual appeal.",
     "Keep the vegetables slightly crunchy rather than overcooking them.",
@@ -133,5 +128,8 @@
     "For deeper flavor, add a few drops of rice wine or a small amount of mushroom soy sauce.",
     "Add fried noodles only when serving so they remain crisp and provide the signature Manchow texture contrast.",
     "For a fully vegan version, omit the egg and verify that the soy sauce, noodles, and other packaged ingredients are vegan."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 6,
+  "timeIsEstimated": true
 }

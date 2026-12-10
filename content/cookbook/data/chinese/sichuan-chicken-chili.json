@@ -5,7 +5,6 @@
   "time": "20–30 min + 10–15 min",
   "difficulty": "",
   "image": "assets/images/chinese/sichuan-chicken-chili.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken:",
@@ -40,7 +39,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Marinate the Chicken:",
@@ -69,11 +67,13 @@
       ]
     }
   ],
-
   "chefTips": [
     "-----------Serving Suggestions-----------",
     "Serve immediately on a hot plate.",
     "Not all chilies are meant to be eaten — traditionally, you pick the chicken out from the chili bed.",
     "Best with steamed white rice or Sichuan-style cold noodles."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 5,
+  "timeIsEstimated": true
 }

@@ -2,12 +2,10 @@
   "id": "369",
   "title": "Chicken Cordon Bleu",
   "description": "A classic Continental dish featuring tender chicken breast stuffed with ham and Swiss cheese, coated in crisp breadcrumbs, and served with a rich Mornay or Dijon cream sauce.",
-
   "category": "Continental",
   "time": "60 min",
   "difficulty": "Professional",
   "image": "assets/images/continental/chicken-cordon-bleu.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken",
@@ -38,7 +36,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Chicken",
@@ -93,7 +90,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -102,10 +98,12 @@
       "Pair with a crisp green salad for a balanced meal."
     ]
   },
-
   "chefTips": [
     "Use Gruyère or Emmental for an authentic nutty melt; mozzarella can be used for a milder flavor.",
     "Chilling before frying helps retain shape and prevent cheese leakage.",
     "For a lighter version, bake entirely in the oven after brushing with melted butter."
-  ]
+  ],
+  "prepTime": 12,
+  "cookTime": 1,
+  "timeIsEstimated": true
 }

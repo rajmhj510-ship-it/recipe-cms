@@ -99,5 +99,8 @@
     "Frying temperature: Maintain medium heat so the coating becomes crisp and golden without burning.",
     "Bread: Regular white bread works well; slightly thick slices are easier to handle and hold more filling.",
     "Serving: Bread pakodas are best served immediately while hot and crisp."
-  ]
+  ],
+  "prepTime": 1,
+  "cookTime": 3,
+  "timeIsEstimated": true
 }

@@ -5,7 +5,6 @@
   "time": "",
   "difficulty": "",
   "image": "assets/images/chinese/fish-flavored-eggplant.jpg",
-
   "ingredients": [
     {
       "title": "Main",
@@ -45,7 +44,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Eggplant",
@@ -94,12 +92,14 @@
       ]
     }
   ],
-
   "chefTips": [
     "Use Chinese or Japanese eggplants for best texture and flavor.",
     "Light cornstarch dusting and fast frying reduces oil absorption.",
     "Authentic Pixian Doubanjiang is essential for real fish-fragrant flavor.",
     "Balance vinegar and sugar at the end for signature sweet-sour profile.",
     "Some chefs steam eggplant first, then flash-fry for a silkier texture."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 2,
+  "timeIsEstimated": true
 }

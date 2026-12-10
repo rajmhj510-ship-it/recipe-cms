@@ -67,5 +67,8 @@
     "Texture: Chenna must be silky; kneading is key.",
     "Flavors: Infuse with saffron, rose, or even seasonal fruit (mango, strawberry puree) for gourmet variations.",
     "Presentation: Serve on a chilled plate, garnished with silver leaf, microgreens, or edible flowers for a restaurant-style finish."
-  ]
+  ],
+  "prepTime": 30,
+  "cookTime": 20,
+  "timeIsEstimated": true
 }

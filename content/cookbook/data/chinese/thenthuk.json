@@ -5,7 +5,6 @@
   "time": "",
   "difficulty": "",
   "image": "assets/images/chinese/thenthuk.jpg",
-
   "ingredients": [
     {
       "title": "For the Dough:",
@@ -42,7 +41,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Dough:",
@@ -78,12 +76,14 @@
       ]
     }
   ],
-
   "chefTips": [
     "Use homemade chicken stock for deeper flavor.",
     "Slightly undercook vegetables so they retain crunch.",
     "Pull noodles directly into the broth for authentic texture.",
     "A touch of sesame oil at the end elevates aroma.",
     "Optional: Add soft-boiled egg or tofu for variation."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 18,
+  "timeIsEstimated": true
 }

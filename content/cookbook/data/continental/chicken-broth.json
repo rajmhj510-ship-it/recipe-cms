@@ -2,12 +2,10 @@
   "id": "346",
   "title": "Chicken Broth",
   "description": "Chicken Broth is a classic Continental stock prepared by slowly simmering chicken with aromatic vegetables and herbs to create a clear, flavorful broth. It can be served on its own or used as the foundation for soups and sauces.",
-
   "category": "Continental",
   "time": "180 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/chicken-broth.jpg",
-
   "ingredients": [
     {
       "title": "For the Broth Base",
@@ -35,7 +33,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Chicken",
@@ -77,7 +74,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -87,12 +83,14 @@
       "Use as a base for soups, sauces, and risottos."
     ]
   },
-
   "chefTips": [
     "Always start with cold water to extract maximum flavor.",
     "Maintain a gentle simmer to produce a crystal-clear broth.",
     "Skim impurities regularly for a cleaner taste and appearance.",
     "Strain through muslin for a refined restaurant-quality finish.",
     "For consommé-style broth, clarify with egg whites before serving."
-  ]
+  ],
+  "prepTime": 5,
+  "cookTime": 180,
+  "timeIsEstimated": true
 }

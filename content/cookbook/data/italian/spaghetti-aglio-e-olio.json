@@ -2,12 +2,10 @@
   "id": "914",
   "title": "Spaghetti Aglio e Olio",
   "description": "Spaghetti Aglio e Olio is one of Italy's simplest and most iconic pasta dishes. Made with premium extra virgin olive oil, gently toasted garlic, red chili flakes, and fresh parsley, this classic recipe relies on quality ingredients and proper technique to create a silky, aromatic pasta with bold yet elegant flavor.",
-
   "category": "Italian",
   "time": "20 min",
   "difficulty": "Easy",
   "image": "assets/images/italian/spaghetti-aglio-e-olio.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients",
@@ -23,7 +21,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Pasta Water",
@@ -69,7 +66,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -78,12 +74,14 @@
       "Enjoy as a light main course or alongside grilled seafood."
     ]
   },
-
   "chefTips": [
     "Garlic slicing: Thin slices give a gentle, roasted flavor. Avoid mincing, which can burn.",
     "Pasta water: Starchy water is key to binding the oil to spaghetti.",
     "Olive oil quality: Invest in a fruity, peppery EVOO—it’s the main flavor.",
     "Heat control: Keep garlic at low temperature; burnt garlic ruins the dish.",
     "Serving timing: Serve immediately; this pasta doesn’t wait well."
-  ]
+  ],
+  "prepTime": 3,
+  "cookTime": 2,
+  "timeIsEstimated": true
 }

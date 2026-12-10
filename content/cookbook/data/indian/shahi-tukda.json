@@ -121,5 +121,8 @@
     "Add 100-150g grated khoya to rabri near the end of cooking for a creamier, more indulgent dessert.",
     "You can also fry khoya with sugar and cardamom and layer it with the bread for extra richness.",
     "Use slightly stale bread and fry on medium-high heat for the best crisp texture."
-  ]
+  ],
+  "prepTime": 24,
+  "cookTime": 11,
+  "timeIsEstimated": true
 }

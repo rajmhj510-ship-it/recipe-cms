@@ -2,12 +2,10 @@
   "id": "525",
   "title": "Yellow Gravy (Yogurt-Besan Gravy)",
   "description": "Yellow Gravy is a classic Indian curry base that uses yogurt and gram flour (besan) to create a rich, tangy, and creamy gravy. This gravy is often used with vegetables or paneer.",
-
   "category": "Indian",
   "time": "25 min",
   "difficulty": "Easy",
   "image": "assets/images/indian/yellow-gravy.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients",
@@ -28,7 +26,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1: Prepare the Yogurt-Besan Mixture",
@@ -86,19 +83,20 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "Serving Suggestions": [
       "Serve hot with steamed rice, roti, or naan.",
       "Can be used as a base for vegetable curries, paneer, or even meat preparations."
     ]
   },
-
   "chefTips": [
     "Always add the yogurt-besan mix slowly and stir continuously to prevent curdling.",
     "Use fresh, thick yogurt for the best texture.",
     "Besan needs to be cooked well to avoid the raw taste; keep the heat low to medium to prevent burning.",
     "You can add vegetables like potatoes, peas, or cauliflower to make a vegetable curry.",
     "For a richer flavor, substitute some oil with ghee."
-  ]
+  ],
+  "prepTime": 18,
+  "cookTime": 17,
+  "timeIsEstimated": true
 }

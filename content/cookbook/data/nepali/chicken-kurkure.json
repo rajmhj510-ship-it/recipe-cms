@@ -2,12 +2,10 @@
   "id": 703,
   "title": "Chicken Kurkure",
   "description": "Chicken Kurkure is a crispy, restaurant-style chicken appetizer celebrated for its super crunchy cornflake coating, juicy flavorful chicken, and perfectly balanced seasoning. Golden and crunchy on the outside with tender chicken inside, it is served with dips, lemon, and fresh garnish for a stylish presentation.",
-
   "category": "Nepali",
   "time": "90 min",
   "difficulty": "Medium",
   "image": "assets/images/nepali/chicken-kurkure.jpg",
-
   "ingredients": [
     {
       "title": "For Marination",
@@ -55,7 +53,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Marinating the Chicken",
@@ -100,7 +97,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -110,7 +106,6 @@
       "Best served immediately after frying to maintain the super crispy coating."
     ]
   },
-
   "chefTips": [
     "Double coating trick – dip once more in beaten egg and re-coat in cornflakes for extra crunch.",
     "Texture balance – use both cornflakes and rice flour; cornflakes give crunch while rice flour keeps the coating light.",
@@ -118,5 +113,8 @@
     "For juicy chicken – use thigh strips for a naturally tender result, or avoid overcooking breast strips.",
     "Keep the cornflakes coarse – larger flakes create the signature Kurkure-style crunchy texture.",
     "Plating – serve on a black slate or white plate, drizzle dip in zigzag, and add micro herbs for a fine-dining effect."
-  ]
+  ],
+  "prepTime": 26,
+  "cookTime": 5,
+  "timeIsEstimated": true
 }

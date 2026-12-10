@@ -2,12 +2,10 @@
   "id": "316",
   "title": "Pan-Seared Seabass with Lemon Butter Sauce",
   "description": "Pan-Seared Seabass with Lemon Butter Sauce is a refined continental seafood dish featuring crispy skin, moist flaky flesh, and a silky beurre blanc-style lemon butter sauce. Finished with seasonal vegetables and elegant garnishes, it is a classic fine-dining restaurant favorite.",
-
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/pan-seared-seabass-with-lemon-butter-sauce.jpg",
-
   "ingredients": [
     {
       "title": "For the Seabass",
@@ -43,7 +41,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prepare the Seabass",
@@ -76,18 +73,19 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
       "Pair with a crisp dry white wine (e.g., Sauvignon Blanc or Chardonnay)."
     ]
   },
-
   "chefTips": [
     "Use super fresh seabass – skin should be crisp, flesh moist and tender.",
     "Rest the fish briefly before plating to retain juiciness.",
     "Sauce should be velvety, glossy, and smooth – strain for finesse.",
     "Serve on warm plates to maintain texture and temperature."
-  ]
+  ],
+  "prepTime": 2,
+  "cookTime": 4,
+  "timeIsEstimated": true
 }

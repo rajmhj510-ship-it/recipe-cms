@@ -67,5 +67,8 @@
     "Whisk continuously while adding the milk for a silky, smooth texture.",
     "For a restaurant-quality finish, strain the sauce before serving.",
     "Béchamel is the base for many classic sauces, including Mornay, Soubise, and Crème sauces."
-  ]
+  ],
+  "prepTime": 3,
+  "cookTime": 15,
+  "timeIsEstimated": true
 }

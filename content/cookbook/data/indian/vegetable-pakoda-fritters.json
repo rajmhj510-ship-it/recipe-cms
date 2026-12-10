@@ -88,5 +88,8 @@
     "Maintain consistent oil temperature — too low will make pakodas oily, too high will brown them before cooking inside.",
     "For extra flavor, add finely chopped coriander leaves and a pinch of garam masala to the batter.",
     "These are best enjoyed fresh — they lose crispness if stored."
-  ]
+  ],
+  "prepTime": 18,
+  "cookTime": 4,
+  "timeIsEstimated": true
 }

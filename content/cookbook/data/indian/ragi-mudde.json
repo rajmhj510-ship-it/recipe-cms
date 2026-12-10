@@ -2,12 +2,10 @@
   "id": "508",
   "title": "Ragi Mudde (Finger Millet Balls)",
   "description": "Cuisine: Indian (Karnataka Specialty)",
-
   "category": "Indian",
   "time": "20 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/ragi-mudde.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients",
@@ -27,7 +25,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Boil the water",
@@ -72,11 +69,13 @@
       ]
     }
   ],
-
   "chefTips": [
     "Consistency: The ragi dough should be soft but firm enough to hold shape. Too stiff → dry balls; too soft → sticky.",
     "Continuous stirring: Prevents lumps and ensures even cooking.",
     "Serving style: Traditionally, Mudde is served on a banana leaf with sides like sambar, rasam, or spiced chutney.",
     "Temperature: Serve hot – Ragi Mudde hardens as it cools."
-  ]
+  ],
+  "prepTime": 14,
+  "cookTime": 12,
+  "timeIsEstimated": true
 }

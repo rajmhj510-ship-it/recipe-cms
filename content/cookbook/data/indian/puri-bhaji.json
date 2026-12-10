@@ -2,12 +2,10 @@
   "id": "517",
   "title": "Puri Bhaji",
   "description": "Puri Bhaji is a classic Indian breakfast featuring crispy, deep-fried whole wheat puris served with a lightly spiced potato curry. Simple, comforting, and satisfying, it is a favorite across many regions of India.",
-
   "category": "Indian",
   "time": "45 min",
   "difficulty": "Easy",
   "image": "assets/images/indian/puri-bhaji.jpg",
-
   "ingredients": [
     {
       "title": "For the Puri (Crispy Bread)",
@@ -36,7 +34,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1: Dough Preparation",
@@ -76,7 +73,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -84,10 +80,12 @@
       "Pair with pickle, yogurt, or masala chai for a complete meal."
     ]
   },
-
   "chefTips": [
     "Crispier puris: Add semolina and ensure the dough is slightly stiff. Resting dough helps puff.",
     "Perfect bhaji: Slightly mash potatoes rather than making a puree. Add a hint of tang (amchur or lemon) for freshness.",
     "Serving: Serve immediately; puris lose crispness if left too long."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 28,
+  "timeIsEstimated": true
 }

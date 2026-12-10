@@ -127,5 +127,8 @@
     "Smoky flavor: The dhungar method adds tandoori-style smokiness when cooking without charcoal.",
     "Cooking: Avoid overcooking the chicken; boti kababs are best served immediately while hot and juicy.",
     "Char: Finish over high heat briefly to develop flavorful charred edges without drying the center."
-  ]
+  ],
+  "prepTime": 211,
+  "cookTime": 29,
+  "timeIsEstimated": true
 }

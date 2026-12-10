@@ -110,5 +110,8 @@
     "Temperature: Keep the meat mixture cold while shaping; warm meat is more likely to break apart on the skewers.",
     "Cooking: High heat creates the characteristic smoky, charred exterior while keeping the center juicy.",
     "Chicken variation: If using lean chicken mince, add 1 tbsp cream and an additional 1 tbsp besan to improve moisture and binding."
-  ]
+  ],
+  "prepTime": 60,
+  "cookTime": 25,
+  "timeIsEstimated": true
 }

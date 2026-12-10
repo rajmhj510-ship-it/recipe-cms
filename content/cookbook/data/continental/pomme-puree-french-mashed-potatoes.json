@@ -2,12 +2,10 @@
   "id": "326",
   "title": "Pomme Purée (French Mashed Potatoes) – Joël Robuchon Style",
   "description": "Pomme Purée is a classic French mashed potato preparation renowned for its exceptionally smooth, silky texture and rich buttery flavor. Made famous by Joël Robuchon, it is the perfect accompaniment to roasted meats, poultry, and fine dining dishes.",
-
   "category": "Continental",
   "time": "40 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/pomme-puree-french-mashed-potatoes.jpg",
-
   "ingredients": [
     {
       "title": "For the Pomme Purée",
@@ -19,7 +17,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Potatoes",
@@ -59,7 +56,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -68,11 +64,13 @@
       "Serve immediately while hot for the best texture."
     ]
   },
-
   "chefTips": [
     "Pass the finished purée through a fine mesh tamis or sieve for an extra smooth finish.",
     "For a slightly lighter version, reduce the butter to 150 g—but Robuchon used a 2:1 potato-to-butter ratio.",
     "Always use warm milk to maintain a smooth emulsion.",
     "Avoid using a blender or food processor, as it will make the potatoes gluey."
-  ]
+  ],
+  "prepTime": 2,
+  "cookTime": 30,
+  "timeIsEstimated": true
 }

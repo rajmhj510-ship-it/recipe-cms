@@ -2,12 +2,10 @@
   "id": "524",
   "title": "Jeera Rice",
   "description": "A simple yet aromatic Indian rice dish prepared with fragrant basmati rice, cumin seeds, and whole spices. Perfect as an accompaniment to dals, curries, and kebabs.",
-
   "category": "Indian",
   "time": "25 min",
   "difficulty": "Easy",
   "image": "assets/images/indian/jeera-rice.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients",
@@ -25,7 +23,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1: Rinse the Rice",
@@ -85,7 +82,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -94,11 +90,13 @@
       "Garnish with fresh coriander before serving."
     ]
   },
-
   "chefTips": [
     "Use aged basmati rice for the best fragrance and long grains.",
     "Don't skip soaking the rice—it helps grains cook evenly and prevents breaking.",
     "Ghee adds richness and authentic flavor but you can use oil for a lighter version.",
     "You can customize whole spices based on your taste."
-  ]
+  ],
+  "prepTime": 16,
+  "cookTime": 18,
+  "timeIsEstimated": true
 }

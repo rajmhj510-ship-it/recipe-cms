@@ -81,5 +81,8 @@
     "Layer flavors: A light tempering of cumin and fresh herbs elevates the dish from simple to gourmet.",
     "Serve cold, immediately: Boondi starts to soak yogurt quickly, so add it last if making ahead.",
     "This raita pairs perfectly with Biryani, Pulao, or Tandoori dishes, giving a creamy, spiced contrast."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 28,
+  "timeIsEstimated": true
 }

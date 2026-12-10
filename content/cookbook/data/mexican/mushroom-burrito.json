@@ -2,12 +2,10 @@
   "id": "622",
   "title": "Mushroom Burrito",
   "description": "Mushroom Burritos are packed with sautéed mixed mushrooms, vegetables, warm spices, and fresh herbs, then wrapped in soft flour tortillas. Finished with avocado, salsa, and a lightly toasted exterior, they make a hearty vegetarian Mexican meal.",
-
   "category": "Mexican",
   "time": "35 min",
   "difficulty": "Easy",
   "image": "assets/images/mexican/mushroom-burrito.jpg",
-
   "ingredients": [
     {
       "title": "For the Burrito Filling",
@@ -44,7 +42,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Sauté the Vegetables",
@@ -85,7 +82,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -94,11 +90,13 @@
       "Garnish with extra cilantro and lime wedges."
     ]
   },
-
   "chefTips": [
     "Use a mix of mushrooms for depth of flavor.",
     "Roast or sauté vegetables at high heat to get caramelization.",
     "Fresh lime juice and cilantro at the end brighten the dish.",
     "Toasting the burrito adds a professional touch and texture."
-  ]
+  ],
+  "prepTime": 3,
+  "cookTime": 10,
+  "timeIsEstimated": true
 }

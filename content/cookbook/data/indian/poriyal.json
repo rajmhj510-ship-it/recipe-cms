@@ -83,5 +83,8 @@
     "Tempering oil: Use coconut oil for authentic South Indian flavor; olive or vegetable oil will taste different.",
     "Coconut: Fresh is best; if using frozen, thaw completely and squeeze excess water.",
     "Visual appeal: Mix vegetables of different colors for a vibrant, restaurant-worthy look."
-  ]
+  ],
+  "prepTime": 4,
+  "cookTime": 24,
+  "timeIsEstimated": true
 }

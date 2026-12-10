@@ -2,12 +2,10 @@
   "id": "909",
   "title": "Neapolitan Pizza",
   "description": "Neapolitan Pizza",
-
   "category": "Italian",
   "time": "12 hr",
   "difficulty": "Medium",
   "image": "assets/images/italian/pizza-napoletana.jpg",
-
   "ingredients": [
     {
       "title": "For the Dough",
@@ -36,7 +34,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Dough Preparation",
@@ -82,17 +79,18 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Yield",
     "items": [
       "4 Pizzas (about 250 g each)"
     ]
   },
-
   "chefTips": [
     "The hallmark of Pizza Napoletana is the airy cornicione (puffed crust) with leopard spotting.",
     "Keep toppings minimal—simplicity is key to balance.",
     "Always use high-quality ingredients (Caputo “00” flour, San Marzano tomatoes, buffalo mozzarella, extra virgin olive oil)."
-  ]
+  ],
+  "prepTime": 16,
+  "cookTime": 7,
+  "timeIsEstimated": true
 }

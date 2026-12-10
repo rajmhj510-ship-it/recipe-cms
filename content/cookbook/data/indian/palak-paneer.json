@@ -6,7 +6,6 @@
   "time": "40 min",
   "difficulty": "Easy",
   "image": "assets/images/indian/palak-paneer.jpg",
-
   "ingredients": [
     {
       "title": "For the Paneer",
@@ -46,7 +45,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Blanching the Spinach",
@@ -91,7 +89,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -99,12 +96,14 @@
       "Pair with jeera rice for a flavorful rice-based meal."
     ]
   },
-
   "chefTips": [
     "Blanch the spinach briefly and transfer it immediately to ice-cold water to retain its bright green color.",
     "Avoid overcooking the spinach gravy to preserve its fresh flavor and vibrant color.",
     "For a silky-smooth restaurant-style texture, blend the cooked onion-tomato masala before combining it with the spinach puree.",
     "Use soft, fresh paneer and avoid overcooking it so the cubes remain tender.",
     "Add lemon juice at the end to balance the richness of the gravy."
-  ]
+  ],
+  "prepTime": 2,
+  "cookTime": 10,
+  "timeIsEstimated": true
 }

@@ -2,12 +2,10 @@
   "id": "335",
   "title": "Cilantro Yogurt Chicken",
   "description": "Cilantro Yogurt Chicken is a Continental-inspired modern fusion dish featuring tender chicken marinated in Greek yogurt, fresh cilantro, garlic, and aromatic spices. Finished with a refreshing cilantro yogurt sauce, it is a light, flavorful, and elegant main course.",
-
   "category": "Continental",
   "time": "50 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/cilantro-yogurt-chicken.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken Marinade",
@@ -43,7 +41,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Marinate the Chicken",
@@ -78,7 +75,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -87,12 +83,14 @@
       "Garnish with fresh cilantro sprigs and lemon wedges before serving."
     ]
   },
-
   "chefTips": [
     "Marinate the chicken overnight for deeper flavor and tenderness.",
     "Use thick Greek yogurt to prevent the marinade from becoming runny.",
     "Add half the cilantro to the marinade and the remaining half fresh in the sauce for a vibrant herbaceous note.",
     "Slice the chicken at an angle and drizzle the sauce artistically for a fine-dining presentation.",
     "For a modern European twist, add a subtle hint of truffle oil or smoked paprika."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 33,
+  "timeIsEstimated": true
 }

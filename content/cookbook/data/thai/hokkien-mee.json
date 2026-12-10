@@ -6,7 +6,6 @@
   "time": "25 min",
   "difficulty": "Medium",
   "image": "assets/images/thai/hokkien-mee.jpg",
-
   "ingredients": [
     {
       "title": "For the Protein",
@@ -53,7 +52,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Sauce",
@@ -106,7 +104,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -115,12 +112,14 @@
       "Add extra fried shallots and fresh herbs for a restaurant-style presentation."
     ]
   },
-
   "chefTips": [
     "High heat is essential for authentic wok hei — use a large wok and avoid overcrowding.",
     "Do not overcook shrimp; they should remain juicy, firm, and just pink.",
     "Slightly charred noodles add depth and the signature smoky flavor of great Hokkien Mee.",
     "Fresh stock creates a richer sauce compared with plain water.",
     "Rinse fresh noodles briefly before cooking to prevent clumping while maintaining their chewy texture."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 3,
+  "timeIsEstimated": true
 }

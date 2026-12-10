@@ -2,12 +2,10 @@
   "id": "802",
   "title": "Yellow Curry Paste (Gaeng Garee)",
   "description": "Yellow Curry Paste (Gaeng Garee) is a fragrant Thai curry paste made with roasted spices, turmeric, fresh aromatics, and shrimp paste. It is the base for rich, mildly spiced yellow curries with warm earthy flavors and vibrant golden color.",
-
   "category": "Thai",
   "time": "30 min",
   "difficulty": "Medium",
   "image": "assets/images/thai/gaeng-garee.jpg",
-
   "ingredients": [
     {
       "title": "Dry Spices (roasted or ground)",
@@ -42,7 +40,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Method",
@@ -53,19 +50,20 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Yield",
     "items": [
       "About ½ cup paste — enough for 2–3 dishes (serving 4 each)."
     ]
   },
-
   "chefTips": [
     "Toast the whole spices gently to release maximum aroma.",
     "Use fresh galangal and kaffir lime zest for authentic Thai flavor.",
     "Pound ingredients in a mortar and pestle for the best texture.",
     "Blend until completely smooth for restaurant-quality curry paste.",
     "Store refrigerated for up to 1 week or freeze in small portions."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 28,
+  "timeIsEstimated": true
 }

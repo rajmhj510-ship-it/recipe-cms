@@ -59,5 +59,8 @@
     "Full-Fat Milk Only – Ensures creamy, rich taste.",
     "Flavor Balance – Cardamom and saffron should be subtle, not overpowering.",
     "Plating – For a luxury look, garnish with silver leaf, edible rose petals, or gold-dusted pistachio slivers."
-  ]
+  ],
+  "prepTime": 14,
+  "cookTime": 20,
+  "timeIsEstimated": true
 }

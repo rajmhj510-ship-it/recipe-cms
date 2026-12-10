@@ -2,12 +2,10 @@
   "id": "905",
   "title": "Enriched Pizza Dough",
   "description": "Enriched Pizza Dough",
-
   "category": "Italian",
   "time": "48 hr",
   "difficulty": "Medium",
   "image": "assets/images/italian/enriched-pizza-dough.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients",
@@ -24,7 +22,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Autolyse",
@@ -73,17 +70,18 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Yield",
     "items": [
       "~4 x 250 g dough balls (for 4 pizzas, 10–12 inch each)."
     ]
   },
-
   "chefTips": [
     "Texture: Enriched dough gives a tender crumb, slightly brioche-like but still structured enough for pizza.",
     "Best Pairings: White pizzas (bianca), truffle, prosciutto, burrata, smoked mozzarella, roasted vegetables, or delicate seafood toppings.",
     "Restaurant Tip: Brush crust edges lightly with olive oil or clarified butter before baking for enhanced sheen and flavor."
-  ]
+  ],
+  "prepTime": 239,
+  "cookTime": 1,
+  "timeIsEstimated": true
 }

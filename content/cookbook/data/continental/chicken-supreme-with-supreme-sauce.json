@@ -2,12 +2,10 @@
   "id": "324",
   "title": "Chicken Supreme with Supreme Sauce, Sautéed Potatoes & Seasonal Vegetables",
   "description": "Chicken Supreme is a classic Continental dish featuring succulent chicken breasts served with a rich Supreme sauce, golden sautéed potatoes, and butter-finished seasonal vegetables. This elegant preparation is ideal for fine dining and special occasions.",
-
   "category": "Continental",
   "time": "90 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/chicken-supreme-with-supreme-sauce.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken Supreme",
@@ -55,7 +53,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Marinate the Chicken",
@@ -113,7 +110,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -122,11 +118,13 @@
       "For a richer presentation, serve with pomme purée instead of sautéed potatoes."
     ]
   },
-
   "chefTips": [
     "Keep sauce temperature below 82°C (180°F) after adding egg yolk to avoid curdling.",
     "Add sautéed wild mushrooms to the sauce for extra earthiness.",
     "Allow the chicken to rest before slicing to retain its juices.",
     "Blanch and refresh vegetables in ice water to preserve their vibrant color."
-  ]
+  ],
+  "prepTime": 60,
+  "cookTime": 6,
+  "timeIsEstimated": true
 }

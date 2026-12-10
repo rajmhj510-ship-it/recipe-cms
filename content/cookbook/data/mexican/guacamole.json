@@ -5,7 +5,6 @@
   "time": "15 min",
   "difficulty": "Easy",
   "image": "assets/images/mexican/guacamole.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients (Yield: About 2 cups)",
@@ -22,7 +21,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Avocados",
@@ -53,12 +51,14 @@
       ]
     }
   ],
-
   "chefTips": [
     "Use ripe Hass avocados for best creaminess.",
     "Do not over-mash—texture is important.",
     "Balance lime carefully to avoid overpowering flavor.",
     "Serve fresh to prevent browning and oxidation.",
     "Optional garnish: olive oil drizzle or cilantro topping."
-  ]
+  ],
+  "prepTime": 10,
+  "cookTime": 0,
+  "timeIsEstimated": true
 }

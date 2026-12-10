@@ -2,12 +2,10 @@
   "id": 3001,
   "title": "Tulumba",
   "description": "Traditional Turkish Tulumba is a classic syrup-soaked fried pastry celebrated for its deeply golden, crisp ridges and light, slightly chewy center. Hot, freshly fried tulumba are soaked briefly in cold syrup, creating the characteristic contrast of crisp exterior and sweet, well-absorbed syrup.",
-  
   "category": "Turkish",
   "time": "90 min",
   "difficulty": "Professional",
   "image": "assets/images/turkish/tulumba.jpg",
-
   "ingredients": [
     {
       "title": "For the Syrup",
@@ -47,7 +45,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Syrup",
@@ -126,7 +123,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -136,7 +132,6 @@
       "Optional lemon slices can be served alongside."
     ]
   },
-
   "chefTips": [
     "Use cold syrup and hot tulumba for the best texture and syrup absorption.",
     "Cook the flour and semolina mixture properly before incorporating the eggs to develop the dough structure.",
@@ -148,5 +143,8 @@
     "Do not leave the fried tulumba submerged in syrup for too long; approximately 1–2 minutes is sufficient.",
     "Always drain syruped tulumba on a wire rack rather than paper towels to preserve their crisp exterior.",
     "For extra refinement, garnish with a very small amount of finely ground pistachio immediately before service."
-  ]
+  ],
+  "prepTime": 12,
+  "cookTime": 12,
+  "timeIsEstimated": true
 }

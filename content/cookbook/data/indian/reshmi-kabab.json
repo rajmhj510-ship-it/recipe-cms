@@ -135,5 +135,8 @@
     "Marination: Overnight marination gives the chicken deeper flavor and a softer restaurant-style texture.",
     "Basting: Brush with the butter-cream mixture during cooking to prevent the chicken from drying out.",
     "Cooking: Use high heat for a lightly charred exterior while avoiding overcooking the chicken."
-  ]
+  ],
+  "prepTime": 229,
+  "cookTime": 11,
+  "timeIsEstimated": true
 }

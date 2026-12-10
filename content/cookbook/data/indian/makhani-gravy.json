@@ -5,7 +5,6 @@
   "time": "",
   "difficulty": "Medium",
   "image": "assets/images/indian/makhani-gravy.jpg",
-
   "ingredients": [
     {
       "title": "Base Cooking",
@@ -40,7 +39,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Heat & Temper",
@@ -95,7 +93,6 @@
       ]
     }
   ],
-
   "chefTips": [
     "Tomato quality is crucial; use ripe, naturally sweet tomatoes for the best flavor.",
     "Avoid boiling the gravy after adding cream to prevent splitting.",
@@ -105,5 +102,8 @@
     "Freeze in portions for up to 2 months.",
     "Use as a base for Butter Chicken, Paneer Makhani, Butter Paneer Masala, Dal Makhani, or vegetable makhani curries.",
     "For extra richness, finish with a touch of butter and cream just before service."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 47,
+  "timeIsEstimated": true
 }

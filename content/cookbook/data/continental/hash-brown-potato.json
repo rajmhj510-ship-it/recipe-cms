@@ -2,12 +2,10 @@
   "id": "311",
   "title": "Hash Brown Potato",
   "description": "Hash Brown Potato is a classic continental breakfast side made from grated potatoes cooked until perfectly golden and crisp on the outside while remaining tender inside. This professional restaurant-style method produces a beautifully lacy crust with exceptional texture and flavor.",
-
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/hash-brown-potato.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients (Serves 4)",
@@ -22,7 +20,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prep the Potatoes",
@@ -66,7 +63,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -75,12 +71,14 @@
       "Garnish Upgrade: Top with crème fraîche and caviar for a luxurious touch."
     ]
   },
-
   "chefTips": [
     "Immediately rinse the grated potatoes in ice-cold water until the water runs clear (this removes excess starch and prevents gumminess).",
     "Drain and squeeze out moisture thoroughly using a clean kitchen towel or cheesecloth—dryness is key to crispness.",
     "This step gelatinizes starch slightly, giving a restaurant-style crust.",
     "Cook slowly for 6–8 minutes per side, resisting the urge to flip too early.",
     "The exterior should be golden brown, crisp, and lacy, while the inside remains tender."
-  ]
+  ],
+  "prepTime": 2,
+  "cookTime": 8,
+  "timeIsEstimated": true
 }

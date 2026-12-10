@@ -88,5 +88,8 @@
     "Sugar syrup: One-string consistency is crucial; too thick = hard ladoos, too thin = soggy.",
     "Syrup absorption: Add boondi to warm syrup, not hot, for even soaking.",
     "Storage: Store at room temperature in an airtight container for up to 7 days."
-  ]
+  ],
+  "prepTime": 120,
+  "cookTime": 20,
+  "timeIsEstimated": true
 }

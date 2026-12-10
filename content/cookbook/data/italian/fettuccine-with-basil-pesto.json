@@ -2,12 +2,10 @@
   "id": "918",
   "title": "Fettuccine with Basil Pesto",
   "description": "Fettuccine with Basil Pesto is a vibrant Italian pasta dish that highlights the fresh flavors of basil, toasted pine nuts, Parmigiano-Reggiano, Pecorino Romano, and premium extra virgin olive oil. Tossed with perfectly cooked fettuccine, this restaurant-quality recipe delivers a silky, aromatic sauce that is both simple and elegant.",
-
   "category": "Italian",
   "time": "25 min",
   "difficulty": "Easy",
   "image": "assets/images/italian/fettuccine-with-basil-pesto.jpg",
-
   "ingredients": [
     {
       "title": "For the Pesto",
@@ -39,7 +37,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Pesto",
@@ -75,7 +72,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -84,12 +80,14 @@
       "Enjoy with a chilled glass of Italian white wine like Vermentino or Pinot Grigio."
     ]
   },
-
   "chefTips": [
     "For a silkier texture, add 1–2 tbsp of warm pasta water to loosen the pesto before serving.",
     "Toast the pine nuts lightly to enhance their nutty aroma without burning them.",
     "Use freshly grated Parmigiano-Reggiano and Pecorino Romano for the best flavor and texture.",
     "Never heat pesto directly over high heat, as it dulls the fresh basil flavor.",
     "Serve immediately for the freshest taste and brightest color."
-  ]
+  ],
+  "prepTime": 18,
+  "cookTime": 24,
+  "timeIsEstimated": true
 }

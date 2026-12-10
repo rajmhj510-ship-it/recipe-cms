@@ -91,5 +91,8 @@
     "Kasuri methi: Crush the dried fenugreek leaves between your palms before adding to release their aroma.",
     "Smoky finish: For restaurant-style depth, use the dhungar method with a small piece of hot charcoal, a little ghee, and a tightly covered pot for 1–2 minutes.",
     "Resting: Let the finished dal rest for a few minutes before serving; the flavors deepen and the consistency becomes richer."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 190,
+  "timeIsEstimated": true
 }

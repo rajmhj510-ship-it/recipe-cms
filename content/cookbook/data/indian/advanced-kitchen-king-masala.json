@@ -2,12 +2,10 @@
   "id": "530",
   "title": "Advanced Kitchen King Masala",
   "description": "Advanced Kitchen King Masala is a rich, aromatic spice blend made with roasted whole spices, roasted onion, garlic, and tomato powders. It is perfect for restaurant-style gravies, paneer dishes, dals, and biryanis.",
-
   "category": "Indian",
   "time": "75 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/advanced-kitchen-king-masala.jpg",
-
   "ingredients": [
     {
       "title": "Whole Spices",
@@ -37,7 +35,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Make Roasted Powders",
@@ -78,11 +75,13 @@
       ]
     }
   ],
-
   "chefTips": [
     "Roast powders slowly to avoid bitterness.",
     "Keep roasted powders separate if storing long-term; mix in small batches for freshness.",
     "This masala works beautifully in gravies, paneer dishes, dals, and biryanis.",
     "For an extra umami kick, add a tiny pinch of asafoetida (hing) when cooking."
-  ]
+  ],
+  "prepTime": 197,
+  "cookTime": 43,
+  "timeIsEstimated": true
 }

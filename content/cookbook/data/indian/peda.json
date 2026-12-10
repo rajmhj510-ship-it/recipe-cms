@@ -68,5 +68,8 @@
     "Constant stirring is crucial; avoid high heat to prevent burning or graininess.",
     "Slightly undercook if you prefer very soft, melt-in-mouth pedas.",
     "For an exotic flavor, you can add a drop of rose water or kewra essence."
-  ]
+  ],
+  "prepTime": 12,
+  "cookTime": 12,
+  "timeIsEstimated": true
 }

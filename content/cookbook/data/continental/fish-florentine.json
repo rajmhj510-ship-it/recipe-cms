@@ -2,12 +2,10 @@
   "id": "355",
   "title": "Fish Florentine",
   "description": "Fish Florentine is a classic Continental dish featuring pan-seared white fish fillets served over a creamy Florentine spinach base, topped with rich Mornay sauce and baked until golden for an elegant restaurant-style presentation.",
-
   "category": "Continental",
   "time": "45 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/fish-florentine.jpg",
-
   "ingredients": [
     {
       "title": "For the Fish",
@@ -54,7 +52,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Fish",
@@ -104,15 +101,16 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
       "Serve with a side of duchess potatoes or buttered asparagus for a complete fine dining plate."
     ]
   },
-
   "chefTips": [
     "For Michelin-level refinement, you can pipe the spinach base neatly into a ring mold before topping with fish and sauce, ensuring precision and elegance on the plate."
-  ]
+  ],
+  "prepTime": 24,
+  "cookTime": 13,
+  "timeIsEstimated": true
 }

@@ -5,7 +5,6 @@
   "time": "",
   "difficulty": "",
   "image": "assets/images/chinese/potato-chili.jpg",
-  
   "ingredients": [
     {
       "title": "Main",
@@ -85,5 +84,8 @@
   "chefTips": [
     "Plate immediately while hot.",
     "Serve as a standalone side, with steamed jasmine rice, or next to stir-fried tofu or meat."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 2,
+  "timeIsEstimated": true
 }

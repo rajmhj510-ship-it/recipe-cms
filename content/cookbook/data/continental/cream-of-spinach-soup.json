@@ -2,12 +2,10 @@
   "id": "342",
   "title": "Cream of Spinach Soup",
   "description": "Cream of Spinach Soup is a classic Continental soup made with fresh spinach, aromatic vegetables, and a rich blend of cream and milk. Smooth, velvety, and vibrant in color, it is an elegant starter finished with crème fraîche and crisp garnishes.",
-
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/cream-of-spinach-soup.jpg",
-
   "ingredients": [
     {
       "title": "For the Soup Base",
@@ -38,7 +36,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Spinach",
@@ -92,7 +89,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -101,11 +97,13 @@
       "Pair with a light white wine or sparkling water."
     ]
   },
-
   "chefTips": [
     "Blanching the spinach before blending helps maintain its vibrant emerald color.",
     "Replace half the cream with mascarpone or add a touch of truffle oil for a luxurious variation.",
     "Use a high-powered blender for a smooth, velvety texture.",
     "Strain the soup through a fine sieve for a restaurant-quality finish."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 21,
+  "timeIsEstimated": true
 }

@@ -2,12 +2,10 @@
   "id": "338",
   "title": "Mutton Broth",
   "description": "Mutton Broth is a classic Continental soup made by slowly simmering mutton bones, meat, and aromatic vegetables to create a rich, clear, and flavorful broth. Light yet nourishing, it is perfect as a starter or as a base for other soups.",
-
   "category": "Continental",
   "time": "150 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/mutton-broth.jpg",
-
   "ingredients": [
     {
       "title": "For the Broth",
@@ -36,7 +34,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Roast the Bones",
@@ -83,7 +80,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -92,11 +88,13 @@
       "Garnish with fresh herbs and julienned vegetables before serving."
     ]
   },
-
   "chefTips": [
     "Roast the bones for a deeper, nuttier flavor.",
     "Slow, gentle simmering is key to producing a crystal-clear broth.",
     "For extra richness, add a splash of dry white wine during simmering.",
     "Skim the surface regularly to keep the broth clear and refined."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 175,
+  "timeIsEstimated": true
 }

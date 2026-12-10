@@ -5,7 +5,6 @@
   "time": "35 mins",
   "difficulty": "Medium",
   "image": "assets/images/chinese/vegetable-manchurian.jpg",
-
   "ingredients": [
     {
       "title": "Manchurian Balls",
@@ -47,7 +46,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prepare Manchurian Balls",
@@ -80,12 +78,14 @@
       ]
     }
   ],
-
   "chefTips": [
     "Do not overmix vegetables or balls will become dense.",
     "Keep oil medium-hot for crispy texture.",
     "Add balls only at the end to prevent sogginess.",
     "Adjust chili sauce based on spice tolerance.",
     "Best served immediately for best texture."
-  ]
+  ],
+  "prepTime": 24,
+  "cookTime": 4,
+  "timeIsEstimated": true
 }

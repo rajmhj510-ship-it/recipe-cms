@@ -2,12 +2,10 @@
   "id": "807",
   "title": "Tom Kha Gai–Thai Coconut Chicken Soup",
   "description": "Tom Kha Gai is a classic Thai coconut chicken soup, loved for its creamy coconut broth infused with fragrant lemongrass, galangal, kaffir lime leaves, and balanced with savory, sour, sweet, and spicy flavors.",
-
   "category": "Thai",
   "time": "35 min",
   "difficulty": "Medium",
   "image": "assets/images/thai/tom-kha-gai.jpg",
-
   "ingredients": [
     {
       "title": "Aromatics (do not eat—used for infusion)",
@@ -41,7 +39,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Infuse the Broth",
@@ -85,7 +82,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -94,12 +90,14 @@
       "Garnish with fresh cilantro, chili slices, and lime wedges."
     ]
   },
-
   "chefTips": [
     "Galangal is essential for “Tom Kha” — “kha” means galangal in Thai.",
     "Never boil after coconut milk is added to prevent curdling.",
     "Mushroom substitute: use button or enoki mushrooms if oyster/straw aren’t available.",
     "For a vegetarian version, substitute chicken with tofu and use soy sauce instead of fish sauce.",
     "Add a splash of nam prik pao (Thai chili jam) for a roasted depth, commonly used in some regional versions."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 18,
+  "timeIsEstimated": true
 }

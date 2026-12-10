@@ -5,7 +5,6 @@
   "time": "12–24 hrs",
   "difficulty": "Professional / Restaurant Quality",
   "image": "assets/images/mexican/sour-cream.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients (Yields ~2 cups)",
@@ -17,7 +16,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Culture the Cream",
@@ -54,15 +52,16 @@
       ]
     }
   ],
-
   "chefTips": [
     "Consistency Control: For a thinner crema (for drizzling), whisk in 1–2 Tbsp whole milk before chilling. For a thicker crema (for dolloping), let it ferment the full 24 hours.",
     "Flavor Variation: Infuse with roasted garlic purée, chipotle, or fresh cilantro after fermentation for signature restaurant touches.",
-    
     "───────── Culinary Uses ─────────",
     "Drizzle over tacos, enchiladas, and sopes",
     "Balance heat in salsas and moles",
     "Enhance seafood dishes like ceviche or pescado zarandeado",
     "Elevate desserts with tropical fruits (mango, guava, pineapple)"
-  ]
+  ],
+  "prepTime": 240,
+  "cookTime": 0,
+  "timeIsEstimated": true
 }

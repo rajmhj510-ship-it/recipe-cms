@@ -5,7 +5,6 @@
   "time": "30 mins",
   "difficulty": "Easy",
   "image": "assets/images/chinese/glass-noodle-salad.jpg",
-
   "ingredients": [
     {
       "title": "Noodles",
@@ -53,7 +52,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Cook the Glass Noodles",
@@ -92,12 +90,14 @@
       ]
     }
   ],
-
   "chefTips": [
     "Glass noodles should be firm but slippery, not mushy.",
     "Rinse noodles with cold water after cooking.",
     "Toss noodles with sesame oil to prevent sticking.",
     "Balance savory, sweet, tangy, and spicy flavors carefully.",
     "For best texture, serve immediately after dressing."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 28,
+  "timeIsEstimated": true
 }

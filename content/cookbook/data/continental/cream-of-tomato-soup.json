@@ -2,12 +2,10 @@
   "id": "323",
   "title": "Cream of Tomato Soup",
   "description": "Cream of Tomato Soup is a smooth, velvety soup made with tomatoes, mirepoix, stock, and finished with milk and fresh cream. It is a classic soup with a rich flavor and silky texture, commonly served as an appetizer.",
-
   "category": "Continental",
   "time": "45 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/cream-of-tomato-soup.jpg",
-
   "ingredients": [
     {
       "title": "Base",
@@ -41,7 +39,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Base",
@@ -83,7 +80,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -92,12 +88,14 @@
       "Enjoy as an appetizer or a light meal."
     ]
   },
-
   "chefTips": [
     "Do not allow the roux to brown; it should remain blond.",
     "Gradually whisk in the stock to avoid lumps.",
     "Pass the soup through a fine sieve for an extra smooth texture.",
     "Do not boil after adding the milk and cream.",
     "Use fresh basil for the best aroma and flavor."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 30,
+  "timeIsEstimated": true
 }

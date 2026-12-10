@@ -2,12 +2,10 @@
   "id": "2001",
   "title": "Churros",
   "description": "Churros are a classic Spanish-style fried pastry known for their deeply crisp ridged exterior, tender and lightly airy center, delicate cinnamon-sugar coating, and rich chocolate dipping sauce. The professional texture comes from properly cooked choux-style dough, controlled egg incorporation, a large star nozzle, and frying at a precise temperature.",
-
   "category": "Spanish",
   "time": "60 min",
   "difficulty": "Medium",
   "image": "assets/images/spanish/churros.jpg",
-
   "ingredients": [
     {
       "title": "For the Churros Dough",
@@ -51,7 +49,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Churros Dough",
@@ -133,7 +130,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -145,7 +141,6 @@
       "For individual portions, serve 3–4 medium churros per person with a separate dipping sauce."
     ]
   },
-
   "chefTips": [
     "Cook the flour mixture on the stovetop before adding the eggs. Properly drying the dough is essential for a crisp exterior and stable interior.",
     "Do not add the eggs while the dough is extremely hot, as excessive heat can partially cook the eggs and produce an uneven dough.",
@@ -163,5 +158,8 @@
     "For commercial or restaurant production, standardize the piped length and dough weight so frying time and portion size remain consistent.",
     "Churros are at their peak immediately after frying; avoid holding them for long periods before service.",
     "For a premium restaurant version, finish with warm chocolate crémeux, salted caramel, vanilla ice cream, and a small amount of flaky sea salt."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 6,
+  "timeIsEstimated": true
 }

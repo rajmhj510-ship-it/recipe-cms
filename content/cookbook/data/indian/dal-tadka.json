@@ -115,5 +115,8 @@
     "Ghee: Using ghee in both tadkas provides the characteristic rich, buttery aroma of restaurant-style dal.",
     "Consistency: Dal thickens as it sits, so adjust with hot water immediately before serving if needed.",
     "Dhaba-style flavor: For a smoky finish, use the dhungar method with a hot charcoal piece, a little ghee, and a covered pot for about 2 minutes."
-  ]
+  ],
+  "prepTime": 28,
+  "cookTime": 7,
+  "timeIsEstimated": true
 }

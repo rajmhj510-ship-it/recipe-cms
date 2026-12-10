@@ -5,7 +5,6 @@
   "time": "",
   "difficulty": "",
   "image": "assets/images/chinese/mantou.jpg",
-
   "ingredients": [
     {
       "title": "For the Dough:",
@@ -26,7 +25,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Activating the Yeast",
@@ -82,11 +80,13 @@
       ]
     }
   ],
-
   "chefTips": [
     "For extra fluffy buns, replace 50g of water with milk.",
     "Smooth buns create a cloud-like appearance; avoid cracks.",
     "Do not overcrowd the steamer; buns expand during cooking.",
     "Add condensed milk or pumpkin puree for flavor variations."
-  ]
+  ],
+  "prepTime": 10,
+  "cookTime": 15,
+  "timeIsEstimated": true
 }

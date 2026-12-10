@@ -2,12 +2,10 @@
   "id": "522",
   "title": "Kashmiri Pulao",
   "description": "A fragrant Kashmiri rice dish prepared with premium basmati rice, aromatic whole spices, saffron, and a royal garnish of fruits and nuts. Perfect for festive meals and special occasions.",
-
   "category": "Indian",
   "time": "45 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/kashmiri-pulao.jpg",
-
   "ingredients": [
     {
       "title": "For the Rice",
@@ -53,7 +51,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1: Prepare the Rice",
@@ -100,7 +97,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -109,11 +105,13 @@
       "Garnish with fried nuts, raisins, pomegranate arils, and fresh apple cubes before serving."
     ]
   },
-
   "chefTips": [
     "Rice Texture: Use aged basmati and avoid overcooking; every grain should remain separate.",
     "Fruit Freshness: For restaurant plating, keep pomegranate and apple raw for a burst of freshness, but use lightly stewed pineapple for sweetness without tartness.",
     "Color Balance: Saffron should tint the rice pale gold — avoid excessive turmeric, which is not traditional here.",
     "Luxury Factor: For high-end presentation, you can serve in a copper handi with the lid sealed by dough for tableside reveal."
-  ]
+  ],
+  "prepTime": 24,
+  "cookTime": 5,
+  "timeIsEstimated": true
 }

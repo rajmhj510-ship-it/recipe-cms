@@ -2,12 +2,10 @@
   "id": "374",
   "title": "Grilled Chicken Breast with Hasselback Potato, Glazed Carrot & Savoury Beetroot Purée",
   "description": "A refined Continental main course featuring smoky grilled chicken breast served with crispy Hasselback potatoes, honey-butter glazed carrots, and a silky savoury beetroot purée, finished with elegant fine-dining garnishes.",
-
   "category": "Continental",
   "time": "1 hr 15 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/grilled-chicken-breast-with-hasselback-potato-glazed-carrot-&-savoury-beetroot-purée.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken",
@@ -63,7 +61,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Marinate & Grill the Chicken",
@@ -113,7 +110,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Pairing Suggestions",
     "items": [
@@ -121,10 +117,12 @@
       "Non-alcoholic: Sparkling elderflower tonic with lemon zest."
     ]
   },
-
   "chefTips": [
     "For extra finesse, finish the chicken with a light butter baste and herbs in the last minute of grilling.",
     "You can add a crispy element (e.g., fried shallots or parsnip chips) for texture contrast.",
     "The beetroot purée doubles as both color and flavor anchor — serve warm, not hot."
-  ]
+  ],
+  "prepTime": 30,
+  "cookTime": 60,
+  "timeIsEstimated": true
 }

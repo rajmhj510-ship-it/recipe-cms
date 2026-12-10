@@ -2,12 +2,10 @@
   "id": "529",
   "title": "Signature Curry Formula Using Advanced Kitchen King Masala",
   "description": "This formula works as a template: just swap the protein/vegetables and adjust cooking time. You can also double the masala for very intense restaurant-level flavor.",
-
   "category": "Indian",
   "time": "45–60 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/signature-curry-formula.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients",
@@ -26,7 +24,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Base Preparation",
@@ -64,11 +61,13 @@
       ]
     }
   ],
-
   "chefTips": [
     "Caramelized onions + roasted spices = restaurant magic.",
     "Add cream at the end to prevent curdling and maintain a silky texture.",
     "Simmer on low heat for deeper flavor; rushing this step is a common home-cook mistake.",
     "For extra aroma, sprinkle a pinch of garam masala (or extra Kitchen King Masala) just before serving."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 3,
+  "timeIsEstimated": true
 }

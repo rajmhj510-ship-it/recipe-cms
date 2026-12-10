@@ -5,7 +5,6 @@
   "time": "",
   "difficulty": "",
   "image": "assets/images/chinese/soft-fried-chicken-with-hot-bean-sauce.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken",
@@ -40,7 +39,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Marinate the Chicken",
@@ -88,11 +86,13 @@
       ]
     }
   ],
-
   "chefTips": [
     "Soft chicken texture: Marinate with egg white and cornstarch to get silky, tender restaurant-style mouthfeel.",
     "Control spice: Doubanjiang is very salty and spicy — adjust according to taste.",
     "Double frying: Fry chicken twice (160°C then 180°C) for extra crispiness outside while keeping inside soft.",
     "Sauce consistency: It should cling lightly to the chicken. If too thin, add ½ tsp cornstarch slurry."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 2,
+  "timeIsEstimated": true
 }

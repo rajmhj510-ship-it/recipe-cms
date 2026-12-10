@@ -89,5 +89,8 @@
     "Balance: Adjust jaggery and tamarind according to the natural acidity of the tomatoes.",
     "Storage: Refrigerate in a clean airtight container for up to 2 weeks. For longer storage, use properly sterilized jars and ensure an oil layer covers the surface.",
     "Serving: The chutney works especially well as an accompaniment to South Indian breakfasts and as a spicy-tangy sandwich spread."
-  ]
+  ],
+  "prepTime": 3,
+  "cookTime": 16,
+  "timeIsEstimated": true
 }

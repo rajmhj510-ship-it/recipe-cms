@@ -2,12 +2,10 @@
   "id": "345",
   "title": "Vegetable Rice Salad",
   "description": "Vegetable Rice Salad is a light and refreshing Continental salad made with fluffy long-grain rice, colorful vegetables, and a tangy Dijon vinaigrette. Perfect as a healthy appetizer, side dish, or light meal.",
-
   "category": "Continental",
   "time": "40 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/vegetable-rice-salad.jpg",
-
   "ingredients": [
     {
       "title": "For the Rice Base",
@@ -52,7 +50,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Rice",
@@ -93,7 +90,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -102,11 +98,13 @@
       "Enjoy with chilled white wine for a complete continental meal."
     ]
   },
-
   "chefTips": [
     "Cool the rice completely before mixing to prevent a sticky salad.",
     "Blanch vegetables briefly to retain their color and crunch.",
     "Add crumbled feta cheese or grilled zucchini for extra flavor.",
     "Toss the salad gently to keep the vegetables intact."
-  ]
+  ],
+  "prepTime": 24,
+  "cookTime": 15,
+  "timeIsEstimated": true
 }

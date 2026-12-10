@@ -2,12 +2,10 @@
   "id": 115,
   "title": "Chicken Kabsa (Spiced Rice with Chicken)",
   "description": "Chicken Kabsa is a traditional Arabic rice dish made with roasted chicken and fragrant basmati rice cooked in a rich blend of spices, tomatoes, and aromatic stock. It is a festive, flavorful dish commonly served on large platters for sharing.",
-
   "category": "Arabic",
   "time": "1 hr 30 min",
   "difficulty": "Hard",
   "image": "assets/images/arabic/chicken-kabsa.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken Marinade",
@@ -54,22 +52,17 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Instructions",
       "steps": [
         "1. Marinate and Roast the Chicken:\n• Combine chicken with olive oil, salt, pepper, cumin, coriander, turmeric, cinnamon, and cardamom. Rub well.\n• Marinate at least 1 hour or overnight.\n• Preheat oven to 200°C (390°F).\n• Roast chicken for 35–40 minutes until golden and cooked through.\n• Reserve chicken stock from roasting pan or deglaze with water.",
-
         "2. Prepare the Rice:\n• Rinse soaked rice until water runs clear.\n• Heat ghee in a large pot and sauté onions until golden.\n• Add garlic, tomatoes, and carrot; cook 3–5 minutes.\n• Add whole spices (cloves, cardamom, cinnamon, bay leaf) and sauté 1 minute.\n• Add ground spices and stir until fragrant.",
-
         "3. Cook the Rice:\n• Add chicken stock (enough to cover rice by 1–2 cm).\n• Bring to a boil, add rice, and mix gently.\n• Reduce heat, cover, and simmer 15–20 minutes until cooked.\n• Rest 10 minutes, then fluff with a fork.",
-
         "4. Assemble the Kabsa:\n• Arrange rice on a large platter.\n• Place roasted chicken on top.\n• Garnish with toasted almonds, pine nuts, parsley, and optional raisins."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -79,12 +72,14 @@
       "Serve on a large platter for traditional presentation"
     ]
   },
-
   "chefTips": [
     "Ghee adds richer aroma compared to oil.",
     "Homemade chicken stock significantly improves flavor depth.",
     "Always toast nuts before garnishing for crunch and authenticity.",
     "Layering spices at different stages builds deeper flavor complexity.",
     "Serve on a wide platter for traditional communal dining style."
-  ]
+  ],
+  "prepTime": 28,
+  "cookTime": 6,
+  "timeIsEstimated": true
 }

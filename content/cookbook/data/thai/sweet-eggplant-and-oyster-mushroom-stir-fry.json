@@ -2,12 +2,10 @@
   "id": "806",
   "title": "Sweet Eggplant and Oyster Mushroom Stir-Fry",
   "description": "Sweet Eggplant and Oyster Mushroom Stir-Fry is a comforting Thai-style vegetable dish that combines tender eggplant, juicy oyster mushrooms, fragrant aromatics, and a savory-sweet sauce. Finished with fresh Thai basil, it pairs perfectly with steamed jasmine rice.",
-
   "category": "Thai",
   "time": "30 min",
   "difficulty": "Easy",
   "image": "assets/images/thai/thai-sweet-eggplant-and-oyster-mushroom-stir-fry.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients",
@@ -28,7 +26,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Eggplants",
@@ -81,17 +78,18 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
       "Serve hot with steamed jasmine rice."
     ]
   },
-
   "chefTips": [
     "Adjust chilies for desired spiciness.",
     "Palm sugar gives the authentic mild sweetness, but brown sugar works well as a substitute.",
     "Tamarind paste adds a hint of sourness to balance the sweetness — feel free to skip if you prefer."
-  ]
+  ],
+  "prepTime": 18,
+  "cookTime": 18,
+  "timeIsEstimated": true
 }

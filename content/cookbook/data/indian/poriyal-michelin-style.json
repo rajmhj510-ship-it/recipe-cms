@@ -85,5 +85,8 @@
     "Color & texture: Blanch vegetables separately to prevent overcooking and maintain vibrant colors.",
     "Flavor layering: Add aromatics like ginger, black pepper, and lime at different stages to create depth.",
     "Plating: Height and contrast elevate the dish visually—think vertical stack, not just a pile."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 3,
+  "timeIsEstimated": true
 }

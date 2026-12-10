@@ -3,9 +3,8 @@
   "title": "Bok Choy with Black Mushrooms",
   "category": "Chinese",
   "time": "",
-  "difficulty": "",  
+  "difficulty": "",
   "image": "assets/images/chinese/bok-choy-black-mushrooms.jpg",
- 
   "ingredients": [
     {
       "title": "Main",
@@ -82,5 +81,8 @@
     "Ensure high heat stir-frying to preserve color and crunch.",
     "Mushroom soaking liquid can be used to enhance the umami depth of the sauce.",
     "For a luxury version, drizzle a few drops of sesame oil or add a touch of Shaoxing wine while stir-frying."
-  ]
+  ],
+  "prepTime": 16,
+  "cookTime": 2,
+  "timeIsEstimated": true
 }

@@ -5,7 +5,6 @@
   "time": "",
   "difficulty": "",
   "image": "assets/images/chinese/sweet-and-sour-chicken.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients",
@@ -40,7 +39,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Chicken",
@@ -83,11 +81,13 @@
       ]
     }
   ],
-
   "chefTips": [
     "Use chicken thighs for juicier meat.",
     "Fry chicken twice for extra crispiness.",
     "Don’t overcook vegetables—they should remain vibrant and crunchy.",
     "Balance sweetness and tanginess by adjusting sugar and vinegar to taste."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 3,
+  "timeIsEstimated": true
 }

@@ -2,12 +2,10 @@
   "id": "236",
   "title": "Crispy Fried Lettuce",
   "description": "Crispy Fried Lettuce is a delicate Chinese-style appetizer featuring fresh romaine or iceberg lettuce lightly coated in seasoned cornstarch and quickly deep-fried until crisp on the outside while remaining tender inside. A fragrant garlic and chili finish, with optional soy, oyster sauce, and sesame oil, adds savory depth without overpowering the fresh character of the lettuce.",
-
   "category": "Chinese",
   "time": "20 min",
   "difficulty": "Medium",
   "image": "assets/images/chinese/crispy-fried-lettuce.jpg",
-
   "ingredients": [
     {
       "title": "For the Lettuce",
@@ -36,7 +34,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Lettuce",
@@ -88,7 +85,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -97,7 +93,6 @@
       "Serve on a wide platter and garnish lightly with scallions or sesame seeds for an elegant presentation."
     ]
   },
-
   "chefTips": [
     "Make sure the lettuce is completely dry before frying, as moisture can cause oil splattering and reduce crispness.",
     "Use a high-smoke-point oil such as peanut or sunflower oil for quick, controlled frying.",
@@ -105,5 +100,8 @@
     "Use only a light coating of cornstarch so the fried lettuce remains crisp and delicate rather than heavy.",
     "Season lightly and allow the natural freshness of the lettuce to remain prominent.",
     "Serve immediately because fried lettuce loses its crispness quickly after frying."
-  ]
+  ],
+  "prepTime": 16,
+  "cookTime": 24,
+  "timeIsEstimated": true
 }

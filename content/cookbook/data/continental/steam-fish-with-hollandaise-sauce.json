@@ -2,12 +2,10 @@
   "id": "352",
   "title": "Steam Fish with Hollandaise Sauce",
   "description": "A refined Continental seafood dish featuring delicately steamed white fish served with silky Hollandaise sauce, seasonal vegetables, and fresh herb garnishes.",
-
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/steam-fish-with-hollandaise-sauce.jpg",
-
   "ingredients": [
     {
       "title": "For the Fish",
@@ -41,7 +39,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Fish",
@@ -76,7 +73,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -86,12 +82,13 @@
       "WinePairing- White Burgundy (Chardonnay) or Sancerre (Sauvignon Blanc)"
     ]
   },
-
   "chefTips": [
     "Use gentle moist steam to preserve the fish’s natural tenderness.",
     "Hollandaise should be silky and warm, never hot, to prevent splitting.",
     "Pass the sauce through a fine mesh strainer for an ultra-smooth texture.",
     "Use high-quality butter and fresh herbs for the best flavor."
-  
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 8,
+  "timeIsEstimated": true
 }

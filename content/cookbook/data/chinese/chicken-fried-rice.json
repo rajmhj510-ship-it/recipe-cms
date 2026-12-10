@@ -5,7 +5,6 @@
   "image": "assets/images/chinese/chicken-fried-rice.jpg",
   "time": "",
   "difficulty": "",
-
   "ingredients": [
     {
       "title": "For the chicken:",
@@ -41,7 +40,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Chicken:",
@@ -101,12 +99,14 @@
       ]
     }
   ],
-
   "chefTips": [
     "Rice Texture: Use day-old rice. Fresh rice is too soft and becomes mushy.",
     "High Heat: Use a wok over high heat to get that “wok hei” smoky flavor.",
     "Oil Distribution: Coat rice grains evenly with oil to prevent sticking and to achieve a slightly glossy look.",
     "Layering Flavors: Cook chicken, eggs, and vegetables separately, then combine, to maintain distinct textures.",
     "Optional Extras: Add a few drops of soy sauce for color or a dash of Shaoxing wine while stir-frying for depth."
-  ]
+  ],
+  "prepTime": 15,
+  "cookTime": 8,
+  "timeIsEstimated": true
 }

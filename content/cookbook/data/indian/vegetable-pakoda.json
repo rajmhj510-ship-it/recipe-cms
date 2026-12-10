@@ -6,7 +6,6 @@
   "time": "",
   "difficulty": "",
   "servings": "Ingredients (Serves ~4) (roughly 18–22 medium-size pakodas)",
-
   "ingredients": [
     {
       "title": "For the batter:",
@@ -42,7 +41,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prep the vegetables",
@@ -86,9 +84,11 @@
       ]
     }
   ],
-
   "chefTips": [
     "Serve hot with green chutney or tamarind chutney.",
     "Pair with hot masala chai for a street-food vibe."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 4,
+  "timeIsEstimated": true
 }

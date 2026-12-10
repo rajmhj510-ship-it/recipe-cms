@@ -2,12 +2,10 @@
   "id": "357",
   "title": "Court Bouillon (for Poaching Fish)",
   "description": "Court Bouillon is a classic Continental aromatic poaching liquid made with water, white wine, vegetables, herbs, and spices. It provides delicate flavor and moisture, making it ideal for poaching fish while preserving its natural texture.",
-
   "category": "Continental",
   "time": "25 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/court-bouillon (for poaching fish).jpg",
-
   "ingredients": [
     {
       "title": "For the Court Bouillon",
@@ -26,7 +24,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Combine aromatics",
@@ -53,7 +50,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -61,10 +57,12 @@
       "Cool quickly and refrigerate for up to 2 days if not using immediately."
     ]
   },
-
   "chefTips": [
     "Always simmer, never boil, to avoid harsh flavors.",
     "For extra finesse, add a splash of Champagne vinegar just before straining.",
     "If poaching delicate white fish, you can enrich the bouillon with a small knob of butter at the end."
-  ]
+  ],
+  "prepTime": 16,
+  "cookTime": 25,
+  "timeIsEstimated": true
 }

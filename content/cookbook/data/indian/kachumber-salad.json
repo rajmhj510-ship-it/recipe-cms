@@ -76,5 +76,8 @@
     "Vegetables: Use firm tomatoes and fresh, crisp cucumbers for the best texture.",
     "Presentation: Uniform 5 mm dice creates a clean, refined restaurant-style appearance.",
     "Variations: Add grated carrot, diced radish, or pomegranate seeds for extra texture, color, and freshness."
-  ]
+  ],
+  "prepTime": 18,
+  "cookTime": 0,
+  "timeIsEstimated": true
 }

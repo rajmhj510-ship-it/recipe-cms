@@ -2,12 +2,10 @@
   "id": "610",
   "title": "Classic Loaded Nachos",
   "description": "Classic Loaded Nachos are layered with seasoned taco-style beef, black beans, melted cheese, and fresh toppings for the ultimate Mexican appetizer or casual main. Every bite delivers crispy tortilla chips, gooey cheese, and vibrant garnishes.",
-
   "category": "Mexican",
   "time": "35 min",
   "difficulty": "Easy",
   "image": "assets/images/mexican/classic-loaded-nachos.jpg",
-
   "ingredients": [
     {
       "title": "For the Nachos",
@@ -45,7 +43,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Beef",
@@ -82,7 +79,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -91,11 +87,13 @@
       "Enjoy as an appetizer for 4–6 people or a main course for 2–3."
     ]
   },
-
   "chefTips": [
     "Layering is key: Building nachos in two layers ensures every chip gets toppings.",
     "Cheese blend: Sharp cheddar for flavor, Monterey Jack for melt, queso fresco for authenticity.",
     "Optional upgrades: Pickled red onions, roasted corn, or a drizzle of chipotle aioli.",
     "Presentation: Serve directly on the sheet tray lined with parchment, or on a wooden board for a rustic restaurant look."
-  ]
+  ],
+  "prepTime": 10,
+  "cookTime": 28,
+  "timeIsEstimated": true
 }

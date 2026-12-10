@@ -2,12 +2,10 @@
   "id": "319",
   "title": "Roasted White Fish with Orange–Ginger Gel",
   "description": "Roasted White Fish with Orange–Ginger Gel is a modern continental seafood dish featuring tender oven-roasted premium white fish paired with a vibrant citrus-ginger gel. Finished with elegant garnishes and optional cauliflower purée or saffron jasmine rice, this refined recipe showcases professional fine-dining techniques and balanced flavors.",
-
   "category": "Continental",
   "time": "50 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/roasted-white-fish-with-orange-ginger-gel.jpg",
-
   "ingredients": [
     {
       "title": "For the Fish",
@@ -45,7 +43,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prepare the Fish",
@@ -79,7 +76,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -87,11 +83,13 @@
       "Present on a wide-rim white porcelain plate, ensuring negative space for a refined, modern aesthetic."
     ]
   },
-
   "chefTips": [
     "Balance: The sweetness of the orange gel contrasts the ginger’s heat and the fish’s delicate brininess.",
     "Technique: Straining the gel ensures a professional finish. Agar-agar creates a stable gel that holds at room temperature, perfect for fine plating.",
     "Wine Pairing: A crisp, mineral-driven Sauvignon Blanc, Chablis, or Albariño complements the citrus-driven profile.",
     "Pat the fish completely dry before roasting to achieve the best texture and presentation."
-  ]
+  ],
+  "prepTime": 2,
+  "cookTime": 5,
+  "timeIsEstimated": true
 }

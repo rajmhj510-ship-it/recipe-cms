@@ -2,12 +2,10 @@
   "id": "347",
   "title": "Grilled Chicken Sizzler",
   "description": "Grilled Chicken Sizzler is a classic Continental main course featuring juicy marinated grilled chicken served on a hot sizzling platter with mashed potatoes or buttered rice, seasonal vegetables, and a rich demi-glace style sauce.",
-
   "category": "Continental",
   "time": "180 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/grilled-chicken-sizzler.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken",
@@ -56,7 +54,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Marinate the Chicken",
@@ -104,7 +101,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -114,12 +110,14 @@
       "Enjoy with a fresh green salad or garlic bread."
     ]
   },
-
   "chefTips": [
     "Marinate the chicken overnight for deeper flavor.",
     "Charcoal grilling provides an authentic smoky aroma.",
     "Brush the grilled chicken with butter before serving for extra shine.",
     "Heat the sizzler plate until smoking hot to achieve the signature sizzling effect.",
     "Pour the sauce just before serving to maintain the dramatic presentation."
-  ]
+  ],
+  "prepTime": 3,
+  "cookTime": 6,
+  "timeIsEstimated": true
 }

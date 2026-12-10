@@ -6,7 +6,6 @@
   "time": "100 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/chicken-shahi-korma.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken Marinade",
@@ -55,7 +54,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Marinating the Chicken",
@@ -120,7 +118,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -129,7 +126,6 @@
       "Mango lassi or sweet lime soda makes a refreshing accompaniment."
     ]
   },
-
   "chefTips": [
     "Use fresh whole spices for a more aromatic and authentic korma.",
     "Soak and grind raw cashews and melon seeds into a smooth paste for a rich, creamy gravy.",
@@ -137,5 +133,8 @@
     "Caramelize the onions slowly without burning them; this is essential for the korma's depth of flavor.",
     "Use pure rose water and real saffron for the most authentic royal aroma and flavor.",
     "Bone-in chicken adds extra depth and richness to the gravy."
-  ]
+  ],
+  "prepTime": 26,
+  "cookTime": 52,
+  "timeIsEstimated": true
 }

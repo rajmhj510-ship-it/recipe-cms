@@ -2,12 +2,10 @@
   "id": "233",
   "title": "Julienne Carrot Salad",
   "description": "Julienne Carrot Salad is a fresh, vibrant Chinese-style salad featuring finely cut carrots, crisp cucumber, red bell pepper, and scallions tossed in a fragrant sesame-soy dressing. Rice vinegar, ginger, garlic, and a touch of sugar create a balanced sweet, tangy, and savory profile, while toasted sesame seeds and peanuts add aroma and crunch.",
-
   "category": "Chinese",
   "time": "20 min",
   "difficulty": "Medium",
   "image": "assets/images/chinese/julienne-carrot-salad.jpg",
-
   "ingredients": [
     {
       "title": "For the Vegetables",
@@ -41,7 +39,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Vegetables",
@@ -92,7 +89,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -101,7 +97,6 @@
       "Garnish with toasted sesame seeds and crushed peanuts for additional texture and visual appeal."
     ]
   },
-
   "chefTips": [
     "Use precise, uniform julienne cuts so the vegetables have consistent texture and are evenly coated with dressing.",
     "Balance rice vinegar and sugar carefully to achieve the ideal sweet, tangy, and savory flavor.",
@@ -109,5 +104,8 @@
     "Blanch the carrots briefly rather than fully cooking them to soften the raw bite while preserving their crunch.",
     "Drain all vegetables thoroughly before dressing to prevent the salad from becoming watery.",
     "Keep the salad chilled and serve soon after dressing for the best texture and presentation."
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 28,
+  "timeIsEstimated": true
 }

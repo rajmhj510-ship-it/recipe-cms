@@ -2,12 +2,10 @@
   "id": "516",
   "title": "Aloo Paratha",
   "description": "Aloo Paratha is a classic North Indian flatbread stuffed with a flavorful spiced potato filling. Crispy on the outside and soft inside, it is traditionally served with yogurt, pickle, butter, or chai, making it a popular breakfast and comfort meal.",
-
   "category": "Indian",
   "time": "50 min",
   "difficulty": "Easy",
   "image": "assets/images/indian/aloo-paratha.jpg",
-
   "ingredients": [
     {
       "title": "For the Dough",
@@ -40,7 +38,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1: Prepare the Dough",
@@ -85,7 +82,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -93,11 +89,13 @@
       "Pair with masala chai for a traditional North Indian breakfast."
     ]
   },
-
   "chefTips": [
     "Use slightly dry mashed potatoes; too much moisture makes rolling difficult.",
     "Resting the dough ensures softer parathas.",
     "Adjust spices in the filling according to your taste preference.",
     "For a restaurant-style finish, cook on high heat for a short time to get slight crispness."
-  ]
+  ],
+  "prepTime": 18,
+  "cookTime": 2,
+  "timeIsEstimated": true
 }

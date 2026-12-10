@@ -77,5 +77,8 @@
     "Maintain gentle rolling boil, not too vigorous.",
     "Smooth, crack-free balls prevent breakage.",
     "Syrup ratio: 1:2 sugar to water is ideal."
-  ]
+  ],
+  "prepTime": 10,
+  "cookTime": 20,
+  "timeIsEstimated": true
 }

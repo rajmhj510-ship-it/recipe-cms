@@ -6,7 +6,6 @@
   "time": "45 min",
   "difficulty": "Easy",
   "image": "assets/images/indian/matar-paneer.jpg",
-
   "ingredients": [
     {
       "title": "For the Paneer and Peas",
@@ -48,7 +47,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Paneer and Peas",
@@ -85,7 +83,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -94,10 +91,12 @@
       "Garnish lightly with fresh coriander leaves before serving."
     ]
   },
-
   "chefTips": [
     "Use fresh, soft paneer for the best creamy texture.",
     "Crush kasuri methi between your palms before adding it to release its aroma.",
     "For extra depth of flavor, lightly roast the spices before adding them to the masala."
-  ]
+  ],
+  "prepTime": 3,
+  "cookTime": 7,
+  "timeIsEstimated": true
 }

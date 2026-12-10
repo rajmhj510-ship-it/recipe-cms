@@ -2,13 +2,10 @@
   "id": "202",
   "title": "Kung Pao Chicken",
   "description": "Kung Pao Chicken is a classic Sichuan dish featuring tender diced chicken tossed with dried red chilies, fragrant Sichuan peppercorns, roasted peanuts, and scallions in a glossy sweet, savory, and tangy sauce. High-heat wok cooking creates an aromatic, smoky finish characteristic of professional restaurant-style preparation.",
-
   "category": "Chinese",
   "time": "35 min",
   "difficulty": "Professional",
-
   "image": "assets/images/chinese/kung-pao-chicken.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken Marinade",
@@ -45,7 +42,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Marinating the Chicken",
@@ -96,7 +92,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -105,7 +100,6 @@
       "Serve immediately while the sauce is glossy and the peanuts remain crisp."
     ]
   },
-
   "chefTips": [
     "For a stronger Sichuan kick, leave the chili seeds intact; remove them for milder heat.",
     "Roast peanuts fresh whenever possible for maximum aroma and crunch.",
@@ -113,5 +107,8 @@
     "Use high heat and quick wok movements to develop wok hei and achieve a restaurant-quality finish.",
     "Adjust the sugar and Chinkiang vinegar to achieve the preferred sweet-sour balance.",
     "Add peanuts only at the end so they retain their characteristic crunch."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 4,
+  "timeIsEstimated": true
 }

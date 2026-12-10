@@ -2,12 +2,10 @@
   "id": "520",
   "title": "Tomato Rice",
   "description": "A South Indian–inspired tomato rice prepared with fragrant basmati rice, aromatic whole spices, and a rich tomato masala. This restaurant-style recipe delivers vibrant flavor with perfectly separate grains.",
-
   "category": "Indian",
   "time": "45 min",
   "difficulty": "Easy",
   "image": "assets/images/indian/tomato-rice.jpg",
-
   "ingredients": [
     {
       "title": "For the Rice",
@@ -48,7 +46,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1: Prepare the Rice",
@@ -84,7 +81,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -93,11 +89,13 @@
       "Garnish with roasted cashews and fresh coriander before serving."
     ]
   },
-
   "chefTips": [
     "Tomatoes: Use fully ripe, slightly tart tomatoes for balance. Avoid overly watery ones.",
     "Rice Texture: Cook rice separately, then fold into masala. This ensures non-sticky, aromatic grains.",
     "Layered Flavor: Caramelizing onions slowly and cooking tomato until the oil separates are crucial for deep, rich flavor.",
     "Presentation: Serve with a quenelle of raita, papad tuile, or micro coriander garnish for haute cuisine plating."
-  ]
+  ],
+  "prepTime": 24,
+  "cookTime": 32,
+  "timeIsEstimated": true
 }

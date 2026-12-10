@@ -71,5 +71,8 @@
     "Boneless thighs are juicier than breast meat.",
     "Using mustard oil in marinade gives authentic North Indian flavor.",
     "For smoky aroma, do a dhungar (charcoal smoke infusion) before serving"
-  ]
+  ],
+  "prepTime": 20,
+  "cookTime": 28,
+  "timeIsEstimated": true
 }

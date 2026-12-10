@@ -2,12 +2,10 @@
   "id": "609",
   "title": "Nachos with Fresh Tomato Salsa",
   "description": "Crispy tortilla chips layered with melted cheese and topped with smoky fresh tomato salsa make this classic Mexican appetizer irresistible. Perfect for sharing, these nachos combine fresh ingredients with bold flavors for a restaurant-quality snack.",
-
   "category": "Mexican",
   "time": "30 min",
   "difficulty": "Easy",
   "image": "assets/images/mexican/nachos-with-Fresh-tomato-salsa.jpg",
-
   "ingredients": [
     {
       "title": "For the Nachos",
@@ -48,7 +46,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Make the Tomato Salsa",
@@ -77,7 +74,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -86,11 +82,13 @@
       "Enjoy as an appetizer, party snack, or game-day favorite."
     ]
   },
-
   "chefTips": [
     "Tortilla Chips: For ultimate crunch, lightly fry homemade corn tortillas cut into triangles instead of using store-bought.",
     "Cheese: Mix a soft melting cheese (Oaxaca) with a slightly tangy one (Cheddar) for a balanced flavor.",
     "Salsa: Char the tomatoes and peppers for a smoky depth, not just raw blending.",
     "Presentation: Serve on a wooden board or a stylish platter, layering chips and cheese in tiers to prevent sogginess."
-  ]
+  ],
+  "prepTime": 24,
+  "cookTime": 10,
+  "timeIsEstimated": true
 }

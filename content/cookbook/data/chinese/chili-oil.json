@@ -5,7 +5,6 @@
   "time": "",
   "difficulty": "",
   "image": "assets/images/chinese/chili-oil.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients (Makes ~1 cup / 240ml)",
@@ -29,7 +28,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the aromatics",
@@ -57,11 +55,13 @@
       ]
     }
   ],
-
   "chefTips": [
     "Balance heat and aroma: Use half toasted chili flakes and half raw for layered flavor.",
     "Use high-quality oil: A neutral oil with a clean taste lets the spices shine.",
     "Infuse slowly: Low and slow heating prevents bitterness from burned spices.",
     "Optional finishing touches: Add finely chopped fried shallots, garlic chips, or crushed toasted peanuts for texture."
-  ]
+  ],
+  "prepTime": 15,
+  "cookTime": 0,
+  "timeIsEstimated": true
 }

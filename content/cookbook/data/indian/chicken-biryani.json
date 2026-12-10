@@ -5,7 +5,6 @@
   "image": "assets/images/indian/chicken-biryani.jpg",
   "servings": "4",
   "time": "Prep Time: 30 minutes | Marination Time: 2–4 hours (overnight ideal) | Cooking Time: 60 minutes",
-
   "ingredients": [
     {
       "title": "For the Chicken Marinade",
@@ -52,7 +51,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Marinate the Chicken",
@@ -112,12 +110,14 @@
       ]
     }
   ],
-
   "chefTips": [
     "Rice Quality: Always use aged basmati for long, fluffy grains.",
     "Layering Aroma: The final drizzle of saffron milk + kewra water gives that signature “royal” fragrance.",
     "Onions: Uniformly golden fried onions make a massive flavor difference.",
     "Marination: Overnight marination allows deeper spice penetration and tender meat.",
     "Heat Control: Low and slow dum ensures rice absorbs flavor without overcooking."
-  ]
+  ],
+  "prepTime": 28,
+  "cookTime": 72,
+  "timeIsEstimated": true
 }

@@ -84,5 +84,8 @@
     "Balance: Fresh lemon juice provides brightness while a small amount of sugar balances the chili and acidity.",
     "Creamy variation: Add yogurt just before serving if you want a milder, creamy version.",
     "Freshness: Coriander chutney tastes best when served immediately after blending."
-  ]
+  ],
+  "prepTime": 16,
+  "cookTime": 1,
+  "timeIsEstimated": true
 }

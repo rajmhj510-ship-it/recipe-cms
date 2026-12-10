@@ -6,7 +6,6 @@
   "time": "4 hrs 30 min",
   "difficulty": "Medium",
   "image": "assets/images/thai/gai-thod.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken Marinade",
@@ -52,7 +51,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Marinating the Chicken",
@@ -95,7 +93,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -104,12 +101,14 @@
       "Present on a banana leaf with fresh herbs and cucumber slices for an authentic dining experience."
     ]
   },
-
   "chefTips": [
     "For maximum crunch, try double frying: cook once at 160°C, rest briefly, then fry again at 180°C before serving.",
     "The ideal marinade should have a balance of garlic fragrance, white pepper warmth, salty fish sauce, and subtle sweetness.",
     "Avoid overcrowding the fryer or wok, as temperature drops will make the chicken greasy instead of crisp.",
     "Rest fried chicken on a rack rather than paper towels to preserve the crispy coating.",
     "Bone-in, skin-on chicken provides the juiciest texture and deeper flavor."
-  ]
+  ],
+  "prepTime": 24,
+  "cookTime": 15,
+  "timeIsEstimated": true
 }

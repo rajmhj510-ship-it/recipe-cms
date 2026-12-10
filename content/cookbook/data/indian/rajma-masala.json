@@ -94,5 +94,8 @@
     "Flavor: Kasuri methi added near the end provides a subtle restaurant-style aroma.",
     "Serving: Rajma pairs especially well with steamed basmati rice, traditionally served as rajma chawal.",
     "Smoky finish: For extra depth, use a dhungar technique with hot charcoal immediately before serving."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 67,
+  "timeIsEstimated": true
 }

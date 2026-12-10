@@ -2,12 +2,10 @@
   "id": "612",
   "title": "Nachos with Corn Salsa",
   "description": "Crispy tortilla chips layered with melted cheese and topped with fresh roasted corn salsa create a colorful and flavorful Mexican appetizer. The smoky sweetness of roasted corn perfectly complements the gooey cheese and crunchy chips for a restaurant-quality dish.",
-
   "category": "Mexican",
   "time": "25 min",
   "difficulty": "Easy",
   "image": "assets/images/mexican/nachos-with-corn-salsa.jpg",
-
   "ingredients": [
     {
       "title": "For the Nachos",
@@ -45,7 +43,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Corn Salsa",
@@ -82,7 +79,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -91,11 +87,13 @@
       "Perfect as an appetizer, party snack, or casual meal."
     ]
   },
-
   "chefTips": [
     "Chips: For ultimate crunch, lightly fry fresh corn tortillas at home instead of store-bought chips.",
     "Cheese: A mix of melting cheeses and a touch of sharp cheddar gives both gooey texture and flavor depth.",
     "Corn Salsa: Roast the corn for a smoky, restaurant-quality taste.",
     "Presentation: Layer toppings carefully to avoid soggy chips and make the dish visually striking."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 12,
+  "timeIsEstimated": true
 }

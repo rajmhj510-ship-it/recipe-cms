@@ -110,5 +110,8 @@
     "Extra depth: Add about 1 tsp tamarind paste or mango chutney for an additional sweet-tangy layer.",
     "Protein: Cooked chicken works well for a non-vegetarian version, while cubed tofu makes a suitable vegetarian option.",
     "Serving: Warm naan or crusty bread pairs especially well with the rich, aromatic soup."
-  ]
+  ],
+  "prepTime": 10,
+  "cookTime": 40,
+  "timeIsEstimated": true
 }

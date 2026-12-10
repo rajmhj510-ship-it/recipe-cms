@@ -69,5 +69,8 @@
     "Do not overcook the chhena with sugar; it should remain soft and melt-in-mouth.",
     "For extra finesse, some chefs fold in a little khoya/mawa for richness.",
     "Experiment with flavors: pistachio, mango, chocolate, or saffron for a gourmet touch."
-  ]
+  ],
+  "prepTime": 10,
+  "cookTime": 7,
+  "timeIsEstimated": true
 }

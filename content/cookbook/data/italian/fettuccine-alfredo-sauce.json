@@ -2,12 +2,10 @@
   "id": "917",
   "title": "Fettuccine Alfredo Sauce",
   "description": "Fettuccine Alfredo is a luxurious Italian pasta dish known for its velvety sauce made from butter, heavy cream, and freshly grated Parmigiano-Reggiano. Perfectly coating tender fettuccine, this restaurant-quality classic delivers rich, creamy flavor with exceptional simplicity, relying on premium ingredients and careful technique for its signature silky texture.",
-
   "category": "Italian",
   "time": "15 min",
   "difficulty": "Easy",
   "image": "assets/images/italian/fettuccine-afredo-sauce.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients",
@@ -23,7 +21,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Cook the Pasta",
@@ -59,7 +56,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -68,11 +64,13 @@
       "Finish with extra Parmigiano-Reggiano and freshly cracked black pepper."
     ]
   },
-
   "chefTips": [
     "Cold butter and cream: Using cold ingredients prevents the fat from separating and creates a luxuriously smooth sauce.",
     "Freshly grated Parmigiano-Reggiano: Pre-grated cheese often contains anti-caking agents that can make the sauce grainy.",
     "Finishing with pasta water: Adds silkiness and helps the sauce adhere to the pasta perfectly.",
     "Serve immediately: Alfredo sauce thickens as it cools, so timing is crucial."
-  ]
+  ],
+  "prepTime": 14,
+  "cookTime": 20,
+  "timeIsEstimated": true
 }

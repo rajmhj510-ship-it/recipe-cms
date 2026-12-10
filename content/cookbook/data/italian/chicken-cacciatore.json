@@ -5,7 +5,6 @@
   "time": "1 hr 20 min",
   "difficulty": "Medium",
   "image": "assets/images/italian/chicken-cacciatore.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken:",
@@ -46,7 +45,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Chicken:",
@@ -97,12 +95,14 @@
       ]
     }
   ],
-
   "chefTips": [
     "Brown the chicken well: Maillard reaction is key for flavor. Don’t overcrowd the pan.",
     "Use bone-in, skin-on pieces: They add depth and richness to the sauce.",
     "Simmer slowly: Low heat ensures the chicken stays tender and absorbs the sauce flavors.",
     "Balance acidity: If sauce tastes too tangy, add a small pinch of sugar to mellow it.",
     "Rest before serving: Let chicken sit in the sauce off the heat for 5 minutes for maximum flavor."
-  ]
+  ],
+  "prepTime": 6,
+  "cookTime": 52,
+  "timeIsEstimated": true
 }

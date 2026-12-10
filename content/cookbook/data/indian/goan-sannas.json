@@ -2,12 +2,10 @@
   "id": "511",
   "title": "Goan Sannas",
   "description": "fluffy, mildly sweet steamed rice cakes that are a staple in Goan and Mangalorean cuisine.",
-
   "category": "Indian",
   "time": "8 hr 30 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/goan-sannas.jpg",
-
   "ingredients": [
     {
       "title": "For the batter",
@@ -30,7 +28,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prepare Fermentation Starter",
@@ -71,11 +68,13 @@
       ]
     }
   ],
-
   "chefTips": [
     "Rice Choice: Use Goan parboiled ukda rice for authentic texture; regular parboiled rice works but is less aromatic.",
     "Fermentation: Toddy gives traditional flavor—if unavailable, use yeast but add a touch of coconut water for depth.",
     "Texture Goal: Light, fluffy, slightly spongy with a mild sweetness.",
     "Fine Dining Twist: Steam in uniform moulds for consistent plating. Glaze with coconut milk reduction to add shine and subtle richness."
-  ]
+  ],
+  "prepTime": 10,
+  "cookTime": 15,
+  "timeIsEstimated": true
 }

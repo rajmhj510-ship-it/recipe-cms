@@ -6,7 +6,6 @@
   "time": "1 hr 5 min",
   "difficulty": "Medium",
   "image": "assets/images/thai/khao-moo-daeng.jpg",
-
   "ingredients": [
     {
       "title": "For Moo Daeng (Red BBQ Pork)",
@@ -59,7 +58,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing Moo Daeng (Red BBQ Pork)",
@@ -111,7 +109,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -120,12 +117,14 @@
       "Add chili vinegar or Nam Jim-style dipping sauce for a spicy and tangy contrast."
     ]
   },
-
   "chefTips": [
     "Charcoal roasting adds authentic smoky flavor; brush the pork with diluted honey during the final minutes for a professional glaze.",
     "Rest the roasted pork before slicing to keep the meat juicy and tender.",
     "The red sauce should be silky and glossy — straining it creates a refined restaurant-quality finish.",
     "Balance is essential: sweet caramelized pork, savory sauce, refreshing cucumber, and fluffy rice should complement each other.",
     "Choose well-marbled pork shoulder or neck for the most tender texture."
-  ]
+  ],
+  "prepTime": 226,
+  "cookTime": 14,
+  "timeIsEstimated": true
 }

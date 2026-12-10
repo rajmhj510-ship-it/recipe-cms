@@ -5,7 +5,6 @@
   "time": "",
   "difficulty": "",
   "image": "assets/images/chinese/spring-rolls.jpg",
-
   "ingredients": [
     {
       "title": "For the Wrappers:",
@@ -42,7 +41,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Wrappers (if making from scratch):",
@@ -80,11 +78,13 @@
       ]
     }
   ],
-
   "chefTips": [
     "Double-fry for extra crispiness: fry once lightly, cool, then fry again until golden.",
     "Don’t overfill wrappers to ensure tight rolling and even cooking.",
     "Add Chinese rice wine or fish sauce for deeper umami flavor.",
     "Serve immediately with sweet chili sauce, plum sauce, or soy-vinegar dip."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 8,
+  "timeIsEstimated": true
 }

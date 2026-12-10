@@ -5,7 +5,6 @@
   "time": "",
   "difficulty": "Advanced",
   "image": "assets/images/chinese/chicken-bao.jpg",
-
   "ingredients": [
     {
       "title": "Bao Dough (Fluffy Mantou-style Bun)",
@@ -38,7 +37,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Make Bao Dough",
@@ -84,11 +82,13 @@
       ]
     }
   ],
-
   "chefTips": [
     "Use chicken thigh for succulence. Breast dries out.",
     "Always proof twice: first bulk ferment, then shaped proof.",
     "Don’t overfill; balance bun-to-filling ratio.",
     "Control steaming heat – medium-high prevents bursting."
-  ]
+  ],
+  "prepTime": 10,
+  "cookTime": 14,
+  "timeIsEstimated": true
 }

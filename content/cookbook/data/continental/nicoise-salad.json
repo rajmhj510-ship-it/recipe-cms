@@ -2,12 +2,10 @@
   "id": "381",
   "title": "Niçoise Salad (Salade Niçoise)",
   "description": "A classic French salad featuring lightly seared tuna, tender vegetables, soft-boiled eggs, olives, and a traditional vinaigrette. Fresh, elegant, and beautifully balanced for a restaurant-style presentation.",
-
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/niçoise-salad.jpg",
-
   "ingredients": [
     {
       "title": "For the Salad",
@@ -36,7 +34,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Tuna",
@@ -75,7 +72,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -84,10 +80,12 @@
       "Enjoy with Provence Rosé, Chablis, or a light Sauvignon Blanc."
     ]
   },
-
   "chefTips": [
     "Always serve slightly chilled (not cold) to maintain tuna texture and vinaigrette aroma.",
     "Use high-quality olive oil—it defines the salad's overall character.",
     "For extra refinement, lightly brush the tuna with herb oil before searing."
-  ]
+  ],
+  "prepTime": 2,
+  "cookTime": 28,
+  "timeIsEstimated": true
 }

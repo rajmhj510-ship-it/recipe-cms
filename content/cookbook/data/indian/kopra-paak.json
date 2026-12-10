@@ -73,5 +73,8 @@
     "Balance is key: not overly sweet, not overly greasy.",
     "Cook slowly – rushing can caramelize sugar and spoil the flavor.",
     "For an elevated plating, serve one piece with a drizzle of saffron syrup, pistachio dust, and a touch of edible gold."
-  ]
+  ],
+  "prepTime": 4,
+  "cookTime": 5,
+  "timeIsEstimated": true
 }

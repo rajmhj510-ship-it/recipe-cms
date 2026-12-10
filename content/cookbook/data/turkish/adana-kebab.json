@@ -6,7 +6,6 @@
   "time": "1 hr 30 min",
   "difficulty": "Medium",
   "image": "assets/images/turkish/adana-kebab.jpg",
-
   "ingredients": [
     {
       "title": "Kebab Mixture",
@@ -34,7 +33,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Mixture",
@@ -83,7 +81,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Traditional Grill Presentation",
     "items": [
@@ -94,7 +91,6 @@
       "Pair with ayran or a fresh Turkish salad."
     ]
   },
-
   "chefTips": [
     "Use lamb with enough natural fat for a juicy kebab.",
     "Traditional tail fat provides exceptional flavor and texture.",
@@ -103,5 +99,8 @@
     "Do not press the kebab repeatedly while grilling or valuable juices will be lost.",
     "Shape the kebabs evenly so they cook at the same rate.",
     "Serve immediately while the kebab is smoky and juicy."
-  ]
+  ],
+  "prepTime": 60,
+  "cookTime": 4,
+  "timeIsEstimated": true
 }

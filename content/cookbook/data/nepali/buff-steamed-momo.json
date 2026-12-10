@@ -5,7 +5,6 @@
   "time": "",
   "difficulty": "",
   "image": "assets/images/nepali/buff-steamed-momo.jpg",
-
   "ingredients": [
     {
       "title": "Buff Filling",
@@ -39,7 +38,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Dough",
@@ -78,11 +76,13 @@
       ]
     }
   ],
-
   "chefTips": [
     "Keep dough stiff and roll wrappers fresh for best texture.",
     "Add a little water or stock in filling for juiciness.",
     "Use Timur for authentic Nepali flavor.",
     "Never over-steam — momos should be glossy, not wrinkled."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 12,
+  "timeIsEstimated": true
 }

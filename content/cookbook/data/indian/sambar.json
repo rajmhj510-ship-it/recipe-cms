@@ -2,12 +2,10 @@
   "id": "518",
   "title": "Sambar",
   "description": "Sambar is a classic South Indian lentil and vegetable stew made with toor dal, tamarind, vegetables, and aromatic spices. It is a staple accompaniment for rice, idli, dosa, vada, and many other South Indian dishes.",
-
   "category": "Indian",
   "time": "50 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/sambar.jpg",
-
   "ingredients": [
     {
       "title": "For the Lentils",
@@ -60,7 +58,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1: Cook the Lentils",
@@ -116,7 +113,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -125,12 +121,14 @@
       "Serve alongside coconut chutney and papad for a complete South Indian meal."
     ]
   },
-
   "chefTips": [
     "Freshly grind the masala – pre-ground powder lacks aroma.",
     "Balance tanginess and heat – add tamarind gradually and adjust chilies for a refined taste.",
     "Ghee over oil – gives richness and a glossy finish.",
     "Cook vegetables separately – keeps textures distinct rather than mushy.",
     "Let it rest for 15 minutes – flavors meld beautifully, just like a slow-cooked restaurant sambar."
-  ]
+  ],
+  "prepTime": 26,
+  "cookTime": 10,
+  "timeIsEstimated": true
 }

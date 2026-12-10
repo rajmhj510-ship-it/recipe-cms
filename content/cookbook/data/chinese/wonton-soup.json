@@ -2,12 +2,10 @@
   "id": "243",
   "title": "Wonton Soup",
   "description": "Wonton Soup is a classic Chinese comfort dish featuring delicate handmade wontons filled with savory pork, sweet shrimp, ginger, and spring onions, served in a clear aromatic chicken broth. The combination of tender dumplings, fragrant broth, and fresh garnishes creates a refined restaurant-style soup that is light yet deeply satisfying.",
-
   "category": "Chinese",
   "time": "45 min",
   "difficulty": "Medium",
   "image": "assets/images/chinese/wonton-soup.jpg",
-
   "ingredients": [
     {
       "title": "For the Wontons",
@@ -44,7 +42,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Wonton Filling",
@@ -92,7 +89,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -102,7 +98,6 @@
       "For a noodle variation, serve the wontons over thin egg noodles with the aromatic broth."
     ]
   },
-
   "chefTips": [
     "Use a clear, flavorful homemade chicken stock whenever possible for superior depth and clarity.",
     "Do not overfill the wonton wrappers, as excessive filling can cause them to split during cooking.",
@@ -111,5 +106,8 @@
     "Cook wontons separately from the broth to keep the soup clear and prevent excess starch from clouding it.",
     "The pork and shrimp combination provides a balanced blend of savory richness, sweetness, and tenderness.",
     "Serve immediately after assembly because freshly cooked wontons have the best texture."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 19,
+  "timeIsEstimated": true
 }

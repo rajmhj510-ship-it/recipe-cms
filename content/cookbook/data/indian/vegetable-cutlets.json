@@ -102,5 +102,8 @@
     "Coating: Coat the cutlets evenly with bread crumbs for a crisp exterior.",
     "Frying: Maintain medium heat so the cutlets become golden and crisp without browning too quickly.",
     "Make-ahead: Shape and coat the cutlets in advance, refrigerate, and fry just before serving."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 8,
+  "timeIsEstimated": true
 }

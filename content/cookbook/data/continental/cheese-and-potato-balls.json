@@ -2,12 +2,10 @@
   "id": "332",
   "title": "Cheese & Potato Balls",
   "description": "Cheese & Potato Balls are crispy golden appetizers made with creamy mashed potatoes, cheese, herbs, and a crunchy breadcrumb coating. They are served hot with marinara, cheese dip, or a creamy sauce, making them a perfect Continental starter.",
-
   "category": "Continental",
   "time": "45 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/cheese-&-potato balls.jpg",
-
   "ingredients": [
     {
       "title": "For the Potato Mixture",
@@ -44,7 +42,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Prepare the Potato Mixture",
@@ -87,7 +84,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -96,12 +92,14 @@
       "Pair with a fresh green salad for a complete starter."
     ]
   },
-
   "chefTips": [
     "Ensure mashed potatoes are smooth; lumps make rolling difficult.",
     "Mix cheeses for flavor—mozzarella for melt, Parmesan for sharpness.",
     "Panko crumbs give a light, crunchy coating. Double coating ensures crunch.",
     "Use a small ice cream scoop for consistent ball size.",
     "Assemble balls and freeze on a tray, then fry directly from frozen for catering or service prep."
-  ]
+  ],
+  "prepTime": 22,
+  "cookTime": 4,
+  "timeIsEstimated": true
 }
