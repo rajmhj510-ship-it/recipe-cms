@@ -96,12 +96,12 @@ try {
 
   const unnamedSection = validate({ ...baseRecipe, ingredients: [{ items: ["1 test item"] }] });
   assert.equal(unnamedSection.status, 1);
-  assert.match(unnamedSection.stderr, /ingredients\\[0\\]\\.title.*non-empty string/);
+  assert.ok(unnamedSection.stderr.includes('"ingredients[0].title" must be a non-empty string'));
   console.log("PASS: unnamed recipe sections are rejected.");
 
   const emptySteps = validate({ ...baseRecipe, instruction: [{ title: "Method", steps: [] }] });
   assert.equal(emptySteps.status, 1);
-  assert.match(emptySteps.stderr, /instruction\\[0\\]\\.steps.*non-empty array/);
+  assert.ok(emptySteps.stderr.includes('"instruction[0].steps" must be a non-empty array'));
   console.log("PASS: empty instruction sections are rejected.");
 
   const missingSteps = validate({
@@ -109,7 +109,7 @@ try {
     instruction: [{ title: "Method" }],
   });
   assert.equal(missingSteps.status, 1);
-  assert.match(missingSteps.stderr, /instruction\\[0\\]\\.steps.*non-empty array/);
+  assert.ok(missingSteps.stderr.includes('"instruction[0].steps" must be a non-empty array'));
   console.log("PASS: instruction sections without steps are rejected.");
 
   const missingCategory = validate({ ...baseRecipe, category: " " });
