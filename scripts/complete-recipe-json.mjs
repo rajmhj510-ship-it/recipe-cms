@@ -67,25 +67,25 @@ function generatedDescription(recipe) {
   const steps = stepList(recipe).join(" ").toLowerCase();
   const title = recipe.title.toLowerCase();
   const methods = [
-    ["stir-frying", /\\bstir[- ]?fry|wok\\b/],
-    ["simmering", /\\bsimmer|stew\\b/],
-    ["roasting", /\\broast\\b/],
-    ["baking", /\\bbake\\b/],
-    ["steaming", /\\bsteam\\w*\\b/],
-    ["grilling", /\\bgrill|broil\\b/],
-    ["frying", /\\bdeep[- ]?fry|shallow fry|fry\\b/],
-    ["boiling", /\\bboil\\w*\\b/],
-    ["infusing", /\\binfus\\w*\\b/],
-    ["kneading and proofing", /\\bknead\\w*|proof\\w*|ferment\\w*|rising\\b/],
-    ["blending or pounding", /\\bblend\\w*|puree|pound\\w*\\b/],
-    ["marinating", /\\bmarinat\\w*\\b/],
-    ["mixing", /\\bmix\\w*|combin\\w*|whisk\\w*\\b/],
+    ["stir-frying", /\bstir[- ]?fry|wok\b/],
+    ["simmering", /\bsimmer|stew\b/],
+    ["roasting", /\broast\b/],
+    ["baking", /\bbake\b/],
+    ["steaming", /\bsteam\w*\b/],
+    ["grilling", /\bgrill|broil\b/],
+    ["frying", /\bdeep[- ]?fry|shallow fry|fry\b/],
+    ["boiling", /\bboil\w*\b/],
+    ["infusing", /\binfus\w*\b/],
+    ["kneading and proofing", /\bknead\w*|proof\w*|ferment\w*|rising\b/],
+    ["blending or pounding", /\bblend\w*|puree|pound\w*\b/],
+    ["marinating", /\bmarinat\w*\b/],
+    ["mixing", /\bmix\w*|combin\w*|whisk\w*\b/],
   ];
-  const method = title.includes("dough") && /\\bknead|proof|ferment|rise\\b/.test(steps)
+  const method = title.includes("dough") && /\bknead|proof|ferment|rise\b/.test(steps)
     ? "kneading and proofing"
-    : (title.includes("momo") || title.includes("idli")) && /\\bsteam\\w*\\b/.test(steps)
+    : (title.includes("momo") || title.includes("idli")) && /\bsteam\w*\b/.test(steps)
       ? "steaming"
-      : title.includes("oil") && /\\binfus\\w*\\b/.test(steps)
+      : title.includes("oil") && /\binfus\w*\b/.test(steps)
         ? "infusing"
         : methods.find(([, pattern]) => pattern.test(steps))?.[0] || "combining and seasoning";
   const list = names.length === 1 ? names[0] :
