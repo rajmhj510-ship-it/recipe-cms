@@ -50,6 +50,17 @@ function cleanTextArray(items, file, location) {
   }
   return output;
 }
+function parseTotalMinutes(value) {
+  const pattern = /(\\d+(?:\\.\\d+)?)(?:\\s*[–-]\\s*(\\d+(?:\\.\\d+)?))?\\s*(hours?|hrs?|hr|h|minutes?|mins?|min)\\b/gi;
+  const matches = [...String(value).matchAll(pattern)];
+  if (!matches.length) return null;
+  return matches.reduce((total, match) => {
+    const amount = match[2]
+      ? (Number(match[1]) + Number(match[2])) / 2
+      : Number(match[1]);
+    return total + (/^(hours?|hrs?|hr|h)$/i.test(match[3]) ? amount * 60 : amount);
+  }, 0);
+}
 function recipeFiles() {
   return files.filter((file) => path.relative(root, file).split(path.sep).length > 1);
 }
@@ -99,6 +110,12 @@ for (const file of recipeFiles()) {
   }
   if (typeof recipe.time === "string" && !/\d/.test(recipe.time)) {
     note(file, "review", "unparseable-total-time", recipe.time);
+  }
+  const totalMinutes = typeof recipe.time === "string" ? parseTotalMinutes(recipe.time) : null;
+  if (totalMinutes !== null && Number.isInteger(recipe.prepTime) &&
+      Number.isInteger(recipe.cookTime) && totalMinutes + 15 < recipe.prepTime + recipe.cookTime) {
+    note(file, "review", "total-time-shorter-than-prep-and-cook", "total=" +
+      Math.round(totalMinutes) + " min; prep+cook=" + (recipe.prepTime + recipe.cookTime) + " min");
   }
   for (const field of ["prepTime", "cookTime"]) {
     if (!Number.isInteger(recipe[field]) || recipe[field] < 0) {
