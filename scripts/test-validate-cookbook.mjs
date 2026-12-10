@@ -111,6 +111,11 @@ try {
   assert.equal(missingSteps.status, 1);
   assert.match(missingSteps.stderr, /instruction\\[0\\]\\.steps.*non-empty array/);
   console.log("PASS: instruction sections without steps are rejected.");
+
+  const missingCategory = validate({ ...baseRecipe, category: " " });
+  assert.equal(missingCategory.status, 1);
+  assert.match(missingCategory.stderr, /recipe category must be a non-empty string/);
+  console.log("PASS: recipes without a category are rejected.");
   console.log("All cookbook validator tests passed.");
 } finally {
   rmSync(root, { recursive: true, force: true });
