@@ -19,6 +19,10 @@ export default function AuthForm({ mode }: AuthFormProps) {
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     setError("");
+    if (isSignUp && !name.trim()) {
+      setError("Please enter your name.");
+      return;
+    }
     setBusy(true);
 
     try {
