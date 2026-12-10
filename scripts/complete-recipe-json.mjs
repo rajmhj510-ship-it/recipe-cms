@@ -160,6 +160,16 @@ for (const [id, group] of idGroups) {
 }
 for (const entry of entries) {
   const { file, recipe } = entry;
+  const relativeFile = path.relative(process.cwd(), file).replace(/\\\\/g, "/");
+  const totalTimeCorrections = {
+    "content/cookbook/data/indian/advanced-kitchen-king-masala.json": "Approx. 5 hr 45 min (estimated; includes drying)",
+    "content/cookbook/data/italian/italian-seasoning.json": "12–24 hr (including resting)",
+  };
+  if (totalTimeCorrections[relativeFile] && recipe.time !== totalTimeCorrections[relativeFile]) {
+    recipe.time = totalTimeCorrections[relativeFile];
+    recipe.timeIsEstimated = true;
+    entry.changed = true;
+  }
   const generatedBefore = recipe.descriptionIsGenerated === true ||
     (typeof recipe.description === "string" && recipe.description.includes(" recipe featuring "));
   if (typeof recipe.description !== "string" || !recipe.description.trim() ||
