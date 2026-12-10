@@ -36,18 +36,18 @@ function stepList(recipe) {
 }
 function cleanIngredient(raw) {
   let value = String(raw).trim();
-  const quantity = /^\\s*(?:\\d+(?:\\.\\d+)?(?:\\s*\\/\\s*\\d+)?|[¼½¾⅓⅔⅛⅜⅝⅞]+)(?:\\s*[–—-]\\s*(?:\\d+(?:\\.\\d+)?|[¼½¾⅓⅔⅛⅜⅝⅞]+))?\\s*(?:cups?|tbsp|tablespoons?|tsp|teaspoons?|kg|g|grams?|ml|litres?|liters?|oz|lbs?|pounds?)?\\s*/iu;
+  const quantity = /^\s*(?:\d+(?:\.\d+)?(?:\s*\/\s*\d+)?|[¼½¾⅓⅔⅛⅜⅝⅞]+)(?:\s*[–—-]\s*(?:\d+(?:\.\d+)?|[¼½¾⅓⅔⅛⅜⅝⅞]+))?\s*(?:cups?|tbsp|tablespoons?|tsp|teaspoons?|kg|g|grams?|ml|litres?|liters?|oz|lbs?|pounds?)?\s*/iu;
   value = value.replace(quantity, "");
-  const parts = value.split(/\\s+[–—]\\s+/);
-  if (parts.length > 1 && /^(?:\\d|to taste|as needed|for serving|for garnish)/i.test(parts.slice(1).join(" — ").trim())) {
+  const parts = value.split(/\s+[–—]\s+/);
+  if (parts.length > 1 && /^(?:\d|to taste|as needed|for serving|for garnish)/i.test(parts.slice(1).join(" — ").trim())) {
     value = parts[0];
   }
   value = value
-    .replace(/\\([^)]*\\)/g, "")
+    .replace(/\([^)]*\)/g, "")
     .replace(/,.*$/, "")
-    .replace(/^\\s*(?:(?:small|medium|large|fresh|dried|whole|boneless|skinless)\\s+)*(?:cloves?|slices?|pieces?|stalks?|sprigs?|bunches?|heads?|medium|small|large)\\s+/i, "")
-    .replace(/^\\s*(?:small|medium|large|fresh|dried|whole|boneless|skinless)\\s+/i, "")
-    .replace(/\\s+/g, " ")
+    .replace(/^\s*(?:(?:small|medium|large|fresh|dried|whole|boneless|skinless)\s+)*(?:cloves?|slices?|pieces?|stalks?|sprigs?|bunches?|heads?|medium|small|large)\s+/i, "")
+    .replace(/^\s*(?:small|medium|large|fresh|dried|whole|boneless|skinless)\s+/i, "")
+    .replace(/\s+/g, " ")
     .trim()
     .replace(/^[,;: -]+|[,;: -]+$/g, "");
   return value ? value[0].toLowerCase() + value.slice(1) : "";
