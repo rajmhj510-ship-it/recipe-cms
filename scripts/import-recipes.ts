@@ -267,7 +267,7 @@ async function main() {
                   itemIndex++
                 ) {
                   const item = section.items[itemIndex];
-                  if (typeof item !== "string") continue;
+                  if (typeof item !== "string" || !item.trim()) continue;
   
                   await tx.ingredientItem.create({
                     data: {
@@ -311,7 +311,7 @@ async function main() {
                   stepIndex++
                 ) {
                   const step = section.steps[stepIndex];
-                  if (typeof step !== "string") continue;
+                  if (typeof step !== "string" || !step.trim()) continue;
   
                   await tx.instructionStep.create({
                     data: {
