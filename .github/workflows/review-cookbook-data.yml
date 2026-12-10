@@ -4,10 +4,6 @@ on:
   push:
     branches:
       - feat/estimated-recipe-prep-cook-times
-    paths:
-      - scripts/complete-recipe-json.mjs
-      - scripts/review-cookbook-data.mjs
-      - content/cookbook/data/**
 
 permissions:
   contents: write
