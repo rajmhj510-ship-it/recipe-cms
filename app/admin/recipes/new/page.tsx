@@ -6,6 +6,7 @@ import { prisma } from "../../../../lib/prisma";
 import RecipeTitleSlugFields from "./RecipeTitleSlugFields";
 import ImageUrlPreview from "../ImageUrlPreview";
 import { isValidRecipeImage } from "@/lib/recipe-image";
+import { getCookbookImages } from "@/lib/cookbook-images";
 
 async function createRecipe(formData: FormData) {
   "use server";
@@ -152,11 +153,10 @@ async function createRecipe(formData: FormData) {
 
 export default async function NewRecipePage() {
   await requireAdmin();
-  const categories = await prisma.category.findMany({
-    orderBy: {
-      name: "asc",
-    },
-  });
+  const [categories, cookbookImages] = await Promise.all([
+    prisma.category.findMany({ orderBy: { name: "asc" } }),
+    getCookbookImages(),
+  ]);
 
   return (
     <main className="min-h-screen bg-gray-100 p-8">
@@ -256,7 +256,7 @@ export default async function NewRecipePage() {
             </div>
           </div>
 
-          <ImageUrlPreview defaultValue="" />
+          <ImageUrlPreview defaultValue="" cookbookImages={cookbookImages} />
 
           <div>
             <label className="mb-2 block text-sm font-medium text-gray-700">

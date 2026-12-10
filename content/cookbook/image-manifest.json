@@ -1,0 +1,1907 @@
+[
+  {
+    "src": "/cookbook/images/arabic/baba-ghanoush.jpg",
+    "name": "baba ghanoush",
+    "category": "arabic"
+  },
+  {
+    "src": "/cookbook/images/arabic/chicken-kabsa.jpg",
+    "name": "chicken kabsa",
+    "category": "arabic"
+  },
+  {
+    "src": "/cookbook/images/arabic/chicken-shawarma.jpg",
+    "name": "chicken shawarma",
+    "category": "arabic"
+  },
+  {
+    "src": "/cookbook/images/arabic/falafel.jpg",
+    "name": "falafel",
+    "category": "arabic"
+  },
+  {
+    "src": "/cookbook/images/arabic/fattoush-salad.jpg",
+    "name": "fattoush salad",
+    "category": "arabic"
+  },
+  {
+    "src": "/cookbook/images/arabic/grilled-vegetable-pita.jpg",
+    "name": "grilled vegetable pita",
+    "category": "arabic"
+  },
+  {
+    "src": "/cookbook/images/arabic/hummus.jpg",
+    "name": "hummus",
+    "category": "arabic"
+  },
+  {
+    "src": "/cookbook/images/arabic/kabsa.jpg",
+    "name": "kabsa",
+    "category": "arabic"
+  },
+  {
+    "src": "/cookbook/images/arabic/khubz.jpg",
+    "name": "khubz",
+    "category": "arabic"
+  },
+  {
+    "src": "/cookbook/images/arabic/kibbeh.jpg",
+    "name": "kibbeh",
+    "category": "arabic"
+  },
+  {
+    "src": "/cookbook/images/arabic/kofta.jpg",
+    "name": "kofta",
+    "category": "arabic"
+  },
+  {
+    "src": "/cookbook/images/arabic/labneh.jpg",
+    "name": "labneh",
+    "category": "arabic"
+  },
+  {
+    "src": "/cookbook/images/arabic/maklouba.jpg",
+    "name": "maklouba",
+    "category": "arabic"
+  },
+  {
+    "src": "/cookbook/images/arabic/mandi.jpg",
+    "name": "mandi",
+    "category": "arabic"
+  },
+  {
+    "src": "/cookbook/images/arabic/mansaf.jpg",
+    "name": "mansaf",
+    "category": "arabic"
+  },
+  {
+    "src": "/cookbook/images/arabic/pita-bread.jpg",
+    "name": "pita bread",
+    "category": "arabic"
+  },
+  {
+    "src": "/cookbook/images/arabic/saj-bread.jpg",
+    "name": "saj bread",
+    "category": "arabic"
+  },
+  {
+    "src": "/cookbook/images/arabic/shakshuka.jpg",
+    "name": "shakshuka",
+    "category": "arabic"
+  },
+  {
+    "src": "/cookbook/images/arabic/shakshukaa.jpg",
+    "name": "shakshukaa",
+    "category": "arabic"
+  },
+  {
+    "src": "/cookbook/images/arabic/shish-tawook.jpg",
+    "name": "shish tawook",
+    "category": "arabic"
+  },
+  {
+    "src": "/cookbook/images/arabic/tabouleh.jpg",
+    "name": "tabouleh",
+    "category": "arabic"
+  },
+  {
+    "src": "/cookbook/images/arabic/tahini-paste.jpg",
+    "name": "tahini paste",
+    "category": "arabic"
+  },
+  {
+    "src": "/cookbook/images/arabic/tahini-sauce.jpg",
+    "name": "tahini sauce",
+    "category": "arabic"
+  },
+  {
+    "src": "/cookbook/images/chinese/bean-curd-soup.jpg",
+    "name": "bean curd soup",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/bok-choy-black-mushrooms.jpg",
+    "name": "bok choy black mushrooms",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/braised-chicken-drumsticks.jpg",
+    "name": "braised chicken drumsticks",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/cabbage-salad.jpg",
+    "name": "cabbage salad",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/chicken-bao.jpg",
+    "name": "chicken bao",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/chicken-chili-la-zi-ji-inspired.jpg",
+    "name": "chicken chili la zi ji inspired",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/chicken-fried-rice.jpg",
+    "name": "chicken fried rice",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/chili-oil.jpg",
+    "name": "chili oil",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/chinese-chicken-salad-with-sesame-dressing.jpg",
+    "name": "chinese chicken salad with sesame dressing",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/chinese-cucumber-salad.jpg",
+    "name": "chinese cucumber salad",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/crispy-fried-lettuce.jpg",
+    "name": "crispy fried lettuce",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/dan-dan-noodles.jpg",
+    "name": "dan dan noodles",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/fish-flavored-eggplant.jpg",
+    "name": "fish flavored eggplant",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/fish-szechuan-sauce.jpg",
+    "name": "fish szechuan sauce",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/five-spice-powder.jpg",
+    "name": "five spice powder",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/glass-noodle-salad.jpg",
+    "name": "glass noodle salad",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/homemade-chinese-noodles-with-stir-fried-vegetables.jpg",
+    "name": "homemade chinese noodles with stir fried vegetables",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/honey-chili-vegetable-balls.jpg",
+    "name": "honey chili vegetable balls",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/honey-glazed-mushrooms.jpg",
+    "name": "honey glazed mushrooms",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/hot-and-sour-soup.jpg",
+    "name": "hot and sour soup",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/hot-chili-sauce.jpg",
+    "name": "hot chili sauce",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/hot-garlic-chicken.jpg",
+    "name": "hot garlic chicken",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/hot-garlic-sauce.jpg",
+    "name": "hot garlic sauce",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/hot-garlic-with-chinese-vegetables.jpg",
+    "name": "hot garlic with chinese vegetables",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/hunan-stir-Fried-noodles.jpg",
+    "name": "hunan stir Fried noodles",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/julienne-carrot-salad.jpg",
+    "name": "julienne carrot salad",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/kung-pao-chicken.jpg",
+    "name": "kung pao chicken",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/mala-chili-oil.jpg",
+    "name": "mala chili oil",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/mantou.jpg",
+    "name": "mantou",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/potato-chili.jpg",
+    "name": "potato chili",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/premium-vegetable-fried-rice.jpg",
+    "name": "premium vegetable fried rice",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/shredded-chicken-with-black-bean-sauce.jpg",
+    "name": "shredded chicken with black bean sauce",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/sichuan-chicken-chili.jpg",
+    "name": "sichuan chicken chili",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/soft-fried-chicken-with-hot-bean-sauce.jpg",
+    "name": "soft fried chicken with hot bean sauce",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/spring-rolls.jpg",
+    "name": "spring rolls",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/stir-fried-vegetables-oyster-noodles.jpg",
+    "name": "stir fried vegetables oyster noodles",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/sweet-and-sour-chicken.jpg",
+    "name": "sweet and sour chicken",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/thenthuk.jpg",
+    "name": "thenthuk",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/tomato-egg-drop-soup.jpg",
+    "name": "tomato egg drop soup",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/vegetable-fried-rice.jpg",
+    "name": "vegetable fried rice",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/vegetable-manchurian.jpg",
+    "name": "vegetable manchurian",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/vegetable-noodle-soup.jpg",
+    "name": "vegetable noodle soup",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/vegetarian-hunan-stir-fried-noodles.jpg",
+    "name": "vegetarian hunan stir fried noodles",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/vegetarian-vegan-hot-and-sour-soup.jpg",
+    "name": "vegetarian vegan hot and sour soup",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/chinese/wonton-soup.jpg",
+    "name": "wonton soup",
+    "category": "chinese"
+  },
+  {
+    "src": "/cookbook/images/continental/american-breakfast.jpg",
+    "name": "american breakfast",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/american breakfast1.jpg",
+    "name": "american breakfast1",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/baked-fish-with-orange-ginger-gel.jpg",
+    "name": "baked fish with orange ginger gel",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/béchamel-sauce.jpg",
+    "name": "béchamel sauce",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/boiled-eggs.jpg",
+    "name": "boiled eggs",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/bouquet-garni.jpg",
+    "name": "bouquet garni",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/buffalo-wings.jpg",
+    "name": "buffalo wings",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/cassic-caesar-salad.jpg",
+    "name": "cassic caesar salad",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/cheese-&-potato balls.jpg",
+    "name": "cheese & potato balls",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/chicken-a-la-kiev.jpg",
+    "name": "chicken a la kiev",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/chicken-à-la-king.jpg",
+    "name": "chicken à la king",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/chicken-broth.jpg",
+    "name": "chicken broth",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/chicken-cordon-bleu.jpg",
+    "name": "chicken cordon bleu",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/chicken-goulash.jpg",
+    "name": "chicken goulash",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/chicken-hawaii-salad.jpg",
+    "name": "chicken hawaii salad",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/chicken-schnitzel.jpg",
+    "name": "chicken schnitzel",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/chicken-soup.jpg",
+    "name": "chicken soup",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/chicken-supreme.jpg",
+    "name": "chicken supreme",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/chilled-watermelon-&-feta-soup.jpg",
+    "name": "chilled watermelon & feta soup",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/cilantro-yogurt-chicken.jpg",
+    "name": "cilantro yogurt chicken",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/classic-chicken-ballotine.jpg",
+    "name": "classic chicken ballotine",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/classic-french-style-omelet.jpg",
+    "name": "classic french style omelet",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/classic-french-toast.jpg",
+    "name": "classic french toast",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/classic-hamburger.jpg",
+    "name": "classic hamburger",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/club-sandwich.jpg",
+    "name": "club sandwich",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/continental-breakfast.jpg",
+    "name": "continental breakfast",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/cornflakes-coated chicken.jpg",
+    "name": "cornflakes coated chicken",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/cornflakes-coated-chicken.jpg",
+    "name": "cornflakes coated chicken",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/court-bouillon (for poaching fish).jpg",
+    "name": "court bouillon (for poaching fish)",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/cream-of-green-peas-soup.jpg",
+    "name": "cream of green peas soup",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/cream-of-mushroom-soup.jpg",
+    "name": "cream of mushroom soup",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/cream-of-spinach-soup.jpg",
+    "name": "cream of spinach soup",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/cream-of-tomato-soup.jpg",
+    "name": "cream of tomato soup",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/creamy-cauliflower-soup.jpg",
+    "name": "creamy cauliflower soup",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/crispy-chicken-strips-with-garlic-herb-aioli.jpg",
+    "name": "crispy chicken strips with garlic herb aioli",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/egg-mayonnaise.jpg",
+    "name": "egg mayonnaise",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/eggs-benedict.jpg",
+    "name": "eggs benedict",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/english-breakfast.jpg",
+    "name": "english breakfast",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/espagnole-sauce.jpg",
+    "name": "espagnole sauce",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/fish-fingers.jpg",
+    "name": "fish fingers",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/fish-florentine.jpg",
+    "name": "fish florentine",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/french-onion-soup.jpg",
+    "name": "french onion soup",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/fried-eggs.jpg",
+    "name": "fried eggs",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/fried-fish-with-tartar-sauce.jpg",
+    "name": "fried fish with tartar sauce",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/fried-ravioli.jpg",
+    "name": "fried ravioli",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/fruit-caviar.jpg",
+    "name": "fruit caviar",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/full-english-breakfast.jpg",
+    "name": "full english breakfast",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/greek-salad.jpg",
+    "name": "greek salad",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/grilled-chicken-&-avocado-club-sandwich.jpg",
+    "name": "grilled chicken & avocado club sandwich",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/grilled-chicken-breast-with-hasselback-potato-glazed-carrot-&-savoury-beetroot-purée.jpg",
+    "name": "grilled chicken breast with hasselback potato glazed carrot & savoury beetroot purée",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/grilled-chicken-sizzler.jpg",
+    "name": "grilled chicken sizzler",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/grilled-chicken-with-tuscan-potatoes-buttered-vegetables-&-chicken-jus.jpg",
+    "name": "grilled chicken with tuscan potatoes buttered vegetables & chicken jus",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/grilled-eggplant-salad.jpg",
+    "name": "grilled eggplant salad",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/grilled-pork-chops-with-mustard-&-sage.jpg",
+    "name": "grilled pork chops with mustard & sage",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/grilled-steaks-with-hollandaise-sauce.jpg",
+    "name": "grilled steaks with hollandaise sauce",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/hamburger.jpg",
+    "name": "hamburger",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/hash-brown-potato.jpg",
+    "name": "hash brown potato",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/hollandaise-sauce.jpg",
+    "name": "hollandaise sauce",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/kentucky-fried-chicken.jpg",
+    "name": "kentucky fried chicken",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/lamb-stew-printanière.jpg",
+    "name": "lamb stew printanière",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/mayonnaise.jpg",
+    "name": "mayonnaise",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/meat-balls (deep-fried- ketchup-glazed).jpg",
+    "name": "meat balls (deep fried ketchup glazed)",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/meatballs-with-tomato-sauce.jpg",
+    "name": "meatballs with tomato sauce",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/mexican-corn-salad (esquites-style).jpg",
+    "name": "mexican corn salad (esquites style)",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/minestrone-soup.jpg",
+    "name": "minestrone soup",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/mini-chicken-sashlics.jpg",
+    "name": "mini chicken sashlics",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/mirepoix.jpg",
+    "name": "mirepoix",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/mixed-green-julienne-salad.jpg",
+    "name": "mixed green julienne salad",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/mutton-broth.jpg",
+    "name": "mutton broth",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/niçoise-salad.jpg",
+    "name": "niçoise salad",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/omelet.jpg",
+    "name": "omelet",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/onion-rings.jpg",
+    "name": "onion rings",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/pan-seared-pork-chops-with-mustard-cream-sauce.jpg",
+    "name": "pan seared pork chops with mustard cream sauce",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/pan-seared-seabass-with-lemon-butter-beurre-blanc.jpg",
+    "name": "pan seared seabass with lemon butter beurre blanc",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/pan-seared-seabass-with-lemon-butter-sauce.jpg",
+    "name": "pan seared seabass with lemon butter sauce",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/pancakes.jpg",
+    "name": "pancakes",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/pasta-salad.jpg",
+    "name": "pasta salad",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/pineapple-cheese-&-cherry-sticks.jpg",
+    "name": "pineapple cheese & cherry sticks",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/pineapple-gazpacho.jpg",
+    "name": "pineapple gazpacho",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/poached-egg.jpg",
+    "name": "poached egg",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/poached-fish-florentine.jpg",
+    "name": "poached fish florentine",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/pomme-puree-french-mashed-potatoes.jpg",
+    "name": "pomme puree french mashed potatoes",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/potato-&-leek-soup.jpg",
+    "name": "potato & leek soup",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/potato-and-leek-soup(potage-parmentier).jpg",
+    "name": "potato and leek soup(potage parmentier)",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/potato-croquettes.jpg",
+    "name": "potato croquettes",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/potato-egg-salad.jpg",
+    "name": "potato egg salad",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/prawn-bisque.jpg",
+    "name": "prawn bisque",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/prawn-shrimp-cocktail.jpg",
+    "name": "prawn shrimp cocktail",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/roasted-white-fish-with-orange-ginger-gel.jpg",
+    "name": "roasted white fish with orange ginger gel",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/russian-salad.jpg",
+    "name": "russian salad",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/scrambled-eggs.jpg",
+    "name": "scrambled eggs",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/spaghetti-bolognese.jpg",
+    "name": "spaghetti bolognese",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/steam-fish-with-hollandaise-sauce.jpg",
+    "name": "steam fish with hollandaise sauce",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/steam-fish-with-hollandaise-sauce1.jpg",
+    "name": "steam fish with hollandaise sauce1",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/supreme-of-chicken-with-mushroom-velouté-&-Truffle-mash.jpg",
+    "name": "supreme of chicken with mushroom velouté & Truffle mash",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/tomate-sauce.jpg",
+    "name": "tomate sauce",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/vegetable-rice-salad.jpg",
+    "name": "vegetable rice salad",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/velouté-sauce.jpg",
+    "name": "velouté sauce",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/waffle.jpg",
+    "name": "waffle",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/waldorf-salad.jpg",
+    "name": "waldorf salad",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/indian/advanced-kitchen-king-masala.jpg",
+    "name": "advanced kitchen king masala",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/aloo-chaat.jpg",
+    "name": "aloo chaat",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/aloo-chop.jpg",
+    "name": "aloo chop",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/aloo-dum.jpg",
+    "name": "aloo dum",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/aloo-gobi.jpg",
+    "name": "aloo gobi",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/aloo-matar-bhaji.jpg",
+    "name": "aloo matar bhaji",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/aloo-paratha.jpg",
+    "name": "aloo paratha",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/aloo-tikki.jpg",
+    "name": "aloo tikki",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/badam-barfi.jpg",
+    "name": "badam barfi",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/baingan-bharta.jpg",
+    "name": "baingan bharta",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/balushahi.jpg",
+    "name": "balushahi",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/bengali-chenna-rasgulla.jpg",
+    "name": "bengali chenna rasgulla",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/besan-barfi.jpg",
+    "name": "besan barfi",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/bhature.jpg",
+    "name": "bhature",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/boondi-raita.jpg",
+    "name": "boondi raita",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/bread-pakoda.jpg",
+    "name": "bread pakoda",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/brown-gravy.jpg",
+    "name": "brown gravy",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/chana-masala.jpg",
+    "name": "chana masala",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/chicken-65.jpg",
+    "name": "chicken 65",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/chicken-biryani.jpg",
+    "name": "chicken biryani",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/chicken-boti-kabab.jpg",
+    "name": "chicken boti kabab",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/chicken-chettinad.jpg",
+    "name": "chicken chettinad",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/chicken-curry.jpg",
+    "name": "chicken curry",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/chicken-seekh-kabab.jpg",
+    "name": "chicken seekh kabab",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/chicken-shahi-korma.jpg",
+    "name": "chicken shahi korma",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/chicken-sorba.jpg",
+    "name": "chicken sorba",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/chicken-tandoori.jpg",
+    "name": "chicken tandoori",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/chicken-tikka.jpg",
+    "name": "chicken tikka",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/chicken-tikka-masala.jpg",
+    "name": "chicken tikka masala",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/chicken-vindaloo.jpg",
+    "name": "chicken vindaloo",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/chole-bhature.jpg",
+    "name": "chole bhature",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/churmaladoo.jpg",
+    "name": "churmaladoo",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/classic-bengali-sandesh.jpg",
+    "name": "classic bengali sandesh",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/classic-chole.jpg",
+    "name": "classic chole",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/coconut-based-gravy.jpg",
+    "name": "coconut based gravy",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/coconut-chutney.jpg",
+    "name": "coconut chutney",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/curd-rice.jpg",
+    "name": "curd rice",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/dahi-aloo.jpg",
+    "name": "dahi aloo",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/dal-makhani.jpg",
+    "name": "dal makhani",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/dal-tadka.jpg",
+    "name": "dal tadka",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/dhaniya-chutney.jpg",
+    "name": "dhaniya chutney",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/doodh-barfi.jpg",
+    "name": "doodh barfi",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/dosa.jpg",
+    "name": "dosa",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/fish-amritsari.jpg",
+    "name": "fish amritsari",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/fish-curry.jpg",
+    "name": "fish curry",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/fried-green-chili.jpg",
+    "name": "fried green chili",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/gajar-ka-halwa.jpg",
+    "name": "gajar ka halwa",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/goan-sannas.jpg",
+    "name": "goan sannas",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/gobi-masala.jpg",
+    "name": "gobi masala",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/green-gravy.jpg",
+    "name": "green gravy",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/gulab-jamun.jpg",
+    "name": "gulab jamun",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/hara-bhara-kebab.jpg",
+    "name": "hara bhara kebab",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/hyderabadi-dum-biryani.jpg",
+    "name": "hyderabadi dum biryani",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/idiyappam.jpg",
+    "name": "idiyappam",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/idli.jpg",
+    "name": "idli",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/jalebi.jpg",
+    "name": "jalebi",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/Jalebi -Instant.jpg",
+    "name": "Jalebi Instant",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/jeera-rice.jpg",
+    "name": "jeera rice",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/kachumber-salad.jpg",
+    "name": "kachumber salad",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/kadai-mushroom.jpg",
+    "name": "kadai mushroom",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/kajukatli.jpg",
+    "name": "kajukatli",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/kalakand.jpg",
+    "name": "kalakand",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/kashmiri-pulao.jpg",
+    "name": "kashmiri pulao",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/kheer.jpg",
+    "name": "kheer",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/kopra-paak.jpg",
+    "name": "kopra paak",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/kori-gassi.jpg",
+    "name": "kori gassi",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/kulfi.jpg",
+    "name": "kulfi",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/lemon-rice.jpg",
+    "name": "lemon rice",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/makhani-gravy.jpg",
+    "name": "makhani gravy",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/malai-kofta-curry.jpg",
+    "name": "malai kofta curry",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/masala-dosa.jpg",
+    "name": "masala dosa",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/matar-paneer.jpg",
+    "name": "matar paneer",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/medu-vada.jpg",
+    "name": "medu vada",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/mint-chutney.jpg",
+    "name": "mint chutney",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/mixed-vegetable-salad.jpg",
+    "name": "mixed vegetable salad",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/motichoor-ladoo.jpg",
+    "name": "motichoor ladoo",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/mulligatawny-soup.jpg",
+    "name": "mulligatawny soup",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/mutton-rogan-josh.jpg",
+    "name": "mutton rogan josh",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/mysore-pak.jpg",
+    "name": "mysore pak",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/nargisi-kofta.jpg",
+    "name": "nargisi kofta",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/neer-dosa.jpg",
+    "name": "neer dosa",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/pakoda-onion-base.jpg",
+    "name": "pakoda onion base",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/palak-paneer.jpg",
+    "name": "palak paneer",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/paneer-butter-masala.jpg",
+    "name": "paneer butter masala",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/paneer-shami-kebab.jpg",
+    "name": "paneer shami kebab",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/paneer-tikka.jpg",
+    "name": "paneer tikka",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/pani-puri-golgappa.jpg",
+    "name": "pani puri golgappa",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/pani-puri-masala.jpg",
+    "name": "pani puri masala",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/paya-sorba.jpg",
+    "name": "paya sorba",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/peda.jpg",
+    "name": "peda",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/plain-rice.jpg",
+    "name": "plain rice",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/poriyal.jpg",
+    "name": "poriyal",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/poriyal-michelin-style.jpg",
+    "name": "poriyal michelin style",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/pork-vindaloo.jpg",
+    "name": "pork vindaloo",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/puri.jpg",
+    "name": "puri",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/puri-bhaji.jpg",
+    "name": "puri bhaji",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/ragi-mudde.jpg",
+    "name": "ragi mudde",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/raita.jpg",
+    "name": "raita",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/rajma-masala.jpg",
+    "name": "rajma masala",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/rasam.jpg",
+    "name": "rasam",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/rasmalai.jpg",
+    "name": "rasmalai",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/rava-coconut-laddu.jpg",
+    "name": "rava coconut laddu",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/rava-kesari.jpg",
+    "name": "rava kesari",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/red-gravy.jpg",
+    "name": "red gravy",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/reshmi-kabab.jpg",
+    "name": "reshmi kabab",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/sambar.jpg",
+    "name": "sambar",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/samosa.jpg",
+    "name": "samosa",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/sandesh.jpg",
+    "name": "sandesh",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/seekh-kebab.jpg",
+    "name": "seekh kebab",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/shahi-tukda.jpg",
+    "name": "shahi tukda",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/signature-curry-formula.jpg",
+    "name": "signature curry formula",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/south-indian-cbg.jpg",
+    "name": "south indian cbg",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/special-fish-curry.jpg",
+    "name": "special fish curry",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/suji-halawa.jpg",
+    "name": "suji halawa",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/tandoori-chicken.jpg",
+    "name": "tandoori chicken",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/tomato-chutney.jpg",
+    "name": "tomato chutney",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/tomato-rice.jpg",
+    "name": "tomato rice",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/tomato-shorba.jpg",
+    "name": "tomato shorba",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/vegetable-cutlets.jpg",
+    "name": "vegetable cutlets",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/vegetable-jhalfrezi.jpg",
+    "name": "vegetable jhalfrezi",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/vegetable-korma.jpg",
+    "name": "vegetable korma",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/vegetable-pakoda.jpg",
+    "name": "vegetable pakoda",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/vegetable-pakoda-fritters.jpg",
+    "name": "vegetable pakoda fritters",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/vegetable-pulao.jpg",
+    "name": "vegetable pulao",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/ven-pongal.jpg",
+    "name": "ven pongal",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/white-gravy.jpg",
+    "name": "white gravy",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/white-gravy-cc.jpg",
+    "name": "white gravy cc",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/white-gravy-for-paneer-or-chicken.jpg",
+    "name": "white gravy for paneer or chicken",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/yellow-gravy.jpg",
+    "name": "yellow gravy",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indian/yellow-gravy-ybg.jpg",
+    "name": "yellow gravy ybg",
+    "category": "indian"
+  },
+  {
+    "src": "/cookbook/images/indo-chinese/butter-garlic-chicken.jpg",
+    "name": "butter garlic chicken",
+    "category": "indo-chinese"
+  },
+  {
+    "src": "/cookbook/images/indo-chinese/chicken-manchow-soup.jpg",
+    "name": "chicken manchow soup",
+    "category": "indo-chinese"
+  },
+  {
+    "src": "/cookbook/images/indo-chinese/manchow-soup.jpg",
+    "name": "manchow soup",
+    "category": "indo-chinese"
+  },
+  {
+    "src": "/cookbook/images/indo-chinese/potato-chili.jpg",
+    "name": "potato chili",
+    "category": "indo-chinese"
+  },
+  {
+    "src": "/cookbook/images/indo-chinese/vegetable-manchow-soup.jpg",
+    "name": "vegetable manchow soup",
+    "category": "indo-chinese"
+  },
+  {
+    "src": "/cookbook/images/italian/caprese-salad.jpg",
+    "name": "caprese salad",
+    "category": "italian"
+  },
+  {
+    "src": "/cookbook/images/italian/chicken-cacciatore.jpg",
+    "name": "chicken cacciatore",
+    "category": "italian"
+  },
+  {
+    "src": "/cookbook/images/italian/chicken-chili.jpg",
+    "name": "chicken chili",
+    "category": "italian"
+  },
+  {
+    "src": "/cookbook/images/italian/chicken-parmigiana.jpg",
+    "name": "chicken parmigiana",
+    "category": "italian"
+  },
+  {
+    "src": "/cookbook/images/italian/chicken-piccata.jpg",
+    "name": "chicken piccata",
+    "category": "italian"
+  },
+  {
+    "src": "/cookbook/images/italian/enriched-pizza-dough.jpg",
+    "name": "enriched pizza dough",
+    "category": "italian"
+  },
+  {
+    "src": "/cookbook/images/italian/fettuccine-afredo-sauce.jpg",
+    "name": "fettuccine afredo sauce",
+    "category": "italian"
+  },
+  {
+    "src": "/cookbook/images/italian/fettuccine-with-basil-pesto.jpg",
+    "name": "fettuccine with basil pesto",
+    "category": "italian"
+  },
+  {
+    "src": "/cookbook/images/italian/fresh-pasta-dough.jpg",
+    "name": "fresh pasta dough",
+    "category": "italian"
+  },
+  {
+    "src": "/cookbook/images/italian/hawaiian-pizza.jpg",
+    "name": "hawaiian pizza",
+    "category": "italian"
+  },
+  {
+    "src": "/cookbook/images/italian/italian-seasoning.jpg",
+    "name": "italian seasoning",
+    "category": "italian"
+  },
+  {
+    "src": "/cookbook/images/italian/mac-and-cheese.jpg",
+    "name": "mac and cheese",
+    "category": "italian"
+  },
+  {
+    "src": "/cookbook/images/italian/mushroom-ravioli-with-cream-sauce.jpg",
+    "name": "mushroom ravioli with cream sauce",
+    "category": "italian"
+  },
+  {
+    "src": "/cookbook/images/italian/pizza-alla-funghi.jpg",
+    "name": "pizza alla funghi",
+    "category": "italian"
+  },
+  {
+    "src": "/cookbook/images/italian/pizza-dough.jpg",
+    "name": "pizza dough",
+    "category": "italian"
+  },
+  {
+    "src": "/cookbook/images/italian/pizza-margherita.jpg",
+    "name": "pizza margherita",
+    "category": "italian"
+  },
+  {
+    "src": "/cookbook/images/italian/pizza-napoletana.jpg",
+    "name": "pizza napoletana",
+    "category": "italian"
+  },
+  {
+    "src": "/cookbook/images/italian/pizza-sauce.jpg",
+    "name": "pizza sauce",
+    "category": "italian"
+  },
+  {
+    "src": "/cookbook/images/italian/poulet-à-la-pizza.jpg",
+    "name": "poulet à la pizza",
+    "category": "italian"
+  },
+  {
+    "src": "/cookbook/images/italian/spaghetti-aglio-e-olio.jpg",
+    "name": "spaghetti aglio e olio",
+    "category": "italian"
+  },
+  {
+    "src": "/cookbook/images/italian/spaghetti-carbonara.jpg",
+    "name": "spaghetti carbonara",
+    "category": "italian"
+  },
+  {
+    "src": "/cookbook/images/italian/tomato-sauce.jpg",
+    "name": "tomato sauce",
+    "category": "italian"
+  },
+  {
+    "src": "/cookbook/images/mexican/chicken-enchiladas.jpg",
+    "name": "chicken enchiladas",
+    "category": "mexican"
+  },
+  {
+    "src": "/cookbook/images/mexican/chicken-fajitas.jpg",
+    "name": "chicken fajitas",
+    "category": "mexican"
+  },
+  {
+    "src": "/cookbook/images/mexican/chicken-quesadillas.jpg",
+    "name": "chicken quesadillas",
+    "category": "mexican"
+  },
+  {
+    "src": "/cookbook/images/mexican/chicken-tacos.jpg",
+    "name": "chicken tacos",
+    "category": "mexican"
+  },
+  {
+    "src": "/cookbook/images/mexican/chimichanga.jpg",
+    "name": "chimichanga",
+    "category": "mexican"
+  },
+  {
+    "src": "/cookbook/images/mexican/classic-loaded-nachos.jpg",
+    "name": "classic loaded nachos",
+    "category": "mexican"
+  },
+  {
+    "src": "/cookbook/images/mexican/corn-tortillas.jpg",
+    "name": "corn tortillas",
+    "category": "mexican"
+  },
+  {
+    "src": "/cookbook/images/mexican/entomatado-de-pollo.jpg",
+    "name": "entomatado de pollo",
+    "category": "mexican"
+  },
+  {
+    "src": "/cookbook/images/mexican/flour-tortillas.jpg",
+    "name": "flour tortillas",
+    "category": "mexican"
+  },
+  {
+    "src": "/cookbook/images/mexican/guacamole.jpg",
+    "name": "guacamole",
+    "category": "mexican"
+  },
+  {
+    "src": "/cookbook/images/mexican/loaded-nachos.jpg",
+    "name": "loaded nachos",
+    "category": "mexican"
+  },
+  {
+    "src": "/cookbook/images/mexican/mexican-chicken-salad.jpg",
+    "name": "mexican chicken salad",
+    "category": "mexican"
+  },
+  {
+    "src": "/cookbook/images/mexican/mexican-chopped-salad.jpg",
+    "name": "mexican chopped salad",
+    "category": "mexican"
+  },
+  {
+    "src": "/cookbook/images/mexican/mexican-rice.jpg",
+    "name": "mexican rice",
+    "category": "mexican"
+  },
+  {
+    "src": "/cookbook/images/mexican/mushroom-burrito.jpg",
+    "name": "mushroom burrito",
+    "category": "mexican"
+  },
+  {
+    "src": "/cookbook/images/mexican/mushroom-tostadas.jpg",
+    "name": "mushroom tostadas",
+    "category": "mexican"
+  },
+  {
+    "src": "/cookbook/images/mexican/nachos-with-corn-salsa.jpg",
+    "name": "nachos with corn salsa",
+    "category": "mexican"
+  },
+  {
+    "src": "/cookbook/images/mexican/nachos-with-Fresh-tomato-salsa.jpg",
+    "name": "nachos with Fresh tomato salsa",
+    "category": "mexican"
+  },
+  {
+    "src": "/cookbook/images/mexican/paneer-enchiladas.jpg",
+    "name": "paneer enchiladas",
+    "category": "mexican"
+  },
+  {
+    "src": "/cookbook/images/mexican/salsa-roja.jpg",
+    "name": "salsa roja",
+    "category": "mexican"
+  },
+  {
+    "src": "/cookbook/images/mexican/salsa-verde.jpg",
+    "name": "salsa verde",
+    "category": "mexican"
+  },
+  {
+    "src": "/cookbook/images/mexican/sour-cream.jpg",
+    "name": "sour cream",
+    "category": "mexican"
+  },
+  {
+    "src": "/cookbook/images/mexican/spicy-beans-with-tortilla-chips.jpg",
+    "name": "spicy beans with tortilla chips",
+    "category": "mexican"
+  },
+  {
+    "src": "/cookbook/images/mexican/tortilla-chips.jpg",
+    "name": "tortilla chips",
+    "category": "mexican"
+  },
+  {
+    "src": "/cookbook/images/nepali/buff-steamed-momo.jpg",
+    "name": "buff steamed momo",
+    "category": "nepali"
+  },
+  {
+    "src": "/cookbook/images/nepali/chicken-kurkure.jpg",
+    "name": "chicken kurkure",
+    "category": "nepali"
+  },
+  {
+    "src": "/cookbook/images/nepali/jeri.jpg",
+    "name": "jeri",
+    "category": "nepali"
+  },
+  {
+    "src": "/cookbook/images/nepali/jhol-momo.jpg",
+    "name": "jhol momo",
+    "category": "nepali"
+  },
+  {
+    "src": "/cookbook/images/nepali/lal-mohan.jpg",
+    "name": "lal mohan",
+    "category": "nepali"
+  },
+  {
+    "src": "/cookbook/images/nepali/malpuwa.jpg",
+    "name": "malpuwa",
+    "category": "nepali"
+  },
+  {
+    "src": "/cookbook/images/nepali/mustang-aloo.jpg",
+    "name": "mustang aloo",
+    "category": "nepali"
+  },
+  {
+    "src": "/cookbook/images/nepali/ultimate-restaurant-style-chicken-kurkure.jpg",
+    "name": "ultimate restaurant style chicken kurkure",
+    "category": "nepali"
+  },
+  {
+    "src": "/cookbook/images/spanish/churros.jpg",
+    "name": "churros",
+    "category": "spanish"
+  },
+  {
+    "src": "/cookbook/images/thai/fresh-thai-spring-rolls.jpg",
+    "name": "fresh thai spring rolls",
+    "category": "thai"
+  },
+  {
+    "src": "/cookbook/images/thai/gaeng-garee.jpg",
+    "name": "gaeng garee",
+    "category": "thai"
+  },
+  {
+    "src": "/cookbook/images/thai/gai-pad-khing.jpg",
+    "name": "gai pad khing",
+    "category": "thai"
+  },
+  {
+    "src": "/cookbook/images/thai/gai-thod.jpg",
+    "name": "gai thod",
+    "category": "thai"
+  },
+  {
+    "src": "/cookbook/images/thai/hokkien-mee.jpg",
+    "name": "hokkien mee",
+    "category": "thai"
+  },
+  {
+    "src": "/cookbook/images/thai/khao-moo-daeng.jpg",
+    "name": "khao moo daeng",
+    "category": "thai"
+  },
+  {
+    "src": "/cookbook/images/thai/khao-pad-sapparod.jpg",
+    "name": "khao pad sapparod",
+    "category": "thai"
+  },
+  {
+    "src": "/cookbook/images/thai/khao-soi-kai.jpg",
+    "name": "khao soi kai",
+    "category": "thai"
+  },
+  {
+    "src": "/cookbook/images/thai/nam-prik-gaeng-daeng.jpg",
+    "name": "nam prik gaeng daeng",
+    "category": "thai"
+  },
+  {
+    "src": "/cookbook/images/thai/nam-prik-gaeng-kiew-wan.jpg",
+    "name": "nam prik gaeng kiew wan",
+    "category": "thai"
+  },
+  {
+    "src": "/cookbook/images/thai/pad-thai.jpg",
+    "name": "pad thai",
+    "category": "thai"
+  },
+  {
+    "src": "/cookbook/images/thai/phat-kaphrao.jpg",
+    "name": "phat kaphrao",
+    "category": "thai"
+  },
+  {
+    "src": "/cookbook/images/thai/por-pia-tod.jpg",
+    "name": "por pia tod",
+    "category": "thai"
+  },
+  {
+    "src": "/cookbook/images/thai/thai-chicken-satay-with-peanut-sauce.jpg",
+    "name": "thai chicken satay with peanut sauce",
+    "category": "thai"
+  },
+  {
+    "src": "/cookbook/images/thai/thai-red-curry-paste-recipe.jpg",
+    "name": "thai red curry paste recipe",
+    "category": "thai"
+  },
+  {
+    "src": "/cookbook/images/thai/thai-sweet-eggplant-and-oyster-mushroom-stir-fry.jpg",
+    "name": "thai sweet eggplant and oyster mushroom stir fry",
+    "category": "thai"
+  },
+  {
+    "src": "/cookbook/images/thai/tofu-larb.jpg",
+    "name": "tofu larb",
+    "category": "thai"
+  },
+  {
+    "src": "/cookbook/images/thai/tom-kha-gai.jpg",
+    "name": "tom kha gai",
+    "category": "thai"
+  },
+  {
+    "src": "/cookbook/images/thai/tom-yam-kai.jpg",
+    "name": "tom yam kai",
+    "category": "thai"
+  },
+  {
+    "src": "/cookbook/images/thai/yellow-curry.jpg",
+    "name": "yellow curry",
+    "category": "thai"
+  },
+  {
+    "src": "/cookbook/images/turkish/baklava.jpg",
+    "name": "baklava",
+    "category": "turkish"
+  },
+  {
+    "src": "/cookbook/images/turkish/hunkar-begendi.jpg",
+    "name": "hunkar begendi",
+    "category": "turkish"
+  },
+  {
+    "src": "/cookbook/images/turkish/tulumba.jpg",
+    "name": "tulumba",
+    "category": "turkish"
+  }
+]
