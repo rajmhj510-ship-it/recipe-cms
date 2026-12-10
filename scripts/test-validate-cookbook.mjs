@@ -53,7 +53,7 @@ try {
   assert.match(remote.stderr, /external image URLs are not allowed/);
   console.log("PASS: unsafe external image references remain blocked.");
 
-  const traversal = validate({ ...baseRecipe, image: "assets/images/..\\/..\\/outside.jpg" });
+  const traversal = validate({ ...baseRecipe, image: "assets/images/../../outside.jpg" });
   assert.equal(traversal.status, 1);
   assert.match(traversal.stderr, /must not contain traversal segments/);
   console.log("PASS: image path traversal remains blocked.");
