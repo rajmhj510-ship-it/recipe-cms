@@ -3,8 +3,8 @@ import path from "node:path";
 
 const root = path.resolve(process.cwd(), "content/cookbook/data");
 const write = process.argv.includes("--write");
-const heatWords = /\\b(bake|roast|fry|deep[- ]?fry|simmer|boil|grill|broil|steam|poach|sear|saute|sauté|toast|cook|pressure cook|air[- ]?fry|microwave)\\b/i;
-const passiveWords = /\\b(soak|marinat|refrigerat|chill|cool|rest|rise|proof|ferment|drain|stand|overnight|for best results)\\b/i;
+const heatWords = /\b(bake|roast|fry|deep[- ]?fry|simmer|boil|grill|broil|steam|poach|sear|saute|sauté|toast|cook|pressure cook|air[- ]?fry|microwave)\b/i;
+const passiveWords = /\b(soak|marinat|refrigerat|chill|cool|rest|rise|proof|ferment|drain|stand|overnight|for best results)\b/i;
 
 function collectJson(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
@@ -17,10 +17,10 @@ function collectJson(dir) {
 function minutesIn(text) {
   const value = String(text).toLowerCase();
   let total = 0;
-  for (const match of value.matchAll(/(\\d+(?:\\.\\d+)?)\\s*(hours?|hrs?|hr|h)\\b/g)) {
+  for (const match of value.matchAll(/(\d+(?:\.\d+)?)\s*(hours?|hrs?|hr|h)\b/g)) {
     total += Math.round(Number(match[1]) * 60);
   }
-  for (const match of value.matchAll(/(\\d+(?:\\.\\d+)?)\\s*(minutes?|mins?|min|m)\\b/g)) {
+  for (const match of value.matchAll(/(\d+(?:\.\d+)?)\s*(minutes?|mins?|min|m)\b/g)) {
     total += Math.round(Number(match[1]));
   }
   return total;
@@ -111,7 +111,7 @@ for (const file of collectJson(root)) {
   recipe.timeIsEstimated = true;
 
   if (write) {
-    fs.writeFileSync(file, JSON.stringify(recipe, null, 2) + "\\n");
+    fs.writeFileSync(file, JSON.stringify(recipe, null, 2) + "\n");
     updated++;
   }
 }
