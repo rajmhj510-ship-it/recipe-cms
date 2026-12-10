@@ -1,0 +1,35 @@
+name: Review and safely clean cookbook JSON
+
+on:
+  push:
+    branches:
+      - feat/estimated-recipe-prep-cook-times
+
+permissions:
+  contents: write
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out feature branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Audit and apply safe mechanical cleanup
+        run: node scripts/review-cookbook-data.mjs --fix
+      - name: Commit safe cleanup and review report
+        run: |
+          if [ -z "$(git status --porcelain -- content/cookbook/data docs/cookbook-data-review.md)" ]; then
+            echo "No safe cleanup or report changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/cookbook/data docs/cookbook-data-review.md
+          git commit -m "chore: clean and audit cookbook recipe data"
+          git push
