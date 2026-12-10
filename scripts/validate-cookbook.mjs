@@ -74,29 +74,30 @@ function validateImage(image, file) {
 }
 
 function validateSections(value, field, file, childField) {
-  if (value === undefined) return;
-  if (!Array.isArray(value)) {
-    errors.push(`${path.relative(process.cwd(), file)}: "${field}" must be an array`);
+  const label = path.relative(process.cwd(), file);
+  if (!Array.isArray(value) || value.length === 0) {
+    errors.push(`${label}: "${field}" must be a non-empty array`);
     return;
   }
 
   value.forEach((section, index) => {
     if (!section || typeof section !== "object" || Array.isArray(section)) {
-      errors.push(`${path.relative(process.cwd(), file)}: "${field}[${index}]" must be an object`);
+      errors.push(`${label}: "${field}[${index}]" must be an object`);
       return;
     }
-    if (section[childField] !== undefined && !Array.isArray(section[childField])) {
-      errors.push(`${path.relative(process.cwd(), file)}: "${field}[${index}].${childField}" must be an array`);
+    if (typeof section.title !== "string" || !section.title.trim()) {
+      errors.push(`${label}: "${field}[${index}].title" must be a non-empty string`);
+    }
+    if (!Array.isArray(section[childField]) || section[childField].length === 0) {
+      errors.push(`${label}: "${field}[${index}].${childField}" must be a non-empty array`);
       return;
     }
-    if (Array.isArray(section[childField])) {
-      section[childField].forEach((item, itemIndex) => {
-        const valid = typeof item === "string" && item.trim().length > 0;
-        if (!valid) {
-          errors.push(`${path.relative(process.cwd(), file)}: "${field}[${index}].${childField}[${itemIndex}]" must be a non-empty string`);
-        }
-      });
-    }
+    section[childField].forEach((item, itemIndex) => {
+      const valid = typeof item === "string" && item.trim().length > 0;
+      if (!valid) {
+        errors.push(`${label}: "${field}[${index}].${childField}[${itemIndex}]" must be a non-empty string`);
+      }
+    });
   });
 }
 
