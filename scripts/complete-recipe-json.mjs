@@ -36,17 +36,17 @@ function stepList(recipe) {
 }
 function cleanIngredient(raw) {
   let value = String(raw).trim();
-  const range = /^[\\d¼½¾⅓⅔⅛⅜⅝⅞]+\\s*[–—-]\\s*[\\d¼½¾⅓⅔⅛⅜⅝⅞]+\\s*/u;
-  value = value.replace(range, "").replace(/^\\s*[\\d¼½¾⅓⅔⅛⅜⅝⅞]+(?:[./][\\d¼½¾⅓⅔⅛⅜⅝⅞]+)?\\s*/u, "");
+  const quantity = /^\\s*(?:\\d+(?:\\.\\d+)?(?:\\s*\\/\\s*\\d+)?|[¼½¾⅓⅔⅛⅜⅝⅞]+)(?:\\s*[–—-]\\s*(?:\\d+(?:\\.\\d+)?|[¼½¾⅓⅔⅛⅜⅝⅞]+))?\\s*(?:cups?|tbsp|tablespoons?|tsp|teaspoons?|kg|g|grams?|ml|litres?|liters?|oz|lbs?|pounds?)?\\s*/iu;
+  value = value.replace(quantity, "");
   const parts = value.split(/\\s+[–—]\\s+/);
-  if (parts.length > 1 && /^(?:\\d|to taste|as needed|for serving)/i.test(parts.slice(1).join(" — ").trim())) {
+  if (parts.length > 1 && /^(?:\\d|to taste|as needed|for serving|for garnish)/i.test(parts.slice(1).join(" — ").trim())) {
     value = parts[0];
   }
   value = value
-    .replace(/^\\s*(?:cups?|tbsp|tablespoons?|tsp|teaspoons?|kg|g|grams?|ml|litres?|liters?|oz|lbs?|pounds?)\\s+/i, "")
-    .replace(/^\\s*(?:(?:small|medium|large|fresh|dried|whole|boneless|skinless)\\s+)*(?:cloves?|slices?|pieces?|stalks?|sprigs?|bunches?|heads?|medium|small|large)\\s+/i, "")
     .replace(/\\([^)]*\\)/g, "")
     .replace(/,.*$/, "")
+    .replace(/^\\s*(?:(?:small|medium|large|fresh|dried|whole|boneless|skinless)\\s+)*(?:cloves?|slices?|pieces?|stalks?|sprigs?|bunches?|heads?|medium|small|large)\\s+/i, "")
+    .replace(/^\\s*(?:small|medium|large|fresh|dried|whole|boneless|skinless)\\s+/i, "")
     .replace(/\\s+/g, " ")
     .trim()
     .replace(/^[,;: -]+|[,;: -]+$/g, "");
@@ -65,7 +65,9 @@ function generatedDescription(recipe) {
   }
   if (!names.length) return null;
   const steps = stepList(recipe).join(" ").toLowerCase();
+  const title = recipe.title.toLowerCase();
   const methods = [
+    ["kneading and proofing", /knead|proof|ferment|rise/],
     ["stir-frying", /stir[- ]?fry|wok/],
     ["simmering", /simmer|stew/],
     ["roasting", /roast/],
@@ -75,21 +77,23 @@ function generatedDescription(recipe) {
     ["frying", /deep[- ]?fry|shallow fry|fry/],
     ["boiling", /boil/],
     ["infusing", /infus/],
-    ["kneading and proofing", /knead|proof|rise/],
     ["blending or pounding", /blend|puree|pound/],
     ["marinating", /marinat/],
-    ["mixing and chilling", /chill|refrigerat/],
+    ["mixing", /mix|combine|whisk/],
   ];
-  const method = methods.find(([, pattern]) => pattern.test(steps))?.[0] || "combining and seasoning";
+  const method = title.includes("dough") && /knead|proof|ferment|rise/.test(steps)
+    ? "kneading and proofing"
+    : methods.find(([, pattern]) => pattern.test(steps))?.[0] || "combining and seasoning";
   const list = names.length === 1 ? names[0] :
     names.length === 2 ? names.join(" and ") :
     names[0] + ", " + names[1] + ", and " + names[2];
   const category = typeof recipe.category === "string" && recipe.category.trim()
     ? recipe.category.trim()
     : "regional";
-  return recipe.title + " is a " + category +
-    " recipe featuring " + list + ". The preparation centers on " + method +
-    " the ingredients, following the method described in the recipe.";
+  const article = /^[aeiou]/i.test(category) ? "an" : "a";
+  return recipe.title + " is " + article + " " + category +
+    " recipe featuring " + list + ". The method centers on " + method +
+    " to develop the dish's flavor and texture.";
 }
 
 function inferDifficulty(recipe) {
