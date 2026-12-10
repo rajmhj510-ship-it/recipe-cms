@@ -1,4 +1,3 @@
-import Image from "next/image";
 import NewsletterForm from "./NewsletterForm";
 import FeaturedCarousel from "./FeaturedCarousel";
 import Link from "next/link";
@@ -6,6 +5,7 @@ import { prisma } from "../lib/prisma";
 import HomeSearch from "./HomeSearch";
 import PublicHeader from "./components/PublicHeader";
 import PublicFooter from "./components/PublicFooter";
+import RecipeImage from "./components/RecipeImage";
 
 export const dynamic = "force-dynamic";
 
@@ -104,11 +104,7 @@ export default async function Home() {
               {featuredRecipes.map((recipe) => (
                 <Link href={`/recipes/${recipe.slug}`} key={recipe.id} className="group overflow-hidden rounded-2xl border border-gray-200/80 bg-white shadow-[0_8px_30px_rgba(17,24,39,0.06)] transition duration-300 hover:-translate-y-1 hover:shadow-xl">
                   <div className="aspect-[4/3] overflow-hidden bg-gray-100">
-                    {recipe.image ? (
-                      <Image src={recipe.image} alt={recipe.title} width={800} height={600} unoptimized={!recipe.image.startsWith("/")} className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
-                    ) : (
-                      <div className="flex h-full items-center justify-center text-xs text-gray-400">No image</div>
-                    )}
+                    <RecipeImage src={recipe.image} alt={recipe.title} width={800} height={600} className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
                   </div>
                   <div className="p-2 sm:p-3">
                     {recipe.category && <p className="text-[10px] font-semibold text-orange-600 sm:text-xs">{recipe.category.name}</p>}
@@ -142,11 +138,7 @@ export default async function Home() {
                   className="group flex min-w-0 overflow-hidden rounded-2xl border border-gray-200/80 bg-white shadow-[0_8px_30px_rgba(17,24,39,0.05)] transition duration-300 hover:-translate-y-1 hover:shadow-xl"
                 >
                   <div className="h-28 w-28 shrink-0 overflow-hidden bg-gray-100 sm:h-32 sm:w-32">
-                    {recipe.image ? (
-                      <Image src={recipe.image} alt={recipe.title} width={128} height={128} unoptimized={!recipe.image.startsWith("/")} className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
-                    ) : (
-                      <div className="flex h-full items-center justify-center text-xs text-gray-400">No image</div>
-                    )}
+                    <RecipeImage src={recipe.image} alt={recipe.title} width={128} height={128} className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
                   </div>
                   <div className="min-w-0 p-4">
                     {recipe.category && <p className="text-xs font-semibold text-orange-600">{recipe.category.name}</p>}
