@@ -103,7 +103,7 @@ for (const file of recipeFiles()) {
   for (const field of ["prepTime", "cookTime"]) {
     if (!Number.isInteger(recipe[field]) || recipe[field] < 0) {
       note(file, "review", "invalid-minute-value", field + "=" + String(recipe[field]));
-    } else if (recipe[field] > 240) {
+    } else if (recipe[field] > 180) {
       note(file, "review", "unusually-high-active-time", field + "=" + recipe[field] + " minutes");
     }
   }
@@ -182,6 +182,9 @@ for (const file of recipeFiles()) {
   }
 
   if (typeof recipe.image === "string" && recipe.image) {
+    if (recipe.image.endsWith("placeholder.png")) {
+      note(file, "review", "placeholder-image", recipe.image);
+    }
     const normalized = recipe.image.replace(/\\/g, "/").replace(/^\/+/, "");
     const relative = normalized.startsWith("assets/images/") ? normalized.slice("assets/images/".length) : normalized;
     const imagePath = path.resolve(imageRoot, relative);
@@ -228,7 +231,7 @@ const report = [
   "",
   "## Review policy",
   "",
-  "Only mechanical cleanup is applied: whitespace normalization, standard difficulty capitalization, removal of blank/placeholder list items, exact duplicate list items within one section, and empty optional sections. Missing recipe facts, questionable timing values, duplicate recipe records, and broken image references are reported rather than guessed or silently rewritten.",
+  "The completion pass fills missing descriptions from the recipe's own ingredients and method, estimates missing difficulty from recipe complexity, fills missing total-time strings from explicitly estimated prep/cook values, normalizes numeric source IDs, removes colliding IDs, and corrects image paths only when a matching repository image exists. Mechanical cleanup handles whitespace, difficulty capitalization, blank/placeholder list items, exact duplicate list items within one section, and empty optional sections. Remaining content gaps, unusually long active-time estimates, and placeholder photography are reported rather than silently guessed.",
   "",
 ];
 const reportPath = path.resolve("docs/cookbook-data-review.md");
