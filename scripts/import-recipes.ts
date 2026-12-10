@@ -198,7 +198,7 @@ async function main() {
             const categoryName = typeof recipe.category === "string" && recipe.category.trim()
               ? recipe.category.trim()
               : cuisineDirectory && cuisineDirectory !== "."
-                ? cuisineDirectory.replace(/[-_]+/g, " ").replace(/\\b\\w/g, (letter) => letter.toUpperCase())
+                ? cuisineDirectory.replace(/[-_]+/g, " ").replace(/\b\w/g, (letter) => letter.toUpperCase())
                 : "Uncategorized";
             const categorySlug = makeSlug(categoryName);
   
