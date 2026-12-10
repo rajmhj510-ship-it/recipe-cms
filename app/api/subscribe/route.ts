@@ -1,44 +1,36 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
+import { checkRateLimit, clearRateLimit } from "@/lib/rate-limit";
 
-const WINDOW_MS = 10 * 60 * 1000;
-const MAX_ATTEMPTS = 10;
-const attempts = new Map<string, { count: number; resetAt: number }>();
-const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-function clientKey(request: Request) {
-  const forwarded = request.headers.get("x-forwarded-for");
-  return (
-    forwarded?.split(",")[0]?.trim() ||
-    request.headers.get("x-real-ip") ||
-    "unknown"
-  );
-}
-
-function rateLimited(key: string) {
-  const now = Date.now();
-  const current = attempts.get(key);
-
-  if (!current || current.resetAt <= now) {
-    attempts.set(key, { count: 1, resetAt: now + WINDOW_MS });
-    return false;
-  }
-
-  current.count += 1;
-  return current.count > MAX_ATTEMPTS;
-}
+const emailRegex = /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/;
 
 export async function POST(request: Request) {
-  const key = clientKey(request);
+  let rateLimit: Awaited<ReturnType<typeof checkRateLimit>>;
 
-  if (rateLimited(key)) {
+  try {
+    rateLimit = await checkRateLimit(request, {
+      scope: "subscribe",
+      maxAttempts: 10,
+      windowMs: 10 * 60 * 1000,
+    });
+  } catch {
+    return NextResponse.json(
+      { error: "Subscriptions temporarily unavailable. Please try again later." },
+      {
+        status: 503,
+        headers: { "Cache-Control": "no-store", "Retry-After": "30" },
+      },
+    );
+  }
+
+  if (rateLimit.limited) {
     return NextResponse.json(
       { error: "Too many subscription attempts. Please try again later." },
       {
         status: 429,
         headers: {
           "Cache-Control": "no-store",
-          "Retry-After": "600",
+          "Retry-After": String(rateLimit.retryAfterSeconds),
         },
       },
     );
@@ -75,7 +67,11 @@ export async function POST(request: Request) {
       data: { email },
     });
 
-    attempts.delete(key);
+    try {
+      await clearRateLimit(request, "subscribe");
+    } catch {
+      // Subscription success must not depend on counter cleanup.
+    }
 
     return NextResponse.json(
       { message: "Thanks for subscribing!" },
