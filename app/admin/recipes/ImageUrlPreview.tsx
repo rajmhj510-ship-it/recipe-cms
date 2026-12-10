@@ -1,19 +1,45 @@
 "use client";
 
 import Image from "next/image";
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { isValidRecipeImage } from "@/lib/recipe-image";
+import type { CookbookImage } from "@/lib/cookbook-images";
 
 type ImageUrlPreviewProps = {
   defaultValue: string;
+  cookbookImages: CookbookImage[];
 };
 
 export default function ImageUrlPreview({
   defaultValue,
+  cookbookImages,
 }: ImageUrlPreviewProps) {
   const [imageUrl, setImageUrl] = useState(defaultValue);
+  const [search, setSearch] = useState("");
+  const [category, setCategory] = useState("all");
   const trimmedImageUrl = imageUrl.trim();
   const isValidImage = !trimmedImageUrl || isValidRecipeImage(trimmedImageUrl);
+
+  const categories = useMemo(
+    () => [...new Set(cookbookImages.map((image) => image.category))].sort(),
+    [cookbookImages],
+  );
+
+  const filteredImages = useMemo(() => {
+    const normalizedSearch = search.trim().toLowerCase();
+
+    return cookbookImages.filter((image) => {
+      const matchesCategory = category === "all" || image.category === category;
+      const matchesSearch =
+        !normalizedSearch ||
+        image.name.toLowerCase().includes(normalizedSearch) ||
+        image.category.toLowerCase().includes(normalizedSearch);
+
+      return matchesCategory && matchesSearch;
+    });
+  }, [cookbookImages, category, search]);
+
+  const visibleImages = filteredImages.slice(0, 48);
 
   return (
     <div>
@@ -40,8 +66,8 @@ export default function ImageUrlPreview({
       />
 
       <p id="image-help" className="mt-2 text-sm text-gray-500">
-        Use an HTTP(S) image URL or a local path such as
-        /cookbook/images/recipe-name.jpg.
+        Use an HTTP(S) image URL, enter a local path, or choose an image from the
+        cookbook library.
       </p>
 
       {!isValidImage && (
@@ -75,6 +101,83 @@ export default function ImageUrlPreview({
           Remove image
         </button>
       )}
+
+      <details className="mt-5 rounded-xl border border-gray-200 bg-gray-50 p-4">
+        <summary className="cursor-pointer font-semibold text-gray-900">
+          Browse cookbook images ({cookbookImages.length})
+        </summary>
+
+        <div className="mt-4 space-y-3">
+          <div className="grid gap-3 sm:grid-cols-[1fr_200px]">
+            <div>
+              <label htmlFor="cookbook-image-search" className="sr-only">
+                Search cookbook images
+              </label>
+              <input
+                id="cookbook-image-search"
+                type="search"
+                value={search}
+                onChange={(event) => setSearch(event.target.value)}
+                placeholder="Search image names..."
+                className="w-full rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-gray-900"
+              />
+            </div>
+            <div>
+              <label htmlFor="cookbook-image-category" className="sr-only">
+                Filter cookbook images by category
+              </label>
+              <select
+                id="cookbook-image-category"
+                value={category}
+                onChange={(event) => setCategory(event.target.value)}
+                className="w-full rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-gray-900"
+              >
+                <option value="all">All cuisines</option>
+                {categories.map((item) => (
+                  <option key={item} value={item}>
+                    {item.replace(/-/g, " ").replace(/\b\w/g, (letter) => letter.toUpperCase())}
+                  </option>
+                ))}
+              </select>
+            </div>
+          </div>
+
+          <p className="text-xs text-gray-500" aria-live="polite">
+            {filteredImages.length === 0
+              ? "No matching cookbook images."
+              : `Showing ${visibleImages.length} of ${filteredImages.length} matching images. Select a thumbnail to use it.`}
+          </p>
+
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4">
+            {visibleImages.map((image) => (
+              <button
+                key={image.src}
+                type="button"
+                onClick={() => setImageUrl(image.src)}
+                aria-label={`Use ${image.name} image`}
+                aria-pressed={trimmedImageUrl === image.src}
+                className={`overflow-hidden rounded-lg border bg-white text-left transition hover:border-gray-500 focus:outline-none focus:ring-2 focus:ring-orange-500 ${
+                  trimmedImageUrl === image.src
+                    ? "border-orange-600 ring-2 ring-orange-200"
+                    : "border-gray-200"
+                }`}
+              >
+                <Image
+                  src={image.src}
+                  alt=""
+                  width={240}
+                  height={150}
+                  className="aspect-[4/3] w-full object-cover"
+                  loading="lazy"
+                />
+                <span className="block truncate px-2 py-2 text-xs font-medium text-gray-800">
+                  {image.name}
+                </span>
+              </button>
+            ))}
+          </div>
+        </div>
+      </details>
     </div>
   );
 }
