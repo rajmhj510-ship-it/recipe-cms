@@ -6,6 +6,8 @@ on:
       - feat/estimated-recipe-prep-cook-times
     paths:
       - content/cookbook/data/**
+      - scripts/complete-recipe-json.mjs
+      - scripts/review-cookbook-data.mjs
 
 permissions:
   contents: write
