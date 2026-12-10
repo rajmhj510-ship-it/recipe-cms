@@ -1,8 +1,8 @@
 "use client";
 
-import Image from "next/image";
 import { useMemo, useState } from "react";
 import Link from "next/link";
+import RecipeImage from "./components/RecipeImage";
 
 type Recipe = {
   id: number;
@@ -112,11 +112,7 @@ export default function RecipeListSearch({
               href={"/recipes/" + recipe.slug}
               className="group block overflow-hidden rounded-xl bg-white shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-lg"
             >
-              {recipe.image ? (
-                <Image src={recipe.image} alt={recipe.title} width={800} height={600} unoptimized={!recipe.image.startsWith("/")} className="h-56 w-full object-cover" />
-              ) : (
-                <div className="flex h-56 items-center justify-center bg-gray-200 text-gray-500">No image</div>
-              )}
+              <RecipeImage src={recipe.image} alt={recipe.title} width={800} height={600} className="h-56 w-full object-cover" />
               <div className="p-6">
                 <div className="flex items-center justify-between gap-3">
                   {recipe.category ? (

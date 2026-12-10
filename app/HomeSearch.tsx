@@ -1,8 +1,8 @@
 "use client";
 
-import Image from "next/image";
 import { useState } from "react";
 import Link from "next/link";
+import RecipeImage from "./components/RecipeImage";
 
 type Recipe = {
   id: number;
@@ -84,13 +84,7 @@ export default function HomeSearch({ recipes }: { recipes: Recipe[] }) {
                 className="flex items-center gap-4 border-b border-gray-100 p-3 last:border-0 hover:bg-orange-50 focus:bg-orange-50 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-orange-500"
               >
                 <div className="h-14 w-14 shrink-0 overflow-hidden rounded-xl bg-gray-100">
-                  {recipe.image ? (
-                    <Image src={recipe.image} alt="" width={56} height={56} unoptimized={!recipe.image.startsWith("/")} className="h-full w-full object-cover" />
-                  ) : (
-                    <div className="flex h-full items-center justify-center text-xs text-gray-400">
-                      No image
-                    </div>
-                  )}
+                  <RecipeImage src={recipe.image} alt={recipe.title} width={56} height={56} className="h-full w-full object-cover" />
                 </div>
                 <div className="min-w-0">
                   <h3 className="truncate font-semibold text-gray-900">{recipe.title}</h3>

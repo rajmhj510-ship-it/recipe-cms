@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="90" y1="70" x2="1110" y2="740" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF7ED"/>
+      <stop offset="1" stop-color="#FFEDD5"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="390" y1="220" x2="810" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F8FAFC"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="36" fill="url(#bg)"/>
+  <circle cx="600" cy="365" r="206" fill="#FED7AA" opacity=".42"/>
+  <circle cx="600" cy="365" r="166" fill="url(#plate)" stroke="#FDBA74" stroke-width="10"/>
+  <circle cx="600" cy="365" r="128" stroke="#FFEDD5" stroke-width="8"/>
+  <path d="M520 320c25-38 72-49 108-22 24 18 30 51 14 77-16 26-49 34-76 19-29-16-57-42-46-74Z" fill="#FDBA74" opacity=".8"/>
+  <path d="M630 410c18-34 60-46 92-26 28 18 34 56 12 82-22 26-62 28-86 4-20-20-31-39-18-60Z" fill="#FB923C" opacity=".72"/>
+  <path d="M475 402c18-26 51-32 76-14 23 17 26 48 8 69-18 21-49 23-70 5-20-17-29-39-14-60Z" fill="#FDBA74" opacity=".62"/>
+  <path d="M330 270v190m-24-190v58m48-58v58m-24-58v58m0 132v82m540-272v190m-22-190c0 62 44 80 44 80s22-18 22-80m-22 80v192" stroke="#C2410C" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" opacity=".72"/>
+  <text x="600" y="665" text-anchor="middle" fill="#9A3412" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" letter-spacing="5">RECIPE IMAGE</text>
+  <text x="600" y="710" text-anchor="middle" fill="#C2410C" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="2">COMING SOON</text>
+</svg>
