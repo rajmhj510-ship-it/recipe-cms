@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
-import { checkRateLimit, clearRateLimit } from "@/lib/rate-limit";
+import { checkRateLimit } from "@/lib/rate-limit";
 
 const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -67,11 +67,6 @@ export async function POST(request: Request) {
       data: { email },
     });
 
-    try {
-      await clearRateLimit(request, "subscribe");
-    } catch {
-      // Subscription success must not depend on counter cleanup.
-    }
 
     return NextResponse.json(
       { message: "Thanks for subscribing!" },
