@@ -1,7 +1,7 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
+import RecipeImage from "./components/RecipeImage";
 import { useEffect, useState } from "react";
 
 type Recipe = {
@@ -116,16 +116,7 @@ export default function FeaturedCarousel({ recipes }: Props) {
                     className="block h-full w-full"
                     aria-label={`Preview ${recipe.title}`}
                   >
-                    {recipe.image ? (
-                      <Image
-                        src={recipe.image}
-                        alt={recipe.title} width={1200} height={800} unoptimized={!recipe.image.startsWith("/")} className="h-full w-full object-cover"
-                      />
-                    ) : (
-                      <div className="flex h-full w-full items-center justify-center bg-gray-200 text-xs text-gray-500">
-                        No image
-                      </div>
-                    )}
+                    <RecipeImage src={recipe.image} alt={recipe.title} width={1200} height={800} className="h-full w-full object-cover" />
                   </button>
                 ) : (
                   <button
@@ -134,16 +125,7 @@ export default function FeaturedCarousel({ recipes }: Props) {
                     className="h-full w-full"
                     aria-label={`Show ${recipe.title}`}
                   >
-                    {recipe.image ? (
-                      <Image
-                        src={recipe.image}
-                        alt={recipe.title} width={1200} height={800} unoptimized={!recipe.image.startsWith("/")} className="h-full w-full object-cover"
-                      />
-                    ) : (
-                      <div className="flex h-full w-full items-center justify-center bg-gray-200 text-xs text-gray-500">
-                        No image
-                      </div>
-                    )}
+                    <RecipeImage src={recipe.image} alt={recipe.title} width={1200} height={800} className="h-full w-full object-cover" />
                   </button>
                 )}
               </div>
@@ -192,16 +174,7 @@ export default function FeaturedCarousel({ recipes }: Props) {
             </button>
 
             <div className="h-56 bg-gray-100 sm:h-72">
-              {currentRecipe.image ? (
-                <Image
-                  src={currentRecipe.image}
-                  alt={currentRecipe.title} width={1200} height={800} unoptimized={!currentRecipe.image.startsWith("/")} className="h-full w-full object-cover"
-                />
-              ) : (
-                <div className="flex h-full items-center justify-center text-gray-400">
-                  No image
-                </div>
-              )}
+              <RecipeImage src={currentRecipe.image} alt={currentRecipe.title} width={1200} height={800} className="h-full w-full object-cover" />
             </div>
 
             <div className="p-5 sm:p-7">
