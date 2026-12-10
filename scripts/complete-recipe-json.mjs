@@ -1,4 +1,4 @@
-// Full-cookbook metadata completion is derived only from each recipe's existing source fields.
+// Complete safe metadata from recipe source content; never invent ingredients or instructions.
 import fs from "node:fs";
 import path from "node:path";
 
