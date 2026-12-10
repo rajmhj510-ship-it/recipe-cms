@@ -24,7 +24,7 @@ function lastCueIndex(text, pattern) {
 
 function timedSteps(text) {
   const entries = [];
-  const pattern = /(\\d+(?:\\.\\d+)?)(?:\\s*[-–]\\s*(\\d+(?:\\.\\d+)?))?\\s*(hours?|hrs?|hr|h|minutes?|mins?|min|m)\\b/gi;
+  const pattern = /(\d+(?:\.\d+)?)(?:\s*[-–]\s*(\d+(?:\.\d+)?))?\s*(hours?|hrs?|hr|h|minutes?|mins?|min|m)\b/gi;
   for (const match of text.matchAll(pattern)) {
     const amount = match[2]
       ? (Number(match[1]) + Number(match[2])) / 2
@@ -34,8 +34,8 @@ function timedSteps(text) {
       ? Math.round(amount * 60)
       : Math.round(amount);
     const before = text.slice(0, match.index);
-    const heatIndex = lastCueIndex(before, /\\b(bake|roast|fry|deep[- ]?fry|simmer|boil|grill|broil|steam|poach|sear|saute|sauté|toast|cook|pressure cook|air[- ]?fry|microwave)\\b/i);
-    const passiveIndex = lastCueIndex(before, /\\b(soak|marinat|refrigerat|chill|cool|rest|rise|proof|ferment|drain|stand|overnight)\\b/i);
+    const heatIndex = lastCueIndex(before, /\b(bake|roast|fry|deep[- ]?fry|simmer|boil|grill|broil|steam|poach|sear|saute|sauté|toast|cook|pressure cook|air[- ]?fry|microwave)\b/i);
+    const passiveIndex = lastCueIndex(before, /\b(soak|marinat|refrigerat|chill|cool|rest|rise|proof|ferment|drain|stand|overnight)\b/i);
     const kind = heatIndex > passiveIndex ? "cook" : passiveIndex >= 0 ? "passive" : "prep";
     entries.push({ minutes, kind });
   }
