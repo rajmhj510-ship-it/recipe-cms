@@ -4,6 +4,8 @@ on:
   push:
     branches:
       - feat/estimated-recipe-prep-cook-times
+    paths:
+      - scripts/estimate-recipe-times.mjs
 
 permissions:
   contents: write
