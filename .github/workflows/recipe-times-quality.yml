@@ -30,4 +30,4 @@ jobs:
       - name: Lint
         run: npm run lint
       - name: Validate cookbook JSON and local images
-        run: node scripts/validate-cookbook.mjs
+        run: node scripts/validate-recipe-times.mjs
