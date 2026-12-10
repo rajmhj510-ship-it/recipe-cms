@@ -4,6 +4,10 @@ on:
   push:
     branches:
       - feat/estimated-recipe-prep-cook-times
+    paths:
+      - scripts/complete-recipe-json.mjs
+      - scripts/review-cookbook-data.mjs
+      - content/cookbook/data/**
 
 permissions:
   contents: write
@@ -21,7 +25,9 @@ jobs:
         with:
           node-version: 24
       - name: Audit and apply safe mechanical cleanup
-        run: node scripts/review-cookbook-data.mjs --fix
+        run: |
+          node scripts/complete-recipe-json.mjs --fix
+          node scripts/review-cookbook-data.mjs --fix
       - name: Commit safe cleanup and review report
         run: |
           if [ -z "$(git status --porcelain -- content/cookbook/data docs/cookbook-data-review.md)" ]; then
