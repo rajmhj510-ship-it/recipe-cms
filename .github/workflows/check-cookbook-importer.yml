@@ -1,6 +1,15 @@
 name: Check cookbook importer
 
 on:
+  push:
+    branches:
+      - fix/cookbook-import-atomicity
+    paths:
+      - "scripts/import-recipes.ts"
+      - "prisma/schema.prisma"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/check-cookbook-importer.yml"
   pull_request:
     branches:
       - main
