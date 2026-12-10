@@ -1,5 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
+import SignOutButton from "@/app/auth/components/SignOutButton";
+import { getAuth } from "@/lib/auth/server";
 
 const links = [
   { href: "/", label: "Home" },
@@ -11,7 +13,16 @@ type PublicHeaderProps = {
   active?: "home" | "recipes" | "favorites";
 };
 
-export default function PublicHeader({ active = "home" }: PublicHeaderProps) {
+export default async function PublicHeader({ active = "home" }: PublicHeaderProps) {
+  let isSignedIn = false;
+
+  try {
+    const { data: session } = await getAuth().getSession();
+    isSignedIn = Boolean(session?.user);
+  } catch {
+    // Keep public navigation available when member auth is not configured.
+  }
+
   return (
     <header className="print:hidden sticky top-0 z-50 border-b border-orange-100/80 bg-white/90 shadow-[0_4px_24px_rgba(124,45,18,0.06)] backdrop-blur-xl">
       <div className="mx-auto flex min-h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:min-h-[72px] sm:px-6 lg:px-8">
@@ -35,9 +46,20 @@ export default function PublicHeader({ active = "home" }: PublicHeaderProps) {
         </nav>
 
         <div className="flex items-center gap-2">
-          <Link href="/auth/sign-in" className="rounded-full border border-orange-200 px-3.5 py-2 text-sm font-semibold text-orange-700 transition hover:bg-orange-50 sm:px-4">
-            Sign in
-          </Link>
+          {isSignedIn ? (
+            <>
+              <Link href="/account" className="rounded-full border border-orange-200 px-3.5 py-2 text-sm font-semibold text-orange-700 transition hover:bg-orange-50 sm:px-4">
+                My Account
+              </Link>
+              <div className="hidden sm:block">
+                <SignOutButton />
+              </div>
+            </>
+          ) : (
+            <Link href="/auth/sign-in" className="rounded-full border border-orange-200 px-3.5 py-2 text-sm font-semibold text-orange-700 transition hover:bg-orange-50 sm:px-4">
+              Sign in
+            </Link>
+          )}
           <Link
             href="/admin"
             className="hidden rounded-full bg-gray-950 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:-translate-y-0.5 hover:bg-orange-600 hover:shadow-lg sm:inline-flex sm:px-5"
@@ -59,7 +81,14 @@ export default function PublicHeader({ active = "home" }: PublicHeaderProps) {
               ))}
               <Link href="/#categories" className="block rounded-xl px-4 py-3 font-medium text-gray-700 hover:bg-orange-50 hover:text-orange-600">Categories</Link>
               <Link href="/#blog" className="block rounded-xl px-4 py-3 font-medium text-gray-700 hover:bg-orange-50 hover:text-orange-600">Newsletter</Link>
-              <Link href="/auth/sign-in" className="mt-1 block rounded-xl px-4 py-3 font-semibold text-orange-700 hover:bg-orange-50">Member sign in</Link>
+              {isSignedIn ? (
+                <>
+                  <Link href="/account" className="mt-1 block rounded-xl px-4 py-3 font-semibold text-orange-700 hover:bg-orange-50">My Account</Link>
+                  <div className="px-4 py-3"><SignOutButton /></div>
+                </>
+              ) : (
+                <Link href="/auth/sign-in" className="mt-1 block rounded-xl px-4 py-3 font-semibold text-orange-700 hover:bg-orange-50">Member sign in</Link>
+              )}
               <Link href="/admin" className="mt-1 block rounded-xl bg-orange-600 px-4 py-3 font-semibold text-white hover:bg-orange-700">Admin</Link>
             </nav>
           </details>
