@@ -67,25 +67,25 @@ function generatedDescription(recipe) {
   const steps = stepList(recipe).join(" ").toLowerCase();
   const title = recipe.title.toLowerCase();
   const methods = [
-    ["stir-frying", /\bstir[- ]?fry|wok\b/],
-    ["simmering", /\bsimmer|stew\b/],
-    ["roasting", /\broast\b/],
-    ["baking", /\bbake\b/],
-    ["steaming", /\bsteam\w*\b/],
-    ["grilling", /\bgrill|broil\b/],
-    ["frying", /\bdeep[- ]?fry|shallow fry|fry\b/],
-    ["boiling", /\bboil\w*\b/],
-    ["infusing", /\binfus\w*\b/],
-    ["kneading and proofing", /\bknead\w*|proof\w*|ferment\w*|rising\b/],
-    ["blending or pounding", /\bblend\w*|puree|pound\w*\b/],
-    ["marinating", /\bmarinat\w*\b/],
-    ["mixing", /\bmix\w*|combin\w*|whisk\w*\b/],
+    ["stir-frying", /\\b(stir[- ]?fry|wok)\\b/],
+    ["simmering", /\\b(simmer\\w*|stew\\w*)\\b/],
+    ["roasting", /\\broast\\w*\\b/],
+    ["baking", /\\bbake\\w*\\b/],
+    ["steaming", /\\bsteam\\w*\\b/],
+    ["grilling", /\\b(grill\\w*|broil\\w*)\\b/],
+    ["frying", /\\b(deep[- ]?fry|shallow fry|fry\\w*)\\b/],
+    ["boiling", /\\bboil\\w*\\b/],
+    ["infusing", /\\binfus\\w*\\b/],
+    ["kneading and proofing", /\\b(knead\\w*|proof\\w*|ferment\\w*|rise\\w*)\\b/],
+    ["blending or pounding", /\\b(blend\\w*|puree|pound\\w*)\\b/],
+    ["marinating", /\\bmarinat\\w*\\b/],
+    ["mixing", /\\b(mix\\w*|combin\\w*|whisk\\w*)\\b/],
   ];
-  const method = title.includes("dough") && /\bknead|proof|ferment|rise\b/.test(steps)
+  const method = title.includes("dough") && /\\b(knead\\w*|proof\\w*|ferment\\w*|rise\\w*)\\b/.test(steps)
     ? "kneading and proofing"
-    : (title.includes("momo") || title.includes("idli")) && /\bsteam\w*\b/.test(steps)
+    : (title.includes("momo") || title.includes("idli")) && /\\bsteam\\w*\\b/.test(steps)
       ? "steaming"
-      : title.includes("oil") && /\binfus\w*\b/.test(steps)
+      : title.includes("oil") && /\\binfus\\w*\\b/.test(steps)
         ? "infusing"
         : methods.find(([, pattern]) => pattern.test(steps))?.[0] || "combining and seasoning";
   const list = names.length === 1 ? names[0] :
