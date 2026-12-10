@@ -14,6 +14,7 @@ type Recipe = {
   cookTime: number | null;
   difficulty: string | null;
   category: { name: string } | null;
+  ingredientSections: { items: { text: string }[] }[];
 };
 
 export default function RecipeListSearch({
@@ -34,7 +35,10 @@ export default function RecipeListSearch({
         !query ||
         recipe.title.toLowerCase().includes(query) ||
         recipe.description?.toLowerCase().includes(query) ||
-        recipe.category?.name.toLowerCase().includes(query);
+        recipe.category?.name.toLowerCase().includes(query) ||
+        recipe.ingredientSections.some((section) =>
+          section.items.some((item) => item.text.toLowerCase().includes(query)),
+        );
 
       const matchesDifficulty =
         difficulty === "all" ||
@@ -62,7 +66,7 @@ export default function RecipeListSearch({
             type="search"
             value={search}
             onChange={(event) => setSearch(event.target.value)}
-            placeholder="Search recipes..."
+            placeholder="Search recipes, descriptions, or ingredients..."
             autoComplete="off"
             className="w-full rounded-xl border border-gray-200 bg-white px-5 py-4 text-gray-900 shadow-sm outline-none transition focus:border-orange-500 focus:ring-2 focus:ring-orange-100"
             aria-label="Search recipes"
