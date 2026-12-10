@@ -164,22 +164,22 @@ async function main() {
         counter++;
       }
 
-      let categoryId: number | undefined;
-
-      if (typeof recipe.category === "string" && recipe.category.trim()) {
-        const categoryName = recipe.category.trim();
-        const categorySlug = makeSlug(categoryName);
-
-        const category = await prisma.category.upsert({
-          where: { slug: categorySlug },
-          update: { name: categoryName },
-          create: { name: categoryName, slug: categorySlug },
-        });
-
-        categoryId = category.id;
-      }
-
       await prisma.$transaction(async (tx) => {
+        let categoryId: number | undefined;
+
+        if (typeof recipe.category === "string" && recipe.category.trim()) {
+          const categoryName = recipe.category.trim();
+          const categorySlug = makeSlug(categoryName);
+
+          const category = await tx.category.upsert({
+            where: { slug: categorySlug },
+            update: { name: categoryName },
+            create: { name: categoryName, slug: categorySlug },
+          });
+
+          categoryId = category.id;
+        }
+
       const created = await tx.recipe.create({
         data: {
           ...(sourceId !== undefined &&
