@@ -118,7 +118,7 @@
     "Cooking: Avoid overcooking chicken seekh kababs, as they can become dry.",
     "Skewers: If using wooden skewers, soak them in water for 30 minutes before cooking to reduce the risk of burning."
   ],
-  "prepTime": 10,
-  "cookTime": 18,
+  "prepTime": 60,
+  "cookTime": 17,
   "timeIsEstimated": true
 }
