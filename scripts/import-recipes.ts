@@ -13,7 +13,9 @@ if (!connectionString) {
 const adapter = new PrismaPg({ connectionString });
 const prisma = new PrismaClient({ adapter });
 
-const RECIPES_DIR = path.resolve(process.cwd(), "content/cookbook/data");
+const RECIPES_DIR = path.resolve(
+  process.env.COOKBOOK_DATA_DIR ?? "content/cookbook/data",
+);
 const IMAGE_PUBLIC_PREFIX = "/cookbook/images/";
 const LEGACY_IMAGE_BASE_URL =
   "https://raw.githubusercontent.com/rajmhj510-ship-it/recipe-cookbook/main/";
