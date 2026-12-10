@@ -42,6 +42,8 @@ Recipe content is version-controlled, so new recipes can be proposed without usi
 4. Open a pull request targeting `main`. The **Validate recipes and image references** check parses cookbook JSON and verifies referenced local image files before merge.
 5. After the content PR is merged, import new records into the application database with the documented importer below. The importer intentionally does not overwrite existing records.
 
+A reusable JSON example is available at `docs/recipe-template.json`. When opening a recipe-content pull request, select the `recipe-content.md` template so reviewers can check the recipe text, image rights, and validation result.
+
 Keep recipe JSON compatible with the existing cookbook format: include a non-empty `title` and `category`; use `ingredients` sections with `items` arrays and `instruction` sections with `steps` arrays. Optional fields include `time`, `difficulty`, `image`, and `chefTips`.
 
 ## Importing cookbook recipes
