@@ -79,7 +79,7 @@
     "Time precisely → use a timer for consistency in restaurant-quality results.",
     "For presentation: cut with a serrated knife for neat slices."
   ],
-  "prepTime": 8,
-  "cookTime": 16,
+  "prepTime": 6,
+  "cookTime": 8,
   "timeIsEstimated": true
 }
