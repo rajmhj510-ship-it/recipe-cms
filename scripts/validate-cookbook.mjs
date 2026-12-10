@@ -145,6 +145,7 @@ for (const file of walk(dataRoot)) {
   }
 
   recipeCount++;
+  const originalRecipe = JSON.stringify(recipe);
   const label = path.relative(process.cwd(), file);
   let repaired = false;
   let incomplete = false;
@@ -175,7 +176,7 @@ for (const file of walk(dataRoot)) {
   }
 
   if (incomplete) incompleteCount++;
-  if (JSON.stringify(recipe) !== raw.trim()) repaired = true;
+  if (JSON.stringify(recipe) !== originalRecipe) repaired = true;
   if (fix && repaired) {
     fs.writeFileSync(file, `${JSON.stringify(recipe, null, 2)}\n`);
     repairedCount++;
