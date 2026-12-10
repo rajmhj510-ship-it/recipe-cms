@@ -35,15 +35,22 @@ function stepList(recipe) {
     Array.isArray(section?.steps) ? section.steps : []);
 }
 function cleanIngredient(raw) {
-  return String(raw)
-    .replace(/^\s*[\d¼½¾⅓⅔⅛⅜⅝⅞]+(?:[./-][\d¼½¾⅓⅔⅛⅜⅝⅞]+)?\s*/u, "")
-    .replace(/^\s*(?:cups?|tbsp|tablespoons?|tsp|teaspoons?|kg|g|grams?|ml|litres?|liters?|oz|lbs?|pounds?)\s+/i, "")
-    .replace(/\([^)]*\)/g, "")
-    .replace(/\s+[–—-]\s+.*$/, "")
-    .replace(/\s*,.*$/, "")
-    .replace(/\s+/g, " ")
+  let value = String(raw).trim();
+  const range = /^[\\d¼½¾⅓⅔⅛⅜⅝⅞]+\\s*[–—-]\\s*[\\d¼½¾⅓⅔⅛⅜⅝⅞]+\\s*/u;
+  value = value.replace(range, "").replace(/^\\s*[\\d¼½¾⅓⅔⅛⅜⅝⅞]+(?:[./][\\d¼½¾⅓⅔⅛⅜⅝⅞]+)?\\s*/u, "");
+  const parts = value.split(/\\s+[–—]\\s+/);
+  if (parts.length > 1 && /^(?:\\d|to taste|as needed|for serving)/i.test(parts.slice(1).join(" — ").trim())) {
+    value = parts[0];
+  }
+  value = value
+    .replace(/^\\s*(?:cups?|tbsp|tablespoons?|tsp|teaspoons?|kg|g|grams?|ml|litres?|liters?|oz|lbs?|pounds?)\\s+/i, "")
+    .replace(/^\\s*(?:(?:small|medium|large|fresh|dried|whole|boneless|skinless)\\s+)*(?:cloves?|slices?|pieces?|stalks?|sprigs?|bunches?|heads?|medium|small|large)\\s+/i, "")
+    .replace(/\\([^)]*\\)/g, "")
+    .replace(/,.*$/, "")
+    .replace(/\\s+/g, " ")
     .trim()
     .replace(/^[,;: -]+|[,;: -]+$/g, "");
+  return value ? value[0].toLowerCase() + value.slice(1) : "";
 }
 function generatedDescription(recipe) {
   const ingredients = (recipe.ingredients || []).flatMap((section) =>
@@ -59,33 +66,32 @@ function generatedDescription(recipe) {
   if (!names.length) return null;
   const steps = stepList(recipe).join(" ").toLowerCase();
   const methods = [
-    ["stir-fried", /stir[- ]?fry|wok/],
-    ["simmered", /simmer|stew/],
-    ["roasted", /roast/],
-    ["baked", /bake/],
-    ["steamed", /steam/],
-    ["grilled", /grill|broil/],
-    ["fried", /deep[- ]?fry|shallow fry|fry/],
-    ["boiled", /boil/],
-    ["blended or pounded", /blend|puree|pound/],
-    ["marinated and cooked", /marinat/],
-    ["mixed and chilled", /chill|refrigerat/],
+    ["stir-frying", /stir[- ]?fry|wok/],
+    ["simmering", /simmer|stew/],
+    ["roasting", /roast/],
+    ["baking", /bake/],
+    ["steaming", /steam/],
+    ["grilling", /grill|broil/],
+    ["frying", /deep[- ]?fry|shallow fry|fry/],
+    ["boiling", /boil/],
+    ["infusing", /infus/],
+    ["kneading and proofing", /knead|proof|rise/],
+    ["blending or pounding", /blend|puree|pound/],
+    ["marinating", /marinat/],
+    ["mixing and chilling", /chill|refrigerat/],
   ];
-  const method = methods.find(([, pattern]) => pattern.test(steps))?.[0];
+  const method = methods.find(([, pattern]) => pattern.test(steps))?.[0] || "combining and seasoning";
   const list = names.length === 1 ? names[0] :
     names.length === 2 ? names.join(" and ") :
     names[0] + ", " + names[1] + ", and " + names[2];
   const category = typeof recipe.category === "string" && recipe.category.trim()
-    ? recipe.category.trim() + " "
-    : "";
-  if (method) {
-    return recipe.title + " is a " + category.toLowerCase() +
-      "recipe featuring " + list + ". It is " + method +
-      " using the ingredients and steps provided in this recipe.";
-  }
-  return recipe.title + " is a " + category.toLowerCase() +
-    "recipe featuring " + list + ", prepared with the ingredients and method outlined below.";
+    ? recipe.category.trim()
+    : "regional";
+  return recipe.title + " is a " + category +
+    " recipe featuring " + list + ". The preparation centers on " + method +
+    " the ingredients, following the method described in the recipe.";
 }
+
 function inferDifficulty(recipe) {
   const ingredients = ingredientCount(recipe);
   const steps = stepList(recipe).length;
@@ -147,10 +153,14 @@ for (const [id, group] of idGroups) {
 }
 for (const entry of entries) {
   const { file, recipe } = entry;
-  if (typeof recipe.description !== "string" || !recipe.description.trim() || recipe.description.trim().length < 50) {
+  const generatedBefore = recipe.descriptionIsGenerated === true ||
+    (typeof recipe.description === "string" && recipe.description.includes(" recipe featuring "));
+  if (typeof recipe.description !== "string" || !recipe.description.trim() ||
+      recipe.description.trim().length < 50 || generatedBefore) {
     const description = generatedDescription(recipe);
     if (description) {
       recipe.description = description;
+      recipe.descriptionIsGenerated = true;
       entry.changed = true;
       descriptions++;
     }
