@@ -1,8 +1,12 @@
 import fs from "node:fs";
 import path from "node:path";
 
-const dataRoot = path.resolve("content/cookbook/data");
-const imageRoot = path.resolve("public/cookbook/images");
+const dataRoot = path.resolve(
+  process.env.COOKBOOK_DATA_DIR ?? "content/cookbook/data",
+);
+const imageRoot = path.resolve(
+  process.env.COOKBOOK_IMAGE_DIR ?? "public/cookbook/images",
+);
 const errors = [];
 let recipeCount = 0;
 let indexCount = 0;
@@ -24,7 +28,12 @@ function walk(directory) {
 
 function validateImage(image, file) {
   if (typeof image !== "string" || !image.trim()) return;
-  if (/^https?:\/\//i.test(image)) return;
+
+  const label = path.relative(process.cwd(), file);
+  if (/^https?:\/\//i.test(image)) {
+    errors.push(`${label}: external image URLs are not allowed; use a local file under public/cookbook/images/`);
+    return;
+  }
 
   let relative = image.replace(/\\/g, "/").replace(/^\/+/, "");
   if (relative.startsWith("assets/images/")) {
@@ -37,13 +46,30 @@ function validateImage(image, file) {
 
   const segments = relative.split("/");
   if (segments.some((segment) => segment === ".." || segment === ".")) {
-    errors.push(`${path.relative(process.cwd(), file)}: image path must not contain traversal segments (${image})`);
+    errors.push(`${label}: image path must not contain traversal segments (${image})`);
     return;
   }
 
   const resolved = path.resolve(imageRoot, relative);
-  if (!resolved.startsWith(imageRoot + path.sep) || !fs.existsSync(resolved) || !fs.statSync(resolved).isFile()) {
-    errors.push(`${path.relative(process.cwd(), file)}: image file not found at public/cookbook/images/${relative}`);
+  if (
+    !resolved.startsWith(imageRoot + path.sep) ||
+    !fs.existsSync(resolved) ||
+    !fs.statSync(resolved).isFile()
+  ) {
+    errors.push(`${label}: image file not found at public/cookbook/images/${relative}`);
+    return;
+  }
+
+  // A repository symlink must not make an image reference escape the image library.
+  const realImageRoot = fs.realpathSync(imageRoot);
+  const realResolved = fs.realpathSync(resolved);
+  const realRelative = path.relative(realImageRoot, realResolved);
+  if (
+    realRelative === ".." ||
+    realRelative.startsWith(`..${path.sep}`) ||
+    path.isAbsolute(realRelative)
+  ) {
+    errors.push(`${label}: image symlink must resolve inside public/cookbook/images/ (${image})`);
   }
 }
 
