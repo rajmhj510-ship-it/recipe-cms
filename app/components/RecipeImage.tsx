@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 
 type RecipeImageProps = {
   src: string | null | undefined;
@@ -20,12 +20,12 @@ export default function RecipeImage({
   height,
   className,
 }: RecipeImageProps) {
-  const [hasError, setHasError] = useState(false);
-  const imageSrc = src?.trim() && !hasError ? src.trim() : PLACEHOLDER_IMAGE;
-
-  useEffect(() => {
-    setHasError(false);
-  }, [src]);
+  const [failedSrc, setFailedSrc] = useState<string | null>(null);
+  const normalizedSrc = src?.trim() || null;
+  const imageSrc =
+    normalizedSrc && failedSrc !== normalizedSrc
+      ? normalizedSrc
+      : PLACEHOLDER_IMAGE;
 
   return (
     <Image
@@ -34,7 +34,7 @@ export default function RecipeImage({
       width={width}
       height={height}
       unoptimized={!imageSrc.startsWith("/")}
-      onError={() => setHasError(true)}
+      onError={() => setFailedSrc(normalizedSrc)}
       className={className}
     />
   );
