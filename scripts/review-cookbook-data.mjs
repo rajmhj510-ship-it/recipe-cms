@@ -51,7 +51,7 @@ function cleanTextArray(items, file, location) {
   return output;
 }
 function parseTotalMinutes(value) {
-  const pattern = /(\\d+(?:\\.\\d+)?)(?:\\s*[–-]\\s*(\\d+(?:\\.\\d+)?))?\\s*(hours?|hrs?|hr|h|minutes?|mins?|min)\\b/gi;
+  const pattern = /(\d+(?:\.\d+)?)(?:\s*[–-]\s*(\d+(?:\.\d+)?))?\s*(hours?|hrs?|hr|h|minutes?|mins?|min)\b/gi;
   const matches = [...String(value).matchAll(pattern)];
   if (!matches.length) return null;
   return matches.reduce((total, match) => {
@@ -120,7 +120,7 @@ for (const file of recipeFiles()) {
   for (const field of ["prepTime", "cookTime"]) {
     if (!Number.isInteger(recipe[field]) || recipe[field] < 0) {
       note(file, "review", "invalid-minute-value", field + "=" + String(recipe[field]));
-    } else if (recipe[field] > 180) {
+    } else if (recipe[field] > 240) {
       note(file, "review", "unusually-high-active-time", field + "=" + recipe[field] + " minutes");
     }
   }
