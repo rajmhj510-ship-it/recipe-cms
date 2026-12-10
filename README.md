@@ -44,7 +44,17 @@ Recipe content is version-controlled, so new recipes can be proposed without usi
 
 A reusable JSON example is available at `docs/recipe-template.json`. When opening a recipe-content pull request, select the `recipe-content.md` template so reviewers can check the recipe text, image rights, and validation result.
 
-Keep recipe JSON compatible with the existing cookbook format: include a non-empty `title` and `category`; use `ingredients` sections with `items` arrays and `instruction` sections with `steps` arrays. Optional fields include `time`, `difficulty`, `image`, and `chefTips`.
+Keep recipe JSON compatible with the existing cookbook format: provide a clear `title`, category, ingredient sections with `items`, and instruction sections with `steps`. The validator does not reject a contribution solely because recipe content is incomplete. It reports missing ingredients/instructions and other editorial gaps as warnings so a draft can still be reviewed. It can safely normalize missing category metadata from the cuisine folder, blank section titles, and blank/invalid list entries; it never invents ingredient quantities or cooking steps.
+
+Before opening a pull request, run:
+
+```bash
+npm run cookbook:fix       # save safe, deterministic metadata/structure repairs
+npm run cookbook:validate # review image safety and remaining content warnings
+npm run test:cookbook-validator
+```
+
+Recipes that still lack usable ingredients or instructions remain flagged for editorial completion. They are not silently filled with invented content, and the importer holds them back from publication until the real recipe content is supplied. Optional fields include `time`, `difficulty`, `image`, and `chefTips`.
 
 ## Importing cookbook recipes
 
