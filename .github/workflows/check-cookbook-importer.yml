@@ -28,4 +28,4 @@ jobs:
           node-version: 22
 
       - name: Check importer TypeScript syntax
-        run: npx --yes --package=esbuild@0.25.12 esbuild scripts/import-recipes.ts --format=esm --platform=node --external:* --outfile=/tmp/import-recipes-check.mjs
+        run: npx --yes --package=esbuild@0.25.12 esbuild scripts/import-recipes.ts --format=esm --platform=node --outfile=/tmp/import-recipes-check.mjs
