@@ -34,7 +34,7 @@ function validateImage(image, file) {
   if (typeof image !== "string" || !image.trim()) return;
 
   const label = path.relative(process.cwd(), file);
-  if (/^https?:\\/\\//i.test(image)) {
+  if (/^https?:\/\//i.test(image)) {
     errors.push(`${label}: external image URLs are not allowed; use a local file under public/cookbook/images/`);
     return;
   }
@@ -153,7 +153,7 @@ for (const file of walk(dataRoot)) {
     const relativeDirectory = path.relative(dataRoot, path.dirname(file));
     const cuisine = relativeDirectory.split(path.sep)[0];
     const inferred = cuisine && cuisine !== "."
-      ? cuisine.replace(/[-_]+/g, " ").replace(/\\b\\w/g, (letter) => letter.toUpperCase())
+      ? cuisine.replace(/[-_]+/g, " ").replace(/\b\w/g, (letter) => letter.toUpperCase())
       : "Uncategorized";
     recipe.category = inferred;
     repaired = true;
@@ -177,21 +177,21 @@ for (const file of walk(dataRoot)) {
   if (incomplete) incompleteCount++;
   if (JSON.stringify(recipe) !== raw.trim()) repaired = true;
   if (fix && repaired) {
-    fs.writeFileSync(file, `${JSON.stringify(recipe, null, 2)}\\n`);
+    fs.writeFileSync(file, `${JSON.stringify(recipe, null, 2)}\n`);
     repairedCount++;
   }
 }
 
 console.log(`Reviewed ${recipeCount} recipe records and ${indexCount} non-recipe/index JSON files.`);
 if (warnings.length) {
-  console.warn(`\\nCookbook needs attention (${warnings.length} warning(s); ${incompleteCount} incomplete recipe(s)):`);
+  console.warn(`\nCookbook needs attention (${warnings.length} warning(s); ${incompleteCount} incomplete recipe(s)):`);
   for (const warning of warnings) console.warn(`- ${warning}`);
 }
 if (fix) console.log(`Automatically repaired ${repairedCount} recipe file(s).`);
 else console.log("Run `npm run cookbook:fix` to save safe automatic repairs.");
 
 if (errors.length) {
-  console.error(`\\nCookbook validation found ${errors.length} safety/structure error(s):`);
+  console.error(`\nCookbook validation found ${errors.length} safety/structure error(s):`);
   for (const error of errors) console.error(`- ${error}`);
   process.exitCode = 1;
 } else {
