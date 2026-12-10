@@ -1,6 +1,15 @@
 name: Validate cookbook content
 
 on:
+  push:
+    branches:
+      - feat/strict-recipe-content-validation
+    paths:
+      - "content/cookbook/data/**/*.json"
+      - "public/cookbook/images/**"
+      - "scripts/validate-cookbook.mjs"
+      - "scripts/test-validate-cookbook.mjs"
+      - ".github/workflows/validate-cookbook.yml"
   pull_request:
     branches:
       - main
