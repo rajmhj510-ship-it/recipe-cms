@@ -23,6 +23,8 @@ function lastCueIndex(text, pattern) {
 
 function timedSteps(text) {
   const entries = [];
+  const hasAction = /\\b(cook|boil|simmer|fry|bake|roast|steam|heat|stir|mix|add|soak|marinat|rest|refrigerat|chill|knead|grind|blend|drain|infuse)\\w*\\b/i.test(text);
+  if ((text.includes("→") || text.includes("->")) && !hasAction) return entries;
   const pattern = /(\d+(?:\.\d+)?)(?:\s*[-–]\s*(\d+(?:\.\d+)?))?\s*(hours?|hrs?|hr|h|minutes?|mins?|min|m)\b/gi;
   for (const match of text.matchAll(pattern)) {
     const amount = match[2]
@@ -46,6 +48,19 @@ function timedSteps(text) {
     entries.push({ minutes, kind });
   }
   return entries;
+}
+
+function parseTotalMinutes(value) {
+  if (typeof value !== "string") return null;
+  const pattern = /(\\d+(?:\\.\\d+)?)(?:\\s*[–-]\\s*(\\d+(?:\\.\\d+)?))?\\s*(hours?|hrs?|hr|h|minutes?|mins?|min)\\b/gi;
+  const matches = [...value.matchAll(pattern)];
+  if (!matches.length) return null;
+  return matches.reduce((total, match) => {
+    const amount = match[2]
+      ? (Number(match[1]) + Number(match[2])) / 2
+      : Number(match[1]);
+    return total + (/^(hours?|hrs?|hr|h)$/i.test(match[3]) ? amount * 60 : amount);
+  }, 0);
 }
 
 function recipeText(recipe) {
@@ -104,10 +119,20 @@ function estimate(recipe) {
       ? Math.max(10, Math.min(90, 12 + Math.ceil(ingredients.length / 5) * 4))
       : 0;
 
-  // Multiple alternative methods often repeat the same cooking time. Avoid
-  // allowing the estimate to exceed a plausible active-time ceiling.
+  // Do not let generated active-time components exceed the recipe's stated
+  // total elapsed time. The total may also include passive activities.
   const total = prepTime + cookTime;
-  if (total > 360) {
+  const statedTotal = parseTotalMinutes(recipe.time);
+  if (statedTotal !== null && total > statedTotal && total > 0) {
+    const scale = statedTotal / total;
+    prepTime = Math.max(0, Math.floor(prepTime * scale));
+    cookTime = Math.max(0, Math.floor(cookTime * scale));
+    while (prepTime + cookTime > statedTotal) {
+      if (cookTime >= prepTime && cookTime > 0) cookTime--;
+      else if (prepTime > 0) prepTime--;
+      else break;
+    }
+  } else if (total > 360) {
     const scale = 360 / total;
     prepTime = Math.max(5, Math.round(prepTime * scale));
     cookTime = Math.round(cookTime * scale);
