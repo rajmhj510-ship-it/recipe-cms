@@ -52,3 +52,12 @@ Deploy the CMS application through the connected Vercel project. The cookbook im
 ## Source and preservation
 
 The migration records its source repository and commit in `content/cookbook/README.md`. Keep the original cookbook repository until the consolidated site, images, and database import have been checked in production.
+
+
+## Recipe image uploads
+
+The admin recipe editor supports direct image uploads through Vercel Blob. Create a Blob store in the Vercel project and add its `BLOB_READ_WRITE_TOKEN` as an environment variable for Development, Preview, and Production. Keep the token private and never commit it. Local development also needs the token in the local `.env` file.
+
+Uploads are restricted to JPG, PNG, and WebP files up to 8 MB. Only an authenticated admin can request an upload token. The recipe editor stores the resulting public Blob URL in the existing recipe image field; no database migration is required. Existing image URLs and local cookbook image paths remain supported.
+
+Install the exact Blob client version recorded in `package.json` and regenerate the lockfile with `npm install` before using `npm ci`.
