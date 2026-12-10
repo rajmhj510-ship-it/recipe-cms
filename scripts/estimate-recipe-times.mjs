@@ -79,7 +79,7 @@ function estimate(recipe) {
     ? Math.max(5, ...prepDurations)
     : Math.max(5, Math.min(45, 8 + Math.ceil(ingredients.length / 3) * 2));
   let cookTime = cookDurations.length
-    ? Math.min(240, cookDurations.reduce((sum, value) => sum + value, 0))
+    ? Math.min(360, cookDurations.reduce((sum, value) => sum + value, 0))
     : hasCookingMethod
       ? Math.max(10, Math.min(90, 12 + Math.ceil(ingredients.length / 5) * 4))
       : 0;
@@ -87,8 +87,8 @@ function estimate(recipe) {
   // Multiple alternative methods often repeat the same cooking time. Avoid
   // allowing the estimate to exceed a plausible active-time ceiling.
   const total = prepTime + cookTime;
-  if (total > 240) {
-    const scale = 240 / total;
+  if (total > 360) {
+    const scale = 360 / total;
     prepTime = Math.max(5, Math.round(prepTime * scale));
     cookTime = Math.round(cookTime * scale);
   }
