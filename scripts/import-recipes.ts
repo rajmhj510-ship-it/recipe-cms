@@ -134,6 +134,34 @@ async function main() {
             ? LEGACY_IMAGE_BASE_URL + sourceImage.replace(/^[/]+/, "")
             : undefined;
 
+        const sourcePrepTime =
+          Number.isInteger(recipe.prepTime) && recipe.prepTime >= 0
+            ? recipe.prepTime
+            : undefined;
+        const sourceCookTime =
+          Number.isInteger(recipe.cookTime) && recipe.cookTime >= 0
+            ? recipe.cookTime
+            : undefined;
+        const missingEstimatedTimes =
+          (existing.prepTime === null && sourcePrepTime !== undefined) ||
+          (existing.cookTime === null && sourceCookTime !== undefined);
+
+        // Fill only missing values. Never overwrite timings edited by an admin.
+        if (missingEstimatedTimes) {
+          await prisma.recipe.update({
+            where: { id: existing.id },
+            data: {
+              ...(existing.prepTime === null && sourcePrepTime !== undefined
+                ? { prepTime: sourcePrepTime }
+                : {}),
+              ...(existing.cookTime === null && sourceCookTime !== undefined
+                ? { cookTime: sourceCookTime }
+                : {}),
+              timeIsEstimated: true,
+            },
+          });
+        }
+
         // Migrate only images that still point at this cookbook's old raw URL.
         // Never replace a custom image that an editor has since selected.
         if (
@@ -195,6 +223,15 @@ async function main() {
             typeof recipe.image === "string" ? recipe.image : undefined,
           time:
             typeof recipe.time === "string" ? recipe.time : undefined,
+          prepTime:
+            Number.isInteger(recipe.prepTime) && recipe.prepTime >= 0
+              ? recipe.prepTime
+              : undefined,
+          cookTime:
+            Number.isInteger(recipe.cookTime) && recipe.cookTime >= 0
+              ? recipe.cookTime
+              : undefined,
+          timeIsEstimated: recipe.timeIsEstimated === true,
           difficulty:
             typeof recipe.difficulty === "string"
               ? recipe.difficulty
