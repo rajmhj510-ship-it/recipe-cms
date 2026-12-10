@@ -103,6 +103,14 @@ try {
   assert.equal(emptySteps.status, 1);
   assert.match(emptySteps.stderr, /instruction\\[0\\]\\.steps.*non-empty array/);
   console.log("PASS: empty instruction sections are rejected.");
+
+  const missingSteps = validate({
+    ...baseRecipe,
+    instruction: [{ title: "Method" }],
+  });
+  assert.equal(missingSteps.status, 1);
+  assert.match(missingSteps.stderr, /instruction\\[0\\]\\.steps.*non-empty array/);
+  console.log("PASS: instruction sections without steps are rejected.");
   console.log("All cookbook validator tests passed.");
 } finally {
   rmSync(root, { recursive: true, force: true });
