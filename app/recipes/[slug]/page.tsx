@@ -137,13 +137,13 @@ export default async function RecipePage({ params }: RecipePageProps) {
               <div className="mt-8 grid gap-3 sm:grid-cols-3 print:hidden">
                 {recipe.prepTime !== null && (
                   <div className="rounded-2xl bg-orange-50 p-5">
-                    <p className="text-sm font-medium text-gray-500">Prep Time</p>
+                    <p className="text-sm font-medium text-gray-500">Prep Time{recipe.timeIsEstimated ? " (estimated)" : ""}</p>
                     <p className="mt-1 text-xl font-bold text-gray-900">{recipe.prepTime} min</p>
                   </div>
                 )}
                 {recipe.cookTime !== null && (
                   <div className="rounded-2xl bg-orange-50 p-5">
-                    <p className="text-sm font-medium text-gray-500">Cook Time</p>
+                    <p className="text-sm font-medium text-gray-500">Cook Time{recipe.timeIsEstimated ? " (estimated)" : ""}</p>
                     <p className="mt-1 text-xl font-bold text-gray-900">{recipe.cookTime} min</p>
                   </div>
                 )}
