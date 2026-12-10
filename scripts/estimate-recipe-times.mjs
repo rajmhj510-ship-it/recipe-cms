@@ -33,8 +33,8 @@ function timedSteps(text) {
       ? Math.round(amount * 60)
       : Math.round(amount);
     const before = text.slice(0, match.index);
-    const heatIndex = lastCueIndex(before, /\b(bake|roast|fry|deep[- ]?fry|simmer|boil|grill|broil|steam|poach|sear|saute|sauté|toast|cook|pressure cook|air[- ]?fry|microwave)\b/i);
-    const passiveIndex = lastCueIndex(before, /\b(soak\w*|marinat\w*|refrigerat\w*|chill\w*|cool\w*|rest\w*|rise\w*|proof\w*|ferment\w*|drain\w*|stand\w*|overnight)\b/i);
+    const heatIndex = lastCueIndex(before, /\b(bake|roast|fry|deep[- ]?fry|simmer|boil|grill|broil|steam|poach|sear|saute|sauté|toast|cook|pressure cook|air[- ]?fry|microwave|dehydrat\w*)\b/i);
+    const passiveIndex = lastCueIndex(before, /\b(soak\w*|marinat\w*|refrigerat\w*|fridge|chill\w*|cool\w*|rest\w*|rise\w*|proof\w*|ferment\w*|drain\w*|stand\w*|sit\w*|overnight|freez\w*|room temperature|culture\w*|doubles?|triples?)\b/i);
     const kind = heatIndex > passiveIndex ? "cook" : passiveIndex >= 0 ? "passive" : "prep";
     entries.push({ minutes, kind });
   }
@@ -46,7 +46,9 @@ function recipeText(recipe) {
     Array.isArray(section?.items) ? section.items : []
   );
   const steps = (recipe.instruction || []).flatMap((section) =>
-    Array.isArray(section?.steps) ? section.steps : []
+    Array.isArray(section?.steps)
+      ? section.steps.map((step) => (section.title ? section.title + ": " : "") + step)
+      : []
   );
   return { ingredients, steps };
 }
@@ -60,9 +62,15 @@ function estimate(recipe) {
   for (const rawStep of steps) {
     const step = String(rawStep);
     if (heatWords.test(step)) hasCookingMethod = true;
-    for (const entry of timedSteps(step)) {
-      if (entry.kind === "cook") cookDurations.push(entry.minutes);
-      if (entry.kind === "prep") prepDurations.push(entry.minutes);
+    const timed = timedSteps(step);
+    for (const kind of ["cook", "prep"]) {
+      const values = timed.filter((entry) => entry.kind === kind).map((entry) => entry.minutes);
+      if (!values.length) continue;
+      const alternativeMethods = /\b(or|either|alternatively|option)\b/i.test(step) ||
+        /pressure cooker.*regular pot|regular pot.*pressure cooker|chicken.*lamb|lamb.*chicken/i.test(step);
+      const duration = alternativeMethods ? Math.max(...values) : values.reduce((sum, value) => sum + value, 0);
+      if (kind === "cook") cookDurations.push(duration);
+      if (kind === "prep") prepDurations.push(duration);
     }
   }
 
