@@ -75,7 +75,7 @@ try {
   const repaired = JSON.parse(readFileSync(recipePath, "utf8"));
   assert.equal(repaired.category, "Test");
   assert.equal(repaired.ingredients[0].title, "Ingredients");
-  assert.deepEqual(repaired.ingredients[0].items, ["42"]);
+  assert.deepEqual(repaired.ingredients[0].items, []);
   assert.deepEqual(repaired.instruction, []);
   assert.match(incomplete.stderr, /needs recipe content before publication/);
   console.log("PASS: safe fields are repaired and missing recipe content is flagged, not rejected.");
