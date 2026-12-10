@@ -84,6 +84,7 @@ export default function ImageUrlPreview({
         <input
           ref={fileInputRef}
           type="file"
+          aria-label="Upload recipe image file"
           accept="image/jpeg,image/png,image/webp"
           onChange={handleFileChange}
           disabled={uploading}
@@ -91,8 +92,8 @@ export default function ImageUrlPreview({
           className="block w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-sm text-gray-700 file:mr-4 file:rounded-md file:border-0 file:bg-gray-100 file:px-4 file:py-2 file:text-sm file:font-medium file:text-gray-800 hover:file:bg-gray-200 disabled:opacity-60"
         />
         <p id="image-upload-help" className="text-xs text-gray-500">
-          Upload a JPG, PNG, or WebP image up to 8 MB. It will be stored securely
-          and its URL added below.
+          Upload a JPG, PNG, or WebP image up to 8 MB. It will be stored in
+          public image storage, and its URL will be added below.
         </p>
         {uploading && (
           <p role="status" className="text-sm text-gray-600">
