@@ -1,3 +1,4 @@
+// Review all cookbook recipe records, including total-time consistency and image provenance.
 import fs from "node:fs";
 import path from "node:path";
 
