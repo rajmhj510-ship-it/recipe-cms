@@ -23,7 +23,7 @@ function lastCueIndex(text, pattern) {
 
 function timedSteps(text) {
   const entries = [];
-  const hasAction = /\\b(cook|boil|simmer|fry|bake|roast|steam|heat|stir|mix|add|soak|marinat|rest|refrigerat|chill|knead|grind|blend|drain|infuse)\\w*\\b/i.test(text);
+  const hasAction = /\b(cook|boil|simmer|fry|bake|roast|steam|heat|stir|mix|add|soak|marinat|rest|refrigerat|chill|knead|grind|blend|drain|infuse)\w*\b/i.test(text);
   if ((text.includes("→") || text.includes("->")) && !hasAction) return entries;
   const pattern = /(\d+(?:\.\d+)?)(?:\s*[-–]\s*(\d+(?:\.\d+)?))?\s*(hours?|hrs?|hr|h|minutes?|mins?|min|m)\b/gi;
   for (const match of text.matchAll(pattern)) {
@@ -52,7 +52,7 @@ function timedSteps(text) {
 
 function parseTotalMinutes(value) {
   if (typeof value !== "string") return null;
-  const pattern = /(\\d+(?:\\.\\d+)?)(?:\\s*[–-]\\s*(\\d+(?:\\.\\d+)?))?\\s*(hours?|hrs?|hr|h|minutes?|mins?|min)\\b/gi;
+  const pattern = /(\d+(?:\.\d+)?)(?:\s*[–-]\s*(\d+(?:\.\d+)?))?\s*(hours?|hrs?|hr|h|minutes?|mins?|min)\b/gi;
   const matches = [...value.matchAll(pattern)];
   if (!matches.length) return null;
   return matches.reduce((total, match) => {
