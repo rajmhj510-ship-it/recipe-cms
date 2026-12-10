@@ -84,6 +84,7 @@ async function main() {
   let updatedImages = 0;
   let skipped = 0;
   let failed = 0;
+  let pendingContent = 0;
   let planned = 0;
   let plannedImageUpdates = 0;
 
@@ -108,6 +109,22 @@ async function main() {
 
       if (!baseSlug) {
         skipped++;
+        continue;
+      }
+
+      const hasIngredients = Array.isArray(recipe.ingredients) && recipe.ingredients.some(
+        (section: unknown) => !!section && typeof section === "object" &&
+          Array.isArray((section as { items?: unknown }).items) &&
+          (section as { items: unknown[] }).items.some((item) => typeof item === "string" && item.trim()),
+      );
+      const hasInstructions = Array.isArray(recipe.instruction) && recipe.instruction.some(
+        (section: unknown) => !!section && typeof section === "object" &&
+          Array.isArray((section as { steps?: unknown }).steps) &&
+          (section as { steps: unknown[] }).steps.some((step) => typeof step === "string" && step.trim()),
+      );
+      if (!hasIngredients || !hasInstructions) {
+        pendingContent++;
+        console.warn(`Needs recipe content before import: ${title} (ingredients or instructions are incomplete).`);
         continue;
       }
 
@@ -176,9 +193,14 @@ async function main() {
         await prisma.$transaction(async (tx) => {
             let categoryId: number | undefined;
   
-            if (typeof recipe.category === "string" && recipe.category.trim()) {
-              const categoryName = recipe.category.trim();
-              const categorySlug = makeSlug(categoryName);
+            const relativeDirectory = path.relative(RECIPES_DIR, path.dirname(file));
+            const cuisineDirectory = relativeDirectory.split(path.sep)[0];
+            const categoryName = typeof recipe.category === "string" && recipe.category.trim()
+              ? recipe.category.trim()
+              : cuisineDirectory && cuisineDirectory !== "."
+                ? cuisineDirectory.replace(/[-_]+/g, " ").replace(/\\b\\w/g, (letter) => letter.toUpperCase())
+                : "Uncategorized";
+            const categorySlug = makeSlug(categoryName);
   
               const category = await tx.category.upsert({
                 where: { slug: categorySlug },
@@ -186,8 +208,7 @@ async function main() {
                 create: { name: categoryName, slug: categorySlug },
               });
   
-              categoryId = category.id;
-            }
+            categoryId = category.id;
   
           const created = await tx.recipe.create({
             data: {
@@ -227,8 +248,8 @@ async function main() {
               if (!section || typeof section !== "object") continue;
   
               const sectionTitle =
-                typeof section.title === "string"
-                  ? section.title
+                typeof section.title === "string" && section.title.trim()
+                  ? section.title.trim()
                   : `Ingredients ${sectionIndex + 1}`;
   
               const ingredientSection = await tx.ingredientSection.create({
@@ -250,7 +271,7 @@ async function main() {
   
                   await tx.ingredientItem.create({
                     data: {
-                      text: item,
+                      text: item.trim(),
                       position: itemIndex,
                       sectionId: ingredientSection.id,
                     },
@@ -271,8 +292,8 @@ async function main() {
               if (!section || typeof section !== "object") continue;
   
               const sectionTitle =
-                typeof section.title === "string"
-                  ? section.title
+                typeof section.title === "string" && section.title.trim()
+                  ? section.title.trim()
                   : `Instructions ${sectionIndex + 1}`;
   
               const instructionSection = await tx.instructionSection.create({
@@ -294,7 +315,7 @@ async function main() {
   
                   await tx.instructionStep.create({
                     data: {
-                      text: step,
+                      text: step.trim(),
                       position: stepIndex,
                       sectionId: instructionSection.id,
                     },
@@ -327,6 +348,7 @@ async function main() {
   console.log(`Existing images migrated: ${updatedImages}`);
   console.log(`Skipped: ${skipped}`);
   console.log(`Failed: ${failed}`);
+  console.log(`Pending content review: ${pendingContent}`);
   console.log(`Would import: ${planned}`);
   console.log(`Image updates planned: ${plannedImageUpdates}`);
   if (!applyChanges) console.log("No database changes were made.");
