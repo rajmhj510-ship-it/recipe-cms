@@ -23,6 +23,26 @@ npm run build
 
 Only run the build against a database whose migration target is configured intentionally.
 
+## Member authentication
+
+Member accounts use Neon Managed Auth (Better Auth). This is separate from the existing admin-password login; enabling member sign-in does not grant admin access.
+
+Set these local environment variables:
+
+- `NEON_AUTH_BASE_URL`: the Auth URL for the Neon development branch.
+- `NEON_AUTH_COOKIE_SECRET`: a separate random secret of at least 32 characters. Generate it with `openssl rand -base64 32`.
+
+The Neon development branch allows `http://localhost:3000`. Configure the matching Auth URL and cookie secret in your local `.env`. Do not copy development credentials into production. Production requires its own branch Auth URL, cookie secret, and trusted domain configuration before the feature is enabled there.
+
+Routes:
+
+- `/auth/sign-up` — create a member account.
+- `/auth/sign-in` — sign in to an existing member account.
+- `/account` — authenticated member account page.
+- `/api/auth/*` — Neon Managed Auth API proxy.
+
+Email/password sign-up is enabled on the Neon Auth development branch. Email verification is currently disabled there for initial development testing. Configure production email verification and custom SMTP before opening public registration in production. The existing `/admin/login` flow remains separate and unchanged.
+
 ## Cookbook content
 
 The consolidated source content lives here:
