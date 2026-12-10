@@ -5,8 +5,7 @@
   "description": "A legendary charcoal-grilled kebab from southern Turkey made with finely minced lamb, traditional pepper, paprika, and tail fat for an intensely juicy and smoky finish.",
   "time": "1 hr 30 min",
   "difficulty": "Medium",
-  "image": "assets/images/turkish/adana-kebab.jpg",
-
+  "image": "assets/images/placeholder.png",
   "ingredients": [
     {
       "title": "Kebab Mixture",
@@ -34,7 +33,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Mixture",
@@ -83,7 +81,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Traditional Grill Presentation",
     "items": [
@@ -94,7 +91,6 @@
       "Pair with ayran or a fresh Turkish salad."
     ]
   },
-
   "chefTips": [
     "Use lamb with enough natural fat for a juicy kebab.",
     "Traditional tail fat provides exceptional flavor and texture.",
