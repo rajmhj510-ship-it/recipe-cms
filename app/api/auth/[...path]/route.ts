@@ -1,12 +1,14 @@
 import { getAuth } from "@/lib/auth/server";
-import type { NextRequest } from "next/server";
+import { createNeonAuth } from "@neon/auth/next/server";
 
-type AuthHandler = (request: NextRequest) => Promise<Response>;
+type AuthHandlers = ReturnType<ReturnType<typeof createNeonAuth>["handler"]>;
+type AuthContext = Parameters<AuthHandlers["GET"]>[1];
+type AuthMethod = "GET" | "POST" | "PUT" | "PATCH" | "DELETE";
 
-async function handle(method: "GET" | "POST" | "PUT" | "PATCH" | "DELETE", request: NextRequest) {
+async function handle(method: AuthMethod, request: Request, context: AuthContext) {
   try {
     const handlers = getAuth().handler();
-    return await (handlers[method] as AuthHandler)(request);
+    return await handlers[method](request, context);
   } catch (error) {
     console.error("Neon Auth request failed:", error);
     return Response.json(
@@ -16,8 +18,8 @@ async function handle(method: "GET" | "POST" | "PUT" | "PATCH" | "DELETE", reque
   }
 }
 
-export const GET = (request: NextRequest) => handle("GET", request);
-export const POST = (request: NextRequest) => handle("POST", request);
-export const PUT = (request: NextRequest) => handle("PUT", request);
-export const PATCH = (request: NextRequest) => handle("PATCH", request);
-export const DELETE = (request: NextRequest) => handle("DELETE", request);
+export const GET = (request: Request, context: AuthContext) => handle("GET", request, context);
+export const POST = (request: Request, context: AuthContext) => handle("POST", request, context);
+export const PUT = (request: Request, context: AuthContext) => handle("PUT", request, context);
+export const PATCH = (request: Request, context: AuthContext) => handle("PATCH", request, context);
+export const DELETE = (request: Request, context: AuthContext) => handle("DELETE", request, context);
