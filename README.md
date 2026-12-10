@@ -32,6 +32,18 @@ The consolidated source content lives here:
 
 The original `recipe-cookbook` repository is retained as an archival backup. The one-time GitHub Actions migration copies its `data/` and `assets/images/` directories into these locations. It does not delete or modify the source repository.
 
+## Adding recipes through GitHub
+
+Recipe content is version-controlled, so new recipes can be proposed without using the local admin form:
+
+1. Create a branch from `main`.
+2. Add one JSON file per recipe under `content/cookbook/data/<cuisine>/<recipe-slug>.json`.
+3. Add local recipe photos under `public/cookbook/images/<cuisine>/` and reference them from JSON with a path such as `assets/images/nepali/buff-steamed-momo.jpg`.
+4. Open a pull request targeting `main`. The **Validate recipes and image references** check parses cookbook JSON and verifies referenced local image files before merge.
+5. After the content PR is merged, import new records into the application database with the documented importer below. The importer intentionally does not overwrite existing records.
+
+Keep recipe JSON compatible with the existing cookbook format: include a non-empty `title` and `category`; use `ingredients` sections with `items` arrays and `instruction` sections with `steps` arrays. Optional fields include `time`, `difficulty`, `image`, and `chefTips`.
+
 ## Importing cookbook recipes
 
 After setting `DATABASE_URL`, generating the Prisma client, and ensuring the `tsx` runner is available, run:
