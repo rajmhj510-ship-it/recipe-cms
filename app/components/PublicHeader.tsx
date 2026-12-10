@@ -30,15 +30,14 @@ export default function PublicHeader({ active = "home" }: PublicHeaderProps) {
               {link.label}
             </Link>
           ))}
-          <Link href="/#categories" className="font-semibold text-gray-600 transition hover:text-orange-600">
-            Categories
-          </Link>
-          <Link href="/#blog" className="font-semibold text-gray-600 transition hover:text-orange-600">
-            Newsletter
-          </Link>
+          <Link href="/#categories" className="font-semibold text-gray-600 transition hover:text-orange-600">Categories</Link>
+          <Link href="/#blog" className="font-semibold text-gray-600 transition hover:text-orange-600">Newsletter</Link>
         </nav>
 
         <div className="flex items-center gap-2">
+          <Link href="/auth/sign-in" className="rounded-full border border-orange-200 px-3.5 py-2 text-sm font-semibold text-orange-700 transition hover:bg-orange-50 sm:px-4">
+            Sign in
+          </Link>
           <Link
             href="/admin"
             className="hidden rounded-full bg-gray-950 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:-translate-y-0.5 hover:bg-orange-600 hover:shadow-lg sm:inline-flex sm:px-5"
@@ -58,15 +57,10 @@ export default function PublicHeader({ active = "home" }: PublicHeaderProps) {
                   {link.label}
                 </Link>
               ))}
-              <Link href="/#categories" className="block rounded-xl px-4 py-3 font-medium text-gray-700 hover:bg-orange-50 hover:text-orange-600">
-                Categories
-              </Link>
-              <Link href="/#blog" className="block rounded-xl px-4 py-3 font-medium text-gray-700 hover:bg-orange-50 hover:text-orange-600">
-                Newsletter
-              </Link>
-              <Link href="/admin" className="mt-1 block rounded-xl bg-orange-600 px-4 py-3 font-semibold text-white hover:bg-orange-700">
-                Admin
-              </Link>
+              <Link href="/#categories" className="block rounded-xl px-4 py-3 font-medium text-gray-700 hover:bg-orange-50 hover:text-orange-600">Categories</Link>
+              <Link href="/#blog" className="block rounded-xl px-4 py-3 font-medium text-gray-700 hover:bg-orange-50 hover:text-orange-600">Newsletter</Link>
+              <Link href="/auth/sign-in" className="mt-1 block rounded-xl px-4 py-3 font-semibold text-orange-700 hover:bg-orange-50">Member sign in</Link>
+              <Link href="/admin" className="mt-1 block rounded-xl bg-orange-600 px-4 py-3 font-semibold text-white hover:bg-orange-700">Admin</Link>
             </nav>
           </details>
         </div>
