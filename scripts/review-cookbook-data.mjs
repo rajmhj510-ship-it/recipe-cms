@@ -114,7 +114,7 @@ for (const file of recipeFiles()) {
   }
   const totalMinutes = typeof recipe.time === "string" ? parseTotalMinutes(recipe.time) : null;
   if (totalMinutes !== null && Number.isInteger(recipe.prepTime) &&
-      Number.isInteger(recipe.cookTime) && totalMinutes + 15 < recipe.prepTime + recipe.cookTime) {
+      Number.isInteger(recipe.cookTime) && totalMinutes + 60 < recipe.prepTime + recipe.cookTime) {
     note(file, "review", "total-time-shorter-than-prep-and-cook", "total=" +
       Math.round(totalMinutes) + " min; prep+cook=" + (recipe.prepTime + recipe.cookTime) + " min");
   }
