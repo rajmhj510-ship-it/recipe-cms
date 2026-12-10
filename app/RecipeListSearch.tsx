@@ -47,9 +47,21 @@ export default function RecipeListSearch({
     return [...result].sort((a, b) => {
       if (sort === "title") return a.title.localeCompare(b.title);
       if (sort === "time") {
-        const aTime = (a.prepTime ?? 0) + (a.cookTime ?? 0);
-        const bTime = (b.prepTime ?? 0) + (b.cookTime ?? 0);
-        return aTime - bTime;
+        const aTime =
+          a.prepTime !== null && a.cookTime !== null
+            ? a.prepTime + a.cookTime
+            : null;
+        const bTime =
+          b.prepTime !== null && b.cookTime !== null
+            ? b.prepTime + b.cookTime
+            : null;
+
+        if (aTime === null && bTime === null) {
+          return a.title.localeCompare(b.title);
+        }
+        if (aTime === null) return 1;
+        if (bTime === null) return -1;
+        return aTime - bTime || a.title.localeCompare(b.title);
       }
       return b.id - a.id;
     });
@@ -89,7 +101,7 @@ export default function RecipeListSearch({
           >
             <option value="newest">Newest</option>
             <option value="title">A–Z</option>
-            <option value="time">Shortest time</option>
+            <option value="time">Shortest known time</option>
           </select>
         </div>
 
