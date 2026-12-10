@@ -168,6 +168,26 @@ try {
     instruction_steps: 1,
   });
   console.log("PASS: repeat import skips existing recipe without duplicating rows.");
+
+  // A stable source ID must win over a changed title/slug; do not create a duplicate.
+  writeFileSync(
+    path.join(fixtureDir, "atomic-import-rollback-fixture.json"),
+    JSON.stringify({ ...fixture, title: "Atomic Import Fixture — Renamed" }, null, 2),
+  );
+  const renamedImport = runImporter(["--apply"]);
+  assert.equal(renamedImport.status, 0, renamedImport.output);
+  assert.match(renamedImport.output, /Skipped: 1/);
+  const identityCounts = await client.query(
+    'SELECT COUNT(*)::int AS total FROM "Recipe" WHERE "githubId" = $1',
+    [fixture.id],
+  );
+  assert.equal(identityCounts.rows[0].total, 1);
+  const renamedSlug = await client.query(
+    'SELECT COUNT(*)::int AS total FROM "Recipe" WHERE slug = $1',
+    ["atomic-import-fixture-renamed"],
+  );
+  assert.equal(renamedSlug.rows[0].total, 0);
+  console.log("PASS: changed source title with the same GitHub ID does not create a duplicate.");
   console.log("All cookbook importer integration tests passed.");
 } finally {
   await client.end().catch(() => {});
