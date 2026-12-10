@@ -34,7 +34,7 @@ function timedSteps(text) {
       : Math.round(amount);
     const before = text.slice(0, match.index);
     const heatIndex = lastCueIndex(before, /\b(bake|roast|fry|deep[- ]?fry|simmer|boil|grill|broil|steam|poach|sear|saute|sauté|toast|cook|pressure cook|air[- ]?fry|microwave)\b/i);
-    const passiveIndex = lastCueIndex(before, /\b(soak|marinat|refrigerat|chill|cool|rest|rise|proof|ferment|drain|stand|overnight)\b/i);
+    const passiveIndex = lastCueIndex(before, /\b(soak\w*|marinat\w*|refrigerat\w*|chill\w*|cool\w*|rest\w*|rise\w*|proof\w*|ferment\w*|drain\w*|stand\w*|overnight)\b/i);
     const kind = heatIndex > passiveIndex ? "cook" : passiveIndex >= 0 ? "passive" : "prep";
     entries.push({ minutes, kind });
   }
@@ -68,7 +68,7 @@ function estimate(recipe) {
 
   // Timed directions are stronger evidence than a generic total-time string.
   let prepTime = prepDurations.length
-    ? Math.max(...prepDurations)
+    ? Math.max(5, ...prepDurations)
     : Math.max(5, Math.min(45, 8 + Math.ceil(ingredients.length / 3) * 2));
   let cookTime = cookDurations.length
     ? Math.min(240, cookDurations.reduce((sum, value) => sum + value, 0))
