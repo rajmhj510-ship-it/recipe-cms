@@ -62,5 +62,6 @@
   "prepTime": 16,
   "cookTime": 16,
   "timeIsEstimated": true,
-  "description": "Salsa Verde (Green Sauce) is a mexican recipe featuring tomatillos, –3 serrano chiles, and small white onion. It is roasted using the ingredients and steps provided in this recipe."
+  "description": "Salsa Verde (Green Sauce) is a Mexican recipe featuring 1 lb tomatillos, 2–3 serrano chiles (or jalapeños for milder heat), and 1 small white onion. The preparation centers on roasting the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

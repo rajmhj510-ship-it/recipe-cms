@@ -96,5 +96,6 @@
   "prepTime": 20,
   "cookTime": 42,
   "timeIsEstimated": true,
-  "description": "Chicken Sorba is a indian recipe featuring Chicken, Water, and Onion. It is simmered using the ingredients and steps provided in this recipe."
+  "description": "Chicken Sorba is a Indian recipe featuring chicken – 500 g, water – 6 cups, and onion – 1 large. The preparation centers on simmering the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

@@ -75,5 +75,6 @@
   "prepTime": 22,
   "cookTime": 28,
   "timeIsEstimated": true,
-  "description": "Pani Puri Masala is a indian recipe featuring Cumin seeds, Coriander seeds, and Fennel seeds. It is roasted using the ingredients and steps provided in this recipe."
+  "description": "Pani Puri Masala is a Indian recipe featuring cumin seeds (jeera) – 2 tbsp, coriander seeds (dhania) – 2 tbsp, and fennel seeds (saunf) – 1 tbsp. The preparation centers on roasting the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

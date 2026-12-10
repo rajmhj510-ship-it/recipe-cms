@@ -108,5 +108,6 @@
   "prepTime": 22,
   "cookTime": 12,
   "timeIsEstimated": true,
-  "description": "Dahi Aloo is a indian recipe featuring Baby potatoes, Yogurt, and Ghee. It is simmered using the ingredients and steps provided in this recipe."
+  "description": "Dahi Aloo is a Indian recipe featuring baby potatoes – 500g (or regular potatoes, yogurt (full-fat, and ghee – 2 tbsp (or oil + 1 tsp butter). The preparation centers on simmering the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

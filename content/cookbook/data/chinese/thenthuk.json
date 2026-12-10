@@ -86,5 +86,6 @@
   "prepTime": 22,
   "cookTime": 17,
   "timeIsEstimated": true,
-  "description": "Thenthuk (Tibetan Soup) is a tibetan recipe featuring all-purpose flour, water, and salt. It is stir-fried using the ingredients and steps provided in this recipe."
+  "description": "Thenthuk (Tibetan Soup) is a Tibetan recipe featuring 2 cups all-purpose flour, ¾ cup water (adjust as needed), and ½ tsp salt. The preparation centers on stir-frying the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

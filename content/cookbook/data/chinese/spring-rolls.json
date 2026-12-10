@@ -87,5 +87,6 @@
   "prepTime": 7,
   "cookTime": 7,
   "timeIsEstimated": true,
-  "description": "Spring Rolls is a chinese recipe featuring all-purpose flour, water, and salt. It is stir-fried using the ingredients and steps provided in this recipe."
+  "description": "Spring Rolls is a Chinese recipe featuring 2 cups all-purpose flour, ½ cup water (adjust as needed), and ¼ tsp salt. The preparation centers on stir-frying the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

@@ -1,7 +1,7 @@
 {
   "id": 904,
   "title": "Pizza Dough",
-  "description": "Pizza Dough is a italian recipe featuring Italian “00” flour, cold water, and fresh yeast. It is baked using the ingredients and steps provided in this recipe.",
+  "description": "Pizza Dough is a Italian recipe featuring 500 g (3 ¾ cups) Italian “00” flour (ideal for pizza; substitute bread flour if unavailable), 325 ml (1 ⅓ cups + 1 tbsp) cold water, and 2 g (½ tsp) fresh yeast (or 1 g dry yeast — very little is used for slow fermentation). The preparation centers on baking the ingredients, following the method described in the recipe.",
   "category": "Italian",
   "time": "48 hr",
   "difficulty": "Medium",
@@ -74,5 +74,6 @@
   ],
   "prepTime": 45,
   "cookTime": 7,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "descriptionIsGenerated": true
 }

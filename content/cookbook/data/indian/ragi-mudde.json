@@ -1,7 +1,7 @@
 {
   "id": 508,
   "title": "Ragi Mudde (Finger Millet Balls)",
-  "description": "Ragi Mudde (Finger Millet Balls) is a indian recipe featuring Ragi Flour : 1 cup, Water: 2 cups, and Salt: ½ tsp. It is roasted using the ingredients and steps provided in this recipe.",
+  "description": "Ragi Mudde (Finger Millet Balls) is a Indian recipe featuring ragi Flour (Finger Millet Flour): 1 cup, water: 2 cups (for 1 cup flour; adjust slightly if needed), and salt: ½ tsp (optional. The preparation centers on roasting the ingredients, following the method described in the recipe.",
   "category": "Indian",
   "time": "20 min",
   "difficulty": "Medium",
@@ -77,5 +77,6 @@
   ],
   "prepTime": 14,
   "cookTime": 11,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "descriptionIsGenerated": true
 }

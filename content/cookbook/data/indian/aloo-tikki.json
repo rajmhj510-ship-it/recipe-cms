@@ -82,5 +82,6 @@
   "prepTime": 18,
   "cookTime": 6,
   "timeIsEstimated": true,
-  "description": "Aloo Tikki is a indian recipe featuring Potatoes, Green chilies, and Fresh coriander leaves. It is roasted using the ingredients and steps provided in this recipe."
+  "description": "Aloo Tikki is a Indian recipe featuring potatoes (flour variety) – 500 g, green chilies – 2, and fresh coriander leaves – 2 tbsp. The preparation centers on roasting the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

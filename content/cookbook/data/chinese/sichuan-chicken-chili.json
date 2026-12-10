@@ -76,5 +76,6 @@
   "prepTime": 20,
   "cookTime": 5,
   "timeIsEstimated": true,
-  "description": "Sichuan Chicken Chili is a chinese recipe featuring boneless chicken thigh, Shaoxing wine, and light soy sauce. It is stir-fried using the ingredients and steps provided in this recipe."
+  "description": "Sichuan Chicken Chili is a Chinese recipe featuring 250g boneless chicken thigh (preferably skin-on), 1/2 tbsp Shaoxing wine, and 1/2 tsp light soy sauce. The preparation centers on stir-frying the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

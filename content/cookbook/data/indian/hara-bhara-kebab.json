@@ -102,5 +102,6 @@
   "prepTime": 5,
   "cookTime": 4,
   "timeIsEstimated": true,
-  "description": "Hara Bhara Kebab (Green Veggie Patties) is a indian recipe featuring Spinach, Green peas, and Potato. It is fried using the ingredients and steps provided in this recipe."
+  "description": "Hara Bhara Kebab (Green Veggie Patties) is a Indian recipe featuring spinach (Palak) – 2 cups, green peas (Matar) – 1/2 cup, and potato – 1 medium. The preparation centers on frying the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

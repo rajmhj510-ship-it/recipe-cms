@@ -92,5 +92,6 @@
   "prepTime": 90,
   "cookTime": 20,
   "timeIsEstimated": true,
-  "description": "Motichoor Ladoo is a indian recipe featuring Besan : 1 cup, Water: ¾ cup, and Baking soda: ⅛ tsp. It is fried using the ingredients and steps provided in this recipe."
+  "description": "Motichoor Ladoo is a Indian recipe featuring besan (gram flour): 1 cup, water: ¾ cup (adjust for smooth batter), and baking soda: ⅛ tsp (optional. The preparation centers on frying the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

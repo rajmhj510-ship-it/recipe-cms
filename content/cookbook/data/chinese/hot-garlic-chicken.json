@@ -99,5 +99,6 @@
   "prepTime": 26,
   "cookTime": 32,
   "timeIsEstimated": true,
-  "description": "Hot Garlic Chicken is a chinese recipe featuring boneless chicken breast or thigh, light soy sauce, and Shaoxing wine. It is stir-fried using the ingredients and steps provided in this recipe."
+  "description": "Hot Garlic Chicken is a Chinese recipe featuring 500 g boneless chicken breast or thigh, 1 tbsp light soy sauce, and 1 tbsp Shaoxing wine (or dry sherry). The preparation centers on stir-frying the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

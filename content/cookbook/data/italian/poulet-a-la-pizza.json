@@ -1,7 +1,7 @@
 {
   "id": 910,
   "title": "Poulet à la Pizza (Chicken Pizza)",
-  "description": "Poulet à la Pizza (Chicken Pizza) is a italian recipe featuring “00” flour, water, and fine sea salt. It is baked using the ingredients and steps provided in this recipe.",
+  "description": "Poulet à la Pizza (Chicken Pizza) is a Italian recipe featuring 500 g “00” flour (Italian finely milled pizza flour), 325 ml water, and 12 g fine sea salt. The preparation centers on baking the ingredients, following the method described in the recipe.",
   "category": "Italian",
   "time": "24 hr",
   "difficulty": "Medium",
@@ -115,5 +115,6 @@
   ],
   "prepTime": 120,
   "cookTime": 7,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "descriptionIsGenerated": true
 }

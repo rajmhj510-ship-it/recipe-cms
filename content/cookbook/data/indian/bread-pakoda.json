@@ -102,5 +102,6 @@
   "prepTime": 5,
   "cookTime": 3,
   "timeIsEstimated": true,
-  "description": "Bread Pakoda is a indian recipe featuring Potatoes, Green chili, and Ginger. It is fried using the ingredients and steps provided in this recipe."
+  "description": "Bread Pakoda is a Indian recipe featuring potatoes – 3 medium, green chili – 1–2, and ginger – 1 tsp. The preparation centers on frying the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

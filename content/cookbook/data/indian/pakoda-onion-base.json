@@ -79,5 +79,6 @@
   "prepTime": 5,
   "cookTime": 5,
   "timeIsEstimated": true,
-  "description": "Pakoda (Onion Base) is a indian recipe featuring medium onions, green chili, and fresh coriander leaves. It is stir-fried using the ingredients and steps provided in this recipe."
+  "description": "Pakoda (Onion Base) is a Indian recipe featuring 2 medium onions – thinly sliced (approx. 200 g), 1 green chili – finely chopped (optional), and 2 tbsp fresh coriander leaves – chopped. The preparation centers on stir-frying the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

@@ -95,5 +95,6 @@
   "prepTime": 20,
   "cookTime": 2,
   "timeIsEstimated": true,
-  "description": "Soft Fried Chicken with Hot Bean Sauce is a chinese recipe featuring chicken breast or thigh, Shaoxing wine, and light soy sauce. It is stir-fried using the ingredients and steps provided in this recipe."
+  "description": "Soft Fried Chicken with Hot Bean Sauce is a Chinese recipe featuring 500g chicken breast or thigh (boneless, 1 tbsp Shaoxing wine, and 1 tsp light soy sauce. The preparation centers on stir-frying the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

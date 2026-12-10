@@ -88,5 +88,6 @@
   "prepTime": 25,
   "cookTime": 28,
   "timeIsEstimated": true,
-  "description": "Chicken Chettinad is a indian recipe featuring chicken, turmeric powder, and red chili powder. It is simmered using the ingredients and steps provided in this recipe."
+  "description": "Chicken Chettinad is a Indian recipe featuring 1 kg chicken (bone-in, ½ tsp turmeric powder, and 1 tsp red chili powder. The preparation centers on simmering the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

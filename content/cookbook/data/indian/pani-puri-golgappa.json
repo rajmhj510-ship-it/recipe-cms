@@ -116,5 +116,6 @@
   "prepTime": 30,
   "cookTime": 40,
   "timeIsEstimated": true,
-  "description": "Pani Puri (Golgappa) is a indian recipe featuring Fine semolina, All-purpose flour, and Salt. It is roasted using the ingredients and steps provided in this recipe."
+  "description": "Pani Puri (Golgappa) is a Indian recipe featuring fine semolina (sooji/rava) – 1 cup, all-purpose flour (maida) – 2 tbsp, and salt – ¼ tsp. The preparation centers on roasting the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

@@ -81,5 +81,6 @@
   "prepTime": 16,
   "cookTime": 6,
   "timeIsEstimated": true,
-  "description": "Jalebi is a indian recipe featuring all-purpose flour, cornflour, and plain yogurt. It is fried using the ingredients and steps provided in this recipe."
+  "description": "Jalebi is a Indian recipe featuring 1 cup all-purpose flour (maida), 2 tbsp cornflour, and 2 tbsp plain yogurt (curd). The preparation centers on frying the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

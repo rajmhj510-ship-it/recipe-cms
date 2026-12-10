@@ -1,7 +1,7 @@
 {
   "id": 905,
   "title": "Enriched Pizza Dough",
-  "description": "Enriched Pizza Dough is a italian recipe featuring Pizza Flour, Water, and Whole Milk. It is baked using the ingredients and steps provided in this recipe.",
+  "description": "Enriched Pizza Dough is a Italian recipe featuring 00 Pizza Flour – 1000 g (high-protein Italian flour, water (cool, and whole Milk – 100 g (10%). The preparation centers on baking the ingredients, following the method described in the recipe.",
   "category": "Italian",
   "time": "48 hr",
   "difficulty": "Medium",
@@ -83,5 +83,6 @@
   ],
   "prepTime": 150,
   "cookTime": 6,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "descriptionIsGenerated": true
 }

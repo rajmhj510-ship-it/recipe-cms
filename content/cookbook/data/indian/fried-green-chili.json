@@ -108,5 +108,6 @@
   "prepTime": 22,
   "cookTime": 3,
   "timeIsEstimated": true,
-  "description": "Fried Green Chili is a indian recipe featuring fresh Bajji Mirchi, Ice water, and lemon juice. It is roasted using the ingredients and steps provided in this recipe."
+  "description": "Fried Green Chili is a Indian recipe featuring 12 fresh Bajji Mirchi (mild, ice water, and 1 tsp lemon juice (to keep color vibrant). The preparation centers on roasting the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

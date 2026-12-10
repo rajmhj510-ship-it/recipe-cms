@@ -96,5 +96,6 @@
   "prepTime": 5,
   "cookTime": 28,
   "timeIsEstimated": true,
-  "description": "Malpuwa is a nepali recipe featuring all-purpose flour, semolina, and –3 tbsp sugar. It is fried using the ingredients and steps provided in this recipe."
+  "description": "Malpuwa is a Nepali recipe featuring 1 cup all-purpose flour (maida), ¼ cup semolina (sooji/rava), and 2–3 tbsp sugar (adjust to taste). The preparation centers on frying the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

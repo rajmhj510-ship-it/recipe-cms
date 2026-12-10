@@ -116,5 +116,6 @@
   "prepTime": 22,
   "cookTime": 32,
   "timeIsEstimated": true,
-  "description": "Paneer Tikka is a indian recipe featuring Paneer, Thick yogurt or hung curd, and Ginger-garlic paste. It is baked using the ingredients and steps provided in this recipe."
+  "description": "Paneer Tikka is a Indian recipe featuring paneer (cottage cheese) – 250 g, thick yogurt or hung curd – ½ cup, and ginger-garlic paste – 1 tbsp. The preparation centers on baking the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

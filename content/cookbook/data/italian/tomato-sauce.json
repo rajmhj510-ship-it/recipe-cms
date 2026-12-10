@@ -1,7 +1,7 @@
 {
   "id": 903,
   "title": "Tomato Sauce",
-  "description": "Tomato Sauce is a italian recipe featuring Extra virgin olive oil, Yellow onion, and Carrot. It is simmered using the ingredients and steps provided in this recipe.",
+  "description": "Tomato Sauce is a Italian recipe featuring extra virgin olive oil – 80 ml (about ⅓ cup), yellow onion – 1 large, and carrot – 1 medium. The preparation centers on simmering the ingredients, following the method described in the recipe.",
   "category": "Italian",
   "time": "90 min",
   "difficulty": "Easy",
@@ -88,5 +88,6 @@
   ],
   "prepTime": 11,
   "cookTime": 79,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "descriptionIsGenerated": true
 }

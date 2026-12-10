@@ -91,5 +91,6 @@
   "prepTime": 24,
   "cookTime": 11,
   "timeIsEstimated": true,
-  "description": "Aloo Dum is a indian recipe featuring baby potatoes or medium potatoes, oil, and salt. It is simmered using the ingredients and steps provided in this recipe."
+  "description": "Aloo Dum is a Indian recipe featuring 500 g baby potatoes or medium potatoes, 2 tbsp oil, and ½ tsp salt. The preparation centers on simmering the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

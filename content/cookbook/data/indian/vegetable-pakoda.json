@@ -91,5 +91,6 @@
   "prepTime": 20,
   "cookTime": 4,
   "timeIsEstimated": true,
-  "description": "Vegetable Pakoda (Restaurant Style) is a indian recipe featuring chickpea flour, rice flour, and ajwain seeds. It is fried using the ingredients and steps provided in this recipe."
+  "description": "Vegetable Pakoda (Restaurant Style) is a Indian recipe featuring 1 cup chickpea flour (besan) — sifted for smooth texture, 2 tbsp rice flour — for crispiness, and 1 tsp ajwain seeds (carom seeds) — helps digestion. The preparation centers on frying the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

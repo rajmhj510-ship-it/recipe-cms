@@ -125,5 +125,6 @@
   "prepTime": 24,
   "cookTime": 10,
   "timeIsEstimated": true,
-  "description": "Shahi Tukda is a indian recipe featuring slices white bread, Ghee, and sugar. It is simmered using the ingredients and steps provided in this recipe."
+  "description": "Shahi Tukda is a Indian recipe featuring 8 slices white bread (slightly stale, ghee, and 1 cup sugar. The preparation centers on simmering the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

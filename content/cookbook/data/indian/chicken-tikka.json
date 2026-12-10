@@ -74,5 +74,6 @@
   "prepTime": 20,
   "cookTime": 26,
   "timeIsEstimated": true,
-  "description": "Chicken Tikka is a indian recipe featuring Chicken : 800g, Thick yogurt : 250g, and Ginger-garlic paste: 2 tbsp. It is roasted using the ingredients and steps provided in this recipe."
+  "description": "Chicken Tikka is a Indian recipe featuring chicken (boneless thighs preferred): 800g, thick yogurt (hung curd): 250g, and ginger-garlic paste: 2 tbsp. The preparation centers on roasting the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

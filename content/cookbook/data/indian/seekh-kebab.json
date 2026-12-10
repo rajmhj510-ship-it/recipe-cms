@@ -113,5 +113,6 @@
   "prepTime": 9,
   "cookTime": 23,
   "timeIsEstimated": true,
-  "description": "Seekh Kebab is a indian recipe featuring Minced lamb or beef, Red onions, and Fresh ginger paste. It is roasted using the ingredients and steps provided in this recipe."
+  "description": "Seekh Kebab is a Indian recipe featuring minced lamb or beef – 1 kg, red onions – 2 medium, and fresh ginger paste – 2 tbsp. The preparation centers on roasting the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

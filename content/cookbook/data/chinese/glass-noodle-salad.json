@@ -100,5 +100,6 @@
   "prepTime": 22,
   "cookTime": 3,
   "timeIsEstimated": true,
-  "description": "Glass Noodle Salad is a chinese recipe featuring glass noodles, sesame oil, and small cucumber. It is boiled using the ingredients and steps provided in this recipe."
+  "description": "Glass Noodle Salad is a Chinese recipe featuring 100g glass noodles (mung bean / cellophane noodles), 1 tsp sesame oil, and 1 small cucumber. The preparation centers on boiling the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

@@ -101,5 +101,6 @@
   "prepTime": 5,
   "cookTime": 13,
   "timeIsEstimated": true,
-  "description": "Red Gravy is a indian recipe featuring Tomatoes, Onions, and Ginger-garlic paste. It is simmered using the ingredients and steps provided in this recipe."
+  "description": "Red Gravy is a Indian recipe featuring tomatoes – 8–10 medium, onions – 3 medium, and ginger-garlic paste – 3 tbsp. The preparation centers on simmering the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

@@ -63,5 +63,6 @@
   "prepTime": 14,
   "cookTime": 20,
   "timeIsEstimated": true,
-  "description": "Barfi (Doodh Barfi) is a indian recipe featuring Full-Fat Milk, Sugar, and Ghee. It is simmered using the ingredients and steps provided in this recipe."
+  "description": "Barfi (Doodh Barfi) is a Indian recipe featuring full-Fat Milk – 1 liter, sugar – 150 g, and ghee (Clarified Butter) – 2 tsp (plus extra for greasing). The preparation centers on simmering the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

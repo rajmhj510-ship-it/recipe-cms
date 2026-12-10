@@ -81,5 +81,6 @@
   "prepTime": 18,
   "cookTime": 5,
   "timeIsEstimated": true,
-  "description": "Pancakes is a continental recipe featuring all-purpose flour, granulated sugar, and ½ tsp baking powder, prepared with the ingredients and method outlined below."
+  "description": "Pancakes is a Continental recipe featuring 200 g (1 ½ cups) all-purpose flour, 2 tbsp granulated sugar, and 1 ½ tsp baking powder. The preparation centers on combining and seasoning the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

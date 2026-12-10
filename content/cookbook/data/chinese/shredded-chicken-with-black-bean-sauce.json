@@ -91,5 +91,6 @@
   "prepTime": 5,
   "cookTime": 13,
   "timeIsEstimated": true,
-  "description": "Shredded Chicken with Black Bean Sauce is a chinese recipe featuring large boneless, salt, and white pepper. It is stir-fried using the ingredients and steps provided in this recipe."
+  "description": "Shredded Chicken with Black Bean Sauce is a Chinese recipe featuring 2 large boneless, 1 tsp salt, and 1/2 tsp white pepper. The preparation centers on stir-frying the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

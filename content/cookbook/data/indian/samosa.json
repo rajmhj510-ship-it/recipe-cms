@@ -94,5 +94,6 @@
   "prepTime": 22,
   "cookTime": 9,
   "timeIsEstimated": true,
-  "description": "Samosa is a indian recipe featuring All-purpose flour, Carom seeds, and Fine salt. It is roasted using the ingredients and steps provided in this recipe."
+  "description": "Samosa is a Indian recipe featuring all-purpose flour – 200 g (about 1⅔ cups), carom seeds (ajwain) – 0.8 g (¼ tsp), and fine salt – 3.2 g (½ tsp). The preparation centers on roasting the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

@@ -89,5 +89,6 @@
   "prepTime": 16,
   "cookTime": 6,
   "timeIsEstimated": true,
-  "description": "Gulab Jamun is a indian recipe featuring khoya, all-purpose flour, and baking soda. It is simmered using the ingredients and steps provided in this recipe."
+  "description": "Gulab Jamun is a Indian recipe featuring 1 cup khoya (mawa) – full-fat, 2 tbsp all-purpose flour (maida) – for binding, and 1/4 tsp baking soda – optional. The preparation centers on simmering the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

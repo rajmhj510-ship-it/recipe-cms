@@ -109,5 +109,6 @@
   "prepTime": 20,
   "cookTime": 8,
   "timeIsEstimated": true,
-  "description": "Chicken Fried Rice is a chinese recipe featuring boneless chicken breast, soy sauce, and cornstarch. It is stir-fried using the ingredients and steps provided in this recipe."
+  "description": "Chicken Fried Rice is a Chinese recipe featuring 250g (½ lb) boneless chicken breast, 1 tsp soy sauce, and 1 tsp cornstarch. The preparation centers on stir-frying the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

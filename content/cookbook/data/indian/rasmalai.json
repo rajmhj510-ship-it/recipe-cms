@@ -79,5 +79,6 @@
   "prepTime": 30,
   "cookTime": 14,
   "timeIsEstimated": true,
-  "description": "Rasmalai is a indian recipe featuring Full-fat milk, Lemon juice, and Water. It is simmered using the ingredients and steps provided in this recipe."
+  "description": "Rasmalai is a Indian recipe featuring full-fat milk – 2 liters, lemon juice – 3 tbsp (diluted in 1/4 cup water), and water – 1 cup (for sugar syrup). The preparation centers on simmering the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

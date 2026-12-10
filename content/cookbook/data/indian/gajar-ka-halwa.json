@@ -82,5 +82,6 @@
   "prepTime": 23,
   "cookTime": 58,
   "timeIsEstimated": true,
-  "description": "Gajar Ka Halwa is a indian recipe featuring Fresh red Delhi carrots, Full-fat milk, and Heavy cream. It is simmered using the ingredients and steps provided in this recipe."
+  "description": "Gajar Ka Halwa is a Indian recipe featuring 500 g Fresh red Delhi carrots (peeled & grated), 500 ml Full-fat milk, and 75 ml Heavy cream (optional). The preparation centers on simmering the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

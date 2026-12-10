@@ -1,7 +1,7 @@
 {
   "id": 909,
   "title": "Neapolitan Pizza",
-  "description": "Neapolitan Pizza is a italian recipe featuring “00” flour, water, and fine sea salt. It is baked using the ingredients and steps provided in this recipe.",
+  "description": "Neapolitan Pizza is a Italian recipe featuring 600 g “00” flour (finely milled Italian flour; Caputo is ideal), 380 ml water (room temperature, and 15 g fine sea salt. The preparation centers on baking the ingredients, following the method described in the recipe.",
   "category": "Italian",
   "time": "12 hr",
   "difficulty": "Medium",
@@ -92,5 +92,6 @@
   ],
   "prepTime": 13,
   "cookTime": 6,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "descriptionIsGenerated": true
 }

@@ -88,5 +88,6 @@
   "prepTime": 22,
   "cookTime": 28,
   "timeIsEstimated": true,
-  "description": "Paneer Shami Kebab is a indian recipe featuring Paneer, Chana dal, and Onion. It is fried using the ingredients and steps provided in this recipe."
+  "description": "Paneer Shami Kebab is a Indian recipe featuring paneer (cottage cheese) – 250 g, chana dal (split Bengal gram) – ¼ cup (50 g), and onion – 1 medium. The preparation centers on frying the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

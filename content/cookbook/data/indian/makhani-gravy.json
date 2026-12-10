@@ -106,5 +106,6 @@
   "prepTime": 20,
   "cookTime": 41,
   "timeIsEstimated": true,
-  "description": "Makhani Gravy is a indian recipe featuring Oil, Butter, and Green cardamom. It is simmered using the ingredients and steps provided in this recipe."
+  "description": "Makhani Gravy is a Indian recipe featuring oil – 50 ml, butter – 50 g (unsalted), and green cardamom – 6 pods. The preparation centers on simmering the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

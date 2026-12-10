@@ -93,7 +93,8 @@
   "prepTime": 5,
   "cookTime": 58,
   "timeIsEstimated": true,
-  "description": "Chicken Vindaloo (Goan-Style) is a indian recipe featuring chicken, Goan-style vinegar, and turmeric powder. It is simmered using the ingredients and steps provided in this recipe.",
+  "description": "Chicken Vindaloo (Goan-Style) is a Indian recipe featuring 1 kg chicken (bone-in, 3 tbsp Goan-style vinegar (or white vinegar), and 1 tsp turmeric powder. The preparation centers on simmering the ingredients, following the method described in the recipe.",
   "difficulty": "Hard",
-  "time": "Approx. 63 min (estimated)"
+  "time": "Approx. 63 min (estimated)",
+  "descriptionIsGenerated": true
 }

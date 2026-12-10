@@ -86,6 +86,7 @@
   "prepTime": 5,
   "cookTime": 32,
   "timeIsEstimated": true,
-  "description": "Chicken Tikka Masala is a indian recipe featuring boneless chicken thighs, thick yogurt, and ginger-garlic paste. It is simmered using the ingredients and steps provided in this recipe.",
-  "difficulty": "Hard"
+  "description": "Chicken Tikka Masala is a Indian recipe featuring 700 g boneless chicken thighs (skinless, 150 g thick yogurt (preferably hung curd or Greek yogurt), and 2 tbsp ginger-garlic paste (freshly made). The preparation centers on simmering the ingredients, following the method described in the recipe.",
+  "difficulty": "Hard",
+  "descriptionIsGenerated": true
 }

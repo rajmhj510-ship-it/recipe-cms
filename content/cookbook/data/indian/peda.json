@@ -72,5 +72,6 @@
   "prepTime": 12,
   "cookTime": 11,
   "timeIsEstimated": true,
-  "description": "Peda is a indian recipe featuring full-fat milk powder, condensed milk, and –3 tbsp ghee. It is mixed and chilled using the ingredients and steps provided in this recipe."
+  "description": "Peda is a Indian recipe featuring 1 cup full-fat milk powder (for richness), ½ cup condensed milk (sweet and creamy), and 2–3 tbsp ghee (clarified butter). The preparation centers on mixing and chilling the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

@@ -103,6 +103,7 @@
   "prepTime": 24,
   "cookTime": 42,
   "timeIsEstimated": true,
-  "description": "Kori Gassi (Mangalorean Chicken Curry) is a indian recipe featuring chicken, coconut oil or ghee, and Salt to taste. It is simmered using the ingredients and steps provided in this recipe.",
-  "difficulty": "Hard"
+  "description": "Kori Gassi (Mangalorean Chicken Curry) is a Indian recipe featuring 1 kg chicken (with bones for best flavor), 2 tbsp coconut oil or ghee, and salt to taste. The preparation centers on simmering the ingredients, following the method described in the recipe.",
+  "difficulty": "Hard",
+  "descriptionIsGenerated": true
 }

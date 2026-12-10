@@ -117,6 +117,7 @@
   "prepTime": 48,
   "cookTime": 36,
   "timeIsEstimated": true,
-  "description": "Hyderabadi Dum Biryani (Chicken) is a indian recipe featuring chicken, thick yogurt, and ginger-garlic paste. It is steamed using the ingredients and steps provided in this recipe.",
-  "difficulty": "Hard"
+  "description": "Hyderabadi Dum Biryani (Chicken) is a Indian recipe featuring 1 kg chicken, 1 cup thick yogurt (curd), and 2 tbsp ginger-garlic paste. The preparation centers on steaming the ingredients, following the method described in the recipe.",
+  "difficulty": "Hard",
+  "descriptionIsGenerated": true
 }

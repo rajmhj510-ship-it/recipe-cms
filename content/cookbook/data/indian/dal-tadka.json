@@ -119,5 +119,6 @@
   "prepTime": 28,
   "cookTime": 6,
   "timeIsEstimated": true,
-  "description": "Dal Tadka is a indian recipe featuring Toor dal, Masoor dal, and Turmeric powder. It is simmered using the ingredients and steps provided in this recipe."
+  "description": "Dal Tadka is a Indian recipe featuring toor dal (split pigeon peas) – 1 cup (200 g), masoor dal (red lentils) – ¼ cup (50 g), and turmeric powder – ½ tsp. The preparation centers on simmering the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

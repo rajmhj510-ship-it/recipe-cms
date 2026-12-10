@@ -101,5 +101,6 @@
   "prepTime": 5,
   "cookTime": 21,
   "timeIsEstimated": true,
-  "description": "Aloo Gobi is a indian recipe featuring medium potatoes, medium cauliflower, and vegetable oil or ghee. It is simmered using the ingredients and steps provided in this recipe."
+  "description": "Aloo Gobi is a Indian recipe featuring 2 medium potatoes, 1 medium cauliflower, and 2 tbsp vegetable oil or ghee. The preparation centers on simmering the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

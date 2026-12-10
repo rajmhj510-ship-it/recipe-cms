@@ -1,7 +1,7 @@
 {
   "id": 902,
   "title": "Pizza Sauce",
-  "description": "Pizza Sauce is a italian recipe featuring can San Marzano whole peeled tomatoes, extra virgin olive oil, and cloves garlic. It is simmered using the ingredients and steps provided in this recipe.",
+  "description": "Pizza Sauce is a Italian recipe featuring 1 can (28 oz / 800 g) San Marzano whole peeled tomatoes (DOP if possible), 2 tbsp extra virgin olive oil, and 2 cloves garlic. The preparation centers on simmering the ingredients, following the method described in the recipe.",
   "category": "Italian",
   "time": "30 min",
   "difficulty": "Easy",
@@ -67,5 +67,6 @@
   ],
   "prepTime": 14,
   "cookTime": 23,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "descriptionIsGenerated": true
 }

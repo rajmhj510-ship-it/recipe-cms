@@ -84,5 +84,6 @@
   "prepTime": 237,
   "cookTime": 3,
   "timeIsEstimated": true,
-  "description": "Kulfi is a indian recipe featuring Full-fat milk, Condensed milk, and Heavy cream. It is simmered using the ingredients and steps provided in this recipe."
+  "description": "Kulfi is a Indian recipe featuring full-fat milk – 1 liter, condensed milk – 200 g, and heavy cream – 100 ml (optional for extra creaminess). The preparation centers on simmering the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

@@ -102,5 +102,6 @@
   "prepTime": 20,
   "cookTime": 2,
   "timeIsEstimated": true,
-  "description": "Fish-Flavored Eggplant (Yúxiāng Qiézi) is a chinese recipe featuring Chinese eggplant, Pork mince, and Cornstarch. It is stir-fried using the ingredients and steps provided in this recipe."
+  "description": "Fish-Flavored Eggplant (Yúxiāng Qiézi) is a Chinese recipe featuring chinese eggplant (long, pork mince (optional but traditional) – 50 g, and cornstarch – 2 tbsp (for coating eggplant). The preparation centers on stir-frying the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

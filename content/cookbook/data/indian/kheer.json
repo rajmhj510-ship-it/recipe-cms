@@ -78,5 +78,6 @@
   "prepTime": 18,
   "cookTime": 23,
   "timeIsEstimated": true,
-  "description": "Kheer (Rice Pudding) is a indian recipe featuring Full-fat milk, Basmati rice, and Sugar. It is simmered using the ingredients and steps provided in this recipe."
+  "description": "Kheer (Rice Pudding) is a Indian recipe featuring full-fat milk – 2 liters (preferably cow’s milk for richer flavor), basmati rice – 80 g (about ½ cup; aged basmati works best), and sugar – 150–180 g (¾–1 cup. The preparation centers on simmering the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

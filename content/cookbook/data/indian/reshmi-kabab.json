@@ -139,5 +139,6 @@
   "prepTime": 20,
   "cookTime": 17,
   "timeIsEstimated": true,
-  "description": "Reshmi Kabab is a indian recipe featuring Boneless chicken thigh or breast, Lemon juice, and Salt. It is grilled using the ingredients and steps provided in this recipe."
+  "description": "Reshmi Kabab is a Indian recipe featuring boneless chicken thigh or breast – 700 g, lemon juice – 2 tbsp, and salt – 1 tsp. The preparation centers on grilling the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }

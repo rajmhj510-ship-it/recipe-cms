@@ -1,7 +1,7 @@
 {
   "id": 906,
   "title": "Hawaiian Pizza",
-  "description": "Hawaiian Pizza is a italian recipe featuring “00” flour, cold water, and fine sea salt. It is simmered using the ingredients and steps provided in this recipe.",
+  "description": "Hawaiian Pizza is a Italian recipe featuring 250 g (2 cups) “00” flour (or bread flour if unavailable), 160 ml (⅔ cup) cold water, and 5 g (1 tsp) fine sea salt. The preparation centers on simmering the ingredients, following the method described in the recipe.",
   "category": "Italian",
   "time": "24 hr",
   "difficulty": "Medium",
@@ -95,5 +95,6 @@
   ],
   "prepTime": 150,
   "cookTime": 17,
-  "timeIsEstimated": true
+  "timeIsEstimated": true,
+  "descriptionIsGenerated": true
 }

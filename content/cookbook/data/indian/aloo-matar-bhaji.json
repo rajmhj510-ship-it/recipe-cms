@@ -110,5 +110,6 @@
   "prepTime": 6,
   "cookTime": 19,
   "timeIsEstimated": true,
-  "description": "Aloo Matar Bhaji is a indian recipe featuring Potatoes, Green peas, and Oil. It is steamed using the ingredients and steps provided in this recipe."
+  "description": "Aloo Matar Bhaji is a Indian recipe featuring potatoes – 3 medium (about 400 g), green peas – 1 cup, and oil – 2 tbsp. The preparation centers on steaming the ingredients, following the method described in the recipe.",
+  "descriptionIsGenerated": true
 }
