@@ -4,6 +4,7 @@ on:
   pull_request:
     branches:
       - main
+      - feat/github-cookbook-validation
     paths:
       - "content/cookbook/data/**/*.json"
       - "public/cookbook/images/**"
