@@ -163,7 +163,12 @@ try {
   const failedImport = runImporter(["--apply"]);
   assert.equal(failedImport.status, 1, failedImport.output);
   assert.match(failedImport.output, /Failed: .*atomic-import-rollback-fixture\.json/);
-  assert.match(failedImport.output, /Failed: 1/);
+  assert.match(failedImport.output, /Failed: 3/);
+  const failedUnicodeCounts = await client.query(
+    'SELECT COUNT(*)::int AS total FROM "Recipe" WHERE slug IN ($1, $2)',
+    ["iskender-kebab", "kunefe"],
+  );
+  assert.equal(failedUnicodeCounts.rows[0].total, 0);
   assert.deepEqual(await counts(), {
     recipes: 0,
     categories: 0,
