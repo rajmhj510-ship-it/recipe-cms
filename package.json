@@ -4,14 +4,15 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "prisma generate && npm run generate:cookbook-images && if [ \"$VERCEL_ENV\" = \"production\" ]; then prisma migrate deploy; else echo \"Skipping production database migrations for non-production build\"; fi && next build",
+    "build": "prisma generate && npm run generate:cookbook-images && if [ \"$VERCEL_ENV\" = \"production\" ]; then node scripts/deploy-production-migrations.mjs; else echo \"Skipping production database migrations for non-production build\"; fi && next build",
     "start": "next start",
     "lint": "eslint",
     "generate:cookbook-images": "node scripts/generate-cookbook-image-manifest.mjs",
     "typecheck": "tsc --noEmit",
     "cookbook:validate": "node scripts/validate-cookbook.mjs",
     "cookbook:fix": "node scripts/validate-cookbook.mjs --fix",
-    "test:cookbook-validator": "node scripts/test-validate-cookbook.mjs"
+    "test:cookbook-validator": "node scripts/test-validate-cookbook.mjs",
+    "test:production-migration-retry": "node scripts/test-production-migration-retry.mjs"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",

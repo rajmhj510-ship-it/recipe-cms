@@ -76,6 +76,9 @@ jobs:
       - name: Test cookbook validator failure cases
         run: node scripts/test-validate-cookbook.mjs
 
+      - name: Test production migration lock retry behavior
+        run: npm run test:production-migration-retry
+
       - name: Generate cookbook image manifest
         run: npm run generate:cookbook-images
 
