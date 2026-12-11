@@ -51,8 +51,21 @@ export default function RecipeImage({
 }: RecipeImageProps) {
   const [failedSrc, setFailedSrc] = useState<string | null>(null);
   const imageSrc = resolveRecipeImage(src);
+  const webpFallbackSrc =
+    imageSrc?.startsWith("/cookbook/images/") &&
+    /\\.(?:jpe?g)(?:[?#].*)?$/i.test(imageSrc)
+      ? imageSrc.replace(/\\.(?:jpe?g)(?=([?#].*)?$)/i, ".webp")
+      : null;
   const resolvedSrc =
-    imageSrc && failedSrc !== imageSrc ? imageSrc : PLACEHOLDER_IMAGE;
+    !imageSrc
+      ? PLACEHOLDER_IMAGE
+      : failedSrc === imageSrc
+        ? webpFallbackSrc && failedSrc !== webpFallbackSrc
+          ? webpFallbackSrc
+          : PLACEHOLDER_IMAGE
+        : failedSrc === webpFallbackSrc
+          ? PLACEHOLDER_IMAGE
+          : imageSrc;
 
   return (
     <Image
@@ -61,7 +74,7 @@ export default function RecipeImage({
       width={width}
       height={height}
       unoptimized={!resolvedSrc.startsWith("/") || resolvedSrc === PLACEHOLDER_IMAGE}
-      onError={() => setFailedSrc(imageSrc)}
+      onError={() => setFailedSrc(resolvedSrc)}
       className={className}
     />
   );
