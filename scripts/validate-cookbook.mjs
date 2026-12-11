@@ -34,6 +34,10 @@ function validateImage(image, file) {
   if (typeof image !== "string" || !image.trim()) return;
 
   const label = path.relative(process.cwd(), file);
+  if (/placeholder/i.test(path.basename(image))) {
+    errors.push(`${label}: placeholder images are not allowed; add a real recipe image under public/cookbook/images/`);
+    return;
+  }
   if (/^https?:\/\//i.test(image)) {
     errors.push(`${label}: external image URLs are not allowed; use a local file under public/cookbook/images/`);
     return;
