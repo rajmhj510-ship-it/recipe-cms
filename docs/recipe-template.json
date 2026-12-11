@@ -1,0 +1,47 @@
+{
+  "title": "Recipe title",
+  "description": "A short, original description of the dish, its flavor, and what makes it distinctive.",
+  "category": "Cuisine or category",
+  "time": "45 min",
+  "difficulty": "Medium",
+  "image": "assets/images/placeholder.png",
+  "ingredients": [
+    {
+      "title": "Main ingredients",
+      "items": [
+        "Ingredient — quantity",
+        "Ingredient — quantity"
+      ]
+    },
+    {
+      "title": "For the sauce (optional)",
+      "items": [
+        "Ingredient — quantity"
+      ]
+    }
+  ],
+  "instruction": [
+    {
+      "title": "Preparation",
+      "steps": [
+        "Describe the first preparation step clearly.",
+        "Describe the next preparation step."
+      ]
+    },
+    {
+      "title": "Cooking",
+      "steps": [
+        "Give a specific cooking instruction, including time or visual cues where useful."
+      ]
+    }
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Describe a suitable accompaniment or serving idea."
+    ]
+  },
+  "chefTips": [
+    "Add a practical tip that improves the result."
+  ]
+}
