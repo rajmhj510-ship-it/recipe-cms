@@ -69,6 +69,9 @@ jobs:
       - name: Typecheck
         run: npm run typecheck
 
+      - name: Test production member sign-up gate
+        run: npm run test:auth-signup-gate
+
       - name: Generate cookbook image manifest
         run: npm run generate:cookbook-images
 
