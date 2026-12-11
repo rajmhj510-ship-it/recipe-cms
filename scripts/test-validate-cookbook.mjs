@@ -64,6 +64,11 @@ try {
   assert.match(invalidRoot.stderr, /expected a recipe object or an index array/);
   console.log("PASS: primitive JSON values are rejected.");
 
+  const missingImage = validate({ ...baseRecipe, image: undefined });
+  assert.equal(missingImage.status, 1);
+  assert.match(missingImage.stderr, /every recipe must include a local image path/);
+  console.log("PASS: recipes without an image are rejected.");
+
   const remote = validate({ ...baseRecipe, image: "https://example.com/recipe.jpg" });
   assert.equal(remote.status, 1);
   assert.match(remote.stderr, /external image URLs are not allowed/);
