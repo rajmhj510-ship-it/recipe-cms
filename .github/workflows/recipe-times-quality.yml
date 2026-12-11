@@ -4,6 +4,11 @@ on:
   push:
     branches:
       - feat/estimated-recipe-prep-cook-times
+      - fix/conservative-alternative-cook-time-estimates
+
+  pull_request:
+    branches:
+      - feat/estimated-recipe-prep-cook-times
 
 permissions:
   contents: read
@@ -29,5 +34,5 @@ jobs:
         run: npx tsc --noEmit
       - name: Lint
         run: npm run lint
-      - name: Validate cookbook JSON and local images
+      - name: Validate cookbook JSON and recipe timing values
         run: node scripts/validate-recipe-times.mjs

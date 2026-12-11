@@ -95,7 +95,8 @@ function estimate(recipe) {
         if (!values.length) continue;
         const alternativeMethods = /\b(or|either|alternatively|option)\b/i.test(step) ||
           /chicken.*lamb|lamb.*chicken/i.test(step);
-        const duration = alternativeMethods ? Math.min(...values) : values.reduce((sum, value) => sum + value, 0);
+        // For mutually exclusive cooking methods, use the longer duration so the estimate does not understate the time a user may need.
+        const duration = alternativeMethods ? Math.max(...values) : values.reduce((sum, value) => sum + value, 0);
         if (kind === "cook" && hasPressurePotAlternatives && /pressure cooker|regular pot/i.test(step)) {
           alternativeCookDurations.push(duration);
         } else if (kind === "cook") {
