@@ -41,6 +41,31 @@ writeFileSync(
   JSON.stringify({ id: 900002, title: "Incomplete Recipe", category: "Test", ingredients: [], instruction: [] }, null, 2),
 );
 
+const unicodeRecipes = [
+  {
+    id: 900003,
+    title: "İskender Kebab",
+    category: "Turkish",
+    image: "/cookbook/images/turkish/iskender-kebab.webp",
+    ingredients: [{ title: "Ingredients", items: ["1 test ingredient"] }],
+    instruction: [{ title: "Instructions", steps: ["Cook the test recipe."] }],
+  },
+  {
+    id: 900004,
+    title: "Künefe",
+    category: "Turkish",
+    image: "/cookbook/images/turkish/kunefe.webp",
+    ingredients: [{ title: "Ingredients", items: ["1 test ingredient"] }],
+    instruction: [{ title: "Instructions", steps: ["Cook the test recipe."] }],
+  },
+];
+for (const recipe of unicodeRecipes) {
+  writeFileSync(
+    path.join(fixtureDir, `${recipe.id}.json`),
+    JSON.stringify(recipe, null, 2),
+  );
+}
+
 const client = new Client({ connectionString: databaseUrl });
 
 function runImporter(args = []) {
@@ -104,6 +129,8 @@ try {
   const dryRun = runImporter();
   assert.equal(dryRun.status, 0, dryRun.output);
   assert.match(dryRun.output, /Would import: Atomic Import Rollback Fixture/);
+  assert.match(dryRun.output, /Would import: İskender Kebab/);
+  assert.match(dryRun.output, /Would import: Künefe/);
   assert.match(dryRun.output, /Needs recipe content before import: Incomplete Recipe/);
   assert.match(dryRun.output, /Pending content review: 1/);
   const incompleteCount = await client.query('SELECT COUNT(*)::int AS total FROM "Recipe" WHERE slug = $1', ["incomplete-recipe"]);
@@ -154,7 +181,17 @@ try {
 
   const successfulImport = runImporter(["--apply"]);
   assert.equal(successfulImport.status, 0, successfulImport.output);
-  assert.match(successfulImport.output, /Imported: 1/);
+  assert.match(successfulImport.output, /Imported: 3/);
+  const unicodeSlugs = await client.query(
+    `SELECT slug, COUNT(*)::int AS total FROM "Recipe"
+     WHERE slug IN ($1, $2) GROUP BY slug ORDER BY slug`,
+    ["iskender-kebab", "kunefe"],
+  );
+  assert.deepEqual(unicodeSlugs.rows, [
+    { slug: "iskender-kebab", total: 1 },
+    { slug: "kunefe", total: 1 },
+  ]);
+  console.log("PASS: Unicode recipe titles generate stable ASCII slugs.");
   assert.deepEqual(await counts(), {
     recipes: 1,
     categories: 1,
@@ -217,7 +254,7 @@ try {
 
   const repeatedImport = runImporter(["--apply"]);
   assert.equal(repeatedImport.status, 0, repeatedImport.output);
-  assert.match(repeatedImport.output, /Skipped: 1/);
+  assert.match(repeatedImport.output, /Skipped: 3/);
   assert.deepEqual(await counts(), {
     recipes: 1,
     categories: 1,
@@ -235,7 +272,7 @@ try {
   );
   const renamedImport = runImporter(["--apply"]);
   assert.equal(renamedImport.status, 0, renamedImport.output);
-  assert.match(renamedImport.output, /Skipped: 1/);
+  assert.match(renamedImport.output, /Skipped: 3/);
   const identityCounts = await client.query(
     'SELECT COUNT(*)::int AS total FROM "Recipe" WHERE "githubId" = $1',
     [fixture.id],
