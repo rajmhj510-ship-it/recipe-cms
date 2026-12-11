@@ -64,6 +64,9 @@ jobs:
       - name: Apply database migrations to the CI database
         run: npx prisma migrate deploy
 
+      - name: Test cookbook importer transaction and timing behavior
+        run: npm run test:recipe-import
+
       - name: Lint
         run: npm run lint
 
