@@ -41,9 +41,15 @@ npx prisma generate
 npx tsx scripts/import-recipes.ts
 ```
 
-The importer reads only local JSON files from `content/cookbook/data/`. Category index arrays are skipped; individual recipe records are imported. Existing records are skipped rather than overwritten. Imported image URLs are local paths under `/cookbook/images/`.
+The importer is **read-only by default**: it checks the source files against the configured database and reports how many recipes and legacy image URLs it would change, without writing anything. Review this dry-run output first. To explicitly apply the import and image URL migrations, run:
 
-Review the importer output and database contents before treating the import as complete. The importer is not automatically run during deployment.
+```bash
+npx tsx scripts/import-recipes.ts --apply
+```
+
+The importer reads only local JSON files from `content/cookbook/data/`. Category index arrays are skipped; individual recipe records are imported. Existing records are skipped rather than overwritten. Each new recipe, its category upsert, ingredient sections/items, and instruction sections/steps are committed in one transaction. A failed recipe is rolled back, counted separately, and causes a non-zero process exit. Imported image URLs are local paths under `/cookbook/images/`.
+
+Always verify that `DATABASE_URL` points to the intended database before running either mode. Review the dry-run output before using `--apply`. The importer is not automatically run during deployment.
 
 ## Deployment
 
