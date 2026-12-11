@@ -135,12 +135,17 @@ for (const file of walk(dataRoot)) {
     continue;
   }
 
-  if (Array.isArray(recipe) || !recipe || typeof recipe !== "object") {
+  if (Array.isArray(recipe)) {
     indexCount++;
     continue;
   }
+  const label = path.relative(process.cwd(), file);
+  if (!recipe || typeof recipe !== "object") {
+    errors.push(`${label}: expected a recipe object or an index array`);
+    continue;
+  }
   if (typeof recipe.title !== "string" || !recipe.title.trim()) {
-    indexCount++;
+    errors.push(`${label}: recipe object must include a non-empty "title"`);
     continue;
   }
 
