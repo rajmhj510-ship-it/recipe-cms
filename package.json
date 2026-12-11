@@ -10,7 +10,8 @@
     "generate:cookbook-images": "node scripts/generate-cookbook-image-manifest.mjs",
     "cookbook:validate": "node scripts/validate-cookbook.mjs",
     "cookbook:fix": "node scripts/validate-cookbook.mjs --fix",
-    "test:cookbook-validator": "node scripts/test-validate-cookbook.mjs"
+    "test:cookbook-validator": "node scripts/test-validate-cookbook.mjs",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",
