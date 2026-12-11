@@ -60,10 +60,8 @@ export default function RecipeImage({
     !imageSrc
       ? PLACEHOLDER_IMAGE
       : failedSrc === imageSrc
-        ? webpFallbackSrc && failedSrc !== webpFallbackSrc
-          ? webpFallbackSrc
-          : PLACEHOLDER_IMAGE
-        : failedSrc === webpFallbackSrc
+        ? webpFallbackSrc ?? PLACEHOLDER_IMAGE
+        : webpFallbackSrc && failedSrc === webpFallbackSrc
           ? PLACEHOLDER_IMAGE
           : imageSrc;
 
