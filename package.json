@@ -7,7 +7,11 @@
     "build": "npm run generate:cookbook-images && if [ \"$VERCEL_ENV\" = \"production\" ]; then prisma migrate deploy; else echo \"Skipping production database migrations for non-production build\"; fi && next build",
     "start": "next start",
     "lint": "eslint",
-    "generate:cookbook-images": "node scripts/generate-cookbook-image-manifest.mjs"
+    "generate:cookbook-images": "node scripts/generate-cookbook-image-manifest.mjs",
+    "cookbook:validate": "node scripts/validate-cookbook.mjs",
+    "cookbook:fix": "node scripts/validate-cookbook.mjs --fix",
+    "test:cookbook-validator": "node scripts/test-validate-cookbook.mjs",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",
