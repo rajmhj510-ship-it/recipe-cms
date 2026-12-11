@@ -13,7 +13,7 @@ const recipes = [
     title: "Timed momo",
     ingredients: [{ items: ["flour", "filling"] }],
     instruction: [
-      { title: "Dough", steps: ["Cover and rest for 20 minutes."] },
+      { title: "Dough", steps: ["Mix dough for 20 minutes."] },
       { title: "Steaming", steps: ["Steam for 10–12 minutes."] },
     ],
   },
@@ -42,15 +42,11 @@ for (const [index, recipe] of recipes.entries()) {
 }
 
 function run(args = []) {
-  return spawnSync(
-    process.execPath,
-    ["scripts/estimate-recipe-times.mjs", ...args],
-    {
-      cwd: process.cwd(),
-      encoding: "utf8",
-      env: { ...process.env, COOKBOOK_DATA_DIR: data },
-    },
-  );
+  return spawnSync(process.execPath, ["scripts/estimate-recipe-times.mjs", ...args], {
+    cwd: process.cwd(),
+    encoding: "utf8",
+    env: { ...process.env, COOKBOOK_DATA_DIR: data },
+  });
 }
 
 try {
