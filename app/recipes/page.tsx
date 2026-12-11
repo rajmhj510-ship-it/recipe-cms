@@ -14,7 +14,7 @@ type RecipesPageProps = {
 function normalizeRecipeTitle(title: string) {
   return title
     .normalize("NFKD")
-    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[\\u0300-\\u036f]/g, "")
     .toLowerCase()
     .trim()
     .replace(/['’]/g, "")
@@ -39,6 +39,15 @@ export default async function RecipesPage({ searchParams }: RecipesPageProps) {
               { title: { contains: search, mode: "insensitive" } },
               { description: { contains: search, mode: "insensitive" } },
               { category: { name: { contains: search, mode: "insensitive" } } },
+              {
+                ingredientSections: {
+                  some: {
+                    items: {
+                      some: { text: { contains: search, mode: "insensitive" } },
+                    },
+                  },
+                },
+              },
             ],
           }
         : {}),
@@ -46,7 +55,12 @@ export default async function RecipesPage({ searchParams }: RecipesPageProps) {
         ? { category: { slug: selectedCategory } }
         : {}),
     },
-    include: { category: true },
+    include: {
+      category: true,
+      ingredientSections: {
+        select: { items: { select: { text: true } } },
+      },
+    },
     orderBy: { createdAt: "desc" },
   });
 
