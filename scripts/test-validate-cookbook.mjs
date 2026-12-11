@@ -22,6 +22,7 @@ const outsideImage = path.join(root, "outside.jpg");
 mkdirSync(cuisineRoot, { recursive: true });
 mkdirSync(imageRoot, { recursive: true });
 writeFileSync(path.join(imageRoot, "valid.jpg"), "fixture");
+writeFileSync(path.join(imageRoot, "placeholder.png"), "placeholder");
 writeFileSync(outsideImage, "outside");
 symlinkSync(outsideImage, path.join(imageRoot, "escape.jpg"));
 
@@ -67,6 +68,11 @@ try {
   assert.equal(remote.status, 1);
   assert.match(remote.stderr, /external image URLs are not allowed/);
   console.log("PASS: unsafe external image references remain blocked.");
+
+  const placeholder = validate({ ...baseRecipe, image: "assets/images/placeholder.png" });
+  assert.equal(placeholder.status, 1);
+  assert.match(placeholder.stderr, /placeholder images are not allowed/);
+  console.log("PASS: placeholder cookbook images are rejected.");
 
   const traversal = validate({ ...baseRecipe, image: "assets/images/../../outside.jpg" });
   assert.equal(traversal.status, 1);
