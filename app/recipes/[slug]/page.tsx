@@ -18,7 +18,7 @@ type RecipePageProps = {
 function normalizeRecipeSlug(value: string) {
   return value
     .normalize("NFKD")
-    .replace(/[\\u0300-\\u036f]/g, "")
+    .replace(/[\u0300-\u036f]/g, "")
     .toLowerCase()
     .trim()
     .replace(/['’]/g, "")
