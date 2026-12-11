@@ -231,7 +231,7 @@ try {
   // A stable source ID must win over a changed title/slug; do not create a duplicate.
   writeFileSync(
     path.join(fixtureDir, "atomic-import-rollback-fixture.json"),
-    JSON.stringify({ ...fixture, title: "Atomic Import Fixture — Renamed" }, null, 2),
+    JSON.stringify({ ...fixture, image: "assets/images/test/final-image.webp", title: "Atomic Import Fixture — Renamed" }, null, 2),
   );
   const renamedImport = runImporter(["--apply"]);
   assert.equal(renamedImport.status, 0, renamedImport.output);
