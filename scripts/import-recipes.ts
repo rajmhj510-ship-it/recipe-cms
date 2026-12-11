@@ -22,6 +22,8 @@ const LEGACY_IMAGE_BASE_URL =
 
 function makeSlug(title: string) {
   return title
+    .normalize("NFKD")
+    .replace(/[\\u0300-\\u036f]/g, "")
     .toLowerCase()
     .trim()
     .replace(/['’]/g, "")
