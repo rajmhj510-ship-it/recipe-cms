@@ -165,6 +165,56 @@ try {
   });
   console.log("PASS: successful import persists the full recipe graph.");
 
+  // Source JSON can correct an importer-managed image path without overwriting
+  // an image selected independently by an editor.
+  writeFileSync(
+    path.join(fixtureDir, "atomic-import-rollback-fixture.json"),
+    JSON.stringify({ ...fixture, image: "/cookbook/images/test/atomic-import.webp" }, null, 2),
+  );
+  const localImageMigration = runImporter(["--apply"]);
+  assert.equal(localImageMigration.status, 0, localImageMigration.output);
+  const migratedImage = await client.query(
+    'SELECT image, "imagePath" FROM "Recipe" WHERE slug = $1',
+    ["atomic-import-rollback-fixture"],
+  );
+  assert.equal(migratedImage.rows[0].image, "/cookbook/images/test/atomic-import.webp");
+  assert.equal(migratedImage.rows[0].imagePath, "/cookbook/images/test/atomic-import.webp");
+  console.log("PASS: corrected source image migrates an importer-managed local image.");
+
+  await client.query(
+    'UPDATE "Recipe" SET image = $1 WHERE slug = $2',
+    ["/uploads/editor-selected-image.webp", "atomic-import-rollback-fixture"],
+  );
+  writeFileSync(
+    path.join(fixtureDir, "atomic-import-rollback-fixture.json"),
+    JSON.stringify({ ...fixture, image: "assets/images/test/new-source-image.webp" }, null, 2),
+  );
+  const customImageImport = runImporter(["--apply"]);
+  assert.equal(customImageImport.status, 0, customImageImport.output);
+  const customImage = await client.query(
+    'SELECT image FROM "Recipe" WHERE slug = $1',
+    ["atomic-import-rollback-fixture"],
+  );
+  assert.equal(customImage.rows[0].image, "/uploads/editor-selected-image.webp");
+  console.log("PASS: source updates preserve editor-selected custom images.");
+
+  await client.query(
+    'UPDATE "Recipe" SET image = $1 WHERE slug = $2',
+    ["https://raw.githubusercontent.com/rajmhj510-ship-it/recipe-cookbook/main/assets/images/test/legacy.webp", "atomic-import-rollback-fixture"],
+  );
+  writeFileSync(
+    path.join(fixtureDir, "atomic-import-rollback-fixture.json"),
+    JSON.stringify({ ...fixture, image: "assets/images/test/final-image.webp" }, null, 2),
+  );
+  const legacyImageMigration = runImporter(["--apply"]);
+  assert.equal(legacyImageMigration.status, 0, legacyImageMigration.output);
+  const legacyImage = await client.query(
+    'SELECT image FROM "Recipe" WHERE slug = $1',
+    ["atomic-import-rollback-fixture"],
+  );
+  assert.equal(legacyImage.rows[0].image, "/cookbook/images/test/final-image.webp");
+  console.log("PASS: retired cookbook-host images migrate to current local assets.");
+
   const repeatedImport = runImporter(["--apply"]);
   assert.equal(repeatedImport.status, 0, repeatedImport.output);
   assert.match(repeatedImport.output, /Skipped: 1/);
