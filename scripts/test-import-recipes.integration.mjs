@@ -16,6 +16,9 @@ const fixture = {
   title: "Atomic Import Rollback Fixture",
   category: "Atomic Rollback Test Category",
   image: "assets/images/test/atomic-import.jpg",
+  prepTime: 25,
+  cookTime: 12,
+  timeIsEstimated: true,
   ingredients: [
     {
       title: "Ingredients",
@@ -206,6 +209,16 @@ try {
     instruction_steps: 1,
   });
   console.log("PASS: successful import persists the full recipe graph.");
+  const importedTiming = await client.query(
+    `SELECT "prepTime", "cookTime", "timeIsEstimated" FROM "Recipe" WHERE slug = $1`,
+    ["atomic-import-rollback-fixture"],
+  );
+  assert.deepEqual(importedTiming.rows[0], {
+    prepTime: 25,
+    cookTime: 12,
+    timeIsEstimated: true,
+  });
+  console.log("PASS: estimated timing values and provenance persist during import.");
 
   // Source JSON can correct an importer-managed image path without overwriting
   // an image selected independently by an editor.
