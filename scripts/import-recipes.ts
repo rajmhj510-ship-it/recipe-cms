@@ -34,11 +34,18 @@ function imageUrl(imagePath: string | undefined) {
     return imagePath;
   }
 
+  if (imagePath.startsWith(IMAGE_PUBLIC_PREFIX)) {
+    return imagePath;
+  }
+
   const normalized = imagePath.replace(/\\/g, "/").replace(/^\/+/, "");
   const imageMarker = "assets/images/";
+  const publicMarker = "cookbook/images/";
   const relativePath = normalized.startsWith(imageMarker)
     ? normalized.slice(imageMarker.length)
-    : normalized;
+    : normalized.startsWith(publicMarker)
+      ? normalized.slice(publicMarker.length)
+      : normalized;
 
   return (
     IMAGE_PUBLIC_PREFIX +
@@ -129,16 +136,15 @@ async function main() {
         const isRemoteImage =
           sourceImage?.startsWith("http://") ||
           sourceImage?.startsWith("https://");
-        const legacyImage =
-          sourceImage && !isRemoteImage
-            ? LEGACY_IMAGE_BASE_URL + sourceImage.replace(/^[/]+/, "")
-            : undefined;
+        const isLegacyCookbookImage =
+          existing.image?.startsWith(LEGACY_IMAGE_BASE_URL) ?? false;
 
-        // Migrate only images that still point at this cookbook's old raw URL.
+        // Migrate only images still hosted by the retired cookbook repository.
         // Never replace a custom image that an editor has since selected.
         if (
           sourceImage &&
-          existing.image === legacyImage &&
+          !isRemoteImage &&
+          isLegacyCookbookImage &&
           imageUrl(sourceImage)
         ) {
           await prisma.recipe.update({
