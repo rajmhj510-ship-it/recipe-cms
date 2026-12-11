@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { isMemberSignupEnabled } from "@/lib/auth/signup";
+import { isMemberAuthConfigured, isMemberSignupEnabled } from "@/lib/auth/signup";
 import AuthForm from "../components/AuthForm";
 
 export const metadata: Metadata = { title: "Create an account" };
 
 export default function SignUpPage() {
-  if (!isMemberSignupEnabled()) {
+  if (!isMemberAuthConfigured() || !isMemberSignupEnabled()) {
     return (
       <main className="flex min-h-[70vh] items-center justify-center bg-orange-50/50 px-4 py-12">
         <section className="w-full max-w-md rounded-3xl border border-orange-100 bg-white p-7 text-center shadow-sm sm:p-9">
