@@ -48,6 +48,21 @@ try {
   assert.match(valid.stdout, /Cookbook validation passed/);
   console.log("PASS: complete recipes are accepted.");
 
+  const index = validate([{ category: "Test", file: "data/test.json" }]);
+  assert.equal(index.status, 0, index.stderr);
+  assert.match(index.stdout, /1 non-recipe\/index JSON file/);
+  console.log("PASS: array-based cookbook indexes are accepted.");
+
+  const missingTitle = validate({ ...baseRecipe, title: " " });
+  assert.equal(missingTitle.status, 1);
+  assert.match(missingTitle.stderr, /recipe object must include a non-empty "title"/);
+  console.log("PASS: recipe objects without a usable title are rejected.");
+
+  const invalidRoot = validate("not a recipe or index");
+  assert.equal(invalidRoot.status, 1);
+  assert.match(invalidRoot.stderr, /expected a recipe object or an index array/);
+  console.log("PASS: primitive JSON values are rejected.");
+
   const remote = validate({ ...baseRecipe, image: "https://example.com/recipe.jpg" });
   assert.equal(remote.status, 1);
   assert.match(remote.stderr, /external image URLs are not allowed/);
