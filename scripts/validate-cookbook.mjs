@@ -171,6 +171,9 @@ for (const file of walk(dataRoot)) {
     recipe.category = recipe.category.trim();
   }
 
+  if (typeof recipe.image !== "string" || !recipe.image.trim()) {
+    errors.push(`${label}: every recipe must include a local image path`);
+  }
   if (recipe.image !== undefined && typeof recipe.image !== "string") {
     errors.push(`${label}: "image" must be a string when provided`);
   }
