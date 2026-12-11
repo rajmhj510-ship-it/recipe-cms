@@ -151,7 +151,6 @@ for (const file of walk(dataRoot)) {
 
   recipeCount++;
   const originalRecipe = JSON.stringify(recipe);
-  const label = path.relative(process.cwd(), file);
   let repaired = false;
   let incomplete = false;
 
