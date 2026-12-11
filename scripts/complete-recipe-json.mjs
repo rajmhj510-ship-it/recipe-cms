@@ -109,7 +109,6 @@ function writeJson(file, recipe) {
 
 visit(root);
 const entries = [];
-const ids = new Map();
 for (const file of files) {
   let recipe;
   try { recipe = JSON.parse(fs.readFileSync(file, "utf8")); }
@@ -136,7 +135,7 @@ let totalTimes = 0;
 let difficulties = 0;
 let images = 0;
 let idsRemoved = 0;
-for (const [id, group] of idGroups) {
+for (const group of idGroups.values()) {
   if (group.length > 1) {
     for (const entry of group) {
       delete entry.recipe.id;
