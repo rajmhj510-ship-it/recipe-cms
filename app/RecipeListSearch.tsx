@@ -14,6 +14,7 @@ type Recipe = {
   cookTime: number | null;
   difficulty: string | null;
   category: { name: string } | null;
+  ingredientSections: { items: { text: string }[] }[];
 };
 
 export default function RecipeListSearch({
@@ -34,7 +35,10 @@ export default function RecipeListSearch({
         !query ||
         recipe.title.toLowerCase().includes(query) ||
         recipe.description?.toLowerCase().includes(query) ||
-        recipe.category?.name.toLowerCase().includes(query);
+        recipe.category?.name.toLowerCase().includes(query) ||
+        recipe.ingredientSections.some((section) =>
+          section.items.some((item) => item.text.toLowerCase().includes(query)),
+        );
 
       const matchesDifficulty =
         difficulty === "all" ||
@@ -46,9 +50,21 @@ export default function RecipeListSearch({
     return [...result].sort((a, b) => {
       if (sort === "title") return a.title.localeCompare(b.title);
       if (sort === "time") {
-        const aTime = (a.prepTime ?? 0) + (a.cookTime ?? 0);
-        const bTime = (b.prepTime ?? 0) + (b.cookTime ?? 0);
-        return aTime - bTime;
+        const aTime =
+          a.prepTime === null && a.cookTime === null
+            ? null
+            : (a.prepTime ?? 0) + (a.cookTime ?? 0);
+        const bTime =
+          b.prepTime === null && b.cookTime === null
+            ? null
+            : (b.prepTime ?? 0) + (b.cookTime ?? 0);
+
+        if (aTime === null && bTime === null) {
+          return a.title.localeCompare(b.title);
+        }
+        if (aTime === null) return 1;
+        if (bTime === null) return -1;
+        return aTime - bTime || a.title.localeCompare(b.title);
       }
       return b.id - a.id;
     });
@@ -62,7 +78,7 @@ export default function RecipeListSearch({
             type="search"
             value={search}
             onChange={(event) => setSearch(event.target.value)}
-            placeholder="Search recipes..."
+            placeholder="Search recipes, descriptions, or ingredients..."
             autoComplete="off"
             className="w-full rounded-xl border border-gray-200 bg-white px-5 py-4 text-gray-900 shadow-sm outline-none transition focus:border-orange-500 focus:ring-2 focus:ring-orange-100"
             aria-label="Search recipes"
@@ -88,7 +104,7 @@ export default function RecipeListSearch({
           >
             <option value="newest">Newest</option>
             <option value="title">A–Z</option>
-            <option value="time">Shortest time</option>
+            <option value="time">Shortest known time</option>
           </select>
         </div>
 

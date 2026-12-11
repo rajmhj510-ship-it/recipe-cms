@@ -11,6 +11,17 @@ type RecipesPageProps = {
   }>;
 };
 
+function normalizeRecipeTitle(title: string) {
+  return title
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim()
+    .replace(/['’]/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
+
 export default async function RecipesPage({ searchParams }: RecipesPageProps) {
   const params = await searchParams;
   const selectedCategory = params.category;
@@ -28,6 +39,15 @@ export default async function RecipesPage({ searchParams }: RecipesPageProps) {
               { title: { contains: search, mode: "insensitive" } },
               { description: { contains: search, mode: "insensitive" } },
               { category: { name: { contains: search, mode: "insensitive" } } },
+              {
+                ingredientSections: {
+                  some: {
+                    items: {
+                      some: { text: { contains: search, mode: "insensitive" } },
+                    },
+                  },
+                },
+              },
             ],
           }
         : {}),
@@ -35,9 +55,26 @@ export default async function RecipesPage({ searchParams }: RecipesPageProps) {
         ? { category: { slug: selectedCategory } }
         : {}),
     },
-    include: { category: true },
+    include: {
+      category: true,
+      ingredientSections: {
+        select: { items: { select: { text: true } } },
+      },
+    },
     orderBy: { createdAt: "desc" },
   });
+
+  // Duplicate legacy imports can have different slugs but identical titles.
+  // Prefer the source-linked record so the public collection shows one recipe.
+  const uniqueRecipes = new Map<string, (typeof recipes)[number]>();
+  for (const recipe of recipes) {
+    const key = normalizeRecipeTitle(recipe.title);
+    const existing = uniqueRecipes.get(key);
+    if (!existing || (existing.githubId === null && recipe.githubId !== null)) {
+      uniqueRecipes.set(key, recipe);
+    }
+  }
+  const visibleRecipes = [...uniqueRecipes.values()];
 
   const activeCategory = categories.find(
     (category) => category.slug === selectedCategory
@@ -96,7 +133,7 @@ export default async function RecipesPage({ searchParams }: RecipesPageProps) {
             ))}
           </div>
 
-          <RecipeListSearch recipes={recipes} initialSearch={search} />
+          <RecipeListSearch recipes={visibleRecipes} initialSearch={search} />
         </div>
       </main>
       <PublicFooter />

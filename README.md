@@ -32,6 +32,30 @@ The consolidated source content lives here:
 
 The original `recipe-cookbook` repository is retained as an archival backup. The one-time GitHub Actions migration copies its `data/` and `assets/images/` directories into these locations. It does not delete or modify the source repository.
 
+## Adding recipes through GitHub
+
+Recipe content is version-controlled, so new recipes can be proposed without using the local admin form:
+
+1. Create a branch from `main`.
+2. Add one JSON file per recipe under `content/cookbook/data/<cuisine>/<recipe-slug>.json`.
+3. Add local recipe photos under `public/cookbook/images/<cuisine>/` and reference them from JSON with a path such as `assets/images/nepali/buff-steamed-momo.jpg`.
+4. Open a pull request targeting `main`. The **Validate recipes and image references** check parses cookbook JSON and verifies referenced local image files before merge.
+5. After the content PR is merged, import new records into the application database with the documented importer below. The importer intentionally does not overwrite existing records.
+
+A reusable JSON example is available at `docs/recipe-template.json`. When opening a recipe-content pull request, select the `recipe-content.md` template so reviewers can check the recipe text, image rights, and validation result.
+
+Keep recipe JSON compatible with the existing cookbook format: provide a clear `title`, category, ingredient sections with `items`, and instruction sections with `steps`. The validator does not reject a contribution solely because recipe content is incomplete. It reports missing ingredients/instructions and other editorial gaps as warnings so a draft can still be reviewed. It can safely normalize missing category metadata from the cuisine folder, blank section titles, and blank/invalid list entries; it never invents ingredient quantities or cooking steps.
+
+Before opening a pull request, run:
+
+```bash
+npm run cookbook:fix       # save safe, deterministic metadata/structure repairs
+npm run cookbook:validate # review image safety and remaining content warnings
+npm run test:cookbook-validator
+```
+
+Recipes that still lack usable ingredients or instructions remain flagged for editorial completion. They are not silently filled with invented content, and the importer holds them back from publication until the real recipe content is supplied. Every recipe must include a real local image under `public/cookbook/images/`; placeholder images and external image URLs are rejected. Optional fields include `time`, `difficulty`, and `chefTips`.
+
 ## Importing cookbook recipes
 
 After setting `DATABASE_URL`, generating the Prisma client, and ensuring the `tsx` runner is available, run:
@@ -41,9 +65,15 @@ npx prisma generate
 npx tsx scripts/import-recipes.ts
 ```
 
-The importer reads only local JSON files from `content/cookbook/data/`. Category index arrays are skipped; individual recipe records are imported. Existing records are skipped rather than overwritten. Imported image URLs are local paths under `/cookbook/images/`.
+The importer is **read-only by default**: it checks the source files against the configured database and reports how many recipes and legacy image URLs it would change, without writing anything. Review this dry-run output first. To explicitly apply the import and image URL migrations, run:
 
-Review the importer output and database contents before treating the import as complete. The importer is not automatically run during deployment.
+```bash
+npx tsx scripts/import-recipes.ts --apply
+```
+
+The importer reads only local JSON files from `content/cookbook/data/`. Category index arrays are skipped; individual recipe records are imported. Existing records are skipped rather than overwritten. Each new recipe, its category upsert, ingredient sections/items, and instruction sections/steps are committed in one transaction. A failed recipe is rolled back, counted separately, and causes a non-zero process exit. Imported image URLs are local paths under `/cookbook/images/`.
+
+Always verify that `DATABASE_URL` points to the intended database before running either mode. Review the dry-run output before using `--apply`. The importer is not automatically run during deployment.
 
 ## Deployment
 

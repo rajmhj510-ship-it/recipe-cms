@@ -13,9 +13,9 @@ const imageFixes = new Map([
   ["assets/images/indian/south-indian-coconut-based-gravy.jpg", "assets/images/indian/coconut-based-gravy.jpg"],
   ["assets/images/indian/white-gravy-cco.jpg", "assets/images/indian/white-gravy-cc.jpg"],
   ["assets/images/thai/red-curry-paste.jpg", "assets/images/thai/thai-red-curry-paste-recipe.jpg"],
-  ["assets/images/turkish/adana-kebab.jpg", "assets/images/placeholder.png"],
-  ["assets/images/turkish/iskender-kebab.jpg", "assets/images/placeholder.png"],
-  ["assets/images/turkish/kunefe.jpg", "assets/images/placeholder.png"],
+  ["assets/images/turkish/adana-kebab.jpg", "/cookbook/images/turkish/adana-kebab.webp"],
+  ["assets/images/turkish/iskender-kebab.jpg", "/cookbook/images/turkish/iskender-kebab.webp"],
+  ["assets/images/turkish/kunefe.jpg", "/cookbook/images/turkish/kunefe.webp"],
 ]);
 const files = [];
 function visit(dir) {
@@ -109,7 +109,6 @@ function writeJson(file, recipe) {
 
 visit(root);
 const entries = [];
-const ids = new Map();
 for (const file of files) {
   let recipe;
   try { recipe = JSON.parse(fs.readFileSync(file, "utf8")); }
@@ -136,7 +135,7 @@ let totalTimes = 0;
 let difficulties = 0;
 let images = 0;
 let idsRemoved = 0;
-for (const [id, group] of idGroups) {
+for (const group of idGroups.values()) {
   if (group.length > 1) {
     for (const entry of group) {
       delete entry.recipe.id;

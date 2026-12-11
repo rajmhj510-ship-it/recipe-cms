@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import type { Metadata } from "next";
 import { cookies } from "next/headers";
 import { prisma } from "../../../lib/prisma";
@@ -14,6 +14,17 @@ import RecipeImage from "../../components/RecipeImage";
 type RecipePageProps = {
   params: Promise<{ slug: string }>;
 };
+
+function normalizeRecipeSlug(value: string) {
+  return value
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim()
+    .replace(/['’]/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
 
 function minutesToIsoDuration(minutes: number | null): string | undefined {
   return minutes === null ? undefined : `PT${minutes}M`;
@@ -60,7 +71,39 @@ export default async function RecipePage({ params }: RecipePageProps) {
     },
   });
 
-  if (!recipe) notFound();
+  if (!recipe) {
+    // Older imports used ASCII-only slugging and could split accented names.
+    // Resolve a normalized title to the existing canonical record instead
+    // of leaving a valid recipe title at a 404 URL.
+    const candidates = await prisma.recipe.findMany({
+      select: { title: true, slug: true, githubId: true, createdAt: true },
+    });
+    const matches = candidates.filter(
+      (candidate) => normalizeRecipeSlug(candidate.title) === slug,
+    );
+    const canonical =
+      matches.find((candidate) => candidate.githubId !== null) ??
+      matches.sort((a, b) => a.createdAt.getTime() - b.createdAt.getTime())[0];
+
+    if (canonical) redirect(`/recipes/${canonical.slug}`);
+    notFound();
+  }
+
+  if (recipe.githubId === null) {
+    // Duplicate imports without a source ID should resolve to the original
+    // source-linked recipe, preserving the established public URL.
+    const siblings = await prisma.recipe.findMany({
+      where: { title: { equals: recipe.title, mode: "insensitive" } },
+      select: { slug: true, githubId: true, createdAt: true },
+      orderBy: { createdAt: "asc" },
+    });
+    const canonical =
+      siblings.find((sibling) => sibling.githubId !== null) ?? siblings[0];
+
+    if (canonical && canonical.slug !== slug) {
+      redirect(`/recipes/${canonical.slug}`);
+    }
+  }
 
   const relatedRecipes = await prisma.recipe.findMany({
     where: {
