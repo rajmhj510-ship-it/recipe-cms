@@ -32,6 +32,30 @@ The consolidated source content lives here:
 
 The original `recipe-cookbook` repository is retained as an archival backup. The one-time GitHub Actions migration copies its `data/` and `assets/images/` directories into these locations. It does not delete or modify the source repository.
 
+## Adding recipes through GitHub
+
+Recipe content is version-controlled, so new recipes can be proposed without using the local admin form:
+
+1. Create a branch from `main`.
+2. Add one JSON file per recipe under `content/cookbook/data/<cuisine>/<recipe-slug>.json`.
+3. Add local recipe photos under `public/cookbook/images/<cuisine>/` and reference them from JSON with a path such as `assets/images/nepali/buff-steamed-momo.jpg`.
+4. Open a pull request targeting `main`. The **Validate recipes and image references** check parses cookbook JSON and verifies referenced local image files before merge.
+5. After the content PR is merged, import new records into the application database with the documented importer below. The importer intentionally does not overwrite existing records.
+
+A reusable JSON example is available at `docs/recipe-template.json`. When opening a recipe-content pull request, select the `recipe-content.md` template so reviewers can check the recipe text, image rights, and validation result.
+
+Keep recipe JSON compatible with the existing cookbook format: provide a clear `title`, category, ingredient sections with `items`, and instruction sections with `steps`. The validator does not reject a contribution solely because recipe content is incomplete. It reports missing ingredients/instructions and other editorial gaps as warnings so a draft can still be reviewed. It can safely normalize missing category metadata from the cuisine folder, blank section titles, and blank/invalid list entries; it never invents ingredient quantities or cooking steps.
+
+Before opening a pull request, run:
+
+```bash
+npm run cookbook:fix       # save safe, deterministic metadata/structure repairs
+npm run cookbook:validate # review image safety and remaining content warnings
+npm run test:cookbook-validator
+```
+
+Recipes that still lack usable ingredients or instructions remain flagged for editorial completion. They are not silently filled with invented content, and the importer holds them back from publication until the real recipe content is supplied. Optional fields include `time`, `difficulty`, `image`, and `chefTips`.
+
 ## Importing cookbook recipes
 
 After setting `DATABASE_URL`, generating the Prisma client, and ensuring the `tsx` runner is available, run:
