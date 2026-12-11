@@ -145,7 +145,8 @@ async function main() {
         const isImporterManagedLocalImage =
           Boolean(
             storedImagePath &&
-              !/^https?:\\/\\//i.test(storedImagePath) &&
+              !storedImagePath.startsWith("http://") &&
+              !storedImagePath.startsWith("https://") &&
               existing.image === imageUrl(storedImagePath),
           );
 
