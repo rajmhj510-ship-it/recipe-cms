@@ -53,8 +53,8 @@ export default function RecipeImage({
   const imageSrc = resolveRecipeImage(src);
   const webpFallbackSrc =
     imageSrc?.startsWith("/cookbook/images/") &&
-    /\\.(?:jpe?g)(?:[?#].*)?$/i.test(imageSrc)
-      ? imageSrc.replace(/\\.(?:jpe?g)(?=([?#].*)?$)/i, ".webp")
+    /\.(?:jpe?g)(?:[?#].*)?$/i.test(imageSrc)
+      ? imageSrc.replace(/\.(?:jpe?g)(?=([?#].*)?$)/i, ".webp")
       : null;
   const resolvedSrc =
     !imageSrc
