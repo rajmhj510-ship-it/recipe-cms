@@ -50,7 +50,7 @@ try {
 
   const index = validate([{ category: "Test", file: "data/test.json" }]);
   assert.equal(index.status, 0, index.stderr);
-  assert.match(index.stdout, /1 non-recipe\/index JSON file/);
+  assert.match(index.stdout, /1 non-recipe\/index JSON files/);
   console.log("PASS: array-based cookbook indexes are accepted.");
 
   const missingTitle = validate({ ...baseRecipe, title: " " });
