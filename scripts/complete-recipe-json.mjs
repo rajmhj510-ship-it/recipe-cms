@@ -13,9 +13,9 @@ const imageFixes = new Map([
   ["assets/images/indian/south-indian-coconut-based-gravy.jpg", "assets/images/indian/coconut-based-gravy.jpg"],
   ["assets/images/indian/white-gravy-cco.jpg", "assets/images/indian/white-gravy-cc.jpg"],
   ["assets/images/thai/red-curry-paste.jpg", "assets/images/thai/thai-red-curry-paste-recipe.jpg"],
-  ["assets/images/turkish/adana-kebab.jpg", "assets/images/placeholder.png"],
-  ["assets/images/turkish/iskender-kebab.jpg", "assets/images/placeholder.png"],
-  ["assets/images/turkish/kunefe.jpg", "assets/images/placeholder.png"],
+  ["assets/images/turkish/adana-kebab.jpg", "/cookbook/images/turkish/adana-kebab.webp"],
+  ["assets/images/turkish/iskender-kebab.jpg", "/cookbook/images/turkish/iskender-kebab.webp"],
+  ["assets/images/turkish/kunefe.jpg", "/cookbook/images/turkish/kunefe.webp"],
 ]);
 const files = [];
 function visit(dir) {
