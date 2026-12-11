@@ -1,9 +1,17 @@
 import fs from "node:fs";
 import path from "node:path";
 
-const root = path.resolve(process.cwd(), "content/cookbook/data");
+const root = path.resolve(
+  process.env.COOKBOOK_DATA_DIR ?? "content/cookbook/data",
+);
 const write = process.argv.includes("--write");
-const heatWords = /\b(bake|roast|fry|deep[- ]?fry|simmer|boil|grill|broil|steam|poach|sear|saute|sauté|toast|cook|pressure cook|air[- ]?fry|microwave)\b/i;
+
+const durationPattern =
+  /(\d+(?:\.\d+)?)(?:\s*[-–]\s*(\d+(?:\.\d+)?))?\s*(hours?|hrs?|hr|h|minutes?|mins?|min|m)\b/gi;
+const heatPattern =
+  /\b(bake|roast|fry|deep[- ]?fry|simmer|boil|grill|broil|steam|poach|sear|saute|sauté|toast|cook|pressure cook|air[- ]?fry|microwave)\b/i;
+const passivePattern =
+  /\b(soak\w*|marinat\w*|refrigerat\w*|chill\w*|cool\w*|rest\w*|rise\w*|proof\w*|ferment\w*|drain\w*|stand\w*|overnight)\b/i;
 
 function collectJson(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
@@ -14,17 +22,26 @@ function collectJson(dir) {
 }
 
 function lastCueIndex(text, pattern) {
-  const flags = pattern.flags.includes("g") ? pattern.flags : pattern.flags + "g";
-  const matcher = new RegExp(pattern.source, flags);
+  const matcher = new RegExp(pattern.source, pattern.flags.includes("g")
+    ? pattern.flags
+    : pattern.flags + "g");
   let last = -1;
   for (const match of text.matchAll(matcher)) last = match.index;
   return last;
 }
 
+function classifyDuration(text, index) {
+  const before = text.slice(0, index);
+  const heatIndex = lastCueIndex(before, heatPattern);
+  const passiveIndex = lastCueIndex(before, passivePattern);
+  if (passiveIndex > heatIndex) return "passive";
+  if (heatIndex >= 0) return "cook";
+  return "prep";
+}
+
 function timedSteps(text) {
   const entries = [];
-  const pattern = /(\d+(?:\.\d+)?)(?:\s*[-–]\s*(\d+(?:\.\d+)?))?\s*(hours?|hrs?|hr|h|minutes?|mins?|min|m)\b/gi;
-  for (const match of text.matchAll(pattern)) {
+  for (const match of text.matchAll(durationPattern)) {
     const amount = match[2]
       ? (Number(match[1]) + Number(match[2])) / 2
       : Number(match[1]);
@@ -32,70 +49,51 @@ function timedSteps(text) {
     const minutes = /^(hours?|hrs?|hr|h)$/.test(unit)
       ? Math.round(amount * 60)
       : Math.round(amount);
-    const before = text.slice(0, match.index);
-    const heatIndex = lastCueIndex(before, /\b(bake|roast|fry|deep[- ]?fry|simmer|boil|grill|broil|steam|poach|sear|saute|sauté|toast|cook|pressure cook|air[- ]?fry|microwave)\b/i);
-    const passiveIndex = lastCueIndex(before, /\b(soak\w*|marinat\w*|refrigerat\w*|chill\w*|cool\w*|rest\w*|rise\w*|proof\w*|ferment\w*|drain\w*|stand\w*|overnight)\b/i);
-    const kind = heatIndex > passiveIndex ? "cook" : passiveIndex >= 0 ? "passive" : "prep";
-    entries.push({ minutes, kind });
+    if (!Number.isFinite(minutes) || minutes < 1 || minutes > 1440) continue;
+    entries.push({ minutes, kind: classifyDuration(text, match.index) });
   }
   return entries;
 }
 
-function recipeText(recipe) {
-  const ingredients = (recipe.ingredients || []).flatMap((section) =>
-    Array.isArray(section?.items) ? section.items : []
-  );
-  const steps = (recipe.instruction || []).flatMap((section) =>
+function recipeSteps(recipe) {
+  return (recipe.instruction || []).flatMap((section) =>
     Array.isArray(section?.steps)
-      ? section.steps.map((step) => (section.title ? section.title + ": " : "") + step)
-      : []
+      ? section.steps.map((step) =>
+          (section.title ? section.title + ": " : "") + String(step))
+      : [],
   );
-  return { ingredients, steps };
 }
 
 function estimate(recipe) {
-  const { ingredients, steps } = recipeText(recipe);
   const prepDurations = [];
   const cookDurations = [];
-  let hasCookingMethod = false;
 
-  for (const rawStep of steps) {
-    const step = String(rawStep);
-    if (heatWords.test(step)) hasCookingMethod = true;
+  for (const step of recipeSteps(recipe)) {
     const timed = timedSteps(step);
     for (const kind of ["cook", "prep"]) {
-      const values = timed.filter((entry) => entry.kind === kind).map((entry) => entry.minutes);
+      const values = timed
+        .filter((entry) => entry.kind === kind)
+        .map((entry) => entry.minutes);
       if (!values.length) continue;
-      const hasAlternatives = /\b(or|either|alternatively|option)\b/i.test(step);
-      const duration = hasAlternatives ? Math.max(...values) : values.reduce((sum, value) => sum + value, 0);
+      const hasAlternatives =
+        /\b(or|either|alternatively|option)\b/i.test(step);
+      const duration = hasAlternatives
+        ? Math.max(...values)
+        : values.reduce((sum, value) => sum + value, 0);
       if (kind === "cook") cookDurations.push(duration);
       if (kind === "prep") prepDurations.push(duration);
     }
   }
 
-  // Timed directions are stronger evidence than a generic total-time string.
-  let prepTime = prepDurations.length
-    ? Math.max(5, ...prepDurations)
-    : Math.max(5, Math.min(45, 8 + Math.ceil(ingredients.length / 3) * 2));
-  let cookTime = cookDurations.length
-    ? Math.min(240, cookDurations.reduce((sum, value) => sum + value, 0))
-    : hasCookingMethod
-      ? Math.max(10, Math.min(90, 12 + Math.ceil(ingredients.length / 5) * 4))
-      : 0;
-
-  // Multiple alternative methods often repeat the same cooking time. Avoid
-  // allowing the estimate to exceed a plausible active-time ceiling.
-  const total = prepTime + cookTime;
-  if (total > 240) {
-    const scale = 240 / total;
-    prepTime = Math.max(5, Math.round(prepTime * scale));
-    cookTime = Math.round(cookTime * scale);
-  }
-
+  // Only explicit instruction timings are evidence. Ingredient-count and
+  // cooking-method fallbacks are deliberately not used to invent durations.
   return {
-    prepTime: Math.max(0, Math.round(prepTime)),
-    cookTime: Math.max(0, Math.round(cookTime)),
-    timeIsEstimated: true,
+    prepTime: prepDurations.length
+      ? prepDurations.reduce((sum, value) => sum + value, 0)
+      : null,
+    cookTime: cookDurations.length
+      ? cookDurations.reduce((sum, value) => sum + value, 0)
+      : null,
   };
 }
 
@@ -106,6 +104,8 @@ if (!fs.existsSync(root)) {
 let scanned = 0;
 let updated = 0;
 let skipped = 0;
+let withoutReliableTiming = 0;
+
 for (const file of collectJson(root)) {
   let recipe;
   try {
@@ -114,23 +114,45 @@ for (const file of collectJson(root)) {
     skipped++;
     continue;
   }
-  if (!recipe || Array.isArray(recipe) || typeof recipe !== "object" ||
-      typeof recipe.title !== "string" || !recipe.title.trim() ||
-      !Array.isArray(recipe.ingredients) || !Array.isArray(recipe.instruction)) {
+
+  if (
+    !recipe ||
+    Array.isArray(recipe) ||
+    typeof recipe !== "object" ||
+    typeof recipe.title !== "string" ||
+    !recipe.title.trim() ||
+    !Array.isArray(recipe.instruction)
+  ) {
     skipped++;
     continue;
   }
+
   scanned++;
-  const missingPrep = !Number.isInteger(recipe.prepTime) || recipe.prepTime < 0;
-  const missingCook = !Number.isInteger(recipe.cookTime) || recipe.cookTime < 0;
-  const previouslyEstimated = recipe.timeIsEstimated === true;
-  if (!missingPrep && !missingCook && !previouslyEstimated) continue;
+  const values = estimate(recipe);
+  const missingPrep =
+    !Number.isInteger(recipe.prepTime) || recipe.prepTime < 0;
+  const missingCook =
+    !Number.isInteger(recipe.cookTime) || recipe.cookTime < 0;
+  let changed = false;
 
-  const estimateValues = estimate(recipe);
-  if (missingPrep || previouslyEstimated) recipe.prepTime = estimateValues.prepTime;
-  if (missingCook || previouslyEstimated) recipe.cookTime = estimateValues.cookTime;
+  if (missingPrep && values.prepTime !== null) {
+    recipe.prepTime = values.prepTime;
+    changed = true;
+  }
+  if (missingCook && values.cookTime !== null) {
+    recipe.cookTime = values.cookTime;
+    changed = true;
+  }
+
+  if (!changed) {
+    if ((missingPrep || missingCook) && values.prepTime === null &&
+        values.cookTime === null) {
+      withoutReliableTiming++;
+    }
+    continue;
+  }
+
   recipe.timeIsEstimated = true;
-
   if (write) {
     fs.writeFileSync(file, JSON.stringify(recipe, null, 2) + "\n");
     updated++;
@@ -139,5 +161,9 @@ for (const file of collectJson(root)) {
 
 console.log("Recipe time estimate scan complete.");
 console.log("Recipes scanned: " + scanned);
-console.log("Recipes updated: " + updated + (write ? "" : " (dry run; pass --write to save)"));
+console.log(
+  "Recipes updated: " + updated +
+    (write ? "" : " (dry run; pass --write to save)"),
+);
+console.log("Recipes without reliable timing cues: " + withoutReliableTiming);
 console.log("Files skipped: " + skipped);
