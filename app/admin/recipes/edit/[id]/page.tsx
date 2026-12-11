@@ -92,7 +92,7 @@ async function updateRecipe(id: number, formData: FormData) {
   const result = await prisma.$transaction(async (tx) => {
     const existing = await tx.recipe.findUnique({
       where: { id },
-      select: { slug: true },
+      select: { slug: true, prepTime: true, cookTime: true },
     });
 
     if (!existing) {
@@ -110,6 +110,8 @@ async function updateRecipe(id: number, formData: FormData) {
       }
     }
 
+    const timingChanged = prepTime !== existing.prepTime || cookTime !== existing.cookTime;
+
     await tx.recipe.update({
     where: {
       id,
@@ -121,6 +123,7 @@ async function updateRecipe(id: number, formData: FormData) {
       image: image || null,
       prepTime,
       cookTime,
+      ...(timingChanged ? { timeIsEstimated: false } : {}),
       servings,
       featured: formData.get("featured") === "on",
       favorite: formData.get("favorite") === "on",
@@ -386,6 +389,9 @@ export default async function EditRecipePage({
               />
             </div>
           </div>
+          <p className="text-sm text-gray-500">
+            Changing either time value and saving marks the timings as editor-reviewed.
+          </p>
 
           <div>
             <ImageUrlPreview
