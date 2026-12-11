@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "prisma generate && npm run generate:cookbook-images && if [ \"$VERCEL_ENV\" = \"production\" ]; then prisma migrate deploy; else echo \"Skipping production database migrations for non-production build\"; fi && next build",
+    "build": "prisma generate && npm run generate:cookbook-images && if [ \"$VERCEL_ENV\" = \"production\" ] || { [ \"$VERCEL_ENV\" = \"preview\" ] && [ -n \"$DATABASE_URL\" ]; }; then prisma migrate deploy; else echo \"Skipping database migrations for non-production builds without an isolated DATABASE_URL\"; fi && next build",
     "start": "next start",
     "lint": "eslint",
     "generate:cookbook-images": "node scripts/generate-cookbook-image-manifest.mjs",
