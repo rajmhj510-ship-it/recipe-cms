@@ -7,9 +7,12 @@
     "build": "npm run generate:cookbook-images && if [ \"$VERCEL_ENV\" = \"production\" ]; then prisma migrate deploy; else echo \"Skipping production database migrations for non-production build\"; fi && next build",
     "start": "next start",
     "lint": "eslint",
-    "generate:cookbook-images": "node scripts/generate-cookbook-image-manifest.mjs"
+    "generate:cookbook-images": "node scripts/generate-cookbook-image-manifest.mjs",
+    "typecheck": "tsc --noEmit",
+    "test:auth-signup-gate": "node --experimental-strip-types scripts/test-auth-signup-gate.mjs"
   },
   "dependencies": {
+    "@neon/auth": "^0.8.2",
     "@prisma/adapter-pg": "7.10.1",
     "@prisma/client": "7.10.1",
     "dotenv": "^17.4.2",
