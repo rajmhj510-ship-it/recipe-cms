@@ -69,7 +69,8 @@ function generatedDescription(recipe) {
   const steps = stepList(recipe).join(" ").toLowerCase();
   const title = recipe.title.toLowerCase();
   const methods = [
-    ["stir-frying", /\b(stir[- ]?fry|wok)\b/],
+    ["deep-frying", /\bdeep[- ]?fry\w*\b|\bdeep (?:kadhai|pan)\b|\b(?:immerse|immersed|immersing)\b.{0,24}\b(?:oil|fry)\b|\bfry\w*\b.{0,24}\b(?:hot )?oil\b/],
+    ["stir-frying", /\bstir[- ]?fry\w*\b/],
     ["simmering", /\b(simmer\w*|stew\w*)\b/],
     ["roasting", /\broast\w*\b/],
     ["baking", /\bbake\w*\b/],
@@ -91,7 +92,10 @@ function generatedDescription(recipe) {
       : /\b(masala|seasoning|spice blend|spice mix|powder)\b/i.test(title) &&
         has(/\b(roast\w*|toast\w*)\b/) && has(/\b(grind\w*|powder\w*)\b/)
         ? "dry-roasting and grinding"
-        : /\b(salad|raita)\b/i.test(title)
+        : /\bdeep[- ]?fried?\b/i.test(title) ||
+          has(/\bdeep[- ]?fry\w*\b|\bdeep (?:kadhai|pan)\b/)
+          ? "deep-frying"
+          : /\b(salad|raita)\b/i.test(title)
           ? "chopping and mixing"
           : /\b(chutney|pesto|paste)\b/i.test(title) && has(/\b(blend\w*|grind\w*|pound\w*)\b/)
             ? "blending"
