@@ -1,0 +1,91 @@
+import assert from "node:assert/strict";
+import { spawnSync } from "node:child_process";
+import {
+  mkdirSync,
+  mkdtempSync,
+  readFileSync,
+  rmSync,
+  symlinkSync,
+  writeFileSync,
+} from "node:fs";
+import os from "node:os";
+import path from "node:path";
+
+const root = mkdtempSync(path.join(os.tmpdir(), "cookbook-validator-test-"));
+const dataRoot = path.join(root, "data");
+const imageRoot = path.join(root, "images");
+const cuisineRoot = path.join(dataRoot, "test");
+const recipePath = path.join(cuisineRoot, "fixture.json");
+const validatorPath = path.resolve("scripts/validate-cookbook.mjs");
+const outsideImage = path.join(root, "outside.jpg");
+
+mkdirSync(cuisineRoot, { recursive: true });
+mkdirSync(imageRoot, { recursive: true });
+writeFileSync(path.join(imageRoot, "valid.jpg"), "fixture");
+writeFileSync(outsideImage, "outside");
+symlinkSync(outsideImage, path.join(imageRoot, "escape.jpg"));
+
+const baseRecipe = {
+  title: "Validator Fixture",
+  category: "Test",
+  image: "assets/images/valid.jpg",
+  ingredients: [{ title: "Ingredients", items: ["1 test item"] }],
+  instruction: [{ title: "Method", steps: ["Cook the fixture."] }],
+};
+
+function validate(recipe, args = []) {
+  writeFileSync(recipePath, JSON.stringify(recipe, null, 2));
+  return spawnSync(process.execPath, [validatorPath, ...args], {
+    cwd: process.cwd(),
+    encoding: "utf8",
+    env: { ...process.env, COOKBOOK_DATA_DIR: dataRoot, COOKBOOK_IMAGE_DIR: imageRoot },
+  });
+}
+
+try {
+  const valid = validate(baseRecipe);
+  assert.equal(valid.status, 0, valid.stderr);
+  assert.match(valid.stdout, /Cookbook validation passed/);
+  console.log("PASS: complete recipes are accepted.");
+
+  const remote = validate({ ...baseRecipe, image: "https://example.com/recipe.jpg" });
+  assert.equal(remote.status, 1);
+  assert.match(remote.stderr, /external image URLs are not allowed/);
+  console.log("PASS: unsafe external image references remain blocked.");
+
+  const traversal = validate({ ...baseRecipe, image: "assets/images/../../outside.jpg" });
+  assert.equal(traversal.status, 1);
+  assert.match(traversal.stderr, /must not contain traversal segments/);
+  console.log("PASS: image path traversal remains blocked.");
+
+  const symlink = validate({ ...baseRecipe, image: "assets/images/escape.jpg" });
+  assert.equal(symlink.status, 1);
+  assert.match(symlink.stderr, /image symlink must resolve inside/);
+  console.log("PASS: image symlinks escaping the library remain blocked.");
+
+  const incomplete = validate({
+    ...baseRecipe,
+    category: " ",
+    ingredients: [{ title: " ", items: ["", 42] }],
+    instruction: [],
+  }, ["--fix"]);
+  assert.equal(incomplete.status, 0, incomplete.stderr);
+  assert.match(incomplete.stdout, /Automatically repaired 1 recipe file/);
+  assert.match(incomplete.stdout, /passed.*not rejected/i);
+  const repaired = JSON.parse(readFileSync(recipePath, "utf8"));
+  assert.equal(repaired.category, "Test");
+  assert.equal(repaired.ingredients[0].title, "Ingredients");
+  assert.deepEqual(repaired.ingredients[0].items, []);
+  assert.deepEqual(repaired.instruction, []);
+  assert.match(incomplete.stderr, /needs recipe content before publication/);
+  console.log("PASS: safe fields are repaired and missing recipe content is flagged, not rejected.");
+
+  const missingSections = validate({ ...baseRecipe, ingredients: undefined, instruction: undefined });
+  assert.equal(missingSections.status, 0, missingSections.stderr);
+  assert.match(missingSections.stderr, /added an empty "ingredients" list/);
+  assert.match(missingSections.stderr, /added an empty "instruction" list/);
+  console.log("PASS: absent content sections are reported as editorial follow-ups.");
+  console.log("All cookbook validator tests passed.");
+} finally {
+  rmSync(root, { recursive: true, force: true });
+}
