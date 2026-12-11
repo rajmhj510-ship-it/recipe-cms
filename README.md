@@ -32,7 +32,7 @@ Set these local environment variables:
 - `NEON_AUTH_BASE_URL`: the Auth URL for the Neon development branch.
 - `NEON_AUTH_COOKIE_SECRET`: a separate random secret of at least 32 characters. Generate it with `openssl rand -base64 32`.
 
-The Neon development branch allows `http://localhost:3000`. Configure the matching Auth URL and cookie secret in your local `.env`. Do not copy development credentials into production. Production requires its own branch Auth URL, cookie secret, and trusted domain configuration before the feature is enabled there.
+The Neon development branch allows `http://localhost:3000`. Configure the matching Auth URL and cookie secret in your local `.env`. Do not copy development credentials into production. Production requires its own branch Auth URL, cookie secret, and trusted domain configuration before the feature is enabled there. Public sign-up is fail-closed on production by default; set `NEON_AUTH_SIGNUP_ENABLED=true` only after production email verification and custom SMTP are configured and tested.
 
 Routes:
 
