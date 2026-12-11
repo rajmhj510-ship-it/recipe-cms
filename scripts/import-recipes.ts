@@ -206,7 +206,7 @@ async function main() {
 
       if (applyChanges) {
         await prisma.$transaction(async (tx) => {
-            let categoryId: number | undefined;
+
   
             const relativeDirectory = path.relative(RECIPES_DIR, path.dirname(file));
             const cuisineDirectory = relativeDirectory.split(path.sep)[0];
@@ -223,7 +223,7 @@ async function main() {
                 create: { name: categoryName, slug: categorySlug },
               });
   
-            categoryId = category.id;
+            const categoryId = category.id;
   
           const created = await tx.recipe.create({
             data: {
