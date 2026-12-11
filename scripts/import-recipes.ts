@@ -138,14 +138,26 @@ async function main() {
           sourceImage?.startsWith("https://");
         const isLegacyCookbookImage =
           existing.image?.startsWith(LEGACY_IMAGE_BASE_URL) ?? false;
+        const storedImagePath =
+          typeof existing.imagePath === "string"
+            ? existing.imagePath
+            : undefined;
+        const isImporterManagedLocalImage =
+          Boolean(
+            storedImagePath &&
+              !/^https?:\\/\\//i.test(storedImagePath) &&
+              existing.image === imageUrl(storedImagePath),
+          );
 
-        // Migrate only images still hosted by the retired cookbook repository.
-        // Never replace a custom image that an editor has since selected.
+        // Migrate retired-host images and unchanged importer-managed local paths.
+        // Equality with the stored source path proves the image was not replaced
+        // independently in the editor; custom image selections remain untouched.
         if (
           sourceImage &&
           !isRemoteImage &&
-          isLegacyCookbookImage &&
-          imageUrl(sourceImage)
+          (isLegacyCookbookImage || isImporterManagedLocalImage) &&
+          imageUrl(sourceImage) &&
+          existing.image !== imageUrl(sourceImage)
         ) {
           await prisma.recipe.update({
             where: { id: existing.id },
