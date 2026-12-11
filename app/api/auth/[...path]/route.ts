@@ -1,4 +1,5 @@
 import { getAuth } from "@/lib/auth/server";
+import { isMemberSignupEnabled } from "@/lib/auth/signup";
 import { createNeonAuth } from "@neon/auth/next/server";
 
 type AuthHandlers = ReturnType<ReturnType<typeof createNeonAuth>["handler"]>;
@@ -6,6 +7,15 @@ type AuthContext = Parameters<AuthHandlers["GET"]>[1];
 type AuthMethod = "GET" | "POST" | "PUT" | "PATCH" | "DELETE";
 
 async function handle(method: AuthMethod, request: Request, context: AuthContext) {
+  const requestPath = new URL(request.url).pathname;
+  const isEmailSignup = method === "POST" && requestPath.endsWith("/sign-up/email");
+  if (isEmailSignup && !isMemberSignupEnabled()) {
+    return Response.json(
+      { error: "Member registration is not enabled for this deployment." },
+      { status: 403, headers: { "Cache-Control": "no-store" } },
+    );
+  }
+
   try {
     const handlers = getAuth().handler();
     return await handlers[method](request, context);
