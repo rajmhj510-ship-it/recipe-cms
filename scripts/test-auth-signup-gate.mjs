@@ -1,8 +1,17 @@
 import assert from "node:assert/strict";
-import { isMemberSignupEnabled } from "../lib/auth/signup.ts";
+import { isMemberAuthConfigured, isMemberSignupEnabled } from "../lib/auth/signup.ts";
 
 const originalVercelEnv = process.env.VERCEL_ENV;
 const originalSignupSetting = process.env.NEON_AUTH_SIGNUP_ENABLED;
+const originalAuthUrl = process.env.NEON_AUTH_BASE_URL;
+const originalCookieSecret = process.env.NEON_AUTH_COOKIE_SECRET;
+
+const authConfigurationCases = [
+  { name: "missing Auth URL is not configured", url: undefined, secret: "x".repeat(32), expected: false },
+  { name: "missing cookie secret is not configured", url: "https://auth.example.test", secret: undefined, expected: false },
+  { name: "short cookie secret is not configured", url: "https://auth.example.test", secret: "short", expected: false },
+  { name: "valid Auth URL and cookie secret are configured", url: "https://auth.example.test", secret: "x".repeat(32), expected: true },
+];
 
 const cases = [
   { name: "production defaults to closed", vercel: "production", configured: undefined, expected: false },
@@ -13,6 +22,17 @@ const cases = [
 ];
 
 try {
+  for (const testCase of authConfigurationCases) {
+    if (testCase.url === undefined) delete process.env.NEON_AUTH_BASE_URL;
+    else process.env.NEON_AUTH_BASE_URL = testCase.url;
+
+    if (testCase.secret === undefined) delete process.env.NEON_AUTH_COOKIE_SECRET;
+    else process.env.NEON_AUTH_COOKIE_SECRET = testCase.secret;
+
+    assert.equal(isMemberAuthConfigured(), testCase.expected, testCase.name);
+    console.log("PASS:", testCase.name);
+  }
+
   for (const testCase of cases) {
     if (testCase.vercel === undefined) delete process.env.VERCEL_ENV;
     else process.env.VERCEL_ENV = testCase.vercel;
@@ -29,4 +49,10 @@ try {
 
   if (originalSignupSetting === undefined) delete process.env.NEON_AUTH_SIGNUP_ENABLED;
   else process.env.NEON_AUTH_SIGNUP_ENABLED = originalSignupSetting;
+
+  if (originalAuthUrl === undefined) delete process.env.NEON_AUTH_BASE_URL;
+  else process.env.NEON_AUTH_BASE_URL = originalAuthUrl;
+
+  if (originalCookieSecret === undefined) delete process.env.NEON_AUTH_COOKIE_SECRET;
+  else process.env.NEON_AUTH_COOKIE_SECRET = originalCookieSecret;
 }
