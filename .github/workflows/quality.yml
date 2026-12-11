@@ -13,6 +13,7 @@ on:
   pull_request:
     branches:
       - main
+      - 'fix/**'
     paths-ignore:
       - '**/*.md'
 
@@ -68,6 +69,12 @@ jobs:
 
       - name: Typecheck
         run: npm run typecheck
+
+      - name: Validate cookbook JSON and images
+        run: node scripts/validate-cookbook.mjs
+
+      - name: Test cookbook validator failure cases
+        run: node scripts/test-validate-cookbook.mjs
 
       - name: Generate cookbook image manifest
         run: npm run generate:cookbook-images
