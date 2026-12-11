@@ -1,6 +1,11 @@
 import { spawn } from "node:child_process";
 
 const maxAttempts = 4;
+const configuredBaseDelay = Number(process.env.PRISMA_MIGRATE_RETRY_BASE_MS ?? 5000);
+const baseDelayMs =
+  Number.isFinite(configuredBaseDelay) && configuredBaseDelay >= 1
+    ? configuredBaseDelay
+    : 5000;
 
 function wait(milliseconds) {
   return new Promise((resolve) => setTimeout(resolve, milliseconds));
@@ -42,11 +47,11 @@ for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
     process.exit(result.code);
   }
 
-  const delaySeconds = attempt * 5;
+  const delayMs = attempt * baseDelayMs;
   console.warn(
-    `Prisma migration lock is busy; retrying in ${delaySeconds}s (attempt ${attempt + 1}/${maxAttempts}).`,
+    `Prisma migration lock is busy; retrying in ${delayMs}ms (attempt ${attempt + 1}/${maxAttempts}).`,
   );
-  await wait(delaySeconds * 1000);
+  await wait(delayMs);
 }
 
 process.exit(1);
