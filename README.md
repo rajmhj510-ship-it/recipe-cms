@@ -54,7 +54,7 @@ npm run cookbook:validate # review image safety and remaining content warnings
 npm run test:cookbook-validator
 ```
 
-Recipes that still lack usable ingredients or instructions remain flagged for editorial completion. They are not silently filled with invented content, and the importer holds them back from publication until the real recipe content is supplied. Optional fields include `time`, `difficulty`, `image`, and `chefTips`.
+Recipes that still lack usable ingredients or instructions remain flagged for editorial completion. They are not silently filled with invented content, and the importer holds them back from publication until the real recipe content is supplied. Every recipe must include a real local image under `public/cookbook/images/`; placeholder images and external image URLs are rejected. Optional fields include `time`, `difficulty`, and `chefTips`.
 
 ## Importing cookbook recipes
 
