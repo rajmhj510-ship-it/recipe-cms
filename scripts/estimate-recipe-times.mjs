@@ -66,7 +66,7 @@ function estimate(recipe) {
     for (const kind of ["cook", "prep"]) {
       const values = timed.filter((entry) => entry.kind === kind).map((entry) => entry.minutes);
       if (!values.length) continue;
-      const hasAlternatives = /\\b(or|either|alternatively|option)\\b/i.test(step);
+      const hasAlternatives = /\b(or|either|alternatively|option)\b/i.test(step);
       const duration = hasAlternatives ? Math.max(...values) : values.reduce((sum, value) => sum + value, 0);
       if (kind === "cook") cookDurations.push(duration);
       if (kind === "prep") prepDurations.push(duration);
