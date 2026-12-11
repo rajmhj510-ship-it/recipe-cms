@@ -127,9 +127,10 @@ export default async function RecipePage({ params }: RecipePageProps) {
     description: recipe.description || undefined,
     image: recipe.image ? [recipe.image] : undefined,
     recipeCategory: recipe.category?.name || undefined,
-    prepTime: minutesToIsoDuration(recipe.prepTime),
-    cookTime: minutesToIsoDuration(recipe.cookTime),
-    totalTime: totalTime !== null ? `PT${totalTime}M` : undefined,
+    // Estimated durations are useful to readers but are not represented as verified structured data.
+    prepTime: recipe.timeIsEstimated ? undefined : minutesToIsoDuration(recipe.prepTime),
+    cookTime: recipe.timeIsEstimated ? undefined : minutesToIsoDuration(recipe.cookTime),
+    totalTime: !recipe.timeIsEstimated && totalTime !== null ? `PT${totalTime}M` : undefined,
     recipeYield: recipe.servings ? `${recipe.servings} servings` : undefined,
     recipeIngredient: recipe.ingredientSections.flatMap((section) =>
       section.items.map((item) => item.text)
@@ -180,19 +181,19 @@ export default async function RecipePage({ params }: RecipePageProps) {
               <div className="mt-8 grid gap-3 sm:grid-cols-3 print:hidden">
                 {recipe.prepTime !== null && (
                   <div className="rounded-2xl bg-orange-50 p-5">
-                    <p className="text-sm font-medium text-gray-500">Prep Time</p>
+                    <p className="text-sm font-medium text-gray-500">Prep Time{recipe.timeIsEstimated ? " (estimated)" : ""}</p>
                     <p className="mt-1 text-xl font-bold text-gray-900">{recipe.prepTime} min</p>
                   </div>
                 )}
                 {recipe.cookTime !== null && (
                   <div className="rounded-2xl bg-orange-50 p-5">
-                    <p className="text-sm font-medium text-gray-500">Cook Time</p>
+                    <p className="text-sm font-medium text-gray-500">Cook Time{recipe.timeIsEstimated ? " (estimated)" : ""}</p>
                     <p className="mt-1 text-xl font-bold text-gray-900">{recipe.cookTime} min</p>
                   </div>
                 )}
                 {totalTime !== null && (
                   <div className="rounded-2xl bg-orange-50 p-5">
-                    <p className="text-sm font-medium text-gray-500">Total Time</p>
+                    <p className="text-sm font-medium text-gray-500">Total Time{recipe.timeIsEstimated ? " (estimated)" : ""}</p>
                     <p className="mt-1 text-xl font-bold text-gray-900">{totalTime} min</p>
                   </div>
                 )}

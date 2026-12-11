@@ -16,6 +16,9 @@ const fixture = {
   title: "Atomic Import Rollback Fixture",
   category: "Atomic Rollback Test Category",
   image: "assets/images/test/atomic-import.jpg",
+  prepTime: 25,
+  cookTime: 12,
+  timeIsEstimated: true,
   ingredients: [
     {
       title: "Ingredients",
@@ -206,6 +209,37 @@ try {
     instruction_steps: 1,
   });
   console.log("PASS: successful import persists the full recipe graph.");
+  const importedTiming = await client.query(
+    `SELECT "prepTime", "cookTime", "timeIsEstimated" FROM "Recipe" WHERE slug = $1`,
+    ["atomic-import-rollback-fixture"],
+  );
+  assert.deepEqual(importedTiming.rows[0], {
+    prepTime: 25,
+    cookTime: 12,
+    timeIsEstimated: true,
+  });
+  console.log("PASS: estimated timing values and provenance persist during import.");
+  await client.query(
+    'UPDATE "Recipe" SET "prepTime" = 77, "cookTime" = 88, "timeIsEstimated" = false WHERE slug = $1',
+    ["atomic-import-rollback-fixture"],
+  );
+  writeFileSync(
+    path.join(fixtureDir, "atomic-import-rollback-fixture.json"),
+    JSON.stringify({ ...fixture, prepTime: 30, cookTime: 18, timeIsEstimated: true }, null, 2),
+  );
+  const preservedTimingImport = runImporter(["--apply"]);
+  assert.equal(preservedTimingImport.status, 0, preservedTimingImport.output);
+  const preservedTiming = await client.query(
+    'SELECT "prepTime", "cookTime", "timeIsEstimated" FROM "Recipe" WHERE slug = $1',
+    ["atomic-import-rollback-fixture"],
+  );
+  assert.deepEqual(preservedTiming.rows[0], {
+    prepTime: 77,
+    cookTime: 88,
+    timeIsEstimated: false,
+  });
+  console.log("PASS: re-import preserves editor-maintained recipe timings.");
+
 
   // Source JSON can correct an importer-managed image path without overwriting
   // an image selected independently by an editor.
