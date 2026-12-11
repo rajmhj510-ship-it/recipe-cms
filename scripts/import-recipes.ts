@@ -36,11 +36,18 @@ function imageUrl(imagePath: string | undefined) {
     return imagePath;
   }
 
+  if (imagePath.startsWith(IMAGE_PUBLIC_PREFIX)) {
+    return imagePath;
+  }
+
   const normalized = imagePath.replace(/\\/g, "/").replace(/^\/+/, "");
+  const publicMarker = "cookbook/images/";
   const imageMarker = "assets/images/";
   const relativePath = normalized.startsWith(imageMarker)
     ? normalized.slice(imageMarker.length)
-    : normalized;
+    : normalized.startsWith(publicMarker)
+      ? normalized.slice(publicMarker.length)
+      : normalized;
 
   return (
     IMAGE_PUBLIC_PREFIX +
@@ -148,20 +155,26 @@ async function main() {
       if (existing) {
         const sourceImage =
           typeof recipe.image === "string" ? recipe.image : undefined;
-        const isRemoteImage =
-          sourceImage?.startsWith("http://") ||
-          sourceImage?.startsWith("https://");
-        const legacyImage =
-          sourceImage && !isRemoteImage
-            ? LEGACY_IMAGE_BASE_URL + sourceImage.replace(/^[/]+/, "")
-            : undefined;
+        const isRemoteImage = /^https?:\/\//i.test(sourceImage ?? "");
+        const isLegacyCookbookImage =
+          existing.image?.startsWith(LEGACY_IMAGE_BASE_URL) ?? false;
+        const storedImagePath =
+          typeof existing.imagePath === "string" ? existing.imagePath : undefined;
+        const isImporterManagedLocalImage = Boolean(
+          storedImagePath &&
+            !/^https?:\/\//i.test(storedImagePath) &&
+            existing.image === imageUrl(storedImagePath),
+        );
 
-        // Migrate only images that still point at this cookbook's old raw URL.
-        // Never replace a custom image that an editor has since selected.
+        // Migrate retired-host images and importer-managed local images when
+        // source content changes (for example, a corrected .webp asset).
+        // Preserve editor-selected custom images that differ from imagePath.
         if (
           sourceImage &&
-          existing.image === legacyImage &&
-          imageUrl(sourceImage)
+          !isRemoteImage &&
+          (isLegacyCookbookImage || isImporterManagedLocalImage) &&
+          imageUrl(sourceImage) &&
+          existing.image !== imageUrl(sourceImage)
         ) {
           if (applyChanges) {
             await prisma.recipe.update({
