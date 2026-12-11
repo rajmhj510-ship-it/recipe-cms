@@ -28,6 +28,22 @@ jobs:
     name: Lint, typecheck, build, Prisma client, and image manifest
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: recipe_cms
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres -d recipe_cms"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+    env:
+      DATABASE_URL: postgresql://postgres:postgres@localhost:5432/recipe_cms?schema=public
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -43,8 +59,9 @@ jobs:
 
       - name: Generate Prisma client
         run: npx prisma generate
-        env:
-          DATABASE_URL: postgresql://ci:ci@127.0.0.1:5432/recipe_cms?schema=public
+
+      - name: Apply database migrations to the CI database
+        run: npx prisma migrate deploy
 
       - name: Lint
         run: npm run lint
@@ -58,5 +75,4 @@ jobs:
       - name: Build Next.js application
         run: npm run build
         env:
-          DATABASE_URL: postgresql://ci:ci@127.0.0.1:5432/recipe_cms?schema=public
           VERCEL_ENV: preview
