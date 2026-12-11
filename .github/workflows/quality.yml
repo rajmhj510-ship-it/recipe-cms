@@ -25,7 +25,7 @@ concurrency:
 
 jobs:
   quality:
-    name: Lint, typecheck, Prisma client, and image manifest
+    name: Lint, typecheck, build, Prisma client, and image manifest
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -54,3 +54,9 @@ jobs:
 
       - name: Generate cookbook image manifest
         run: npm run generate:cookbook-images
+
+      - name: Build Next.js application
+        run: npm run build
+        env:
+          DATABASE_URL: postgresql://ci:ci@127.0.0.1:5432/recipe_cms?schema=public
+          VERCEL_ENV: preview
