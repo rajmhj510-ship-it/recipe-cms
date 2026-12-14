@@ -15,7 +15,9 @@
     "test:production-migration-retry": "node scripts/test-production-migration-retry.mjs",
     "test:recipe-import": "node scripts/test-import-recipes.integration.mjs",
     "test:recipe-time-estimator": "node scripts/test-estimate-recipe-times.mjs",
-    "test:recipe-duplicate-audit": "node scripts/test-recipe-duplicate-audit.mjs"
+    "test:recipe-duplicate-audit": "node scripts/test-recipe-duplicate-audit.mjs",
+    "audit:cookbook-images": "node scripts/audit-cookbook-images.mjs",
+    "test:cookbook-image-audit": "node scripts/test-cookbook-image-audit.mjs"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",
