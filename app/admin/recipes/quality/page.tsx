@@ -85,7 +85,7 @@ export default async function RecipeQualityPage({ searchParams }: QualityPagePro
     new Map(
       audited
         .filter((recipe) => recipe.category)
-        .map((recipe) => [recipe.category!.slug, recipe.category!.name]),
+        .map((recipe) => [recipe.category!.slug, recipe.category!.name] as const),
     ),
   ).sort((a, b) => a[1].localeCompare(b[1]));
 
