@@ -28,6 +28,16 @@ const recipes = [
     instruction: [{ title: "Proofing", steps: ["Let rise for 2 hours."] }],
   },
   {
+    title: "Ambiguous duration",
+    ingredients: [{ items: ["water"] }],
+    instruction: [{ title: "Method", steps: ["Wait for 15 minutes before serving."] }],
+  },
+  {
+    title: "Marinating time",
+    ingredients: [{ items: ["tofu"] }],
+    instruction: [{ title: "Marinate", steps: ["Marinate for 2 hours."] }],
+  },
+  {
     title: "Editor timing",
     prepTime: 35,
     cookTime: 40,
@@ -53,7 +63,7 @@ try {
   const dryRun = run();
   assert.equal(dryRun.status, 0, dryRun.stderr);
   assert.match(dryRun.stdout, /Recipes updated: 1 \(dry run/);
-  assert.match(dryRun.stdout, /Recipes without reliable timing cues: 2/);
+  assert.match(dryRun.stdout, /Recipes without reliable timing cues: 4/);
   assert.equal(JSON.parse(readFileSync(path.join(data, "0.json"), "utf8")).prepTime, undefined);
   assert.equal(JSON.parse(readFileSync(path.join(data, "1.json"), "utf8")).cookTime, undefined);
 
@@ -73,14 +83,25 @@ try {
   assert.equal(passive.prepTime, undefined);
   assert.equal(passive.cookTime, undefined);
 
-  const editor = JSON.parse(readFileSync(path.join(data, "3.json"), "utf8"));
+  const ambiguous = JSON.parse(readFileSync(path.join(data, "3.json"), "utf8"));
+  assert.equal(ambiguous.prepTime, undefined);
+  assert.equal(ambiguous.cookTime, undefined);
+  assert.equal(ambiguous.timeIsEstimated, undefined);
+
+  const marinating = JSON.parse(readFileSync(path.join(data, "4.json"), "utf8"));
+  assert.equal(marinating.prepTime, undefined);
+  assert.equal(marinating.cookTime, undefined);
+  assert.equal(marinating.timeIsEstimated, undefined);
+
+  const editor = JSON.parse(readFileSync(path.join(data, "5.json"), "utf8"));
   assert.equal(editor.prepTime, 35);
   assert.equal(editor.cookTime, 40);
   assert.equal(editor.timeIsEstimated, false);
 
   console.log("PASS: explicit prep and cooking durations are classified.");
   console.log("PASS: untimed cooking methods do not receive invented durations.");
-  console.log("PASS: passive proofing time is not counted as active prep or cooking.");
+  console.log("PASS: passive proofing and marinating time are not counted as active prep or cooking.");
+  console.log("PASS: unclassified durations are ignored rather than guessed.");
   console.log("PASS: editor-entered timing values and provenance are preserved.");
 } finally {
   rmSync(root, { recursive: true, force: true });
