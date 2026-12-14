@@ -179,6 +179,18 @@ export default async function RecipePage({ params }: RecipePageProps) {
               </div>
 
               <div className="mt-8 grid gap-3 sm:grid-cols-3 print:hidden">
+                {recipe.time?.trim() && (
+                  <div className="rounded-2xl bg-orange-50 p-5">
+                    <p className="text-sm font-medium text-gray-500">Time</p>
+                    <p className="mt-1 text-xl font-bold text-gray-900">{recipe.time}</p>
+                  </div>
+                )}
+                {recipe.difficulty?.trim() && (
+                  <div className="rounded-2xl bg-orange-50 p-5">
+                    <p className="text-sm font-medium text-gray-500">Difficulty</p>
+                    <p className="mt-1 text-xl font-bold text-gray-900">{recipe.difficulty}</p>
+                  </div>
+                )}
                 {recipe.prepTime !== null && (
                   <div className="rounded-2xl bg-orange-50 p-5">
                     <p className="text-sm font-medium text-gray-500">Prep Time{recipe.timeIsEstimated ? " (estimated)" : ""}</p>
