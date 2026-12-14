@@ -17,7 +17,8 @@
     "test:recipe-time-estimator": "node scripts/test-estimate-recipe-times.mjs",
     "test:recipe-duplicate-audit": "node scripts/test-recipe-duplicate-audit.mjs",
     "audit:cookbook-images": "node scripts/audit-cookbook-images.mjs",
-    "test:cookbook-image-audit": "node scripts/test-cookbook-image-audit.mjs"
+    "test:cookbook-image-audit": "node scripts/test-cookbook-image-audit.mjs",
+    "test:auth-signup-gate": "node --experimental-strip-types scripts/test-auth-signup-gate.mjs"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",
@@ -27,7 +28,8 @@
     "pg": "^8.23.0",
     "prisma": "7.10.1",
     "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "react-dom": "19.2.8",
+    "@neon/auth": "^0.8.2"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
