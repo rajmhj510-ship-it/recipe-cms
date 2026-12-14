@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { prisma } from "@/lib/prisma";
 import { requireAdmin } from "@/lib/require-admin";
+import { auditRecipeDuplicates } from "@/lib/recipe-duplicate-audit";
 
 export const dynamic = "force-dynamic";
 
@@ -74,12 +75,16 @@ export default async function RecipeQualityPage({ searchParams }: QualityPagePro
       id: recipe.id,
       title: recipe.title,
       slug: recipe.slug,
+      image: recipe.image,
+      imagePath: recipe.imagePath,
       category: recipe.category,
       ingredientCount,
       instructionCount,
       issues,
     };
   });
+
+  const duplicateAudit = auditRecipeDuplicates(audited);
 
   const categoryOptions = Array.from(
     new Map(
@@ -170,6 +175,72 @@ export default async function RecipeQualityPage({ searchParams }: QualityPagePro
           <p className="mt-3 text-xs text-gray-500">
             Image checks only verify that an image or image path is recorded; they do not fetch remote URLs or verify files on disk.
           </p>
+        </section>
+
+        <section aria-label="Duplicate recipe checks" className="mt-6 grid gap-5 lg:grid-cols-2">
+          <div className="rounded-xl border border-gray-200 bg-white p-5">
+            <h2 className="font-semibold text-gray-900">Possible duplicate titles</h2>
+            <p className="mt-1 text-sm text-gray-600">
+              Titles are compared after accent and whitespace normalization. These are review candidates, not automatic merge or deletion decisions.
+            </p>
+            <p className="mt-3 text-sm font-semibold text-gray-900">
+              {duplicateAudit.duplicateTitleGroups.length} candidate {duplicateAudit.duplicateTitleGroups.length === 1 ? "group" : "groups"}
+            </p>
+            <div className="mt-3 space-y-3">
+              {duplicateAudit.duplicateTitleGroups.map((group) => (
+                <div key={group.key} className="rounded-lg bg-gray-50 p-3">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <p className="font-medium text-gray-900">{group.recipes[0].title}</p>
+                    {group.sharedImage && (
+                      <span className="rounded-full bg-amber-100 px-2 py-1 text-xs font-semibold text-amber-800">Same image reference</span>
+                    )}
+                  </div>
+                  <ul className="mt-2 space-y-1 text-sm">
+                    {group.recipes.map((recipe) => (
+                      <li key={recipe.id}>
+                        <Link href={`/admin/recipes/edit/${recipe.id}`} className="font-medium text-orange-700 hover:underline">
+                          {recipe.title} · ID {recipe.id}
+                        </Link>
+                        <span className="ml-2 text-gray-500">/{recipe.slug}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+              {duplicateAudit.duplicateTitleGroups.length === 0 && (
+                <p className="text-sm text-gray-500">No duplicate title candidates found.</p>
+              )}
+            </div>
+          </div>
+
+          <div className="rounded-xl border border-gray-200 bg-white p-5">
+            <h2 className="font-semibold text-gray-900">Shared image references</h2>
+            <p className="mt-1 text-sm text-gray-600">
+              Recipes using the same normalized image asset path. Reuse may be intentional; review the recipe context before changing it.
+            </p>
+            <p className="mt-3 text-sm font-semibold text-gray-900">
+              {duplicateAudit.sharedImageGroups.length} shared {duplicateAudit.sharedImageGroups.length === 1 ? "reference group" : "reference groups"}
+            </p>
+            <div className="mt-3 space-y-3">
+              {duplicateAudit.sharedImageGroups.map((group) => (
+                <div key={group.key} className="rounded-lg bg-gray-50 p-3">
+                  <p className="break-all text-xs text-gray-500">{group.key}</p>
+                  <ul className="mt-2 space-y-1 text-sm">
+                    {group.recipes.map((recipe) => (
+                      <li key={recipe.id}>
+                        <Link href={`/admin/recipes/edit/${recipe.id}`} className="font-medium text-orange-700 hover:underline">
+                          {recipe.title} · ID {recipe.id}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+              {duplicateAudit.sharedImageGroups.length === 0 && (
+                <p className="text-sm text-gray-500">No shared image references found.</p>
+              )}
+            </div>
+          </div>
         </section>
 
         <form method="GET" className="mt-6 rounded-xl border border-gray-200 bg-white p-4">

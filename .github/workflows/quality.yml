@@ -67,6 +67,9 @@ jobs:
       - name: Test cookbook importer transaction and timing behavior
         run: npm run test:recipe-import
 
+      - name: Test recipe duplicate audit
+        run: npm run test:recipe-duplicate-audit
+
       - name: Lint
         run: npm run lint
 
