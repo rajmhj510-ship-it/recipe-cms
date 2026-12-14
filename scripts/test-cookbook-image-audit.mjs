@@ -36,6 +36,7 @@ assert.equal(parseImageMetadata(Buffer.from("not an image")), null);
 const root = await mkdtemp(path.join(os.tmpdir(), "recipe-image-audit-"));
 try {
   await mkdir(path.join(root, "indian"), { recursive: true });
+  await writeFile(path.join(root, "placeholder.png"), png(100, 100));
   await writeFile(path.join(root, "indian", "good.png"), png(1200, 800));
   await writeFile(path.join(root, "indian", "same.png"), png(1200, 800));
   await writeFile(path.join(root, "indian", "small.png"), png(160, 120));
