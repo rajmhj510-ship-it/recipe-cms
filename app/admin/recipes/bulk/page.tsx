@@ -1,50 +1,7 @@
-"use server";
-
-import { revalidatePath } from "next/cache";
-import { redirect } from "next/navigation";
+import Link from "next/link";
 import { prisma } from "@/lib/prisma";
 import { requireAdmin } from "@/lib/require-admin";
-
-async function updateSelectedRecipes(formData: FormData) {
-  await requireAdmin();
-
-  const rawIds = formData.getAll("recipeIds");
-  const ids = [...new Set(rawIds.map((value) => Number(value)))];
-  const operation = String(formData.get("operation") || "");
-
-  if (
-    ids.length === 0 ||
-    ids.length > 50 ||
-    ids.some((id) => !Number.isSafeInteger(id) || id <= 0)
-  ) {
-    throw new Error("Select between 1 and 50 valid recipes.");
-  }
-
-  const updates: Record<string, boolean> = {
-    feature: true,
-    unfeature: false,
-    favorite: true,
-    unfavorite: false,
-  };
-
-  if (!(operation in updates)) {
-    throw new Error("Choose a valid bulk action.");
-  }
-
-  const field = operation === "feature" || operation === "unfeature"
-    ? "featured"
-    : "favorite";
-
-  const result = await prisma.recipe.updateMany({
-    where: { id: { in: ids } },
-    data: { [field]: updates[operation] },
-  });
-
-  revalidatePath("/");
-  revalidatePath("/recipes");
-  revalidatePath("/admin/recipes");
-  redirect(`/admin/recipes/bulk?updated=${result.count}`);
-}
+import { updateSelectedRecipes } from "./actions";
 
 type BulkRecipesPageProps = {
   searchParams: Promise<{ q?: string; page?: string; updated?: string }>;
@@ -85,7 +42,7 @@ export default async function BulkRecipesPage({ searchParams }: BulkRecipesPageP
   return (
     <main className="min-h-screen bg-gray-50 px-4 py-8 sm:px-6">
       <div className="mx-auto max-w-5xl">
-        <a href="/admin/recipes" className="text-sm font-semibold text-gray-700 hover:text-orange-600">
+        <Link href="/admin/recipes" className="text-sm font-semibold text-gray-700 hover:text-orange-600">
           ← Back to Recipe Management
         </a>
         <h1 className="mt-5 text-3xl font-bold text-gray-900">Bulk Recipe Actions</h1>
@@ -173,14 +130,14 @@ export default async function BulkRecipesPage({ searchParams }: BulkRecipesPageP
           <span className="text-gray-600">{total} matching recipes · Page {page} of {pages}</span>
           <div className="flex gap-2">
             {page > 1 && (
-              <a className="rounded-lg border border-gray-300 bg-white px-4 py-2 font-medium text-gray-700" href={`?q=${encodeURIComponent(query)}&page=${page - 1}`}>
+              <Link className="rounded-lg border border-gray-300 bg-white px-4 py-2 font-medium text-gray-700" href={`?q=${encodeURIComponent(query)}&page=${page - 1}`}>
                 Previous
-              </a>
+              </Link>
             )}
             {page < pages && (
-              <a className="rounded-lg border border-gray-300 bg-white px-4 py-2 font-medium text-gray-700" href={`?q=${encodeURIComponent(query)}&page=${page + 1}`}>
+              <Link className="rounded-lg border border-gray-300 bg-white px-4 py-2 font-medium text-gray-700" href={`?q=${encodeURIComponent(query)}&page=${page + 1}`}>
                 Next
-              </a>
+              </Link>
             )}
           </div>
         </div>
