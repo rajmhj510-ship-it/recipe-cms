@@ -2,11 +2,12 @@ import assert from "node:assert/strict";
 import { auditRecipeDuplicates } from "../lib/recipe-duplicate-audit.js";
 
 const recipes = [
-  { id: 8, title: "Künefe", slug: "kunefe", image: "/images/kunefe.jpg", imagePath: "images/kunefe.jpg" },
-  { id: 3, title: "  Kunefe  ", slug: "kunefe-copy", image: "/images/kunefe.jpg", imagePath: "images/kunefe.jpg" },
-  { id: 5, title: "Chicken Curry", slug: "chicken-curry", image: "/images/curry.jpg", imagePath: "images/curry.jpg" },
-  { id: 6, title: "Chicken Curry", slug: "chicken-curry-copy", image: "/images/curry-alt.jpg", imagePath: "images/curry-alt.jpg" },
-  { id: 9, title: "Tomato Soup", slug: "tomato-soup", image: "/images/curry.jpg", imagePath: "images/curry.jpg" },
+  { id: 8, title: "Künefe", slug: "kunefe", image: "/cookbook/images/turkish/kunefe.jpg" },
+  { id: 3, title: "  Kunefe  ", slug: "kunefe-copy", image: "https://raw.githubusercontent.com/example/repo/main/assets/images/turkish/kunefe.jpg" },
+  { id: 5, title: "Chicken Curry", slug: "chicken-curry", image: "/cookbook/images/indian/curry.jpg" },
+  { id: 6, title: "Chicken Curry", slug: "chicken-curry-copy", image: "/cookbook/images/indian/curry-alt.jpg" },
+  { id: 9, title: "Tomato Soup", slug: "tomato-soup", image: "https://raw.githubusercontent.com/example/repo/main/assets/images/indian/curry.jpg" },
+  { id: 10, title: "Plain Rice", slug: "plain-rice", image: null, imagePath: null },
 ];
 
 const result = auditRecipeDuplicates(recipes);
