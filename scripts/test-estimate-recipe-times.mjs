@@ -36,6 +36,16 @@ const recipes = [
         "Alternatively, cook in a regular pot for 50 minutes."
       ]
     }]
+  },
+  {
+    id: 3,
+    title: "Alternative cooking sections",
+    time: "1 hr",
+    ingredients: [{ title: "Ingredients", items: ["Chicken"] }],
+    instruction: [
+      { title: "Cooking - Option A: Oven", steps: ["Roast for 25 minutes."] },
+      { title: "Cooking - Option B: Skillet / Grill", steps: ["Cook for 5 minutes per side.", "Broil for 3 minutes."] }
+    ]
   }
 ];
 
@@ -65,6 +75,10 @@ try {
   const second = JSON.parse(fs.readFileSync(path.join(category, "2.json"), "utf8"));
   assert.equal(second.cookTime, 50, "pressure cooker/regular pot alternatives should use the longer option");
   assert.equal(second.timeIsEstimated, true);
+
+  const third = JSON.parse(fs.readFileSync(path.join(category, "3.json"), "utf8"));
+  assert.equal(third.cookTime, 25, "mutually exclusive cooking sections should use the longer method, not add both");
+  assert.equal(third.timeIsEstimated, true);
 
   console.log("Recipe time estimator tests passed.");
 } finally {
