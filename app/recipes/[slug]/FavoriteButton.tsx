@@ -15,11 +15,13 @@ export default function FavoriteButton({
 }: FavoriteButtonProps) {
   const [favorite, setFavorite] = useState(initialFavorite);
   const [loading, setLoading] = useState(false);
+  const [status, setStatus] = useState("");
 
   async function toggleFavorite() {
     if (!canEdit || loading) return;
 
     setLoading(true);
+    setStatus("");
 
     try {
       const response = await fetch(`/api/recipes/${slug}/favorite`, {
@@ -31,21 +33,29 @@ export default function FavoriteButton({
       }
 
       const data = await response.json();
+      if (typeof data.favorite !== "boolean") {
+        throw new Error("Invalid favorite response");
+      }
+
       setFavorite(data.favorite);
+      setStatus(data.favorite ? "Added to favorites." : "Removed from favorites.");
     } catch (error) {
       console.error(error);
+      setStatus("Could not update favorites. Please try again.");
     } finally {
       setLoading(false);
     }
   }
 
   return (
-    <div aria-live="polite">
+    <div>
       {canEdit ? (
         <button
           type="button"
           onClick={toggleFavorite}
           disabled={loading}
+          aria-pressed={favorite}
+          aria-busy={loading}
           className={`rounded-full px-5 py-3 font-semibold transition ${
             favorite
               ? "bg-orange-600 text-white"
@@ -69,6 +79,9 @@ export default function FavoriteButton({
           {favorite ? "♥ Favorite" : "♡ Not a favorite"}
         </span>
       )}
+      <p role="status" className="sr-only">
+        {status}
+      </p>
     </div>
   );
 }
