@@ -45,6 +45,37 @@ const recipes = [
     ingredients: [{ items: ["rice"] }],
     instruction: [{ title: "Cooking", steps: ["Boil until done."] }],
   },
+  {
+    title: "Sequential preparation and alternative cooking",
+    ingredients: [{ items: ["flour", "vegetables"] }],
+    instruction: [{
+      title: "Instructions",
+      steps: [
+        "Mix the marinade for 10 minutes.",
+        "Knead the dough for 15 minutes.",
+        "Bake for 20 minutes or fry for 8 minutes.",
+      ],
+    }],
+  },
+  {
+    title: "Pressure cooker or regular pot",
+    ingredients: [{ items: ["beans"] }],
+    instruction: [{
+      title: "Instructions",
+      steps: [
+        "Cook in a pressure cooker for 20 minutes.",
+        "Alternatively, cook in a regular pot for 50 minutes.",
+      ],
+    }],
+  },
+  {
+    title: "Alternative cooking sections",
+    ingredients: [{ items: ["chicken"] }],
+    instruction: [
+      { title: "Cooking - Option A: Oven", steps: ["Roast for 25 minutes."] },
+      { title: "Cooking - Option B: Skillet / Grill", steps: ["Cook for 5 minutes per side.", "Broil for 3 minutes."] },
+    ],
+  },
 ];
 
 for (const [index, recipe] of recipes.entries()) {
@@ -97,6 +128,16 @@ try {
   assert.equal(editor.prepTime, 35);
   assert.equal(editor.cookTime, 40);
   assert.equal(editor.timeIsEstimated, false);
+
+  const sequential = JSON.parse(readFileSync(path.join(data, "6.json"), "utf8"));
+  assert.equal(sequential.prepTime, 25, "sequential preparation durations should be added");
+  assert.equal(sequential.cookTime, 20, "mutually exclusive bake/fry durations should use the longer option");
+
+  const pressurePot = JSON.parse(readFileSync(path.join(data, "7.json"), "utf8"));
+  assert.equal(pressurePot.cookTime, 50, "pressure cooker and regular pot durations are alternatives");
+
+  const alternativeSections = JSON.parse(readFileSync(path.join(data, "8.json"), "utf8"));
+  assert.equal(alternativeSections.cookTime, 25, "separately titled cooking methods should use the longer option");
 
   console.log("PASS: explicit prep and cooking durations are classified.");
   console.log("PASS: untimed cooking methods do not receive invented durations.");
