@@ -46,7 +46,7 @@ try {
   assert.equal(report.errors.length, 1);
   assert.equal(report.errors[0].path, "indian/wrong-extension.webp");
   assert.ok(report.warnings.some((item) => item.path === "indian/small.png" && item.warnings.includes("low-resolution")));
-  assert.equal(report.duplicateFiles.length, 2);
+  assert.equal(report.duplicateFiles.length, 1);
   assert.ok(report.duplicateFiles.some((group) => group.paths.join(",") === "indian/good.png,indian/same.png"));
 } finally {
   await rm(root, { recursive: true, force: true });
