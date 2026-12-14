@@ -34,5 +34,7 @@ jobs:
         run: npx tsc --noEmit
       - name: Lint
         run: npm run lint
+      - name: Test sequential and alternative recipe timing estimates
+        run: node scripts/test-estimate-recipe-times.mjs
       - name: Validate cookbook JSON and recipe timing values
         run: node scripts/validate-recipe-times.mjs
