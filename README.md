@@ -39,6 +39,7 @@ Recipe content is version-controlled, so new recipes can be proposed without usi
 1. Create a branch from `main`.
 2. Add one JSON file per recipe under `content/cookbook/data/<cuisine>/<recipe-slug>.json`.
 3. Add local recipe photos under `public/cookbook/images/<cuisine>/` and reference them from JSON with a path such as `assets/images/nepali/buff-steamed-momo.jpg`.
+   The template uses the existing Buff Steamed Mo:Mo photo as a valid example; replace that image path with a real photo of the recipe you are adding before opening the pull request.
 4. Open a pull request targeting `main`. The **Validate recipes and image references** check parses cookbook JSON and verifies referenced local image files before merge.
 5. After the content PR is merged, import new records into the application database with the documented importer below. The importer intentionally does not overwrite existing records.
 
