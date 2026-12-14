@@ -63,7 +63,7 @@ export default async function AdminDashboard() {
           </p>
         </div>
 
-        <div className="mt-10 grid gap-6 md:grid-cols-3">
+        <div className="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
           <div className="rounded-2xl border border-gray-200/80 bg-white p-6 shadow-[0_10px_35px_rgba(17,24,39,0.05)] transition hover:-translate-y-0.5 hover:shadow-lg">
             <p className="text-sm font-semibold text-gray-500">Recipes</p>
             <p className="mt-2 text-4xl font-bold">{recipeCount}</p>
@@ -98,6 +98,18 @@ export default async function AdminDashboard() {
               className="mt-5 inline-block font-semibold text-orange-600 hover:text-orange-700"
             >
               Manage Subscribers →
+            </Link>
+          </div>
+
+          <div className="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
+            <p className="text-sm font-semibold text-gray-500">Recipe Quality</p>
+            <p className="mt-2 text-2xl font-bold">Content audit</p>
+            <p className="mt-1 text-sm text-gray-600">Find recipes with missing information.</p>
+            <Link
+              href="/admin/recipes/quality"
+              className="mt-5 inline-block font-semibold text-orange-600 hover:text-orange-700"
+            >
+              Review Quality →
             </Link>
           </div>
         </div>
