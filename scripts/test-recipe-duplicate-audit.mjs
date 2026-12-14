@@ -14,10 +14,10 @@ const result = auditRecipeDuplicates(recipes);
 assert.equal(result.duplicateTitleGroups.length, 2);
 assert.deepEqual(
   result.duplicateTitleGroups.map((group) => group.recipes.map((recipe) => recipe.id)),
-  [[3, 8], [5, 6]],
+  [[5, 6], [3, 8]],
 );
-assert.equal(result.duplicateTitleGroups[1].sharedImage, false);
-assert.equal(result.duplicateTitleGroups[0].sharedImage, true);
+assert.equal(result.duplicateTitleGroups[0].sharedImage, false);
+assert.equal(result.duplicateTitleGroups[1].sharedImage, true);
 
 assert.equal(result.sharedImageGroups.length, 1);
 assert.deepEqual(result.sharedImageGroups[0].recipes.map((recipe) => recipe.id), [5, 9]);
