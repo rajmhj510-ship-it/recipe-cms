@@ -29,7 +29,7 @@ export default async function RecipeQualityPage({ searchParams }: QualityPagePro
   const params = await searchParams;
   const query = (params.q || "").trim().toLocaleLowerCase();
   const categoryFilter = (params.category || "").trim();
-  const issueFilter = (params.issue || "").trim() as QualityIssue | "";
+  const issueFilter = (params.issue || "").trim() as QualityIssue | "complete" | "";
   const requestedPage = Number(params.page || "1");
   const pageSize = 50;
   const pageNumber = Number.isSafeInteger(requestedPage) && requestedPage > 0 ? requestedPage : 1;
@@ -104,7 +104,7 @@ export default async function RecipeQualityPage({ searchParams }: QualityPagePro
       recipe.title.toLocaleLowerCase().includes(query) ||
       recipe.slug.toLocaleLowerCase().includes(query);
     const matchesCategory = !categoryFilter || recipe.category?.slug === categoryFilter;
-    const matchesIssue = !issueFilter || recipe.issues.includes(issueFilter);
+    const matchesIssue = issueFilter === "complete"\n      ? recipe.issues.length === 0\n      : !issueFilter || recipe.issues.includes(issueFilter);
     return matchesQuery && matchesCategory && matchesIssue;
   });
 
@@ -114,7 +114,7 @@ export default async function RecipeQualityPage({ searchParams }: QualityPagePro
   const filterParams = new URLSearchParams();
   if (query) filterParams.set("q", query);
   if (categoryFilter) filterParams.set("category", categoryFilter);
-  if (issueFilter && issueLabels[issueFilter]) filterParams.set("issue", issueFilter);
+  if (issueFilter === "complete" || (issueFilter && Object.hasOwn(issueLabels, issueFilter))) {\n    filterParams.set("issue", issueFilter);\n  }
   const filterQuery = filterParams.toString();
   const isFiltered = Boolean(query || categoryFilter || issueFilter);
 
