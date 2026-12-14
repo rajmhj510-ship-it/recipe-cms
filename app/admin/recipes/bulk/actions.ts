@@ -37,5 +37,15 @@ export async function updateSelectedRecipes(formData: FormData) {
   revalidatePath("/");
   revalidatePath("/recipes");
   revalidatePath("/admin/recipes");
-  redirect(`/admin/recipes/bulk?updated=${result.count}`);
+
+  const redirectParams = new URLSearchParams();
+  const query = String(formData.get("q") || "").trim();
+  const category = String(formData.get("category") || "").trim();
+  const page = Number(formData.get("page") || "1");
+  if (query) redirectParams.set("q", query);
+  if (category) redirectParams.set("category", category);
+  if (Number.isSafeInteger(page) && page > 1) redirectParams.set("page", String(page));
+  redirectParams.set("updated", String(result.count));
+
+  redirect(`/admin/recipes/bulk?${redirectParams.toString()}`);
 }
