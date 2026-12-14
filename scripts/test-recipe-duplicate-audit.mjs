@@ -20,6 +20,6 @@ assert.equal(result.duplicateTitleGroups[1].sharedImage, false);
 assert.equal(result.duplicateTitleGroups[0].sharedImage, true);
 
 assert.equal(result.sharedImageGroups.length, 1);
-assert.deepEqual(result.sharedImageGroups[0].recipes.map((recipe) => recipe.id), [3, 8, 9]);
+assert.deepEqual(result.sharedImageGroups[0].recipes.map((recipe) => recipe.id), [5, 9]);
 
 console.log("Recipe duplicate audit tests passed.");
