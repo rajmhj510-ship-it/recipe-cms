@@ -53,8 +53,13 @@ export default function PublicHeader({ active = "home" }: PublicHeaderProps) {
             </summary>
 
             <nav aria-label="Mobile navigation" className="absolute right-0 top-12 z-[60] w-56 rounded-2xl border border-gray-200 bg-white p-2 shadow-xl">
-              {links.map((link) => (
-                <Link key={link.href} href={link.href} className="block rounded-xl px-4 py-3 font-medium text-gray-700 hover:bg-orange-50 hover:text-orange-600">
+              {links.map((link, index) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  aria-current={active === (["home", "recipes", "favorites"] as const)[index] ? "page" : undefined}
+                  className="block rounded-xl px-4 py-3 font-medium text-gray-700 hover:bg-orange-50 hover:text-orange-600"
+                >
                   {link.label}
                 </Link>
               ))}
