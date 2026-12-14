@@ -78,14 +78,23 @@ function estimate(recipe) {
   const { ingredients, steps } = recipeText(recipe);
   const prepDurations = [];
   const cookDurations = [];
+  const optionSections = (recipe.instruction || []).filter((section) =>
+    /\boption\s+[a-z0-9]+\b|\balternative\s+(?:method|option)\b/i.test(String(section?.title ?? ""))
+  );
+  const hasAlternativeSections = optionSections.length > 1;
+  const alternativeSectionDurations = [];
   let hasCookingMethod = false;
 
   for (const section of recipe.instruction || []) {
     const sectionSteps = Array.isArray(section?.steps) ? section.steps.map(String) : [];
+    const isAlternativeSection =
+      hasAlternativeSections &&
+      /\boption\s+[a-z0-9]+\b|\balternative\s+(?:method|option)\b/i.test(String(section?.title ?? ""));
     const hasPressurePotAlternatives =
       sectionSteps.some((step) => /pressure cooker/i.test(step)) &&
       sectionSteps.some((step) => /regular pot/i.test(step));
     const alternativeCookDurations = [];
+    let alternativeSectionDuration = 0;
 
     for (const step of sectionSteps) {
       if (heatWords.test(step)) hasCookingMethod = true;
@@ -97,7 +106,9 @@ function estimate(recipe) {
           /chicken.*lamb|lamb.*chicken/i.test(step);
         // For mutually exclusive cooking methods, use the longer duration so the estimate does not understate the time a user may need.
         const duration = alternativeMethods ? Math.max(...values) : values.reduce((sum, value) => sum + value, 0);
-        if (kind === "cook" && hasPressurePotAlternatives && /pressure cooker|regular pot/i.test(step)) {
+        if (kind === "cook" && isAlternativeSection) {
+          alternativeSectionDuration += duration;
+        } else if (kind === "cook" && hasPressurePotAlternatives && /pressure cooker|regular pot/i.test(step)) {
           alternativeCookDurations.push(duration);
         } else if (kind === "cook") {
           cookDurations.push(duration);
@@ -106,9 +117,16 @@ function estimate(recipe) {
         }
       }
     }
+    if (isAlternativeSection && alternativeSectionDuration > 0) {
+      alternativeSectionDurations.push(alternativeSectionDuration);
+    }
     if (alternativeCookDurations.length) {
       cookDurations.push(Math.max(...alternativeCookDurations));
     }
+  }
+
+  if (alternativeSectionDurations.length) {
+    cookDurations.push(Math.max(...alternativeSectionDurations));
   }
 
   // Timed directions are stronger evidence than a generic total-time string.
