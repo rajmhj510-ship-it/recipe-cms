@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
-const root = path.resolve(process.cwd(), "content/cookbook/data");
+const root = path.resolve(process.env.COOKBOOK_DATA_DIR ?? "content/cookbook/data");
 const write = process.argv.includes("--write");
 const heatWords = /\b(bake|roast|fry|deep[- ]?fry|simmer|boil|grill|broil|steam|poach|sear|saute|sauté|toast|cook|pressure cook|air[- ]?fry|microwave|reduce\w*)\b/i;
 
@@ -112,8 +112,10 @@ function estimate(recipe) {
   }
 
   // Timed directions are stronger evidence than a generic total-time string.
+  // Preparation steps are normally sequential; sum their timed durations
+  // after each step has already collapsed mutually exclusive alternatives.
   let prepTime = prepDurations.length
-    ? Math.max(5, ...prepDurations)
+    ? Math.max(5, prepDurations.reduce((sum, value) => sum + value, 0))
     : Math.max(5, Math.min(30, 5 + Math.ceil(ingredients.length / 4) * 2));
   let cookTime = cookDurations.length
     ? Math.min(360, cookDurations.reduce((sum, value) => sum + value, 0))
