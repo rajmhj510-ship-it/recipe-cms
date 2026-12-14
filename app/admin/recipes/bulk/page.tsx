@@ -44,7 +44,7 @@ export default async function BulkRecipesPage({ searchParams }: BulkRecipesPageP
       <div className="mx-auto max-w-5xl">
         <Link href="/admin/recipes" className="text-sm font-semibold text-gray-700 hover:text-orange-600">
           ← Back to Recipe Management
-        </a>
+        </Link>
         <h1 className="mt-5 text-3xl font-bold text-gray-900">Bulk Recipe Actions</h1>
         <p className="mt-2 text-gray-600">
           Select up to 50 recipes on this page, then apply a reversible Featured or Favorite change.
