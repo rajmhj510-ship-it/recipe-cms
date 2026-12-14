@@ -7,6 +7,28 @@ import ImageUrlPreview from "../../ImageUrlPreview";
 import { isValidRecipeImage } from "@/lib/recipe-image";
 import { getCookbookImages } from "@/lib/cookbook-images";
 
+function parseRecipeSections(
+  formData: FormData,
+  itemField: string,
+  titleField: string,
+  legacyField: string,
+  fallbackTitle: string,
+) {
+  const values = formData.getAll(itemField);
+  const titles = formData.getAll(titleField);
+  if (values.length === 0) {
+    const legacyText = String(formData.get(legacyField) || "").trim();
+    return [{
+      title: fallbackTitle,
+      items: legacyText.split("\n").map((item) => item.trim()).filter(Boolean),
+    }];
+  }
+  return values.map((value, index) => ({
+    title: String(titles[index] || fallbackTitle).trim() || fallbackTitle,
+    items: String(value).split("\n").map((item) => item.trim()).filter(Boolean),
+  }));
+}
+
 async function updateRecipe(id: number, formData: FormData) {
   "use server";
   await requireAdmin();
@@ -19,8 +41,12 @@ async function updateRecipe(id: number, formData: FormData) {
   const slug = String(formData.get("slug") || "").trim();
   const description = String(formData.get("description") || "").trim();
   const image = String(formData.get("image") || "").trim();
-  const ingredientsText = String(formData.get("ingredients") || "").trim();
-  const instructionsText = String(formData.get("instructions") || "").trim();
+  const ingredientSections = parseRecipeSections(
+    formData, "ingredientSectionItems", "ingredientSectionTitle", "ingredients", "Ingredients",
+  );
+  const instructionSections = parseRecipeSections(
+    formData, "instructionSectionSteps", "instructionSectionTitle", "instructions", "Instructions",
+  );
   const chefTipsText = String(formData.get("chefTips") || "").trim();
   const servingSuggestionsText = String(
     formData.get("servingSuggestions") || "",
@@ -31,10 +57,8 @@ async function updateRecipe(id: number, formData: FormData) {
   const cookTimeValue = String(formData.get("cookTime") || "");
   const servingsValue = String(formData.get("servings") || "");
 
-  if (!title || !slug || !ingredientsText || !instructionsText) {
-    throw new Error(
-      "Title, slug, ingredients, and instructions are required."
-    );
+  if (!title || !slug) {
+    throw new Error("Title and slug are required.");
   }
 
   const categoryId = categoryIdValue ? Number(categoryIdValue) : null;
@@ -63,15 +87,16 @@ async function updateRecipe(id: number, formData: FormData) {
     throw new Error("Recipe numeric fields are invalid.");
   }
 
-  const ingredients = ingredientsText
-    .split("\n")
-    .map((item) => item.trim())
-    .filter(Boolean);
-
-  const instructions = instructionsText
-    .split("\n")
-    .map((item) => item.trim())
-    .filter(Boolean);
+  const hasIngredients = ingredientSections.some((section) => section.items.length > 0);
+  const hasInstructions = instructionSections.some((section) => section.items.length > 0);
+  if (
+    !hasIngredients ||
+    !hasInstructions ||
+    ingredientSections.some((section) => section.title.length > 120) ||
+    instructionSections.some((section) => section.title.length > 120)
+  ) {
+    throw new Error("Add at least one ingredient and instruction, and keep section titles under 120 characters.");
+  }
   const chefTips = chefTipsText
     .split("\n")
     .map((item) => item.trim())
@@ -83,10 +108,6 @@ async function updateRecipe(id: number, formData: FormData) {
 
   if (chefTipsText.length > 3000 || servingSuggestionsText.length > 3000) {
     throw new Error("Chef tips or serving suggestions are too long.");
-  }
-
-  if (ingredients.length === 0 || instructions.length === 0) {
-    throw new Error("At least one ingredient and instruction are required.");
   }
 
   const result = await prisma.$transaction(async (tx) => {
@@ -133,49 +154,37 @@ async function updateRecipe(id: number, formData: FormData) {
       },
     });
 
-  await tx.ingredientSection.deleteMany({
-    where: {
-      recipeId: id,
-    },
-  });
+  await tx.ingredientSection.deleteMany({ where: { recipeId: id } });
+  for (const [position, section] of ingredientSections.entries()) {
+    const createdSection = await tx.ingredientSection.create({
+      data: { title: section.title, position, recipeId: id },
+    });
+    if (section.items.length > 0) {
+      await tx.ingredientItem.createMany({
+        data: section.items.map((text, itemPosition) => ({
+          text,
+          position: itemPosition,
+          sectionId: createdSection.id,
+        })),
+      });
+    }
+  }
 
-  const ingredientSection = await tx.ingredientSection.create({
-    data: {
-      title: "Ingredients",
-      position: 0,
-      recipeId: id,
-    },
-  });
-
-  await tx.ingredientItem.createMany({
-    data: ingredients.map((text, index) => ({
-      text,
-      position: index,
-      sectionId: ingredientSection.id,
-    })),
-  });
-
-  await tx.instructionSection.deleteMany({
-    where: {
-      recipeId: id,
-    },
-  });
-
-  const instructionSection = await tx.instructionSection.create({
-    data: {
-      title: "Instructions",
-      position: 0,
-      recipeId: id,
-    },
-  });
-
-  await tx.instructionStep.createMany({
-    data: instructions.map((text, index) => ({
-      text,
-      position: index,
-      sectionId: instructionSection.id,
-    })),
-  });
+  await tx.instructionSection.deleteMany({ where: { recipeId: id } });
+  for (const [position, section] of instructionSections.entries()) {
+    const createdSection = await tx.instructionSection.create({
+      data: { title: section.title, position, recipeId: id },
+    });
+    if (section.items.length > 0) {
+      await tx.instructionStep.createMany({
+        data: section.items.map((text, stepPosition) => ({
+          text,
+          position: stepPosition,
+          sectionId: createdSection.id,
+        })),
+      });
+    }
+  }
 
     return { oldSlug: existing.slug };
   });
@@ -252,14 +261,6 @@ export default async function EditRecipePage({
       </main>
     );
   }
-
-  const ingredientText = recipe.ingredientSections
-    .flatMap((section) => section.items.map((item) => item.text))
-    .join("\n");
-
-  const instructionText = recipe.instructionSections
-    .flatMap((section) => section.steps.map((step) => step.text))
-    .join("\n");
 
   return (
     <main className="min-h-screen bg-gray-100 p-8">
@@ -400,41 +401,69 @@ export default async function EditRecipePage({
             />
           </div>
 
-          <div>
-            <label className="mb-2 block text-sm font-medium text-gray-700">
-              Ingredients
-            </label>
+          <section className="space-y-4">
+            <div>
+              <h2 className="text-lg font-semibold text-gray-900">Ingredient sections</h2>
+              <p className="text-sm text-gray-500">Edit each section separately. Section headings and grouping are preserved when you save.</p>
+            </div>
+            {recipe.ingredientSections.map((section, index) => (
+              <div key={section.id} className="rounded-lg border border-gray-200 p-4">
+                <label className="mb-2 block text-sm font-medium text-gray-700" htmlFor={`ingredient-title-${section.id}`}>
+                  Section {index + 1} heading
+                </label>
+                <input
+                  id={`ingredient-title-${section.id}`}
+                  name="ingredientSectionTitle"
+                  defaultValue={section.title}
+                  maxLength={120}
+                  required
+                  className="mb-3 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none focus:border-black"
+                />
+                <label className="mb-2 block text-sm font-medium text-gray-700" htmlFor={`ingredient-items-${section.id}`}>
+                  Ingredients (one per line)
+                </label>
+                <textarea
+                  id={`ingredient-items-${section.id}`}
+                  name="ingredientSectionItems"
+                  rows={Math.max(4, Math.min(10, section.items.length + 2))}
+                  defaultValue={section.items.map((item) => item.text).join("\n")}
+                  className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none focus:border-black"
+                />
+              </div>
+            ))}
+          </section>
 
-            <p className="mb-2 text-sm text-gray-500">
-              Enter one ingredient per line.
-            </p>
-
-            <textarea
-              name="ingredients"
-              rows={8}
-              defaultValue={ingredientText}
-              required
-              className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none focus:border-black"
-            />
-          </div>
-
-          <div>
-            <label className="mb-2 block text-sm font-medium text-gray-700">
-              Instructions
-            </label>
-
-            <p className="mb-2 text-sm text-gray-500">
-              Enter one instruction step per line.
-            </p>
-
-            <textarea
-              name="instructions"
-              rows={8}
-              defaultValue={instructionText}
-              required
-              className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none focus:border-black"
-            />
-          </div>
+          <section className="space-y-4">
+            <div>
+              <h2 className="text-lg font-semibold text-gray-900">Instruction sections</h2>
+              <p className="text-sm text-gray-500">Edit each step group separately. Section headings and order are preserved.</p>
+            </div>
+            {recipe.instructionSections.map((section, index) => (
+              <div key={section.id} className="rounded-lg border border-gray-200 p-4">
+                <label className="mb-2 block text-sm font-medium text-gray-700" htmlFor={`instruction-title-${section.id}`}>
+                  Section {index + 1} heading
+                </label>
+                <input
+                  id={`instruction-title-${section.id}`}
+                  name="instructionSectionTitle"
+                  defaultValue={section.title}
+                  maxLength={120}
+                  required
+                  className="mb-3 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none focus:border-black"
+                />
+                <label className="mb-2 block text-sm font-medium text-gray-700" htmlFor={`instruction-steps-${section.id}`}>
+                  Steps (one per line)
+                </label>
+                <textarea
+                  id={`instruction-steps-${section.id}`}
+                  name="instructionSectionSteps"
+                  rows={Math.max(4, Math.min(10, section.steps.length + 2))}
+                  defaultValue={section.steps.map((step) => step.text).join("\n")}
+                  className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none focus:border-black"
+                />
+              </div>
+            ))}
+          </section>
 
           <div>
             <label className="mb-2 block text-sm font-medium text-gray-700">
