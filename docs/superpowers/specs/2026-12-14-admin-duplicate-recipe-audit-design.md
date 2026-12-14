@@ -30,7 +30,7 @@ Extend the existing admin Recipe Quality report with read-only checks for duplic
 
 - Add a pure helper in `lib/recipe-duplicate-audit.js` returning duplicate-title groups and shared-image-reference groups.
 - Normalize titles using Unicode NFKD, remove combining marks, lowercase, trim, and collapse whitespace.
-- Normalize image references by preferring `imagePath`, extracting URL paths when necessary, and mapping `assets/images/` and `cookbook/images/` to the same relative asset key.
+- Normalize the image value rendered on public pages first, falling back to `imagePath` only when no display image is set. Extract URL paths and map `assets/images/` and `cookbook/images/` to the same relative asset key; preserve hostnames for unrelated external image URLs.
 - Add a built-in Node assertion test script and an npm command.
 - Extend `/admin/recipes/quality` with two read-only panels. Each record links to `/admin/recipes/edit/[id]`.
 - Keep existing quality status counts and recipe editing behavior unchanged.
