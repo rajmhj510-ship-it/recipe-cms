@@ -1,6 +1,6 @@
 # Cookbook Image Asset Audit
 
-The image asset audit is a read-only technical check over files in public/cookbook/images.
+The image asset audit is a read-only technical check over cuisine-folder recipe assets in public/cookbook/images. Root-level shared assets such as the logo and generic placeholder are intentionally excluded, matching the cookbook image manifest.
 
 It reports:
 - unreadable or unsupported image files and extension/format mismatches (blocking errors);
