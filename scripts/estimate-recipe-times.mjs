@@ -11,7 +11,6 @@ function cuePositions(text,pattern){return Array.from(text.matchAll(new RegExp(p
 function distanceToCue(index,cue){if(index<cue.start)return cue.start-index;if(index>cue.end)return index-cue.end;return 0;}
 function classifyDuration(text,index){const cues=[...cuePositions(text,heatPattern).map(cue=>({...cue,kind:"cook"})),...cuePositions(text,prepPattern).map(cue=>({...cue,kind:"prep"})),...cuePositions(text,passivePattern).map(cue=>({...cue,kind:"passive"}))].sort((a,b)=>distanceToCue(index,a)-distanceToCue(index,b));return cues[0]?.kind??null;}
 function timedSteps(text){const entries=[];for(const match of text.matchAll(durationPattern)){const amount=match[2]?(Number(match[1])+Number(match[2]))/2:Number(match[1]);const unit=match[3].toLowerCase();const minutes=/^(hours?|hrs?|hr|h)$/.test(unit)?Math.round(amount*60):Math.round(amount);if(!Number.isFinite(minutes)||minutes<1||minutes>1440)continue;entries.push({minutes,kind:classifyDuration(text,match.index)});}return entries;}
-function recipeSteps(recipe){return(recipe.instruction||[]).flatMap(section=>Array.isArray(section?.steps)?section.steps.map(step=>(section.title?section.title+": ":"")+String(step)):[]);}
 function estimate(recipe){
  const prepDurations=[];
  const cookDurations=[];
