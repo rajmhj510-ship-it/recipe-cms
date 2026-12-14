@@ -10,6 +10,8 @@ const recipes = [
   { id: 10, title: "Plain Rice", slug: "plain-rice", image: null, imagePath: null },
   { id: 11, title: "Sauce A", slug: "sauce-a", image: "https://images-a.example.com/assets/images/turkish/kunefe.jpg" },
   { id: 12, title: "Sauce B", slug: "sauce-b", image: "https://images-b.example.com/assets/images/turkish/kunefe.jpg" },
+  { id: 13, title: "Sauce C", slug: "sauce-c", image: "/cookbook/images/indian/Sauce.jpg" },
+  { id: 14, title: "Sauce D", slug: "sauce-d", image: "/cookbook/images/indian/sauce.jpg" },
 ];
 
 const result = auditRecipeDuplicates(recipes);
