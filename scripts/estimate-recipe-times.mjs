@@ -13,7 +13,9 @@ function classifyDuration(text,index){const cues=[...cuePositions(text,heatPatte
 function timedSteps(text){const entries=[];for(const match of text.matchAll(durationPattern)){const amount=match[2]?(Number(match[1])+Number(match[2]))/2:Number(match[1]);const unit=match[3].toLowerCase();const minutes=/^(hours?|hrs?|hr|h)$/.test(unit)?Math.round(amount*60):Math.round(amount);if(!Number.isFinite(minutes)||minutes<1||minutes>1440)continue;entries.push({minutes,kind:classifyDuration(text,match.index)});}return entries;}
 function estimate(recipe){
  const prepDurations=[];
- const cookDurations=[];
+ const sequentialCookDurations=[];
+ const alternativeSectionDurations=[];
+ const pressurePotAlternativeDurations=[];
  const sections=Array.isArray(recipe.instruction)?recipe.instruction:[];
  const optionPattern=/\boption\s+[a-z0-9]+\b|\balternative\s+(?:method|option)\b/i;
  const optionSections=sections.filter(section=>optionPattern.test(String(section?.title??"")));
@@ -36,22 +38,21 @@ function estimate(recipe){
     }else if(kind==="cook"&&hasPressurePotAlternatives&&/pressure cooker|regular pot/i.test(step)){
      alternativeCookDurations.push(duration);
     }else if(kind==="cook"){
-     cookDurations.push(duration);
+     sequentialCookDurations.push(duration);
     }else{
      prepDurations.push(duration);
     }
    }
   }
-  if(alternativeSectionDuration>0) cookDurations.push({alternative:alternativeSectionDuration});
-  if(alternativeCookDurations.length) cookDurations.push({alternative:Math.max(...alternativeCookDurations)});
+  if(alternativeSectionDuration>0) alternativeSectionDurations.push(alternativeSectionDuration);
+  if(alternativeCookDurations.length) pressurePotAlternativeDurations.push(Math.max(...alternativeCookDurations));
  }
- const alternativeTotals=cookDurations.filter(value=>typeof value==="object").map(value=>value.alternative);
- const sequentialCookTotals=cookDurations.filter(value=>typeof value==="number");
+ const sectionAlternativeTotal=alternativeSectionDurations.length?Math.max(...alternativeSectionDurations):0;
+ const pressurePotAlternativeTotal=pressurePotAlternativeDurations.reduce((sum,value)=>sum+value,0);
+ const cookTime=sequentialCookDurations.reduce((sum,value)=>sum+value,0)+sectionAlternativeTotal+pressurePotAlternativeTotal;
  return{
   prepTime:prepDurations.length?prepDurations.reduce((sum,value)=>sum+value,0):null,
-  cookTime:sequentialCookTotals.length||alternativeTotals.length
-   ?sequentialCookTotals.reduce((sum,value)=>sum+value,0)+(alternativeTotals.length?Math.max(...alternativeTotals):0)
-   :null
+  cookTime:sequentialCookDurations.length||sectionAlternativeTotal||pressurePotAlternativeTotal?cookTime:null
  };
 }
 if(!fs.existsSync(root))throw new Error("Cookbook data directory not found: "+root);
