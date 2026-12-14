@@ -120,12 +120,17 @@ export default async function RecipePage({ params }: RecipePageProps) {
       ? recipe.prepTime + recipe.cookTime
       : null;
 
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://rcms26.vercel.app";
+  const absoluteRecipeImage = recipe.image
+    ? new URL(recipe.image, siteUrl).toString()
+    : undefined;
+
   const recipeJsonLd = {
     "@context": "https://schema.org",
     "@type": "Recipe",
     name: recipe.title,
     description: recipe.description || undefined,
-    image: recipe.image ? [recipe.image] : undefined,
+    image: absoluteRecipeImage ? [absoluteRecipeImage] : undefined,
     recipeCategory: recipe.category?.name || undefined,
     // Estimated durations are useful to readers but are not represented as verified structured data.
     prepTime: recipe.timeIsEstimated ? undefined : minutesToIsoDuration(recipe.prepTime),
