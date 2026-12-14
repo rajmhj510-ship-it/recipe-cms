@@ -4,8 +4,8 @@ import { auditRecipeDuplicates } from "../lib/recipe-duplicate-audit.js";
 const recipes = [
   { id: 8, title: "Künefe", slug: "kunefe", image: "/cookbook/images/turkish/kunefe.jpg" },
   { id: 3, title: "  Kunefe  ", slug: "kunefe-copy", image: "https://raw.githubusercontent.com/example/repo/main/assets/images/turkish/kunefe.jpg" },
-  { id: 5, title: "Chicken Curry", slug: "chicken-curry", image: "/cookbook/images/indian/curry.jpg" },
-  { id: 6, title: "Chicken Curry", slug: "chicken-curry-copy", image: "/cookbook/images/indian/curry-alt.jpg" },
+  { id: 5, title: "Chicken Curry", slug: "chicken-curry", image: "/cookbook/images/indian/curry.jpg", imagePath: "assets/images/indian/legacy.jpg" },
+  { id: 6, title: "Chicken Curry", slug: "chicken-curry-copy", image: "/cookbook/images/indian/curry-alt.jpg", imagePath: "assets/images/indian/legacy.jpg" },
   { id: 9, title: "Tomato Soup", slug: "tomato-soup", image: "https://raw.githubusercontent.com/example/repo/main/assets/images/indian/curry.jpg" },
   { id: 10, title: "Plain Rice", slug: "plain-rice", image: null, imagePath: null },
 ];
