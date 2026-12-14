@@ -122,8 +122,7 @@ export default async function AdminRecipesPage({
               Recipe Management
             </h1>
             <p className="mt-1 text-gray-600">
-              {totalRecipes} matching {totalRecipes === 1 ? "recipe" : "recipes"} across{" "}
-              {categories.length} {categories.length === 1 ? "category" : "categories"}
+              {totalRecipes} matching {totalRecipes === 1 ? "recipe" : "recipes"}
               {totalRecipes > 0 && (
                 <span className="block text-sm text-gray-500">
                   Showing {(currentPage - 1) * pageSize + 1}–{Math.min(currentPage * pageSize, totalRecipes)}
