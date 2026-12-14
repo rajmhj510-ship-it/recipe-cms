@@ -95,3 +95,12 @@ openssl rand -base64 32
 The session secret signs admin sessions and keys the one-way identifiers used by the shared PostgreSQL rate limiter. Keep it private and do not commit `.env` files.
 
 Login and newsletter subscription rate limits are stored in PostgreSQL so they are shared across application instances. The deployment migration creates the `RateLimitBucket` table. Ensure the production database is backed up and the migration has been reviewed before deploying it.
+
+
+## Member accounts (Neon Auth)
+
+Member accounts use Neon Managed Auth and are separate from the admin-password login. Configure `NEON_AUTH_BASE_URL` and a separate, randomly generated `NEON_AUTH_COOKIE_SECRET` (at least 32 characters) for local development and isolated Preview environments.
+
+The member sign-up API is explicitly gated. Local development and Preview default to enabled; production defaults to disabled unless `NEON_AUTH_SIGNUP_ENABLED=true` is deliberately set. Keep production registration disabled until custom SMTP, email verification, trusted production origins, and the production cookie secret are configured and tested. Never reuse the development Auth URL or development cookie secret in production.
+
+Run `npm run test:auth-signup-gate` to verify the production-default-closed behavior and Auth configuration checks. Admin authentication remains independent of member accounts.
