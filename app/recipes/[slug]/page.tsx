@@ -151,7 +151,9 @@ export default async function RecipePage({ params }: RecipePageProps) {
       <main className="min-h-screen bg-gray-50 print:min-h-0 print:bg-white">
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(recipeJsonLd) }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(recipeJsonLd).replace(/</g, "\\u003c"),
+          }}
         />
         <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-10 print:max-w-none print:px-0 print:py-0">
           <Link href="/recipes" className="inline-flex items-center gap-2 text-sm font-semibold text-orange-600 hover:text-orange-700 print:hidden">
