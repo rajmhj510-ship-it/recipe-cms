@@ -132,6 +132,13 @@ export default async function AdminRecipesPage({
           </div>
 
           <Link
+            href="/admin/recipes/bulk"
+            className="inline-flex items-center justify-center rounded-xl border border-gray-300 px-5 py-3 font-semibold text-gray-700 transition hover:bg-gray-50"
+          >
+            Bulk Actions
+          </Link>
+
+          <Link
             href="/admin/recipes/new"
             className="inline-flex items-center justify-center rounded-xl bg-orange-600 px-5 py-3 font-semibold text-white transition hover:bg-orange-700"
           >
