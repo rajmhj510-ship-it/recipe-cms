@@ -200,12 +200,12 @@ export default async function RecipePage({ params }: RecipePageProps) {
                 {recipe.cookTime !== null && (
                   <div className="rounded-2xl bg-orange-50 p-5">
                     <p className="text-sm font-medium text-gray-500">Cook Time{recipe.timeIsEstimated ? " (estimated)" : ""}</p>
-                    <p className="mt-1 text-xl font-bold text-gray-900">{recipe.cookTime} min</p>
+                    <p className="mt-1 text-xl font-bold text-gray-900">{recipe.cookTime === 0 ? "No cooking required" : recipe.cookTime + " min"}</p>
                   </div>
                 )}
                 {totalTime !== null && (
                   <div className="rounded-2xl bg-orange-50 p-5">
-                    <p className="text-sm font-medium text-gray-500">Total Time{recipe.timeIsEstimated ? " (estimated)" : ""}</p>
+                    <p className="text-sm font-medium text-gray-500">Prep + Cook{recipe.timeIsEstimated ? " (estimated)" : ""}</p>
                     <p className="mt-1 text-xl font-bold text-gray-900">{totalTime} min</p>
                   </div>
                 )}
