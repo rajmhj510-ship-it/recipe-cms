@@ -8,6 +8,8 @@ const recipes = [
   { id: 6, title: "Chicken Curry", slug: "chicken-curry-copy", image: "/cookbook/images/indian/curry-alt.jpg", imagePath: "assets/images/indian/legacy.jpg" },
   { id: 9, title: "Tomato Soup", slug: "tomato-soup", image: "https://raw.githubusercontent.com/example/repo/main/assets/images/indian/curry.jpg" },
   { id: 10, title: "Plain Rice", slug: "plain-rice", image: null, imagePath: null },
+  { id: 11, title: "Sauce A", slug: "sauce-a", image: "https://images-a.example.com/uploads/sauce.jpg" },
+  { id: 12, title: "Sauce B", slug: "sauce-b", image: "https://images-b.example.com/uploads/sauce.jpg" },
 ];
 
 const result = auditRecipeDuplicates(recipes);
