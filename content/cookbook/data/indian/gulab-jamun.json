@@ -3,7 +3,7 @@
   "title": "Gulab Jamun",
   "category": "Indian",
   "image": "assets/images/indian/gulab-jamun.jpg",
-  "time": "2 hrs 30 mins",
+  "time": "2 hr 30 min",
   "difficulty": "Medium",
   "servings": 6,
   "ingredients": [
@@ -34,7 +34,7 @@
       "steps": [
         "In a pan, combine sugar and water. Heat until sugar dissolves completely.",
         "Add crushed cardamom and a few saffron strands.",
-        "Let it simmer for 5–7 minutes on low heat until slightly sticky.",
+        "Simmer only until the sugar dissolves and the syrup becomes lightly sticky; it should remain pourable, not reach a thick thread consistency. Keep it warm but not boiling when the fried jamuns are added.",
         "Remove from heat and add rose water. Keep warm (don’t boil after adding rose water)."
       ]
     },
@@ -43,7 +43,7 @@
       "steps": [
         "Crumble khoya into a bowl.",
         "Add all-purpose flour and baking soda. Mix gently.",
-        "Gradually add milk, a teaspoon at a time, to form a soft, smooth, slightly sticky dough.",
+        "Add milk a teaspoon at a time only until a soft dough forms. Khoya moisture varies, so the full amount may not be needed. Mix gently and avoid kneading.",
         "Tip: Over-kneading makes the dough tough; handle gently.",
         "Let the dough rest for 10 minutes."
       ]
@@ -59,9 +59,9 @@
     {
       "title": "Fry the Gulab Jamun",
       "steps": [
-        "Heat ghee or oil in a deep pan over low-medium heat.",
+        "Heat the oil or ghee over low to medium-low heat, aiming for about 140–150°C if using a thermometer. The fat should be hot enough for steady gentle bubbling, not vigorous frying.",
         "Test with a small piece of dough: it should rise slowly and not brown too fast.",
-        "Fry the balls gently, stirring occasionally for even cooking.",
+        "Fry in small batches, turning gently and continuously, until evenly deep golden brown. If they darken quickly, lower the heat so the centres have time to cook.",
         "Fry until golden brown on all sides (slow frying ensures a soft interior)."
       ]
     },
@@ -69,13 +69,13 @@
       "title": "Soak in Syrup",
       "steps": [
         "Remove fried gulab jamuns and immediately transfer into warm sugar syrup.",
-        "Let them soak for at least 1–2 hours (longer for richer sweetness)."
+        "Soak for at least 1–2 hours, turning gently once if needed. The syrup should be warm rather than boiling so the jamuns absorb it without breaking."
       ]
     },
     {
       "title": "Serving",
       "steps": [
-        "Serve warm or at room temperature.",
+        "Serve warm or at room temperature. Refrigerate leftovers promptly in a covered container because the sweets contain fresh khoya; bring gently toward room temperature before serving.",
         "Garnish with slivered pistachios or almonds.",
         "Optional: drizzle a few drops of rose water before serving for extra aroma."
       ]
@@ -85,5 +85,6 @@
     "Khoya quality: Fresh, full-fat khoya gives soft and melt-in-the-mouth gulab jamuns.",
     "Frying: Low, slow frying is crucial. High heat will brown the exterior but leave the center raw.",
     "Syrup consistency: Should be slightly sticky, not watery, to coat the gulab jamun perfectly."
-  ]
+  ],
+  "description": "Gulab jamun are soft khoya-based milk dumplings, gently fried until deep golden and soaked in a warm cardamom-scented sugar syrup. The dough should be soft and handled lightly, and the oil must stay moderate so the centres cook before the outside darkens."
 }
