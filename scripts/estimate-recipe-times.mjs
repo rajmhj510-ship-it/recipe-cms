@@ -6,7 +6,7 @@ const refreshEstimates=process.argv.includes("--refresh-estimates");
 const durationPattern=/(\d+(?:\.\d+)?)(?:\s*[-–]\s*(\d+(?:\.\d+)?))?\s*(hours?|hrs?|hr|h|minutes?|mins?|min|m)\b/gi;
 const heatPattern=/\b(bake|roast|fry|deep[- ]?fry|simmer|boil|grill|broil|steam|poach|sear|saute|sauté|toast|cook|pressure cook|air[- ]?fry|microwave)\b/gi;
 const prepPattern=/\b(prepare|mix|knead|chop|dice|slice|grate|peel|whisk|blend|combine|toss|assemble|roll|shape|fold|beat|grind|mince|crush|cut)\b/gi;
-const passivePattern=/\b(soak\w*|marinat\w*|refrigerat\w*|chill\w*|cool\w*|rest\w*|rise\w*|proof\w*|ferment\w*|dehydrat\w*|drying|drain\w*|stand\w*|sit\w*|set\w*|absorb\w*|overnight)\b/gi;
+const passivePattern=/\b(soak\w*|marinat\w*|refrigerat\w*|chill\w*|cool\w*|rest\w*|rise\w*|proof\w*|ferment\w*|dehydrat\w*|drying|drain\w*|stand\w*|sit\w*|set\w*|absorb\w*|freez\w*|hang\w*|uncover\w*|room\s+temperature|overnight)\b/gi;
 function collectJson(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(entry=>{const full=path.join(dir,entry.name);if(entry.isDirectory())return collectJson(full);return entry.isFile()&&entry.name.endsWith(".json")?[full]:[];});}
 function cuePositions(text,pattern){return Array.from(text.matchAll(new RegExp(pattern.source,pattern.flags)),match=>({start:match.index,end:match.index+match[0].length}));}
 function distanceToCue(index,cue){if(index<cue.start)return cue.start-index;if(index>cue.end)return index-cue.end;return 0;}
@@ -15,6 +15,9 @@ function classifyDuration(text,index){
  const hasPassiveAfter=cues.some(cue=>cue.kind==="passive"&&cue.start>=index);
  const hasActiveBefore=cues.some(cue=>cue.kind!=="passive"&&cue.start<index);
  if(hasPassiveAfter&&!hasActiveBefore)return "passive";
+ const nearestPassive=cues.filter(cue=>cue.kind==="passive").sort((a,b)=>distanceToCue(index,a)-distanceToCue(index,b))[0];
+ const nearestActive=cues.filter(cue=>cue.kind!=="passive").sort((a,b)=>distanceToCue(index,a)-distanceToCue(index,b))[0];
+ if(nearestPassive&&nearestActive&&nearestPassive.start<index&&nearestActive.start>index)return "passive";
  cues.sort((a,b)=>distanceToCue(index,a)-distanceToCue(index,b));
  return cues[0]?.kind??null;
 }
