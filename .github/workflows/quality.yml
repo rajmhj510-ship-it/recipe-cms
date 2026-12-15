@@ -94,6 +94,12 @@ jobs:
       - name: Test cookbook validator failure cases
         run: node scripts/test-validate-cookbook.mjs
 
+      - name: Test cookbook editorial preflight audit
+        run: npm run test:cookbook-editorial-audit
+
+      - name: Run read-only cookbook editorial preflight
+        run: npm run audit:cookbook-editorial
+
       - name: Test production migration lock retry behavior
         run: npm run test:production-migration-retry
 
