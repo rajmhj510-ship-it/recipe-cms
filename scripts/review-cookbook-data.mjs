@@ -119,11 +119,16 @@ for (const file of recipeFiles()) {
       Math.round(totalMinutes) + " min; prep+cook=" + (recipe.prepTime + recipe.cookTime) + " min");
   }
   for (const field of ["prepTime", "cookTime"]) {
+    if (recipe[field] === undefined || recipe[field] === null) continue;
     if (!Number.isInteger(recipe[field]) || recipe[field] < 0) {
       note(file, "review", "invalid-minute-value", field + "=" + String(recipe[field]));
     } else if (recipe[field] > 240) {
       note(file, "review", "unusually-high-active-time", field + "=" + recipe[field] + " minutes");
     }
+  }
+  if (recipe.timeIsEstimated === true &&
+      !Number.isInteger(recipe.prepTime) && !Number.isInteger(recipe.cookTime)) {
+    note(file, "review", "estimate-without-supported-active-time", "Estimated flag remains but no active duration is available.");
   }
   if (recipe.timeIsEstimated !== true && (recipe.prepTime !== undefined || recipe.cookTime !== undefined)) {
     note(file, "review", "timing-provenance-unclear", "Numeric times exist without timeIsEstimated=true.");
@@ -256,7 +261,7 @@ const report = [
   "",
   "## Review policy",
   "",
-  "The completion pass fills missing descriptions from the recipe's own ingredients and method, estimates missing difficulty from recipe complexity, fills missing total-time strings from explicitly estimated prep/cook values, normalizes numeric source IDs, removes colliding IDs, and corrects image paths only when a matching repository image exists. Mechanical cleanup handles whitespace, difficulty capitalization, blank/placeholder list items, exact duplicate list items within one section, and empty optional sections. Remaining content gaps, unusually long active-time estimates, and placeholder photography are reported rather than silently guessed.",
+  "The completion pass fills missing descriptions from the recipe's own ingredients and method, estimates missing difficulty from recipe complexity, fills missing total-time strings from explicitly estimated prep/cook values, normalizes numeric source IDs, removes colliding IDs, and corrects image paths only when a matching repository image exists. Mechanical cleanup handles whitespace, difficulty capitalization, blank/placeholder list items, exact duplicate list items within one section, and empty optional sections. Recipes may omit active prep or cook timing when no reliable timed instruction cue exists; generated fields without support are removed and recipes with no supported active timing are left unestimated. Remaining content gaps, unusually long active-time estimates, and placeholder photography are reported rather than silently guessed.",
   "",
 ];
 const reportPath = path.resolve("docs/cookbook-data-review.md");
