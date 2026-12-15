@@ -58,6 +58,7 @@ function estimate(recipe){
 }
 if(!fs.existsSync(root))throw new Error("Cookbook data directory not found: "+root);
 let scanned=0,updated=0,refreshed=0,unsupportedRemoved=0,skipped=0,withoutReliableTiming=0;
+const changes=[];
 for(const file of collectJson(root)){
  let recipe;
  try{recipe=JSON.parse(fs.readFileSync(file,"utf8"));}catch{skipped++;continue;}
@@ -65,6 +66,8 @@ for(const file of collectJson(root)){
  scanned++;
  const values=estimate(recipe);
  const isEstimated=recipe.timeIsEstimated===true;
+ const before={prepTime:recipe.prepTime??null,cookTime:recipe.cookTime??null,timeIsEstimated:isEstimated};
+ const removedFields=[];
  const hasEditorTiming=!isEstimated&&([recipe.prepTime,recipe.cookTime].some(value=>Number.isInteger(value)&&value>=0));
  if(hasEditorTiming)continue;
  const missingPrep=!Number.isInteger(recipe.prepTime)||recipe.prepTime<0;
@@ -73,7 +76,7 @@ for(const file of collectJson(root)){
  if(isEstimated&&refreshEstimates){
   for(const [field,value] of [["prepTime",values.prepTime],["cookTime",values.cookTime]]){
    if(value===null){
-    if(Object.hasOwn(recipe,field)){delete recipe[field];changed=true;unsupportedRemoved++;}
+    if(Object.hasOwn(recipe,field)){delete recipe[field];changed=true;unsupportedRemoved++;removedFields.push(field);}
    }else if(recipe[field]!==value){recipe[field]=value;changed=true;}
   }
   if(values.prepTime===null&&values.cookTime===null){
@@ -90,6 +93,14 @@ for(const file of collectJson(root)){
   continue;
  }
  updated++;
+ changes.push({
+  file:path.relative(root,file).split(path.sep).join("/"),
+  id:recipe.id??null,
+  title:recipe.title,
+  before,
+  after:{prepTime:recipe.prepTime??null,cookTime:recipe.cookTime??null,timeIsEstimated:recipe.timeIsEstimated===true},
+  removedFields
+ });
  if(write)fs.writeFileSync(file,JSON.stringify(recipe,null,2)+"\n");
 }
 console.log("Recipe time estimate scan complete.");
@@ -99,3 +110,8 @@ console.log("Previously estimated recipes refreshed: "+refreshed);
 console.log("Unsupported generated fields removed: "+unsupportedRemoved);
 console.log("Recipes without reliable timing cues: "+withoutReliableTiming);
 console.log("Files skipped: "+skipped);
+if(refreshEstimates&&changes.length){
+ console.log("ESTIMATE_CHANGE_JSON_BEGIN");
+ for(const change of changes)console.log("ESTIMATE_CHANGE "+JSON.stringify(change));
+ console.log("ESTIMATE_CHANGE_JSON_END");
+}
