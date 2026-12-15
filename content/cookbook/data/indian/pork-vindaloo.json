@@ -2,12 +2,10 @@
   "id": 501,
   "title": "Pork Vindaloo",
   "description": "Pork Vindaloo is one of Goa's most iconic dishes, known for its bold flavors, tangy vinegar marinade, and aromatic spices. Slow-cooked until the pork is tender, this classic curry delivers a perfect balance of heat, acidity, and richness.",
-
   "category": "Goan-Indian",
   "time": "Prep time: 20 min (plus marination) | Cook time: 1 hr 15 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/pork-vindaloo.jpg",
-
   "ingredients": [
     {
       "title": "For the Marinade",
@@ -41,13 +39,12 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Preparation",
       "steps": [
         "Blend garlic, ginger, red chilies, vinegar, and all dry spices into a smooth paste. Add a splash of water if needed.",
-        "Rub the paste thoroughly into the pork cubes.",
+        "Coat the pork evenly with the paste. Cover and refrigerate for at least 4 hours or overnight; do not leave raw pork marinating at room temperature.",
         "Cover and refrigerate at least 4 hours, preferably overnight for depth of flavor."
       ]
     },
@@ -64,7 +61,7 @@
       "steps": [
         "Add the marinated pork (with all marinade) to the pan. Sear on all sides for 5–6 minutes.",
         "Add green chilies (if using), then pour in water or stock.",
-        "Bring to a simmer, cover, and cook gently over low heat for 50–60 minutes, stirring occasionally. The pork should be tender and the sauce thick.",
+        "Add the green chilies and water or stock. Bring to a simmer, cover and cook gently over low heat for about 60–90 minutes, stirring occasionally, until the pork is tender. Timing varies with the cut and cube size; add hot water if the sauce thickens before the meat is tender.",
         "Stir in jaggery (if using) and garam masala in the last 5 minutes. Adjust salt and acidity to taste."
       ]
     },
@@ -75,7 +72,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -84,11 +80,10 @@
       "Enjoy with flaky parathas."
     ]
   },
-
   "chefTips": [
     "Meat cut: Pork shoulder gives the right balance of tenderness and fat for a silky sauce; pork belly adds richness but can be heavy — use a mix for balance.",
     "Vinegar choice: White wine vinegar is cleaner; malt vinegar gives a more traditional tang.",
     "Oil separation: In professional kitchens, the sign of a finished vindaloo is when oil visibly floats on top — don’t rush this stage.",
-    "Make-ahead: Vindaloo tastes better the next day after flavors meld — reheat gently."
+    "Make-ahead: Cool the curry promptly, refrigerate covered and reheat until steaming hot throughout. The flavour often deepens after resting overnight in the refrigerator."
   ]
 }

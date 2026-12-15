@@ -2,12 +2,10 @@
   "id": "525",
   "title": "Plain Rice",
   "description": "A simple and fluffy basmati rice recipe that pairs perfectly with curries, dals, and gravies. Lightly scented with optional whole spices for a subtle aroma.",
-
   "category": "Indian",
   "time": "30 min",
   "difficulty": "Easy",
   "image": "assets/images/indian/plain-rice.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients",
@@ -28,7 +26,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1: Rinse the Rice",
@@ -62,7 +59,7 @@
     {
       "title": "Step 5: Add Water and Salt",
       "steps": [
-        "Pour in 2 cups of water and add salt.",
+        "For absorption cooking, add about 1½ cups water for 1 cup soaked basmati rice; use up to 1¾ cups if your rice or pan needs it. Add salt and stir once gently.",
         "Stir once gently."
       ]
     },
@@ -70,14 +67,14 @@
       "title": "Step 6: Cook the Rice",
       "steps": [
         "Bring the water to a boil on high heat.",
-        "Once boiling, reduce heat to the lowest setting, cover the pot with a tight-fitting lid, and let it simmer for 12-15 minutes.",
+        "Once boiling, reduce heat to the lowest setting, cover tightly and simmer for about 10–12 minutes, until the water is absorbed and the rice is tender. Avoid lifting the lid repeatedly.",
         "Avoid lifting the lid during this time."
       ]
     },
     {
       "title": "Step 7: Rest",
       "steps": [
-        "After the cooking time, turn off the heat and let the rice rest, still covered, for 10 minutes.",
+        "Turn off the heat and let the rice rest, covered, for 5–10 minutes. Fluff gently with a fork before serving.",
         "This allows steam to finish cooking the rice and makes it fluffy."
       ]
     },
@@ -88,7 +85,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -97,10 +93,10 @@
       "Enjoy with pickle, papad, or yogurt for a simple meal."
     ]
   },
-
   "chefTips": [
     "Use aged basmati rice for the best aroma and texture.",
     "Avoid stirring too much during cooking to prevent breaking the grains.",
-    "Adjust water slightly if you prefer softer or firmer rice."
+    "Adjust water slightly if you prefer softer or firmer rice.",
+    "Cool leftover rice quickly in a shallow container and refrigerate within 2 hours. Reheat until steaming hot throughout; do not leave cooked rice at room temperature for an extended period."
   ]
 }

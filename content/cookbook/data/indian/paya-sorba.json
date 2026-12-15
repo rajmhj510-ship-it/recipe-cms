@@ -3,8 +3,8 @@
   "title": "Paya Sorba",
   "category": "Indian",
   "image": "assets/images/indian/paya-sorba.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "1 hr 30 min–4 hr (depending on pressure cooker or stovetop method)",
+  "difficulty": "Medium",
   "servings": "Serves: 4",
   "ingredients": [
     {
@@ -49,7 +49,7 @@
     {
       "title": "Prepare the Trotters",
       "steps": [
-        "Clean the goat or lamb trotters thoroughly under running water.",
+        "Use trotters that have been cleaned by the butcher. Pat dry if needed; avoid washing raw trotters under a running tap, which can spread splashes around the sink.",
         "Parboil the trotters in water with a pinch of salt for 10–15 minutes.",
         "Drain the trotters and set them aside."
       ]
@@ -79,7 +79,7 @@
       "steps": [
         "Add the parboiled trotters to the masala and mix well.",
         "Pour in 6–8 cups of water, or enough to fully cover the trotters.",
-        "If using a pressure cooker, cook for about 45–50 minutes or until the trotters are very tender and the broth becomes gelatinous.",
+        "If using a pressure cooker, cook according to the manufacturer's instructions for about 45–50 minutes at pressure, then allow pressure to release safely. Continue cooking if the trotters are not very tender and the broth has not become gelatinous.",
         "If using a regular pot, cover partially and simmer gently for 3–4 hours, adding water as needed.",
         "Skim off any foam or excess fat that rises to the surface during cooking."
       ]
@@ -108,7 +108,8 @@
     "Cleaning: Clean and parboil the trotters thoroughly before cooking for a cleaner-tasting broth.",
     "Broth: Skim foam and excess fat during cooking for a cleaner, more refined soup.",
     "Flavor: Add a small amount of freshly ground black pepper at the end for extra warmth.",
-    "Pressure cooking: Use enough water to cover the trotters and allow sufficient cooking time for the connective tissue to become tender and gelatinous.",
+    "Pressure-cooker timing varies with the cooker and size of the trotters. Follow the manufacturer's fill limits and pressure-release instructions, and continue cooking until the connective tissue is very tender.",
     "Serving: Fresh lemon, coriander, and ginger brighten the rich broth just before serving."
-  ]
+  ],
+  "description": "Paya sorba is a slow-cooked goat or lamb trotter broth simmered with onions, tomatoes, ginger, garlic and warming spices until the connective tissue softens and enriches the soup. It is traditionally served hot with fresh coriander, ginger and lemon."
 }
