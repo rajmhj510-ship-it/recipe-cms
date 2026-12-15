@@ -3,8 +3,8 @@
   "title": "Chicken Seekh Kabab",
   "category": "Indian",
   "image": "assets/images/indian/chicken-seekh-kabab.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "1 hr 30 min (including chilling)",
+  "difficulty": "Medium",
   "servings": "Yield: 8–10 kababs",
   "ingredients": [
     {
@@ -69,7 +69,7 @@
       "steps": [
         "Preheat the tandoor or barbecue grill to high heat.",
         "Place the chicken seekh kababs over the heat.",
-        "Cook until golden and cooked through with lightly charred spots.",
+        "Grill, turning regularly and basting lightly, until evenly browned and the centre of each kebab reaches 74°C. Cooking time varies with thickness and grill heat; do not rely on surface colour alone.",
         "Turn regularly and baste occasionally with butter or oil to keep the kababs juicy."
       ]
     },
@@ -77,7 +77,7 @@
       "title": "Cook – Oven Method",
       "steps": [
         "Preheat the oven to 220°C / 425°F.",
-        "Place the skewers on a greased rack positioned over a baking tray.",
+        "Bake for about 12–18 minutes, turning once halfway through, until browned and the centre reaches 74°C. Broil briefly at the end only if needed for colour.",
         "Cook for 12–15 minutes, turning once halfway through.",
         "Broil for 2–3 minutes at the end to develop a lightly charred exterior.",
         "Baste with butter or oil during cooking as needed."
@@ -88,14 +88,14 @@
       "steps": [
         "Heat a grill pan over medium-high heat and lightly grease it.",
         "Place the shaped chicken seekh kababs in the pan.",
-        "Cook while turning occasionally until evenly browned and cooked through.",
+        "Cook, turning regularly, until browned on all sides and the centre reaches 74°C. If the outside browns too quickly, reduce the heat so the inside cooks through.",
         "Baste with butter or oil during cooking for added richness."
       ]
     },
     {
       "title": "Optional Smoky Finish",
       "steps": [
-        "Heat a small piece of charcoal until red-hot.",
+        "For an optional smoky finish, heat the charcoal outdoors or in a suitable well-ventilated area using heatproof tongs. Do not light or burn charcoal inside the kitchen.",
         "Place a small heatproof steel bowl inside the tray with the cooked kababs.",
         "Put the hot charcoal into the bowl and drizzle a few drops of ghee or oil over it.",
         "Immediately cover the tray with a lid or foil and let the smoke infuse for about 2 minutes.",
@@ -115,7 +115,8 @@
     "Moisture control: Squeeze the grated onion thoroughly to prevent excess moisture from making the kababs fall apart.",
     "Binding: Knead the chicken mixture for 8–10 minutes until sticky and cohesive for secure skewer binding.",
     "Resting: Chilling the mixture allows the flavors to develop and makes shaping easier.",
-    "Cooking: Avoid overcooking chicken seekh kababs, as they can become dry.",
+    "Cook until the centre reaches 74°C, then remove promptly to avoid drying out the kebabs.",
     "Skewers: If using wooden skewers, soak them in water for 30 minutes before cooking to reduce the risk of burning."
-  ]
+  ],
+  "description": "Chicken seekh kabab are seasoned minced-chicken kebabs shaped around skewers and grilled, baked or pan-cooked until juicy and lightly charred. Squeezed onion and roasted gram flour help control moisture, while chilling firms the mixture for easier shaping. Serve with mint chutney, onion and lemon."
 }

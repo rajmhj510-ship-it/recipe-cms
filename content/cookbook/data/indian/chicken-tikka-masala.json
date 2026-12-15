@@ -4,8 +4,7 @@
   "category": "Indian",
   "image": "assets/images/indian/chicken-tikka-masala.jpg",
   "servings": "4–5",
-  "time": "Prep Time: 25 minutes (plus marination) | Cook Time: 45 minutes",
-
+  "time": "Prep: 25 min | Marination: 2–3 hr (or overnight) | Cooking: about 45 min",
   "ingredients": [
     {
       "title": "For the Chicken Tikka Marinade",
@@ -47,7 +46,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1: Marinate & Cook the Chicken Tikka",
@@ -55,7 +53,7 @@
         "In a bowl, combine all marinade ingredients. Mix well with chicken pieces, ensuring coated evenly.",
         "Cover and marinate at least 2–3 hours (overnight for best results).",
         "Preheat oven or grill to 220°C (425°F). Skewer chicken or place on a wire rack over a tray.",
-        "Roast for 12–15 minutes, basting once with oil/butter, until slightly charred and just cooked.",
+        "Roast for about 12–15 minutes, turning once if needed, until lightly charred and the thickest chicken pieces reach 74°C. Cooking time depends on piece size; do not leave the chicken partly cooked before adding it to the gravy.",
         "Alternatively, cook in a hot tandoor or grill pan for smokier flavor."
       ]
     },
@@ -67,7 +65,7 @@
         "Add tomato puree + tomato paste. Cook on medium heat until oil separates and raw taste is gone (8–10 min).",
         "Add chili powders, turmeric, cumin, coriander. Sauté for 1–2 min.",
         "Stir in cream, water/stock, and salt. Simmer gently.",
-        "Add roasted chicken tikka pieces, kasuri methi, and garam masala.",
+        "Add the fully cooked chicken tikka, kasuri methi and garam masala. Simmer gently for 3–5 minutes to coat the chicken and blend the flavours; avoid prolonged cooking, which can dry it out.",
         "Simmer for 8–10 minutes, until chicken absorbs flavors and gravy thickens to silky consistency."
       ]
     },
@@ -79,9 +77,8 @@
       ]
     }
   ],
-
   "chefTips": [
-    "Charred Flavor: For authentic restaurant-style smokiness, briefly expose cooked gravy to charcoal smoke (“dhungar method”) before serving.",
+    "For a smoky aroma, use a brief, carefully controlled charcoal-smoke infusion only in a well-ventilated area. Never bring burning charcoal into an enclosed room.",
     "Balanced Heat: Use Kashmiri chili for vibrant red color without overwhelming spice.",
     "Texture: Cashew paste (2 tbsp, blended smooth) can be added with cream for a richer, silkier gravy.",
     "Consistency: The sauce should coat the back of a spoon — neither watery nor too thick."

@@ -3,8 +3,8 @@
   "title": "Chicken Tikka",
   "category": "Indian",
   "image": "assets/images/indian/chicken-tikka.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "7 hr (includes at least 6 hr marination)",
+  "difficulty": "Medium",
   "servings": "Serves: 4–6",
   "ingredients": [
     {
@@ -38,38 +38,34 @@
     {
       "title": "Step 1: First Marinade (Tenderizing)",
       "steps": [
-        "1 tbsp lemon juice",
-        "1 tsp salt",
-        "1 tsp ginger-garlic paste",
-        "This step helps tenderize the chicken and allows deeper flavor absorption."
+        "In a bowl, combine 1 tablespoon lemon juice, 1 teaspoon salt and 1 teaspoon ginger-garlic paste from the listed marinade ingredients.",
+        "Add the chicken pieces and mix until coated. Cover and refrigerate for 20 minutes while preparing the main marinade."
       ]
     },
     {
       "title": "Step 2: Main Marinade",
       "steps": [
-        "Whisk yogurt until smooth.",
-        "Add chili powders, turmeric, coriander, cumin, garam masala, kasuri methi, mustard oil, and the rest of ginger-garlic paste.",
-        "Adjust salt and lemon juice, then coat chicken pieces well.",
-        "Cover and refrigerate for at least 6 hours (overnight for best results)."
+        "Whisk the yogurt until smooth.",
+        "Add the chili powders, turmeric, coriander, cumin, garam masala, kasuri methi, mustard oil and remaining ginger-garlic paste.",
+        "Mix in the remaining lemon juice and check the seasoning. Add the chicken and coat each piece thoroughly.",
+        "Cover and refrigerate for at least 6 hours, or overnight. Do not leave raw chicken marinating at room temperature."
       ]
     },
     {
       "title": "Step 3: Cooking",
       "steps": [
-        "Skewer marinated chicken, roast in a tandoor until charred at edges and cooked through (8–10 minutes).",
-        "Preheat oven to 220°C / 430°F.",
-        "Line a tray with foil, place chicken pieces on a rack.",
-        "Cook for 12–15 minutes, brushing with melted butter or ghee midway.",
-        "Broil (top heat) for the last 2–3 minutes for charred effect.",
-        "Rest cooked chicken for 2–3 minutes before serving.",
-        "Garnish with lemon wedges, onion rings, and fresh coriander.",
-        "Optional: serve with green mint chutney for a complete restaurant-style presentation."
+        "Preheat the oven to 220°C (425°F) or prepare a medium-hot tandoor or grill.",
+        "Thread the chicken onto skewers, leaving a little space between pieces for heat circulation. Arrange on a rack over a lined tray if using an oven.",
+        "Roast or grill, turning once or twice, until lightly charred and the thickest pieces reach 74°C. Depending on piece size and equipment, this may take about 12–18 minutes.",
+        "Rest for 2–3 minutes, then garnish with lemon wedges, onion rings and fresh coriander.",
+        "Serve with green mint chutney if desired."
       ]
     }
   ],
   "chefTips": [
     "Boneless thighs are juicier than breast meat.",
     "Using mustard oil in marinade gives authentic North Indian flavor.",
-    "For smoky aroma, do a dhungar (charcoal smoke infusion) before serving"
-  ]
+    "For a smoky aroma, use a brief charcoal-smoke infusion only in a well-ventilated area; never use burning charcoal in an enclosed kitchen."
+  ],
+  "description": "Chicken tikka consists of boneless chicken pieces coated in a spiced yogurt marinade and roasted or grilled until tender with charred edges. Boneless thighs stay juicier than breast meat. Serve with mint chutney, lemon wedges and lightly pickled onions."
 }
