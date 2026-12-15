@@ -3,10 +3,10 @@ import path from "node:path";
 const root=path.resolve(process.env.COOKBOOK_DATA_DIR??"content/cookbook/data");
 const write=process.argv.includes("--write");
 const refreshEstimates=process.argv.includes("--refresh-estimates");
-const durationPattern=/(\d+(?:\.\d+)?)(?:\s*[-–]\s*(\d+(?:\.\d+)?))?\s*(hours?|hrs?|hr|h|minutes?|mins?|min|m)\b/gi;
+const durationPattern=/((?:\d+(?:\.\d+)?(?:[¼½¾])?|[¼½¾]))(?:\s*[-–]\s*((?:\d+(?:\.\d+)?(?:[¼½¾])?|[¼½¾])))?\s*(hours?|hrs?|hr|h|minutes?|mins?|min|m)\b/gi;
 const heatPattern=/\b(bake|roast|fry|frying|deep[- ]?fry|simmer|boil|grill|broil|steam|poach|sear|saute|sauté|toast|cook|cooking|heat|flip|finish|pressure cook|air[- ]?fry|microwave)\b/gi;
 const prepPattern=/\b(prepare|mix|knead|chop|dice|slice|grate|peel|whisk|blend|combine|toss|assemble|shape|fold|beat|grind|mince|crush)\b/gi;
-const passivePattern=/\b(soak\w*|marinat\w*|refrigerat\w*|take(?:\s+\w+){0,4}\s+out\s+of\s+(?:the\s+)?fridge|chill\w*|cool\w*|rest\w*|rise\w*|proof\w*|ferment\w*|dehydrat\w*|drying|drain\w*|stand\w*|sit\w*|set\w*|absorb\w*|freez\w*|hang\w*|leave(?:\s+\w+){0,3}\s+uncovered|room\s+temperature|overnight)\b/gi;
+const passivePattern=/\b(soak\w*|marinat(?:e|ing|es)|marinated(?=\s+for)|refrigerat\w*|take(?:\s+\w+){0,4}\s+out\s+of\s+(?:the\s+)?fridge|chill\w*|cool\w*|rest\w*|rise\w*|proof\w*|ferment\w*|dehydrat\w*|drying|drain\w*|stand\w*|sit\w*|set\w*|absorb\w*|freez\w*|hang\w*|leave(?:\s+\w+){0,3}\s+uncovered|room\s+temperature|overnight)\b/gi;
 function collectJson(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(entry=>{const full=path.join(dir,entry.name);if(entry.isDirectory())return collectJson(full);return entry.isFile()&&entry.name.endsWith(".json")?[full]:[];});}
 function cuePositions(text,pattern){return Array.from(text.matchAll(new RegExp(pattern.source,pattern.flags)),match=>({start:match.index,end:match.index+match[0].length}));}
 function distanceToCue(index,cue){if(index<cue.start)return cue.start-index;if(index>cue.end)return index-cue.end;return 0;}
@@ -21,6 +21,13 @@ function classifyDuration(text,index,sectionTitleOffset=0){
  cues.sort((a,b)=>distanceToCue(index,a)-distanceToCue(index,b));
  return cues[0]?.kind??null;
 }
+function parseDurationAmount(value){
+ const fraction=value.match(/([¼½¾])$/);
+ if(!fraction)return Number(value);
+ const whole=value.slice(0,-1);
+ const fractionValue={"¼":0.25,"½":0.5,"¾":0.75}[fraction[1]];
+ return Number(whole||0)+fractionValue;
+}
 function timedSteps(text,sectionTitle="",previousStep=""){
  const sectionPrefix=sectionTitle?sectionTitle+" ":"";
  const previousPrefix=previousStep?previousStep+" ":"";
@@ -29,7 +36,8 @@ function timedSteps(text,sectionTitle="",previousStep=""){
  const durationOffset=sectionPrefix.length+previousPrefix.length;
  const entries=[];
  for(const match of text.matchAll(durationPattern)){
-  const amount=match[2]?(Number(match[1])+Number(match[2]))/2:Number(match[1]);
+  const firstAmount=parseDurationAmount(match[1]);
+  const amount=match[2]?(firstAmount+parseDurationAmount(match[2]))/2:firstAmount;
   const unit=match[3].toLowerCase();
   const baseMinutes=/^(hours?|hrs?|hr|h)$/.test(unit)?Math.round(amount*60):Math.round(amount);
   const suffix=text.slice(match.index+match[0].length);
