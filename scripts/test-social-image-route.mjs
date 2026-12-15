@@ -65,16 +65,26 @@ try {
   if (server && server.exitCode === null) {
     server.kill("SIGTERM");
     await new Promise((resolve) => {
-      const timeout = setTimeout(resolve, 5_000);
-      server.once("exit", () => {
+      let settled = false;
+      const finish = () => {
+        if (settled) return;
+        settled = true;
         clearTimeout(timeout);
         resolve();
-      });
+      };
+      const timeout = setTimeout(() => {
+        server.kill("SIGKILL");
+        finish();
+      }, 5_000);
+      server.once("exit", finish);
     });
   }
 
   if (client._connected) {
-    await client.query('DELETE FROM "Recipe" WHERE "slug" = $1', [slug]);
-    await client.end();
+    try {
+      await client.query('DELETE FROM "Recipe" WHERE "slug" = $1', [slug]);
+    } finally {
+      await client.end();
+    }
   }
 }
