@@ -356,7 +356,7 @@ try {
 
   const fishPerSide = JSON.parse(readFileSync(path.join(data, "26.json"), "utf8"));
   assert.equal(fishPerSide.prepTime, undefined);
-  assert.equal(fishPerSide.cookTime, 9, "a duration stated per side counts both sides");
+  assert.equal(fishPerSide.cookTime, 10, "a duration stated per side counts both sides after rounding the midpoint");
 
   console.log("PASS: explicit prep and cooking durations are classified.");
   console.log("PASS: untimed cooking methods do not receive invented durations.");
