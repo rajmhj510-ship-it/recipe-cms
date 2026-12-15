@@ -12,6 +12,7 @@ export function isMemberSignupEnabled() {
   if (configured === "true") return true;
   if (configured === "false") return false;
 
-  // Keep local and preview sign-up convenient, but fail closed in production.
-  return process.env.VERCEL_ENV !== "production";
+  // Allow convenient sign-up only in local development and Vercel Preview.
+  // Unknown or production runtimes stay closed unless explicitly opted in.
+  return process.env.VERCEL_ENV === "preview" || process.env.NODE_ENV === "development";
 }
