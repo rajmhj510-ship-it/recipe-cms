@@ -3,14 +3,14 @@
   "title": "Kalakand (Milk Cake)",
   "category": "Indian",
   "image": "assets/images/indian/kalakand.jpg",
-  "time": "2 hrs",
+  "time": "2–2½ hr (plus extra time if making paneer from scratch)",
   "difficulty": "Medium",
   "servings": 15,
   "ingredients": [
     {
       "title": "Ingredients",
       "items": [
-        "Full-fat milk – 2 liters",
+        "Full-fat milk – 1 liter for reducing; add 1 liter extra only if making the paneer from scratch",
         "Paneer (freshly made or soft store-bought) – 250 g",
         "Condensed milk – 200 g (about ½ tin)",
         "Sugar – 100–120 g (adjust to taste)",
@@ -27,14 +27,14 @@
     {
       "title": "Prepare Paneer (if making fresh)",
       "steps": [
-        "Boil 1 liter milk, curdle it with lemon juice or vinegar.",
+        "If making paneer from scratch, use the additional 1 liter milk: bring it to a boil, curdle with lemon juice or vinegar, strain through muslin, rinse and drain until moist but not dripping. Crumble. If using ready-made paneer, skip this step.",
         "Strain through muslin, wash, and press lightly. Crumble and keep aside."
       ]
     },
     {
       "title": "Reduce Milk",
       "steps": [
-        "In a heavy-bottom kadai/pan, add the remaining 1 liter milk.",
+        "In a heavy-bottomed kadai, simmer the 1 liter milk listed for reducing, stirring frequently and scraping the base, until it is reduced by about half and becomes slightly grainy.",
         "Simmer on medium heat, stirring continuously, until it reduces to almost half and turns slightly grainy."
       ]
     },
@@ -64,7 +64,7 @@
     {
       "title": "Rest & Cut",
       "steps": [
-        "Allow to set at room temperature for 1–2 hours (or refrigerate for 30–45 mins).",
+        "Let the kalakand cool until set. For a firmer texture, refrigerate covered for 30–45 minutes; because it contains fresh dairy, keep it refrigerated after cooling.",
         "Cut into neat squares or diamonds for service."
       ]
     },
@@ -81,10 +81,9 @@
     }
   ],
   "chefTips": [
-    "Boil 1 liter milk, curdle it with lemon juice or vinegar.",
-    "Simmer on medium heat, stirring continuously, until it reduces to almost half and turns slightly grainy.",
-    "Continue cooking on low heat until mixture leaves sides of the pan and comes together.",
-    "Spread evenly to ~1-inch thickness and allow it to set properly before cutting.",
-    "Serve with pistachio dust, saffron strand, and a micro mint leaf or rose petal for restaurant-style presentation."
+    "Use fresh, soft paneer and crumble it finely for an even, grainy texture.",
+    "Stir frequently and scrape the base and sides as the milk reduces to prevent scorching.",
+    "Cook until the mixture is thick and holds together, but avoid drying it out; kalakand should remain moist.",
+    "Cool promptly, store covered in the refrigerator and serve chilled or briefly brought toward room temperature."
   ]
 }

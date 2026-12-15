@@ -4,7 +4,7 @@
   "category": "Indian",
   "image": "assets/images/indian/kachumber-salad.jpg",
   "time": "15 min",
-  "difficulty": "",
+  "difficulty": "Easy",
   "servings": "Serves: 4",
   "ingredients": [
     {
@@ -40,7 +40,7 @@
     {
       "title": "Prepare the Vegetables",
       "steps": [
-        "Wash all the vegetables thoroughly.",
+        "Wash the cucumber, tomatoes, onion and coriander under clean running water. Drain and dry the coriander before chopping.",
         "Deseed the cucumber and tomato to reduce excess moisture.",
         "Dice the cucumber, tomato, and red onion into even pieces, approximately 5 mm cubes.",
         "Add cucumber, tomato, onion, chopped coriander, and green chili to a mixing bowl."
@@ -56,7 +56,7 @@
     {
       "title": "Toss & Serve",
       "steps": [
-        "Pour the dressing over the vegetables immediately before serving.",
+        "Add the dressing just before serving so the salt and lemon do not draw too much water from the vegetables.",
         "Toss gently with a spoon until the vegetables are evenly coated.",
         "Avoid overmixing so the diced vegetables retain their shape and crunch."
       ]
@@ -75,6 +75,7 @@
     "Cumin: For the best flavor, dry roast whole cumin seeds over medium heat until aromatic, then grind into a powder.",
     "Vegetables: Use firm tomatoes and fresh, crisp cucumbers for the best texture.",
     "Presentation: Uniform 5 mm dice creates a clean, refined restaurant-style appearance.",
-    "Variations: Add grated carrot, diced radish, or pomegranate seeds for extra texture, color, and freshness."
+    "Variations: Add grated carrot, diced radish, or pomegranate seeds for extra texture, color, and freshness.",
+    "If preparing ahead, keep the chopped vegetables covered and refrigerated, and add salt and dressing immediately before serving."
   ]
 }

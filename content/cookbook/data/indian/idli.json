@@ -2,12 +2,10 @@
   "id": "509",
   "title": "Idli",
   "description": "Soft, fluffy, steamed South Indian rice cakes prepared by fermenting rice and urad dal batter. A classic breakfast served with chutney and sambar.",
-
   "category": "Indian",
-  "time": "12 hr 30 min",
+  "time": "14–18 hr (including soaking and fermentation; varies with room temperature)",
   "difficulty": "Medium",
   "image": "assets/images/indian/idli.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients (for ~25 idlis)",
@@ -21,7 +19,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Soaking",
@@ -44,7 +41,7 @@
       "steps": [
         "Transfer batter to a large steel vessel, leaving at least 40% space for rising.",
         "Add salt only after fermentation (in warm climates) or before fermentation (in cold climates).",
-        "Keep covered in a warm, draft-free spot (ideal temperature: 28–32°C / 82–89°F) for 8–12 hours until batter doubles/triples and is airy."
+        "Ferment for about 8–12 hours in a warm, draft-free place, until the batter rises noticeably and looks airy. Cooler rooms may require longer; do not use batter that develops mould or an unpleasant rotten smell."
       ]
     },
     {
@@ -52,15 +49,14 @@
       "steps": [
         "Grease idli moulds lightly with sesame oil.",
         "Stir batter gently (do not overmix). Pour into moulds, ¾ full.",
-        "Steam in an idli steamer for 10–12 minutes on medium heat (lid on, without opening).",
+        "Steam for about 10–12 minutes, depending on mould size and steamer heat. Check the centre with a skewer or toothpick; it should come out without wet batter. Rest briefly before unmoulding.",
         "Check doneness: insert a wet spoon/knife—if clean, idlis are ready.",
         "Rest for 2 minutes before unmoulding with a wet spoon."
       ]
     }
   ],
-
   "chefTips": [
-    "Urad dal ratio: High-quality restaurants use 1:3 urad-to-rice ratio for maximum fluffiness.",
+    "A 1:3 urad-to-rice ratio is a useful starting point, but adjust for the rice and urad quality and the texture you prefer.",
     "Poha trick: Adds softness (optional but recommended for restaurant-style).",
     "Water quality: Always use filtered water; chlorine can hinder fermentation.",
     "Fermentation booster (if climate is cold): Place the vessel inside an oven with the light on or near a warm spot.",
