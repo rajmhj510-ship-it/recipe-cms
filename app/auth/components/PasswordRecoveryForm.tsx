@@ -76,6 +76,8 @@ export default function PasswordRecoveryForm({
         setError("This reset link is invalid or expired. Request a new password reset link.");
       } else {
         setToken("");
+        setPassword("");
+        setConfirmation("");
         setMessage("Your password has been reset. You can now sign in with your new password.");
       }
     } catch {
