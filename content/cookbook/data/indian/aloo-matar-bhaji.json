@@ -4,7 +4,7 @@
   "category": "Indian",
   "image": "assets/images/indian/aloo-matar-bhaji.jpg",
   "time": "40 min",
-  "difficulty": "",
+  "difficulty": "Easy",
   "servings": "Serves: 4",
   "ingredients": [
     {
@@ -55,7 +55,7 @@
       "title": "Temper & Sauté the Aromatics",
       "steps": [
         "Heat oil in a heavy-bottomed pan over medium heat.",
-        "If using mustard oil, heat it until it reaches smoking point, then reduce the heat slightly.",
+        "If using mustard oil, heat it carefully until it just begins to shimmer and a faint wisp of smoke appears, then turn off the heat briefly and let it cool slightly before continuing. Do not leave hot oil unattended. Neutral vegetable oil can be used instead.",
         "Add cumin seeds and optional mustard seeds and allow them to crackle.",
         "Add the slit green chili and chopped onion.",
         "Sauté for 5–6 minutes until the onion becomes golden.",
@@ -100,11 +100,12 @@
     }
   ],
   "chefTips": [
-    "Oil: Mustard oil gives the bhaji a more traditional North Indian flavor; heat it to smoking point before cooking.",
+    "Mustard oil gives a pungent flavour; heat it carefully until it shimmers, then let it cool slightly before adding other ingredients. Never leave heating oil unattended.",
     "Tanginess: Add a pinch of amchur or a squeeze of fresh lemon juice for a brighter finish.",
     "Kasuri methi: Crushed dried fenugreek leaves added at the end provide extra depth and aroma.",
     "Texture: Avoid excessive stirring once the potatoes are tender so they remain intact instead of breaking down.",
     "Water: Keep this preparation relatively dry; add only enough water to cook the potatoes without making a gravy.",
     "Peas: Fresh peas provide excellent texture, while frozen peas are convenient and work well when properly thawed."
-  ]
+  ],
+  "description": "Aloo matar bhaji is a simple Indian potato and green-pea preparation cooked with onion, tomato and everyday spices. This version is relatively dry, with just enough water to soften the potatoes while keeping their shape. Serve with chapati, poori or rice."
 }
