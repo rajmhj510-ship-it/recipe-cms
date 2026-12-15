@@ -3,8 +3,8 @@
   "title": "Seekh Kebab",
   "category": "Indian",
   "image": "assets/images/indian/seekh-kebab.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "1 hr 45 min (including at least 1 hr chilling)",
+  "difficulty": "Medium",
   "servings": "Serves: 6–8",
   "ingredients": [
     {
@@ -40,7 +40,7 @@
     {
       "title": "Prepare the Meat Mixture",
       "steps": [
-        "Place the finely minced meat in a large chilled mixing bowl.",
+        "Keep the minced meat chilled until mixing. Use a clean bowl and utensils, and wash hands and surfaces after handling raw meat.",
         "Add grated onion, making sure it has been squeezed thoroughly to remove excess moisture.",
         "Add ginger paste, garlic paste, green chilies, coriander leaves, and mint leaves.",
         "Add roasted cumin powder, garam masala, ground coriander, Kashmiri red chili powder, black pepper, chaat masala, and salt.",
@@ -72,7 +72,7 @@
         "Preheat the tandoor or grill to high heat.",
         "Place the skewered kebabs directly over the heat.",
         "Cook for about 8–10 minutes, rotating regularly.",
-        "Continue cooking until the kebabs are cooked through and evenly charred on the outside."
+        "Cook, turning regularly, until browned and the centre of the thickest kebab reaches 71°C for lamb or beef. If using chicken mince, cook to 74°C."
       ]
     },
     {
@@ -80,18 +80,14 @@
       "steps": [
         "Preheat the oven to 240°C / 475°F.",
         "Place the kebabs on a greased rack positioned over a baking tray.",
-        "Cook for 12–15 minutes, turning halfway through.",
+        "Bake for about 12–18 minutes, turning halfway through, until the centre reaches 71°C for lamb or beef (74°C for chicken mince). Broil briefly for colour only after the kebabs are cooked through.",
         "Finish under the broiler for 2–3 minutes to develop a lightly charred exterior."
       ]
     },
     {
       "title": "Optional Dhungar Smoky Finish",
       "steps": [
-        "Heat a small piece of charcoal until it becomes red-hot.",
-        "Place the hot charcoal in a small heatproof steel bowl inside the kebab tray.",
-        "Pour 1 tsp ghee over the charcoal.",
-        "Immediately cover the tray with a lid and let the smoke infuse for about 2 minutes.",
-        "Remove the charcoal and serve the kebabs immediately."
+        "For a smoky flavour without indoor charcoal, add a small amount of smoked paprika or smoked ghee to the mixture. Never burn charcoal in an enclosed kitchen."
       ]
     },
     {
@@ -108,7 +104,8 @@
     "Moisture control: Squeeze the grated onion thoroughly; excess moisture can cause the mixture to fall apart.",
     "Binding: Mix the meat vigorously for 8–10 minutes until sticky and cohesive for better skewer binding.",
     "Temperature: Keep the meat mixture cold while shaping; warm meat is more likely to break apart on the skewers.",
-    "Cooking: High heat creates the characteristic smoky, charred exterior while keeping the center juicy.",
+    "Use a food thermometer to confirm the centre reaches 71°C for lamb or beef, or 74°C for chicken mince.",
     "Chicken variation: If using lean chicken mince, add 1 tbsp cream and an additional 1 tbsp besan to improve moisture and binding."
-  ]
+  ],
+  "description": "Seekh kebab are spiced minced-meat skewers seasoned with onion, ginger, garlic, herbs and warm spices, then grilled or roasted until lightly charred and juicy. Squeezing excess moisture from the onion and chilling the mixture help the kebabs hold their shape."
 }
