@@ -32,7 +32,7 @@ export default function PasswordRecoveryForm({
     if (!isReset) return;
     // The server page passes the one-time token as an initial prop. Remove it
     // from the address bar after hydration without triggering another render.
-    window.history.replaceState(null, "", window.location.pathname);
+    window.history.replaceState(window.history.state, "", window.location.pathname);
   }, [isReset]);
 
   async function requestReset(event: FormEvent<HTMLFormElement>) {
