@@ -1,11 +1,9 @@
 # Recipe time estimates
 
-The cookbook's `prepTime` and `cookTime` fields are integer minutes. When source material does not provide explicit timings, the cookbook estimator derives conservative working estimates from ingredient counts and instruction text. It excludes passive activities such as overnight soaking, marinating, proofing, chilling, resting, and draining from active preparation/cooking time where they can be recognized.
+The cookbook estimator derives active preparation and cooking durations only from explicit timed instruction cues. It does not invent durations from ingredient counts or generic cooking methods. Passive activities such as soaking, marinating, proofing, chilling, resting, and draining are excluded where their cues can be recognized; ambiguous durations without a nearby preparation or cooking cue are ignored.
 
-Sequential timed preparation steps are added together. Mutually exclusive methods expressed in one step, pressure-cooker/regular-pot alternatives, and separately titled cooking sections such as "Option A" and "Option B" use the longest method rather than adding alternative methods together.
+Sequential timed preparation steps are added together. Mutually exclusive methods in one instruction, pressure-cooker/regular-pot alternatives, and separately titled cooking sections such as "Option A" and "Option B" are treated as alternatives rather than sequential work. The estimator uses the longer method for each recognized alternative group.
 
-These values are estimates, not tested or verified timings. The original `time` string is retained as supplied and may include passive elapsed time. Recipe records with generated values set `timeIsEstimated: true`; the public recipe detail and list views label those values as estimated.
+The estimator is dry-run by default. `npm run cookbook:estimate-times` reports missing values that can be filled from explicit cues. `npm run cookbook:estimate-times -- --write` fills missing values but does not overwrite valid editor-entered values. Existing values marked `timeIsEstimated: true` can be recalculated with `npm run cookbook:estimate-times -- --refresh-estimates`; add `--write` to save those changes. During refresh, unsupported generated fields are removed instead of retaining unsupported values. Review the complete diff before committing any generated data.
 
-Run `npm run cookbook:estimate-times` for a dry-run summary. Run `npm run cookbook:estimate-times -- --write` to add missing numeric values and recalculate values already marked as estimated. Existing valid numeric values without `timeIsEstimated: true` are preserved. Review the generated diff before committing.
-
-The importer fills only missing database timing fields from cookbook JSON. It does not overwrite timing values already entered by an editor.
+Generated values are heuristic estimates, not tested or verified cooking times. Values marked `timeIsEstimated: true` must remain labeled as estimates in public recipe views. Editor-entered timing values without that flag are preserved.
