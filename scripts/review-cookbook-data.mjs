@@ -204,7 +204,14 @@ for (const file of recipeFiles()) {
       note(file, "review", "placeholder-image", recipe.image);
     }
     const normalized = recipe.image.replace(/\\/g, "/").replace(/^\/+/, "");
-    const relative = normalized.startsWith("assets/images/") ? normalized.slice("assets/images/".length) : normalized;
+    let relative = normalized;
+    if (relative.startsWith("assets/images/")) {
+      relative = relative.slice("assets/images/".length);
+    } else if (relative.startsWith("cookbook/images/")) {
+      relative = relative.slice("cookbook/images/".length);
+    } else if (relative.startsWith("public/cookbook/images/")) {
+      relative = relative.slice("public/cookbook/images/".length);
+    }
     const imagePath = path.resolve(imageRoot, relative);
     if (!imagePath.startsWith(imageRoot + path.sep) || !fs.existsSync(imagePath)) {
       note(file, "review", "missing-or-unsafe-image", recipe.image);
