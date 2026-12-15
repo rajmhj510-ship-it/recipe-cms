@@ -175,7 +175,7 @@ export default function PasswordRecoveryForm({ mode }: PasswordRecoveryFormProps
         {message && isReset && (
           <p role="status" className="mt-6 rounded-xl bg-green-50 px-4 py-3 text-sm text-green-800">{message}</p>
         )}
-        {(!isReset || invalidToken || message) && (
+        {(!isReset || invalidToken || message || error) && (
           <p className="mt-6 text-center text-sm text-gray-600">
             <Link href={isReset ? "/auth/forgot-password" : "/auth/sign-in"} className="font-semibold text-orange-700 hover:text-orange-800">
               {isReset ? "Request another reset link" : "Return to sign in"}
