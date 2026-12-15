@@ -23,8 +23,9 @@ export default function PasswordRecoveryForm({ mode }: PasswordRecoveryFormProps
   useEffect(() => {
     if (!isReset) return;
     const params = new URLSearchParams(window.location.search);
-    setToken(params.get("token") ?? "");
-    setInvalidToken(params.has("error") || !params.has("token"));
+    const resetToken = params.get("token");
+    setToken(resetToken ?? "");
+    setInvalidToken(params.has("error") || !resetToken);
     // Keep the one-time token in memory rather than leaving it in browser history.
     window.history.replaceState(null, "", window.location.pathname);
   }, [isReset]);
