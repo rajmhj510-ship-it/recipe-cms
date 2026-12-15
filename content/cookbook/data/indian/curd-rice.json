@@ -1,13 +1,11 @@
 {
   "id": "519",
   "title": "Curd Rice (Thayir Sadam)",
-  "description": "Curd Rice (Thayir Sadam) is a comforting South Indian rice dish made with cooked rice, fresh curd, and a flavorful tempering of spices. Creamy, refreshing, and easy to digest, it is often served as the final course of a traditional meal.",
-
+  "description": "Curd rice, or thayir sadam, is a comforting South Indian dish of soft cooked rice mixed with fresh yogurt and finished with a tempering of mustard seeds, lentils, chilies and curry leaves. Ginger and optional pomegranate or carrot add freshness and texture. Serve cool or at room temperature after safe chilling.",
   "category": "Indian",
   "time": "30 min",
   "difficulty": "Easy",
   "image": "assets/images/indian/curd-rice.jpg",
-
   "ingredients": [
     {
       "title": "For the Rice",
@@ -28,17 +26,15 @@
     {
       "title": "For Tempering (Tadka)",
       "items": [
-        "1 tsp ghee or oil",
-        "½ tsp mustard seeds",
-        "1 tsp urad dal (split black gram)",
-        "1 tsp chana dal (optional)",
-        "1–2 green chilies, finely chopped",
-        "1–2 dried red chilies, broken",
-        "8–10 curry leaves",
-        "1 pinch asafoetida (hing)",
-        "2 tbsp grated fresh ginger",
-        "1–2 green chilies finely chopped (optional extra spice)",
-        "1–2 small fresh red chilies (optional, for color)"
+        "Ghee or oil – 1 tsp",
+        "Mustard seeds – ½ tsp",
+        "Urad dal (split black gram) – 1 tsp",
+        "Chana dal (optional) – 1 tsp",
+        "Green chili – 1, finely chopped",
+        "Dried red chili – 1, broken",
+        "Curry leaves – 8–10",
+        "Asafoetida (hing) – a pinch",
+        "Fresh ginger – 1 tbsp, finely grated"
       ]
     },
     {
@@ -50,7 +46,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1: Cook the Rice",
@@ -58,7 +53,7 @@
         "Rinse rice thoroughly until water runs clear.",
         "Cook rice in 2 cups water with ½ tsp salt until soft, slightly mushy but not sticky.",
         "Tip: Rice should be slightly overcooked so it blends well with curd.",
-        "Spread rice on a plate or tray to cool slightly."
+        "Spread the cooked rice in a shallow dish to cool quickly. Do not leave cooked rice at room temperature for more than 2 hours; refrigerate if it will not be mixed and served promptly."
       ]
     },
     {
@@ -66,7 +61,7 @@
       "steps": [
         "Whisk curd until smooth.",
         "Mix in milk for creaminess (optional) and adjust salt.",
-        "Fold the rice gently into the curd until evenly mixed.",
+        "Fold the cooled rice into the whisked yogurt. If preparing ahead, refrigerate promptly and stir in a little milk or water just before serving if it thickens.",
         "Tip: Avoid over-mixing; a light, fluffy texture is ideal."
       ]
     },
@@ -84,11 +79,10 @@
       "title": "Step 4: Garnish & Serve",
       "steps": [
         "Garnish with chopped coriander, pomegranate seeds, and grated carrot.",
-        "Serve immediately at room temperature or chilled for a refreshing taste."
+        "Serve promptly, or keep covered and refrigerated until serving. Do not leave curd rice at room temperature for an extended period."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -97,10 +91,9 @@
       "Pairs well with mango pickle, fried chilies, or potato fry."
     ]
   },
-
   "chefTips": [
     "Use freshly homemade curd for best flavor.",
-    "Slightly warm the rice before mixing with curd so it absorbs the yogurt evenly.",
+    "Let the rice cool until it is no longer steaming before mixing with yogurt. For food safety, cool quickly in a shallow dish and refrigerate promptly if not serving straight away.",
     "Tempering in ghee gives a richer aroma than oil.",
     "Garnishes like pomegranate and lightly fried curry leaves add visual appeal.",
     "Serve with pickle or papad for a complete meal."
