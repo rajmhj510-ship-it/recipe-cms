@@ -7,7 +7,7 @@ const admin = await readFile(new URL("../app/admin/page.tsx", import.meta.url), 
 
 assert.doesNotMatch(home, /NewsletterForm|Subscribe for new recipes|Get delicious recipes in your inbox/);
 assert.doesNotMatch(header, /Newsletter|#blog/);
-assert.doesNotMatch(admin, /subscriberCount|prisma\\.subscriber|\/admin\/subscribers|Subscribers/);
+assert.doesNotMatch(admin, /subscriberCount|prisma\.subscriber|\/admin\/subscribers|Subscribers/);
 
 await assert.rejects(
   access(new URL("../app/NewsletterForm.tsx", import.meta.url)),
