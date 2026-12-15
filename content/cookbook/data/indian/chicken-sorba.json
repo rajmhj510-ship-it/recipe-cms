@@ -3,8 +3,8 @@
   "title": "Chicken Sorba",
   "category": "Indian",
   "image": "assets/images/indian/chicken-sorba.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "1 hr",
+  "difficulty": "Easy",
   "servings": "Serves: 4–6",
   "ingredients": [
     {
@@ -40,7 +40,7 @@
     {
       "title": "Prepare the Broth Base",
       "steps": [
-        "Heat oil or ghee in a heavy-bottomed pot over medium heat.",
+        "Heat the oil or ghee in a heavy-bottomed pot over medium heat. Add cumin seeds and peppercorns and let them sizzle briefly without burning.",
         "Add cumin seeds and whole black peppercorns and let them splutter for a few seconds.",
         "Add the sliced onion and sauté until golden brown.",
         "Add minced garlic, ginger, and slit green chili.",
@@ -61,7 +61,7 @@
       "title": "Simmer the Soup",
       "steps": [
         "Pour in 6 cups of water and bring the soup to a boil.",
-        "Reduce the heat to low and simmer gently, uncovered, for about 40 minutes.",
+        "Reduce the heat and simmer gently for about 30–40 minutes, skimming as needed, until the chicken is tender and the thickest pieces reach 74°C. If the pieces are large, allow additional time.",
         "Cook until the chicken is completely cooked through and tender.",
         "Skim off any foam or impurities that rise to the surface during simmering."
       ]
@@ -92,5 +92,6 @@
     "Broth: Skim the surface during simmering to keep the sorba cleaner and more refined.",
     "Balance: Add lemon juice at the end so its fresh acidity remains bright.",
     "Serving: Chicken sorba is best served piping hot with fresh coriander and lemon wedges."
-  ]
+  ],
+  "description": "Chicken sorba is a light, warming Indian chicken soup made by simmering bone-in chicken with onion, tomato, ginger, garlic and whole spices. The chicken is shredded back into the broth and finished with fresh coriander and lemon. Adjust the water for a lighter or more concentrated soup."
 }
