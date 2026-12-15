@@ -33,9 +33,6 @@ export default function PublicHeader({ active = "home" }: PublicHeaderProps) {
           <Link href="/#categories" className="font-semibold text-gray-600 transition hover:text-orange-600">
             Categories
           </Link>
-          <Link href="/#blog" className="font-semibold text-gray-600 transition hover:text-orange-600">
-            Newsletter
-          </Link>
         </nav>
 
         <div className="flex items-center gap-2">
@@ -65,9 +62,6 @@ export default function PublicHeader({ active = "home" }: PublicHeaderProps) {
               ))}
               <Link href="/#categories" className="block rounded-xl px-4 py-3 font-medium text-gray-700 hover:bg-orange-50 hover:text-orange-600">
                 Categories
-              </Link>
-              <Link href="/#blog" className="block rounded-xl px-4 py-3 font-medium text-gray-700 hover:bg-orange-50 hover:text-orange-600">
-                Newsletter
               </Link>
               <Link href="/admin" className="mt-1 block rounded-xl bg-orange-600 px-4 py-3 font-semibold text-white hover:bg-orange-700">
                 Admin
