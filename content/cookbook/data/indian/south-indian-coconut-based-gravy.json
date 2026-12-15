@@ -49,7 +49,7 @@
     {
       "title": "Step 3: Cook the Paste",
       "steps": [
-        "Add the ground coconut paste to the pan.",
+        "Add the ground coconut paste to the pan. Cook over medium-low heat for about 5–7 minutes, stirring frequently so it does not catch or scorch.",
         "Stir well and cook on medium-low heat for about 5-7 minutes, stirring frequently to avoid sticking."
       ]
     },
@@ -58,7 +58,7 @@
       "steps": [
         "Mix in turmeric powder, coriander powder, and black pepper.",
         "Add tamarind pulp if using, along with salt.",
-        "Add remaining water (up to ½ cup) to adjust the gravy consistency.",
+        "Add the remaining water gradually, up to ½ cup, to reach the desired consistency. Simmer gently for 5–10 minutes until the raw coconut aroma fades; avoid a vigorous boil.",
         "Simmer for another 5-10 minutes, stirring occasionally, until the raw smell disappears and the gravy thickens slightly."
       ]
     },
@@ -71,10 +71,11 @@
     }
   ],
   "servingSuggestions": {
-    "Serving Suggestions": [
-      "Use this gravy as a base for fish or prawn curry by adding your choice of seafood at the simmering stage.",
-      "For a vegetable stew, add mixed vegetables like carrots, beans, potatoes, and peas after the paste is cooked and simmer until tender.",
-      "Serve hot with steamed rice, appam, or idiyappam."
+    "title": "Serving Suggestions",
+    "items": [
+      "Use as a base for fish or prawn curry, adding seafood near the end and cooking just until done.",
+      "For vegetable stew, add mixed vegetables after the paste is cooked and simmer until tender.",
+      "Serve with steamed rice, appam or idiyappam."
     ]
   },
   "chefTips": [
