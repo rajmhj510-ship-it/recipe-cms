@@ -3,8 +3,8 @@
   "title": "Aloo Tikki",
   "category": "Indian",
   "image": "assets/images/indian/aloo-tikki.jpg",
-  "time": "20 minutes",
-  "difficulty": "",
+  "time": "50 min (plus cooling time for potatoes)",
+  "difficulty": "Easy",
   "servings": "Servings: 10 medium tikkis",
   "ingredients": [
     {
@@ -37,8 +37,8 @@
     {
       "title": "Prep the Potatoes",
       "steps": [
-        "After boiling, cool completely to avoid excess moisture.",
-        "Mash finely with a potato masher—ensure no lumps for a smooth texture."
+        "Boil the potatoes until just tender when pierced with a knife; avoid overcooking them until waterlogged. Drain thoroughly, peel while manageable, then cool completely before mashing.",
+        "Mash the cooled potatoes until mostly smooth, with no large lumps. If they feel moist, spread them on a plate for a few minutes so excess steam can escape."
       ]
     },
     {
@@ -68,15 +68,16 @@
       "steps": [
         "Heat a heavy-bottom skillet or tawa on medium heat.",
         "Add oil/ghee (a mix gives better aroma and golden crust).",
-        "Place tikkis and shallow fry 3–4 minutes per side until golden and crisp.",
+        "Shallow-fry over medium heat for about 3–4 minutes per side, adjusting the heat so the crust becomes golden and crisp without burning. Turn carefully once the first side has formed a firm crust.",
         "Do not overcrowd the pan; cook in batches."
       ]
     }
   ],
   "chefTips": [
     "Binding: Adjust cornflour depending on moisture level of potatoes. If too wet, add breadcrumbs.",
-    "Crispness secret: Fry on medium heat first to cook through, then increase heat for the last 30 seconds for a crunchy crust.",
-    "Holding shape: Refrigerate shaped tikkis for 20 minutes before frying.",
+    "If the mixture is too soft to shape, first chill it briefly; add a little more cornflour or fine breadcrumbs only if needed, as too much binder can make the tikkis dense.",
+    "Chilling shaped tikkis for 15–20 minutes can help them hold their shape, especially when the potato mixture is soft.",
     "Serving suggestion: Plate with tamarind chutney, mint chutney, a dollop of yogurt, sev, and pomegranate pearls for a chaat-style presentation."
-  ]
+  ],
+  "description": "Aloo tikki are shallow-fried Indian potato patties seasoned with green chili, ginger, coriander and tangy spices. This recipe includes an optional spiced-pea filling. Serve freshly fried with mint and tamarind chutneys, or turn the patties into chaat with yogurt and crisp toppings."
 }
