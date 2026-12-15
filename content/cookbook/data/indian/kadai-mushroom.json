@@ -3,9 +3,8 @@
   "title": "Kadai Mushroom",
   "category": "Indian",
   "image": "assets/images/indian/kadai-mushroom.jpg",
-  "time": "15-20 minutes",
+  "time": "40 min (prep: about 15 min; cooking: about 25 min)",
   "servings": "3–4 | Prep Time: 15 mins | Cook Time: 25 mins",
-
   "ingredients": [
     {
       "title": "For the Masala Paste",
@@ -35,7 +34,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Masala Paste",
@@ -50,14 +48,14 @@
         "Heat 2 tbsp oil in a kadai or deep pan on medium-high heat.",
         "Add cumin seeds and let them splutter.",
         "Add the chopped onions and sauté until golden brown.",
-        "Add the masala paste and cook on medium heat for 8–10 minutes until oil separates."
+        "Add the blended masala paste carefully; it may splutter. Cook over medium heat, stirring regularly, until it thickens and the raw onion and tomato aroma fades, about 8–10 minutes."
       ]
     },
     {
       "title": "Combine Mushrooms and Vegetables",
       "steps": [
         "Add mushrooms and capsicum to the masala.",
-        "Mix well and cook for 5–7 minutes until mushrooms are tender but not soggy.",
+        "Cook for about 5–7 minutes, stirring occasionally, until the mushrooms release moisture and become tender. Avoid overcooking them until limp.",
         "Add garam masala and crushed kasuri methi. Adjust salt and chili as needed."
       ]
     },
@@ -69,10 +67,10 @@
       ]
     }
   ],
-
   "chefTips": [
-    "Roast the dry spices (coriander, cumin, fennel) before grinding for a more aromatic masala.",
+    "For a more characteristic kadai flavour, dry-roast coriander seeds and dried chilies, then crush them coarsely and add with the masala. Adjust the heat to taste.",
     "Use a mix of butter and oil for a richer taste.",
     "Slightly char the mushrooms on high heat before adding to the curry for a smoky flavor."
-  ]
+  ],
+  "difficulty": "Easy"
 }
