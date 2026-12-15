@@ -232,6 +232,23 @@ recipes.push(
       "Take the eggs out of the fridge 10–15 minutes before cooking to reduce cracking.",
     ] }],
   },
+  {
+    id: 30,
+    title: "Grill marinated chicken",
+    ingredients: [{ items: ["chicken"] }],
+    instruction: [{ title: "Grilling", steps: [
+      "Cover and refrigerate the chicken for 2–3 hours.",
+      "Grill the marinated chicken for 5–6 minutes on each side until cooked through.",
+    ] }],
+  },
+  {
+    id: 31,
+    title: "Eggs with half-minute timing",
+    ingredients: [{ items: ["eggs"] }],
+    instruction: [{ title: "Cook the Eggs", steps: [
+      "Cook the eggs for 8½ minutes for creamy but firm yolks.",
+    ] }],
+  },
 );
 
 for (const [index, recipe] of recipes.entries()) {
@@ -382,6 +399,14 @@ try {
   const beforeCooking = JSON.parse(readFileSync(path.join(data, "28.json"), "utf8"));
   assert.equal(beforeCooking.prepTime, undefined);
   assert.equal(beforeCooking.cookTime, undefined, "time spent waiting before cooking is passive, not active cooking");
+
+  const grilledMarinated = JSON.parse(readFileSync(path.join(data, "29.json"), "utf8"));
+  assert.equal(grilledMarinated.prepTime, undefined);
+  assert.equal(grilledMarinated.cookTime, 12, "an adjective describing marinated chicken must not override the active grilling duration");
+
+  const halfMinute = JSON.parse(readFileSync(path.join(data, "30.json"), "utf8"));
+  assert.equal(halfMinute.prepTime, undefined);
+  assert.equal(halfMinute.cookTime, 9, "Unicode half-minute fractions should be parsed and rounded to whole minutes");
 
   console.log("PASS: explicit prep and cooking durations are classified.");
   console.log("PASS: untimed cooking methods do not receive invented durations.");
