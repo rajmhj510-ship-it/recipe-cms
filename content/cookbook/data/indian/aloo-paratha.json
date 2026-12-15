@@ -2,12 +2,10 @@
   "id": "516",
   "title": "Aloo Paratha",
   "description": "Aloo Paratha is a classic North Indian flatbread stuffed with a flavorful spiced potato filling. Crispy on the outside and soft inside, it is traditionally served with yogurt, pickle, butter, or chai, making it a popular breakfast and comfort meal.",
-
   "category": "Indian",
   "time": "50 min",
-  "difficulty": "Easy",
+  "difficulty": "Medium",
   "image": "assets/images/indian/aloo-paratha.jpg",
-
   "ingredients": [
     {
       "title": "For the Dough",
@@ -40,7 +38,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1: Prepare the Dough",
@@ -73,9 +70,9 @@
       "steps": [
         "Heat a tawa or skillet over medium-high heat.",
         "Place the rolled paratha on the hot tawa.",
-        "Cook for 1–2 minutes until bubbles appear, then flip.",
+        "Heat a tawa or heavy skillet over medium heat. Place one paratha on the dry tawa and cook until small bubbles appear and the underside has pale golden spots, about 1–2 minutes.",
         "Apply ghee or oil on the cooked side and flip again.",
-        "Cook until both sides are golden brown and slightly crisp."
+        "Cook, turning as needed, until both sides have golden-brown spots and the dough is cooked through. Adjust the heat so the outside does not scorch before the centre cooks."
       ]
     },
     {
@@ -85,7 +82,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -93,11 +89,11 @@
       "Pair with masala chai for a traditional North Indian breakfast."
     ]
   },
-
   "chefTips": [
     "Use slightly dry mashed potatoes; too much moisture makes rolling difficult.",
     "Resting the dough ensures softer parathas.",
     "Adjust spices in the filling according to your taste preference.",
-    "For a restaurant-style finish, cook on high heat for a short time to get slight crispness."
-  ]
+    "Use medium to medium-high heat and adjust as needed; excessively high heat can brown the outside before the stuffed centre is fully heated."
+  ],
+  "servings": "Makes 6 medium parathas"
 }
