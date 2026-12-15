@@ -2,12 +2,10 @@
   "id": 407,
   "title": "White Gravy (Shahi/Korma Base)",
   "description": "A neutral, mildly sweet, rich Mughlai gravy with a signature creamy white-beige color. This luxurious sauce forms the foundation of classic dishes such as Shahi Paneer, Navratan Korma, Chicken Korma, and Malai Kofta.",
-
   "category": "Indian",
   "time": "90 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/white-gravy.jpg",
-
   "ingredients": [
     {
       "title": "Main Ingredients",
@@ -41,7 +39,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prepare Nuts & Seeds",
@@ -65,7 +62,7 @@
       "title": "3. Blend the Base",
       "steps": [
         "Remove the bay leaf and cinnamon stick if desired.",
-        "Transfer the onion mixture to a blender.",
+        "Allow the onion mixture to cool until it is no longer steaming heavily before blending. Blend in small batches, never filling the jar more than halfway; vent the lid according to the blender manufacturer's instructions and cover with a folded towel.",
         "Add a little warm water and blend into a smooth paste."
       ]
     },
@@ -84,21 +81,20 @@
     {
       "title": "5. Finish",
       "steps": [
-        "Reduce heat to low.",
+        "Lower the heat before stirring in the cream. Warm gently without boiling so the gravy remains smooth.",
         "Stir in fresh cream.",
         "Simmer briefly without boiling.",
         "For a fine-dining texture, strain through a fine sieve before serving."
       ]
     }
   ],
-
   "chefTips": [
     "Keep onions pale and translucent; browning will darken the gravy.",
     "For an ultra-smooth restaurant texture, strain after blending.",
     "A few drops of kewra water or rose water add authentic Mughlai aroma.",
     "Add cream only at the end to prevent splitting.",
-    "Store refrigerated for up to 3 days and reheat gently.",
-    "Freeze in portions for up to 2 months.",
+    "Cool the gravy promptly in shallow containers, refrigerate covered and use within 3–4 days. Reheat until steaming hot throughout.",
+    "Freeze in portions for longer storage and thaw in the refrigerator before reheating thoroughly.",
     "Ideal as a base for Shahi Paneer, Chicken Korma, Malai Kofta, Navratan Korma, and Mughlai vegetable curries."
   ]
 }
