@@ -257,6 +257,14 @@ recipes.push(
       "Place the assembled nachos in the oven for 7–10 minutes until the cheese is melted.",
     ] }],
   },
+  {
+    id: 33,
+    title: "Toast spices then cool",
+    ingredients: [{ items: ["coriander seeds", "cumin seeds"] }],
+    instruction: [{ title: "Method", steps: [
+      "Toast the spices in a dry pan until fragrant (about 1 minute). Let cool and grind into powder.",
+    ] }],
+  },
 );
 
 for (const [index, recipe] of recipes.entries()) {
@@ -419,6 +427,10 @@ try {
   const bakeHeading = JSON.parse(readFileSync(path.join(data, "31.json"), "utf8"));
   assert.equal(bakeHeading.prepTime, undefined);
   assert.equal(bakeHeading.cookTime, 9, "a specific bake method heading may classify an otherwise untimed oven instruction");
+
+  const toastThenCool = JSON.parse(readFileSync(path.join(data, "32.json"), "utf8"));
+  assert.equal(toastThenCool.prepTime, undefined);
+  assert.equal(toastThenCool.cookTime, 1, "a passive cue in the next sentence must not override the active timed step");
 
   console.log("PASS: explicit prep and cooking durations are classified.");
   console.log("PASS: untimed cooking methods do not receive invented durations.");
