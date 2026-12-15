@@ -1,4 +1,4 @@
-// Complete safe metadata from recipe source content; never invent ingredients or instructions.
+// Full-cookbook metadata completion is derived only from each recipe's existing source fields.
 import fs from "node:fs";
 import path from "node:path";
 
@@ -13,9 +13,9 @@ const imageFixes = new Map([
   ["assets/images/indian/south-indian-coconut-based-gravy.jpg", "assets/images/indian/coconut-based-gravy.jpg"],
   ["assets/images/indian/white-gravy-cco.jpg", "assets/images/indian/white-gravy-cc.jpg"],
   ["assets/images/thai/red-curry-paste.jpg", "assets/images/thai/thai-red-curry-paste-recipe.jpg"],
-  ["assets/images/turkish/adana-kebab.jpg", "assets/images/placeholder.png"],
-  ["assets/images/turkish/iskender-kebab.jpg", "assets/images/placeholder.png"],
-  ["assets/images/turkish/kunefe.jpg", "assets/images/placeholder.png"],
+  ["assets/images/turkish/adana-kebab.jpg", "/cookbook/images/turkish/adana-kebab.webp"],
+  ["assets/images/turkish/iskender-kebab.jpg", "/cookbook/images/turkish/iskender-kebab.webp"],
+  ["assets/images/turkish/kunefe.jpg", "/cookbook/images/turkish/kunefe.webp"],
 ]);
 const files = [];
 function visit(dir) {
@@ -35,22 +35,15 @@ function stepList(recipe) {
     Array.isArray(section?.steps) ? section.steps : []);
 }
 function cleanIngredient(raw) {
-  let value = String(raw).trim();
-  const quantity = /^\s*(?:\d+(?:\.\d+)?(?:\s*\/\s*\d+)?|[¼½¾⅓⅔⅛⅜⅝⅞]+)(?:\s*[–—-]\s*(?:\d+(?:\.\d+)?|[¼½¾⅓⅔⅛⅜⅝⅞]+))?\s*(?:cups?|tbsp|tablespoons?|tsp|teaspoons?|kg|g|grams?|ml|litres?|liters?|oz|lbs?|pounds?)?\s*/iu;
-  value = value.replace(quantity, "");
-  const parts = value.split(/\s+[–—]\s+/);
-  if (parts.length > 1 && /^(?:\d|[¼½¾⅓⅔⅛⅜⅝⅞]|to taste|as needed|for serving|for garnish)/i.test(parts.slice(1).join(" — ").trim())) {
-    value = parts[0];
-  }
-  value = value
+  return String(raw)
+    .replace(/^\s*[\d¼½¾⅓⅔⅛⅜⅝⅞]+(?:[./-][\d¼½¾⅓⅔⅛⅜⅝⅞]+)?\s*/u, "")
+    .replace(/^\s*(?:cups?|tbsp|tablespoons?|tsp|teaspoons?|kg|g|grams?|ml|litres?|liters?|oz|lbs?|pounds?)\s+/i, "")
     .replace(/\([^)]*\)/g, "")
-    .replace(/,.*$/, "")
-    .replace(/^\s*(?:(?:small|medium|large|fresh|dried|whole|boneless|skinless)\s+)*(?:cloves?|slices?|pieces?|stalks?|sprigs?|bunches?|heads?|medium|small|large)\s+/i, "")
-    .replace(/^\s*(?:small|medium|large|fresh|dried|whole|boneless|skinless)\s+/i, "")
+    .replace(/\s+[–—-]\s+.*$/, "")
+    .replace(/\s*,.*$/, "")
     .replace(/\s+/g, " ")
     .trim()
     .replace(/^[,;: -]+|[,;: -]+$/g, "");
-  return value ? value[0].toLowerCase() + value.slice(1) : "";
 }
 function generatedDescription(recipe) {
   const ingredients = (recipe.ingredients || []).flatMap((section) =>
@@ -58,66 +51,41 @@ function generatedDescription(recipe) {
   const names = [];
   for (const item of ingredients) {
     const name = cleanIngredient(item);
-    const genericIngredients = new Set(["water", "salt", "oil", "vegetable oil", "neutral oil", "cooking oil"]);
-    if (name && !genericIngredients.has(name.toLowerCase()) &&
-        !names.some((existing) => existing.toLowerCase() === name.toLowerCase())) {
+    if (name && !names.some((existing) => existing.toLowerCase() === name.toLowerCase())) {
       names.push(name);
     }
     if (names.length === 3) break;
   }
   if (!names.length) return null;
   const steps = stepList(recipe).join(" ").toLowerCase();
-  const title = recipe.title.toLowerCase();
   const methods = [
-    ["deep-frying", /\bdeep[- ]?fry\w*\b|\bdeep (?:kadhai|pan)\b|\b(?:immerse|immersed|immersing)\b.{0,24}\b(?:oil|fry)\b|\bfry\w*\b.{0,24}\b(?:hot )?oil\b/],
-    ["stir-frying", /\bstir[- ]?fry\w*\b/],
-    ["simmering", /\b(simmer\w*|stew\w*)\b/],
-    ["roasting", /\broast\w*\b/],
-    ["baking", /\bbake\w*\b/],
-    ["steaming", /\bsteam\w*\b/],
-    ["grilling", /\b(grill\w*|broil\w*)\b/],
-    ["frying", /\b(deep[- ]?fry|shallow fry|fry\w*)\b/],
-    ["boiling", /\bboil\w*\b/],
-    ["infusing", /\binfus\w*\b/],
-    ["kneading and proofing", /\b(knead\w*|proof\w*|ferment\w*|rise\w*)\b/],
-    ["blending or pounding", /\b(blend\w*|puree|pound\w*)\b/],
-    ["marinating", /\bmarinat\w*\b/],
-    ["mixing", /\b(mix\w*|combin\w*|whisk\w*)\b/],
+    ["stir-fried", /stir[- ]?fry|wok/],
+    ["simmered", /simmer|stew/],
+    ["roasted", /roast/],
+    ["baked", /bake/],
+    ["steamed", /steam/],
+    ["grilled", /grill|broil/],
+    ["fried", /deep[- ]?fry|shallow fry|fry/],
+    ["boiled", /boil/],
+    ["blended or pounded", /blend|puree|pound/],
+    ["marinated and cooked", /marinat/],
+    ["mixed and chilled", /chill|refrigerat/],
   ];
-  const has = (pattern) => pattern.test(steps);
-  const method = /\b(pizza|bread|cake|cookie|pie|tart|pastry|biscuit)\b/i.test(title) && has(/\bbake\w*\b/)
-    ? "baking"
-    : /\b(dal|curry|soup|stew|broth|gravy)\b/i.test(title) && has(/\b(simmer\w*|pressure cook|boil\w*)\b/)
-      ? "slow simmering"
-      : /\b(masala|seasoning|spice blend|spice mix|powder)\b/i.test(title) &&
-        has(/\b(roast\w*|toast\w*)\b/) && has(/\b(grind\w*|powder\w*)\b/)
-        ? "dry-roasting and grinding"
-        : /\bdeep[- ]?fried?\b/i.test(title) ||
-          has(/\bdeep[- ]?fry\w*\b|\bdeep (?:kadhai|pan)\b/)
-          ? "deep-frying"
-          : /\b(salad|raita)\b/i.test(title)
-          ? "chopping and mixing"
-          : /\b(chutney|pesto|paste)\b/i.test(title) && has(/\b(blend\w*|grind\w*|pound\w*)\b/)
-            ? "blending"
-            : /\b(stir[- ]?fry|pad\s+\w+|fried rice)\b/i.test(title) && has(/\b(stir[- ]?fry|wok)\b/)
-              ? "stir-frying"
-              : title.includes("momo") && has(/\bsteam\w*\b/)
-                ? "steaming"
-                : title.includes("dough") && has(/\b(knead\w*|proof\w*|ferment\w*|rise\w*)\b/)
-                  ? "kneading and proofing"
-                  : methods.find(([, pattern]) => pattern.test(steps))?.[0] || "combining and seasoning";
-
+  const method = methods.find(([, pattern]) => pattern.test(steps))?.[0];
   const list = names.length === 1 ? names[0] :
     names.length === 2 ? names.join(" and ") :
     names[0] + ", " + names[1] + ", and " + names[2];
   const category = typeof recipe.category === "string" && recipe.category.trim()
-    ? recipe.category.trim()
-    : "regional";
-  const article = /^[aeiou]/i.test(category) ? "an" : "a";
-  return recipe.title + " is " + article + " " + category +
-    " recipe featuring " + list + ". Its main technique is " + method + ".";
+    ? recipe.category.trim() + " "
+    : "";
+  if (method) {
+    return recipe.title + " is a " + category.toLowerCase() +
+      "recipe featuring " + list + ". It is " + method +
+      " using the ingredients and steps provided in this recipe.";
+  }
+  return recipe.title + " is a " + category.toLowerCase() +
+    "recipe featuring " + list + ", prepared with the ingredients and method outlined below.";
 }
-
 function inferDifficulty(recipe) {
   const ingredients = ingredientCount(recipe);
   const steps = stepList(recipe).length;
@@ -141,7 +109,6 @@ function writeJson(file, recipe) {
 
 visit(root);
 const entries = [];
-const ids = new Map();
 for (const file of files) {
   let recipe;
   try { recipe = JSON.parse(fs.readFileSync(file, "utf8")); }
@@ -168,7 +135,7 @@ let totalTimes = 0;
 let difficulties = 0;
 let images = 0;
 let idsRemoved = 0;
-for (const [id, group] of idGroups) {
+for (const group of idGroups.values()) {
   if (group.length > 1) {
     for (const entry of group) {
       delete entry.recipe.id;
@@ -179,25 +146,10 @@ for (const [id, group] of idGroups) {
 }
 for (const entry of entries) {
   const { file, recipe } = entry;
-  const relativeFile = path.relative(process.cwd(), file).replace(/\\\\/g, "/");
-  const totalTimeCorrections = {
-    "content/cookbook/data/indian/advanced-kitchen-king-masala.json": "Approx. 5 hr 45 min (estimated; includes drying)",
-    "content/cookbook/data/italian/italian-seasoning.json": "12–24 hr (including resting)",
-    "content/cookbook/data/indian/dal-makhani.json": "Approx. 3 hr 25 min (estimated; excludes overnight soaking)",
-  };
-  if (totalTimeCorrections[relativeFile] && recipe.time !== totalTimeCorrections[relativeFile]) {
-    recipe.time = totalTimeCorrections[relativeFile];
-    recipe.timeIsEstimated = true;
-    entry.changed = true;
-  }
-  const generatedBefore = recipe.descriptionIsGenerated === true ||
-    (typeof recipe.description === "string" && recipe.description.includes(" recipe featuring "));
-  if (typeof recipe.description !== "string" || !recipe.description.trim() ||
-      recipe.description.trim().length < 50 || generatedBefore) {
+  if (typeof recipe.description !== "string" || !recipe.description.trim()) {
     const description = generatedDescription(recipe);
     if (description) {
       recipe.description = description;
-      recipe.descriptionIsGenerated = true;
       entry.changed = true;
       descriptions++;
     }
@@ -226,7 +178,7 @@ for (const entry of entries) {
   if (entry.changed && fix) writeJson(file, recipe);
 }
 console.log("Recipe records reviewed: " + entries.length);
-console.log("Descriptions added or expanded from recipe ingredients/method: " + descriptions);
+console.log("Descriptions added from recipe ingredients/method: " + descriptions);
 console.log("Missing total-time strings filled from estimated active times: " + totalTimes);
 console.log("Difficulty values normalized/inferred: " + difficulties);
 console.log("Broken image references corrected: " + images);

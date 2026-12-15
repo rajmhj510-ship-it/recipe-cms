@@ -19,27 +19,26 @@ export async function POST(
 
   const { slug } = await params;
 
-  const recipe = await prisma.recipe.findUnique({
-    where: { slug },
-    select: { favorite: true },
-  });
+  // Toggle in one database statement so concurrent requests cannot
+  // overwrite each other's read-then-write result.
+  const updatedRecipes = await prisma.$queryRaw<Array<{ favorite: boolean }>>`
+    UPDATE "Recipe"
+    SET "favorite" = NOT "favorite"
+    WHERE "slug" = ${slug}
+    RETURNING "favorite"
+  `;
 
-  if (!recipe) {
+  const updatedRecipe = updatedRecipes[0];
+
+  if (!updatedRecipe) {
     return NextResponse.json(
       { error: "Recipe not found" },
-      { status: 404 },
+      { status: 404, headers: { "Cache-Control": "no-store" } },
     );
   }
 
-  const updatedRecipe = await prisma.recipe.update({
-    where: { slug },
-    data: {
-      favorite: !recipe.favorite,
-    },
-    select: { favorite: true },
-  });
-
-  return NextResponse.json({
-    favorite: updatedRecipe.favorite,
-  });
+  return NextResponse.json(
+    { favorite: updatedRecipe.favorite },
+    { headers: { "Cache-Control": "no-store" } },
+  );
 }

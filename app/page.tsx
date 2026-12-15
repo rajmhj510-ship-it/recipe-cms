@@ -29,6 +29,9 @@ export default async function Home() {
       slug: true,
       image: true,
       category: { select: { name: true } },
+      ingredientSections: {
+        select: { items: { select: { text: true } } },
+      },
     },
     orderBy: { title: "asc" },
   });
@@ -53,7 +56,14 @@ export default async function Home() {
             Find simple, delicious recipes and discover your next favorite meal.
           </p>
           <div className="mt-6 sm:mt-8">
-            <HomeSearch recipes={searchRecipes} />
+            <HomeSearch
+              recipes={searchRecipes.map((recipe) => ({
+                ...recipe,
+                ingredientSearchText: recipe.ingredientSections
+                  .flatMap((section) => section.items.map((item) => item.text))
+                  .join(" "),
+              }))}
+            />
           </div>
         </div>
       </section>

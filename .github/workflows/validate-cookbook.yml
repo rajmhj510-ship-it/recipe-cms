@@ -1,0 +1,44 @@
+name: Validate cookbook content
+
+on:
+  push:
+    branches:
+      - feat/strict-recipe-content-validation
+    paths:
+      - "content/cookbook/data/**/*.json"
+      - "public/cookbook/images/**"
+      - "scripts/validate-cookbook.mjs"
+      - "scripts/test-validate-cookbook.mjs"
+      - ".github/workflows/validate-cookbook.yml"
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "content/cookbook/data/**/*.json"
+      - "public/cookbook/images/**"
+      - "scripts/validate-cookbook.mjs"
+      - "scripts/test-validate-cookbook.mjs"
+      - ".github/workflows/validate-cookbook.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate recipes and image references
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Validate cookbook JSON and images
+        run: node scripts/validate-cookbook.mjs
+
+      - name: Test validator failure cases
+        run: node scripts/test-validate-cookbook.mjs

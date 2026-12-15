@@ -8,8 +8,17 @@
     "start": "next start",
     "lint": "eslint",
     "generate:cookbook-images": "node scripts/generate-cookbook-image-manifest.mjs",
-    "cookbook:estimate-times": "node scripts/estimate-recipe-times.mjs",
-    "test:recipe-time-estimator": "node scripts/test-estimate-recipe-times.mjs"
+    "typecheck": "tsc --noEmit",
+    "cookbook:validate": "node scripts/validate-cookbook.mjs",
+    "cookbook:fix": "node scripts/validate-cookbook.mjs --fix",
+    "test:cookbook-validator": "node scripts/test-validate-cookbook.mjs",
+    "test:production-migration-retry": "node scripts/test-production-migration-retry.mjs",
+    "test:recipe-import": "node scripts/test-import-recipes.integration.mjs",
+    "test:recipe-time-estimator": "node scripts/test-estimate-recipe-times.mjs",
+    "test:recipe-duplicate-audit": "node scripts/test-recipe-duplicate-audit.mjs",
+    "audit:cookbook-images": "node scripts/audit-cookbook-images.mjs",
+    "test:cookbook-image-audit": "node scripts/test-cookbook-image-audit.mjs",
+    "cookbook:estimate-times": "node scripts/estimate-recipe-times.mjs"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",

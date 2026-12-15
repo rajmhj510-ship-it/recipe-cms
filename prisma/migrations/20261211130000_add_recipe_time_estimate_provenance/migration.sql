@@ -1,0 +1,2 @@
+ALTER TABLE "Recipe"
+ADD COLUMN "timeIsEstimated" BOOLEAN NOT NULL DEFAULT false;

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import type { Metadata } from "next";
 import { cookies } from "next/headers";
 import { prisma } from "../../../lib/prisma";
@@ -14,6 +14,17 @@ import RecipeImage from "../../components/RecipeImage";
 type RecipePageProps = {
   params: Promise<{ slug: string }>;
 };
+
+function normalizeRecipeSlug(value: string) {
+  return value
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim()
+    .replace(/['’]/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
 
 function minutesToIsoDuration(minutes: number | null): string | undefined {
   return minutes === null ? undefined : `PT${minutes}M`;
@@ -60,7 +71,39 @@ export default async function RecipePage({ params }: RecipePageProps) {
     },
   });
 
-  if (!recipe) notFound();
+  if (!recipe) {
+    // Older imports used ASCII-only slugging and could split accented names.
+    // Resolve a normalized title to the existing canonical record instead
+    // of leaving a valid recipe title at a 404 URL.
+    const candidates = await prisma.recipe.findMany({
+      select: { title: true, slug: true, githubId: true, createdAt: true },
+    });
+    const matches = candidates.filter(
+      (candidate) => normalizeRecipeSlug(candidate.title) === slug,
+    );
+    const canonical =
+      matches.find((candidate) => candidate.githubId !== null) ??
+      matches.sort((a, b) => a.createdAt.getTime() - b.createdAt.getTime())[0];
+
+    if (canonical) redirect(`/recipes/${canonical.slug}`);
+    notFound();
+  }
+
+  if (recipe.githubId === null) {
+    // Duplicate imports without a source ID should resolve to the original
+    // source-linked recipe, preserving the established public URL.
+    const siblings = await prisma.recipe.findMany({
+      where: { title: { equals: recipe.title, mode: "insensitive" } },
+      select: { slug: true, githubId: true, createdAt: true },
+      orderBy: { createdAt: "asc" },
+    });
+    const canonical =
+      siblings.find((sibling) => sibling.githubId !== null) ?? siblings[0];
+
+    if (canonical && canonical.slug !== slug) {
+      redirect(`/recipes/${canonical.slug}`);
+    }
+  }
 
   const relatedRecipes = await prisma.recipe.findMany({
     where: {
@@ -77,16 +120,22 @@ export default async function RecipePage({ params }: RecipePageProps) {
       ? recipe.prepTime + recipe.cookTime
       : null;
 
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://rcms26.vercel.app";
+  const absoluteRecipeImage = recipe.image
+    ? new URL(recipe.image, siteUrl).toString()
+    : undefined;
+
   const recipeJsonLd = {
     "@context": "https://schema.org",
     "@type": "Recipe",
     name: recipe.title,
     description: recipe.description || undefined,
-    image: recipe.image ? [recipe.image] : undefined,
+    image: absoluteRecipeImage ? [absoluteRecipeImage] : undefined,
     recipeCategory: recipe.category?.name || undefined,
-    prepTime: minutesToIsoDuration(recipe.prepTime),
-    cookTime: minutesToIsoDuration(recipe.cookTime),
-    totalTime: totalTime !== null ? `PT${totalTime}M` : undefined,
+    // Estimated durations are useful to readers but are not represented as verified structured data.
+    prepTime: recipe.timeIsEstimated ? undefined : minutesToIsoDuration(recipe.prepTime),
+    cookTime: recipe.timeIsEstimated ? undefined : minutesToIsoDuration(recipe.cookTime),
+    totalTime: !recipe.timeIsEstimated && totalTime !== null ? `PT${totalTime}M` : undefined,
     recipeYield: recipe.servings ? `${recipe.servings} servings` : undefined,
     recipeIngredient: recipe.ingredientSections.flatMap((section) =>
       section.items.map((item) => item.text)
@@ -102,7 +151,9 @@ export default async function RecipePage({ params }: RecipePageProps) {
       <main className="min-h-screen bg-gray-50 print:min-h-0 print:bg-white">
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(recipeJsonLd) }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(recipeJsonLd).replace(/</g, "\\u003c"),
+          }}
         />
         <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-10 print:max-w-none print:px-0 print:py-0">
           <Link href="/recipes" className="inline-flex items-center gap-2 text-sm font-semibold text-orange-600 hover:text-orange-700 print:hidden">
@@ -135,6 +186,18 @@ export default async function RecipePage({ params }: RecipePageProps) {
               </div>
 
               <div className="mt-8 grid gap-3 sm:grid-cols-3 print:hidden">
+                {recipe.time?.trim() && (
+                  <div className="rounded-2xl bg-orange-50 p-5">
+                    <p className="text-sm font-medium text-gray-500">Time</p>
+                    <p className="mt-1 text-xl font-bold text-gray-900">{recipe.time}</p>
+                  </div>
+                )}
+                {recipe.difficulty?.trim() && (
+                  <div className="rounded-2xl bg-orange-50 p-5">
+                    <p className="text-sm font-medium text-gray-500">Difficulty</p>
+                    <p className="mt-1 text-xl font-bold text-gray-900">{recipe.difficulty}</p>
+                  </div>
+                )}
                 {recipe.prepTime !== null && (
                   <div className="rounded-2xl bg-orange-50 p-5">
                     <p className="text-sm font-medium text-gray-500">Prep Time{recipe.timeIsEstimated ? " (estimated)" : ""}</p>
@@ -144,12 +207,12 @@ export default async function RecipePage({ params }: RecipePageProps) {
                 {recipe.cookTime !== null && (
                   <div className="rounded-2xl bg-orange-50 p-5">
                     <p className="text-sm font-medium text-gray-500">Cook Time{recipe.timeIsEstimated ? " (estimated)" : ""}</p>
-                    <p className="mt-1 text-xl font-bold text-gray-900">{recipe.cookTime} min</p>
+                    <p className="mt-1 text-xl font-bold text-gray-900">{recipe.cookTime === 0 ? "No cooking required" : recipe.cookTime + " min"}</p>
                   </div>
                 )}
                 {totalTime !== null && (
                   <div className="rounded-2xl bg-orange-50 p-5">
-                    <p className="text-sm font-medium text-gray-500">Total Time</p>
+                    <p className="text-sm font-medium text-gray-500">Prep + Cook{recipe.timeIsEstimated ? " (estimated)" : ""}</p>
                     <p className="mt-1 text-xl font-bold text-gray-900">{totalTime} min</p>
                   </div>
                 )}

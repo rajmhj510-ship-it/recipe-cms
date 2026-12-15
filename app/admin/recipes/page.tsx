@@ -28,6 +28,7 @@ type AdminRecipesPageProps = {
   searchParams: Promise<{
     q?: string;
     category?: string;
+    page?: string;
   }>;
 };
 
@@ -39,39 +40,44 @@ export default async function AdminRecipesPage({
   const params = await searchParams;
   const query = (params.q || "").trim();
   const categoryFilter = (params.category || "").trim();
+  const requestedPage = Number(params.page || "1");
+  const pageSize = 50;
+  const requestedPageNumber = Number.isSafeInteger(requestedPage) && requestedPage > 0
+    ? requestedPage
+    : 1;
 
+  const where = {
+    ...(query
+      ? {
+          OR: [
+            { title: { contains: query, mode: "insensitive" as const } },
+            { slug: { contains: query, mode: "insensitive" as const } },
+            { description: { contains: query, mode: "insensitive" as const } },
+          ],
+        }
+      : {}),
+    ...(categoryFilter
+      ? {
+          category: {
+            slug: categoryFilter,
+          },
+        }
+      : {}),
+  };
+
+  const totalRecipes = await prisma.recipe.count({ where });
+  const totalPages = Math.max(1, Math.ceil(totalRecipes / pageSize));
+  const currentPage = Math.min(requestedPageNumber, totalPages);
   const [recipes, categoryOptions] = await Promise.all([
     prisma.recipe.findMany({
-      where: {
-        ...(query
-          ? {
-              OR: [
-                { title: { contains: query, mode: "insensitive" } },
-                { slug: { contains: query, mode: "insensitive" } },
-                {
-                  description: {
-                    contains: query,
-                    mode: "insensitive",
-                  },
-                },
-              ],
-            }
-          : {}),
-        ...(categoryFilter
-          ? {
-              category: {
-                slug: categoryFilter,
-              },
-            }
-          : {}),
-      },
-      include: {
-        category: true,
-      },
+      where,
+      include: { category: true },
       orderBy: [
         { category: { name: "asc" } },
         { title: "asc" },
       ],
+      skip: (currentPage - 1) * pageSize,
+      take: pageSize,
     }),
     prisma.category.findMany({
       orderBy: { name: "asc" },
@@ -116,10 +122,21 @@ export default async function AdminRecipesPage({
               Recipe Management
             </h1>
             <p className="mt-1 text-gray-600">
-              {recipes.length} matching {recipes.length === 1 ? "recipe" : "recipes"} across{" "}
-              {categories.length} {categories.length === 1 ? "category" : "categories"}
+              {totalRecipes} matching {totalRecipes === 1 ? "recipe" : "recipes"}
+              {totalRecipes > 0 && (
+                <span className="block text-sm text-gray-500">
+                  Showing {(currentPage - 1) * pageSize + 1}–{Math.min(currentPage * pageSize, totalRecipes)}
+                </span>
+              )}
             </p>
           </div>
+
+          <Link
+            href="/admin/recipes/bulk"
+            className="inline-flex items-center justify-center rounded-xl border border-gray-300 px-5 py-3 font-semibold text-gray-700 transition hover:bg-gray-50"
+          >
+            Bulk Actions
+          </Link>
 
           <Link
             href="/admin/recipes/new"
@@ -309,6 +326,30 @@ export default async function AdminRecipesPage({
               </CategorySection>
             ))}
           </div>
+        )}
+
+        {totalPages > 1 && (
+          <nav aria-label="Recipe list pages" className="mt-8 flex items-center justify-between rounded-xl border border-gray-200 bg-white px-4 py-3">
+            <Link
+              href={`/admin/recipes?${[query ? `q=${encodeURIComponent(query)}` : "", categoryFilter ? `category=${encodeURIComponent(categoryFilter)}` : "", `page=${Math.max(1, currentPage - 1)}`].filter(Boolean).join("&")}`}
+              aria-disabled={currentPage === 1}
+              tabIndex={currentPage === 1 ? -1 : undefined}
+              className={currentPage === 1 ? "pointer-events-none rounded-lg border border-gray-200 px-4 py-2 text-sm text-gray-400" : "rounded-lg border border-gray-300 px-4 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50"}
+            >
+              Previous
+            </Link>
+            <p className="text-sm text-gray-600" aria-live="polite">
+              Page {currentPage} of {totalPages}
+            </p>
+            <Link
+              href={`/admin/recipes?${[query ? `q=${encodeURIComponent(query)}` : "", categoryFilter ? `category=${encodeURIComponent(categoryFilter)}` : "", `page=${Math.min(totalPages, currentPage + 1)}`].filter(Boolean).join("&")}`}
+              aria-disabled={currentPage === totalPages}
+              tabIndex={currentPage === totalPages ? -1 : undefined}
+              className={currentPage === totalPages ? "pointer-events-none rounded-lg border border-gray-200 px-4 py-2 text-sm text-gray-400" : "rounded-lg border border-gray-300 px-4 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50"}
+            >
+              Next
+            </Link>
+          </nav>
         )}
       </div>
     </main>

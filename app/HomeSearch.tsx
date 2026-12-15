@@ -10,6 +10,7 @@ type Recipe = {
   slug: string;
   image: string | null;
   category: { name: string } | null;
+  ingredientSearchText: string;
 };
 
 export default function HomeSearch({ recipes }: { recipes: Recipe[] }) {
@@ -27,6 +28,7 @@ export default function HomeSearch({ recipes }: { recipes: Recipe[] }) {
       else if (title.includes(query)) score += 60;
 
       if (category.includes(query)) score += 30;
+      if (recipe.ingredientSearchText.toLowerCase().includes(query)) score += 20;
 
       return { recipe, score };
     })
@@ -56,7 +58,7 @@ export default function HomeSearch({ recipes }: { recipes: Recipe[] }) {
           name="search"
           value={search}
           onChange={(event) => setSearch(event.target.value)}
-          placeholder="Search recipes..."
+          placeholder="Search recipes or ingredients..."
           autoComplete="off"
           enterKeyHint="search"
           className="min-w-0 flex-1 px-5 py-4 text-gray-900 outline-none sm:px-6"

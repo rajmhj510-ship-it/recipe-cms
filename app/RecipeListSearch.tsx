@@ -4,6 +4,8 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import RecipeImage from "./components/RecipeImage";
 
+const PAGE_SIZE = 18;
+
 type Recipe = {
   id: number;
   title: string;
@@ -15,6 +17,7 @@ type Recipe = {
   timeIsEstimated: boolean;
   difficulty: string | null;
   category: { name: string } | null;
+  ingredientSections: { items: { text: string }[] }[];
 };
 
 export default function RecipeListSearch({
@@ -27,6 +30,7 @@ export default function RecipeListSearch({
   const [search, setSearch] = useState(initialSearch);
   const [difficulty, setDifficulty] = useState("all");
   const [sort, setSort] = useState("newest");
+  const [currentPage, setCurrentPage] = useState(1);
   const query = search.trim().toLowerCase();
 
   const filteredRecipes = useMemo(() => {
@@ -35,7 +39,10 @@ export default function RecipeListSearch({
         !query ||
         recipe.title.toLowerCase().includes(query) ||
         recipe.description?.toLowerCase().includes(query) ||
-        recipe.category?.name.toLowerCase().includes(query);
+        recipe.category?.name.toLowerCase().includes(query) ||
+        recipe.ingredientSections.some((section) =>
+          section.items.some((item) => item.text.toLowerCase().includes(query)),
+        );
 
       const matchesDifficulty =
         difficulty === "all" ||
@@ -48,13 +55,13 @@ export default function RecipeListSearch({
       if (sort === "title") return a.title.localeCompare(b.title);
       if (sort === "time") {
         const aTime =
-          a.prepTime !== null && a.cookTime !== null
-            ? a.prepTime + a.cookTime
-            : null;
+          a.prepTime === null && a.cookTime === null
+            ? null
+            : (a.prepTime ?? 0) + (a.cookTime ?? 0);
         const bTime =
-          b.prepTime !== null && b.cookTime !== null
-            ? b.prepTime + b.cookTime
-            : null;
+          b.prepTime === null && b.cookTime === null
+            ? null
+            : (b.prepTime ?? 0) + (b.cookTime ?? 0);
 
         if (aTime === null && bTime === null) {
           return a.title.localeCompare(b.title);
@@ -67,6 +74,13 @@ export default function RecipeListSearch({
     });
   }, [recipes, query, difficulty, sort]);
 
+  const pageCount = Math.max(1, Math.ceil(filteredRecipes.length / PAGE_SIZE));
+  const safeCurrentPage = Math.min(currentPage, pageCount);
+  const pageStart = (safeCurrentPage - 1) * PAGE_SIZE;
+  const visibleRecipes = filteredRecipes.slice(pageStart, pageStart + PAGE_SIZE);
+  const firstVisible = filteredRecipes.length === 0 ? 0 : pageStart + 1;
+  const lastVisible = Math.min(pageStart + PAGE_SIZE, filteredRecipes.length);
+
   return (
     <div>
       <div className="mb-8 rounded-2xl bg-white p-4 shadow-sm sm:p-5">
@@ -74,8 +88,11 @@ export default function RecipeListSearch({
           <input
             type="search"
             value={search}
-            onChange={(event) => setSearch(event.target.value)}
-            placeholder="Search recipes..."
+            onChange={(event) => {
+              setSearch(event.target.value);
+              setCurrentPage(1);
+            }}
+            placeholder="Search recipes, descriptions, or ingredients..."
             autoComplete="off"
             className="w-full rounded-xl border border-gray-200 bg-white px-5 py-4 text-gray-900 shadow-sm outline-none transition focus:border-orange-500 focus:ring-2 focus:ring-orange-100"
             aria-label="Search recipes"
@@ -83,7 +100,10 @@ export default function RecipeListSearch({
 
           <select
             value={difficulty}
-            onChange={(event) => setDifficulty(event.target.value)}
+            onChange={(event) => {
+              setDifficulty(event.target.value);
+              setCurrentPage(1);
+            }}
             className="rounded-xl border border-gray-200 bg-white px-4 py-3 text-sm font-semibold text-gray-700 outline-none transition focus:border-orange-500 focus:ring-2 focus:ring-orange-100"
             aria-label="Filter by difficulty"
           >
@@ -95,7 +115,10 @@ export default function RecipeListSearch({
 
           <select
             value={sort}
-            onChange={(event) => setSort(event.target.value)}
+            onChange={(event) => {
+              setSort(event.target.value);
+              setCurrentPage(1);
+            }}
             className="rounded-xl border border-gray-200 bg-white px-4 py-3 text-sm font-semibold text-gray-700 outline-none transition focus:border-orange-500 focus:ring-2 focus:ring-orange-100"
             aria-label="Sort recipes"
           >
@@ -105,8 +128,9 @@ export default function RecipeListSearch({
           </select>
         </div>
 
-        <p className="mt-3 text-sm text-gray-500">
-          Showing {filteredRecipes.length} {filteredRecipes.length === 1 ? "recipe" : "recipes"}
+        <p className="mt-3 text-sm text-gray-500" aria-live="polite">
+          Showing {firstVisible}–{lastVisible} of {filteredRecipes.length}{" "}
+          {filteredRecipes.length === 1 ? "recipe" : "recipes"}
         </p>
       </div>
 
@@ -118,39 +142,68 @@ export default function RecipeListSearch({
           </p>
         </div>
       ) : (
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {filteredRecipes.map((recipe) => (
-            <Link
-              key={recipe.id}
-              href={"/recipes/" + recipe.slug}
-              className="group block overflow-hidden rounded-xl bg-white shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-lg"
+        <>
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {visibleRecipes.map((recipe) => (
+              <Link
+                key={recipe.id}
+                href={"/recipes/" + recipe.slug}
+                className="group block overflow-hidden rounded-xl bg-white shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-lg"
+              >
+                <RecipeImage src={recipe.image} alt={recipe.title} width={800} height={600} className="h-56 w-full object-cover" />
+                <div className="p-6">
+                  <div className="flex items-center justify-between gap-3">
+                    {recipe.category ? (
+                      <p className="text-sm font-medium text-orange-600">{recipe.category.name}</p>
+                    ) : (
+                      <span />
+                    )}
+                    {recipe.difficulty && (
+                      <span className="rounded-full bg-gray-100 px-2.5 py-1 text-xs font-semibold capitalize text-gray-600">
+                        {recipe.difficulty.toLowerCase()}
+                      </span>
+                    )}
+                  </div>
+                  <h2 className="mt-2 text-xl font-bold text-gray-900">{recipe.title}</h2>
+                  {recipe.description && (
+                    <p className="mt-2 line-clamp-3 text-sm text-gray-600">{recipe.description}</p>
+                  )}
+                  <div className="mt-4 flex gap-4 text-sm text-gray-500">
+                    {recipe.prepTime !== null && <span>Prep{recipe.timeIsEstimated ? " (estimated)" : ""}: {recipe.prepTime} min</span>}
+                    {recipe.cookTime !== null && <span>Cook{recipe.timeIsEstimated ? " (estimated)" : ""}: {recipe.cookTime} min</span>}
+                  </div>
+                </div>
+              </Link>
+            ))}
+          </div>
+
+          {pageCount > 1 && (
+            <nav
+              aria-label="Recipe list pages"
+              className="mt-10 flex flex-wrap items-center justify-center gap-2"
             >
-              <RecipeImage src={recipe.image} alt={recipe.title} width={800} height={600} className="h-56 w-full object-cover" />
-              <div className="p-6">
-                <div className="flex items-center justify-between gap-3">
-                  {recipe.category ? (
-                    <p className="text-sm font-medium text-orange-600">{recipe.category.name}</p>
-                  ) : (
-                    <span />
-                  )}
-                  {recipe.difficulty && (
-                    <span className="rounded-full bg-gray-100 px-2.5 py-1 text-xs font-semibold capitalize text-gray-600">
-                      {recipe.difficulty.toLowerCase()}
-                    </span>
-                  )}
-                </div>
-                <h2 className="mt-2 text-xl font-bold text-gray-900">{recipe.title}</h2>
-                {recipe.description && (
-                  <p className="mt-2 line-clamp-3 text-sm text-gray-600">{recipe.description}</p>
-                )}
-                <div className="mt-4 flex gap-4 text-sm text-gray-500">
-                  {recipe.prepTime !== null && <span>Prep{recipe.timeIsEstimated ? " (est.)" : ""}: {recipe.prepTime} min</span>}
-                  {recipe.cookTime !== null && <span>Cook{recipe.timeIsEstimated ? " (est.)" : ""}: {recipe.cookTime} min</span>}
-                </div>
-              </div>
-            </Link>
-          ))}
-        </div>
+              <button
+                type="button"
+                onClick={() => setCurrentPage((page) => Math.max(1, page - 1))}
+                disabled={safeCurrentPage === 1}
+                className="rounded-full border border-gray-200 bg-white px-4 py-2 text-sm font-semibold text-gray-700 transition hover:border-orange-300 hover:text-orange-700 disabled:cursor-not-allowed disabled:opacity-40"
+              >
+                Previous
+              </button>
+              <span className="px-3 text-sm font-medium text-gray-600" aria-live="polite">
+                Page {safeCurrentPage} of {pageCount}
+              </span>
+              <button
+                type="button"
+                onClick={() => setCurrentPage((page) => Math.min(pageCount, page + 1))}
+                disabled={safeCurrentPage === pageCount}
+                className="rounded-full border border-gray-200 bg-white px-4 py-2 text-sm font-semibold text-gray-700 transition hover:border-orange-300 hover:text-orange-700 disabled:cursor-not-allowed disabled:opacity-40"
+              >
+                Next
+              </button>
+            </nav>
+          )}
+        </>
       )}
     </div>
   );
