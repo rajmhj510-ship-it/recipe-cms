@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
-const root = path.resolve(process.cwd(), "content/cookbook/data");
+const root = path.resolve(process.env.COOKBOOK_DATA_DIR ?? path.join(process.cwd(), "content/cookbook/data"));
 const files = [];
 function visit(dir) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -27,13 +27,22 @@ for (const file of files) {
       !Array.isArray(value.instruction)) continue;
 
   recipes++;
+  const isEstimated = value.timeIsEstimated === true;
+  const hasPrepTime = Number.isInteger(value.prepTime) && value.prepTime >= 0;
+  const hasCookTime = Number.isInteger(value.cookTime) && value.cookTime >= 0;
+
   for (const key of ["prepTime", "cookTime"]) {
+    const missingEstimatedValue = isEstimated && (value[key] === undefined || value[key] === null);
+    if (missingEstimatedValue) continue;
     if (!Number.isInteger(value[key]) || value[key] < 0) {
-      errors.push(path.relative(process.cwd(), file) + ": " + key + " must be a non-negative integer");
+      errors.push(path.relative(process.cwd(), file) + ": " + key + " must be a non-negative integer when present");
     }
   }
-  if (value.timeIsEstimated !== true && (!Number.isInteger(value.prepTime) || !Number.isInteger(value.cookTime))) {
-    errors.push(path.relative(process.cwd(), file) + ": incomplete estimated timing metadata");
+
+  if (isEstimated && !hasPrepTime && !hasCookTime) {
+    errors.push(path.relative(process.cwd(), file) + ": estimated timing must include at least one supported duration");
+  } else if (!isEstimated && (!hasPrepTime || !hasCookTime)) {
+    errors.push(path.relative(process.cwd(), file) + ": editor-entered timing requires both prepTime and cookTime");
   }
 }
 
