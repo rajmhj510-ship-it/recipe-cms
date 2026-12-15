@@ -69,6 +69,13 @@ export default function AuthForm({ mode }: AuthFormProps) {
             <label htmlFor="member-password" className="mb-2 block text-sm font-semibold text-gray-700">Password</label>
             <input id="member-password" type="password" autoComplete={isSignUp ? "new-password" : "current-password"} minLength={isSignUp ? 8 : undefined} required value={password} onChange={(event) => setPassword(event.target.value)} className="w-full rounded-xl border border-gray-300 px-4 py-3 text-gray-900 outline-none transition focus:border-orange-500 focus:ring-2 focus:ring-orange-100" />
             {isSignUp && <p className="mt-1.5 text-xs text-gray-500">Use at least 8 characters.</p>}
+            {!isSignUp && (
+              <div className="mt-2 text-right">
+                <Link href="/auth/forgot-password" className="text-sm font-semibold text-orange-700 hover:text-orange-800">
+                  Forgot password?
+                </Link>
+              </div>
+            )}
           </div>
 
           {error && <p role="alert" className="rounded-xl bg-red-50 px-4 py-3 text-sm text-red-700">{error}</p>}
