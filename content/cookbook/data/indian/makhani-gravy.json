@@ -2,10 +2,9 @@
   "id": 406,
   "title": "Makhani Gravy",
   "category": "Indian",
-  "time": "",
+  "time": "1 hr 15 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/makhani-gravy.jpg",
-
   "ingredients": [
     {
       "title": "Base Cooking",
@@ -40,7 +39,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Heat & Temper",
@@ -71,7 +69,7 @@
       "title": "4. Blend to Silk",
       "steps": [
         "Remove whole spices if desired.",
-        "Allow the mixture to cool slightly.",
+        "Allow the mixture to cool until it is no longer steaming heavily before blending. Blend hot liquids in small batches, never filling the jar more than halfway; vent the lid according to the blender manufacturer's instructions and cover with a folded towel.",
         "Blend into a very smooth puree.",
         "For a restaurant-quality finish, strain through a fine sieve or chinois."
       ]
@@ -95,15 +93,15 @@
       ]
     }
   ],
-
   "chefTips": [
     "Tomato quality is crucial; use ripe, naturally sweet tomatoes for the best flavor.",
     "Avoid boiling the gravy after adding cream to prevent splitting.",
     "Straining the blended gravy creates an exceptionally smooth restaurant-style texture.",
     "Cashews provide body and richness without needing excessive cream.",
-    "Store refrigerated for up to 4 days in an airtight container.",
-    "Freeze in portions for up to 2 months.",
+    "Cool the gravy promptly in shallow containers, refrigerate covered and use within 3–4 days, or freeze in portions. Reheat until steaming hot throughout.",
+    "Freeze in clearly labelled portions and thaw in the refrigerator before reheating thoroughly.",
     "Use as a base for Butter Chicken, Paneer Makhani, Butter Paneer Masala, Dal Makhani, or vegetable makhani curries.",
     "For extra richness, finish with a touch of butter and cream just before service."
-  ]
+  ],
+  "description": "Makhani gravy is a smooth, mildly sweet Indian tomato and cashew sauce enriched with butter, cream and dried fenugreek leaves. It works as a base for paneer, vegetables or chicken curries. Simmer the tomatoes until fully softened, then blend and strain for a silky finish."
 }
