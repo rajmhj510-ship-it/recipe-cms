@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import { authClient } from "@/lib/auth/client";
 
 type PasswordRecoveryFormProps = { mode: "request" | "reset" };
@@ -29,7 +29,7 @@ export default function PasswordRecoveryForm({ mode }: PasswordRecoveryFormProps
     window.history.replaceState(null, "", window.location.pathname);
   }, [isReset]);
 
-  async function requestReset(event: React.FormEvent<HTMLFormElement>) {
+  async function requestReset(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     setBusy(true);
     setError("");
@@ -51,7 +51,7 @@ export default function PasswordRecoveryForm({ mode }: PasswordRecoveryFormProps
     }
   }
 
-  async function resetPassword(event: React.FormEvent<HTMLFormElement>) {
+  async function resetPassword(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     setError("");
     setMessage("");
@@ -95,7 +95,7 @@ export default function PasswordRecoveryForm({ mode }: PasswordRecoveryFormProps
             : "Enter your account email and we will send a password reset link if an account exists."}
         </p>
 
-        {(!isReset || (token && !invalidToken)) && (
+        {(!isReset || (token && !invalidToken && !message)) && (
           <form onSubmit={isReset ? resetPassword : requestReset} className="mt-8 space-y-5">
             {!isReset ? (
               <div>
@@ -152,7 +152,7 @@ export default function PasswordRecoveryForm({ mode }: PasswordRecoveryFormProps
             )}
 
             {error && <p role="alert" className="rounded-xl bg-red-50 px-4 py-3 text-sm text-red-700">{error}</p>}
-            {message && <p role="status" className="rounded-xl bg-green-50 px-4 py-3 text-sm text-green-800">{message}</p>}
+            {message && !isReset && <p role="status" className="rounded-xl bg-green-50 px-4 py-3 text-sm text-green-800">{message}</p>}
 
             <button
               type="submit"
