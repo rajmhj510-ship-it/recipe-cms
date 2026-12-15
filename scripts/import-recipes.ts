@@ -167,7 +167,6 @@ async function main() {
         existing =
           titleMatches.find((match) => sourceId !== undefined && match.githubId === sourceId) ??
           titleMatches.find((match) => match.githubId === null) ??
-          titleMatches[0] ??
           null;
       }
 
