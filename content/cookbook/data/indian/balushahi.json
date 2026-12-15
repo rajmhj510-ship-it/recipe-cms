@@ -1,13 +1,11 @@
 {
   "id": "525",
   "title": "Balushahi",
-  "description": "Balushahi is a classic North Indian mithai known for its crisp, flaky layers, rich ghee flavor, soft interior, and delicate sugar glaze. The authentic texture comes from a short, lightly mixed dough, slow frying at a controlled temperature, and coating in properly cooked one-string sugar syrup.",
-
+  "description": "Balushahi is a North Indian fried sweet with a crisp, flaky exterior and a tender centre, finished with a light sugar coating. Its characteristic texture comes from a lightly mixed, short dough and slow frying at a controlled temperature. This version uses yogurt and a small amount of raising agents for a gently layered result.",
   "category": "Indian",
   "time": "90 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/balushahi.jpg",
-
   "ingredients": [
     {
       "title": "For the Balushahi Dough",
@@ -47,7 +45,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Dough",
@@ -99,8 +96,8 @@
       "title": "Step 5 – Sugar Coating",
       "steps": [
         "Allow the fried Balushahi to cool and drain for several minutes before coating.",
-        "Keep the prepared syrup warm but not boiling, approximately 50–60°C.",
-        "Place the Balushahi into the warm syrup and gently turn each piece to coat it evenly.",
+        "Keep the syrup warm but not boiling. If it becomes too thick as it cools, warm it gently; avoid vigorous boiling after it reaches the target consistency.",
+        "Dip the fried balushahi briefly, turning once to coat. The exact soaking time depends on size and syrup thickness; remove when the surface is coated without allowing the pastry to become waterlogged.",
         "Allow the pieces to remain in the syrup for approximately 3–5 minutes rather than soaking them for a prolonged period.",
         "Remove and arrange the Balushahi on a clean tray without stacking.",
         "Allow the sugar coating to cool and crystallize naturally on the surface.",
@@ -117,7 +114,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -127,14 +123,13 @@
       "Balushahi is best enjoyed after the sugar coating has fully set and the exterior has become crisp."
     ]
   },
-
   "chefTips": [
     "Do not knead the dough. Overworking develops gluten and produces a hard, bready Balushahi instead of a flaky halwai-style texture.",
     "The correct moyan is essential. The flour and ghee mixture should hold together when squeezed before adding the liquid.",
     "Keep the dough soft and slightly rough; a smooth, elastic dough indicates excessive mixing.",
     "Fry slowly at approximately 140–150°C. Low-temperature frying cooks the center while developing the characteristic flaky exterior.",
     "Do not overcrowd the kadai, as this lowers the frying temperature and can make the Balushahi greasy.",
-    "Use bone-dry, properly measured ingredients and consistent 35–40 g portions for uniform commercial batches.",
+    "Use a consistent portion size and fry in batches. The listed 35–40 g portion is a guide; actual yield depends on the number and size of pieces shaped.",
     "For the sugar syrup, use only a small amount of lemon juice. Excess acid can make the coating sticky and interfere with the desired crystallization.",
     "Cook the syrup to one-string consistency. Thin syrup produces a wet glaze, while excessively thick syrup creates an overly heavy sugar shell.",
     "Keep the syrup warm rather than boiling when coating the fried Balushahi.",
