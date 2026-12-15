@@ -2,10 +2,9 @@
   "id": 701,
   "title": "Jhol Mo:Mo (Soup Mo:Mo)",
   "category": "Nepali",
-  "time": "45 min",
-  "difficulty": "",
+  "time": "30 min",
+  "difficulty": "Easy",
   "image": "assets/images/nepali/jhol-momo.jpg",
-
   "ingredients": [
     {
       "title": "For the Jhol (Soup Broth)",
@@ -23,11 +22,11 @@
         "Soy sauce – ½ tsp (optional, modern twist)",
         "Lemon juice – 1 tsp",
         "Fresh coriander – for garnish",
-        "Warm water or light chicken stock – 2 cups"
+        "Warm water or light chicken stock – 2 cups",
+        "Prepared steamed momos – 24 pieces (6 per serving; prepare separately using your preferred filling)"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Roast Base Ingredients",
@@ -73,7 +72,6 @@
       ]
     }
   ],
-
   "chefTips": [
     "Roasting sesame seeds and chilies deeply enhances flavor.",
     "Mustard oil gives authentic Nepali aroma—don’t skip if possible.",

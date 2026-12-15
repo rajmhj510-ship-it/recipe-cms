@@ -2,10 +2,9 @@
   "id": 702,
   "title": "Buff Steamed Mo:Mo",
   "category": "Nepali",
-  "time": "",
-  "difficulty": "",
+  "time": "1 hr 15 min",
+  "difficulty": "Medium",
   "image": "assets/images/nepali/buff-steamed-momo.jpg",
-
   "ingredients": [
     {
       "title": "Buff Filling",
@@ -39,7 +38,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Dough",
@@ -78,7 +76,6 @@
       ]
     }
   ],
-
   "chefTips": [
     "Keep dough stiff and roll wrappers fresh for best texture.",
     "Add a little water or stock in filling for juiciness.",
