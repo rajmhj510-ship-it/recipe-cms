@@ -1,13 +1,11 @@
 {
   "id": "508",
   "title": "Ragi Mudde (Finger Millet Balls)",
-  "description": "Cuisine: Indian (Karnataka Specialty)",
-
+  "description": "Ragi mudde are soft, wholesome balls made by cooking finger-millet flour with boiling water until it forms a smooth, firm dough. A staple in Karnataka, they are traditionally eaten with sambar, rasam or a spicy curry. Serve hot while the texture is soft.",
   "category": "Indian",
   "time": "20 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/ragi-mudde.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients",
@@ -27,7 +25,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Boil the water",
@@ -46,14 +43,14 @@
       "title": "3. Form the Mudde",
       "steps": [
         "Reduce the heat to low.",
-        "Gradually add the ragi flour into the boiling water while stirring continuously with a wooden spatula or whisk to avoid lumps.",
+        "Gradually add the ragi flour to the boiling water while stirring continuously with a sturdy wooden spatula to prevent lumps. Keep the heat low and stir until the mixture thickens.",
         "Cook on low heat for 2–3 minutes, stirring continuously."
       ]
     },
     {
       "title": "4. Steam & Cook Thoroughly",
       "steps": [
-        "Cover and allow the mixture to cook on low heat for 5–7 minutes, stirring occasionally.",
+        "Cover and cook over low heat for about 5–7 minutes, stirring occasionally and scraping the base. The flour must be thoroughly cooked and the mixture should form a cohesive dough.",
         "Add a little water if the mixture feels too thick or dry while stirring."
       ]
     },
@@ -72,9 +69,8 @@
       ]
     }
   ],
-
   "chefTips": [
-    "Consistency: The ragi dough should be soft but firm enough to hold shape. Too stiff → dry balls; too soft → sticky.",
+    "Aim for a soft but cohesive dough that holds its shape. Add hot water gradually if it is too stiff; cook a little longer if it is loose or tastes raw.",
     "Continuous stirring: Prevents lumps and ensures even cooking.",
     "Serving style: Traditionally, Mudde is served on a banana leaf with sides like sambar, rasam, or spiced chutney.",
     "Temperature: Serve hot – Ragi Mudde hardens as it cools."

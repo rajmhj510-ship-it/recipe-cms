@@ -3,8 +3,8 @@
   "title": "Rasam",
   "category": "Indian",
   "image": "assets/images/indian/rasam.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "40 min",
+  "difficulty": "Easy",
   "servings": "Serves: 3–4",
   "ingredients": [
     {
@@ -49,7 +49,7 @@
       "title": "Cook the Toor Dal",
       "steps": [
         "Rinse the toor dal thoroughly.",
-        "Pressure cook with enough water until completely soft, about 3–4 whistles.",
+        "Pressure-cook until the toor dal is completely soft, following the cooker manufacturer's instructions. Allow pressure to release safely, then mash the dal until smooth.",
         "Mash the cooked dal until smooth and set aside."
       ]
     },
@@ -107,7 +107,7 @@
     {
       "title": "Make Homemade Rasam Powder",
       "steps": [
-        "Dry roast coriander seeds, cumin seeds, black peppercorns, dry red chilies, and toor dal separately until fragrant.",
+        "Dry-roast the coriander seeds, cumin seeds, peppercorns, dried chilies and toor dal separately over low heat until aromatic; avoid scorching.",
         "Allow the roasted spices to cool completely.",
         "Grind them together into a fine or slightly coarse powder.",
         "Store the rasam powder in an airtight container and use as needed."
@@ -121,5 +121,6 @@
     "Dal: Use well-cooked and mashed toor dal for a smooth, lightly creamy body.",
     "Boiling: Avoid vigorously boiling the rasam for too long after adding the dal and spices; gentle simmering preserves the aroma.",
     "Serving: Rasam is best served piping hot with steamed rice or enjoyed as a light, spicy soup."
-  ]
+  ],
+  "description": "Rasam is a light, tangy South Indian soup made with tamarind, tomato, peppery rasam spices and a small amount of cooked toor dal. A fragrant tempering of mustard, cumin, curry leaves and optional garlic gives it its characteristic aroma. Serve with rice or sip it as a warming broth."
 }
