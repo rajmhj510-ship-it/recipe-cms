@@ -6,7 +6,6 @@
   "time": "100 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/chicken-shahi-korma.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken Marinade",
@@ -55,7 +54,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Marinating the Chicken",
@@ -101,7 +99,7 @@
       "title": "Step 6 – Slow Cooking the Korma",
       "steps": [
         "Pour in the fresh cream and milk, stirring gently to combine.",
-        "Cover and cook over low heat for about 20–25 minutes, or until the chicken is tender and cooked through.",
+        "Cover and cook gently over low heat for about 20–25 minutes, stirring occasionally and scraping the base so the nut paste does not catch. Check that the thickest chicken pieces reach 74°C and are tender; add a little hot water if the gravy thickens too much before the chicken is done.",
         "Stir occasionally to prevent the gravy from sticking to the bottom of the pan."
       ]
     },
@@ -120,7 +118,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -129,13 +126,12 @@
       "Mango lassi or sweet lime soda makes a refreshing accompaniment."
     ]
   },
-
   "chefTips": [
     "Use fresh whole spices for a more aromatic and authentic korma.",
     "Soak and grind raw cashews and melon seeds into a smooth paste for a rich, creamy gravy.",
     "Use thick, full-fat yogurt and fresh cream for the best texture.",
     "Caramelize the onions slowly without burning them; this is essential for the korma's depth of flavor.",
-    "Use pure rose water and real saffron for the most authentic royal aroma and flavor.",
+    "Use rose water sparingly; its strength varies by brand. Add a little at a time so it perfumes rather than overwhelms the korma.",
     "Bone-in chicken adds extra depth and richness to the gravy."
   ]
 }
