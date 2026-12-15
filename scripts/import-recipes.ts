@@ -96,6 +96,8 @@ async function main() {
   let pendingContent = 0;
   let planned = 0;
   let plannedImageUpdates = 0;
+  let linkedSourceIds = 0;
+  let plannedSourceLinks = 0;
 
   for (const file of files) {
     try {
@@ -154,7 +156,34 @@ async function main() {
         });
       }
 
+      if (!existing) {
+        // Older imports used inconsistent Unicode slug normalization. Match
+        // an exact title before creating a duplicate, preferring an unlinked
+        // legacy row so its stable public URL can be retained.
+        const titleMatches = await prisma.recipe.findMany({
+          where: { title: { equals: title, mode: "insensitive" } },
+          orderBy: { createdAt: "asc" },
+        });
+        existing =
+          titleMatches.find((match) => sourceId !== undefined && match.githubId === sourceId) ??
+          titleMatches.find((match) => match.githubId === null) ??
+          titleMatches[0] ??
+          null;
+      }
+
       if (existing) {
+        if (existing.githubId === null && sourceId !== undefined) {
+          if (applyChanges) {
+            await prisma.recipe.update({
+              where: { id: existing.id },
+              data: { githubId: sourceId },
+            });
+            linkedSourceIds++;
+          } else {
+            plannedSourceLinks++;
+          }
+        }
+
         const sourceImage =
           typeof recipe.image === "string" ? recipe.image : undefined;
         const isRemoteImage = /^https?:\/\//i.test(sourceImage ?? "");
@@ -405,6 +434,8 @@ async function main() {
   console.log(`Pending content review: ${pendingContent}`);
   console.log(`Would import: ${planned}`);
   console.log(`Image updates planned: ${plannedImageUpdates}`);
+  console.log(`Legacy source IDs linked: ${linkedSourceIds}`);
+  console.log(`Source ID links planned: ${plannedSourceLinks}`);
   if (!applyChanges) console.log("No database changes were made.");
   if (failed > 0) process.exitCode = 1;
 }
