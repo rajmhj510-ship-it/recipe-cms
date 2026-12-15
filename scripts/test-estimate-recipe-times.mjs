@@ -209,6 +209,12 @@ recipes.push(
     ingredients: [{ items: ["stock"] }],
     instruction: [{ title: "Prepare the Stock", steps: ["Simmer uncovered for about 1 hour."] }],
   },
+  {
+    id: 27,
+    title: "Pan-fried fish cooked on each side",
+    ingredients: [{ items: ["fish"] }],
+    instruction: [{ title: "Cooking", steps: ["Pan-fry the fish for 4–5 minutes per side until golden."] }],
+  },
 );
 
 for (const [index, recipe] of recipes.entries()) {
@@ -348,10 +354,15 @@ try {
   assert.equal(simmerUncovered.prepTime, undefined);
   assert.equal(simmerUncovered.cookTime, 60, "uncovered simmering remains active cooking");
 
+  const fishPerSide = JSON.parse(readFileSync(path.join(data, "26.json"), "utf8"));
+  assert.equal(fishPerSide.prepTime, undefined);
+  assert.equal(fishPerSide.cookTime, 9, "a duration stated per side counts both sides");
+
   console.log("PASS: explicit prep and cooking durations are classified.");
   console.log("PASS: untimed cooking methods do not receive invented durations.");
   console.log("PASS: passive proofing, marinating, resting, setting, freezing, hanging, air-drying, room-temperature, and dehydration time are excluded.");
   console.log("PASS: active prep before passive resting is retained, while stirring alone is not classified as prep.");
+  console.log("PASS: per-side cooking durations count both sides.");
   console.log("PASS: unclassified durations are ignored rather than guessed.");
   console.log("PASS: editor-entered timing values and provenance are preserved.");
 } finally {
