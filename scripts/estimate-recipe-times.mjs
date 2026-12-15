@@ -31,7 +31,9 @@ function timedSteps(text,sectionTitle="",previousStep=""){
  for(const match of text.matchAll(durationPattern)){
   const amount=match[2]?(Number(match[1])+Number(match[2]))/2:Number(match[1]);
   const unit=match[3].toLowerCase();
-  const minutes=/^(hours?|hrs?|hr|h)$/.test(unit)?Math.round(amount*60):Math.round(amount);
+  const baseMinutes=/^(hours?|hrs?|hr|h)$/.test(unit)?Math.round(amount*60):Math.round(amount);
+  const suffix=text.slice(match.index+match[0].length);
+  const minutes=/^\\s*(?:(?:per|each)\\s+side|on\\s+each\\s+side)\\b/i.test(suffix)?baseMinutes*2:baseMinutes;
   if(!Number.isFinite(minutes)||minutes<1||minutes>1440)continue;
   entries.push({minutes,kind:classifyDuration(context,match.index+durationOffset,activeCueOffset)});
  }
