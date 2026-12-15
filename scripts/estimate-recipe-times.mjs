@@ -5,13 +5,13 @@ const write=process.argv.includes("--write");
 const refreshEstimates=process.argv.includes("--refresh-estimates");
 const durationPattern=/(\d+(?:\.\d+)?)(?:\s*[-–]\s*(\d+(?:\.\d+)?))?\s*(hours?|hrs?|hr|h|minutes?|mins?|min|m)\b/gi;
 const heatPattern=/\b(bake|roast|fry|deep[- ]?fry|simmer|boil|grill|broil|steam|poach|sear|saute|sauté|toast|cook|pressure cook|air[- ]?fry|microwave)\b/gi;
-const prepPattern=/\b(prepare|mix|knead|chop|dice|slice|grate|peel|whisk|blend|combine|toss|assemble|shape|fold|beat|grind|mince|crush|cut)\b/gi;
+const prepPattern=/\b(prepare|mix|knead|chop|dice|slice|grate|peel|whisk|blend|combine|toss|assemble|shape|fold|beat|grind|mince|crush)\b/gi;
 const passivePattern=/\b(soak\w*|marinat\w*|refrigerat\w*|chill\w*|cool\w*|rest\w*|rise\w*|proof\w*|ferment\w*|dehydrat\w*|drying|drain\w*|stand\w*|sit\w*|set\w*|absorb\w*|freez\w*|hang\w*|uncover\w*|room\s+temperature|overnight)\b/gi;
 function collectJson(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(entry=>{const full=path.join(dir,entry.name);if(entry.isDirectory())return collectJson(full);return entry.isFile()&&entry.name.endsWith(".json")?[full]:[];});}
 function cuePositions(text,pattern){return Array.from(text.matchAll(new RegExp(pattern.source,pattern.flags)),match=>({start:match.index,end:match.index+match[0].length}));}
 function distanceToCue(index,cue){if(index<cue.start)return cue.start-index;if(index>cue.end)return index-cue.end;return 0;}
-function classifyDuration(text,index){
- const cues=[...cuePositions(text,heatPattern).map(cue=>({...cue,kind:"cook"})),...cuePositions(text,prepPattern).map(cue=>({...cue,kind:"prep"})),...cuePositions(text,passivePattern).map(cue=>({...cue,kind:"passive"}))];
+function classifyDuration(text,index,sectionTitleOffset=0){
+ const cues=[...cuePositions(text,heatPattern).map(cue=>({...cue,kind:"cook"})),...cuePositions(text,prepPattern).map(cue=>({...cue,kind:"prep"})),...cuePositions(text,passivePattern).map(cue=>({...cue,kind:"passive"}))].filter(cue=>cue.kind==="passive"||cue.start>=sectionTitleOffset);
  const hasPassiveAfter=cues.some(cue=>cue.kind==="passive"&&cue.start>=index);
  const hasActiveBefore=cues.some(cue=>cue.kind!=="passive"&&cue.start<index);
  if(hasPassiveAfter&&!hasActiveBefore)return "passive";
@@ -30,7 +30,7 @@ function timedSteps(text,sectionTitle=""){
   const unit=match[3].toLowerCase();
   const minutes=/^(hours?|hrs?|hr|h)$/.test(unit)?Math.round(amount*60):Math.round(amount);
   if(!Number.isFinite(minutes)||minutes<1||minutes>1440)continue;
-  entries.push({minutes,kind:classifyDuration(context,match.index+offset)});
+  entries.push({minutes,kind:classifyDuration(context,match.index+offset,offset)});
  }
  return entries;
 }
