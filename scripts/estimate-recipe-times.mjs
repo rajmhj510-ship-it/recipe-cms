@@ -12,7 +12,7 @@ function cuePositions(text,pattern){return Array.from(text.matchAll(new RegExp(p
 function distanceToCue(index,cue){if(index<cue.start)return cue.start-index;if(index>cue.end)return index-cue.end;return 0;}
 function classifyDuration(text,index,sectionTitleOffset=0){
  const cues=[...cuePositions(text,heatPattern).map(cue=>({...cue,kind:"cook"})),...cuePositions(text,prepPattern).map(cue=>({...cue,kind:"prep"})),...cuePositions(text,passivePattern).map(cue=>({...cue,kind:"passive"}))].filter(cue=>cue.kind==="passive"||cue.start>=sectionTitleOffset||(cue.kind==="cook"&&!["cook","cooking"].includes(text.slice(cue.start,cue.end).toLowerCase())));
- const relevantCues=cues.filter(cue=>cue.start<=index||!/[.!?](?:["')\\]]*)\\s+[A-Z]/.test(text.slice(index,cue.start)));
+ const relevantCues=cues.filter(cue=>cue.start<=index||!/[.!?](?:["')\]]*)\s+[A-Z]/.test(text.slice(index,cue.start)));
  const hasPassiveAfter=relevantCues.some(cue=>cue.kind==="passive"&&cue.start>=index);
  const hasActiveBefore=relevantCues.some(cue=>cue.kind!=="passive"&&cue.start<index);
  if(hasPassiveAfter&&!hasActiveBefore)return "passive";
