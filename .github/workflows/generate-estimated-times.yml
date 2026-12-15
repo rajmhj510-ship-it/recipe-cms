@@ -6,6 +6,7 @@ on:
       - feat/estimated-recipe-prep-cook-times
     paths:
       - scripts/estimate-recipe-times.mjs
+      - scripts/test-estimate-recipe-times.mjs
       - .github/workflows/generate-estimated-times.yml
   workflow_dispatch:
     inputs:
