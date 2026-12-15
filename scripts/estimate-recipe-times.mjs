@@ -63,6 +63,25 @@ function estimate(recipe){
   const hasPressurePotAlternatives=sectionSteps.some(step=>/pressure cooker/i.test(step))&&sectionSteps.some(step=>/regular pot/i.test(step));
   const alternativeCookDurations=[];
   let alternativeSectionDuration=0;
+  // Adjacent, explicitly labeled method steps (for example, "Stovetop:" and
+  // "Oven:") are alternatives, not sequential cooking stages. Only group
+  // contiguous runs with at least two distinct recognized method labels.
+  const methodLabelPattern=/^\\s*(?:\\d+[.)]\\s*)?(stovetop|oven|bake|skillet|frying\\s+pan|pressure\\s+cooker|regular\\s+pot|slow\\s+cooker|air\\s+fryer|deep\\s+fryer|grill|broiler)\\s*:/i;
+  const labeledRuns=[];
+  let currentRun=[];
+  for(let stepIndex=0;stepIndex<sectionSteps.length;stepIndex++){
+   const match=sectionSteps[stepIndex].match(methodLabelPattern);
+   if(match){
+    currentRun.push({stepIndex,label:match[1].toLowerCase().replace(/\\s+/g," ")});
+   }else{
+    if(currentRun.length>1&&new Set(currentRun.map(item=>item.label)).size>1)labeledRuns.push(currentRun);
+    currentRun=[];
+   }
+  }
+  if(currentRun.length>1&&new Set(currentRun.map(item=>item.label)).size>1)labeledRuns.push(currentRun);
+  const labeledAlternativeByStep=new Map();
+  labeledRuns.forEach((run,runIndex)=>run.forEach(item=>labeledAlternativeByStep.set(item.stepIndex,runIndex)));
+  const labeledAlternativeDurations=new Map();
   for(let stepIndex=0;stepIndex<sectionSteps.length;stepIndex++){
    const step=sectionSteps[stepIndex];
    const previousStep=/\btakes\b/i.test(step)?sectionSteps[stepIndex-1]??"": "";
@@ -74,6 +93,10 @@ function estimate(recipe){
     const duration=alternatives?Math.max(...values):values.reduce((sum,value)=>sum+value,0);
     if(kind==="cook"&&isAlternativeSection){
      alternativeSectionDuration+=duration;
+    }else if(kind==="cook"&&labeledAlternativeByStep.has(stepIndex)){
+     const group=labeledAlternativeByStep.get(stepIndex);
+     if(!labeledAlternativeDurations.has(group))labeledAlternativeDurations.set(group,[]);
+     labeledAlternativeDurations.get(group).push(duration);
     }else if(kind==="cook"&&hasPressurePotAlternatives&&/pressure cooker|regular pot/i.test(step)){
      alternativeCookDurations.push(duration);
     }else if(kind==="cook"){
@@ -85,6 +108,7 @@ function estimate(recipe){
   }
   if(alternativeSectionDuration>0) alternativeSectionDurations.push(alternativeSectionDuration);
   if(alternativeCookDurations.length) pressurePotAlternativeDurations.push(Math.max(...alternativeCookDurations));
+  for(const durations of labeledAlternativeDurations.values())sequentialCookDurations.push(Math.max(...durations));
  }
  const sectionAlternativeTotal=alternativeSectionDurations.length?Math.max(...alternativeSectionDurations):0;
  const pressurePotAlternativeTotal=pressurePotAlternativeDurations.reduce((sum,value)=>sum+value,0);
