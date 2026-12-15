@@ -4,8 +4,7 @@
   "category": "Indian",
   "image": "assets/images/indian/kori-gassi.jpg",
   "servings": "4",
-  "time": "Prep Time: 20 min | Cook Time: 50 min",
-
+  "time": "Prep: 20 min | Cooking: about 50 min",
   "ingredients": [
     {
       "title": "For the Chicken",
@@ -45,7 +44,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Roast the Spices",
@@ -67,7 +65,7 @@
         "Heat coconut oil in a heavy-bottomed pan.",
         "Add onions and sauté until golden brown.",
         "Add green chilies, curry leaves, and tomatoes. Cook until tomatoes soften.",
-        "Add the chicken pieces and sear for 5–7 minutes."
+        "Add the chicken and sear for 5–7 minutes, turning to coat it in the aromatics. Keep raw-chicken utensils separate from cooked food."
       ]
     },
     {
@@ -82,7 +80,7 @@
       "title": "5. Simmer the Curry",
       "steps": [
         "Add water or chicken stock to desired consistency.",
-        "Reduce heat, cover, and simmer for 25–30 minutes until chicken is tender.",
+        "Reduce the heat, cover and simmer gently for about 25–30 minutes, turning the pieces occasionally, until the thickest chicken pieces reach 74°C and are tender. Add a little hot water if the gravy thickens before the chicken is cooked.",
         "Stir occasionally to prevent sticking."
       ]
     },
@@ -95,12 +93,13 @@
       ]
     }
   ],
-
   "chefTips": [
     "Use bone-in chicken for depth of flavor.",
     "Freshly grated coconut gives a creamy texture and authentic aroma.",
     "Slow roasting spices enhances fragrance and layers of flavor.",
     "A few drops of coconut oil at the end elevates the curry to top-restaurant richness.",
-    "Pair with Neer Dosa, steamed rice, or Ragi Mudde for an authentic South Indian experience."
-  ]
+    "Pair with Neer Dosa, steamed rice, or Ragi Mudde for an authentic South Indian experience.",
+    "Use a food thermometer to confirm the thickest chicken pieces reach 74°C; cooking time varies with the size of the pieces."
+  ],
+  "difficulty": "Medium"
 }
