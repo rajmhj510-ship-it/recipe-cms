@@ -1,4 +1,3 @@
-import NewsletterForm from "./NewsletterForm";
 import FeaturedCarousel from "./FeaturedCarousel";
 import Link from "next/link";
 import { prisma } from "../lib/prisma";
@@ -184,19 +183,6 @@ export default async function Home() {
                 <p className="mt-1 text-xs text-gray-500 sm:mt-2 sm:text-base">Explore recipes →</p>
               </Link>
             ))}
-          </div>
-        </div>
-      </section>
-
-      <section id="blog" className="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-16 md:py-20">
-        <div className="rounded-3xl bg-gradient-to-br from-orange-600 via-orange-600 to-amber-500 px-5 py-10 text-center text-white shadow-[0_20px_60px_rgba(234,88,12,0.2)] sm:px-8 sm:py-16 md:px-16">
-          <p className="text-xs font-bold uppercase tracking-widest sm:text-sm">Stay inspired</p>
-          <h2 className="mt-2 text-2xl font-bold sm:mt-3 sm:text-4xl">Get delicious recipes in your inbox</h2>
-          <p className="mx-auto mt-3 max-w-xl text-sm text-orange-100 sm:mt-4 sm:text-base">
-            Subscribe for new recipes, cooking ideas, and helpful kitchen inspiration.
-          </p>
-          <div className="mt-5 sm:mt-6">
-            <NewsletterForm />
           </div>
         </div>
       </section>
