@@ -3,7 +3,7 @@
   "title": "Badam Barfi (Almond Fudge)",
   "category": "Indian",
   "image": "assets/images/indian/badam-barfi.jpg",
-  "time": "1 hr 30 mins",
+  "time": "1 hr 30 min (including setting)",
   "difficulty": "Medium",
   "servings": 20,
   "ingredients": [
@@ -34,14 +34,14 @@
       "title": "Sugar Syrup (Chashni)",
       "steps": [
         "In a heavy-bottom pan, add sugar and water.",
-        "Cook until 1-string consistency (when a drop between your thumb and finger pulls a thin thread)."
+        "Cook until the syrup reaches a one-string consistency, approximately 105–110°C. Use a thermometer if available; otherwise cool a tiny drop on a spoon before checking its texture. Never test hot syrup between your fingers."
       ]
     },
     {
       "title": "Cooking the Barfi",
       "steps": [
         "Lower the flame, add the almond paste to the syrup.",
-        "Stir continuously on medium-low heat until the mixture thickens.",
+        "Stir continuously over low to medium-low heat until the mixture thickens and begins to pull away from the sides of the pan. Avoid splashing the hot mixture.",
         "Add saffron milk, ghee, and cardamom powder.",
         "Cook until it leaves the sides of the pan and forms a soft dough-like mass."
       ]
@@ -49,7 +49,7 @@
     {
       "title": "Setting",
       "steps": [
-        "Grease a tray with ghee, spread mixture evenly (about ½ inch thick).",
+        "Grease a shallow tray or line it with parchment and lightly grease the surface. Spread the hot mixture evenly to about 1–1.5 cm thick and smooth with a greased spatula.",
         "Smooth the surface with a greased spatula.",
         "Apply edible silver leaf (if using).",
         "Let it cool for 1 hour, then cut into diamond-shaped barfi pieces."
@@ -58,9 +58,8 @@
     {
       "title": "Plating – Restaurant Style",
       "steps": [
-        "Serve two diamond pieces per portion on a fine dessert plate.",
-        "Garnish with micro saffron strands, pistachio dust, and a drizzle of rose syrup reduction for elegance.",
-        "Accompany with a quenelle of almond milk rabri or a scoop of saffron ice cream for a fine-dining touch."
+        "Allow the barfi to cool and firm at room temperature, then cut into squares or diamonds with a lightly greased knife.",
+        "Serve at room temperature. Store covered in the refrigerator because the recipe contains a moist almond paste; bring to room temperature before serving."
       ]
     }
   ],
