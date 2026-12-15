@@ -3,9 +3,9 @@
   "title": "Bengali Chenna Rasgulla (Angoor)",
   "category": "Indian",
   "image": "assets/images/indian/bengali-chenna-rasgulla.jpg",
-  "time": "1 hr",
+  "time": "1 hr 15 min (plus chilling)",
   "difficulty": "Medium",
-  "servings": 5,
+  "servings": "Makes about 10–12 small rasgullas",
   "ingredients": [
     {
       "title": "Chenna (Paneer)",
@@ -35,32 +35,32 @@
     {
       "title": "Step 1: Prepare Chenna",
       "steps": [
-        "Boil milk in heavy-bottom pan.",
-        "Reduce heat; add lemon juice + water slowly, stir gently.",
-        "Let whey separate; strain through muslin, rinse with cold water.",
-        "Drain lightly for 30 min; some moisture must remain."
+        "Bring the milk to a boil in a heavy-bottomed pan, stirring to prevent scorching. Turn off the heat and let it cool for about a minute.",
+        "Stir the lemon juice with the cold water. Add gradually to the hot milk, stirring gently just until the curds separate from the pale greenish whey. Add a little more diluted lemon juice only if needed.",
+        "Line a strainer with clean muslin and pour in the curds. Rinse gently with cool drinking water to remove the lemon flavour.",
+        "Gather the cloth and drain for about 20–30 minutes, until the chenna is moist but no longer dripping. Do not press it completely dry."
       ]
     },
     {
       "title": "Step 2: Knead Chenna",
       "steps": [
-        "Knead 8–10 min until soft, smooth, pliable.",
-        "Roll into 2–3 cm smooth balls; no cracks."
+        "Transfer the chenna to a clean plate or work surface. Knead with the heel of your hand until smooth, soft and cohesive, about 5–8 minutes; stop when it no longer feels grainy.",
+        "Divide into 10–12 equal portions and roll into smooth balls without cracks. Keep covered while preparing the syrup."
       ]
     },
     {
       "title": "Step 3: Prepare Sugar Syrup",
       "steps": [
-        "Boil sugar + water + cardamom in a wide pan.",
-        "Keep at gentle rolling boil."
+        "Combine the sugar and water in a wide, deep pan large enough for the balls to expand. Heat, stirring until the sugar dissolves, then bring to a steady boil.",
+        "Keep the syrup boiling before adding the chenna balls; the pan should have enough space for them to move freely."
       ]
     },
     {
       "title": "Step 4: Cook Rasgullas",
       "steps": [
-        "Drop balls carefully into syrup.",
-        "Cover, boil 15–20 min, gently stirring.",
-        "Rasgullas should double in size. Test by lightly pressing."
+        "Lower the smooth chenna balls gently into the steadily boiling syrup. Cover and cook for about 12–15 minutes, maintaining a steady boil without allowing the syrup to boil over.",
+        "The balls should expand noticeably. If the boil weakens, increase the heat briefly; avoid stirring with a spoon, which can break the delicate balls. Gently swirl the pan if needed.",
+        "Turn off the heat and let the rasgullas cool in the syrup. Refrigerate once cooled."
       ]
     },
     {
@@ -72,10 +72,11 @@
     }
   ],
   "chefTips": [
-    "Use fresh, full-fat milk for soft chenna.",
-    "Kneading is critical for sponginess.",
-    "Maintain gentle rolling boil, not too vigorous.",
-    "Smooth, crack-free balls prevent breakage.",
-    "Syrup ratio: 1:2 sugar to water is ideal."
-  ]
+    "Use fresh full-fat milk and drain the chenna only until it is moist and cohesive; dry chenna can produce hard rasgullas.",
+    "Knead until smooth but do not add extra flour or starch; the texture depends on well-prepared chenna.",
+    "Shape balls without cracks, as cracks can widen during cooking.",
+    "Use a wide pan with ample syrup and maintain a steady boil so the balls can expand without sticking together.",
+    "Do not stir the balls with a spoon while they cook. Cool them in the syrup and refrigerate promptly after cooling."
+  ],
+  "description": "Bengali chenna rasgulla are soft, spongy cheese balls cooked in a light sugar syrup. Fresh chenna must retain some moisture, be kneaded until smooth and shaped without cracks before cooking in a steadily boiling syrup. This small-batch version makes about 10–12 small rasgullas; the exact yield depends on how the chenna is portioned."
 }
