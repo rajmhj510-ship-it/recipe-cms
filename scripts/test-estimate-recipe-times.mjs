@@ -215,6 +215,15 @@ recipes.push(
     ingredients: [{ items: ["fish"] }],
     instruction: [{ title: "Cooking", steps: ["Pan-fry the fish for 4–5 minutes per side until golden."] }],
   },
+  {
+    id: 28,
+    title: "Inflected active cooking verbs",
+    ingredients: [{ items: ["pork", "oil"] }],
+    instruction: [{ title: "Cooking the topping", steps: [
+      "Continue cooking for approximately 5–6 minutes until the pork is browned.",
+      "Keep frying for 3–4 minutes until crisp.",
+    ] }],
+  },
 );
 
 for (const [index, recipe] of recipes.entries()) {
@@ -357,6 +366,10 @@ try {
   const fishPerSide = JSON.parse(readFileSync(path.join(data, "26.json"), "utf8"));
   assert.equal(fishPerSide.prepTime, undefined);
   assert.equal(fishPerSide.cookTime, 10, "a duration stated per side counts both sides after rounding the midpoint");
+
+  const inflectedCooking = JSON.parse(readFileSync(path.join(data, "27.json"), "utf8"));
+  assert.equal(inflectedCooking.prepTime, undefined);
+  assert.equal(inflectedCooking.cookTime, 10, "cooking and frying inflections retain explicit active durations");
 
   console.log("PASS: explicit prep and cooking durations are classified.");
   console.log("PASS: untimed cooking methods do not receive invented durations.");
