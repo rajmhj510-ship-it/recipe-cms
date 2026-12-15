@@ -3,7 +3,11 @@ import Link from "next/link";
 import { isMemberAuthConfigured } from "@/lib/auth/signup";
 import PasswordRecoveryForm from "../components/PasswordRecoveryForm";
 
-export const metadata: Metadata = { title: "Choose a new password" };
+export const metadata: Metadata = {
+  title: "Choose a new password",
+  robots: { index: false, follow: false },
+  referrer: "no-referrer",
+};
 
 type ResetPasswordPageProps = {
   searchParams: Promise<Record<string, string | string[] | undefined>>;
