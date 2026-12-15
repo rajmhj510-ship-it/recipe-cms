@@ -3,7 +3,7 @@
   "title": "Fried Green Chili",
   "category": "Indian",
   "image": "assets/images/indian/fried-green-chili.jpg",
-  "time": "25 min",
+  "time": "40 min",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
@@ -59,7 +59,7 @@
       "title": "1. Prepare the Chilies",
       "steps": [
         "Slit the chilies lengthwise without cutting through completely.",
-        "Remove seeds gently, keeping the stem intact.",
+        "Remove the seeds and membranes with a small spoon if you prefer a milder result. Wear food-safe gloves when handling hot chilies and avoid touching your eyes.",
         "Soak in ice water with 1 tsp lemon juice for 10 minutes — keeps them crisp and bright.",
         "Pat dry thoroughly."
       ]
@@ -68,7 +68,7 @@
       "title": "2. Make the Stuffing",
       "steps": [
         "In a bowl, mix khoya, roasted gram flour, coriander stems, peanuts, fennel, cumin powder, garam masala, and salt.",
-        "Mash lightly to form a crumbly, aromatic mixture.",
+        "Mix the khoya, roasted gram flour, coriander stems, peanuts, fennel, cumin, garam masala and salt until the filling holds together. If the khoya is warm or soft, chill the filling briefly before stuffing.",
         "Fill each chili with the stuffing, pressing gently so they don’t split."
       ]
     },
@@ -83,9 +83,9 @@
     {
       "title": "4. Fry the Chilies",
       "steps": [
-        "Heat oil to 170°C (340°F).",
+        "Heat enough oil for deep-frying to about 170°C. Keep the pan no more than half full and monitor the temperature; never leave hot oil unattended.",
         "Dip each stuffed chili into the batter, shake off excess, and slide gently into the oil.",
-        "Fry until golden and crisp (about 2–3 minutes).",
+        "Fry in small batches, turning carefully, until the batter is crisp and golden and the filling is hot throughout, about 3–5 minutes depending on chili size. Drain on a rack or paper towels.",
         "Drain on absorbent paper."
       ]
     },
@@ -100,9 +100,10 @@
     }
   ],
   "chefTips": [
-    "Balance Heat: Choose mild green chilies so guests can enjoy flavor without overpowering spice.",
+    "Choose mild, thick-walled bajji chilies. Wear gloves when deseeding and wash hands and utensils thoroughly afterward.",
     "Textural Contrast: The khoya stuffing brings richness, while peanuts add crunch.",
     "Visual Impact: Use negative space on the plate and minimal but vibrant garnish.",
     "Flavor Layering: A smoky element (like paprika dust or charred chili oil) deepens complexity."
-  ]
+  ],
+  "description": "Stuffed fried green chilies are a crisp Indian snack made by filling mild long chilies with a savoury mixture, dipping them in gram-flour batter and frying until golden. Choose mild bajji chilies, remove the seeds if you prefer less heat, and let the filling cool before stuffing."
 }

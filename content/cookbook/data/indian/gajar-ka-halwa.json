@@ -3,7 +3,7 @@
   "title": "Gajar Ka Halwa",
   "category": "Indian",
   "image": "assets/images/indian/gajar-ka-halwa.jpg",
-  "time": "1 hr 40 mins",
+  "time": "1 hr 40 min–2 hr",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
@@ -38,7 +38,7 @@
       "steps": [
         "In a thick-bottomed heavy pan (copper or heavy stainless preferred), add grated carrots and full-fat milk.",
         "Bring to a gentle boil, stirring occasionally.",
-        "Lower heat and simmer uncovered for 45–60 minutes, stirring every 4–5 minutes, until the milk is reduced by 70% and carrots have softened deeply."
+        "Simmer uncovered, stirring regularly and scraping the base, until the carrots are tender and most of the milk has evaporated. The time varies with carrot moisture and pan width; do not rely on a fixed percentage reduction."
       ]
     },
     {
@@ -60,7 +60,7 @@
       "title": "Step 5: Sweeten & Finish",
       "steps": [
         "Add sugar, cardamom powder, and saffron-infused milk.",
-        "Sugar should be added towards the end so the carrots retain texture.",
+        "Add the sugar, cardamom and saffron-infused milk. The mixture may loosen as the sugar dissolves; continue cooking and stirring until the excess moisture evaporates and the halwa reaches a thick, glossy consistency.",
         "Stir continuously for 8–10 minutes until the halwa leaves the sides of the pan and takes on a glossy sheen."
       ]
     },
@@ -76,7 +76,8 @@
     "Carrot Choice: Use Delhi red carrots in winter for natural sweetness and color; avoid woody cores.",
     "Ghee Timing: Adding ghee late in the process prevents it from separating and keeps halwa moist, not greasy.",
     "Khoya Quality: Use fresh, unsweetened khoya for depth — avoid milk powder substitutes in fine dining.",
-    "Resting Time: Let halwa rest for at least 30 minutes before serving; flavors mature beautifully.",
+    "Serve warm, or cool promptly and refrigerate leftovers in a covered container because the halwa contains milk and khoya. Reheat thoroughly before serving.",
     "Serving Suggestion: Pair with warm malai kulfi, or serve in tasting portions for dessert platters."
-  ]
+  ],
+  "description": "Gajar ka halwa is a North Indian carrot dessert slowly cooked with milk, ghee, sugar and khoya, then scented with cardamom and saffron. Red winter carrots are traditional when available, but any sweet, tender carrots work. Serve warm with toasted nuts."
 }

@@ -4,8 +4,7 @@
   "category": "Indian",
   "image": "assets/images/indian/hyderabadi-dum-biryani.jpg",
   "servings": "4–5",
-  "time": "Preparation Time: 30–40 minutes | Cooking Time: 1–1.5 hours",
-
+  "time": "Prep: 40 min | Marination: 2 hr or overnight | Cooking: about 60–75 min",
   "ingredients": [
     {
       "title": "For the Chicken Marinade",
@@ -56,14 +55,13 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Marinate the Chicken",
       "steps": [
         "In a large bowl, combine yogurt, ginger-garlic paste, green chilies, turmeric, chili powder, coriander powder, cumin powder, garam masala, salt, lemon juice, chopped coriander, and mint.",
         "Add the chicken pieces, mix well, and coat evenly.",
-        "Cover and refrigerate for at least 2 hours, preferably overnight for deeper flavor."
+        "Cover and refrigerate for at least 2 hours, or overnight. Do not leave raw chicken marinating at room temperature."
       ]
     },
     {
@@ -71,7 +69,7 @@
       "steps": [
         "Wash and soak basmati rice in water for 30 minutes. Drain.",
         "Bring 4 cups of water to a boil with cloves, cardamom, cinnamon, bay leaf, and salt.",
-        "Add the soaked rice and cook until 70% done (grain should still have a bite).",
+        "Add the soaked rice and boil until about 70% cooked: the outside should be softened while the centre remains firm. Drain immediately; the rice will finish cooking during dum.",
         "Drain and set aside."
       ]
     },
@@ -96,8 +94,9 @@
     {
       "title": "5. Dum Cooking (Steam Cooking)",
       "steps": [
-        "Place the sealed pot on very low heat (use a heat diffuser if possible) for 45–50 minutes.",
-        "This slow cooking infuses the flavors and cooks the chicken to perfection."
+        "Place the sealed pot over very low heat, using a heat diffuser or heavy tawa if needed. Cook for about 30–40 minutes, then rest covered for 10 minutes. The required time depends on the pot, heat and chicken-piece size.",
+        "This slow cooking infuses the flavors and cooks the chicken to perfection.",
+        "Check the thickest chicken pieces reach 74°C and the rice is fully tender before serving. If either is undercooked, reseal and continue cooking over low heat, checking again. Avoid serving partially cooked chicken."
       ]
     },
     {
@@ -109,12 +108,13 @@
       ]
     }
   ],
-
   "chefTips": [
     "Use aged basmati rice for long, separate grains.",
     "Marinate chicken overnight for maximum flavor.",
     "Fry onions until deeply golden brown for sweetness and crunch.",
     "Slow-cook (dum) gently; avoid lifting the lid too early.",
-    "Saffron soaked in warm milk gives authentic aroma and color."
-  ]
+    "Saffron soaked in warm milk gives authentic aroma and color.",
+    "Dum time is an estimate, not a doneness guarantee. Verify the thickest chicken pieces reach 74°C and the rice is fully cooked before serving."
+  ],
+  "difficulty": "Medium"
 }

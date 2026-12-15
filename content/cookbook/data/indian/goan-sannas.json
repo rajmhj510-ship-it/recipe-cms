@@ -2,12 +2,10 @@
   "id": "511",
   "title": "Goan Sannas",
   "description": "fluffy, mildly sweet steamed rice cakes that are a staple in Goan and Mangalorean cuisine.",
-
   "category": "Indian",
-  "time": "8 hr 30 min",
+  "time": "16–20 hr (including rice soaking and fermentation; varies with temperature)",
   "difficulty": "Medium",
   "image": "assets/images/indian/goan-sannas.jpg",
-
   "ingredients": [
     {
       "title": "For the batter",
@@ -30,13 +28,12 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prepare Fermentation Starter",
       "steps": [
         "If using toddy: set aside.",
-        "If using yeast: mix yeast + sugar in warm water, allow to froth (10 mins)."
+        "If using yeast, dissolve it and the sugar in the warm water. The water should feel warm, not hot; leave for about 5–10 minutes until foamy. If it does not foam, check the yeast before proceeding."
       ]
     },
     {
@@ -50,7 +47,7 @@
       "title": "3. Ferment",
       "steps": [
         "Stir in salt, sugar, and toddy/yeast mixture.",
-        "Cover and ferment 6–8 hours (overnight) in a warm spot until doubled and bubbly."
+        "Cover and ferment for about 6–8 hours in a warm place, or until noticeably risen and bubbly. Timing varies with room temperature and whether toddy or yeast is used; avoid leaving the batter in excessive heat."
       ]
     },
     {
@@ -58,7 +55,7 @@
       "steps": [
         "Grease moulds (idli moulds, steel bowls, or ramekins).",
         "Pour batter ¾ full (to allow rising).",
-        "Steam gently for 12–15 mins. Check with a toothpick.",
+        "Steam for about 12–15 minutes, depending on mould size, until the sannas are puffed and a skewer inserted in the centre comes out clean. Avoid opening the steamer repeatedly during cooking.",
         "Rest 2–3 mins before unmoulding."
       ]
     },
@@ -71,10 +68,9 @@
       ]
     }
   ],
-
   "chefTips": [
     "Rice Choice: Use Goan parboiled ukda rice for authentic texture; regular parboiled rice works but is less aromatic.",
-    "Fermentation: Toddy gives traditional flavor—if unavailable, use yeast but add a touch of coconut water for depth.",
+    "Use fresh, food-grade toddy from a reliable source. If its quality is uncertain, use the yeast alternative; do not use toddy that smells rotten or shows signs of spoilage.",
     "Texture Goal: Light, fluffy, slightly spongy with a mild sweetness.",
     "Fine Dining Twist: Steam in uniform moulds for consistent plating. Glaze with coconut milk reduction to add shine and subtle richness."
   ]

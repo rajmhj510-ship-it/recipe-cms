@@ -3,10 +3,9 @@
   "title": "Hara Bhara Kebab (Green Veggie Patties)",
   "category": "Indian",
   "image": "assets/images/indian/hara-bhara-kebab.jpg",
-  "time": "15-20 minutes",
-  "difficulty": "",
+  "time": "45 min",
+  "difficulty": "Easy",
   "servings": "makes about 12-15 medium-sized kebabs, which typically serves 4 people as an appetizer",
-
   "ingredients": [
     {
       "title": "Main Ingredients",
@@ -41,12 +40,11 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prep Greens & Peas",
       "steps": [
-        "Blanch spinach in boiling water for 2 minutes, then immediately transfer to ice-cold water to retain color. Drain and chop finely.",
+        "Blanch the spinach briefly in boiling water, then transfer to cold water to stop the cooking. Drain very thoroughly and squeeze out excess moisture before chopping finely.",
         "Lightly mash boiled green peas."
       ]
     },
@@ -71,7 +69,7 @@
     {
       "title": "Bind the Mixture",
       "steps": [
-        "Add cornflour and bread crumbs. Mix thoroughly until the mixture holds together. Adjust bread crumbs if necessary."
+        "Add the cornflour and breadcrumbs gradually, just until the mixture holds together when pressed. If it feels wet, chill it briefly before adding more binder."
       ]
     },
     {
@@ -84,7 +82,7 @@
     {
       "title": "Cook Kebabs",
       "steps": [
-        "Heat oil in a pan over medium heat. Shallow fry the kebabs until golden and crisp on both sides (about 3-4 minutes each side).",
+        "Heat a thin layer of oil in a skillet over medium heat. Shallow-fry the kebabs in batches for about 3–4 minutes per side, turning once a firm crust forms, until golden and hot throughout.",
         "Drain on paper towels."
       ]
     },
@@ -95,11 +93,11 @@
       ]
     }
   ],
-
   "chefTips": [
     "Ensure spinach is well-drained before mixing to avoid soggy kebabs.",
-    "You can bake the kebabs at 375°F (190°C) for 20 minutes for a healthier version, flipping halfway through.",
+    "For baking, brush or spray the patties lightly with oil and bake at 190°C, turning once, until firm and browned; timing varies with thickness.",
     "Paneer adds richness but is optional; you can replace with extra mashed potato or peas.",
     "Adjust spices as per your heat tolerance."
-  ]
+  ],
+  "description": "Hara bhara kebab are Indian green vegetable patties made with spinach, peas, potato, herbs and warm spices, often finished with cashews for crunch. Removing excess moisture from the greens helps the patties hold their shape. Shallow-fry until crisp and golden, then serve with coriander-mint chutney."
 }
