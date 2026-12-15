@@ -3,7 +3,7 @@
   "title": "Churma Ladoo",
   "category": "Indian",
   "image": "assets/images/indian/churmaladoo.jpg",
-  "time": "1 hr",
+  "time": "1 hr 30 min",
   "difficulty": "Medium",
   "servings": 15,
   "ingredients": [
@@ -48,8 +48,8 @@
     {
       "title": "Fry the Dough",
       "steps": [
-        "Heat ghee in a kadhai (medium heat).",
-        "Fry the dough rolls on low heat until deep golden brown and crisp.",
+        "Heat the ghee over medium-low heat in a deep, heavy pan. Fry a small test piece first; it should bubble steadily and brown gradually. Adjust the heat before adding the remaining dough pieces.",
+        "Fry the dough rolls in batches over low to medium-low heat, turning regularly, until cooked through and deep golden. Avoid high heat, which can brown the outside while leaving the centre raw.",
         "Drain on paper towels and cool completely."
       ]
     },
@@ -64,7 +64,7 @@
       "title": "Prepare the Jaggery Mixture",
       "steps": [
         "In a pan, melt ghee and add jaggery.",
-        "Heat gently until jaggery melts (do not boil).",
+        "Heat gently just until the jaggery melts. Do not boil or caramelize it; remove from the heat as soon as it is fluid.",
         "Add cardamom, nutmeg, and roasted nuts."
       ]
     },
@@ -84,5 +84,6 @@
     "Premium Touch: Use desi ghee and organic jaggery for the best flavor.",
     "Presentation: Serve in silver foiled paper cups, with a touch of edible silver leaf (varq) for restaurant finesse.",
     "Pairing: Often paired with dal baati in Rajasthan, but in restaurants, serve warm with a drizzle of saffron-infused milk."
-  ]
+  ],
+  "description": "Churma ladoo are traditional Rajasthani sweets made by frying or baking firm whole-wheat dough pieces, grinding them into a coarse crumb and binding the mixture with warm ghee and melted jaggery. Roasted nuts and cardamom add flavour. This version uses deep-fried dough and makes about 15 ladoos, depending on size."
 }
