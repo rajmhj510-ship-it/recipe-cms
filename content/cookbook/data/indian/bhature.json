@@ -6,7 +6,6 @@
   "time": "2 hr 30 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/bhature.jpg",
-
   "ingredients": [
     {
       "title": "For the Bhatura Dough",
@@ -29,7 +28,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Mixing the Dry Ingredients",
@@ -58,7 +56,7 @@
       "steps": [
         "Cover the dough with a damp cloth.",
         "Let it rest for at least 2 hours at room temperature.",
-        "This resting and fermentation period helps give the bhature their characteristic softness and puffiness."
+        "Let the dough rest, covered, for about 2 hours at a comfortably warm room temperature. This is a resting period; the dough may become slightly aerated but does not need to double."
       ]
     },
     {
@@ -75,7 +73,7 @@
       "steps": [
         "Heat oil in a deep frying pan or wok over medium-high heat.",
         "The oil should be hot but not smoking.",
-        "Test the temperature by dropping in a small piece of dough; it should rise immediately."
+        "Test the oil with a small piece of dough: it should rise steadily to the surface and bubble. If it browns immediately, the oil is too hot; if it sinks and absorbs oil, allow the oil to heat further."
       ]
     },
     {
@@ -83,7 +81,7 @@
       "steps": [
         "Carefully slide a rolled dough disc into the hot oil.",
         "Press gently with a slotted spoon to encourage the bhatura to puff.",
-        "Fry until golden brown on one side, then flip and fry the other side until golden and cooked through.",
+        "Fry until puffed and golden on the first side, then turn and fry the other side until evenly golden and cooked through. Adjust the heat between batches to prevent scorching.",
         "Remove with a slotted spoon."
       ]
     },
@@ -95,7 +93,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -104,10 +101,9 @@
       "Enjoy immediately after frying for the best puffiness and texture."
     ]
   },
-
   "chefTips": [
     "Resting the dough is essential for soft, fluffy, and puffy bhature.",
-    "Use fresh yogurt to support the fermentation and softness of the dough.",
+    "Use plain, fresh yogurt; the dough's rise depends on the resting conditions and the freshness of the leavening agents, not yogurt fermentation alone.",
     "Keep the frying oil at a consistent temperature; oil that is too hot can burn the bhature, while oil that is too cool can make them greasy.",
     "Press gently on the bhatura with a slotted spoon after adding it to the oil to encourage even puffing.",
     "Keep the dough softer than regular chapati dough for a lighter final texture."
