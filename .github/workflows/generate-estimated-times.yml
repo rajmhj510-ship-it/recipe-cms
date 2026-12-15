@@ -22,7 +22,7 @@ on:
         default: false
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   estimate:
@@ -36,18 +36,37 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 24
-      - name: Generate or preview recipe estimates
+      - name: Preview recipe estimate changes
         run: |
           ARGS=()
           if [ "${{ github.event_name }}" = "push" ] || [ "${{ inputs.refresh }}" = "true" ]; then
             ARGS+=(--refresh-estimates)
           fi
-          if [ "${{ inputs.write }}" = "true" ]; then
-            ARGS+=(--write)
+          node scripts/estimate-recipe-times.mjs "${ARGS[@]}"
+
+  write-estimates:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.write == true }}
+    needs: estimate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Check out feature branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Write explicitly approved recipe estimate changes
+        run: |
+          ARGS=(--write)
+          if [ "${{ inputs.refresh }}" = "true" ]; then
+            ARGS+=(--refresh-estimates)
           fi
           node scripts/estimate-recipe-times.mjs "${ARGS[@]}"
       - name: Commit reviewed recipe JSON values
-        if: ${{ inputs.write == true }}
         run: |
           if [ -z "$(git status --porcelain -- content/cookbook/data)" ]; then
             echo "No recipe timing changes to commit."
