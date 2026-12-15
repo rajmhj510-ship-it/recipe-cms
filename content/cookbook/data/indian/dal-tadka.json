@@ -3,8 +3,8 @@
   "title": "Dal Tadka",
   "category": "Indian",
   "image": "assets/images/indian/dal-tadka.jpg",
-  "time": "45–55 min",
-  "difficulty": "",
+  "time": "50–60 min",
+  "difficulty": "Easy",
   "servings": "Serves: 4–5",
   "ingredients": [
     {
@@ -62,7 +62,7 @@
       "steps": [
         "Rinse the toor dal and optional masoor dal together until the water runs mostly clear.",
         "Combine the dals, turmeric, salt, and water in a pressure cooker or heavy-bottomed pot.",
-        "Pressure cook for 3–4 whistles over medium heat, or simmer in a pot until the lentils are completely soft and mushy.",
+        "Pressure-cook until the lentils are completely soft; timing and whistle count vary by cooker. For a stovetop pot, simmer until fully tender, adding hot water if needed. Follow the pressure cooker's operating and release instructions.",
         "Mash the cooked dal lightly with the back of a ladle until creamy.",
         "Keep the cooked dal aside."
       ]
@@ -93,7 +93,7 @@
       "title": "Prepare the Finishing Tadka",
       "steps": [
         "Heat 1 tbsp ghee in a small pan.",
-        "Add sliced garlic and sauté until golden brown.",
+        "Add the sliced garlic and cook over medium-low heat until pale golden. Turn off the heat before stirring in the Kashmiri chili powder so it does not scorch.",
         "Turn off the heat and immediately stir in Kashmiri red chili powder.",
         "Pour the hot finishing tadka directly over the simmering dal."
       ]
@@ -114,6 +114,6 @@
     "Chili powder: Kashmiri red chili powder gives the finishing tadka a vibrant red color without excessive heat.",
     "Ghee: Using ghee in both tadkas provides the characteristic rich, buttery aroma of restaurant-style dal.",
     "Consistency: Dal thickens as it sits, so adjust with hot water immediately before serving if needed.",
-    "Dhaba-style flavor: For a smoky finish, use the dhungar method with a hot charcoal piece, a little ghee, and a covered pot for about 2 minutes."
+    "For a smoky flavour without indoor charcoal, add a small pinch of smoked paprika or smoked salt if desired."
   ]
 }

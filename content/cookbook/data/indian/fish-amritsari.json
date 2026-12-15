@@ -6,7 +6,6 @@
   "time": "40 min",
   "difficulty": "Easy",
   "image": "assets/images/indian/fish-amritsari.jpg",
-
   "ingredients": [
     {
       "title": "For the Marinade",
@@ -47,7 +46,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – First Marinade",
@@ -70,9 +68,9 @@
     {
       "title": "Step 3 – Frying the Fish",
       "steps": [
-        "Heat mustard oil to 180°C. Test the temperature by dropping a little batter into the oil; it should rise immediately and sizzle.",
+        "Heat the frying oil to about 170–180°C. Use a thermometer if available; the oil should bubble steadily around a small drop of batter without smoking.",
         "Fry the fish in small batches to avoid overcrowding the pan.",
-        "Turn the pieces once and fry for about 3–4 minutes per batch, until golden brown and crisp.",
+        "Fry in small batches, turning once, until the coating is crisp and the thickest fish pieces reach 63°C internally. Cooking time depends on the fish thickness and oil temperature; do not rely on colour alone.",
         "Drain the fried fish on paper towels."
       ]
     },
@@ -86,7 +84,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -95,11 +92,10 @@
       "For fine-dining presentation, serve on a banana leaf over a stone platter with chutney in a small katori."
     ]
   },
-
   "chefTips": [
     "Ajwain is essential for the signature Fish Amritsari aroma and helps balance the richness of the fried fish.",
-    "For extra restaurant-style crispness, double-fry the fish: first at 160°C until almost cooked, rest for 1 minute, then fry again at 190°C for 30–40 seconds.",
-    "Mustard oil adds authentic Punjabi depth; heat it until smoking and allow it to cool slightly before frying to mellow its pungency.",
+    "For extra crispness, fry in small batches at a steady moderate temperature. Avoid a very hot second fry that can overbrown the coating before the fish is properly cooked.",
+    "Mustard oil adds a pungent flavour. Heat it carefully until it shimmers, then let it cool slightly before bringing it to frying temperature; never allow it to smoke heavily or leave it unattended.",
     "Keep the batter thick enough to cling to the fish and create a crisp, even coating.",
     "Fry in small batches so the oil temperature stays high and the coating remains crisp."
   ]
