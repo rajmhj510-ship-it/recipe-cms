@@ -33,7 +33,7 @@ function timedSteps(text,sectionTitle="",previousStep=""){
   const unit=match[3].toLowerCase();
   const baseMinutes=/^(hours?|hrs?|hr|h)$/.test(unit)?Math.round(amount*60):Math.round(amount);
   const suffix=text.slice(match.index+match[0].length);
-  const minutes=/^\\s*(?:(?:per|each)\\s+side|on\\s+each\\s+side)\\b/i.test(suffix)?baseMinutes*2:baseMinutes;
+  const minutes=/^\s*(?:(?:per|each)\s+side|on\s+each\s+side)\b/i.test(suffix)?baseMinutes*2:baseMinutes;
   if(!Number.isFinite(minutes)||minutes<1||minutes>1440)continue;
   entries.push({minutes,kind:classifyDuration(context,match.index+durationOffset,activeCueOffset)});
  }
