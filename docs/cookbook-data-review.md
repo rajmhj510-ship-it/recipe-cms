@@ -7,13 +7,13 @@
 
 ## Finding counts
 
-- review:placeholder-image: 3
+- review:missing-or-unsafe-image: 3
 
 ## Findings
 
-- **REVIEW — placeholder-image** `content/cookbook/data/turkish/adana-kebab.json`: assets/images/placeholder.png
-- **REVIEW — placeholder-image** `content/cookbook/data/turkish/iskender-kebab.json`: assets/images/placeholder.png
-- **REVIEW — placeholder-image** `content/cookbook/data/turkish/kunefe.json`: assets/images/placeholder.png
+- **REVIEW — missing-or-unsafe-image** `content/cookbook/data/turkish/adana-kebab.json`: /cookbook/images/turkish/adana-kebab.webp
+- **REVIEW — missing-or-unsafe-image** `content/cookbook/data/turkish/iskender-kebab.json`: /cookbook/images/turkish/iskender-kebab.webp
+- **REVIEW — missing-or-unsafe-image** `content/cookbook/data/turkish/kunefe.json`: /cookbook/images/turkish/kunefe.webp
 
 ## Review policy
 
