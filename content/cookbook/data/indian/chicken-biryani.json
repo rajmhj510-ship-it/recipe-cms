@@ -119,7 +119,7 @@
   "prepTime": 21,
   "cookTime": 69,
   "timeIsEstimated": true,
-  "description": "Chicken Biryani is an Indian recipe featuring chicken, plain full-fat yogurt, and ginger-garlic paste. Its main technique is baking.",
+  "description": "Chicken Biryani is a layered Indian rice dish made with marinated chicken, fragrant basmati rice, whole spices, saffron, and herbs. The chicken and rice are partially cooked separately, then layered and finished together using the traditional dum-steaming method.",
   "difficulty": "Hard",
-  "descriptionIsGenerated": true
+  "descriptionIsGenerated": false
 }
