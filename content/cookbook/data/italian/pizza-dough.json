@@ -1,7 +1,7 @@
 {
   "id": 904,
   "title": "Pizza Dough",
-  "description": "Pizza Dough is an Italian recipe featuring italian “00” flour, cold water, and yeast. Its main technique is baking.",
+  "description": "Pizza dough made with Italian “00” flour, cold water, and a small amount of yeast. A long, cool fermentation develops flavor and structure before the dough is portioned, stretched, and baked with your chosen toppings.",
   "category": "Italian",
   "time": "48 hr",
   "difficulty": "Medium",
@@ -75,5 +75,5 @@
   "prepTime": 45,
   "cookTime": 7,
   "timeIsEstimated": true,
-  "descriptionIsGenerated": true
+  "descriptionIsGenerated": false
 }
