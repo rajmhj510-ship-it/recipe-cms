@@ -45,6 +45,7 @@ try {
   runCase("estimated recipes need at least one supported duration", {
     timeIsEstimated: true,
   }, false);
+  runCase("recipes with no supported timing data remain valid", {}, true);
   runCase("editor-entered timing requires both durations", {
     prepTime: 12,
   }, false);
