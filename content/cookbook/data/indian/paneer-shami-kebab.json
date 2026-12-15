@@ -3,8 +3,8 @@
   "title": "Paneer Shami Kebab",
   "category": "Indian",
   "image": "assets/images/indian/paneer-shami-kebab.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "1 hr 15 min (including soaking and chilling)",
+  "difficulty": "Medium",
   "servings": "Servings: 8–10 kebabs",
   "ingredients": [
     {
@@ -46,8 +46,8 @@
     {
       "title": "Prepare the Base",
       "steps": [
-        "Drain soaked chana dal and pressure cook with ½ cup water, ginger, garlic, and green chilies until soft (2–3 whistles).",
-        "Cook uncovered till completely dry (no moisture).",
+        "Drain the soaked chana dal and pressure-cook with the ginger, garlic, green chilies and enough water to just cover until completely tender. Follow the cooker's instructions and allow pressure to release safely.",
+        "Drain any excess liquid and cook the dal uncovered until the mixture is very dry. Cool completely before grinding to a coarse paste.",
         "Cool slightly, then grind into a coarse paste (not too smooth)."
       ]
     },
@@ -70,7 +70,7 @@
     {
       "title": "Cook",
       "steps": [
-        "Heat a mix of ghee and oil in a heavy pan.",
+        "Heat a shallow layer of ghee and oil over medium heat. Shallow-fry the kebabs in batches, turning once a firm crust forms, until both sides are golden and the centres are hot.",
         "Shallow fry kebabs on medium heat until golden brown, crisp outside, soft inside.",
         "Drain on absorbent paper.",
         "Serve on a black stone or wooden platter.",
@@ -84,6 +84,7 @@
     "Texture Balance: Don’t over-grind dal; slight graininess gives authentic bite.",
     "Fat Choice: Ghee adds luxurious aroma—restaurants often use a 50:50 oil-ghee mix for balance.",
     "Make Ahead: Shape kebabs and refrigerate (up to 24 hrs); fry just before serving.",
-    "Smoky Touch: For a tandoor-like flavor, briefly smoke mixture with a hot charcoal piece before shaping."
-  ]
+    "For a smoky flavour, add a little smoked paprika to the mixture rather than using burning charcoal indoors."
+  ],
+  "description": "Paneer shami kebab is a vegetarian take on the classic shami-style patty, combining grated paneer with cooked chana dal, herbs and warm spices. The mixture is shaped into flat discs and shallow-fried until crisp outside and tender inside. Serve with mint chutney and pickled onions."
 }
