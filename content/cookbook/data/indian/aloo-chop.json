@@ -3,8 +3,8 @@
   "title": "Aloo Chop",
   "category": "Indian",
   "image": "assets/images/indian/aloo-chop.jpg",
-  "time": "25 minutes",
-  "difficulty": "",
+  "time": "1 hr (including potato preparation and cooling)",
+  "difficulty": "Medium",
   "servings": "Yield: 12–15 chops",
   "ingredients": [
     {
@@ -47,14 +47,14 @@
     {
       "title": "Step 1 – Prepare the Filling",
       "steps": [
-        "Heat mustard oil in a heavy pan until slightly smoking (to remove raw aroma), then lower the heat.",
+        "If the mustard oil is strongly pungent, warm it carefully in a well-ventilated kitchen until it just begins to shimmer; do not leave it unattended or allow it to smoke heavily. Reduce the heat before adding the panch phoron.",
         "Add panch phoron; let the seeds crackle and release their aroma.",
         "Add onions, sauté until soft and lightly golden.",
         "Stir in green chilies and grated ginger; cook for 30 seconds.",
         "Add turmeric, red chili powder, coriander powder, and garam masala; sauté for 20–30 seconds.",
         "Add mashed potatoes, salt, and mix thoroughly so spices are evenly distributed.",
         "Stir in fresh coriander leaves and lime juice. Adjust seasoning.",
-        "Let the mixture cool, then divide into 12–15 equal portions and shape into flat discs or ovals."
+        "Spread the filling on a plate and let it cool until no longer warm. Divide into 12–15 equal portions and shape into firm flat discs or ovals."
       ]
     },
     {
@@ -68,7 +68,7 @@
     {
       "title": "Step 3 – Fry the Aloo Chops",
       "steps": [
-        "Heat oil in a deep wok or kadhai to 170–175 °C (medium-high heat).",
+        "Heat enough oil in a deep, heavy wok or kadhai to allow the patties to float freely, aiming for 170–175°C.",
         "Dip each potato disc into the batter, ensuring a complete coat, and gently lower into the hot oil.",
         "Fry in batches without overcrowding, turning occasionally, until crisp and golden (about 3–4 minutes per batch).",
         "Drain on a wire rack or paper towels to remove excess oil."
@@ -83,8 +83,10 @@
     }
   ],
   "chefTips": [
-    "For a smokier, street-style flavor, add a pinch of black salt to the filling.",
-    "Using panch phoron makes this distinctly Bengali, but you can use cumin seeds for a simpler version.",
-    "Control oil temperature — too low and the chops absorb oil; too high and the exterior burns before the inside heats."
-  ]
+    "Cool the potato filling completely before shaping; warm filling can soften the batter and cause the chops to break.",
+    "Keep the batter thick enough to coat each patty evenly. Add water a little at a time rather than all at once.",
+    "Fry in small batches and allow the oil to return to temperature between batches.",
+    "Panch phoron gives the Bengali-style flavour; cumin alone makes a different, simpler variation."
+  ],
+  "description": "Bengali aloo chop are spiced mashed-potato patties coated in seasoned chickpea-flour batter and deep-fried until crisp. Panch phoron gives the filling its characteristic Bengali aroma; cumin seeds can be used for a simpler variation. Allow the filling to cool before shaping and frying so the patties hold together."
 }
