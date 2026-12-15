@@ -4,12 +4,12 @@ import Link from "next/link";
 import { useEffect, useState, type FormEvent } from "react";
 import { authClient } from "@/lib/auth/client";
 
-type PasswordRecoveryFormProps = { mode: "request" | "reset" };
+type PasswordRecoveryFormProps = {\n  mode: "request" | "reset";\n  initialToken?: string;\n  initialInvalidToken?: boolean;\n};
 
 const fieldClass =
   "w-full rounded-xl border border-gray-300 px-4 py-3 text-gray-900 outline-none transition focus:border-orange-500 focus:ring-2 focus:ring-orange-100";
 
-export default function PasswordRecoveryForm({ mode }: PasswordRecoveryFormProps) {
+export default function PasswordRecoveryForm({\n  mode,\n  initialToken = "",\n  initialInvalidToken = false,\n}: PasswordRecoveryFormProps) {
   const isReset = mode === "reset";
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -22,11 +22,8 @@ export default function PasswordRecoveryForm({ mode }: PasswordRecoveryFormProps
 
   useEffect(() => {
     if (!isReset) return;
-    const params = new URLSearchParams(window.location.search);
-    const resetToken = params.get("token");
-    setToken(resetToken ?? "");
-    setInvalidToken(params.has("error") || !resetToken);
-    // Keep the one-time token in memory rather than leaving it in browser history.
+    // The server page passes the one-time token as an initial prop. Remove it
+    // from the address bar after hydration without triggering another render.
     window.history.replaceState(null, "", window.location.pathname);
   }, [isReset]);
 
