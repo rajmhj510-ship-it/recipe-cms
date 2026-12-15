@@ -4,7 +4,6 @@
   "category": "Indian",
   "image": "assets/images/indian/malai-kofta-curry.jpg",
   "serves": "about 4 | North Indian",
-
   "ingredients": [
     {
       "title": "For the Kofta (dumplings)",
@@ -41,15 +40,14 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prepare the Koftas",
       "steps": [
-        "In a large bowl, mix grated paneer, mashed potatoes, garam masala, ginger paste, salt, chopped green chilies, and flour until well combined.",
+        "Combine the grated paneer, mashed potato, garam masala, ginger, salt, optional chili and binder. Mix only until the mixture holds together; if it feels soft or sticky, chill briefly before shaping.",
         "Add chopped cashews and raisins into the mixture.",
         "Divide the mixture into small balls (about golf ball size).",
-        "Heat oil in a deep frying pan on medium heat. Fry the koftas until golden brown on all sides. Remove and drain on paper towels."
+        "Heat oil to about 170°C for deep-frying. Fry one test kofta first; if it breaks apart, add a little more binder and chill the mixture. Fry the remaining koftas in small batches until evenly golden, then drain."
       ]
     },
     {
@@ -63,13 +61,16 @@
         "Add cashew nut paste, mix well, and cook for 3-4 minutes.",
         "Add milk or water to adjust the gravy consistency, bring to a gentle simmer.",
         "Stir in fresh cream and garam masala. Cook for another 2 minutes.",
-        "Gently add the fried koftas into the curry, simmer for 3-4 minutes (do not stir too much to avoid breaking koftas).",
+        "Add the koftas only when ready to serve. Spoon the hot gravy over them or let them warm gently for a minute; prolonged simmering can make them break apart.",
         "Garnish with fresh coriander leaves."
       ]
     }
   ],
-
   "serving_suggestion": [
-    "Serve hot Malai Kofta Curry with steamed basmati rice, naan, or roti."
-  ]
+    "Spoon the hot curry into a serving dish and arrange the koftas in the gravy just before serving.",
+    "Serve with steamed basmati rice, naan or roti."
+  ],
+  "description": "Malai kofta is a rich North Indian curry of soft paneer-and-potato dumplings served in a creamy tomato, onion and cashew gravy. The koftas are fried separately and added just before serving so they stay intact. Serve with naan, roti or basmati rice.",
+  "time": "1 hr 15 min",
+  "difficulty": "Medium"
 }
