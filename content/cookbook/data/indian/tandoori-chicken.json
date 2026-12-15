@@ -6,7 +6,6 @@
   "time": "8 hr 45 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/tandoori-chicken.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken",
@@ -50,7 +49,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Chicken",
@@ -64,7 +62,7 @@
       "title": "Step 2 – First Marinade",
       "steps": [
         "Coat the chicken thoroughly with ginger-garlic paste, Kashmiri red chili powder, and salt.",
-        "Let the chicken rest for 30 minutes at room temperature."
+        "Coat the chicken with ginger-garlic paste, Kashmiri chili powder and salt. Cover and refrigerate for 30 minutes; do not leave raw chicken at room temperature."
       ]
     },
     {
@@ -72,7 +70,7 @@
       "steps": [
         "Whisk the hung yogurt until smooth.",
         "Add mustard oil, Kashmiri red chili powder, cumin powder, coriander powder, turmeric, garam masala, black salt, kasuri methi, chaat masala, and green chilies, if using.",
-        "Coat the chicken evenly with the marinade, massaging it deeply into the slits.",
+        "Cover and refrigerate for 6–8 hours or overnight. Keep the chicken chilled throughout marination.",
         "Cover and refrigerate for 6–8 hours. Overnight marination gives the best flavor."
       ]
     },
@@ -81,7 +79,7 @@
       "steps": [
         "Preheat the tandoor until very hot.",
         "Thread the marinated chicken pieces onto skewers.",
-        "Cook for 12–15 minutes, basting with melted butter or ghee.",
+        "Cook in the tandoor, turning and basting as needed, until the thickest pieces reach 74°C internally. Time varies with the size of the pieces and the heat of the tandoor.",
         "Finish with a quick high-heat char for a smoky, slightly blackened exterior."
       ]
     },
@@ -90,7 +88,7 @@
       "steps": [
         "Preheat the oven to 250°C (480°F).",
         "Place the chicken on a rack positioned over a baking tray.",
-        "Roast for 18–20 minutes.",
+        "Roast for about 25–35 minutes depending on piece size, turning once if needed. Check the thickest pieces reach 74°C before briefly broiling for char.",
         "Switch to broil or grill mode for about 5 minutes to develop a charred exterior."
       ]
     },
@@ -98,7 +96,7 @@
       "title": "Step 6 – Grill or BBQ Alternative",
       "steps": [
         "Preheat the grill to medium-high heat.",
-        "Place the marinated chicken on the grill, cover, and cook for 15–18 minutes.",
+        "Grill the chicken, turning periodically and basting as needed, until the thickest pieces reach 74°C. Cooking time varies with the grill and piece size.",
         "Turn the chicken periodically and baste with melted butter or ghee while cooking."
       ]
     },
@@ -111,7 +109,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -120,13 +117,13 @@
       "Pair with naan, roti, or a fresh Indian salad for a complete meal."
     ]
   },
-
   "chefTips": [
-    "Heat mustard oil lightly until smoking, then cool it before adding it to the marinade to remove its raw smell and enhance its smoky flavor.",
+    "If using mustard oil, heat it carefully until it shimmers, then let it cool slightly before adding to the marinade. Do not let it smoke heavily or leave it unattended.",
     "Use thick hung curd so the marinade clings properly to the chicken instead of dripping off.",
     "Kashmiri red chili powder provides the signature vibrant red color without excessive heat.",
     "Make deep slits in the chicken so the marinades penetrate beyond the surface.",
-    "For an extra smoky restaurant-style aroma without a tandoor, use the dhungar method with hot charcoal and a drop of ghee.",
-    "Longer marination, preferably overnight, produces more flavorful and tender chicken."
+    "For a smoky aroma without indoor charcoal, use smoked paprika or a little smoked ghee. Never burn charcoal in an enclosed kitchen.",
+    "Longer marination, preferably overnight, produces more flavorful and tender chicken.",
+    "Always verify the thickest chicken pieces reach 74°C with a food thermometer; surface colour alone is not a reliable doneness test."
   ]
 }
