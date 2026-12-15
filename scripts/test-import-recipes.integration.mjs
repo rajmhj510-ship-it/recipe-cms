@@ -200,6 +200,24 @@ try {
     { slug: "kunefe", total: 1 },
   ]);
   console.log("PASS: Unicode recipe titles generate stable ASCII slugs.");
+
+  // Simulate a legacy Unicode slug that differs from the current slugger.
+  await client.query(
+    'UPDATE "Recipe" SET "githubId" = NULL, slug = $1 WHERE slug = $2',
+    ["i-skender-kebab", "iskender-kebab"],
+  );
+  const legacyUnicodeReimport = runImporter(["--apply"]);
+  assert.equal(legacyUnicodeReimport.status, 0, legacyUnicodeReimport.output);
+  const legacyUnicodeIdentity = await client.query(
+    'SELECT COUNT(*)::int AS total, MIN(slug) AS slug, MIN("githubId")::int AS source_id FROM "Recipe" WHERE title = $1',
+    ["İskender Kebab"],
+  );
+  assert.deepEqual(legacyUnicodeIdentity.rows[0], {
+    total: 1,
+    slug: "i-skender-kebab",
+    source_id: 900003,
+  });
+  console.log("PASS: exact-title fallback links a legacy Unicode slug without changing its URL or creating a duplicate.");
   assert.deepEqual(await counts(), {
     recipes: 1,
     categories: 1,
