@@ -24,6 +24,6 @@ export function isMemberSignupEnabled() {
  */
 export function isBlockedMemberSignupRequest(method: string, pathname: string) {
   if (method.toUpperCase() !== "POST") return false;
-  const authPath = pathname.replace(/\\/+$/, "");
-  return /\\/sign-up(?:\\/|$)/.test(authPath) || authPath.endsWith("/sign-in/social");
+  const authPath = pathname.replace(/\/+$/, "");
+  return /\/sign-up(?:\/|$)/.test(authPath) || authPath.endsWith("/sign-in/social");
 }
