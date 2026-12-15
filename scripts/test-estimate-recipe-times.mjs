@@ -133,6 +133,46 @@ recipes.push(
     ingredients: [{ items: ["flour"] }],
     instruction: [{ title: "Preparation", steps: ["Mix the dough for 10 minutes, then rest for 1 hour."] }],
   },
+  {
+    id: 17,
+    title: "Frozen compound butter",
+    ingredients: [{ items: ["butter", "parsley"] }],
+    instruction: [{ title: "Prepare the Butter", steps: ["Shape the butter into a log and freeze until firm for 30 minutes."] }],
+  },
+  {
+    id: 18,
+    title: "Chenna hanging and kneading",
+    ingredients: [{ items: ["milk"] }],
+    instruction: [{ title: "Knead the Chenna", steps: [
+      "Hang the chenna for 30 minutes to remove excess whey.",
+      "Knead the chenna for 7–8 minutes until smooth.",
+    ] }],
+  },
+  {
+    id: 19,
+    title: "Steak at room temperature",
+    ingredients: [{ items: ["steak"] }],
+    instruction: [{ title: "Prepare and Grill", steps: [
+      "Bring steaks to room temperature for 30 minutes before cooking.",
+      "Grill the steaks for 5 minutes.",
+    ] }],
+  },
+  {
+    id: 20,
+    title: "Tortillas left uncovered",
+    ingredients: [{ items: ["tortillas"] }],
+    instruction: [{ title: "Prepare Tortillas", steps: [
+      "Cut tortillas into wedges.",
+      "Leave uncovered for 30–60 minutes to slightly dry.",
+      "Fry for 2–3 minutes until crisp.",
+    ] }],
+  },
+  {
+    id: 21,
+    title: "Soak then peel almonds",
+    ingredients: [{ items: ["almonds"] }],
+    instruction: [{ title: "Almond Paste", steps: ["Soak almonds in hot water for 30 minutes, peel, and pat dry."] }],
+  },
 );
 
 for (const [index, recipe] of recipes.entries()) {
@@ -232,9 +272,29 @@ try {
   assert.equal(mixThenRest.prepTime, 10, "sequential active mixing remains counted before passive resting");
   assert.equal(mixThenRest.cookTime, undefined);
 
+  const frozenButter = JSON.parse(readFileSync(path.join(data, "16.json"), "utf8"));
+  assert.equal(frozenButter.prepTime, undefined, "freezing time is passive");
+  assert.equal(frozenButter.cookTime, undefined);
+
+  const chenna = JSON.parse(readFileSync(path.join(data, "17.json"), "utf8"));
+  assert.equal(chenna.prepTime, 8, "hanging time is passive while kneading remains active prep");
+  assert.equal(chenna.cookTime, undefined);
+
+  const roomTemperature = JSON.parse(readFileSync(path.join(data, "18.json"), "utf8"));
+  assert.equal(roomTemperature.prepTime, undefined, "bringing ingredients to room temperature is passive");
+  assert.equal(roomTemperature.cookTime, 5);
+
+  const uncovered = JSON.parse(readFileSync(path.join(data, "19.json"), "utf8"));
+  assert.equal(uncovered.prepTime, undefined, "air-drying time is passive");
+  assert.equal(uncovered.cookTime, 3);
+
+  const soakedAlmonds = JSON.parse(readFileSync(path.join(data, "20.json"), "utf8"));
+  assert.equal(soakedAlmonds.prepTime, undefined, "soaking before peeling remains passive");
+  assert.equal(soakedAlmonds.cookTime, undefined);
+
   console.log("PASS: explicit prep and cooking durations are classified.");
   console.log("PASS: untimed cooking methods do not receive invented durations.");
-  console.log("PASS: passive proofing, marinating, resting, setting, and dehydration time are not counted as active prep or cooking.");
+  console.log("PASS: passive proofing, marinating, resting, setting, freezing, hanging, air-drying, room-temperature, and dehydration time are excluded.");
   console.log("PASS: active prep before passive resting is retained, while stirring alone is not classified as prep.");
   console.log("PASS: unclassified durations are ignored rather than guessed.");
   console.log("PASS: editor-entered timing values and provenance are preserved.");
