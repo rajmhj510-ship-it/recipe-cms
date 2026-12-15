@@ -267,6 +267,19 @@ recipes.push(
   },
 );
 
+recipes.push({
+  id: 34,
+  title: "Chicken biryani with alternative dum methods",
+  ingredients: [{ items: ["rice", "chicken"] }],
+  instruction: [{
+    title: "Dum Cooking",
+    steps: [
+      "Stovetop: Cook on very low heat for 25–30 minutes.",
+      "Oven: Bake covered at 160°C for 25 minutes.",
+    ],
+  }],
+});
+
 for (const [index, recipe] of recipes.entries()) {
   writeFileSync(path.join(data, index + ".json"), JSON.stringify(recipe, null, 2));
 }
@@ -431,6 +444,13 @@ try {
   const toastThenCool = JSON.parse(readFileSync(path.join(data, "32.json"), "utf8"));
   assert.equal(toastThenCool.prepTime, undefined);
   assert.equal(toastThenCool.cookTime, 1, "a passive cue in the next sentence must not override the active timed step");
+
+  const labeledMethodAlternatives = JSON.parse(readFileSync(path.join(data, "33.json"), "utf8"));
+  assert.equal(
+    labeledMethodAlternatives.cookTime,
+    28,
+    "adjacent Stovetop and Oven steps are alternative methods; use the longer midpoint once",
+  );
 
   console.log("PASS: explicit prep and cooking durations are classified.");
   console.log("PASS: untimed cooking methods do not receive invented durations.");
