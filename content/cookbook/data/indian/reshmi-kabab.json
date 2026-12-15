@@ -3,8 +3,8 @@
   "title": "Reshmi Kabab",
   "category": "Indian",
   "image": "assets/images/indian/reshmi-kabab.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "6–8 hr (including at least 4–6 hr marination)",
+  "difficulty": "Medium",
   "servings": "Serves: 4–5",
   "ingredients": [
     {
@@ -51,7 +51,7 @@
     {
       "title": "Tenderize the Chicken",
       "steps": [
-        "Wash the chicken pieces and pat them completely dry.",
+        "Do not wash raw chicken, as splashes can spread bacteria around the sink and work surfaces. Pat the chicken dry with disposable paper towels and discard them promptly.",
         "Place the chicken in a bowl and add lemon juice and 1 tsp salt.",
         "Mix thoroughly so all pieces are coated.",
         "Set aside for 20 minutes to tenderize and reduce the raw odor."
@@ -71,7 +71,7 @@
       "steps": [
         "Add the tenderized chicken to the creamy marinade.",
         "Coat each chicken piece thoroughly.",
-        "Cover and refrigerate for at least 4–6 hours.",
+        "Cover and refrigerate for at least 4–6 hours, or overnight. Keep raw chicken refrigerated throughout marination.",
         "For the best restaurant-style texture and flavor, marinate overnight."
       ]
     },
@@ -88,7 +88,7 @@
         "Preheat the tandoor or charcoal grill to high heat.",
         "Thread the marinated chicken pieces onto skewers.",
         "Place the skewers in the hot tandoor or over the grill.",
-        "Cook until the chicken is golden, tender, and lightly charred.",
+        "Cook, turning and basting as needed, until the thickest chicken pieces reach 74°C internally. Timing varies with piece size and grill heat.",
         "Baste occasionally with the butter-cream mixture while cooking."
       ]
     },
@@ -97,7 +97,7 @@
       "steps": [
         "Preheat the oven to 220°C / 425°F.",
         "Arrange the chicken skewers on a wire rack positioned over a baking tray.",
-        "Cook for 12–15 minutes, turning and basting halfway through.",
+        "Bake for about 12–18 minutes, turning once and basting halfway through, until the thickest pieces reach 74°C. Broil briefly only after the chicken is cooked through.",
         "Broil for 2–3 minutes at the end to develop a lightly charred exterior."
       ]
     },
@@ -106,18 +106,14 @@
       "steps": [
         "Heat a grill pan over medium-high heat and lightly brush with oil.",
         "Place the marinated chicken pieces on the hot pan.",
-        "Cook while turning regularly until golden and cooked through.",
+        "Cook, turning regularly, until the thickest chicken pieces reach 74°C. Avoid overcrowding the pan so the chicken browns rather than steams.",
         "Baste frequently with the butter-cream mixture for a rich, moist finish."
       ]
     },
     {
       "title": "Optional Smoky Finish",
       "steps": [
-        "Heat a small piece of charcoal until red-hot.",
-        "Place the cooked kababs in a heatproof covered bowl with a small steel bowl inside.",
-        "Put the hot charcoal into the steel bowl and add ½ tsp ghee.",
-        "Immediately cover the bowl and let the smoke infuse for about 2 minutes.",
-        "Remove the charcoal before serving."
+        "For a smoky flavour without indoor charcoal, finish with a little smoked paprika or smoked ghee. Do not burn charcoal in an enclosed kitchen."
       ]
     },
     {
@@ -134,6 +130,8 @@
     "Texture: Cashew paste combined with cream creates the characteristic silky, rich Reshmi texture.",
     "Marination: Overnight marination gives the chicken deeper flavor and a softer restaurant-style texture.",
     "Basting: Brush with the butter-cream mixture during cooking to prevent the chicken from drying out.",
-    "Cooking: Use high heat for a lightly charred exterior while avoiding overcooking the chicken."
-  ]
+    "Cooking: Use high heat for a lightly charred exterior while avoiding overcooking the chicken.",
+    "Always verify the thickest chicken pieces reach 74°C with a food thermometer; surface colour alone is not a reliable doneness test."
+  ],
+  "description": "Reshmi kabab are tender, creamy chicken skewers marinated in yogurt, cream, cashew paste and mild spices. Boneless chicken thighs stay especially juicy, while high heat gives the outside a light char. Serve with mint chutney, onion rings and lemon."
 }

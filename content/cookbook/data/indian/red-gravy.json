@@ -5,7 +5,6 @@
   "time": "90 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/red-gravy.jpg",
-
   "ingredients": [
     {
       "title": "Main Ingredients",
@@ -42,7 +41,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Roast & Blend Tomatoes",
@@ -75,14 +73,14 @@
       "steps": [
         "Pour in the tomato puree.",
         "Cook on medium heat.",
-        "Stir occasionally until the mixture thickens.",
+        "Cook over medium-low heat, stirring regularly, until the tomato puree thickens and the raw tomato aroma fades. Visible oil separation is a useful cue but may vary with the tomatoes.",
         "Continue cooking until oil separates from the masala."
       ]
     },
     {
       "title": "5. Simmer & Finish",
       "steps": [
-        "Add water or stock to achieve a pourable consistency.",
+        "Add water or stock gradually until the gravy reaches a pourable consistency. Simmer gently for 10–15 minutes, stirring occasionally.",
         "Simmer for 10–15 minutes.",
         "Crush kasuri methi between your palms and add to the gravy.",
         "Add garam masala.",
@@ -90,15 +88,15 @@
       ]
     }
   ],
-
   "chefTips": [
     "Cook onions slowly and patiently for maximum flavor depth.",
     "Replace part of the oil with ghee for a richer restaurant-style taste.",
     "Keep the gravy slightly thick during storage; thin with stock or water when using.",
     "A small pinch of sugar balances tomato acidity without making the gravy sweet.",
-    "Cool completely before storing.",
-    "Refrigerate for 3–4 days in an airtight container.",
+    "Cool the gravy promptly in shallow containers, refrigerate covered and use within 3–4 days, or freeze in portions. Reheat until steaming hot throughout.",
+    "Freeze in portion-sized containers and thaw in the refrigerator before reheating thoroughly.",
     "Freeze for up to 1 month in portion-sized containers or ice-cube trays.",
     "Use as a base for paneer, chicken, vegetable, kofta, or curry dishes."
-  ]
+  ],
+  "description": "Red gravy is a versatile Indian tomato-and-onion curry base seasoned with ginger, garlic, chili, coriander and dried fenugreek leaves. It can be used for paneer, vegetables or meat curries, with the final water and seasoning adjusted to suit the dish."
 }
