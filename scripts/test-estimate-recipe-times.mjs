@@ -249,6 +249,14 @@ recipes.push(
       "Cook the eggs for 8½ minutes for creamy but firm yolks.",
     ] }],
   },
+  {
+    id: 32,
+    title: "Bake duration supplied by method heading",
+    ingredients: [{ items: ["tortilla chips", "cheese"] }],
+    instruction: [{ title: "Bake", steps: [
+      "Place the assembled nachos in the oven for 7–10 minutes until the cheese is melted.",
+    ] }],
+  },
 );
 
 for (const [index, recipe] of recipes.entries()) {
@@ -407,6 +415,10 @@ try {
   const halfMinute = JSON.parse(readFileSync(path.join(data, "30.json"), "utf8"));
   assert.equal(halfMinute.prepTime, undefined);
   assert.equal(halfMinute.cookTime, 9, "Unicode half-minute fractions should be parsed and rounded to whole minutes");
+
+  const bakeHeading = JSON.parse(readFileSync(path.join(data, "31.json"), "utf8"));
+  assert.equal(bakeHeading.prepTime, undefined);
+  assert.equal(bakeHeading.cookTime, 9, "a specific bake method heading may classify an otherwise untimed oven instruction");
 
   console.log("PASS: explicit prep and cooking durations are classified.");
   console.log("PASS: untimed cooking methods do not receive invented durations.");
