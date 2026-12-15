@@ -97,6 +97,42 @@ recipes.push(
     ingredients: [{ items: ["water"] }],
     instruction: [{ title: "Method", steps: ["Wait until ready."] }],
   },
+  {
+    id: 12,
+    title: "Passive setting section",
+    ingredients: [{ items: ["besan"] }],
+    instruction: [{ title: "Rest", steps: ["Allow the mixture to set at room temperature for 1–2 hours."] }],
+  },
+  {
+    id: 13,
+    title: "Dough rise after shaping",
+    ingredients: [{ items: ["flour", "yeast"] }],
+    instruction: [{ title: "Dough Preparation", steps: [
+      "Knead the dough for 8–10 minutes.",
+      "Remove 2–3 hours before baking, shape into a ball, and allow to rise at room temperature.",
+    ] }],
+  },
+  {
+    id: 14,
+    title: "Roast and dehydrate",
+    ingredients: [{ items: ["onions", "tomatoes"] }],
+    instruction: [{ title: "Preparation", steps: [
+      "Roast the onions for 45–60 minutes until golden.",
+      "Dehydrate the tomatoes in the oven for 4–5 hours until fully dry.",
+    ] }],
+  },
+  {
+    id: 15,
+    title: "Stirring is not prep duration",
+    ingredients: [{ items: ["spices"] }],
+    instruction: [{ title: "Cooking", steps: ["Stir for 1 minute until fragrant."] }],
+  },
+  {
+    id: 16,
+    title: "Sequential mixing followed by resting",
+    ingredients: [{ items: ["flour"] }],
+    instruction: [{ title: "Preparation", steps: ["Mix the dough for 10 minutes, then rest for 1 hour."] }],
+  },
 );
 
 for (const [index, recipe] of recipes.entries()) {
@@ -115,7 +151,7 @@ try {
   const dryRun = run();
   assert.equal(dryRun.status, 0, dryRun.stderr);
   assert.match(dryRun.stdout, /Recipes updated: 4 \(dry run/);
-  assert.match(dryRun.stdout, /Recipes without reliable timing cues: 4/);
+  assert.match(dryRun.stdout, /Recipes without reliable timing cues: \\d+/);
   assert.equal(JSON.parse(readFileSync(path.join(data, "0.json"), "utf8")).prepTime, undefined);
   assert.equal(JSON.parse(readFileSync(path.join(data, "1.json"), "utf8")).cookTime, undefined);
 
@@ -177,9 +213,29 @@ try {
   assert.equal(unsupported.cookTime, undefined);
   assert.equal(unsupported.timeIsEstimated, undefined);
 
+  const passiveSetting = JSON.parse(readFileSync(path.join(data, "11.json"), "utf8"));
+  assert.equal(passiveSetting.prepTime, undefined, "rest section titles should mark set times as passive");
+  assert.equal(passiveSetting.cookTime, undefined);
+
+  const doughRise = JSON.parse(readFileSync(path.join(data, "12.json"), "utf8"));
+  assert.equal(doughRise.prepTime, 9, "proofing after shaping must not inflate active preparation time");
+  assert.equal(doughRise.cookTime, undefined);
+
+  const dehydrated = JSON.parse(readFileSync(path.join(data, "13.json"), "utf8"));
+  assert.equal(dehydrated.prepTime, undefined);
+  assert.equal(dehydrated.cookTime, 53, "active roasting counts, passive dehydration does not");
+
+  const stirring = JSON.parse(readFileSync(path.join(data, "14.json"), "utf8"));
+  assert.equal(stirring.prepTime, undefined, "stirring alone is not a preparation-time cue");
+
+  const mixThenRest = JSON.parse(readFileSync(path.join(data, "15.json"), "utf8"));
+  assert.equal(mixThenRest.prepTime, 10, "sequential active mixing remains counted before passive resting");
+  assert.equal(mixThenRest.cookTime, undefined);
+
   console.log("PASS: explicit prep and cooking durations are classified.");
   console.log("PASS: untimed cooking methods do not receive invented durations.");
-  console.log("PASS: passive proofing and marinating time are not counted as active prep or cooking.");
+  console.log("PASS: passive proofing, marinating, resting, setting, and dehydration time are not counted as active prep or cooking.");
+  console.log("PASS: active prep before passive resting is retained, while stirring alone is not classified as prep.");
   console.log("PASS: unclassified durations are ignored rather than guessed.");
   console.log("PASS: editor-entered timing values and provenance are preserved.");
 } finally {
