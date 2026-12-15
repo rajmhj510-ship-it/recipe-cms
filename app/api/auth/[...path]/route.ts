@@ -8,8 +8,7 @@ type AuthMethod = "GET" | "POST" | "PUT" | "PATCH" | "DELETE";
 
 async function handle(method: AuthMethod, request: Request, context: AuthContext) {
   const requestPath = new URL(request.url).pathname;
-  const isEmailSignup = method === "POST" && requestPath.endsWith("/sign-up/email");
-  if (isEmailSignup && !isMemberSignupEnabled()) {
+  if (isBlockedMemberSignupRequest(method, requestPath) && !isMemberSignupEnabled()) {
     return Response.json(
       { error: "Member registration is not enabled for this deployment." },
       { status: 403, headers: { "Cache-Control": "no-store" } },
