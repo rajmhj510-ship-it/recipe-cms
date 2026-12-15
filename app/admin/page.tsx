@@ -7,10 +7,9 @@ export const dynamic = "force-dynamic";
 
 export default async function AdminDashboard() {
   await requireAdmin();
-  const [recipeCount, categoryCount, subscriberCount, featuredCount, favoriteCount, recentRecipes] = await Promise.all([
+  const [recipeCount, categoryCount, featuredCount, favoriteCount, recentRecipes] = await Promise.all([
     prisma.recipe.count(),
     prisma.category.count(),
-    prisma.subscriber.count(),
     prisma.recipe.count({ where: { featured: true } }),
     prisma.recipe.count({ where: { favorite: true } }),
     prisma.recipe.findMany({
@@ -59,7 +58,7 @@ export default async function AdminDashboard() {
           </h1>
 
           <p className="mt-3 text-gray-600">
-            Manage your recipes, categories, and newsletter subscribers.
+            Manage your recipes and categories.
           </p>
         </div>
 
@@ -86,20 +85,7 @@ export default async function AdminDashboard() {
             </Link>
           </div>
 
-          <div className="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
-            <p className="text-sm font-semibold text-gray-500">
-              Subscribers
-            </p>
 
-            <p className="mt-2 text-4xl font-bold">{subscriberCount}</p>
-
-            <Link
-              href="/admin/subscribers"
-              className="mt-5 inline-block font-semibold text-orange-600 hover:text-orange-700"
-            >
-              Manage Subscribers →
-            </Link>
-          </div>
 
           <div className="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
             <p className="text-sm font-semibold text-gray-500">Recipe Quality</p>
@@ -168,12 +154,7 @@ export default async function AdminDashboard() {
               Add New Category →
             </Link>
 
-            <Link
-              href="/admin/subscribers"
-              className="rounded-2xl border border-gray-200 bg-white p-6 font-semibold text-gray-900 transition hover:border-orange-500 hover:text-orange-600"
-            >
-              View Subscribers →
-            </Link>
+
           </div>
         </div>
       </section>
