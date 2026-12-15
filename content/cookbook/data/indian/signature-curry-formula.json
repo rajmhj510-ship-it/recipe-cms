@@ -1,13 +1,11 @@
 {
   "id": "529",
   "title": "Signature Curry Formula Using Advanced Kitchen King Masala",
-  "description": "This formula works as a template: just swap the protein/vegetables and adjust cooking time. You can also double the masala for very intense restaurant-level flavor.",
-
+  "description": "This is a flexible Indian curry template using the prepared Kitchen King masala blend, an onion-tomato base and a choice of vegetables, paneer or chicken. The ingredient quantities provide a starting point; adjust liquid, spice and cooking time to the chosen main ingredient.",
   "category": "Indian",
   "time": "45–60 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/signature-curry-formula.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients",
@@ -26,7 +24,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Base Preparation",
@@ -49,7 +46,7 @@
       "steps": [
         "Add your choice of vegetables, paneer, or chicken.",
         "Stir well, coating with the masala.",
-        "Add 1/2–3/4 cup water (depending on curry thickness). Cover and simmer:",
+        "Add ½–¾ cup water, adjusting for the ingredient and desired gravy thickness. Cover and simmer until the main ingredient is cooked through: vegetables until tender, paneer just until heated through, or chicken until the thickest pieces reach 74°C. The time varies with the type and size of the ingredients.",
         "Vegetables: 10–12 minutes",
         "Paneer: 5–7 minutes",
         "Chicken: 15–20 minutes"
@@ -58,17 +55,17 @@
     {
       "title": "Step 4 – Finishing Touches",
       "steps": [
-        "Stir in cream or yogurt for richness.",
+        "If using cream, lower the heat and stir it in gently. If using yogurt, whisk it first and add gradually over low heat to reduce curdling.",
         "Adjust salt and spice.",
         "Garnish with fresh coriander leaves."
       ]
     }
   ],
-
   "chefTips": [
     "Caramelized onions + roasted spices = restaurant magic.",
     "Add cream at the end to prevent curdling and maintain a silky texture.",
     "Simmer on low heat for deeper flavor; rushing this step is a common home-cook mistake.",
-    "For extra aroma, sprinkle a pinch of garam masala (or extra Kitchen King Masala) just before serving."
+    "For extra aroma, sprinkle a pinch of garam masala (or extra Kitchen King Masala) just before serving.",
+    "For chicken, use a food thermometer to verify 74°C in the thickest pieces; do not rely on the suggested time alone."
   ]
 }
