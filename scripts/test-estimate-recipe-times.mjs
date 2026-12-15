@@ -224,6 +224,14 @@ recipes.push(
       "Keep frying for 3–4 minutes until crisp.",
     ] }],
   },
+  {
+    id: 29,
+    title: "Rest ingredients before cooking",
+    ingredients: [{ items: ["eggs"] }],
+    instruction: [{ title: "Preparation", steps: [
+      "Take the eggs out of the fridge 10–15 minutes before cooking to reduce cracking.",
+    ] }],
+  },
 );
 
 for (const [index, recipe] of recipes.entries()) {
@@ -370,6 +378,10 @@ try {
   const inflectedCooking = JSON.parse(readFileSync(path.join(data, "27.json"), "utf8"));
   assert.equal(inflectedCooking.prepTime, undefined);
   assert.equal(inflectedCooking.cookTime, 10, "cooking and frying inflections retain explicit active durations");
+
+  const beforeCooking = JSON.parse(readFileSync(path.join(data, "28.json"), "utf8"));
+  assert.equal(beforeCooking.prepTime, undefined);
+  assert.equal(beforeCooking.cookTime, undefined, "time spent waiting before cooking is passive, not active cooking");
 
   console.log("PASS: explicit prep and cooking durations are classified.");
   console.log("PASS: untimed cooking methods do not receive invented durations.");
