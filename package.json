@@ -20,7 +20,8 @@
     "test:cookbook-image-audit": "node scripts/test-cookbook-image-audit.mjs",
     "test:social-image-route": "node scripts/test-social-image-route.mjs",
     "test:social-image-assets": "node --experimental-strip-types scripts/test-social-image-assets.mjs",
-    "test:auth-signup-gate": "node --experimental-strip-types scripts/test-auth-signup-gate.mjs"
+    "test:auth-signup-gate": "node --experimental-strip-types scripts/test-auth-signup-gate.mjs",
+    "test:password-reset-security": "node scripts/test-password-reset-security.mjs"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",
