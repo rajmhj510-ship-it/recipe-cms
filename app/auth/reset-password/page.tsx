@@ -5,7 +5,14 @@ import PasswordRecoveryForm from "../components/PasswordRecoveryForm";
 
 export const metadata: Metadata = { title: "Choose a new password" };
 
-type ResetPasswordPageProps = {\n  searchParams: Promise<Record<string, string | string[] | undefined>>;\n};\n\nexport default async function ResetPasswordPage({ searchParams }: ResetPasswordPageProps) {\n  const params = await searchParams;\n  const token = typeof params.token === "string" ? params.token : "";\n  const invalidToken = typeof params.error === "string" || !token;
+type ResetPasswordPageProps = {
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
+};
+
+export default async function ResetPasswordPage({ searchParams }: ResetPasswordPageProps) {
+  const params = await searchParams;
+  const token = typeof params.token === "string" ? params.token : "";
+  const invalidToken = Boolean(params.error) || !token;
   if (!isMemberAuthConfigured()) {
     return (
       <main className="flex min-h-[70vh] items-center justify-center bg-orange-50/50 px-4 py-12">
