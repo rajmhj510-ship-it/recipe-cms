@@ -3,7 +3,7 @@
   "title": "Boondi Raita",
   "category": "Indian",
   "image": "assets/images/indian/boondi-raita.jpg",
-  "time": "20 min",
+  "time": "20 min (plus optional chilling)",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
@@ -44,9 +44,9 @@
       "title": "Step 1: Prepare Boondi",
       "steps": [
         "Mix gram flour, salt, baking soda, and water to form a smooth, flowing batter (like cream consistency).",
-        "Heat oil in a deep pan over medium heat.",
+        "Heat enough oil in a deep, heavy pan to fry the boondi. Test with a small drop of batter: it should rise and bubble promptly without browning immediately.",
         "Hold a perforated spoon or boondi maker over the hot oil. Pour a little batter and tap gently so small droplets fall into the oil.",
-        "Fry until light golden and crisp. Remove and drain on paper towels.",
+        "Fry briefly until the boondi is set and pale golden, stirring carefully for even cooking. Remove with a slotted spoon and drain. Avoid dark browning, which can make the pearls hard or bitter.",
         "Allow to cool completely."
       ]
     },
@@ -69,7 +69,7 @@
     {
       "title": "Step 4: Assemble",
       "steps": [
-        "Gently fold the crisp boondi into the yogurt base.",
+        "For softer boondi, soak it in warm water for 5–10 minutes, then drain and gently squeeze out excess water before folding into the yogurt. For a crisp-tender texture, add dry boondi just before serving.",
         "Sprinkle red chili powder, chaat masala, black salt, and fresh coriander on top.",
         "Chill for 15–20 minutes before serving for best flavor."
       ]
@@ -79,7 +79,8 @@
     "Use fresh, thick yogurt: Avoid watery curd; Greek yogurt works beautifully.",
     "Fry boondi till just golden: Over-frying makes it hard; under-frying makes it soggy when mixed with yogurt.",
     "Layer flavors: A light tempering of cumin and fresh herbs elevates the dish from simple to gourmet.",
-    "Serve cold, immediately: Boondi starts to soak yogurt quickly, so add it last if making ahead.",
+    "For make-ahead preparation, keep the yogurt base and boondi separate in the refrigerator. Combine shortly before serving and keep the finished raita chilled.",
     "This raita pairs perfectly with Biryani, Pulao, or Tandoori dishes, giving a creamy, spiced contrast."
-  ]
+  ],
+  "description": "Boondi raita combines crisp gram-flour pearls with whisked yogurt, roasted cumin, chili and fresh herbs. Add the boondi shortly before serving for a little texture, or soak it briefly first for a softer raita. It is a cooling accompaniment to biryani, pulao and spicy meals."
 }
