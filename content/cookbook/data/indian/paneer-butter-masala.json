@@ -6,7 +6,6 @@
   "time": "45 min",
   "difficulty": "Easy",
   "image": "assets/images/indian/paneer-butter-masala.jpg",
-
   "ingredients": [
     {
       "title": "For the Gravy",
@@ -43,7 +42,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Cashew Paste",
@@ -83,7 +81,7 @@
       "steps": [
         "In a separate pan, lightly sauté the paneer cubes in 1 tbsp butter until golden, if desired.",
         "Add the paneer cubes to the gravy and simmer for 5 minutes.",
-        "Stir in fresh cream and cook for another 2 minutes over low heat."
+        "Add the paneer and warm gently for about 2–3 minutes. Stir in the cream over low heat and heat through without allowing the gravy to boil vigorously."
       ]
     },
     {
@@ -94,7 +92,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -103,11 +100,11 @@
       "For a festive presentation, garnish with a swirl of cream and fresh coriander."
     ]
   },
-
   "chefTips": [
     "For a smoother gravy, strain the tomato-cashew mixture before cooking it further.",
     "Use fresh, soft paneer for the best texture.",
     "Adjust the amount of butter and cream to make the curry richer or lighter according to taste.",
-    "Avoid overcooking the paneer so that the cubes remain soft and tender."
+    "Avoid overcooking the paneer so that the cubes remain soft and tender.",
+    "If preparing ahead, keep the gravy and paneer separate, refrigerate promptly and combine shortly before serving for the softest paneer texture."
   ]
 }

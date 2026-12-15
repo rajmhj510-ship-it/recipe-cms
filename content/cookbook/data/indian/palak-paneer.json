@@ -6,7 +6,6 @@
   "time": "40 min",
   "difficulty": "Easy",
   "image": "assets/images/indian/palak-paneer.jpg",
-
   "ingredients": [
     {
       "title": "For the Paneer",
@@ -24,7 +23,8 @@
         "Green chilies – 1–2, chopped",
         "Ginger – 1-inch piece, chopped",
         "Garlic – 3–4 cloves",
-        "Water – ¼ cup, for grinding"
+        "Water – ¼ cup, for grinding",
+        "Neutral oil or ghee – 1 tbsp, for cooking the masala"
       ]
     },
     {
@@ -46,13 +46,12 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Blanching the Spinach",
       "steps": [
         "Bring water to a boil in a large pan and add a pinch of salt.",
-        "Add the spinach leaves and blanch for 2 minutes.",
+        "Add the spinach in batches and blanch briefly, about 1–2 minutes, until wilted. Drain and transfer to cold water to stop the cooking, then squeeze out excess water before blending.",
         "Drain the spinach and immediately transfer it to ice-cold water to preserve its vibrant green color.",
         "Blend the spinach into a smooth puree using a little water."
       ]
@@ -80,7 +79,7 @@
       "steps": [
         "Lightly sauté the paneer cubes in ghee or oil for about 1 minute to keep them soft, if desired.",
         "Add the paneer cubes to the spinach gravy and cook for 2–3 minutes.",
-        "Stir in fresh cream or yogurt for added richness."
+        "Lower the heat before adding cream or whisked yogurt. Stir gently and avoid boiling hard, which can cause the dairy to split."
       ]
     },
     {
@@ -91,7 +90,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -99,7 +97,6 @@
       "Pair with jeera rice for a flavorful rice-based meal."
     ]
   },
-
   "chefTips": [
     "Blanch the spinach briefly and transfer it immediately to ice-cold water to retain its bright green color.",
     "Avoid overcooking the spinach gravy to preserve its fresh flavor and vibrant color.",
