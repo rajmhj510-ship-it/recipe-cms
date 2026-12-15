@@ -1,12 +1,11 @@
 {
   "id": 507,
   "title": "Authentic Nepali Mustang Aloo",
-  "description": "Mustang Aloo is a traditional Nepali potato dish from the high-altitude Mustang region, famous for its bold Himalayan flavors. Made with locally grown potatoes, mustard oil, timur, garlic, and aromatic spices, this dish delivers a perfect balance of crispy texture, spicy heat, and earthy mountain flavors.",
+  "description": "Mustang-style spiced potatoes inspired by the bold flavors associated with Nepal’s Mustang region. Boiled potatoes are tossed with mustard oil, garlic, ginger, dried chilies and timur, then pan-crisped and finished with lemon and fresh herbs. Use firm local potatoes when Mustang potatoes are unavailable.",
   "category": "Nepali",
   "time": "40 min",
   "difficulty": "Easy",
   "image": "assets/images/nepali/mustang-aloo.jpg",
-
   "ingredients": [
     {
       "title": "For the Potatoes",
@@ -47,7 +46,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Potatoes",
@@ -60,7 +58,7 @@
     {
       "title": "Step 2 – Creating the Mustard Oil Flavor",
       "steps": [
-        "Heat mustard oil in a heavy pan until it reaches smoking point, then reduce the heat.",
+        "Heat mustard oil in a heavy pan until it just begins to smoke. Remove the pan from the heat and let it cool briefly before adding the aromatics; keep your face and hands clear of hot oil.",
         "Add garlic, ginger, and dried red chilies. Fry until aromatic and lightly golden.",
         "Add crushed timur and allow it to release its citrusy Himalayan aroma."
       ]
@@ -90,7 +88,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -100,10 +97,9 @@
       "Serve as a rustic side dish for a Nepali mountain-style meal."
     ]
   },
-
   "chefTips": [
     "Use firm potatoes like Mustang potatoes because they hold their shape and become crispy outside.",
-    "Mustard oil should be heated properly before cooking to remove its raw pungency.",
+    "Heat mustard oil carefully in a well-ventilated area. Once it just begins to smoke, take the pan off the heat and let it cool briefly before continuing.",
     "Timur is the signature spice that gives authentic Nepali mountain flavor.",
     "Keep potato pieces slightly large to achieve a rustic traditional texture.",
     "For deeper flavor, rest the cooked Mustang Aloo for 10–15 minutes before serving."
