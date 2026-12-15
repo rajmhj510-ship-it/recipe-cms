@@ -11,8 +11,50 @@ function cuePositions(text,pattern){return Array.from(text.matchAll(new RegExp(p
 function distanceToCue(index,cue){if(index<cue.start)return cue.start-index;if(index>cue.end)return index-cue.end;return 0;}
 function classifyDuration(text,index){const cues=[...cuePositions(text,heatPattern).map(cue=>({...cue,kind:"cook"})),...cuePositions(text,prepPattern).map(cue=>({...cue,kind:"prep"})),...cuePositions(text,passivePattern).map(cue=>({...cue,kind:"passive"}))].sort((a,b)=>distanceToCue(index,a)-distanceToCue(index,b));return cues[0]?.kind??null;}
 function timedSteps(text){const entries=[];for(const match of text.matchAll(durationPattern)){const amount=match[2]?(Number(match[1])+Number(match[2]))/2:Number(match[1]);const unit=match[3].toLowerCase();const minutes=/^(hours?|hrs?|hr|h)$/.test(unit)?Math.round(amount*60):Math.round(amount);if(!Number.isFinite(minutes)||minutes<1||minutes>1440)continue;entries.push({minutes,kind:classifyDuration(text,match.index)});}return entries;}
-function recipeSteps(recipe){return(recipe.instruction||[]).flatMap(section=>Array.isArray(section?.steps)?section.steps.map(step=>(section.title?section.title+": ":"")+String(step)):[]);}
-function estimate(recipe){const prepDurations=[];const cookDurations=[];for(const step of recipeSteps(recipe)){const timed=timedSteps(step);for(const kind of ["cook","prep"]){const values=timed.filter(entry=>entry.kind===kind).map(entry=>entry.minutes);if(!values.length)continue;const alternatives=/\b(or|either|alternatively|option)\b/i.test(step);const duration=alternatives?Math.max(...values):values.reduce((sum,value)=>sum+value,0);if(kind==="cook")cookDurations.push(duration);if(kind==="prep")prepDurations.push(duration);}}return{prepTime:prepDurations.length?prepDurations.reduce((sum,value)=>sum+value,0):null,cookTime:cookDurations.length?cookDurations.reduce((sum,value)=>sum+value,0):null};}
+function estimate(recipe){
+ const prepDurations=[];
+ const sequentialCookDurations=[];
+ const alternativeSectionDurations=[];
+ const pressurePotAlternativeDurations=[];
+ const sections=Array.isArray(recipe.instruction)?recipe.instruction:[];
+ const optionPattern=/\boption\s+[a-z0-9]+\b|\balternative\s+(?:method|option)\b/i;
+ const optionSections=sections.filter(section=>optionPattern.test(String(section?.title??"")));
+ const hasAlternativeSections=optionSections.length>1;
+ for(const section of sections){
+  const sectionSteps=Array.isArray(section?.steps)?section.steps.map(String):[];
+  const isAlternativeSection=hasAlternativeSections&&optionPattern.test(String(section?.title??""));
+  const hasPressurePotAlternatives=sectionSteps.some(step=>/pressure cooker/i.test(step))&&sectionSteps.some(step=>/regular pot/i.test(step));
+  const alternativeCookDurations=[];
+  let alternativeSectionDuration=0;
+  for(const step of sectionSteps){
+   const timed=timedSteps(step);
+   for(const kind of ["cook","prep"]){
+    const values=timed.filter(entry=>entry.kind===kind).map(entry=>entry.minutes);
+    if(!values.length)continue;
+    const alternatives=/\b(or|either|alternatively|option)\b/i.test(step);
+    const duration=alternatives?Math.max(...values):values.reduce((sum,value)=>sum+value,0);
+    if(kind==="cook"&&isAlternativeSection){
+     alternativeSectionDuration+=duration;
+    }else if(kind==="cook"&&hasPressurePotAlternatives&&/pressure cooker|regular pot/i.test(step)){
+     alternativeCookDurations.push(duration);
+    }else if(kind==="cook"){
+     sequentialCookDurations.push(duration);
+    }else{
+     prepDurations.push(duration);
+    }
+   }
+  }
+  if(alternativeSectionDuration>0) alternativeSectionDurations.push(alternativeSectionDuration);
+  if(alternativeCookDurations.length) pressurePotAlternativeDurations.push(Math.max(...alternativeCookDurations));
+ }
+ const sectionAlternativeTotal=alternativeSectionDurations.length?Math.max(...alternativeSectionDurations):0;
+ const pressurePotAlternativeTotal=pressurePotAlternativeDurations.reduce((sum,value)=>sum+value,0);
+ const cookTime=sequentialCookDurations.reduce((sum,value)=>sum+value,0)+sectionAlternativeTotal+pressurePotAlternativeTotal;
+ return{
+  prepTime:prepDurations.length?prepDurations.reduce((sum,value)=>sum+value,0):null,
+  cookTime:sequentialCookDurations.length||sectionAlternativeTotal||pressurePotAlternativeTotal?cookTime:null
+ };
+}
 if(!fs.existsSync(root))throw new Error("Cookbook data directory not found: "+root);
 let scanned=0,updated=0,skipped=0,withoutReliableTiming=0;
 for(const file of collectJson(root)){let recipe;try{recipe=JSON.parse(fs.readFileSync(file,"utf8"));}catch{skipped++;continue;}if(!recipe||Array.isArray(recipe)||typeof recipe!=="object"||typeof recipe.title!=="string"||!recipe.title.trim()||!Array.isArray(recipe.instruction)){skipped++;continue;}scanned++;const values=estimate(recipe);const missingPrep=!Number.isInteger(recipe.prepTime)||recipe.prepTime<0;const missingCook=!Number.isInteger(recipe.cookTime)||recipe.cookTime<0;let changed=false;if(missingPrep&&values.prepTime!==null){recipe.prepTime=values.prepTime;changed=true;}if(missingCook&&values.cookTime!==null){recipe.cookTime=values.cookTime;changed=true;}if(!changed){if((missingPrep||missingCook)&&values.prepTime===null&&values.cookTime===null)withoutReliableTiming++;continue;}recipe.timeIsEstimated=true;updated++;if(write){fs.writeFileSync(file,JSON.stringify(recipe,null,2)+"\n");}}
