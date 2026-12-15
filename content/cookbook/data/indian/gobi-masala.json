@@ -4,7 +4,7 @@
   "category": "Indian",
   "image": "assets/images/indian/gobi-masala.jpg",
   "time": "40 min",
-  "difficulty": "Medium",
+  "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
     {
@@ -60,7 +60,7 @@
       "title": "3. Cook the Gobi (Cauliflower) in the Masala",
       "steps": [
         "Add sautéed cauliflower to the masala. Mix gently.",
-        "Cover and cook on low heat for 8–10 minutes until cauliflower is tender but not mushy.",
+        "Cover and cook over low to medium-low heat for about 8–12 minutes, stirring gently once or twice, until the cauliflower is tender when pierced but still holds its shape. Add a splash of water if the gravy catches.",
         "Sprinkle garam masala and amchur powder (or lemon juice) at the end. Mix gently."
       ]
     },
@@ -76,6 +76,7 @@
     "Golden Color: Blanch cauliflower in hot water with a pinch of turmeric before frying for brighter color.",
     "Flavor Depth: Roast whole spices (cumin, coriander seeds) and grind them fresh to boost aroma.",
     "Creamy Twist: For richer texture, add 2 tbsp cream or cashew paste at the end.",
-    "Smoky Flavor: Use the traditional “dhungar” method: place a small piece of hot charcoal in a bowl, put it in the pan with ghee, and cover to infuse a subtle smoky aroma."
-  ]
+    "For a smoky flavour, use smoked paprika or a little smoked ghee rather than burning charcoal in an enclosed kitchen."
+  ],
+  "description": "Gobi masala is an Indian cauliflower curry in which lightly sautéed florets are simmered in an onion, tomato and spice gravy. Amchur adds a gentle tang, while garam masala and fresh coriander finish the dish. Serve with roti, naan or rice."
 }
