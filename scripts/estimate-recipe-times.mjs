@@ -4,9 +4,9 @@ const root=path.resolve(process.env.COOKBOOK_DATA_DIR??"content/cookbook/data");
 const write=process.argv.includes("--write");
 const refreshEstimates=process.argv.includes("--refresh-estimates");
 const durationPattern=/(\d+(?:\.\d+)?)(?:\s*[-–]\s*(\d+(?:\.\d+)?))?\s*(hours?|hrs?|hr|h|minutes?|mins?|min|m)\b/gi;
-const heatPattern=/\b(bake|roast|fry|deep[- ]?fry|simmer|boil|grill|broil|steam|poach|sear|saute|sauté|toast|cook|pressure cook|air[- ]?fry|microwave)\b/gi;
+const heatPattern=/\b(bake|roast|fry|deep[- ]?fry|simmer|boil|grill|broil|steam|poach|sear|saute|sauté|toast|cook|heat|flip|finish|pressure cook|air[- ]?fry|microwave)\b/gi;
 const prepPattern=/\b(prepare|mix|knead|chop|dice|slice|grate|peel|whisk|blend|combine|toss|assemble|shape|fold|beat|grind|mince|crush)\b/gi;
-const passivePattern=/\b(soak\w*|marinat\w*|refrigerat\w*|chill\w*|cool\w*|rest\w*|rise\w*|proof\w*|ferment\w*|dehydrat\w*|drying|drain\w*|stand\w*|sit\w*|set\w*|absorb\w*|freez\w*|hang\w*|uncover\w*|room\s+temperature|overnight)\b/gi;
+const passivePattern=/\b(soak\w*|marinat\w*|refrigerat\w*|chill\w*|cool\w*|rest\w*|rise\w*|proof\w*|ferment\w*|dehydrat\w*|drying|drain\w*|stand\w*|sit\w*|set\w*|absorb\w*|freez\w*|hang\w*|leave(?:\s+\w+){0,3}\s+uncovered|room\s+temperature|overnight)\b/gi;
 function collectJson(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(entry=>{const full=path.join(dir,entry.name);if(entry.isDirectory())return collectJson(full);return entry.isFile()&&entry.name.endsWith(".json")?[full]:[];});}
 function cuePositions(text,pattern){return Array.from(text.matchAll(new RegExp(pattern.source,pattern.flags)),match=>({start:match.index,end:match.index+match[0].length}));}
 function distanceToCue(index,cue){if(index<cue.start)return cue.start-index;if(index>cue.end)return index-cue.end;return 0;}
@@ -21,16 +21,19 @@ function classifyDuration(text,index,sectionTitleOffset=0){
  cues.sort((a,b)=>distanceToCue(index,a)-distanceToCue(index,b));
  return cues[0]?.kind??null;
 }
-function timedSteps(text,sectionTitle=""){
- const context=sectionTitle?sectionTitle+" "+text:text;
- const offset=sectionTitle?sectionTitle.length+1:0;
+function timedSteps(text,sectionTitle="",previousStep=""){
+ const sectionPrefix=sectionTitle?sectionTitle+" ":"";
+ const previousPrefix=previousStep?previousStep+" ":"";
+ const context=sectionPrefix+previousPrefix+text;
+ const activeCueOffset=sectionPrefix.length;
+ const durationOffset=sectionPrefix.length+previousPrefix.length;
  const entries=[];
  for(const match of text.matchAll(durationPattern)){
   const amount=match[2]?(Number(match[1])+Number(match[2]))/2:Number(match[1]);
   const unit=match[3].toLowerCase();
   const minutes=/^(hours?|hrs?|hr|h)$/.test(unit)?Math.round(amount*60):Math.round(amount);
   if(!Number.isFinite(minutes)||minutes<1||minutes>1440)continue;
-  entries.push({minutes,kind:classifyDuration(context,match.index+offset,offset)});
+  entries.push({minutes,kind:classifyDuration(context,match.index+durationOffset,activeCueOffset)});
  }
  return entries;
 }
@@ -49,8 +52,10 @@ function estimate(recipe){
   const hasPressurePotAlternatives=sectionSteps.some(step=>/pressure cooker/i.test(step))&&sectionSteps.some(step=>/regular pot/i.test(step));
   const alternativeCookDurations=[];
   let alternativeSectionDuration=0;
-  for(const step of sectionSteps){
-   const timed=timedSteps(step,String(section?.title??""));
+  for(let stepIndex=0;stepIndex<sectionSteps.length;stepIndex++){
+   const step=sectionSteps[stepIndex];
+   const previousStep=/\btakes\b/i.test(step)?sectionSteps[stepIndex-1]??"": "";
+   const timed=timedSteps(step,String(section?.title??""),previousStep);
    for(const kind of ["cook","prep"]){
     const values=timed.filter(entry=>entry.kind===kind).map(entry=>entry.minutes);
     if(!values.length)continue;
