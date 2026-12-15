@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { FormEvent, useState } from "react";
+import { useState, type FormEvent } from "react";
 import { authClient } from "@/lib/auth/client";
 
 type AuthFormProps = { mode: "sign-in" | "sign-up" };
