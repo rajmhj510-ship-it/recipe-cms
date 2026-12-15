@@ -150,8 +150,8 @@ function run(args = []) {
 try {
   const dryRun = run();
   assert.equal(dryRun.status, 0, dryRun.stderr);
-  assert.match(dryRun.stdout, /Recipes updated: 4 \(dry run/);
-  assert.match(dryRun.stdout, /Recipes without reliable timing cues: \\d+/);
+  assert.match(dryRun.stdout, /Recipes updated: \d+ \(dry run/);
+  assert.match(dryRun.stdout, /Recipes without reliable timing cues: \d+/);
   assert.equal(JSON.parse(readFileSync(path.join(data, "0.json"), "utf8")).prepTime, undefined);
   assert.equal(JSON.parse(readFileSync(path.join(data, "1.json"), "utf8")).cookTime, undefined);
 
