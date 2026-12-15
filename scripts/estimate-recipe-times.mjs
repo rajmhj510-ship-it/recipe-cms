@@ -66,13 +66,13 @@ function estimate(recipe){
   // Adjacent, explicitly labeled method steps (for example, "Stovetop:" and
   // "Oven:") are alternatives, not sequential cooking stages. Only group
   // contiguous runs with at least two distinct recognized method labels.
-  const methodLabelPattern=/^\\s*(?:\\d+[.)]\\s*)?(stovetop|oven|bake|skillet|frying\\s+pan|pressure\\s+cooker|regular\\s+pot|slow\\s+cooker|air\\s+fryer|deep\\s+fryer|grill|broiler)\\s*:/i;
+  const methodLabelPattern=/^\s*(?:\d+[.)]\s*)?(stovetop|oven|bake|skillet|frying\s+pan|pressure\s+cooker|regular\s+pot|slow\s+cooker|air\s+fryer|deep\s+fryer|grill|broiler)\s*:/i;
   const labeledRuns=[];
   let currentRun=[];
   for(let stepIndex=0;stepIndex<sectionSteps.length;stepIndex++){
    const match=sectionSteps[stepIndex].match(methodLabelPattern);
    if(match){
-    currentRun.push({stepIndex,label:match[1].toLowerCase().replace(/\\s+/g," ")});
+    currentRun.push({stepIndex,label:match[1].toLowerCase().replace(/\s+/g," ")});
    }else{
     if(currentRun.length>1&&new Set(currentRun.map(item=>item.label)).size>1)labeledRuns.push(currentRun);
     currentRun=[];
