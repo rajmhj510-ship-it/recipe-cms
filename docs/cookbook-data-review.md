@@ -2,18 +2,14 @@
 
 - Recipe records scanned: 363
 - JSON files found: 375
-- Files changed by safe cleanup: 0
-- Findings: 3
+- Files changed by safe cleanup: 3
+- Findings: 0
 
 ## Finding counts
 
-- review:missing-or-unsafe-image: 3
 
 ## Findings
 
-- **REVIEW — missing-or-unsafe-image** `content/cookbook/data/turkish/adana-kebab.json`: /cookbook/images/turkish/adana-kebab.webp
-- **REVIEW — missing-or-unsafe-image** `content/cookbook/data/turkish/iskender-kebab.json`: /cookbook/images/turkish/iskender-kebab.webp
-- **REVIEW — missing-or-unsafe-image** `content/cookbook/data/turkish/kunefe.json`: /cookbook/images/turkish/kunefe.webp
 
 ## Review policy
 
