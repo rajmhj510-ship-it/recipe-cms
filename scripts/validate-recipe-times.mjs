@@ -28,12 +28,14 @@ for (const file of files) {
 
   recipes++;
   const isEstimated = value.timeIsEstimated === true;
+  const hasPrepValue = value.prepTime !== undefined && value.prepTime !== null;
+  const hasCookValue = value.cookTime !== undefined && value.cookTime !== null;
   const hasPrepTime = Number.isInteger(value.prepTime) && value.prepTime >= 0;
   const hasCookTime = Number.isInteger(value.cookTime) && value.cookTime >= 0;
 
   for (const key of ["prepTime", "cookTime"]) {
-    const missingEstimatedValue = isEstimated && (value[key] === undefined || value[key] === null);
-    if (missingEstimatedValue) continue;
+    const missingValue = value[key] === undefined || value[key] === null;
+    if (missingValue && (isEstimated || (!hasPrepValue && !hasCookValue))) continue;
     if (!Number.isInteger(value[key]) || value[key] < 0) {
       errors.push(path.relative(process.cwd(), file) + ": " + key + " must be a non-negative integer when present");
     }
@@ -41,7 +43,7 @@ for (const file of files) {
 
   if (isEstimated && !hasPrepTime && !hasCookTime) {
     errors.push(path.relative(process.cwd(), file) + ": estimated timing must include at least one supported duration");
-  } else if (!isEstimated && (!hasPrepTime || !hasCookTime)) {
+  } else if (!isEstimated && (hasPrepValue || hasCookValue) && (!hasPrepTime || !hasCookTime)) {
     errors.push(path.relative(process.cwd(), file) + ": editor-entered timing requires both prepTime and cookTime");
   }
 }
