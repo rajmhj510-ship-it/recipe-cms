@@ -179,6 +179,18 @@ recipes.push(
     ingredients: [{ items: ["chicken"] }],
     instruction: [{ title: "Fry and Finish", steps: ["Fry each chicken roll until golden, about 5–6 minutes."] }],
   },
+  {
+    id: 23,
+    title: "Soak cut potatoes",
+    ingredients: [{ items: ["potatoes"] }],
+    instruction: [{ title: "Preparing the Potatoes", steps: ["Soak the cut potatoes in cold water for 20–30 minutes."] }],
+  },
+  {
+    id: 24,
+    title: "Skim stock foam",
+    ingredients: [{ items: ["chicken"] }],
+    instruction: [{ title: "Prepare the Chicken Stock", steps: ["Skim foam frequently for the first 15 minutes."] }],
+  },
 );
 
 for (const [index, recipe] of recipes.entries()) {
@@ -301,6 +313,14 @@ try {
   const friedRolls = JSON.parse(readFileSync(path.join(data, "21.json"), "utf8"));
   assert.equal(friedRolls.prepTime, undefined, "the noun roll in chicken roll must not classify frying as prep");
   assert.equal(friedRolls.cookTime, 6);
+
+  const soakedPotatoes = JSON.parse(readFileSync(path.join(data, "22.json"), "utf8"));
+  assert.equal(soakedPotatoes.prepTime, undefined, "cut as an adjective must not override passive soaking");
+  assert.equal(soakedPotatoes.cookTime, undefined);
+
+  const skimStock = JSON.parse(readFileSync(path.join(data, "23.json"), "utf8"));
+  assert.equal(skimStock.prepTime, undefined, "generic Prepare section titles must not classify untimed skimming as prep");
+  assert.equal(skimStock.cookTime, undefined);
 
   console.log("PASS: explicit prep and cooking durations are classified.");
   console.log("PASS: untimed cooking methods do not receive invented durations.");
