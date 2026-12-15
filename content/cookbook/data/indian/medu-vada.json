@@ -47,7 +47,7 @@
     {
       "title": "Step 2: Aeration Test (Chef’s Tip)",
       "steps": [
-        "Drop a small amount of batter into a bowl of water. If it floats, it has incorporated enough air — ensuring fluffy vadas."
+        "The water-float test can be a rough clue that the batter is aerated, but it is not a guarantee. The batter should look light, thick and hold its shape."
       ]
     },
     {
@@ -66,9 +66,9 @@
     {
       "title": "Step 5: Frying",
       "steps": [
-        "Heat oil to 175–180°C (medium-high heat).",
+        "Heat the oil to about 170–175°C. Keep the pan no more than half full and maintain a steady temperature; use a thermometer if available.",
         "Slide in the vadas gently, 3–4 at a time. Do not overcrowd.",
-        "Fry until golden brown and crisp outside, soft and fluffy inside — about 4–5 minutes, turning occasionally.",
+        "Fry in small batches, turning as needed, until deep golden and cooked through, about 4–5 minutes depending on size. If the outside browns too quickly, lower the heat.",
         "Remove and drain on absorbent paper."
       ]
     },
@@ -85,5 +85,6 @@
     "No Excess Water: Adding too much water makes the batter heavy and vadas oily.",
     "Uniform Oil Temperature: If oil is too hot, vadas will brown outside but stay raw inside. Too cold, they’ll soak up oil.",
     "Banana Leaf Shaping: Traditional South Indian chefs often shape vadas on banana leaves for perfect roundness."
-  ]
+  ],
+  "description": "Medu vada are crisp, doughnut-shaped South Indian fritters made from a fluffy ground urad-dal batter seasoned with ginger, chilies, curry leaves and pepper. The batter should be thick and aerated so the vadas stay light inside. Serve hot with coconut chutney and sambar."
 }
