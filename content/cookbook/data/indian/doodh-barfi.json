@@ -3,7 +3,7 @@
   "title": "Barfi (Doodh Barfi)",
   "category": "Indian",
   "image": "assets/images/indian/doodh-barfi.jpg",
-  "time": "1 hr",
+  "time": "1 hr 30 min–2 hr",
   "difficulty": "Medium",
   "servings": 20,
   "ingredients": [
@@ -26,7 +26,7 @@
       "steps": [
         "Boil milk in a heavy-bottomed pan.",
         "Reduce the flame and simmer, stirring frequently to prevent sticking.",
-        "Cook until milk thickens to a dense, grainy, semi-solid consistency (this is khoya)."
+        "Continue reducing until the milk solids are thick, grainy and hold their shape when stirred. This can take considerably longer than an hour depending on the pan width and heat; stir frequently and scrape the base and sides."
       ]
     },
     {
@@ -48,16 +48,18 @@
     {
       "title": "Cut & Serve",
       "steps": [
-        "Let it cool for 15–20 minutes.",
+        "Cool until just warm and firm enough to handle, then cut into squares. If the mixture becomes too firm, score it while still slightly warm.",
         "Cut into squares or diamonds while slightly warm.",
-        "Serve at room temperature for the best texture."
+        "Because this barfi is made from fresh milk solids, cool promptly, store covered in the refrigerator and serve chilled or briefly brought toward room temperature."
       ]
     }
   ],
   "chefTips": [
-    "Constant Stirring – Prevents grainy texture and burning at the base.",
+    "Stir frequently and scrape the base and sides as the milk reduces; milk solids scorch easily, especially near the end.",
     "Full-Fat Milk Only – Ensures creamy, rich taste.",
     "Flavor Balance – Cardamom and saffron should be subtle, not overpowering.",
-    "Plating – For a luxury look, garnish with silver leaf, edible rose petals, or gold-dusted pistachio slivers."
-  ]
+    "Plating – For a luxury look, garnish with silver leaf, edible rose petals, or gold-dusted pistachio slivers.",
+    "Keep the finished barfi refrigerated because it contains fresh milk solids; discard if it has been left out for an extended period or shows signs of spoilage."
+  ],
+  "description": "Doodh barfi is a milk-based Indian sweet made by reducing full-fat milk until it forms thick milk solids, then cooking them with sugar, ghee and cardamom before setting into soft squares. The slow reduction takes patience and frequent stirring to prevent scorching. Garnish with nuts or saffron if desired."
 }
