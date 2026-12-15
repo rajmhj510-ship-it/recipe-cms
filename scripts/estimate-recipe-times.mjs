@@ -12,14 +12,15 @@ function cuePositions(text,pattern){return Array.from(text.matchAll(new RegExp(p
 function distanceToCue(index,cue){if(index<cue.start)return cue.start-index;if(index>cue.end)return index-cue.end;return 0;}
 function classifyDuration(text,index,sectionTitleOffset=0){
  const cues=[...cuePositions(text,heatPattern).map(cue=>({...cue,kind:"cook"})),...cuePositions(text,prepPattern).map(cue=>({...cue,kind:"prep"})),...cuePositions(text,passivePattern).map(cue=>({...cue,kind:"passive"}))].filter(cue=>cue.kind==="passive"||cue.start>=sectionTitleOffset||(cue.kind==="cook"&&!["cook","cooking"].includes(text.slice(cue.start,cue.end).toLowerCase())));
- const hasPassiveAfter=cues.some(cue=>cue.kind==="passive"&&cue.start>=index);
- const hasActiveBefore=cues.some(cue=>cue.kind!=="passive"&&cue.start<index);
+ const relevantCues=cues.filter(cue=>cue.start<=index||!/[.!?](?:["')\\]]*)\\s+[A-Z]/.test(text.slice(index,cue.start)));
+ const hasPassiveAfter=relevantCues.some(cue=>cue.kind==="passive"&&cue.start>=index);
+ const hasActiveBefore=relevantCues.some(cue=>cue.kind!=="passive"&&cue.start<index);
  if(hasPassiveAfter&&!hasActiveBefore)return "passive";
- const nearestPassive=cues.filter(cue=>cue.kind==="passive").sort((a,b)=>distanceToCue(index,a)-distanceToCue(index,b))[0];
- const nearestActive=cues.filter(cue=>cue.kind!=="passive").sort((a,b)=>distanceToCue(index,a)-distanceToCue(index,b))[0];
+ const nearestPassive=relevantCues.filter(cue=>cue.kind==="passive").sort((a,b)=>distanceToCue(index,a)-distanceToCue(index,b))[0];
+ const nearestActive=relevantCues.filter(cue=>cue.kind!=="passive").sort((a,b)=>distanceToCue(index,a)-distanceToCue(index,b))[0];
  if(nearestPassive&&nearestActive&&nearestPassive.start<index&&nearestActive.start>index)return "passive";
- cues.sort((a,b)=>distanceToCue(index,a)-distanceToCue(index,b));
- return cues[0]?.kind??null;
+ relevantCues.sort((a,b)=>distanceToCue(index,a)-distanceToCue(index,b));
+ return relevantCues[0]?.kind??null;
 }
 function parseDurationAmount(value){
  const fraction=value.match(/([¼½¾])$/);
