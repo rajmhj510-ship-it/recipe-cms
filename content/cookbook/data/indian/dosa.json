@@ -2,12 +2,10 @@
   "id": "513",
   "title": "Dosa",
   "description": "Dosa is a classic South Indian fermented rice and lentil crêpe known for its crisp golden exterior and soft, airy center. Made from naturally fermented batter, it is a staple breakfast and dinner dish traditionally served with sambar and a variety of chutneys.",
-
   "category": "Indian",
-  "time": "14 hr",
+  "time": "14–18 hr (including soaking and fermentation; varies with room temperature)",
   "difficulty": "Medium",
   "image": "assets/images/indian/dosa.jpg",
-
   "ingredients": [
     {
       "title": "For the Dosa Batter",
@@ -30,14 +28,13 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Soak the Ingredients",
       "steps": [
         "Wash and soak the urad dal with fenugreek seeds in plenty of water.",
         "Wash and soak the parboiled rice, raw rice, chana dal, and poha separately.",
-        "Soak for at least 6 hours or overnight in cooler weather."
+        "Soak for at least 4–6 hours. In cooler weather, an overnight soak is convenient; keep the ingredients covered with plenty of water."
       ]
     },
     {
@@ -52,7 +49,7 @@
     {
       "title": "3. Ferment the Batter",
       "steps": [
-        "Cover the bowl and ferment the batter for 8–12 hours in a warm place.",
+        "Cover the bowl and ferment for about 8–12 hours in a warm place; cooler rooms may require longer. The batter should become aerated, rise noticeably and smell pleasantly fermented. Do not use batter that develops mould or an unpleasant rotten smell.",
         "The batter should double in volume, develop air bubbles, and have a mild sour aroma."
       ]
     },
@@ -82,7 +79,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "Traditional Accompaniments": [
       "South Indian vegetable sambar",
@@ -94,14 +90,13 @@
       "Brush with a little ghee before serving for a richer aroma."
     ]
   },
-
   "chefTips": [
     "Urad dal creates softness, while rice provides structure and crispness.",
     "Chana dal gives the dosa its characteristic golden color and extra crunch.",
     "Poha improves fermentation and produces a softer interior.",
-    "In cold weather, ferment the batter inside an oven with the light turned on.",
+    "In cool weather, place the covered batter in a consistently warm spot. Avoid overheating it; fermentation should be gradual, and the batter should not be exposed to excessive heat.",
     "For authentic flavor, use gingelly (sesame) oil or a mixture of sesame oil and ghee.",
-    "Rub a cut onion dipped in oil over a cast iron tawa before each dosa to maintain a naturally non-stick surface.",
+    "For a cast-iron tawa, season it well and regulate the heat between dosas. A lightly oiled surface helps release; a non-stick pan should be used according to its care instructions.",
     "Maintain medium-high heat throughout cooking for evenly browned, crispy dosas."
   ]
 }
