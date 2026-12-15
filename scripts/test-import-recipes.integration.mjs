@@ -240,6 +240,51 @@ try {
   });
   console.log("PASS: re-import preserves editor-maintained recipe timings.");
 
+  // Generated estimates may be refreshed from reviewed cookbook data, including
+  // removing fields for which the updated estimator has no reliable cue.
+  await client.query(
+    'UPDATE "Recipe" SET "prepTime" = 25, "cookTime" = 12, "timeIsEstimated" = true WHERE slug = $1',
+    ["atomic-import-rollback-fixture"],
+  );
+  writeFileSync(
+    path.join(fixtureDir, "atomic-import-rollback-fixture.json"),
+    JSON.stringify({ ...fixture, prepTime: undefined, cookTime: 44, timeIsEstimated: true }, null, 2),
+  );
+  const refreshedEstimateImport = runImporter(["--apply"]);
+  assert.equal(refreshedEstimateImport.status, 0, refreshedEstimateImport.output);
+  const refreshedEstimate = await client.query(
+    'SELECT "prepTime", "cookTime", "timeIsEstimated" FROM "Recipe" WHERE slug = $1',
+    ["atomic-import-rollback-fixture"],
+  );
+  assert.deepEqual(refreshedEstimate.rows[0], {
+    prepTime: null,
+    cookTime: 44,
+    timeIsEstimated: true,
+  });
+  console.log("PASS: importer refreshes generated estimates and supports partial timings.");
+
+  writeFileSync(
+    path.join(fixtureDir, "atomic-import-rollback-fixture.json"),
+    JSON.stringify({ ...fixture, prepTime: undefined, cookTime: undefined, timeIsEstimated: false }, null, 2),
+  );
+  const clearedEstimateImport = runImporter(["--apply"]);
+  assert.equal(clearedEstimateImport.status, 0, clearedEstimateImport.output);
+  const clearedEstimate = await client.query(
+    'SELECT "prepTime", "cookTime", "timeIsEstimated" FROM "Recipe" WHERE slug = $1',
+    ["atomic-import-rollback-fixture"],
+  );
+  assert.deepEqual(clearedEstimate.rows[0], {
+    prepTime: null,
+    cookTime: null,
+    timeIsEstimated: false,
+  });
+  console.log("PASS: importer clears unsupported generated estimates.");
+
+  await client.query(
+    'UPDATE "Recipe" SET "prepTime" = 77, "cookTime" = 88, "timeIsEstimated" = false WHERE slug = $1',
+    ["atomic-import-rollback-fixture"],
+  );
+
 
   // Source JSON can correct an importer-managed image path without overwriting
   // an image selected independently by an editor.
