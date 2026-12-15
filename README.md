@@ -94,4 +94,4 @@ openssl rand -base64 32
 
 The session secret signs admin sessions and keys the one-way identifiers used by the shared PostgreSQL rate limiter. Keep it private and do not commit `.env` files.
 
-Login and newsletter subscription rate limits are stored in PostgreSQL so they are shared across application instances. The deployment migration creates the `RateLimitBucket` table. Ensure the production database is backed up and the migration has been reviewed before deploying it.
+Admin login rate limits are stored in PostgreSQL so they are shared across application instances. The deployment migration creates the `RateLimitBucket` table. Ensure the production database is backed up and the migration has been reviewed before deploying it.
