@@ -191,6 +191,24 @@ recipes.push(
     ingredients: [{ items: ["chicken"] }],
     instruction: [{ title: "Prepare the Chicken Stock", steps: ["Skim foam frequently for the first 15 minutes."] }],
   },
+  {
+    id: 25,
+    title: "Explicit cooking follow-up durations",
+    ingredients: [{ items: ["oil", "sauce"] }],
+    instruction: [{ title: "Cooking", steps: [
+      "Heat the oil over low-medium heat for 10–15 minutes.",
+      "Flip after 4–5 minutes.",
+      "Finish in a preheated oven for 7–10 minutes.",
+      "Cook the sauce over low heat until thick.",
+      "This takes 5–7 minutes.",
+    ] }],
+  },
+  {
+    id: 26,
+    title: "Simmer uncovered",
+    ingredients: [{ items: ["stock"] }],
+    instruction: [{ title: "Prepare the Stock", steps: ["Simmer uncovered for about 1 hour."] }],
+  },
 );
 
 for (const [index, recipe] of recipes.entries()) {
@@ -321,6 +339,14 @@ try {
   const skimStock = JSON.parse(readFileSync(path.join(data, "23.json"), "utf8"));
   assert.equal(skimStock.prepTime, undefined, "generic Prepare section titles must not classify untimed skimming as prep");
   assert.equal(skimStock.cookTime, undefined);
+
+  const cookingFollowUps = JSON.parse(readFileSync(path.join(data, "24.json"), "utf8"));
+  assert.equal(cookingFollowUps.prepTime, undefined);
+  assert.equal(cookingFollowUps.cookTime, 33, "heat, flip, finish, and a follow-up takes sentence are active cooking durations");
+
+  const simmerUncovered = JSON.parse(readFileSync(path.join(data, "25.json"), "utf8"));
+  assert.equal(simmerUncovered.prepTime, undefined);
+  assert.equal(simmerUncovered.cookTime, 60, "uncovered simmering remains active cooking");
 
   console.log("PASS: explicit prep and cooking durations are classified.");
   console.log("PASS: untimed cooking methods do not receive invented durations.");
