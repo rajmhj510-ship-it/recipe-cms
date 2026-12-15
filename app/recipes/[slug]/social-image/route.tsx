@@ -7,6 +7,24 @@ export const alt = "Recipe social post";
 export const contentType = "image/png";
 export const size = { width: 1080, height: 1080 };
 
+async function loadImageDataUrl(url: string): Promise<string | null> {
+  try {
+    const response = await fetch(url);
+    if (!response.ok) return null;
+
+    const contentType = response.headers.get("content-type")?.split(";")[0]?.trim().toLowerCase();
+    if (!contentType || !["image/png", "image/jpeg", "image/webp"].includes(contentType)) {
+      return null;
+    }
+
+    const bytes = await response.arrayBuffer();
+    if (bytes.byteLength === 0) return null;
+    return `data:${contentType};base64,${Buffer.from(bytes).toString("base64")}`;
+  } catch {
+    return null;
+  }
+}
+
 export async function GET(request: Request, { params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const recipe = await prisma.recipe.findUnique({
@@ -28,38 +46,36 @@ export async function GET(request: Request, { params }: { params: Promise<{ slug
       ? recipe.prepTime + recipe.cookTime
       : recipe.prepTime ?? recipe.cookTime;
 
-  // ImageResponse requires absolute image URLs; cookbook assets are stored as
-  // root-relative paths such as /cookbook/images/spanish/churros.jpg.
-  let imageSource: string | null = null;
+  // Fetch image bytes and embed a validated data URL. ImageResponse cannot
+  // reliably infer image formats from every deployment's asset response.
+  let imageData: string | null = null;
   if (recipe.image) {
     try {
       const resolvedImageUrl = new URL(recipe.image, request.url);
       if (resolvedImageUrl.protocol === "http:" || resolvedImageUrl.protocol === "https:") {
-        imageSource = resolvedImageUrl.toString();
+        imageData = await loadImageDataUrl(resolvedImageUrl.toString());
       }
     } catch {
-      // Omit malformed image references rather than failing the social image.
+      // Omit malformed or unavailable image references.
     }
   }
 
-  const logoResponse = await fetch(new URL("/logo.png", request.url));
-  const logoBuffer = await logoResponse.arrayBuffer();
-  const logoData = `data:image/png;base64,${Buffer.from(logoBuffer).toString("base64")}`;
+  const logoData = await loadImageDataUrl(new URL("/logo.png", request.url).toString());
 
   return new ImageResponse(
-    <div style={{ width: "100%", height: "100%", display: "flex", position: "relative", background: "#fff7ed", color: "#111827", fontFamily: "Arial" }}>
-      {imageSource ? (
-        <img src={imageSource} alt={recipe.title} width="1080" height="1080" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} />
+    <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", position: "relative", background: "#fff7ed", color: "#111827", fontFamily: "Arial" }}>
+      {imageData ? (
+        <img src={imageData} alt={recipe.title} width="1080" height="1080" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} />
       ) : null}
       <div style={{ position: "absolute", inset: 0, display: "flex", background: "rgba(0,0,0,0.42)" }} />
       <div style={{ position: "absolute", left: 72, right: 72, bottom: 72, display: "flex", flexDirection: "column" }}>
         <div style={{ display: "flex", alignItems: "center", gap: 18, marginBottom: 24 }}>
-          <img src={logoData} alt="Recipe CMS logo" width="72" height="72" style={{ width: 72, height: 72, objectFit: "cover", borderRadius: 18 }} />
-          {recipe.category ? <div style={{ color: "white", fontSize: 26, fontWeight: 600 }}>{recipe.category.name}</div> : null}
+          {logoData ? <img src={logoData} alt="Recipe CMS logo" width="72" height="72" style={{ width: 72, height: 72, objectFit: "cover", borderRadius: 18 }} /> : null}
+          {recipe.category ? <div style={{ display: "flex", color: "white", fontSize: 26, fontWeight: 600 }}>{recipe.category.name}</div> : null}
         </div>
-        <div style={{ color: "white", fontSize: 66, lineHeight: 1.05, fontWeight: 800, maxWidth: 900 }}>{recipe.title}</div>
-        {recipe.description ? <div style={{ marginTop: 20, color: "rgba(255,255,255,0.9)", fontSize: 28, lineHeight: 1.2, maxWidth: 850 }}>{recipe.description}</div> : null}
-        {totalTime !== null ? <div style={{ marginTop: 22, color: "white", fontSize: 26, fontWeight: 600 }}>⏱ {totalTime} min</div> : null}
+        <div style={{ display: "flex", color: "white", fontSize: 66, lineHeight: 1.05, fontWeight: 800, maxWidth: 900 }}>{recipe.title}</div>
+        {recipe.description ? <div style={{ display: "flex", marginTop: 20, color: "rgba(255,255,255,0.9)", fontSize: 28, lineHeight: 1.2, maxWidth: 850 }}>{recipe.description}</div> : null}
+        {totalTime !== null ? <div style={{ display: "flex", marginTop: 22, color: "white", fontSize: 26, fontWeight: 600 }}>⏱ {totalTime} min</div> : null}
       </div>
     </div>,
     size,
