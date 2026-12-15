@@ -1,5 +1,5 @@
 import { getAuth } from "@/lib/auth/server";
-import { isMemberSignupEnabled } from "@/lib/auth/signup";
+import { isBlockedMemberSignupRequest, isMemberSignupEnabled } from "@/lib/auth/signup";
 import { createNeonAuth } from "@neon/auth/next/server";
 
 type AuthHandlers = ReturnType<ReturnType<typeof createNeonAuth>["handler"]>;
