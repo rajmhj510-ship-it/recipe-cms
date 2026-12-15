@@ -79,6 +79,9 @@ jobs:
       - name: Audit cookbook image assets
         run: npm run audit:cookbook-images
 
+      - name: Test social image asset host allowlist
+        run: npm run test:social-image-assets
+
       - name: Lint
         run: npm run lint
 
@@ -101,3 +104,6 @@ jobs:
         run: npm run build
         env:
           VERCEL_ENV: preview
+
+      - name: Smoke-test generated recipe social image
+        run: npm run test:social-image-route
