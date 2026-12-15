@@ -173,6 +173,12 @@ recipes.push(
     ingredients: [{ items: ["almonds"] }],
     instruction: [{ title: "Almond Paste", steps: ["Soak almonds in hot water for 30 minutes, peel, and pat dry."] }],
   },
+  {
+    id: 22,
+    title: "Fried chicken rolls",
+    ingredients: [{ items: ["chicken"] }],
+    instruction: [{ title: "Fry and Finish", steps: ["Fry each chicken roll until golden, about 5–6 minutes."] }],
+  },
 );
 
 for (const [index, recipe] of recipes.entries()) {
@@ -291,6 +297,10 @@ try {
   const soakedAlmonds = JSON.parse(readFileSync(path.join(data, "20.json"), "utf8"));
   assert.equal(soakedAlmonds.prepTime, undefined, "soaking before peeling remains passive");
   assert.equal(soakedAlmonds.cookTime, undefined);
+
+  const friedRolls = JSON.parse(readFileSync(path.join(data, "21.json"), "utf8"));
+  assert.equal(friedRolls.prepTime, undefined, "the noun roll in chicken roll must not classify frying as prep");
+  assert.equal(friedRolls.cookTime, 6);
 
   console.log("PASS: explicit prep and cooking durations are classified.");
   console.log("PASS: untimed cooking methods do not receive invented durations.");
