@@ -3,8 +3,8 @@
   "title": "Bread Pakoda",
   "category": "Indian",
   "image": "assets/images/indian/bread-pakoda.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "60 min",
+  "difficulty": "Medium",
   "servings": "Yield: 8–10 bread pakodas",
   "ingredients": [
     {
@@ -47,7 +47,7 @@
     {
       "title": "Prepare the Filling",
       "steps": [
-        "Heat oil in a pan over medium heat.",
+        "Heat the tablespoon of oil in a pan over medium heat. Add mustard and cumin seeds and let them crackle, taking care not to let them burn.",
         "Add mustard seeds and cumin seeds; let them splutter.",
         "Add chopped green chili and grated ginger; sauté for about 1 minute.",
         "Add turmeric powder, red chili powder, and salt; mix well.",
@@ -78,10 +78,10 @@
     {
       "title": "Frying",
       "steps": [
-        "Heat oil in a deep pan over medium heat.",
+        "Heat enough oil in a deep, heavy pan for deep-frying. Aim for approximately 170–175°C; keep the heat moderate and adjust between batches.",
         "Dip each stuffed bread sandwich into the gram flour batter, coating it evenly.",
         "Carefully place the coated sandwich into the hot oil.",
-        "Fry over medium heat until golden brown and crisp on both sides.",
+        "Fry in batches, turning as needed, until the batter is crisp and deep golden and the sandwich is hot throughout. If the coating browns too quickly, lower the heat so the centre has time to heat.",
         "Remove with a slotted spoon and drain on paper towels."
       ]
     },
@@ -99,5 +99,6 @@
     "Frying temperature: Maintain medium heat so the coating becomes crisp and golden without burning.",
     "Bread: Regular white bread works well; slightly thick slices are easier to handle and hold more filling.",
     "Serving: Bread pakodas are best served immediately while hot and crisp."
-  ]
+  ],
+  "description": "Bread pakoda is a popular Indian tea-time snack made by sandwiching spiced potato filling between bread slices, coating the sandwich in gram-flour batter and deep-frying until crisp. Let the filling cool fully before assembling, and fry at a steady moderate temperature so the coating cooks without burning."
 }
