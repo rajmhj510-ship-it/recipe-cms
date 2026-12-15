@@ -3,7 +3,6 @@
   "title": "Chicken Tandoori",
   "category": "Indian",
   "image": "assets/images/indian/chicken-tandoori.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken",
@@ -38,13 +37,12 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prep the Chicken",
       "steps": [
-        "Wash and pat dry the chicken pieces.",
-        "Make 2–3 deep slashes in each piece to allow the marinade to penetrate.",
+        "Do not wash raw chicken, as splashes can spread bacteria around the sink and work surfaces. Pat the pieces dry with disposable paper towels and discard them promptly.",
+        "Make 2–3 deep slashes in the thickest parts of each piece, taking care not to cut all the way through. This helps the marinade reach the meat and promotes more even cooking.",
         "Rub with lemon juice and salt. Let sit for 15–20 minutes."
       ]
     },
@@ -65,8 +63,8 @@
     {
       "title": "4. Cooking Options",
       "steps": [
-        "Oven Method (Preferred for Home Chefs): Preheat oven to 220°C (425°F). Line a baking tray with foil and place a wire rack on top. Arrange chicken pieces on the rack. Bake for 20 minutes, then flip and bake another 15–20 minutes until chicken is cooked through. For a smoky flavor, broil for 2–3 minutes at the end.",
-        "Grill Method (Authentic Tandoor Flavor): Preheat the grill or barbecue. Grill chicken over medium-high heat for 10–12 minutes per side until cooked and slightly charred. Baste occasionally with leftover marinade."
+        "Oven: Preheat to 220°C (425°F). Arrange the chicken on a rack over a lined tray. Roast for about 35–45 minutes, turning once if needed, until the thickest pieces reach 74°C. Time varies with the size and cut of the pieces. Broil briefly at the end for char, watching closely.",
+        "Grill: Preheat the grill to medium heat. Grill the chicken, turning regularly, until the thickest pieces reach 74°C and the outside is lightly charred. Keep the grill lid closed between turns where possible; timing varies with piece size and grill heat."
       ]
     },
     {
@@ -77,12 +75,14 @@
       ]
     }
   ],
-
   "chefTips": [
     "Yogurt: Thick, unsweetened yogurt ensures a creamy, flavorful marinade.",
     "Marination: Don’t rush it—overnight marination tenderizes and intensifies flavor.",
-    "Char: A quick broil or grill step gives authentic tandoori char marks.",
+    "For charred edges, finish briefly under a hot broiler or over direct grill heat, but verify the centre is fully cooked before serving.",
     "Oil: Mustard oil gives a slightly pungent, traditional flavor; neutral oils work fine too.",
     "Kashmiri chili powder: Adds vibrant color without overpowering heat."
-  ]
+  ],
+  "description": "Tandoori chicken is marinated in thick yogurt, lemon, ginger, garlic and warming spices, then roasted or grilled until tender with charred edges. This home-oven version uses bone-in chicken pieces and Kashmiri chili for colour. Marinate under refrigeration and cook until the thickest pieces are safely done.",
+  "time": "7 hr (includes at least 6 hr marination)",
+  "difficulty": "Medium"
 }
