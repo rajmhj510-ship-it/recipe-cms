@@ -8,8 +8,13 @@ on:
       - scripts/estimate-recipe-times.mjs
   workflow_dispatch:
     inputs:
+      refresh:
+        description: "Recalculate existing generated estimates (otherwise fill missing values)"
+        type: boolean
+        required: false
+        default: false
       write:
-        description: "Apply reviewed estimates to cookbook JSON (otherwise dry-run)"
+        description: "Write proposed estimate changes to cookbook JSON (otherwise dry-run)"
         type: boolean
         required: false
         default: false
@@ -31,11 +36,14 @@ jobs:
           node-version: 24
       - name: Generate or preview recipe estimates
         run: |
-          if [ "${{ inputs.write }}" = "true" ]; then
-            node scripts/estimate-recipe-times.mjs --write
-          else
-            node scripts/estimate-recipe-times.mjs
+          ARGS=()
+          if [ "${{ inputs.refresh }}" = "true" ]; then
+            ARGS+=(--refresh-estimates)
           fi
+          if [ "${{ inputs.write }}" = "true" ]; then
+            ARGS+=(--write)
+          fi
+          node scripts/estimate-recipe-times.mjs "${ARGS[@]}"
       - name: Commit reviewed recipe JSON values
         if: ${{ inputs.write == true }}
         run: |
