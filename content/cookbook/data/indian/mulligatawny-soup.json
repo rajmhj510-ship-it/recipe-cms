@@ -3,8 +3,8 @@
   "title": "Mulligatawny Soup",
   "category": "Indian",
   "image": "assets/images/indian/mulligatawny-soup.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "1 hr",
+  "difficulty": "Easy",
   "servings": "Serves: 6 as a starter or 4 as a main course",
   "ingredients": [
     {
@@ -79,7 +79,7 @@
       "title": "Blend the Soup",
       "steps": [
         "Use an immersion blender to puree the soup to your preferred consistency.",
-        "Alternatively, carefully blend in batches using a regular blender.",
+        "If using a countertop blender, allow the soup to cool until no longer steaming heavily. Blend in small batches, never filling the jar more than halfway; vent the lid according to the blender manufacturer's instructions and cover with a folded towel. An immersion blender can be used directly in the pot.",
         "Keep the soup completely smooth or leave it slightly chunky according to preference."
       ]
     },
@@ -90,7 +90,7 @@
         "Simmer gently for another 5 minutes to heat through.",
         "Season with salt and fresh lemon or lime juice.",
         "Taste and adjust the seasoning as needed.",
-        "If using cooked chicken or tofu, add it and warm through before serving."
+        "If using cooked chicken or tofu, add it near the end and heat until steaming hot throughout. Use only chicken that has already been fully cooked."
       ]
     },
     {
@@ -109,6 +109,8 @@
     "Texture: Blend completely smooth for a refined soup or leave slightly chunky for a more rustic texture.",
     "Extra depth: Add about 1 tsp tamarind paste or mango chutney for an additional sweet-tangy layer.",
     "Protein: Cooked chicken works well for a non-vegetarian version, while cubed tofu makes a suitable vegetarian option.",
-    "Serving: Warm naan or crusty bread pairs especially well with the rich, aromatic soup."
-  ]
+    "Serving: Warm naan or crusty bread pairs especially well with the rich, aromatic soup.",
+    "Cool leftovers promptly in shallow containers, refrigerate covered and use within 3–4 days. Reheat until steaming hot throughout."
+  ],
+  "description": "Mulligatawny is a richly spiced Anglo-Indian soup with roots in South Indian pepper-water traditions. This version combines red lentils, vegetables, apple and warm spices, then finishes with coconut milk or cream and lemon. It can be served smooth or lightly textured, with optional cooked chicken or tofu."
 }

@@ -6,7 +6,6 @@
   "time": "45 min",
   "difficulty": "Easy",
   "image": "assets/images/indian/matar-paneer.jpg",
-
   "ingredients": [
     {
       "title": "For the Paneer and Peas",
@@ -48,14 +47,13 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Paneer and Peas",
       "steps": [
         "Heat 1–2 tsp oil in a pan over medium heat.",
         "Lightly sauté the paneer cubes until golden brown on all sides, if desired. Set aside.",
-        "Blanch fresh peas in boiling water for 2–3 minutes. Frozen peas can be added directly to the curry."
+        "If using fresh peas, blanch them in boiling water for 2–3 minutes until just tender. Frozen peas can be thawed or added directly to the simmering gravy."
       ]
     },
     {
@@ -72,9 +70,9 @@
       "title": "Step 3 – Cooking the Curry",
       "steps": [
         "Add 1 cup water to the masala and stir to make a smooth gravy.",
-        "Add the peas and paneer cubes. Simmer for 5–7 minutes over low-medium heat.",
+        "Add the peas and simmer until tender, usually 5–8 minutes for fresh or frozen peas. Add the paneer near the end and warm gently for 2–3 minutes so it does not become rubbery.",
         "Add garam masala and kasuri methi, then mix gently.",
-        "For a richer curry, stir in fresh cream or yogurt. Adjust the consistency with additional water if needed."
+        "If using yogurt instead of cream, lower the heat and stir in whisked yogurt gradually; avoid a hard boil to reduce the risk of curdling."
       ]
     },
     {
@@ -85,7 +83,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -94,7 +91,6 @@
       "Garnish lightly with fresh coriander leaves before serving."
     ]
   },
-
   "chefTips": [
     "Use fresh, soft paneer for the best creamy texture.",
     "Crush kasuri methi between your palms before adding it to release its aroma.",

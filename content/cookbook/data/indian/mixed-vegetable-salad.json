@@ -3,8 +3,8 @@
   "title": "Mixed Vegetable Salad",
   "category": "Indian",
   "image": "assets/images/indian/mixed-vegetable-salad.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "25 min",
+  "difficulty": "Easy",
   "servings": "Serves: 4",
   "ingredients": [
     {
@@ -44,10 +44,10 @@
     {
       "title": "Prepare the Vegetables",
       "steps": [
-        "Wash all the vegetables thoroughly.",
+        "Wash the cucumber, carrot, tomato, onion, capsicum, raw mango and coriander thoroughly under clean running water before cutting.",
         "Finely chop or dice the cucumber, carrot, tomato, onion, capsicum, and raw mango if using.",
         "Boil the green peas and potato if using.",
-        "Drain the peas and potato thoroughly and allow them to cool before adding to the salad."
+        "Drain the peas and potato thoroughly and cool them promptly before adding to the salad. Keep cooked ingredients refrigerated if not using right away."
       ]
     },
     {
@@ -77,7 +77,7 @@
       "steps": [
         "Serve the salad immediately for maximum freshness.",
         "Alternatively, refrigerate for 15–20 minutes before serving for a refreshing chilled salad.",
-        "Garnish with pomegranate seeds or roasted peanuts if desired."
+        "If preparing ahead, keep the cut vegetables and cooked ingredients covered and refrigerated. Add the dressing shortly before serving."
       ]
     }
   ],
