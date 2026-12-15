@@ -79,6 +79,9 @@ jobs:
       - name: Audit cookbook image assets
         run: npm run audit:cookbook-images
 
+      - name: Test social image asset host allowlist
+        run: npm run test:social-image-assets
+
       - name: Lint
         run: npm run lint
 
