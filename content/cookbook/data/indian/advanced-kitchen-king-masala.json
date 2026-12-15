@@ -1,13 +1,11 @@
 {
   "id": "530",
-  "title": "Advanced Kitchen King Masala",
-  "description": "Advanced Kitchen King Masala is a rich, aromatic spice blend made with roasted whole spices, roasted onion, garlic, and tomato powders. It is perfect for restaurant-style gravies, paneer dishes, dals, and biryanis.",
-
+  "title": "Homemade Kitchen King Masala",
+  "description": "A fragrant Indian all-purpose spice blend made from gently roasted whole spices and combined with onion, garlic and tomato powders. Use a small amount to season vegetable curries, paneer gravies and other dishes. This quick version assumes the powdered ingredients are already prepared or purchased; making them from fresh ingredients requires separate drying time.",
   "category": "Indian",
-  "time": "75 min",
-  "difficulty": "Medium",
+  "time": "20 min (using prepared powders)",
+  "difficulty": "Easy",
   "image": "assets/images/indian/advanced-kitchen-king-masala.jpg",
-
   "ingredients": [
     {
       "title": "Whole Spices",
@@ -37,52 +35,35 @@
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Make Roasted Powders",
+      "title": "Prepare the Whole Spices",
       "steps": [
-        "Onion Powder: Thinly slice 2 medium onions.",
-        "Roast on low flame or in a 120°C oven for 45–60 min until golden brown and fully dry.",
-        "Cool and grind to a fine powder.",
-        "Garlic Powder: Peel 8–10 garlic cloves.",
-        "Roast on low heat until dry and slightly golden.",
-        "Cool and grind to fine powder.",
-        "Tomato Powder: Use 2 medium ripe tomatoes. Slice and dehydrate in oven at 120°C for 4–5 hours until fully dry.",
-        "Grind to a smooth powder."
+        "Check that all whole spices are clean and completely dry. Break the cinnamon stick and dried chilies into smaller pieces so they grind evenly.",
+        "Heat a dry heavy pan over low to medium-low heat. Add coriander, cumin, fennel, peppercorns, dried chilies, cinnamon, cloves, green and black cardamom, and bay leaf.",
+        "Stir continuously for about 2–3 minutes, just until fragrant. Do not let the spices darken or smoke; transfer immediately to a plate to cool completely."
       ]
     },
     {
-      "title": "Step 2 – Roast Whole Spices",
+      "title": "Grind and Combine",
       "steps": [
-        "Heat a pan on low-medium flame.",
-        "Add coriander seeds, cumin seeds, fennel seeds, black peppercorns, dry red chilies, cinnamon, cloves, green & black cardamom, bay leaf.",
-        "Roast gently for 3–5 minutes until aromatic."
+        "Grind the cooled whole spices to a fine powder. Work in batches if needed and allow the grinder to rest if it becomes warm.",
+        "Add nutmeg, mace, dry ginger and turmeric, followed by the roasted onion, garlic and tomato powders listed in the ingredients.",
+        "Pulse or whisk until evenly combined. Sieve for a finer, more consistent blend if desired."
       ]
     },
     {
-      "title": "Step 3 – Grind Everything Together",
+      "title": "Store",
       "steps": [
-        "Cool roasted spices completely.",
-        "Transfer to a grinder.",
-        "Add powdered spices: nutmeg, mace, dry ginger, turmeric, roasted onion, garlic, and tomato powders.",
-        "Grind to a very fine, silky powder."
-      ]
-    },
-    {
-      "title": "Step 4 – Store Professionally",
-      "steps": [
-        "Sieve if desired for smooth texture.",
-        "Store in an airtight jar away from moisture and sunlight.",
-        "Use sparingly—this is intensely flavorful, perfect for restaurant-level curries."
+        "Transfer the completely cooled masala to a clean, dry, airtight jar.",
+        "Label with the preparation date and store away from heat, sunlight and moisture. Use a dry spoon and discard the blend if it develops moisture, mould or an off smell."
       ]
     }
   ],
-
   "chefTips": [
-    "Roast powders slowly to avoid bitterness.",
-    "Keep roasted powders separate if storing long-term; mix in small batches for freshness.",
-    "This masala works beautifully in gravies, paneer dishes, dals, and biryanis.",
-    "For an extra umami kick, add a tiny pinch of asafoetida (hing) when cooking."
+    "Use fully dried, ready-made onion, garlic and tomato powders for this quick version; fresh ingredients must be dehydrated completely before grinding and are not a direct 1:1 substitute.",
+    "Roast whole spices gently and stop as soon as they smell aromatic; burnt spices make the blend bitter.",
+    "Let spices cool fully before grinding and before sealing the jar to avoid trapped condensation.",
+    "Start with a small amount when seasoning a dish, then adjust to taste."
   ]
 }
