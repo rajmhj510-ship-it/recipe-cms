@@ -3,8 +3,8 @@
   "title": "Tomato Shorba",
   "category": "Indian",
   "image": "assets/images/indian/tomato-shorba.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "25 min",
+  "difficulty": "Easy",
   "servings": "Serves: 2–3",
   "ingredients": [
     {
@@ -53,7 +53,7 @@
       "title": "Build the Flavor",
       "steps": [
         "Pour the tomato puree into the pan.",
-        "Cook briefly while stirring occasionally.",
+        "Cook over medium heat, stirring occasionally, until the puree thickens slightly and the raw tomato aroma fades. Add the ground spices and stir briefly so they do not scorch.",
         "Add turmeric powder, red chili powder, coriander powder, garam masala, and black pepper powder.",
         "Mix well and cook until the spices are evenly incorporated."
       ]
@@ -63,7 +63,7 @@
       "steps": [
         "Add water or vegetable stock and stir well.",
         "Bring the shorba to a gentle simmer.",
-        "Cook for about 4–5 minutes to allow the flavors to blend.",
+        "Simmer gently for about 8–10 minutes so the tomato and spices meld. Add a little extra water or stock if the shorba becomes too thick.",
         "Season with salt and adjust the spices to taste."
       ]
     },
@@ -82,5 +82,6 @@
     "Richness: For a creamier variation, add a small splash of fresh cream just before serving.",
     "Roasted variation: Roast tomatoes with red pepper and garlic before blending for a deeper, more complex flavor.",
     "Mughlai touch: Add whole spices such as a small piece of cinnamon or a cardamom pod while simmering for additional aromatic depth."
-  ]
+  ],
+  "description": "Tomato shorba is a light Indian tomato soup seasoned with cumin, ginger, garlic and warming ground spices. It is thinner and more aromatic than a creamy tomato soup, making a simple starter or accompaniment to rice dishes."
 }

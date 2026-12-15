@@ -2,13 +2,11 @@
   "id": "506",
   "title": "Special Masala Fish Curry",
   "description": "Special Masala Fish Curry is a rich and flavorful Indian-style curry made with fried fish pieces simmered in a spiced masala gravy. It combines aromatic whole spices, a bold spice paste, and a perfectly balanced curry base for deep restaurant-style taste.",
-
   "category": "Indian",
   "time": "Prep: 30 min | Cook: 40 min",
   "difficulty": "Medium",
   "servings": "Serves: 4",
   "image": "assets/images/indian/special-fish-curry.jpg",
-
   "ingredients": [
     {
       "title": "For the Fish Marinade",
@@ -58,21 +56,20 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1: Marinate the Fish",
       "steps": [
         "Cut fish into medium-sized pieces.",
         "Mix turmeric, Kashmiri chili powder, salt, ginger-garlic paste, lemon juice, oil, and kasuri methi.",
-        "Coat fish evenly and marinate for 20–30 minutes."
+        "Cover and refrigerate for 20–30 minutes. Do not leave raw fish marinating at room temperature."
       ]
     },
     {
       "title": "Step 2: Fry the Fish",
       "steps": [
         "Heat oil in a pan.",
-        "Shallow fry fish until golden brown on both sides.",
+        "Shallow-fry the fish in batches until lightly golden and just cooked through; the thickest pieces should reach 63°C. Avoid over-frying because the fish will be warmed again in the curry.",
         "Remove and set aside."
       ]
     },
@@ -103,7 +100,7 @@
       "title": "Step 6: Add Fish",
       "steps": [
         "Add fried fish carefully.",
-        "Simmer 6–8 minutes on low heat."
+        "Simmer gently for about 3–5 minutes, just until the fish is hot and reaches 63°C at the thickest part if it was not fully cooked during frying. Avoid vigorous stirring."
       ]
     },
     {
@@ -114,7 +111,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -123,10 +119,9 @@
       "Garnish lightly with fresh coriander leaves."
     ]
   },
-
   "chefTips": [
     "Do not stir aggressively after adding fish to keep pieces intact.",
-    "Use mustard oil for authentic flavor.",
+    "Mustard oil adds a pungent flavour. Heat it carefully until it shimmers, then reduce the heat; never leave it unattended or let it smoke heavily.",
     "Oil separation indicates perfect cooking.",
     "Letting it rest improves flavor depth."
   ]

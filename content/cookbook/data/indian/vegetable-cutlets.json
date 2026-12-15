@@ -3,8 +3,8 @@
   "title": "Vegetable Cutlets",
   "category": "Indian",
   "image": "assets/images/indian/vegetable-cutlets.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "50 min",
+  "difficulty": "Easy",
   "servings": "Yield: 12–15 medium cutlets",
   "ingredients": [
     {
@@ -55,7 +55,7 @@
         "Cook for 3–4 minutes over medium heat, stirring occasionally.",
         "Add red chili powder, garam masala, black pepper powder, and salt.",
         "Mix well and cook briefly to combine the spices.",
-        "Remove from heat and let the mixture cool slightly."
+        "Remove from the heat and cool the vegetable mixture completely before mixing it with the mashed potatoes. Warm filling can make the cutlets too soft to shape."
       ]
     },
     {
@@ -64,7 +64,7 @@
         "In a large bowl, combine the sautéed vegetable mixture with mashed potatoes.",
         "Add chopped coriander leaves and ¼ cup bread crumbs.",
         "Mix thoroughly and adjust salt or spices to taste.",
-        "Knead or mix until the mixture forms a dough-like consistency.",
+        "Mix until the vegetables and potatoes hold together when pressed. If the mixture is warm or soft, chill it briefly before adding more breadcrumbs.",
         "If the mixture feels too wet or soft, add more bread crumbs as needed.",
         "Divide into small portions and shape each portion into a flat, round patty."
       ]
@@ -81,9 +81,9 @@
     {
       "title": "Fry the Cutlets",
       "steps": [
-        "Heat oil in a frying pan over medium heat.",
+        "Heat a shallow layer of oil in a skillet over medium heat. Fry the cutlets in batches without overcrowding the pan.",
         "Place the coated cutlets in the hot oil without overcrowding the pan.",
-        "Shallow fry for about 3–4 minutes per side until golden brown and crisp.",
+        "Cook for about 3–4 minutes per side, turning once a firm crust forms, until both sides are golden and the centre is hot throughout.",
         "Turn carefully and fry the other side evenly.",
         "Remove and drain on paper towels."
       ]
@@ -91,7 +91,7 @@
     {
       "title": "Serve",
       "steps": [
-        "Serve the vegetable cutlets hot with green chutney, tamarind chutney, or ketchup.",
+        "Serve hot with green chutney, tamarind chutney or ketchup. Keep any remaining cutlets refrigerated promptly.",
         "Garnish with lemon wedges and fresh coriander leaves."
       ]
     }
@@ -102,5 +102,6 @@
     "Coating: Coat the cutlets evenly with bread crumbs for a crisp exterior.",
     "Frying: Maintain medium heat so the cutlets become golden and crisp without browning too quickly.",
     "Make-ahead: Shape and coat the cutlets in advance, refrigerate, and fry just before serving."
-  ]
+  ],
+  "description": "Vegetable cutlets are crisp Indian patties made with mashed potatoes, peas, carrots and other vegetables seasoned with ginger, chilies and warm spices. A light flour batter and breadcrumb coating create a crunchy crust when shallow-fried. Serve with mint or tamarind chutney."
 }
