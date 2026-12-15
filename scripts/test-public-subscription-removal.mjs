@@ -9,11 +9,9 @@ assert.doesNotMatch(header, /Newsletter|#blog/);
 
 await assert.rejects(
   access(new URL("../app/NewsletterForm.tsx", import.meta.url)),
-  "public newsletter form must be removed",
 );
 await assert.rejects(
   access(new URL("../app/api/subscribe/route.ts", import.meta.url)),
-  "public subscription endpoint must be removed",
 );
 
 console.log("PASS: public newsletter UI and subscription endpoint are absent.");
