@@ -208,6 +208,7 @@ try {
   );
   const legacyUnicodeReimport = runImporter(["--apply"]);
   assert.equal(legacyUnicodeReimport.status, 0, legacyUnicodeReimport.output);
+  assert.match(legacyUnicodeReimport.output, /Legacy source IDs linked: 1/);
   const legacyUnicodeIdentity = await client.query(
     'SELECT COUNT(*)::int AS total, MIN(slug) AS slug, MIN("githubId")::int AS source_id FROM "Recipe" WHERE title = $1',
     ["İskender Kebab"],
