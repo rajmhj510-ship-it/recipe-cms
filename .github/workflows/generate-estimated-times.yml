@@ -6,6 +6,13 @@ on:
       - feat/estimated-recipe-prep-cook-times
     paths:
       - scripts/estimate-recipe-times.mjs
+  workflow_dispatch:
+    inputs:
+      write:
+        description: "Apply reviewed estimates to cookbook JSON (otherwise dry-run)"
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -22,9 +29,15 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 24
-      - name: Generate missing estimates
-        run: node scripts/estimate-recipe-times.mjs --write
-      - name: Commit generated recipe JSON values
+      - name: Generate or preview recipe estimates
+        run: |
+          if [ "${{ inputs.write }}" = "true" ]; then
+            node scripts/estimate-recipe-times.mjs --write
+          else
+            node scripts/estimate-recipe-times.mjs
+          fi
+      - name: Commit reviewed recipe JSON values
+        if: ${{ inputs.write == true }}
         run: |
           if [ -z "$(git status --porcelain -- content/cookbook/data)" ]; then
             echo "No recipe timing changes to commit."
@@ -33,5 +46,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add content/cookbook/data
-          git commit -m "data: add estimated recipe preparation and cook times"
+          git commit -m "data: add reviewed recipe preparation and cook times"
           git push
