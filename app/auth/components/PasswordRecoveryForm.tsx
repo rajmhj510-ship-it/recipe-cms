@@ -4,18 +4,26 @@ import Link from "next/link";
 import { useEffect, useState, type FormEvent } from "react";
 import { authClient } from "@/lib/auth/client";
 
-type PasswordRecoveryFormProps = {\n  mode: "request" | "reset";\n  initialToken?: string;\n  initialInvalidToken?: boolean;\n};
+type PasswordRecoveryFormProps = {
+  mode: "request" | "reset";
+  initialToken?: string;
+  initialInvalidToken?: boolean;
+};
 
 const fieldClass =
   "w-full rounded-xl border border-gray-300 px-4 py-3 text-gray-900 outline-none transition focus:border-orange-500 focus:ring-2 focus:ring-orange-100";
 
-export default function PasswordRecoveryForm({\n  mode,\n  initialToken = "",\n  initialInvalidToken = false,\n}: PasswordRecoveryFormProps) {
+export default function PasswordRecoveryForm({
+  mode,
+  initialToken = "",
+  initialInvalidToken = false,
+}: PasswordRecoveryFormProps) {
   const isReset = mode === "reset";
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [confirmation, setConfirmation] = useState("");
-  const [token, setToken] = useState("");
-  const [invalidToken, setInvalidToken] = useState(false);
+  const [token, setToken] = useState(initialToken);
+  const [invalidToken] = useState(initialInvalidToken);
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
