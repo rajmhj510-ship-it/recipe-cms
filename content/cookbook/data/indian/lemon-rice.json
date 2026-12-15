@@ -2,12 +2,10 @@
   "id": "521",
   "title": "Lemon Rice",
   "description": "A classic South Indian rice dish flavored with fresh lemon juice, curry leaves, and a fragrant tempering of spices. Perfect as a light main or a side, often paired with yogurt, pickles, or papad.",
-
   "category": "Indian",
   "time": "25 min",
   "difficulty": "Easy",
   "image": "assets/images/indian/lemon-rice.jpg",
-
   "ingredients": [
     {
       "title": "For the Rice",
@@ -41,7 +39,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1: Cook the Rice",
@@ -50,7 +47,7 @@
         "In a pot, add rice, 2 cups water, salt, and oil/ghee.",
         "Bring to a boil, then reduce heat to low, cover, and cook 10–12 minutes until water is absorbed.",
         "Turn off heat and let sit (covered) for 5 minutes. Fluff gently with a fork.",
-        "Tip: Spread rice on a wide plate to cool slightly; this prevents clumping when mixing."
+        "Spread the cooked rice in a shallow dish to cool quickly. If not mixing and serving promptly, refrigerate it within 2 hours; do not leave cooked rice at room temperature for an extended period."
       ]
     },
     {
@@ -67,14 +64,13 @@
     {
       "title": "Step 3: Combine & Finish",
       "steps": [
-        "Add cooked rice to the pan with the tempering.",
+        "Add the cooked rice and toss gently to coat it in the tempering. Reheat until steaming hot throughout if the rice was chilled.",
         "Season with additional salt if needed.",
         "Drizzle in lemon juice and sugar; toss gently until evenly coated and golden yellow.",
         "Turn off heat; let rest 2–3 minutes for flavors to meld."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -83,11 +79,10 @@
       "Pair with yogurt, pickles, or papad."
     ]
   },
-
   "chefTips": [
     "Rice texture: Slightly firm grains (not mushy) are key.",
     "Oil choice: Sesame oil gives authentic aroma; ghee gives richness.",
     "Lemon juice: Always add after turning off the heat to preserve fresh citrus flavor.",
-    "Make-ahead: This travels well—ideal for lunch boxes or picnics."
+    "For lunch boxes or picnics, cool the rice promptly, refrigerate it and transport it chilled; lemon juice does not make cooked rice safe to leave unrefrigerated."
   ]
 }
