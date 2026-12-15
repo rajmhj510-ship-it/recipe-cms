@@ -133,6 +133,7 @@ for(const file of collectJson(root)){
  const removedFields=[];
  const hasEditorTiming=!isEstimated&&([recipe.prepTime,recipe.cookTime].some(value=>Number.isInteger(value)&&value>=0));
  if(hasEditorTiming)continue;
+ if(values.prepTime===null&&values.cookTime===null)withoutReliableTiming++;
  const missingPrep=!Number.isInteger(recipe.prepTime)||recipe.prepTime<0;
  const missingCook=!Number.isInteger(recipe.cookTime)||recipe.cookTime<0;
  let changed=false;
@@ -151,10 +152,7 @@ for(const file of collectJson(root)){
   if(missingCook&&values.cookTime!==null){recipe.cookTime=values.cookTime;changed=true;}
   if(changed)recipe.timeIsEstimated=true;
  }
- if(!changed){
-  if((missingPrep||missingCook)&&values.prepTime===null&&values.cookTime===null)withoutReliableTiming++;
-  continue;
- }
+ if(!changed)continue;
  updated++;
  changes.push({
   file:path.relative(root,file).split(path.sep).join("/"),
