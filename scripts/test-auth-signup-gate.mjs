@@ -1,11 +1,20 @@
 import assert from "node:assert/strict";
-import { isMemberAuthConfigured, isMemberSignupEnabled } from "../lib/auth/signup.ts";
+import { isBlockedMemberSignupRequest, isMemberAuthConfigured, isMemberSignupEnabled } from "../lib/auth/signup.ts";
 
 const originalVercelEnv = process.env.VERCEL_ENV;
 const originalNodeEnv = process.env.NODE_ENV;
 const originalSignupSetting = process.env.NEON_AUTH_SIGNUP_ENABLED;
 const originalAuthUrl = process.env.NEON_AUTH_BASE_URL;
 const originalCookieSecret = process.env.NEON_AUTH_COOKIE_SECRET;
+
+const requestCases = [
+  { name: "email signup is blocked when registration is closed", method: "POST", path: "/api/auth/sign-up/email", expected: true },
+  { name: "social sign-in is blocked when registration is closed", method: "POST", path: "/api/auth/sign-in/social", expected: true },
+  { name: "nested sign-up endpoints are blocked", method: "POST", path: "/api/auth/sign-up/phone-number", expected: true },
+  { name: "ordinary email sign-in remains available", method: "POST", path: "/api/auth/sign-in/email", expected: false },
+  { name: "session reads remain available", method: "GET", path: "/api/auth/get-session", expected: false },
+  { name: "non-POST sign-up requests are not treated as account creation", method: "GET", path: "/api/auth/sign-up/email", expected: false },
+];
 
 const authConfigurationCases = [
   { name: "missing Auth URL is not configured", url: undefined, secret: "x".repeat(32), expected: false },
@@ -24,6 +33,11 @@ const cases = [
 ];
 
 try {
+  for (const testCase of requestCases) {
+    assert.equal(isBlockedMemberSignupRequest(testCase.method, testCase.path), testCase.expected, testCase.name);
+    console.log("PASS:", testCase.name);
+  }
+
   for (const testCase of authConfigurationCases) {
     if (testCase.url === undefined) delete process.env.NEON_AUTH_BASE_URL;
     else process.env.NEON_AUTH_BASE_URL = testCase.url;
