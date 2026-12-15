@@ -2,12 +2,10 @@
   "id": "520",
   "title": "Tomato Rice",
   "description": "A South Indian–inspired tomato rice prepared with fragrant basmati rice, aromatic whole spices, and a rich tomato masala. This restaurant-style recipe delivers vibrant flavor with perfectly separate grains.",
-
   "category": "Indian",
   "time": "45 min",
   "difficulty": "Easy",
   "image": "assets/images/indian/tomato-rice.jpg",
-
   "ingredients": [
     {
       "title": "For the Rice",
@@ -48,14 +46,13 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1: Prepare the Rice",
       "steps": [
-        "Bring vegetable stock to a boil with turmeric and salt.",
+        "Bring the vegetable stock to a boil with turmeric and salt. Add the soaked rice and cook over low heat, covered, until just tender and the liquid is absorbed; use the package guidance and check before the rice becomes soft.",
         "Add soaked basmati rice, cover, and cook on low until just done (fluffy, grains separate).",
-        "Spread on a tray, drizzle with a touch of ghee, and allow to cool slightly to prevent clumping."
+        "Spread the cooked rice in a shallow tray to cool quickly. If not combining immediately, refrigerate within 2 hours; do not leave cooked rice at room temperature for an extended period."
       ]
     },
     {
@@ -71,7 +68,7 @@
     {
       "title": "Step 3: Combine",
       "steps": [
-        "Gently fold in cooked rice with the tomato masala.",
+        "Fold the cooled rice into the hot masala gently. If the rice was refrigerated, heat the finished dish until steaming hot throughout.",
         "Add curry leaves, roasted cashews, and saffron milk.",
         "Toss lightly so grains remain long and separate."
       ]
@@ -84,7 +81,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -93,11 +89,11 @@
       "Garnish with roasted cashews and fresh coriander before serving."
     ]
   },
-
   "chefTips": [
     "Tomatoes: Use fully ripe, slightly tart tomatoes for balance. Avoid overly watery ones.",
     "Rice Texture: Cook rice separately, then fold into masala. This ensures non-sticky, aromatic grains.",
     "Layered Flavor: Caramelizing onions slowly and cooking tomato until the oil separates are crucial for deep, rich flavor.",
-    "Presentation: Serve with a quenelle of raita, papad tuile, or micro coriander garnish for haute cuisine plating."
+    "Presentation: Serve with a quenelle of raita, papad tuile, or micro coriander garnish for haute cuisine plating.",
+    "Cool and refrigerate leftover rice dishes promptly. Reheat only the portion needed until steaming hot throughout."
   ]
 }
