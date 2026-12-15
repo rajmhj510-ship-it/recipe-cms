@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element -- Native img elements are required by ImageResponse for generated social images. */
 import { ImageResponse } from "next/og";
 import { prisma } from "../../../../lib/prisma";
+import { isAllowedSocialImageUrl } from "../../../../lib/social-image-assets";
 
 export const runtime = "nodejs";
 export const alt = "Recipe social post";
@@ -12,9 +13,10 @@ const IMAGE_FETCH_TIMEOUT_MS = 5_000;
 const ALLOWED_IMAGE_TYPES = new Set(["image/png", "image/jpeg", "image/webp"]);
 
 async function loadImageDataUrl(url: URL, allowedOrigin: string): Promise<string | null> {
-  // Recipe images are repository-local public assets. Reject arbitrary hosts
-  // and redirects so a database value cannot turn this route into an SSRF proxy.
-  if (url.origin !== allowedOrigin || !["http:", "https:"].includes(url.protocol)) {
+  // Permit same-origin public assets and the exact GitHub repository that
+  // currently hosts the cookbook photos. Reject every other host to avoid
+  // turning database-controlled image URLs into an unrestricted SSRF proxy.
+  if (!isAllowedSocialImageUrl(url, allowedOrigin)) {
     return null;
   }
 
