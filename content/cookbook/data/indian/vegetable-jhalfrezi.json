@@ -4,8 +4,7 @@
   "category": "Indian",
   "image": "assets/images/indian/vegetable-jhalfrezi.jpg",
   "servings": "4",
-  "time": "Prep Time: 20 mins | Cook Time: 25 mins",
-
+  "time": "Prep: 20 min | Cooking: 25 min",
   "ingredients": [
     {
       "title": "For the base sauce",
@@ -47,7 +46,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prepare the base masala",
@@ -70,9 +68,9 @@
     {
       "title": "3. Cook the vegetables",
       "steps": [
-        "Increase the heat to medium-high. Add blanched cauliflower, carrot, and beans. Stir-fry for 2 minutes.",
+        "Add the blanched cauliflower, carrot and beans. Stir-fry for 2–3 minutes, allowing the vegetables to heat through without losing their bite.",
         "Add courgette and bell peppers. Toss to coat in the masala.",
-        "Splash in 2–3 tbsp hot water, cover, and cook for 3–4 minutes until just tender but still crisp."
+        "Add a splash of hot water, cover briefly and cook until the vegetables are tender-crisp. Check dense vegetables such as carrot and cauliflower before finishing."
       ]
     },
     {
@@ -91,11 +89,12 @@
       ]
     }
   ],
-
   "chefTips": [
     "High heat stir-fry: The “jhalfrezi” style is essentially a quick toss over high heat to keep vegetables vibrant and slightly crisp.",
     "Tomato balance: Fresh tomatoes give acidity, while tomato purée deepens umami.",
     "Layer spices: Bloom whole spices in oil first, then ground spices in cooked onion–tomato masala for complexity.",
     "Paneer option: For a richer dish, lightly fry paneer cubes until golden before adding at the end."
-  ]
+  ],
+  "description": "Vegetable jhalfrezi is a lively Indian stir-fry of crisp-tender vegetables tossed in a spiced onion and tomato masala. Bell peppers, carrots, beans and cauliflower provide colour and texture, while a squeeze of lemon brightens the finished dish.",
+  "difficulty": "Easy"
 }

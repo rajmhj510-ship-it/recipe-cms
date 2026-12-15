@@ -52,7 +52,7 @@
       "title": "Step 2: Cook the Base",
       "steps": [
         "Heat ghee or butter in a heavy-bottomed pan.",
-        "Add the cashew-onion paste and sauté on medium-low heat for 5–7 minutes, stirring continuously.",
+        "Add the cashew-onion paste and sauté over medium-low heat for 5–7 minutes, stirring continuously so it cooks without browning or catching on the base.",
         "Do not let it brown—we want a white base."
       ]
     },
@@ -68,7 +68,7 @@
       "steps": [
         "Stir in fresh cream and mix well.",
         "Add salt, white pepper, cardamom powder, and nutmeg (if using).",
-        "Simmer for another 5 minutes on very low heat."
+        "Simmer gently over low heat until the gravy thickens slightly. Avoid a hard boil after adding cream."
       ]
     },
     {
@@ -81,9 +81,10 @@
     }
   ],
   "servingSuggestions": {
-    "Serving Suggestions": [
-      "Serve hot with vegetable kofta, paneer, or malai chicken.",
-      "Garnish with a swirl of cream and finely chopped coriander (optional)."
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with vegetable kofta, paneer or malai chicken.",
+      "Garnish with a swirl of cream and finely chopped coriander if desired."
     ]
   },
   "chefTips": [

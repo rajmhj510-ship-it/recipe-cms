@@ -3,10 +3,9 @@
   "title": "Vegetable Pakoda (Restaurant Style)",
   "category": "Indian",
   "image": "assets/images/indian/vegetable-pakoda.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "35 min",
+  "difficulty": "Easy",
   "servings": "Ingredients (Serves ~4) (roughly 18–22 medium-size pakodas)",
-
   "ingredients": [
     {
       "title": "For the batter:",
@@ -42,7 +41,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prep the vegetables",
@@ -67,14 +65,14 @@
     {
       "title": "Heat the oil",
       "steps": [
-        "Heat oil in a deep, heavy pan or kadai to 170–180 °C (340–355 °F). Test by dropping a little batter — it should sizzle and rise without burning."
+        "Heat oil in a deep, heavy pan to about 170–175°C. Keep the pan no more than half full and monitor the temperature; never leave hot oil unattended."
       ]
     },
     {
       "title": "Fry in small batches",
       "steps": [
         "Take small handfuls of the mixture and drop gently into the oil. Avoid perfect balls — irregular edges give more crunch.",
-        "Fry until golden brown, about 3–4 minutes, turning occasionally."
+        "Fry in small batches, turning occasionally, until the vegetables are tender and the coating is crisp and golden, about 3–5 minutes depending on size. Avoid overcrowding."
       ]
     },
     {
@@ -86,7 +84,6 @@
       ]
     }
   ],
-
   "chefTips": [
     "Serve hot with green chutney or tamarind chutney.",
     "Pair with hot masala chai for a street-food vibe."
