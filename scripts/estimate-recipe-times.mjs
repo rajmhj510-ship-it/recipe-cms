@@ -1,4 +1,5 @@
 import fs from "node:fs";
+// Generated durations remain estimates; refresh removes unsupported inferred fields.
 import path from "node:path";
 const root=path.resolve(process.env.COOKBOOK_DATA_DIR??"content/cookbook/data");
 const write=process.argv.includes("--write");
