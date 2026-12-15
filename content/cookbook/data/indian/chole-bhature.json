@@ -3,10 +3,9 @@
   "title": "Chole Bhature",
   "description": "Chole Bhature is a beloved North Indian combination of spicy, tangy chickpea curry served with hot, fluffy, deep-fried bhature. Slow-simmered chole is enriched with whole spices, chole masala, and a finishing touch of butter or ghee, while the bhature are made with yogurt-leavened dough for a soft, puffy texture.",
   "category": "Indian",
-  "time": "10 hr 30 min",
+  "time": "About 11 hr (includes overnight chickpea soaking and 2 hr dough rest)",
   "difficulty": "Medium",
   "image": "assets/images/indian/chole-bhature.jpg",
-
   "ingredients": [
     {
       "title": "For the Chole (Chickpea Curry)",
@@ -62,13 +61,12 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Cooking the Chole",
       "steps": [
         "Drain the soaked chickpeas and add them to a pressure cooker or Instant Pot with fresh water, the tea bag, and salt.",
-        "Cook until the chickpeas are soft but still hold their shape.",
+        "Pressure-cook the chickpeas with fresh water and the optional tea bag until fully tender; cooking time varies by chickpea age and pressure cooker. If simmering on the stove, cook until creamy inside, often 60–90 minutes or longer. Remove the tea bag and reserve the cooking liquid.",
         "Discard the tea bag after cooking.",
         "Heat oil or ghee in a deep pan and add the bay leaf, black cardamom, green cardamoms, cinnamon, cloves, and cumin seeds. Let them crackle.",
         "Add chopped onions and sauté until golden brown.",
@@ -101,7 +99,7 @@
       "steps": [
         "Divide the rested dough into equal-sized balls.",
         "Roll each ball into an oval or round disc.",
-        "Heat oil to about 190°C (375°F).",
+        "Heat the frying oil to about 175–185°C. The listed 190°C is unnecessarily high for many home fryers and can brown the bread before it cooks through.",
         "Carefully slide the rolled dough into the hot oil.",
         "Fry until the bhatura puffs up and becomes golden brown, turning as needed.",
         "Remove and drain excess oil."
@@ -117,7 +115,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -127,13 +124,12 @@
       "For a restaurant-style finish, add a spoonful of ghee and a squeeze of lime to the chole just before serving."
     ]
   },
-
   "chefTips": [
     "Soak the chickpeas overnight to ensure they cook evenly and become tender.",
     "The optional tea bag gives the chole its characteristic deep color; remove it after pressure cooking.",
     "Cook the onion-tomato masala until the oil separates before adding the chickpeas for deeper flavor.",
     "Rest the bhatura dough for at least 2 hours to achieve a soft and puffy texture.",
-    "Maintain the frying oil around 190°C (375°F) so the bhature puff properly without becoming greasy.",
+    "Maintain the oil around 175–185°C and adjust between batches. Oil that is too cool makes bhature greasy; oil that is too hot can brown them before the inside cooks.",
     "Finish the chole with ghee and fresh lime juice for a richer restaurant-style flavor."
   ]
 }
