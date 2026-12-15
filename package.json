@@ -17,7 +17,9 @@
     "test:recipe-time-estimator": "node scripts/test-estimate-recipe-times.mjs",
     "test:recipe-duplicate-audit": "node scripts/test-recipe-duplicate-audit.mjs",
     "audit:cookbook-images": "node scripts/audit-cookbook-images.mjs",
-    "test:cookbook-image-audit": "node scripts/test-cookbook-image-audit.mjs"
+    "test:cookbook-image-audit": "node scripts/test-cookbook-image-audit.mjs",
+    "test:social-image-route": "node scripts/test-social-image-route.mjs",
+    "test:social-image-assets": "node --experimental-strip-types scripts/test-social-image-assets.mjs"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",
