@@ -37,7 +37,7 @@ jobs:
       - name: Generate or preview recipe estimates
         run: |
           ARGS=()
-          if [ "${{ inputs.refresh }}" = "true" ]; then
+          if [ "${{ github.event_name }}" = "push" ] || [ "${{ inputs.refresh }}" = "true" ]; then
             ARGS+=(--refresh-estimates)
           fi
           if [ "${{ inputs.write }}" = "true" ]; then
