@@ -17,6 +17,12 @@ const nextConfig: NextConfig = {
         source: "/(.*)",
         headers: securityHeaders,
       },
+      {
+        // Password-reset URLs carry a one-time token. Never send it in a
+        // Referer header to same-origin assets, analytics, or navigation.
+        source: "/auth/reset-password",
+        headers: [{ key: "Referrer-Policy", value: "no-referrer" }],
+      },
     ];
   },
 };
