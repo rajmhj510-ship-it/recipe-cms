@@ -3,8 +3,8 @@
   "title": "Chicken Boti Kabab",
   "category": "Indian",
   "image": "assets/images/indian/chicken-boti-kabab.jpg",
-  "time": "",
-  "difficulty": "",
+  "time": "5 hr (includes at least 4 hr marination)",
+  "difficulty": "Medium",
   "servings": "Serves: 4",
   "ingredients": [
     {
@@ -48,7 +48,7 @@
     {
       "title": "Prepare the Chicken",
       "steps": [
-        "Wash the chicken pieces and pat them completely dry.",
+        "Do not wash raw chicken, as splashes can spread bacteria around the sink and work surfaces. Pat the chicken dry with disposable paper towels, discard them promptly, then cut the chicken on a separate clean board.",
         "Cut the chicken thighs into approximately 1½-inch cubes.",
         "Lightly prick each piece with a fork to help the marinade penetrate more deeply."
       ]
@@ -77,7 +77,7 @@
       "steps": [
         "Preheat the charcoal grill or BBQ to medium heat.",
         "Thread the marinated chicken pieces onto skewers.",
-        "Place the skewers on the grill and cook for 8–12 minutes, turning regularly.",
+        "Grill for about 8–12 minutes, turning regularly, until the outside is lightly charred and the thickest pieces reach an internal temperature of 74°C. Cooking time depends on the size of the pieces and grill heat.",
         "Baste occasionally with melted butter or ghee.",
         "Continue cooking until the chicken is cooked through and the edges are nicely charred."
       ]
@@ -87,7 +87,7 @@
       "steps": [
         "Preheat the oven to 220°C / 425°F.",
         "Arrange the chicken skewers on a rack positioned over a baking tray.",
-        "Bake for 15–18 minutes, turning once halfway through.",
+        "Bake for about 15–18 minutes, turning once halfway through. Check the thickest pieces reach 74°C; if needed, continue baking before briefly broiling for colour.",
         "Switch to grill or broil mode for 2–3 minutes to develop charred edges.",
         "Brush with melted butter or ghee before serving."
       ]
@@ -97,14 +97,14 @@
       "steps": [
         "Preheat the tandoor to approximately 300°C.",
         "Thread the marinated chicken onto skewers.",
-        "Cook until the chicken is tender, smoky, cooked through, and charred around the edges.",
+        "Cook, turning as needed, until lightly charred and the thickest pieces reach 74°C. Tandoor heat and cooking time vary, so use a food thermometer rather than relying on appearance alone.",
         "Turn the skewers as needed for even cooking."
       ]
     },
     {
       "title": "Optional Smoky Finish",
       "steps": [
-        "Heat a small piece of charcoal until red-hot.",
+        "If using the optional charcoal smoke finish, heat the charcoal outdoors or in a suitable well-ventilated area and handle it with heatproof tongs. Never use burning charcoal in an enclosed space.",
         "Place the cooked chicken in a heatproof tray with a small steel bowl inside.",
         "Put the hot charcoal into the bowl and pour a little ghee over it.",
         "Immediately cover tightly and allow the smoke to infuse for about 5 minutes.",
@@ -121,11 +121,12 @@
     }
   ],
   "chefTips": [
-    "Chicken: Use boneless chicken thighs for juicy, tender boti kababs; breast meat can dry out more quickly.",
+    "Use boneless chicken thighs for juicy, tender boti kababs; breast meat can dry out more quickly.",
     "Double marination: For deeper flavor, first marinate the chicken with lemon juice, chili, and salt for 20 minutes before adding the yogurt-spice marinade.",
     "Besan: Lightly roasting the gram flour removes its raw flavor and adds a pleasant nutty aroma.",
     "Smoky flavor: The dhungar method adds tandoori-style smokiness when cooking without charcoal.",
-    "Cooking: Avoid overcooking the chicken; boti kababs are best served immediately while hot and juicy.",
+    "Avoid overcooking, but always verify the thickest chicken pieces reach 74°C. Serve promptly while hot.",
     "Char: Finish over high heat briefly to develop flavorful charred edges without drying the center."
-  ]
+  ],
+  "description": "Chicken boti kabab features boneless chicken pieces marinated in yogurt, cream, aromatics and warm spices, then grilled or roasted until tender with lightly charred edges. Chicken thighs help keep the kebabs juicy. Serve hot with mint chutney, onion rings and lemon."
 }
