@@ -5,7 +5,7 @@ const write=process.argv.includes("--write");
 const refreshEstimates=process.argv.includes("--refresh-estimates");
 const durationPattern=/(\d+(?:\.\d+)?)(?:\s*[-–]\s*(\d+(?:\.\d+)?))?\s*(hours?|hrs?|hr|h|minutes?|mins?|min|m)\b/gi;
 const heatPattern=/\b(bake|roast|fry|deep[- ]?fry|simmer|boil|grill|broil|steam|poach|sear|saute|sauté|toast|cook|pressure cook|air[- ]?fry|microwave)\b/gi;
-const prepPattern=/\b(prepare|mix|knead|chop|dice|slice|grate|peel|whisk|blend|combine|toss|assemble|roll|shape|fold|beat|grind|mince|crush|cut)\b/gi;
+const prepPattern=/\b(prepare|mix|knead|chop|dice|slice|grate|peel|whisk|blend|combine|toss|assemble|shape|fold|beat|grind|mince|crush|cut)\b/gi;
 const passivePattern=/\b(soak\w*|marinat\w*|refrigerat\w*|chill\w*|cool\w*|rest\w*|rise\w*|proof\w*|ferment\w*|dehydrat\w*|drying|drain\w*|stand\w*|sit\w*|set\w*|absorb\w*|freez\w*|hang\w*|uncover\w*|room\s+temperature|overnight)\b/gi;
 function collectJson(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(entry=>{const full=path.join(dir,entry.name);if(entry.isDirectory())return collectJson(full);return entry.isFile()&&entry.name.endsWith(".json")?[full]:[];});}
 function cuePositions(text,pattern){return Array.from(text.matchAll(new RegExp(pattern.source,pattern.flags)),match=>({start:match.index,end:match.index+match[0].length}));}
