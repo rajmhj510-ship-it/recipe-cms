@@ -7,19 +7,56 @@ export const alt = "Recipe social post";
 export const contentType = "image/png";
 export const size = { width: 1080, height: 1080 };
 
-async function loadImageDataUrl(url: string): Promise<string | null> {
+const MAX_IMAGE_BYTES = 5 * 1024 * 1024;
+const IMAGE_FETCH_TIMEOUT_MS = 5_000;
+const ALLOWED_IMAGE_TYPES = new Set(["image/png", "image/jpeg", "image/webp"]);
+
+async function loadImageDataUrl(url: URL, allowedOrigin: string): Promise<string | null> {
+  // Recipe images are repository-local public assets. Reject arbitrary hosts
+  // and redirects so a database value cannot turn this route into an SSRF proxy.
+  if (url.origin !== allowedOrigin || !["http:", "https:"].includes(url.protocol)) {
+    return null;
+  }
+
   try {
-    const response = await fetch(url);
+    const response = await fetch(url, {
+      redirect: "error",
+      signal: AbortSignal.timeout(IMAGE_FETCH_TIMEOUT_MS),
+    });
     if (!response.ok) return null;
 
     const contentType = response.headers.get("content-type")?.split(";")[0]?.trim().toLowerCase();
-    if (!contentType || !["image/png", "image/jpeg", "image/webp"].includes(contentType)) {
+    if (!contentType || !ALLOWED_IMAGE_TYPES.has(contentType)) return null;
+
+    const contentLength = Number(response.headers.get("content-length"));
+    if (Number.isFinite(contentLength) && contentLength > MAX_IMAGE_BYTES) {
+      await response.body?.cancel();
       return null;
     }
 
-    const bytes = await response.arrayBuffer();
-    if (bytes.byteLength === 0) return null;
-    return `data:${contentType};base64,${Buffer.from(bytes).toString("base64")}`;
+    const reader = response.body?.getReader();
+    if (!reader) return null;
+
+    const chunks: Uint8Array[] = [];
+    let totalBytes = 0;
+    try {
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        totalBytes += value.byteLength;
+        if (totalBytes > MAX_IMAGE_BYTES) {
+          await reader.cancel();
+          return null;
+        }
+        chunks.push(value);
+      }
+    } finally {
+      reader.releaseLock();
+    }
+
+    if (totalBytes === 0) return null;
+    const bytes = Buffer.concat(chunks.map((chunk) => Buffer.from(chunk)));
+    return `data:${contentType};base64,${bytes.toString("base64")}`;
   } catch {
     return null;
   }
@@ -46,21 +83,21 @@ export async function GET(request: Request, { params }: { params: Promise<{ slug
       ? recipe.prepTime + recipe.cookTime
       : recipe.prepTime ?? recipe.cookTime;
 
-  // Fetch image bytes and embed a validated data URL. ImageResponse cannot
-  // reliably infer image formats from every deployment's asset response.
+  const requestUrl = new URL(request.url);
+  const allowedOrigin = requestUrl.origin;
   let imageData: string | null = null;
   if (recipe.image) {
     try {
-      const resolvedImageUrl = new URL(recipe.image, request.url);
-      if (resolvedImageUrl.protocol === "http:" || resolvedImageUrl.protocol === "https:") {
-        imageData = await loadImageDataUrl(resolvedImageUrl.toString());
-      }
+      // Resolve both root-relative and legacy relative public paths from the
+      // deployment root, not from the nested social-image route.
+      const resolvedImageUrl = new URL(recipe.image, new URL("/", requestUrl));
+      imageData = await loadImageDataUrl(resolvedImageUrl, allowedOrigin);
     } catch {
       // Omit malformed or unavailable image references.
     }
   }
 
-  const logoData = await loadImageDataUrl(new URL("/logo.png", request.url).toString());
+  const logoData = await loadImageDataUrl(new URL("/logo.png", requestUrl), allowedOrigin);
 
   return new ImageResponse(
     <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", position: "relative", background: "#fff7ed", color: "#111827", fontFamily: "Arial" }}>
