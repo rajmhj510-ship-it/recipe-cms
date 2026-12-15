@@ -3,8 +3,8 @@
   "title": "Aloo Chaat",
   "category": "Indian",
   "image": "assets/images/indian/aloo-chaat.jpg",
-  "time": "15 min",
-  "difficulty": "",
+  "time": "30 min",
+  "difficulty": "Easy",
   "servings": "Servings: 4",
   "ingredients": [
     {
@@ -42,13 +42,13 @@
       "title": "Prepare the Potatoes",
       "steps": [
         "Bring a pot of salted water to a boil. Add potato cubes and cook until just tender (about 8–10 min).",
-        "Drain well, spread on a tray, and let them dry slightly for 5 minutes — this ensures crispness when frying."
+        "Drain thoroughly, spread the potatoes in a single layer and let surface moisture evaporate for about 5 minutes. Pat dry if needed; drier potatoes brown more readily."
       ]
     },
     {
       "title": "Pan-Fry the Potatoes",
       "steps": [
-        "Heat ghee or oil in a heavy skillet over medium-high heat.",
+        "Heat the ghee or oil in a wide, heavy skillet over medium-high heat. Work in batches if necessary so the potatoes have room to brown.",
         "Add cumin seeds and let them crackle (10 seconds).",
         "Add potatoes, sprinkle with salt, chili powder, roasted cumin powder, and chaat masala.",
         "Sauté until golden and crisp on all sides (6–8 minutes). Remove from heat."
@@ -58,7 +58,7 @@
       "title": "Assemble the Chaat",
       "steps": [
         "Place crispy potatoes in a wide mixing bowl.",
-        "Toss gently with onion, tomato, green chili, coriander, and mint.",
+        "Add the onion, tomato, green chili, coriander and mint. Toss gently, then add the chutneys and yogurt if using.",
         "Drizzle with tamarind chutney, green chutney, and yogurt (if using).",
         "Taste and adjust seasoning with extra chaat masala or salt."
       ]
@@ -72,9 +72,10 @@
     }
   ],
   "chefTips": [
-    "Texture contrast is key — potatoes must be crisp outside, fluffy inside. Letting boiled potatoes air-dry before frying is essential.",
-    "Balance sweet, sour, spicy, and salty — chutneys bring sweetness and tang, chaat masala adds a zesty punch, chili gives heat.",
-    "Advance prep — Chutneys can be made up to 3 days ahead and refrigerated.",
-    "Professional plating — Use a shallow bowl, arrange potatoes in a nest, drizzle chutneys in a zigzag pattern, top with micro herbs and sev for a refined look."
-  ]
+    "For better browning, drain and dry the boiled potato cubes thoroughly before frying.",
+    "Keep the chutneys, yogurt and crisp toppings separate until just before serving.",
+    "The chutneys and chaat masala vary in saltiness; taste before adding the final salt.",
+    "For a vegan version, use oil instead of ghee and omit the yogurt."
+  ],
+  "description": "Aloo chaat is a North Indian-style snack of crisp, spiced potato cubes tossed with onion, tomato, herbs and tangy chutneys. This version adds optional yogurt for a creamy Delhi-style variation and is finished with sev and pomegranate. Assemble just before serving to preserve the contrast between crisp potatoes and fresh toppings."
 }
