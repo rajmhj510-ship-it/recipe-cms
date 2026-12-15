@@ -11,7 +11,7 @@ function collectJson(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMa
 function cuePositions(text,pattern){return Array.from(text.matchAll(new RegExp(pattern.source,pattern.flags)),match=>({start:match.index,end:match.index+match[0].length}));}
 function distanceToCue(index,cue){if(index<cue.start)return cue.start-index;if(index>cue.end)return index-cue.end;return 0;}
 function classifyDuration(text,index,sectionTitleOffset=0){
- const cues=[...cuePositions(text,heatPattern).map(cue=>({...cue,kind:"cook"})),...cuePositions(text,prepPattern).map(cue=>({...cue,kind:"prep"})),...cuePositions(text,passivePattern).map(cue=>({...cue,kind:"passive"}))].filter(cue=>cue.kind==="passive"||cue.start>=sectionTitleOffset);
+ const cues=[...cuePositions(text,heatPattern).map(cue=>({...cue,kind:"cook"})),...cuePositions(text,prepPattern).map(cue=>({...cue,kind:"prep"})),...cuePositions(text,passivePattern).map(cue=>({...cue,kind:"passive"}))].filter(cue=>cue.kind==="passive"||cue.start>=sectionTitleOffset||(cue.kind==="cook"&&!["cook","cooking"].includes(text.slice(cue.start,cue.end).toLowerCase())));
  const hasPassiveAfter=cues.some(cue=>cue.kind==="passive"&&cue.start>=index);
  const hasActiveBefore=cues.some(cue=>cue.kind!=="passive"&&cue.start<index);
  if(hasPassiveAfter&&!hasActiveBefore)return "passive";
