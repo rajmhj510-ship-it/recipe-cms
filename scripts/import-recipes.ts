@@ -168,7 +168,7 @@ async function main() {
             existing.image === imageUrl(storedImagePath),
         );
 
-        // Populate estimated durations only when the recipe has no saved timing.
+        // Refresh importer-managed estimates or populate empty timing fields.
         // Never overwrite values entered or corrected by an editor.
         const sourcePrepTime = Number.isInteger(recipe.prepTime) && recipe.prepTime >= 0
           ? recipe.prepTime
