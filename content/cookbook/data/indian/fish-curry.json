@@ -6,7 +6,6 @@
   "time": "40 min",
   "difficulty": "Easy",
   "image": "assets/images/indian/fish-curry.jpg",
-
   "ingredients": [
     {
       "title": "For the Fish Marinade",
@@ -45,7 +44,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Marinating the Fish",
@@ -59,7 +57,7 @@
     {
       "title": "Step 2 – Preparing the Curry Base",
       "steps": [
-        "Heat mustard oil in a heavy-bottomed pan until it just begins to smoke, then reduce the heat to medium.",
+        "Heat the mustard oil carefully until it shimmers, then reduce the heat to medium. Do not leave it unattended or allow it to smoke heavily; vegetable oil is a suitable alternative.",
         "Add fenugreek seeds, if using, and sauté for 10–15 seconds until fragrant.",
         "Add chopped onions and cook slowly for 8–10 minutes until golden brown.",
         "Add ginger paste and garlic paste and fry for about 1 minute until the raw aroma disappears.",
@@ -87,7 +85,7 @@
       "title": "Step 5 – Cooking the Fish",
       "steps": [
         "Gently slide the marinated fish pieces into the simmering curry.",
-        "Cook over low heat for 5–6 minutes until the fish is just cooked through and tender.",
+        "Cook gently for about 5–7 minutes, depending on the thickness of the fish, until it is opaque and flakes easily or reaches 63°C at the thickest part. Avoid vigorous boiling, which can break the pieces.",
         "Turn the fish only once during cooking to prevent it from breaking apart."
       ]
     },
@@ -100,7 +98,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -109,12 +106,11 @@
       "Serve with naan or paratha for a hearty Indian bread pairing."
     ]
   },
-
   "chefTips": [
-    "Cook the curry base until oil rises to the surface; this is an important sign that the masala has cooked properly.",
+    "Cook the onion-tomato masala until the raw tomato aroma has faded and the mixture thickens; visible oil separation is a useful cue but is not essential for every style of curry.",
     "Use Kashmiri chili powder for vibrant color without excessive heat.",
     "Avoid overcooking the fish; it should be flaky, tender, and moist.",
     "For extra depth of flavor, briefly pan-sear the marinated fish before adding it to the curry.",
-    "Heat mustard oil until it just begins to smoke before reducing the heat to mellow its pungency."
+    "Mustard oil adds a pungent flavour. Heat it carefully until it shimmers, then reduce the heat; do not leave it unattended or let it smoke heavily."
   ]
 }
