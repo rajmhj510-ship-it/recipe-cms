@@ -100,6 +100,9 @@ jobs:
       - name: Test member Auth signup safety gate
         run: npm run test:auth-signup-gate
 
+      - name: Test password reset token security
+        run: npm run test:password-reset-security
+
       - name: Test production migration lock retry behavior
         run: npm run test:production-migration-retry
 
