@@ -172,18 +172,28 @@ async function main() {
         // Never overwrite values entered or corrected by an editor.
         const sourcePrepTime = Number.isInteger(recipe.prepTime) && recipe.prepTime >= 0
           ? recipe.prepTime
-          : undefined;
+          : null;
         const sourceCookTime = Number.isInteger(recipe.cookTime) && recipe.cookTime >= 0
           ? recipe.cookTime
-          : undefined;
-        if (existing.prepTime === null && existing.cookTime === null &&
-            sourcePrepTime !== undefined && sourceCookTime !== undefined && applyChanges) {
+          : null;
+        const mayRefreshTiming = existing.timeIsEstimated === true ||
+          (existing.prepTime === null && existing.cookTime === null);
+        const nextTimeIsEstimated = recipe.timeIsEstimated === true &&
+          (sourcePrepTime !== null || sourceCookTime !== null);
+        const timingChanged = existing.prepTime !== sourcePrepTime ||
+          existing.cookTime !== sourceCookTime ||
+          existing.timeIsEstimated !== nextTimeIsEstimated;
+
+        // Refresh only importer-managed estimates. Editor-entered timings
+        // (timeIsEstimated=false) are never overwritten by cookbook updates.
+        // Unsupported generated fields are cleared instead of being retained.
+        if (mayRefreshTiming && timingChanged && applyChanges) {
           await prisma.recipe.update({
             where: { id: existing.id },
             data: {
               prepTime: sourcePrepTime,
               cookTime: sourceCookTime,
-              timeIsEstimated: recipe.timeIsEstimated === true,
+              timeIsEstimated: nextTimeIsEstimated,
             },
           });
         }
