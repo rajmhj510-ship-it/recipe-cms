@@ -1,112 +1,18 @@
 {
-  "id": "345",
-  "title": "Vegetable Rice Salad",
-  "description": "Vegetable Rice Salad is a light and refreshing Continental salad made with fluffy long-grain rice, colorful vegetables, and a tangy Dijon vinaigrette. Perfect as a healthy appetizer, side dish, or light meal.",
-
-  "category": "Continental",
-  "time": "40 min",
-  "difficulty": "Easy",
-  "image": "assets/images/continental/vegetable-rice-salad.jpg",
-
-  "ingredients": [
-    {
-      "title": "For the Rice Base",
-      "items": [
-        "Long-grain rice (preferably Basmati or Jasmine) – 200 g (1 cup)",
-        "Vegetable stock – 500 ml",
-        "Salt – to taste",
-        "Olive oil – 1 tbsp"
-      ]
-    },
-    {
-      "title": "Fresh Vegetables",
-      "items": [
-        "Red bell pepper – ½ cup, diced",
-        "Yellow bell pepper – ½ cup, diced",
-        "Green beans – ½ cup, cut into small pieces and blanched",
-        "Carrot – ½ cup, diced and blanched",
-        "Green peas – ½ cup, blanched",
-        "Cucumber – ½ cup, diced (seeds removed)",
-        "Cherry tomatoes – 6–8, halved",
-        "Fresh parsley – 2 tbsp, finely chopped",
-        "Fresh chives – 1 tbsp, finely chopped"
-      ]
-    },
-    {
-      "title": "For the Dressing",
-      "items": [
-        "Extra virgin olive oil – 4 tbsp",
-        "White wine vinegar – 2 tbsp (or lemon juice)",
-        "Dijon mustard – 1 tsp",
-        "Honey – 1 tsp",
-        "Garlic – 1 small clove, minced",
-        "Salt – to taste",
-        "Black pepper – freshly ground, to taste"
-      ]
-    },
-    {
-      "title": "For Garnish",
-      "items": [
-        "Toasted pine nuts or almonds – 2 tbsp",
-        "Microgreens – for garnish"
-      ]
-    }
+  "id":"345","title":"Vegetable Rice Salad","description":"A chilled salad of fluffy long-grain rice, crisp vegetables, fresh herbs, and a tangy Dijon vinaigrette. It makes a colourful side dish for grilled chicken or fish, or a light vegetarian lunch.","category":"Continental","time":"45 min, plus chilling","difficulty":"Easy","image":"assets/images/continental/vegetable-rice-salad.jpg",
+  "ingredients":[
+    {"title":"For the Rice","items":["200 g long-grain rice, such as basmati","400 ml vegetable stock or water","1 tbsp olive oil","Salt, to taste"]},
+    {"title":"For the Vegetables","items":["½ red bell pepper, diced","½ yellow bell pepper, diced","100 g green beans, cut into small pieces","1 medium carrot, diced","100 g green peas, fresh or frozen","½ cucumber, deseeded and diced","6–8 cherry tomatoes, halved","2 tbsp chopped fresh parsley","1 tbsp chopped fresh chives"]},
+    {"title":"For the Dressing","items":["4 tbsp extra-virgin olive oil","2 tbsp white-wine vinegar or lemon juice","1 tsp Dijon mustard","1 tsp honey, optional","1 small garlic clove, finely minced","Salt and freshly ground black pepper, to taste"]},
+    {"title":"For Garnish","items":["2 tbsp toasted pine nuts or almonds","Microgreens or fresh herbs, optional"]}
   ],
-
-  "instruction": [
-    {
-      "title": "Step 1 – Prepare the Rice",
-      "steps": [
-        "Rinse the rice under cold water until the water runs clear.",
-        "Cook in vegetable stock with olive oil and salt until fluffy (12–15 minutes).",
-        "Spread the cooked rice on a tray and allow it to cool completely."
-      ]
-    },
-    {
-      "title": "Step 2 – Prepare the Vegetables",
-      "steps": [
-        "Dice the bell peppers, cucumber, and cherry tomatoes.",
-        "Blanch the carrots, green beans, and peas until just tender.",
-        "Transfer immediately to ice water, then drain well."
-      ]
-    },
-    {
-      "title": "Step 3 – Prepare the Dressing",
-      "steps": [
-        "Whisk together olive oil, white wine vinegar (or lemon juice), Dijon mustard, honey, garlic, salt, and black pepper until well emulsified."
-      ]
-    },
-    {
-      "title": "Step 4 – Assemble the Salad",
-      "steps": [
-        "Combine the cooled rice and prepared vegetables in a large bowl.",
-        "Pour the dressing over the salad and toss gently until evenly coated.",
-        "Adjust seasoning to taste."
-      ]
-    },
-    {
-      "title": "Step 5 – Finishing Touches",
-      "steps": [
-        "Arrange the salad neatly on a serving plate using a ring mold if desired.",
-        "Garnish with toasted pine nuts or almonds and fresh herbs.",
-        "Finish with microgreens before serving."
-      ]
-    }
+  "instruction":[
+    {"title":"Cook the Rice","steps":["Rinse the rice under cold water until the water runs mostly clear.","Place the rice, stock or water, olive oil, and a little salt in a saucepan. Bring to a boil, then cover and reduce the heat to low.","Cook according to the rice variety, usually 12–15 minutes, until tender and the liquid is absorbed.","Remove from the heat and leave covered for 5 minutes, then fluff with a fork.","Spread the rice in a shallow layer on a clean tray and refrigerate promptly. For food safety, cool cooked rice quickly and place it in the refrigerator within 1 hour; do not leave it to cool for a long time at room temperature."]},
+    {"title":"Prepare the Vegetables","steps":["Dice the bell peppers and cucumber and halve the cherry tomatoes.","Blanch the carrot in boiling water for 3–4 minutes. Add the green beans and peas for the final 2–3 minutes, until just tender.","Transfer the blanched vegetables to ice water, then drain thoroughly."]},
+    {"title":"Make the Dressing","steps":["Whisk together the vinegar or lemon juice, Dijon mustard, honey if using, garlic, salt, and pepper.","Slowly whisk in the olive oil until lightly emulsified."]},
+    {"title":"Assemble the Salad","steps":["Combine the thoroughly chilled rice with the prepared vegetables and herbs in a large bowl.","Pour over the dressing and toss gently until evenly coated.","Taste and adjust the seasoning. Cover and refrigerate until serving."]},
+    {"title":"Finish and Serve","steps":["Transfer to a serving bowl or chilled platter.","Garnish with toasted pine nuts or almonds and microgreens if desired.","Serve chilled and keep refrigerated until serving."]}
   ],
-
-  "servingSuggestions": {
-    "title": "Serving Suggestions",
-    "items": [
-      "Serve chilled as a light appetizer or side dish.",
-      "Pair with grilled chicken, fish, or roasted vegetables.",
-      "Enjoy with chilled white wine for a complete continental meal."
-    ]
-  },
-
-  "chefTips": [
-    "Cool the rice completely before mixing to prevent a sticky salad.",
-    "Blanch vegetables briefly to retain their color and crunch.",
-    "Add crumbled feta cheese or grilled zucchini for extra flavor.",
-    "Toss the salad gently to keep the vegetables intact."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve chilled as a side dish or light lunch.","Pair with grilled chicken, fish, or roasted vegetables.","Add chickpeas or white beans for extra protein."]},
+  "chefTips":["Use a long-grain rice variety and avoid overcooking so the grains remain separate.","Cool cooked rice quickly and refrigerate within 1 hour; cooked rice should not sit at room temperature for extended periods.","Drain blanched vegetables well so they do not dilute the dressing.","Keep the finished salad refrigerated at 4°C (40°F) or below and do not leave it at room temperature for more than 2 hours."]
 }
