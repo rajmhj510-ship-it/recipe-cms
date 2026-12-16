@@ -10,6 +10,7 @@ import { COOKIE_NAME, verifyAdminSession } from "../../../lib/admin-auth";
 import PublicHeader from "../../components/PublicHeader";
 import PublicFooter from "../../components/PublicFooter";
 import RecipeImage from "../../components/RecipeImage";
+import { resolveRecipeImageUrl } from "../../../lib/recipe-image-url";
 
 type RecipePageProps = {
   params: Promise<{ slug: string }>;
@@ -121,9 +122,7 @@ export default async function RecipePage({ params }: RecipePageProps) {
       : null;
 
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://rcms26.vercel.app";
-  const absoluteRecipeImage = recipe.image
-    ? new URL(recipe.image, siteUrl).toString()
-    : undefined;
+  const absoluteRecipeImage = resolveRecipeImageUrl(recipe.image, siteUrl);
 
   const recipeJsonLd = {
     "@context": "https://schema.org",

@@ -82,6 +82,9 @@ jobs:
       - name: Test social image asset host allowlist
         run: npm run test:social-image-assets
 
+      - name: Test recipe image URL normalization
+        run: npm run test:recipe-image-url
+
       - name: Lint
         run: npm run lint
 

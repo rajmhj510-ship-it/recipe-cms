@@ -2,6 +2,7 @@
 import { ImageResponse } from "next/og";
 import { prisma } from "../../../../lib/prisma";
 import { isAllowedSocialImageUrl } from "../../../../lib/social-image-assets";
+import { resolveRecipeImageUrl } from "../../../../lib/recipe-image-url";
 
 export const runtime = "nodejs";
 export const alt = "Recipe social post";
@@ -88,12 +89,10 @@ export async function GET(request: Request, { params }: { params: Promise<{ slug
   const requestUrl = new URL(request.url);
   const allowedOrigin = requestUrl.origin;
   let imageData: string | null = null;
-  if (recipe.image) {
+  const resolvedImageUrl = resolveRecipeImageUrl(recipe.image, allowedOrigin);
+  if (resolvedImageUrl) {
     try {
-      // Resolve both root-relative and legacy relative public paths from the
-      // deployment root, not from the nested social-image route.
-      const resolvedImageUrl = new URL(recipe.image, new URL("/", requestUrl));
-      imageData = await loadImageDataUrl(resolvedImageUrl, allowedOrigin);
+      imageData = await loadImageDataUrl(new URL(resolvedImageUrl), allowedOrigin);
     } catch {
       // Omit malformed or unavailable image references.
     }
