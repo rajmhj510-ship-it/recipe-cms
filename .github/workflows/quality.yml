@@ -95,6 +95,7 @@ jobs:
         run: node scripts/validate-cookbook.mjs
 
       - name: Audit recipe index, IDs, and cuisine assignments
+        if: always()
         run: npm run cookbook:audit-index
 
       - name: Test cookbook validator failure cases
