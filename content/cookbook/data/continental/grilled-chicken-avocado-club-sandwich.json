@@ -1,85 +1,87 @@
 {
   "id": "312",
   "title": "Grilled Chicken & Avocado Club Sandwich",
-  "description": "Grilled Chicken & Avocado Club Sandwich is a premium continental sandwich layered with juicy grilled chicken, creamy avocado, crisp vegetables, melted cheese, and garlic aioli between toasted artisan bread. This professional chef's recipe delivers a perfectly balanced combination of textures and flavors for a top restaurant-quality meal.",
-
+  "description": "A toasted triple-decker sandwich layered with grilled chicken, ripe avocado, crisp lettuce, tomato, cheese, and garlic mayonnaise. Add bacon if desired and serve with fries or a fresh salad.",
   "category": "Continental",
-  "time": "30 min",
+  "time": "35 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/grilled-chicken-&-avocado-club-sandwich.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken",
       "items": [
-        "2 boneless chicken breasts (120–150 g each)",
+        "2 boneless, skinless chicken breasts (about 120–150 g each)",
         "1 tbsp olive oil",
         "½ tsp smoked paprika",
         "½ tsp garlic powder",
         "½ tsp onion powder",
-        "½ tsp black pepper, freshly ground",
-        "½ tsp sea salt"
+        "½ tsp black pepper",
+        "½ tsp salt"
       ]
     },
     {
       "title": "For the Sandwich",
       "items": [
-        "6 slices artisanal sourdough or multigrain bread (lightly toasted)",
+        "6 slices sourdough or multigrain bread",
         "1 ripe avocado, sliced",
-        "2 slices Emmental or Gruyère cheese",
-        "2 slices crisp romaine lettuce leaves",
-        "2 vine-ripened tomatoes, thinly sliced",
-        "4–6 strips crispy smoked bacon (optional, for non-veg version)",
-        "2 tbsp garlic aioli (or mayonnaise with a touch of roasted garlic purée)",
-        "1 tbsp Dijon mustard",
-        "A handful of microgreens (arugula or baby spinach)"
+        "2 slices Emmental or Gruyère",
+        "2 romaine lettuce leaves",
+        "1 ripe tomato, thinly sliced",
+        "4 slices cooked bacon, optional",
+        "2 tbsp garlic aioli or mayonnaise",
+        "1 tsp Dijon mustard",
+        "A small handful of arugula or baby spinach",
+        "A little lemon juice, for the avocado"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Prepare the Chicken",
+      "title": "Season and Grill the Chicken",
       "steps": [
-        "Marinate chicken breasts with olive oil, paprika, garlic powder, onion powder, pepper, and salt.",
-        "Grill on medium-high heat for 4–5 minutes per side until cooked through and slightly charred.",
-        "Rest for 5 minutes, then slice thinly on a bias."
+        "Pat the chicken dry. Mix the olive oil, paprika, garlic powder, onion powder, pepper, and salt.",
+        "Rub the seasoning over the chicken and refrigerate for 15 minutes while preparing the other ingredients.",
+        "Heat a grill pan or outdoor grill over medium heat. Cook the chicken, turning once, until browned and cooked through. Check the thickest part with a food thermometer; it must reach 74°C (165°F).",
+        "Transfer to a clean plate and rest for 5 minutes, then slice thinly across the grain."
       ]
     },
     {
-      "title": "Toast the Bread",
+      "title": "Prepare the Bread and Fillings",
       "steps": [
-        "Lightly butter and toast the bread slices until golden and crisp on the edges."
+        "Toast the bread slices until golden. Allow them to cool slightly.",
+        "Brush the avocado slices with a little lemon juice to slow browning.",
+        "Cook the bacon until crisp if using. Wash and dry the lettuce and greens."
       ]
     },
     {
       "title": "Assemble the Layers",
       "steps": [
-        "Base slice: Spread garlic aioli, top with lettuce, tomato, and sliced chicken.",
-        "Middle slice: Add Dijon mustard, avocado slices, cheese, and bacon (if using).",
-        "Top slice: Spread a thin layer of aioli, place on top, and press gently."
+        "Spread garlic aioli on one side of the first slice of toast. Add lettuce, tomato, and sliced chicken.",
+        "Place the second slice of toast on top. Spread lightly with Dijon mustard, then add avocado, cheese, bacon if using, and a few greens.",
+        "Spread a little aioli on the final slice of toast and place it on top. Press gently to hold the layers together."
       ]
     },
     {
-      "title": "Finishing Touch",
+      "title": "Cut and Serve",
       "steps": [
-        "Secure with bamboo picks or skewers.",
-        "Slice diagonally into halves or quarters.",
-        "Serve with a side of truffle fries or a small mixed salad."
+        "Secure the sandwich with four cocktail picks, one near each corner.",
+        "Cut diagonally into halves or quarters and arrange on a plate.",
+        "Remove the picks before eating or serving to children. Serve with fries or a mixed salad."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve with a side of truffle fries or a small mixed salad."
+      "Serve with oven fries, potato wedges, or a small mixed salad.",
+      "Add pickled red onion for acidity and crunch.",
+      "For a vegetarian variation, replace the chicken and bacon with grilled portobello mushrooms."
     ]
   },
-
   "chefTips": [
-    "Replace chicken with grilled portobello mushrooms for a vegetarian option.",
-    "Use freshly baked sourdough or pain de campagne for a true continental flair.",
-    "A touch of pickled red onions elevates acidity and balances the richness."
+    "Cook chicken to 74°C (165°F) in the thickest part and rest it before slicing.",
+    "Toast the bread lightly so it supports the filling without becoming too hard.",
+    "Add avocado just before assembly and use a little lemon juice to slow browning.",
+    "Keep the sandwich layers balanced and avoid overfilling so it cuts neatly."
   ]
 }

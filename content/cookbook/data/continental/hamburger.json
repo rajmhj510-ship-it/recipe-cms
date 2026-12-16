@@ -1,102 +1,92 @@
 {
   "id": "314",
   "title": "Hamburger",
-  "description": "Hamburger is a timeless continental classic featuring a juicy, perfectly seasoned beef patty served on a toasted brioche bun with melted cheese, fresh vegetables, and a rich herb aioli. This professional chef's recipe delivers restaurant-quality flavor, texture, and presentation.",
-
+  "description": "A straightforward beef burger with a juicy homemade patty, melted cheddar or Gruyère, fresh tomato, lettuce, pickles, and a tangy herb mayonnaise. Serve in toasted brioche buns with fries or a crisp salad.",
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/hamburger.jpg",
-
   "ingredients": [
     {
       "title": "For the Patties",
       "items": [
-        "600 g high-quality beef chuck (20% fat, freshly ground)",
-        "200 g dry-aged beef ribeye trim (optional, for depth of flavor)",
-        "1 tbsp Dijon mustard",
-        "1 tsp Worcestershire sauce",
-        "½ tsp smoked paprika",
-        "Sea salt & freshly cracked black pepper"
+        "600 g ground beef (about 80% lean and 20% fat)",
+        "1 tsp Worcestershire sauce, optional",
+        "½ tsp salt",
+        "½ tsp freshly ground black pepper"
       ]
     },
     {
-      "title": "For the Brioche Buns",
+      "title": "For the Buns and Toppings",
       "items": [
-        "4 butter brioche buns, lightly toasted"
+        "4 brioche burger buns",
+        "4 slices aged cheddar or Gruyère",
+        "1 large tomato, sliced",
+        "4 butter-lettuce leaves",
+        "Caramelized onions, optional",
+        "Cornichons or pickled cucumber slices"
       ]
     },
     {
-      "title": "For the Sauce (Continental Herb Aioli)",
+      "title": "For the Herb Mayonnaise",
       "items": [
-        "3 tbsp mayonnaise (or homemade aioli)",
+        "3 tbsp mayonnaise",
         "1 tsp Dijon mustard",
         "1 tsp lemon juice",
         "1 tbsp finely chopped cornichons",
         "1 tbsp chopped fresh tarragon",
-        "1 tbsp chopped fresh parsley"
-      ]
-    },
-    {
-      "title": "Garnishes",
-      "items": [
-        "4 slices of aged cheddar or Gruyère",
-        "1 large beefsteak tomato, sliced",
-        "Butter lettuce leaves",
-        "Caramelized onions (optional: slow-cooked in butter and balsamic)",
-        "Cornichons or pickled cucumber slices"
+        "1 tbsp chopped fresh parsley",
+        "Black pepper, to taste"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "1. Prepare the Patties",
+      "title": "Shape the Patties",
       "steps": [
-        "Mix ground beef gently with Dijon, Worcestershire, paprika, salt, and pepper.",
-        "Form into 4 patties, slightly wider than the buns. Press a small dimple in the center (prevents puffing).",
-        "Chill in the fridge for 20 minutes to firm up."
+        "Divide the ground beef into four equal portions, about 150 g each.",
+        "Shape gently into patties slightly wider than the buns. Press a shallow dimple into the centre of each patty to reduce puffing.",
+        "Refrigerate the patties while preparing the toppings. Season the outside with salt and pepper just before cooking."
       ]
     },
     {
-      "title": "2. Cook the Patties",
+      "title": "Cook the Patties",
       "steps": [
-        "Heat a cast-iron skillet or grill pan until smoking hot.",
-        "Cook patties 3–4 minutes per side for medium-rare, adding cheese in the final minute so it melts perfectly.",
-        "Rest the patties for 2–3 minutes before assembling."
+        "Heat a heavy skillet or grill pan over medium-high heat.",
+        "Cook the patties, turning once, until browned and cooked through. Cooking time depends on thickness and pan heat.",
+        "Check the centre of each patty with a food thermometer; ground beef must reach 71°C (160°F).",
+        "Add a slice of cheese during the final minute and cover briefly to melt."
       ]
     },
     {
-      "title": "3. Toast the Buns",
+      "title": "Make the Herb Mayonnaise",
       "steps": [
-        "Lightly butter brioche buns and toast cut side down until golden."
+        "Mix the mayonnaise, Dijon mustard, lemon juice, cornichons, tarragon, parsley, and black pepper.",
+        "Taste and adjust the lemon or seasoning."
       ]
     },
     {
-      "title": "4. Make the Sauce",
+      "title": "Toast the Buns and Assemble",
       "steps": [
-        "Combine all sauce ingredients. Adjust acidity with extra lemon juice if desired."
-      ]
-    },
-    {
-      "title": "5. Assemble",
-      "steps": [
-        "Spread herb aioli on both bun halves.",
-        "Layer lettuce → patty with cheese → caramelized onions → tomato slice → pickles.",
-        "Cap with the top bun and gently press."
+        "Toast the cut sides of the brioche buns in a clean skillet until lightly golden.",
+        "Spread herb mayonnaise on the bun halves.",
+        "Layer lettuce, tomato, the cooked cheesy patty, caramelized onions if using, and pickles.",
+        "Close with the top bun and serve immediately."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve with truffle-parmesan fries or a small mesclun salad with vinaigrette."
+      "Serve with oven fries or potato wedges.",
+      "Pair with a crisp mesclun salad and vinaigrette.",
+      "Offer extra pickles and herb mayonnaise on the side."
     ]
   },
-
   "chefTips": [
-    "For added refinement, brush patties with a touch of beef jus or red wine glaze before assembling.",
-    "Always rest patties before serving—this is what keeps them juicy in fine-dining kitchens."
+    "Handle the beef gently and avoid overworking it so the patties remain tender.",
+    "Keep raw beef separate from ready-to-eat toppings and wash hands and utensils after handling it.",
+    "Cook ground beef to 71°C (160°F); colour alone does not confirm doneness.",
+    "Toast the buns shortly before assembly to help them hold the sauce and juices."
   ]
 }

@@ -1,109 +1,90 @@
 {
   "id": "353",
   "title": "Grilled Eggplant Salad",
-  "description": "Grilled Eggplant Salad is a Continental salad featuring tender grilled eggplants, fresh vegetables, Kalamata olives, basil, and arugula, tossed in a classic chef's vinaigrette and finished with crumbled feta cheese for a refined restaurant-style presentation.",
-
+  "description": "Tender grilled eggplant is combined with tomatoes, roasted red pepper, olives, red onion, basil, and peppery greens. A light red-wine vinaigrette and crumbled feta finish this Mediterranean-inspired salad.",
   "category": "Continental",
-  "time": "35 min",
+  "time": "40 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/grilled-eggplant-salad.jpg",
-
   "ingredients": [
     {
-      "title": "For the Eggplants",
+      "title": "For the Eggplant",
       "items": [
-        "Eggplants (medium, firm) – 2 (about 500 g)",
-        "Olive oil – 3 tbsp",
-        "Sea salt – 1 tsp",
-        "Black pepper, freshly ground – ½ tsp",
-        "Garlic – 2 cloves, minced",
-        "Fresh thyme – 1 tsp (or oregano)"
+        "2 medium eggplants (about 500 g), sliced lengthwise into 1 cm slices",
+        "2 tbsp olive oil",
+        "½ tsp salt",
+        "¼ tsp black pepper",
+        "1 garlic clove, finely grated",
+        "1 tsp fresh thyme or oregano leaves"
       ]
     },
     {
-      "title": "For the Salad Mix",
+      "title": "For the Salad",
       "items": [
-        "Cherry tomatoes – 150 g, halved",
-        "Red onion – ½ small, thinly sliced",
-        "Roasted red bell pepper – 1, cut into strips",
-        "Kalamata olives – 8–10, pitted and halved",
-        "Fresh basil leaves – handful, torn",
-        "Arugula or baby greens – 2 cups"
+        "150 g cherry tomatoes, halved",
+        "½ small red onion, thinly sliced",
+        "1 roasted red bell pepper, sliced",
+        "8–10 Kalamata olives, pitted and halved",
+        "A handful of fresh basil leaves",
+        "2 cups arugula or baby greens",
+        "50 g feta, crumbled"
       ]
     },
     {
-      "title": "Dressing (Chef’s Vinaigrette)",
+      "title": "For the Dressing",
       "items": [
-        "Extra virgin olive oil – 3 tbsp",
-        "Red wine vinegar – 1 tbsp",
-        "Dijon mustard – ½ tsp",
-        "Honey – ½ tsp",
-        "Salt – to taste",
-        "Cracked black pepper – to taste"
-      ]
-    },
-    {
-      "title": "Garnish",
-      "items": [
-        "Crumbled feta cheese – 50 g",
-        "Microgreens – small handful (optional, for restaurant touch)"
+        "3 tbsp extra-virgin olive oil",
+        "1 tbsp red-wine vinegar",
+        "½ tsp Dijon mustard",
+        "½ tsp honey, optional",
+        "Salt and black pepper, to taste"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Prepare the Eggplants",
+      "title": "Prepare the Eggplant",
       "steps": [
-        "Slice eggplants lengthwise into 1 cm thick slices.",
-        "Sprinkle lightly with salt and let sit for 10 minutes to draw out excess moisture. Pat dry.",
-        "Brush with olive oil, season with salt, pepper, garlic, and thyme."
+        "Arrange the eggplant slices on a tray and sprinkle lightly with salt. Leave for 10 minutes, then pat dry. Rinse briefly only if a lot of salt has been used.",
+        "Brush both sides with olive oil and season with pepper, garlic, and thyme or oregano."
       ]
     },
     {
-      "title": "Step 2 – Grill the Eggplants",
+      "title": "Grill Until Tender",
       "steps": [
-        "Heat a grill pan or outdoor grill until hot.",
-        "Grill eggplant slices 2–3 minutes per side until tender with defined grill marks.",
-        "Remove and let cool slightly, then cut into bite-sized strips."
+        "Heat a grill pan or outdoor grill over medium-high heat and lightly oil the grates.",
+        "Grill the eggplant slices for about 3–5 minutes per side, turning as needed, until soft all the way through with clear grill marks.",
+        "Transfer to a tray and allow to cool slightly. Cut into bite-size pieces."
       ]
     },
     {
-      "title": "Step 3 – Prepare the Dressing",
+      "title": "Make the Dressing",
       "steps": [
-        "In a bowl, whisk together olive oil, red wine vinegar, Dijon mustard, honey, salt, and pepper until emulsified."
+        "Whisk together the olive oil, red-wine vinegar, Dijon mustard, honey if using, salt, and pepper until combined."
       ]
     },
     {
-      "title": "Step 4 – Assemble the Salad",
+      "title": "Assemble the Salad",
       "steps": [
-        "In a large bowl, combine grilled eggplant strips, cherry tomatoes, red onion, roasted red pepper, olives, and basil.",
-        "Toss gently with the dressing."
-      ]
-    },
-    {
-      "title": "Step 5 – Plating (Restaurant Style)",
-      "steps": [
-        "On a chilled plate, create a bed of arugula/baby greens.",
-        "Place the grilled eggplant salad mixture on top.",
-        "Sprinkle with crumbled feta cheese.",
-        "Garnish with microgreens and a light drizzle of olive oil."
+        "Combine the grilled eggplant, cherry tomatoes, red onion, roasted pepper, olives, and basil in a bowl.",
+        "Add enough dressing to coat lightly and toss gently.",
+        "Arrange the arugula or baby greens on a serving platter and spoon the eggplant mixture over the top.",
+        "Finish with crumbled feta and serve warm or at room temperature."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve chilled as a salad or appetizer.",
-      "Pair with grilled meats, seafood, or crusty artisan bread.",
-      "Enjoy with a crisp Sauvignon Blanc or a light rosé."
+      "Serve warm or at room temperature as a starter or side salad.",
+      "Pair with grilled chicken, fish, or crusty bread.",
+      "Add chickpeas or white beans to make it a more substantial vegetarian meal."
     ]
   },
-
   "chefTips": [
-    "For a fine-dining touch, serve with a balsamic reduction drizzle around the plate.",
-    "Smoked paprika or chili flakes can be added for depth of flavor.",
-    "Pair with a crisp Sauvignon Blanc or a light rosé."
+    "Cook the eggplant until fully tender; undercooked eggplant can be spongy and unpleasant.",
+    "Use salt sparingly and taste before adding more because feta and olives are salty.",
+    "Dress the salad shortly before serving so the greens do not wilt.",
+    "A little lemon zest or fresh mint can add extra brightness."
   ]
 }

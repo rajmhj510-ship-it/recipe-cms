@@ -1,84 +1,74 @@
 {
   "id": "331",
   "title": "Grilled Pork Chops with Mustard & Sage",
-  "description": "Grilled Pork Chops with Mustard & Sage is a classic Continental dish featuring tender pork chops marinated with Dijon mustard, Worcestershire sauce, garlic, and fresh sage, then grilled to perfection. Served with brown sauce, seasonal vegetables, grilled tomato, and French fries, it makes a hearty and flavorful main course.",
-
+  "description": "Pork chops are coated in a Dijon, garlic, Worcestershire, and sage marinade, then grilled until browned and juicy. Serve with seasonal vegetables, grilled tomato, and brown sauce or pan juices.",
   "category": "Continental",
-  "time": "140 min",
+  "time": "2 hr 30 min, including 2 hr marinating",
   "difficulty": "Easy",
   "image": "assets/images/continental/grilled-pork-chops-with-mustard-&-sage.jpg",
-
   "ingredients": [
     {
       "title": "For the Pork Chops",
       "items": [
-        "Pork chops, trimmed (80 g each) – 8 pieces",
-        "Vegetable oil – 10 ml",
-        "Garlic – 3 cloves, crushed",
-        "Dijon mustard paste – 1 tbsp",
-        "Worcestershire sauce – 2 tbsp",
-        "Fresh sage leaves, finely chopped – a few",
-        "Sea salt – to taste",
-        "Freshly ground black pepper – to taste"
+        "8 pork chops, about 80–100 g each and 1.5–2 cm thick",
+        "1 tbsp vegetable oil",
+        "3 garlic cloves, crushed",
+        "1 tbsp Dijon mustard",
+        "1 tbsp Worcestershire sauce",
+        "1 tbsp finely chopped fresh sage",
+        "½ tsp salt, or to taste",
+        "½ tsp freshly ground black pepper"
       ]
     },
     {
-      "title": "Accompaniments (Optional)",
+      "title": "For Serving (Optional)",
       "items": [
         "Sautéed seasonal vegetables",
-        "Brown sauce",
         "Grilled tomato halves",
-        "French fries"
+        "Brown sauce or pan juices",
+        "French fries or roasted potatoes"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Preparation of Chops",
+      "title": "Prepare and Marinate the Chops",
       "steps": [
-        "Pat dry the pork chops and trim any excess fat.",
-        "Arrange the pork chops on a tray."
+        "Pat the pork chops dry and trim any excess surface fat.",
+        "Mix the oil, garlic, Dijon mustard, Worcestershire sauce, sage, salt, and pepper.",
+        "Coat the chops evenly, cover, and refrigerate for 2 hours. Do not marinate at room temperature."
       ]
     },
     {
-      "title": "Step 2 – Marination",
+      "title": "Grill the Pork",
       "steps": [
-        "In a small bowl, mix the oil, crushed garlic, Dijon mustard, Worcestershire sauce, chopped sage, salt, and pepper.",
-        "Coat the pork chops evenly with the marinade.",
-        "Cover and refrigerate for 2 hours to allow the flavors to penetrate."
+        "Remove the chops from the refrigerator while the grill heats. Discard the used marinade.",
+        "Preheat a grill or grill pan over medium heat and lightly oil the cooking surface.",
+        "Grill the chops, turning once, until browned and cooked through. Cooking time depends on thickness; avoid relying on the clock alone.",
+        "Check the centre of the thickest chop with a food thermometer. Whole pork chops should reach 63°C (145°F), followed by a 3-minute rest."
       ]
     },
     {
-      "title": "Step 3 – Grilling",
+      "title": "Rest and Serve",
       "steps": [
-        "Preheat a griddle or grill pan and lightly brush with oil to prevent sticking.",
-        "Grill the pork chops over medium-high heat for 3–4 minutes per side (depending on thickness) until well-browned and cooked through, reaching an internal temperature of 63°C."
-      ]
-    },
-    {
-      "title": "Step 4 – Plating",
-      "steps": [
-        "Place two chops per warmed dinner plate.",
-        "Arrange sautéed vegetables neatly to one side.",
-        "Add a grilled tomato half and serve with French fries.",
-        "Accompany with a small sauceboat of brown sauce."
+        "Transfer the chops to a clean plate and rest for 3 minutes.",
+        "Serve two chops per plate with sautéed vegetables, grilled tomato, and brown sauce or pan juices.",
+        "Add fries or roasted potatoes if desired."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve with sautéed seasonal vegetables and French fries.",
-      "Accompany with grilled tomato halves and brown sauce.",
-      "Pair with a medium-bodied red wine or a crisp lager."
+      "Serve with sautéed seasonal vegetables and grilled tomato.",
+      "Pair with French fries, roasted potatoes, or mashed potatoes.",
+      "Offer brown sauce or pan juices on the side."
     ]
   },
-
   "chefTips": [
-    "Allow the grilled chops to rest for 2–3 minutes before serving for maximum juiciness.",
-    "Fresh herbs such as thyme or rosemary can be substituted for sage for variation.",
-    "Ensure the griddle is sufficiently hot before placing the chops to achieve a good sear and lock in juices."
+    "Use chops of even thickness so they cook at a similar rate.",
+    "Marinate in the refrigerator and discard marinade that has touched raw pork.",
+    "Use a thermometer and allow the required 3-minute rest after pork reaches 63°C (145°F).",
+    "Fresh thyme or rosemary can be used in place of sage for a different herb profile."
   ]
 }
