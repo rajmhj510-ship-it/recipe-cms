@@ -1,98 +1,94 @@
 {
   "id": "367",
   "title": "Classic Caesar Salad",
-  "description": "A timeless Continental salad made with crisp romaine lettuce, homemade croutons, authentic Caesar dressing, and freshly shaved Parmesan cheese. Perfect as an appetizer or with optional grilled chicken for a main course.",
-
+  "description": "Crisp romaine lettuce is tossed with a savoury garlic-and-anchovy dressing, crunchy homemade croutons, and finely grated Parmesan. Serve immediately as a starter or add grilled chicken for a more substantial meal.",
   "category": "Continental",
   "time": "30 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/cassic-caesar-salad.jpg",
-
   "ingredients": [
     {
       "title": "For the Salad",
       "items": [
-        "Romaine lettuce – 2 medium heads (fresh, crisp; inner leaves preferred)",
-        "Parmesan cheese – 60 g (freshly shaved or grated)",
-        "Croutons – 1 cup",
-        "Freshly ground black pepper – to taste"
+        "2 romaine lettuce hearts, washed, thoroughly dried, and torn into bite-size pieces",
+        "60 g Parmesan cheese, freshly shaved or finely grated",
+        "1 cup homemade croutons",
+        "Freshly ground black pepper, to taste"
       ]
     },
     {
-      "title": "For the Croutons (Homemade)",
+      "title": "For the Croutons",
       "items": [
-        "French baguette or country bread – 150 g (cut into 1.5 cm cubes)",
-        "Olive oil – 2 tbsp",
-        "Garlic – 1 clove, lightly crushed (optional, for aroma)",
-        "Salt – a pinch"
+        "150 g baguette or country bread, cut into 1.5 cm cubes",
+        "2 tbsp olive oil",
+        "1 garlic clove, lightly crushed, optional",
+        "A pinch of salt"
       ]
     },
     {
-      "title": "For the Caesar Dressing (Authentic Version)",
+      "title": "For the Caesar Dressing",
       "items": [
-        "Egg yolks – 2 large (pasteurized preferred)",
-        "Garlic – 1 clove, finely minced",
-        "Anchovy fillets – 3–4 (mashed into a paste)",
-        "Dijon mustard – 1 tsp",
-        "Lemon juice – 2 tbsp (freshly squeezed)",
-        "Worcestershire sauce – ½ tsp",
-        "Olive oil – 80 ml (extra virgin, cold pressed)",
-        "Parmesan cheese (finely grated) – 30 g",
-        "Salt – to taste",
-        "Freshly ground black pepper – to taste"
+        "2 large pasteurized egg yolks",
+        "1 garlic clove, finely grated",
+        "3–4 anchovy fillets, mashed to a paste",
+        "1 tsp Dijon mustard",
+        "2 tbsp fresh lemon juice",
+        "½ tsp Worcestershire sauce",
+        "80 ml olive oil",
+        "30 g finely grated Parmesan",
+        "Black pepper, to taste",
+        "Salt, only if needed"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Prepare the Croutons",
+      "title": "Make the Croutons",
       "steps": [
-        "Toss bread cubes with olive oil, garlic, and salt.",
-        "Spread on a baking tray and toast at 180°C for 8–10 minutes, until golden and crisp.",
-        "Remove garlic after baking. Cool and set aside."
+        "Heat the oven to 180°C (350°F). Toss the bread cubes with olive oil, the crushed garlic, and a pinch of salt.",
+        "Spread in a single layer on a baking tray and bake for 8–12 minutes, turning once, until golden and crisp.",
+        "Remove the garlic and let the croutons cool completely."
       ]
     },
     {
-      "title": "Step 2 – Prepare the Caesar Dressing",
+      "title": "Prepare the Dressing",
       "steps": [
-        "In a stainless steel bowl, whisk together egg yolks, garlic, anchovy paste, mustard, lemon juice, and Worcestershire sauce until smooth.",
-        "Slowly drizzle in olive oil while whisking constantly to form a smooth, creamy emulsion.",
-        "Add grated Parmesan, adjust salt and pepper, and whisk to finish.",
-        "Chill until ready to serve."
+        "In a bowl, whisk the pasteurized egg yolks with garlic, anchovies, Dijon mustard, lemon juice, and Worcestershire sauce.",
+        "Add the olive oil very slowly at first while whisking continuously. Once the mixture begins to thicken, continue adding the oil in a thin stream until emulsified.",
+        "Stir in the grated Parmesan and season with black pepper. Taste before adding salt because the anchovies, Worcestershire sauce, and cheese are already salty.",
+        "Cover and refrigerate until needed."
       ]
     },
     {
-      "title": "Step 3 – Assemble the Salad",
+      "title": "Toss the Salad",
       "steps": [
-        "Tear romaine lettuce into large bite-size pieces. Chill for 10 minutes for extra crispness.",
-        "In a chilled mixing bowl, toss lettuce gently with Caesar dressing until lightly coated.",
-        "Add half the croutons and Parmesan shavings; toss briefly again."
+        "Place the thoroughly dried romaine in a large chilled bowl.",
+        "Add enough dressing to coat the leaves lightly; toss gently rather than flooding the salad.",
+        "Fold in half the croutons and half the Parmesan."
       ]
     },
     {
-      "title": "Step 4 – Plating",
+      "title": "Finish and Serve",
       "steps": [
-        "Plate attractively — tall and layered for height.",
-        "Garnish with remaining Parmesan, a few croutons, and a light grind of black pepper.",
-        "Optional: Top with grilled chicken breast, poached egg, or anchovy fillets for variations."
+        "Divide the salad among chilled plates or bowls.",
+        "Top with the remaining croutons, Parmesan, and freshly ground black pepper.",
+        "Serve immediately. Add grilled chicken separately if making a main-course variation."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve immediately after tossing for maximum crispness.",
-      "Top with grilled chicken breast, poached egg, or anchovy fillets for variations.",
-      "Serve on chilled plates for a fine-dining presentation."
+      "Serve immediately after dressing so the romaine and croutons stay crisp.",
+      "Add grilled chicken for a main-course salad.",
+      "For a vegetarian variation, omit the anchovies and use a vegetarian Worcestershire-style seasoning."
     ]
   },
-
   "chefTips": [
-    "Always use fresh, crisp romaine hearts — soggy leaves ruin the texture.",
-    "Anchovies are essential for the authentic Caesar umami flavor; don't skip them.",
-    "Use wooden salad bowls when possible to maintain temperature and aesthetic.",
-    "Chill your plates for fine-dining presentation."
+    "Dry the romaine thoroughly; water left on the leaves will dilute the dressing.",
+    "Add the oil slowly while whisking to help the dressing emulsify.",
+    "Use pasteurized eggs for a raw-yolk dressing. People at higher risk from foodborne illness should avoid dressings made with unpasteurized raw eggs.",
+    "Anchovies provide the characteristic savoury depth, but they can be omitted if preferred; the flavour will be different.",
+    "Dress the salad just before serving to keep the leaves and croutons crisp."
   ]
 }
