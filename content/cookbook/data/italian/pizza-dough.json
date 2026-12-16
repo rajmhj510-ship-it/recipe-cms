@@ -1,80 +1,12 @@
 {
-  "id": "904",
-  "title": "Pizza Dough",
-  "description": "Pizza Dough",
-
-  "category": "Italian",
-  "time": "48 hr",
-  "difficulty": "Medium",
-  "image": "assets/images/italian/pizza-dough.jpg",
-
-  "ingredients": [
-    {
-      "title": "Ingredients",
-      "items": [
-        "500 g (3 ¾ cups) Italian “00” flour (ideal for pizza; substitute bread flour if unavailable)",
-        "325 ml (1 ⅓ cups + 1 tbsp) cold water",
-        "2 g (½ tsp) fresh yeast (or 1 g dry yeast — very little is used for slow fermentation)",
-        "15 g (1 tbsp) fine sea salt",
-        "15 ml (1 tbsp) extra virgin olive oil (optional, for tenderness)"
-      ]
-    }
+  "id":"904","title":"Classic Pizza Dough","description":"A lean, moderately hydrated pizza dough made with 00 flour, water, salt, yeast, and a little olive oil. Slow cold fermentation develops flavour and makes the dough easier to stretch into a light, airy crust.","category":"Italian","time":"24–48 hr, including fermentation","difficulty":"Medium","image":"assets/images/italian/pizza-dough.jpg",
+  "ingredients":[{"title":"For the Dough","items":["500 g 00 or strong bread flour","325 ml cool water","1 g fresh yeast or 0.3 g instant dry yeast","15 g fine sea salt","15 ml extra-virgin olive oil, optional"]}],
+  "instruction":[
+    {"title":"Mix the Dough","steps":["Dissolve the yeast in the water.","Add about 10% of the flour and mix to form a loose slurry.","Gradually add the remaining flour until a rough dough forms.","Add the salt and knead by hand for about 10–15 minutes or in a mixer on low speed for 7–9 minutes until smooth and elastic.","Knead in the olive oil if using. The dough should be soft and slightly tacky, not wet or sticky."]},
+    {"title":"Bulk Rest and Cold Fermentation","steps":["Shape the dough into a ball, place in a lightly oiled covered container, and rest at room temperature for about 1 hour.","Refrigerate, covered, for 24–48 hours at about 4°C (39°F). The dough should rise slowly and develop visible bubbles."]},
+    {"title":"Divide and Proof","steps":["Remove the dough from the refrigerator and divide into four equal portions of about 210–215 g each.","Shape into tight balls and place in a lightly floured, covered tray.","Leave at room temperature for about 2–3 hours, depending on room temperature, until relaxed and airy."]},
+    {"title":"Stretch and Bake","steps":["Preheat a pizza stone or steel at the oven's maximum temperature, ideally 250–300°C (480–570°F), for at least 45 minutes.","Lightly flour the work surface. Press each dough ball gently from the centre outward, leaving a raised rim.","Stretch by hand; avoid a rolling pin if you want an airy cornicione.","Add sauce and toppings sparingly so the centre cooks through.","Bake on the hot stone or steel for about 5–8 minutes, depending on oven temperature and crust thickness.","In a dedicated wood-fired oven at about 450–480°C (840–900°F), bake for about 60–90 seconds, turning as needed."]}
   ],
-
-  "instruction": [
-    {
-      "title": "Step 1 – Mixing",
-      "steps": [
-        "Dissolve the yeast in the cold water.",
-        "Add about 10% of the flour and mix to form a slurry.",
-        "Gradually incorporate the remaining flour and salt until the dough comes together.",
-        "Knead by hand (15 min) or mixer (8 min, low speed) until smooth and elastic.",
-        "The dough should be soft, slightly tacky, but not sticky."
-      ]
-    },
-    {
-      "title": "Step 2 – First Rest (Bulk Fermentation)",
-      "steps": [
-        "Shape into a ball, cover, and rest at room temperature for 1 hour.",
-        "Refrigerate (covered) for 12–48 hours.",
-        "This slow cold fermentation develops deep flavor and digestibility."
-      ]
-    },
-    {
-      "title": "Step 3 – Portioning & Proofing",
-      "steps": [
-        "Remove from fridge, divide into 4 equal dough balls (~200–220 g each).",
-        "Shape tightly into balls, place in a floured tray or covered box.",
-        "Let rise at room temperature 4–6 hours until doubled, soft, and airy."
-      ]
-    },
-    {
-      "title": "Step 4 – Stretching & Baking",
-      "steps": [
-        "Preheat oven to its maximum (250–300 °C / 480–570 °F).",
-        "If possible, use a pizza stone or steel preheated for at least 45 min.",
-        "Lightly flour the surface, press dough gently from the center outward — do not use a rolling pin.",
-        "This preserves the airy cornicione (puffy crust).",
-        "Top with high-quality Italian ingredients (San Marzano tomatoes, mozzarella di bufala, fresh basil, drizzle of olive oil).",
-        "Home oven (with stone/steel): Bake for 6–8 minutes.",
-        "Professional wood-fired oven (450–480 °C): Bake for 60–90 seconds."
-      ]
-    }
-  ],
-
-  "servingSuggestions": {
-    "title": "Serving Suggestions",
-    "items": [
-      "Top with your favorite pizza sauce, cheese, and fresh toppings before baking.",
-      "Best baked on a preheated pizza stone or steel for an authentic crust."
-    ]
-  },
-
-  "chefTips": [
-    "Flour: Italian “00” with high W value (280–320) gives elasticity and chew.",
-    "Water: Cold water slows fermentation and strengthens gluten.",
-    "Yeast: Minimal yeast, long fermentation = better flavor and digestibility.",
-    "Hydration: This recipe is ~65% hydration (water-to-flour ratio) for softness and airy texture.",
-    "Fermentation: 24–48 hours cold ferment is the secret to top pizzerias."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Use for Margherita, mushroom, vegetable, or other favourite pizzas.","Top with tomato sauce, mozzarella, fresh basil, and a drizzle of olive oil.","Best baked on a thoroughly preheated pizza stone or steel."]},
+  "chefTips":["The dough is about 65% hydration, which gives a soft, extensible texture without being difficult to handle.","A small amount of yeast is used because of the long cold fermentation.","Keep the dough covered during proofing so the surface does not dry out.","If the dough resists stretching, cover and rest for another 10–15 minutes rather than forcing it.","Fermentation speed depends on refrigerator and room temperature; use the dough when it is airy and relaxed, not collapsed."]
 }
