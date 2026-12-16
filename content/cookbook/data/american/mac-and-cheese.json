@@ -1,23 +1,99 @@
 {
-  "id":"913",
-  "title":"Baked Macaroni and Cheese",
-  "description":"A classic American comfort dish of tender macaroni in a creamy cheese sauce made with cheddar, Fontina, and Parmesan, finished with a crisp buttery panko topping. Serve as a main course or hearty side dish.",
-  "category":"American",
-  "time":"50 min",
-  "difficulty":"Easy",
-  "image":"assets/images/italian/mac-and-cheese.jpg",
-  "ingredients":[
-    {"title":"For the Pasta","items":["400 g elbow macaroni or cavatappi","Salt, for the cooking water"]},
-    {"title":"For the Cheese Sauce","items":["45 g unsalted butter","30 g all-purpose flour","700 ml whole milk, warmed","120 ml heavy cream","1 tsp Dijon mustard","¼ tsp freshly grated nutmeg","Salt and freshly ground black pepper, to taste","150 g grated sharp cheddar","100 g shredded Fontina or Gruyère","80 g grated Parmesan"]},
-    {"title":"For the Topping","items":["50 g panko breadcrumbs","25 g unsalted butter, melted","25 g grated Parmesan","1 tbsp finely chopped parsley, optional"]}
+  "id": "1001",
+  "title": "Baked Macaroni and Cheese",
+  "description": "A classic American comfort dish of tender macaroni in a creamy cheese sauce made with cheddar, Fontina, and Parmesan, finished with a crisp buttery panko topping. Serve as a main course or hearty side dish.",
+  "category": "American",
+  "time": "50 min",
+  "difficulty": "Easy",
+  "image": "assets/images/italian/mac-and-cheese.jpg",
+  "ingredients": [
+    {
+      "title": "For the Pasta",
+      "items": [
+        "400 g elbow macaroni or cavatappi",
+        "Salt, for the cooking water"
+      ]
+    },
+    {
+      "title": "For the Cheese Sauce",
+      "items": [
+        "45 g unsalted butter",
+        "30 g all-purpose flour",
+        "700 ml whole milk, warmed",
+        "120 ml heavy cream",
+        "1 tsp Dijon mustard",
+        "¼ tsp freshly grated nutmeg",
+        "Salt and freshly ground black pepper, to taste",
+        "150 g grated sharp cheddar",
+        "100 g shredded Fontina or Gruyère",
+        "80 g grated Parmesan"
+      ]
+    },
+    {
+      "title": "For the Topping",
+      "items": [
+        "50 g panko breadcrumbs",
+        "25 g unsalted butter, melted",
+        "25 g grated Parmesan",
+        "1 tbsp finely chopped parsley, optional"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Cook the Pasta","steps":["Bring a large pot of salted water to a boil.","Cook the macaroni for 1–2 minutes less than the packet's al dente time; it will finish cooking in the oven.","Drain well and set aside."]},
-    {"title":"Make the Cheese Sauce","steps":["Heat the oven to 190°C (375°F) and butter a medium baking dish.","Melt the butter in a saucepan over medium heat. Whisk in the flour and cook for 1–2 minutes without browning.","Gradually whisk in the warm milk until smooth. Simmer gently for 5–6 minutes, stirring, until thick enough to coat a spoon.","Stir in the cream, Dijon mustard, nutmeg, salt, and pepper.","Remove from the heat and add the cheddar, Fontina, and Parmesan in handfuls, stirring until melted and smooth. Do not boil after adding the cheese."]},
-    {"title":"Combine and Assemble","steps":["Fold the drained macaroni into the cheese sauce until evenly coated.","Transfer to the prepared baking dish and spread into an even layer."]},
-    {"title":"Prepare the Topping","steps":["Mix the panko with the melted butter, Parmesan, and parsley if using.","Scatter evenly over the macaroni."]},
-    {"title":"Bake","steps":["Bake uncovered for 20–25 minutes until the edges are bubbling and the topping is golden.","If needed, use the oven grill briefly to brown the top, watching closely.","Rest for 5–10 minutes before serving so the sauce settles."]}
+  "instruction": [
+    {
+      "title": "Cook the Pasta",
+      "steps": [
+        "Bring a large pot of salted water to a boil.",
+        "Cook the macaroni for 1–2 minutes less than the packet's al dente time; it will finish cooking in the oven.",
+        "Drain well and set aside."
+      ]
+    },
+    {
+      "title": "Make the Cheese Sauce",
+      "steps": [
+        "Heat the oven to 190°C (375°F) and butter a medium baking dish.",
+        "Melt the butter in a saucepan over medium heat. Whisk in the flour and cook for 1–2 minutes without browning.",
+        "Gradually whisk in the warm milk until smooth. Simmer gently for 5–6 minutes, stirring, until thick enough to coat a spoon.",
+        "Stir in the cream, Dijon mustard, nutmeg, salt, and pepper.",
+        "Remove from the heat and add the cheddar, Fontina, and Parmesan in handfuls, stirring until melted and smooth. Do not boil after adding the cheese."
+      ]
+    },
+    {
+      "title": "Combine and Assemble",
+      "steps": [
+        "Fold the drained macaroni into the cheese sauce until evenly coated.",
+        "Transfer to the prepared baking dish and spread into an even layer."
+      ]
+    },
+    {
+      "title": "Prepare the Topping",
+      "steps": [
+        "Mix the panko with the melted butter, Parmesan, and parsley if using.",
+        "Scatter evenly over the macaroni."
+      ]
+    },
+    {
+      "title": "Bake",
+      "steps": [
+        "Bake uncovered for 20–25 minutes until the edges are bubbling and the topping is golden.",
+        "If needed, use the oven grill briefly to brown the top, watching closely.",
+        "Rest for 5–10 minutes before serving so the sauce settles."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve hot as a main course with a crisp green salad.","Pair as a side dish with roasted chicken or vegetables.","Add steamed broccoli or peas for a more complete meal."]},
-  "chefTips":["Cook the pasta slightly under al dente so it does not become soft after baking.","Use freshly grated cheese for a smoother sauce; pre-shredded cheese may contain anti-caking agents.","Remove the sauce from the heat before adding cheese to reduce the chance of a grainy texture.","A mix of sharp cheddar and a good melting cheese gives both flavour and a creamy finish.","For a vegetarian version, check that the cheeses use vegetarian rennet."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot as a main course with a crisp green salad.",
+      "Pair as a side dish with roasted chicken or vegetables.",
+      "Add steamed broccoli or peas for a more complete meal."
+    ]
+  },
+  "chefTips": [
+    "Cook the pasta slightly under al dente so it does not become soft after baking.",
+    "Use freshly grated cheese for a smoother sauce; pre-shredded cheese may contain anti-caking agents.",
+    "Remove the sauce from the heat before adding cheese to reduce the chance of a grainy texture.",
+    "A mix of sharp cheddar and a good melting cheese gives both flavour and a creamy finish.",
+    "For a vegetarian version, check that the cheeses use vegetarian rennet."
+  ]
 }
