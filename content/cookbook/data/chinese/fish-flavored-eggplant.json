@@ -5,47 +5,45 @@
   "time": "35 min",
   "difficulty": "Medium",
   "image": "assets/images/chinese/fish-flavored-eggplant.jpg",
-
   "ingredients": [
     {
       "title": "Main",
       "items": [
-        "Chinese eggplant (long, slender) – 500 g (about 2–3 pieces)",
-        "Pork mince (optional but traditional) – 50 g",
-        "Cornstarch – 2 tbsp (for coating eggplant)",
-        "Vegetable oil – 400 ml (for frying, though only part will be absorbed)"
+        "500 g Chinese eggplant (about 2–3 long, slender pieces)",
+        "50 g pork mince (optional)",
+        "2 tbsp cornstarch, for coating the eggplant",
+        "400 ml vegetable oil, for frying (only part will be absorbed)"
       ]
     },
     {
       "title": "Aromatics",
       "items": [
-        "Garlic – 4 cloves, finely minced",
-        "Ginger – 15 g, finely minced",
-        "Scallion (white part) – 20 g, finely minced",
-        "Pickled chili paste (Pixian Doubanjiang) – 1½ tbsp"
+        "4 garlic cloves, finely minced",
+        "15 g ginger, finely minced",
+        "20 g scallion (white part), finely minced",
+        "1½ tbsp pickled chili paste (Pixian doubanjiang)"
       ]
     },
     {
       "title": "Seasoning Sauce (mix beforehand)",
       "items": [
-        "Light soy sauce – 1 tbsp",
-        "Dark soy sauce – ½ tsp",
-        "Chinkiang black vinegar – 1½ tbsp",
-        "Shaoxing wine – 1 tbsp",
-        "Sugar – 2 tsp",
-        "Chicken stock or water – 120 ml",
-        "Cornstarch slurry – 1 tsp cornstarch + 2 tsp water"
+        "1 tbsp light soy sauce",
+        "½ tsp dark soy sauce",
+        "1½ tbsp Chinkiang black vinegar",
+        "1 tbsp Shaoxing wine",
+        "2 tsp sugar",
+        "120 ml chicken stock or water",
+        "1 tsp cornstarch mixed with 2 tsp water, for the slurry"
       ]
     },
     {
       "title": "Finish",
       "items": [
-        "Scallion greens – 1 tbsp, finely sliced",
-        "Sesame oil – a few drops (optional)"
+        "1 tbsp scallion greens, finely sliced",
+        "A few drops of sesame oil (optional)"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Eggplant",
@@ -94,7 +92,6 @@
       ]
     }
   ],
-
   "chefTips": [
     "Use Chinese or Japanese eggplants for best texture and flavor.",
     "Light cornstarch dusting and fast frying reduces oil absorption.",
