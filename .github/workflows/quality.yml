@@ -98,6 +98,10 @@ jobs:
         if: always()
         run: npm run cookbook:audit-index
 
+      - name: Audit recipe editorial completeness and repeated content
+        if: always()
+        run: npm run cookbook:audit-editorial
+
       - name: Test cookbook validator failure cases
         run: node scripts/test-validate-cookbook.mjs
 
