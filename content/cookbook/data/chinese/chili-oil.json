@@ -5,7 +5,6 @@
   "time": "35 min",
   "difficulty": "Easy",
   "image": "assets/images/chinese/chili-oil.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients (Makes ~1 cup / 240ml)",
@@ -15,21 +14,20 @@
       "title": "Chili Oil Base:",
       "items": [
         "1 cup neutral oil (vegetable, peanut, or grapeseed oil)",
-        "1/4 cup crushed chili flakes (adjust based on heat preference, Sichuan or Korean chili works well)",
+        "¼ cup crushed chili flakes (adjust to taste; Sichuan or Korean chili flakes work well)",
         "1 tsp Sichuan peppercorns",
         "2 star anise",
         "1 small cinnamon stick",
         "2–3 bay leaves (optional)",
-        "3 cloves garlic, smashed",
+        "3 garlic cloves, smashed",
         "1-inch piece of ginger, sliced",
         "1 small shallot, thinly sliced",
         "1 tsp sugar",
         "1 tsp salt",
-        "1 tsp sesame seeds (optional, toasted)"
+        "1 tsp toasted sesame seeds (optional)"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the aromatics",
@@ -57,7 +55,6 @@
       ]
     }
   ],
-
   "chefTips": [
     "Balance heat and aroma: Use half toasted chili flakes and half raw for layered flavor.",
     "Use high-quality oil: A neutral oil with a clean taste lets the spices shine.",
