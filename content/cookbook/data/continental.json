@@ -450,16 +450,6 @@
     "difficulty": "Medium"
   },
   {
-    "id": 347,
-    "title": "Mexican Corn Salad",
-    "category": "Continental",
-    "file": "data/continental/mexican-corn-salad.json",
-    "image": "assets/images/continental/mexican-corn-salad (esquites-style).jpg",
-    "description": "Charred corn salad with Cotija cheese, lime, cilantro, and creamy dressing.",
-    "time": "30 min",
-    "difficulty": "Easy"
-  },
-  {
     "id": 348,
     "title": "Potato & Leek Soup",
     "category": "Continental",
@@ -570,16 +560,6 @@
     "difficulty": "Medium"
   },
   {
-    "id": 359,
-    "title": "Minestrone Soup",
-    "category": "Continental",
-    "file": "data/continental/minestrone-soup.json",
-    "image": "assets/images/continental/minestrone-soup.jpg",
-    "description": "Classic Continental soup featuring seasonal vegetables, beans, pasta, and a flavorful vegetable broth.",
-    "time": "50 min",
-    "difficulty": "Medium"
-  },
-  {
     "id": 360,
     "title": "Pasta Salad",
     "category": "Continental",
@@ -588,16 +568,6 @@
     "description": "A refreshing Mediterranean-style pasta salad featuring al dente pasta, crisp vegetables, creamy feta cheese, and a light homemade vinaigrette. Perfect as a side dish or a satisfying main course with optional protein additions.",
     "time": "25 min",
     "difficulty": "Easy"
-  },
-  {
-    "id": 361,
-    "title": "Spaghetti Bolognese",
-    "category": "Continental",
-    "file": "data/continental/spaghetti-bolognese.json",
-    "image": "assets/images/continental/spaghetti-bolognese.jpg",
-    "description": "Classic Italian-style spaghetti served with a slow-cooked Bolognese sauce made with beef, pork, tomatoes, red wine, and herbs, finished with freshly grated Parmigiano Reggiano.",
-    "time": "3 hr 30 min",
-    "difficulty": "Hard"
   },
   {
     "id": 362,
@@ -681,9 +651,9 @@
   },
   {
     "id": 370,
-    "title": "Greek Salad",
+    "title": "Greek Salad (Horiatiki)",
     "category": "Continental",
-    "file": "data/continental/greek-salad.json",
+    "file": "data/continental/greek-salad-horiatiki.json",
     "image": "assets/images/continental/greek-salad.jpg",
     "description": "A traditional Mediterranean salad featuring ripe tomatoes, cucumber, olives, crisp vegetables, and a slab of authentic feta cheese.",
     "time": "20 min",
@@ -897,6 +867,26 @@
     "image": "assets/images/continental/mayonnaise.jpg",
     "description": "Classic cold emulsified French mother sauce made with egg yolk and oil.",
     "time": "10 min",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 393,
+    "title": "Chicken Supreme with Supreme Sauce, Sautéed Potatoes & Seasonal Vegetables",
+    "category": "Continental",
+    "file": "data/continental/chicken-supreme-with-supreme-sauce.json",
+    "image": "assets/images/continental/chicken-supreme.jpg",
+    "description": "Pan-seared chicken supreme with a cream-enriched velouté, sautéed potatoes, and seasonal vegetables.",
+    "time": "90 min",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 394,
+    "title": "Cream of Tomato Soup",
+    "category": "Continental",
+    "file": "data/continental/cream-of-tomato-soup.json",
+    "image": "assets/images/continental/cream-of-tomato-soup.jpg",
+    "description": "A smooth tomato soup with aromatic vegetables, stock, milk, and cream.",
+    "time": "50 min",
     "difficulty": "Easy"
   }
 ]
