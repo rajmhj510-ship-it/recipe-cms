@@ -1,66 +1,13 @@
 {
-  "id": 602,
-  "title": "Salsa Roja (Red Salsa)",
-  "category": "Mexican",
-  "time": "15 min",
-  "difficulty": "Easy",
-  "image": "assets/images/mexican/salsa-roja.jpg",
-
-  "ingredients": [
-    {
-      "title": "Ingredients (About 2 cups)",
-      "items": [
-        "6 ripe medium tomatoes (Roma or vine-ripened)",
-        "2–3 medium red jalapeños or serrano chiles (adjust heat preference)",
-        "1 small white onion, roughly chopped",
-        "3 garlic cloves, peeled",
-        "1/2 cup fresh cilantro leaves",
-        "1 tbsp fresh lime juice",
-        "1 tsp sea salt (adjust to taste)",
-        "1/2 tsp freshly ground black pepper",
-        "1 tsp olive oil (optional, for roasting)"
-      ]
-    }
+  "id":"602","title":"Salsa Roja (Roasted Red Salsa)","description":"A versatile Mexican red salsa made by charring ripe tomatoes, onion, garlic, and fresh chiles, then blending with cilantro and lime. Adjust the chilli level to suit your taste and serve with tacos, eggs, grilled meats, or tortilla chips.","category":"Mexican","time":"20 min","difficulty":"Easy","image":"assets/images/mexican/salsa-roja.jpg",
+  "ingredients":[{"title":"For the Salsa Roja (makes about 2 cups)","items":["6 ripe medium Roma or vine-ripened tomatoes","2–3 red jalapeño or serrano chiles, to taste","1 small white onion, roughly chopped","3 garlic cloves, unpeeled","½ cup fresh cilantro leaves and tender stems","1 tbsp fresh lime juice","1 tsp fine sea salt, or to taste","½ tsp freshly ground black pepper","1 tsp neutral oil, optional"]}
   ],
-
-  "instruction": [
-    {
-      "title": "Roast the Vegetables (Optional but recommended)",
-      "steps": [
-        "Preheat a skillet or comal over medium-high heat.",
-        "Roast tomatoes, chiles, onion, and garlic until slightly charred and softened (8–10 min).",
-        "Turn occasionally for even charring."
-      ]
-    },
-    {
-      "title": "Blend the Salsa",
-      "steps": [
-        "Transfer roasted vegetables to a blender or food processor.",
-        "Add cilantro, lime juice, salt, and pepper.",
-        "Blend until smooth or slightly chunky if preferred."
-      ]
-    },
-    {
-      "title": "Taste & Adjust",
-      "steps": [
-        "Taste and adjust seasoning.",
-        "Add more salt, lime, or chiles if needed.",
-        "Strain for a smoother restaurant-style texture (optional)."
-      ]
-    },
-    {
-      "title": "Serve",
-      "steps": [
-        "Chill slightly or serve at room temperature.",
-        "Great with tacos, tortilla chips, grilled meats, or eggs."
-      ]
-    }
+  "instruction":[
+    {"title":"Char the Vegetables","steps":["Heat a dry skillet, comal, or grill pan over medium-high heat.","Add the tomatoes, chiles, onion, and garlic. Turn regularly until softened and lightly charred in spots, about 8–10 minutes total.","Remove the garlic skin once cool enough to handle."]},
+    {"title":"Blend the Salsa","steps":["Transfer the roasted vegetables to a blender or food processor.","Add the cilantro, lime juice, salt, and black pepper.","Pulse until smooth or slightly chunky, according to preference."]},
+    {"title":"Taste and Adjust","steps":["Taste and adjust the salt, lime, and chilli level.","For a smoother salsa, pass through a fine sieve if desired.","For a deeper cooked flavour, simmer the blended salsa in a teaspoon of oil for 3–5 minutes, then cool."]},
+    {"title":"Serve or Store","steps":["Serve fresh at room temperature or lightly chilled with tacos, tortilla chips, grilled meats, or eggs.","Cool promptly, cover, and refrigerate leftovers within 2 hours. Use within 4 days."]}
   ],
-
-  "chefTips": [
-    "Roma or vine-ripened tomatoes give better flavor and less wateriness.",
-    "Roasting enhances sweetness and smoky depth.",
-    "Lime juice balances acidity and brightens flavor.",
-    "Straining gives restaurant-style smooth salsa, but texture feels more homemade."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve with tacos, quesadillas, eggs, or grilled meats.","Use as a dip for tortilla chips.","Spoon over enchiladas, burritos, or breakfast huevos rancheros."]},
+  "chefTips":["Roma tomatoes are less watery and work especially well for salsa.","Roasting enhances sweetness and adds smoky depth.","Remove some chile seeds for a milder salsa, or add another chile for more heat.","Add lime gradually so the acidity does not overpower the roasted vegetables."]
 }
