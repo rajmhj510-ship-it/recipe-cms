@@ -5,7 +5,6 @@
   "time": "40 min",
   "difficulty": "Easy",
   "image": "assets/images/chinese/bean-curd-soup.jpg",
-
   "ingredients": [
     {
       "title": "Soup Base",
@@ -16,7 +15,7 @@
         "1 small dried shiitake mushroom (optional; rehydrate in hot water, then discard the soaking liquid unless it is strained and boiled)",
         "1 tsp light soy sauce",
         "1/2 tsp sesame oil",
-        "Salt to taste"
+        "Salt, to taste"
       ]
     },
     {
@@ -37,7 +36,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare Stock",
@@ -71,7 +69,6 @@
       ]
     }
   ],
-
   "chefTips": [
     "Use high-quality stock – it’s the backbone of the soup.",
     "Silken tofu gives a delicate texture; medium or firm tofu is easier to handle if you prefer distinct cubes.",
