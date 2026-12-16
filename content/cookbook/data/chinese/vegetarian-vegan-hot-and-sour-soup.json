@@ -2,68 +2,65 @@
   "id": "238",
   "title": "Vegetarian / Vegan Hot and Sour Soup",
   "description": "Vegetarian and Vegan Hot and Sour Soup is a rich, aromatic plant-based interpretation of the classic Chinese soup. A deeply savory kombu and shiitake stock is combined with wood ear mushrooms, shiitake, bamboo shoots, and tofu, then balanced with black vinegar, white pepper, soy sauce, and optional chili oil. A soy milk and cornstarch mixture can create delicate vegan egg-style ribbons while maintaining a silky restaurant-quality texture.",
-
   "category": "Chinese",
   "time": "45 min",
   "difficulty": "Professional",
   "image": "assets/images/chinese/vegetarian-vegan-hot-and-sour-soup.jpg",
-
   "ingredients": [
     {
       "title": "For the Mushroom & Kombu Stock",
       "items": [
-        "Water – 6 cups",
-        "Kombu – 1 piece, approximately 10 cm",
-        "Dried shiitake mushrooms – 5"
+        "6 cups water",
+        "1 piece of kombu (approximately 10 cm)",
+        "5 dried shiitake mushrooms"
       ]
     },
     {
       "title": "For the Broth Base",
       "items": [
-        "Mushroom & kombu stock – 6 cups",
-        "Wood ear mushrooms – ½ cup, rehydrated and thinly sliced",
-        "Shiitake mushrooms – ½ cup, fresh or reconstituted and thinly sliced",
-        "Bamboo shoots – ½ cup, julienned",
-        "Silken or medium tofu – 200 g, cut into thin strips"
+        "6 cups mushroom and kombu stock",
+        "½ cup rehydrated wood ear mushrooms, thinly sliced",
+        "½ cup fresh or reconstituted shiitake mushrooms, thinly sliced",
+        "½ cup bamboo shoots, julienned",
+        "200 g silken or medium tofu, cut into thin strips"
       ]
     },
     {
       "title": "For the Aromatics & Seasoning",
       "items": [
-        "Light soy sauce – 2 tbsp (or tamari for gluten-free preparation)",
-        "Dark soy sauce – 1 tbsp",
-        "Shaoxing wine – 1 tbsp (or dry sherry, optional)",
-        "White pepper – ½ tsp, freshly ground, adjusted to taste",
-        "Chinese black vinegar – 3 tbsp (Chinkiang preferred, adjusted to taste)",
-        "Sesame oil – ½ tsp",
-        "Chili oil – ½ tsp (optional)"
+        "2 tbsp light soy sauce (or tamari for a gluten-free preparation)",
+        "1 tbsp dark soy sauce",
+        "1 tbsp Shaoxing wine (or dry sherry) (optional)",
+        "½ tsp freshly ground white pepper (adjust to taste)",
+        "3 tbsp Chinese black vinegar (preferably Chinkiang; adjust to taste)",
+        "½ tsp sesame oil",
+        "½ tsp chili oil (optional)"
       ]
     },
     {
       "title": "For the Thickening",
       "items": [
-        "Cornstarch – 2½ tbsp",
-        "Cold water – 3 tbsp"
+        "2½ tbsp cornstarch",
+        "3 tbsp cold water"
       ]
     },
     {
       "title": "For the Vegan Egg Ribbons",
       "items": [
-        "Unsweetened soy milk – 3 tbsp",
-        "Cornstarch – 1 tbsp"
+        "3 tbsp unsweetened soy milk",
+        "1 tbsp cornstarch"
       ]
     },
     {
       "title": "For Garnish",
       "items": [
-        "Green onions – 2, finely sliced",
-        "Fresh cilantro leaves – as needed",
-        "Extra Chinese black vinegar – optional",
-        "Extra chili oil – optional"
+        "2 green onions, finely sliced",
+        "Fresh cilantro leaves, as needed",
+        "Extra Chinese black vinegar (optional)",
+        "Extra chili oil (optional)"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Mushroom & Kombu Stock",
@@ -124,7 +121,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -134,7 +130,6 @@
       "For a fully vegan preparation, ensure the soy sauce, Shaoxing wine, and all other packaged ingredients are confirmed vegan."
     ]
   },
-
   "chefTips": [
     "The kombu and shiitake stock provides deep natural umami and is the foundation of the soup's flavor.",
     "Remove the kombu after about 20 minutes to prevent the stock from becoming bitter.",
