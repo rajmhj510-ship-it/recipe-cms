@@ -1,94 +1,14 @@
 {
-  "id": "903",
-  "title": "Tomato Sauce",
-  "description": "Tomato Sauce",
-
-  "category": "Italian",
-  "time": "90 min",
-  "difficulty": "Easy",
-  "image": "assets/images/italian/tomato-sauce.jpg",
-
-  "ingredients": [
-    {
-      "title": "Ingredients",
-      "items": [
-        "Extra virgin olive oil – 80 ml (about ⅓ cup)",
-        "Yellow onion – 1 large, finely diced",
-        "Carrot – 1 medium, finely diced",
-        "Celery stalk – 1, finely diced",
-        "Garlic – 4 cloves, sliced thin",
-        "Tomato paste – 2 tbsp (concentrated flavor boost)",
-        "San Marzano tomatoes (DOP, whole peeled) – 2 x 800g cans (or the best quality you can source)",
-        "Sea salt – to taste",
-        "Freshly cracked black pepper – to taste",
-        "Fresh basil leaves – 1 small bunch, tied with string (bouquet)",
-        "Fresh thyme sprigs – 2–3",
-        "Bay leaf – 1",
-        "Pinch of sugar – optional, only if acidity is harsh",
-        "Unsalted butter – 2 tbsp (for finishing, silky texture)"
-      ]
-    }
+  "id":"903","title":"Italian Tomato Sauce (Sugo al Pomodoro)","description":"A slow-simmered Italian tomato sauce built on a gentle soffritto of onion, carrot, and celery, with garlic, herbs, and good-quality canned tomatoes. It is a versatile sauce for pasta, baked dishes, and other Italian recipes.","category":"Italian","time":"1 hr 30 min","difficulty":"Easy","image":"assets/images/italian/tomato-sauce.jpg",
+  "ingredients":[{"title":"For the Sauce","items":["80 ml extra-virgin olive oil","1 large yellow onion, finely diced","1 medium carrot, finely diced","1 celery stalk, finely diced","4 garlic cloves, thinly sliced","2 tbsp tomato paste","2 cans (about 800 g each) whole peeled plum tomatoes, crushed by hand","Salt and freshly ground black pepper, to taste","1 small bunch fresh basil, tied loosely or leaves torn","2–3 sprigs fresh thyme","1 bay leaf","A pinch of sugar, optional and only if needed","2 tbsp unsalted butter, optional for finishing"]}
   ],
-
-  "instruction": [
-    {
-      "title": "Step 1 – Build the soffritto (foundation)",
-      "steps": [
-        "In a heavy-bottomed pot, warm the olive oil over medium heat.",
-        "Add onion, carrot, and celery.",
-        "Sweat gently (do not brown) for 10–12 minutes until soft and sweet."
-      ]
-    },
-    {
-      "title": "Step 2 – Garlic & tomato paste",
-      "steps": [
-        "Add garlic, cook for 1 minute until fragrant.",
-        "Stir in tomato paste, and cook slowly for 2–3 minutes to caramelize—this deepens the sauce’s base."
-      ]
-    },
-    {
-      "title": "Step 3 – Tomatoes",
-      "steps": [
-        "Crush the San Marzano tomatoes by hand (or pass through a food mill for a smoother texture).",
-        "Add them to the pot along with their juices."
-      ]
-    },
-    {
-      "title": "Step 4 – Season & infuse",
-      "steps": [
-        "Add salt, pepper, basil bouquet, thyme, and bay leaf.",
-        "Bring to a gentle simmer."
-      ]
-    },
-    {
-      "title": "Step 5 – Slow reduction",
-      "steps": [
-        "Simmer uncovered over low heat for 60–90 minutes, stirring occasionally.",
-        "The sauce should thicken, concentrate, and lose any raw tomato taste."
-      ]
-    },
-    {
-      "title": "Step 6 – Finish",
-      "steps": [
-        "Remove herb stems and bay leaf.",
-        "Adjust seasoning.",
-        "For a luxurious texture, swirl in 2 tbsp of butter just before serving."
-      ]
-    }
+  "instruction":[
+    {"title":"Build the Soffritto","steps":["Warm the olive oil in a heavy-bottomed pot over medium-low heat.","Add the onion, carrot, and celery.","Cook gently for 10–12 minutes, stirring occasionally, until soft and sweet without browning."]},
+    {"title":"Add Garlic and Tomato Paste","steps":["Add the garlic and cook for about 30 seconds until fragrant.","Stir in the tomato paste and cook for 2–3 minutes to deepen its flavour without scorching."]},
+    {"title":"Add the Tomatoes","steps":["Crush the whole tomatoes by hand or pass them through a food mill for a smoother texture.","Add the tomatoes and their juices to the pot and stir to combine."]},
+    {"title":"Season and Simmer","steps":["Add the basil, thyme, bay leaf, salt, and black pepper.","Bring to a gentle simmer, then reduce the heat to low.","Simmer uncovered for 60–75 minutes, stirring occasionally, until the sauce is rich and the raw tomato taste has cooked out. Add a splash of water if it becomes too thick before the vegetables soften."]},
+    {"title":"Finish","steps":["Remove the bay leaf, thyme stems, and basil stems if using a tied bunch.","Taste and adjust the seasoning. Add a small pinch of sugar only if the tomatoes are unusually acidic.","For a smoother sauce, blend carefully or pass through a food mill. Swirl in the butter if desired.","Use immediately or cool promptly for storage."]}
   ],
-
-  "servingSuggestions": {
-    "title": "Storage",
-    "items": [
-      "Keeps 5 days in the fridge.",
-      "Keeps 3 months frozen.",
-      "Improves after a day’s rest."
-    ]
-  },
-
-  "chefTips": [
-    "Tomatoes matter: Always use San Marzano DOP or high-quality canned plum tomatoes. They define the depth and balance of true Italian sauces.",
-    "Texture choice: For a rustic feel, leave it chunky. For fine dining, pass the sauce through a chinois or blend until silky.",
-    "No shortcuts: Resist adding oregano, heavy spices, or sugar (except a tiny pinch if tomatoes are overly acidic). True Italian sauces are about purity and restraint."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Toss with spaghetti, penne, or rigatoni.","Use as the sauce for baked pasta, lasagna, or eggplant parmigiana.","Serve with meatballs, roasted vegetables, or grilled chicken."]},
+  "chefTips":["Use good-quality whole peeled tomatoes; they define the flavour of the sauce.","Cook the soffritto gently without browning for a sweet, balanced base.","Do not add oregano or heavy spices unless a particular recipe calls for them; basil and thyme provide a restrained herb profile.","Cool leftovers promptly and refrigerate in a covered container for up to 4 days, or freeze in portions for 2–3 months."]
 }
