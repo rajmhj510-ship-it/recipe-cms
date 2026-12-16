@@ -80,6 +80,21 @@ function validateImage(image, file) {
   }
 }
 
+function validateIngredientFormatting(recipe, label) {
+  const quantityAfterName = /^[A-Za-z][^–—:]{0,80}\\s+[–—:]\\s*(?:\\d|[¼½¾⅓⅔⅛⅜⅝⅞]|to taste\\b|as needed\\b|as required\\b|for (?:serving|garnish|frying|cooking)\\b|a pinch\\b|a few\\b|a handful\\b)/i;
+
+  (recipe.ingredients ?? []).forEach((section, sectionIndex) => {
+    if (!section || !Array.isArray(section.items)) return;
+    section.items.forEach((item, itemIndex) => {
+      if (typeof item === "string" && quantityAfterName.test(item.trim())) {
+        warnings.push(
+          `${label}: ingredient ${sectionIndex + 1}.${itemIndex + 1} uses name-first formatting ("${item}"); use quantity-first formatting (for example, "1 tbsp salt").`,
+        );
+      }
+    });
+  });
+}
+
 function sectionTitle(field, index) {
   return `${field === "ingredients" ? "Ingredients" : "Instructions"}${index ? ` ${index + 1}` : ""}`;
 }
@@ -179,6 +194,7 @@ for (const file of walk(dataRoot)) {
   }
   validateImage(recipe.image, file);
   incomplete = normalizeSections(recipe, "ingredients", "items", label) || incomplete;
+  validateIngredientFormatting(recipe, label);
   incomplete = normalizeSections(recipe, "instruction", "steps", label) || incomplete;
 
   if (recipe.chefTips !== undefined &&
