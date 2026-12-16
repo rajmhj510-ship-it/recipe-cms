@@ -1,100 +1,98 @@
 {
   "id": "315",
   "title": "Classic Hamburger",
-  "description": "Classic Hamburger is a premium beef burger featuring a juicy homemade patty, melted Swiss cheese, crispy bacon, caramelized onions, fresh vegetables, and creamy garlic aioli served on a toasted brioche bun. This restaurant-style recipe delivers rich flavor and an elegant continental presentation.",
-
+  "description": "A homemade beef burger with a well-seasoned patty, melted Swiss-style cheese, crisp bacon, caramelized onions, fresh lettuce, tomato, and a quick garlic-Dijon mayonnaise. Serve in toasted brioche buns with fries or salad.",
   "category": "Continental",
-  "time": "30 min",
+  "time": "35 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/classic-hamburger.jpg",
-
   "ingredients": [
     {
-      "title": "For the Patty",
+      "title": "For the Beef Patties",
       "items": [
-        "500g high-quality ground beef (80% lean, 20% fat)",
-        "1 small shallot, finely minced",
-        "1 garlic clove, minced",
-        "1 tbsp Worcestershire sauce",
-        "Salt and freshly ground black pepper, to taste"
+        "500 g ground beef (about 80% lean and 20% fat)",
+        "½ tsp salt",
+        "¼ tsp freshly ground black pepper",
+        "1 tsp Worcestershire sauce, optional",
+        "1 tsp neutral oil, for the pan if needed"
       ]
     },
     {
-      "title": "For the Bun",
+      "title": "For the Buns and Toppings",
       "items": [
-        "2 brioche burger buns, lightly toasted"
-      ]
-    },
-    {
-      "title": "Toppings",
-      "items": [
-        "2 slices Swiss cheese or Gruyère",
-        "4 slices crispy smoked bacon",
-        "1 small red onion, thinly sliced and caramelized",
-        "Fresh butter lettuce leaves",
-        "2-3 slices ripe tomato",
+        "4 brioche burger buns",
+        "4 slices Swiss cheese or Gruyère",
+        "4 slices cooked bacon",
+        "1 large onion, thinly sliced",
+        "1 tbsp butter, for the onions",
+        "4 butter-lettuce leaves",
+        "1 ripe tomato, sliced",
         "Dill pickles, sliced"
       ]
     },
     {
-      "title": "Sauce (Aioli)",
+      "title": "For the Garlic-Dijon Sauce",
       "items": [
-        "3 tbsp mayonnaise",
+        "4 tbsp mayonnaise",
         "1 tsp Dijon mustard",
         "1 tsp lemon juice",
-        "1 small garlic clove, minced",
-        "Salt and pepper, to taste"
+        "1 small garlic clove, finely grated",
+        "Black pepper, to taste"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "1. Prepare the Patty",
+      "title": "Caramelize the Onions",
       "steps": [
-        "In a bowl, gently mix ground beef with shallot, garlic, Worcestershire sauce, salt, and pepper.",
-        "Shape into two equal patties, slightly larger than the buns (they will shrink when cooked).",
-        "Chill patties for 15 minutes to help them hold shape."
+        "Melt the butter in a skillet over medium-low heat.",
+        "Add the sliced onion and cook, stirring occasionally, for 12–15 minutes until soft and golden. Lower the heat if the edges begin to burn. Set aside."
       ]
     },
     {
-      "title": "2. Cook the Patties",
+      "title": "Shape the Patties",
       "steps": [
-        "Heat a grill pan or skillet over medium-high heat.",
-        "Cook patties for about 3-4 minutes per side for medium doneness.",
-        "During the last minute, place cheese slices on top of patties and cover the pan to melt."
+        "Divide the ground beef into four equal portions. Shape gently into patties slightly wider than the buns.",
+        "Press a shallow indentation into the centre of each patty to help it cook evenly.",
+        "Keep the patties refrigerated until ready to cook. Season the outside with salt and pepper just before cooking."
       ]
     },
     {
-      "title": "3. Prepare the Sauce",
+      "title": "Cook the Patties",
       "steps": [
-        "Combine mayonnaise, Dijon mustard, lemon juice, and garlic in a small bowl.",
-        "Season with salt and pepper to taste. Mix well."
+        "Heat a heavy skillet or grill over medium-high heat. Lightly oil the surface if needed.",
+        "Cook the patties, turning once, until browned and cooked through. Cooking time depends on thickness and heat; check the centre with a food thermometer.",
+        "For food safety, ground beef should reach 71°C (160°F). Add a slice of cheese during the final minute and cover briefly to melt."
       ]
     },
     {
-      "title": "4. Assemble the Burger",
+      "title": "Make the Sauce and Toast the Buns",
       "steps": [
-        "Spread a generous layer of aioli on both bun halves.",
-        "On the bottom bun, layer lettuce, tomato, and pickles.",
-        "Add the cheesy beef patty.",
-        "Top with caramelized onions and crispy bacon slices.",
-        "Close with the toasted top bun."
+        "Stir together the mayonnaise, Dijon mustard, lemon juice, garlic, and black pepper.",
+        "Toast the cut sides of the buns in a clean skillet until lightly golden."
+      ]
+    },
+    {
+      "title": "Assemble the Burgers",
+      "steps": [
+        "Spread the garlic-Dijon sauce over the toasted bun halves.",
+        "Layer lettuce, tomato, the cooked cheesy patty, caramelized onions, bacon, and pickles.",
+        "Close with the top bun and serve immediately."
       ]
     }
   ],
-
   "servingSuggestions": {
-    "title": "Serving Suggestion",
+    "title": "Serving Suggestions",
     "items": [
-      "Serve immediately with hand-cut fries or a light mixed green salad dressed with a mustard vinaigrette."
+      "Serve with oven fries, potato wedges, or a crisp mixed-green salad.",
+      "Offer extra pickles and garlic-Dijon sauce on the side.",
+      "Serve the burgers immediately while the patties and cheese are hot."
     ]
   },
-
   "chefTips": [
-    "Use high-quality ground beef with 20% fat for a juicy burger.",
-    "Chill the patties before cooking to help them hold their shape.",
-    "Rest the cooked patties for a few minutes before assembling to retain their juices.",
-    "Toast the brioche buns lightly for the best texture and flavor."
+    "An 80/20 beef blend gives a juicy patty without needing extra binders.",
+    "Handle the beef gently; overmixing makes the patties dense.",
+    "Cook ground beef to 71°C (160°F); colour alone is not a reliable doneness check.",
+    "Keep raw beef separate from ready-to-eat toppings and wash hands and utensils after handling it."
   ]
 }
