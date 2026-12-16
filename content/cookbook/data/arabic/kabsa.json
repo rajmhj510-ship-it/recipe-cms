@@ -2,12 +2,10 @@
   "id": 114,
   "title": "Kabsa",
   "description": "Kabsa is a traditional Arabic spiced rice dish made with tender chicken or lamb cooked in a rich blend of aromatic spices, tomatoes, and vegetables, served over fragrant basmati rice and garnished with nuts and herbs.",
-
   "category": "Arabic",
-  "time": "90 min",
+  "time": "90 min with chicken; about 2 hr 30 min with lamb",
   "difficulty": "Hard",
   "image": "assets/images/arabic/kabsa.jpg",
-
   "ingredients": [
     {
       "title": "For the Meat",
@@ -26,7 +24,8 @@
         "1 tsp ground cumin",
         "½ tsp ground cloves",
         "½ tsp ground nutmeg",
-        "Salt and black pepper to taste"
+        "Salt and black pepper to taste",
+        "4–5 cups water or unsalted stock, for simmering the meat"
       ]
     },
     {
@@ -64,22 +63,17 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Instructions",
       "steps": [
-        "1. Prepare the Meat:\n• Heat oil/ghee in a large heavy-bottomed pot over medium heat.\n• Sauté onions until golden brown. Add garlic and stir for 1 minute.\n• Add chicken or lamb pieces and sear until lightly browned.\n• Add tomatoes, carrots, bell pepper, Kabsa spice mix, cinnamon, cardamom, loomi, cumin, cloves, nutmeg, salt, and pepper. Cook 5–7 minutes until aromatic.",
-
-        "2. Cook the Rice:\n• In a separate pot, heat ghee/oil and sauté whole spices (cinnamon stick, cloves, cardamom pods, bay leaf) for 1 minute.\n• Add rice and tomato paste, stir to coat grains.\n• Pour in chicken stock or water. Bring to a boil, then reduce heat to low, cover, and simmer 15–20 minutes until rice is tender.",
-
+        "1. Prepare and Cook the Meat:\n• Heat oil or ghee in a large heavy-bottomed pot over medium heat.\n• Sauté onions until golden brown. Add garlic and stir for 1 minute.\n• Add chicken or lamb pieces and sear until lightly browned.\n• Add tomatoes, carrots, bell pepper, Kabsa spice mix, cinnamon, cardamom, loomi, cumin, cloves, nutmeg, salt, and pepper. Cook for 5–7 minutes until aromatic.\n• Add 4–5 cups water or unsalted stock. Cover and simmer until the meat is tender. For chicken, check the thickest pieces reach 74°C (165°F), usually about 25–35 minutes depending on size. For lamb, simmer about 1½–2 hours until fork-tender.\n• Remove the meat and strain the cooking liquid. Measure 4½ cups for the rice, adding water if needed.",
+        "2. Cook the Rice:\n• In a separate pot, heat ghee or oil and sauté the whole spices (cinnamon stick, cloves, cardamom pods, bay leaf) for 1 minute.\n• Add the rice and tomato paste; stir to coat the grains.\n• Pour in the measured 4½ cups of reserved meat stock. Bring to a boil, then reduce heat to low, cover, and simmer 15–20 minutes until the rice is tender.",
         "3. Combine Meat and Rice:\n• Layer cooked rice over the meat in the pot (do not stir).\n• Cover tightly and simmer on very low heat for 10–15 minutes to allow flavors to meld.",
-
         "4. Finish and Serve:\n• Transfer rice to a large serving platter.\n• Place meat on top.\n• Garnish with toasted almonds, pine nuts, fried onions, and parsley.\n• Serve with yogurt or fresh salad."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -89,7 +83,6 @@
       "Serve hot with lemon wedges for extra brightness"
     ]
   },
-
   "chefTips": [
     "Use ghee for a richer, more traditional aroma.",
     "Lightly toast rice in ghee before boiling for deeper flavor.",
