@@ -1,115 +1,18 @@
 {
-  "id": 812,
-  "title": "Gai Thod – Thai Fried Chicken",
-  "description": "Gai Thod is a beloved Thai-style fried chicken featuring deeply marinated, crispy chicken infused with garlic, coriander root, and white pepper. Known for its fragrant crust and juicy interior, this street-food favorite is traditionally served with sticky rice and spicy Nam Jim Jaew dipping sauce for a perfect balance of savory, sweet, spicy, and tangy flavors.",
-  "category": "Thai",
-  "time": "4 hrs 30 min",
-  "difficulty": "Medium",
-  "image": "assets/images/thai/gai-thod.jpg",
-
-  "ingredients": [
-    {
-      "title": "For the Chicken Marinade",
-      "items": [
-        "Chicken drumsticks or mid-joint wings – 1 kg, skin-on and bone-in preferred",
-        "Garlic – 3 tbsp, finely pounded",
-        "Coriander root or stems – 2 tbsp, finely pounded",
-        "White peppercorns – 1 tbsp, freshly ground",
-        "Fish sauce – 2 tbsp",
-        "Light soy sauce – 1 tbsp",
-        "Oyster sauce – 1 tsp",
-        "Palm sugar or regular sugar – 1 tsp",
-        "Salt – ½ tsp"
-      ]
-    },
-    {
-      "title": "For the Crispy Coating",
-      "items": [
-        "Rice flour – 1 cup (for a light, crisp crust)",
-        "Tapioca flour – ¼ cup (for extra crunch)",
-        "Tempura flour – 2 tbsp (optional, for added crispness)",
-        "Baking powder – 1 tsp",
-        "Ground white pepper – 1 tsp",
-        "Salt – 1 tsp"
-      ]
-    },
-    {
-      "title": "For Fried Aromatics",
-      "items": [
-        "Thai shallots – ½ cup, thinly sliced",
-        "Garlic – ½ cup, thinly sliced"
-      ]
-    },
-    {
-      "title": "For Nam Jim Jaew Dipping Sauce (Optional)",
-      "items": [
-        "Toasted rice powder – 2 tbsp",
-        "Tamarind paste – 2 tbsp",
-        "Fish sauce – 2 tbsp",
-        "Palm sugar – 1 tbsp",
-        "Dried chili flakes – 1 tsp",
-        "Fresh cilantro – 2 tbsp, chopped"
-      ]
-    }
+  "id":"804","title":"Gai Thod (Thai Fried Chicken)","description":"Thai-style fried chicken is marinated with garlic, coriander root, white pepper, fish sauce, and soy, then coated in a crisp rice-flour and tapioca crust. Serve with sticky rice and a tangy nam jim jaew dipping sauce.","category":"Thai","time":"1 hr 30 min, plus 2–4 hr marinating","difficulty":"Medium","image":"assets/images/thai/gai-thod.jpg",
+  "ingredients":[
+    {"title":"For the Chicken Marinade","items":["1 kg chicken drumsticks or bone-in thigh pieces","5 garlic cloves, crushed","2 coriander roots or a small handful of coriander stems","1 tsp white peppercorns, crushed","1 tbsp fish sauce","1 tbsp light soy sauce","1 tsp palm or brown sugar"]},
+    {"title":"For the Coating","items":["80 g rice flour","40 g tapioca starch or cornstarch","½ tsp baking powder","½ tsp fine salt","80–100 ml cold water, as needed"]},
+    {"title":"For Frying","items":["Neutral oil, enough for deep-frying"]},
+    {"title":"For Nam Jim Jaew","items":["2 tbsp fish sauce","2 tbsp fresh lime juice","1 tbsp tamarind paste","1 tbsp palm sugar","1 tsp roasted chilli flakes, or to taste","1 tbsp toasted rice powder","1 tbsp finely chopped shallot","1 tbsp chopped fresh cilantro or mint"]}
   ],
-
-  "instruction": [
-    {
-      "title": "Step 1 – Marinating the Chicken",
-      "steps": [
-        "Pound garlic, coriander root, and white peppercorns into a fragrant Thai-style marinade paste.",
-        "Mix the paste with fish sauce, light soy sauce, oyster sauce, sugar, and salt.",
-        "Coat the chicken pieces thoroughly, cover, and refrigerate for at least 4 hours or preferably overnight for deeper flavor."
-      ]
-    },
-    {
-      "title": "Step 2 – Preparing the Coating",
-      "steps": [
-        "Combine rice flour, tapioca flour, tempura flour, baking powder, white pepper, and salt in a large bowl.",
-        "Coat the marinated chicken lightly with the flour mixture just before frying.",
-        "Shake off excess flour to keep the crust crisp and delicate."
-      ]
-    },
-    {
-      "title": "Step 3 – Frying the Aromatics",
-      "steps": [
-        "Heat neutral oil in a wok or deep pot to 160–170°C (320–340°F).",
-        "Fry sliced garlic and shallots until golden and crispy.",
-        "Remove and drain well. Reserve the fried aromatics for topping."
-      ]
-    },
-    {
-      "title": "Step 4 – Frying the Chicken",
-      "steps": [
-        "Increase the oil temperature slightly to 170–175°C (340–350°F).",
-        "Fry chicken in batches, turning occasionally, until golden brown and fully cooked through, about 12–15 minutes depending on size.",
-        "Transfer chicken to a wire rack and allow it to rest to maintain maximum crispness."
-      ]
-    },
-    {
-      "title": "Step 5 – Serving the Gai Thod",
-      "steps": [
-        "Top the fried chicken with crispy garlic and shallots.",
-        "Serve with sticky rice and Nam Jim Jaew dipping sauce.",
-        "Garnish with cucumber slices and fresh herbs for a restaurant-style presentation."
-      ]
-    }
+  "instruction":[
+    {"title":"Marinate the Chicken","steps":["Pound the garlic, coriander root or stems, and white pepper into a coarse paste.","Mix with the fish sauce, soy sauce, and palm sugar.","Rub the marinade over the chicken, cover, and refrigerate for 2–4 hours. Do not marinate at room temperature."]},
+    {"title":"Prepare the Coating","steps":["Mix the rice flour, tapioca starch, baking powder, and salt in a bowl.","Add cold water gradually until the mixture forms a light, loose coating batter. It should cling to the chicken without becoming thick or doughy."]},
+    {"title":"Make the Nam Jim Jaew","steps":["Stir together the fish sauce, lime juice, tamarind paste, and palm sugar until the sugar dissolves.","Mix in the roasted chilli flakes, toasted rice powder, shallot, and cilantro or mint.","Taste and adjust the balance of salty, sour, sweet, and heat. Set aside."]},
+    {"title":"Fry the Chicken","steps":["Heat the oil in a deep, heavy pot to 165–170°C (330–340°F). Do not fill the pot more than halfway.","Dip the marinated chicken pieces in the coating and allow excess batter to drip away.","Fry in small batches, turning occasionally, until golden and cooked through. Smaller pieces may take about 12–15 minutes; larger bone-in pieces may take longer.","Check the thickest part of each piece without touching the bone; chicken must reach 74°C (165°F). Continue frying if needed.","Transfer to a wire rack to drain. Allow the oil to return to temperature between batches."]},
+    {"title":"Serve","steps":["Arrange the fried chicken on a platter.","Serve with sticky rice and nam jim jaew dipping sauce.","Garnish with fresh cilantro if desired."]}
   ],
-
-  "servingSuggestions": {
-    "title": "Serving Suggestions",
-    "items": [
-      "Serve traditionally with Thai sticky rice (khao neow) and a spicy Nam Jim Jaew dipping sauce.",
-      "Pair with Som Tum (Thai green papaya salad) for a classic Thai street-food combination.",
-      "Present on a banana leaf with fresh herbs and cucumber slices for an authentic dining experience."
-    ]
-  },
-
-  "chefTips": [
-    "For maximum crunch, try double frying: cook once at 160°C, rest briefly, then fry again at 180°C before serving.",
-    "The ideal marinade should have a balance of garlic fragrance, white pepper warmth, salty fish sauce, and subtle sweetness.",
-    "Avoid overcrowding the fryer or wok, as temperature drops will make the chicken greasy instead of crisp.",
-    "Rest fried chicken on a rack rather than paper towels to preserve the crispy coating.",
-    "Bone-in, skin-on chicken provides the juiciest texture and deeper flavor."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve hot with sticky rice and nam jim jaew.","Pair with green papaya salad or cucumber relish.","Offer extra lime wedges and fresh herbs."]},
+  "chefTips":["Marinate the chicken in the refrigerator and keep raw chicken separate from ready-to-eat ingredients.","Fry in small batches so the oil temperature stays steady.","Use a thermometer to confirm 74°C (165°F) in the thickest part of each piece.","A wire rack keeps the crust crisp better than stacking chicken on paper towels.","If double-frying, cook the chicken through first, rest briefly, then fry briefly at 180°C (355°F) for extra crispness."]
 }
