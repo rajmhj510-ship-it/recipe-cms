@@ -1,119 +1,116 @@
 {
   "id": "382",
   "title": "Crispy Chicken Strips with Garlic-Herb Aioli",
-  "description": "Crispy golden chicken strips marinated in buttermilk, coated with a light double crust, and served with a rich garlic-herb aioli. Perfect as a Continental appetizer or main course.",
-
+  "description": "Tender chicken strips are marinated in seasoned buttermilk, coated in a crisp flour-and-cornstarch crust, and fried until golden. Serve with a fresh garlic-herb aioli and lemon wedges.",
   "category": "Continental",
-  "time": "35 min",
+  "time": "2 hr 45 min, including 2 hr marinating",
   "difficulty": "Medium",
   "image": "assets/images/continental/crispy-chicken-strips-with-garlic-herb-aioli.jpg",
-
   "ingredients": [
     {
-      "title": "For the Chicken Strips",
+      "title": "For the Chicken and Marinade",
       "items": [
-        "Chicken breast – 600 g (boneless, skinless, cut into 1.5 × 10 cm strips)",
-        "Buttermilk – 200 ml",
-        "Dijon mustard – 1 tbsp",
-        "Garlic powder – 1 tsp",
-        "Onion powder – ½ tsp",
-        "Smoked paprika – 1 tsp",
-        "Salt – 1 tsp",
-        "White pepper – ½ tsp"
+        "600 g boneless, skinless chicken breast, cut into strips about 1.5 cm thick",
+        "200 ml buttermilk",
+        "1 tbsp Dijon mustard",
+        "1 tsp garlic powder",
+        "½ tsp onion powder",
+        "1 tsp smoked or sweet paprika",
+        "1 tsp salt",
+        "½ tsp black or white pepper"
       ]
     },
     {
-      "title": "For the Coating",
+      "title": "For the Crispy Coating",
       "items": [
-        "All-purpose flour – 150 g",
-        "Cornstarch – 50 g",
-        "Baking powder – ½ tsp",
-        "Salt – 1 tsp",
-        "Cracked black pepper – ½ tsp",
-        "Dried thyme – ½ tsp",
-        "Cold sparkling water – as needed (about 100 ml, to create light dredge)"
+        "150 g all-purpose flour",
+        "50 g cornstarch",
+        "½ tsp baking powder",
+        "½ tsp salt",
+        "½ tsp black pepper",
+        "½ tsp dried thyme",
+        "1 egg, beaten",
+        "2 tbsp reserved buttermilk mixture, set aside before adding chicken"
       ]
     },
     {
       "title": "For Frying",
       "items": [
-        "Neutral oil (canola, sunflower, or grapeseed) – for deep frying"
+        "Neutral oil, enough for deep-frying"
       ]
     },
     {
       "title": "For the Garlic-Herb Aioli",
       "items": [
-        "Egg yolks – 2",
-        "Dijon mustard – 1 tsp",
-        "Garlic – 2 cloves, roasted and finely minced",
-        "Lemon juice – 2 tsp",
-        "Olive oil – 120 ml",
-        "Neutral oil – 60 ml",
-        "Fresh parsley – 1 tbsp, finely chopped",
-        "Fresh chives – 1 tbsp, finely chopped",
-        "Salt – to taste"
+        "2 pasteurized egg yolks",
+        "1 tsp Dijon mustard",
+        "2 roasted garlic cloves, mashed",
+        "2 tsp lemon juice",
+        "120 ml light olive oil",
+        "60 ml neutral oil",
+        "1 tbsp finely chopped parsley",
+        "1 tbsp finely chopped chives",
+        "Salt and black pepper, to taste"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Marinate the Chicken",
+      "title": "Marinate the Chicken",
       "steps": [
-        "In a bowl, combine buttermilk, Dijon mustard, garlic powder, onion powder, paprika, salt, and pepper.",
-        "Add chicken strips, coat well, and refrigerate for at least 2 hours (or overnight for maximum tenderness)."
+        "Before adding the chicken, reserve 2 tablespoons of the buttermilk mixture in a separate clean bowl for the coating.",
+        "Add the chicken strips to the remaining buttermilk mixture and turn to coat.",
+        "Cover and refrigerate for at least 2 hours. Do not marinate at room temperature."
       ]
     },
     {
-      "title": "Step 2 – Prepare the Coating",
+      "title": "Prepare the Coating",
       "steps": [
-        "Mix flour, cornstarch, baking powder, salt, pepper, and thyme.",
-        "Remove chicken from marinade; let excess drip off.",
-        "Lightly dredge in dry mixture.",
-        "Dip in a splash of cold sparkling water, then dredge again for a crispy double crust."
+        "Mix the flour, cornstarch, baking powder, salt, pepper, and thyme in a wide shallow bowl.",
+        "Whisk the egg into the reserved clean buttermilk mixture.",
+        "Remove the chicken from the refrigerator. Let excess marinade drip off; discard the marinade that held the raw chicken.",
+        "Dredge each strip in the flour mixture, dip briefly in the reserved egg-buttermilk mixture, then dredge again. Press the coating lightly so it adheres."
       ]
     },
     {
-      "title": "Step 3 – Fry",
+      "title": "Fry the Chicken",
       "steps": [
-        "Heat oil to 175 °C (350 °F).",
-        "Fry strips in small batches for 4–5 minutes, until golden and internal temperature reaches 74 °C (165 °F).",
-        "Drain on paper towel and season lightly with sea salt while hot."
+        "Heat the oil in a deep, heavy pot to 175°C (350°F). Do not fill the pot more than halfway.",
+        "Fry the strips in small batches for about 4–6 minutes, turning as needed, until golden and crisp.",
+        "Check the thickest strip with a food thermometer; chicken must reach 74°C (165°F). Add more cooking time if necessary.",
+        "Transfer to a wire rack to drain. Let the oil return to temperature between batches."
       ]
     },
     {
-      "title": "Step 4 – Make the Garlic-Herb Aioli",
+      "title": "Make the Garlic-Herb Aioli",
       "steps": [
-        "Whisk egg yolks, mustard, garlic, and lemon juice.",
-        "Slowly drizzle in olive and neutral oils, whisking constantly until emulsified.",
-        "Fold in herbs and season with salt.",
-        "Chill until service."
+        "Whisk the pasteurized egg yolks, Dijon mustard, roasted garlic, and lemon juice in a clean bowl.",
+        "Add the olive oil and neutral oil very slowly while whisking continuously until thick and emulsified.",
+        "Stir in the parsley and chives. Season with salt and pepper.",
+        "Cover and refrigerate until serving."
       ]
     },
     {
-      "title": "Step 5 – Plating & Presentation",
+      "title": "Serve",
       "steps": [
-        "Serve chicken strips on a slate or textured plate.",
-        "Place aioli in a small ramekin or squeeze-bottle swirl.",
-        "Garnish with microgreens, smoked paprika dust, and a lemon wedge.",
-        "For a luxury touch: drizzle with truffle oil or serve with a parmesan crisp."
+        "Arrange the hot chicken strips on a serving plate.",
+        "Serve with the chilled garlic-herb aioli, lemon wedges, and a fresh herb salad.",
+        "Keep the aioli separate from the hot chicken so the coating remains crisp."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve hot with Garlic-Herb Aioli.",
-      "Pair with a light herb salad or grilled asparagus.",
-      "Garnish with a lemon wedge for extra freshness."
+      "Serve hot with garlic-herb aioli and lemon wedges.",
+      "Pair with a green salad, grilled asparagus, or roasted vegetables.",
+      "Offer honey mustard or a lemon-yogurt dip as an alternative sauce."
     ]
   },
-
   "chefTips": [
-    "Sparkling water keeps the batter light and airy.",
-    "Double dredge ensures crunch without greasiness.",
-    "Always rest the fried chicken for 2–3 minutes on a rack for oil to drain evenly.",
-    "For a refined twist, pair with a light herb salad or grilled asparagus."
+    "Reserve a clean portion of the buttermilk mixture before it touches raw chicken; never reuse the raw-chicken marinade as a dipping sauce.",
+    "Keep the chicken refrigerated during marinating and confirm 74°C (165°F) at the thickest point.",
+    "Fry in small batches so the oil temperature stays near 175°C (350°F).",
+    "Use pasteurized egg yolks for homemade aioli because the yolks are not cooked. Keep it refrigerated and discard leftovers that have been left at room temperature for more than 2 hours."
   ]
 }
