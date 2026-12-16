@@ -22,7 +22,8 @@
     "test:social-image-assets": "node --experimental-strip-types scripts/test-social-image-assets.mjs",
     "test:public-subscription-removal": "node scripts/test-public-subscription-removal.mjs",
     "test:recipe-image-url": "node --experimental-strip-types scripts/test-recipe-image-url.mjs",
-    "cookbook:audit-index": "node scripts/audit-cookbook-index.mjs"
+    "cookbook:audit-index": "node scripts/audit-cookbook-index.mjs",
+    "cookbook:audit-editorial": "node scripts/audit-cookbook-editorial.mjs"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",
