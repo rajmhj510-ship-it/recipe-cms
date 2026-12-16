@@ -1,90 +1,62 @@
 {
   "id": "307",
   "title": "Fried Eggs",
-  "description": "Fried Eggs are a timeless breakfast favorite featuring perfectly set whites and rich, runny yolks. Cooked gently over low heat with butter or olive oil, they deliver a delicate texture and are ideal for a classic continental breakfast or brunch.",
-
+  "description": "Eggs are gently fried in butter or olive oil until the whites are set and the yolks reach the preferred consistency. Serve immediately with toast, sautéed mushrooms, or a traditional breakfast plate.",
   "category": "Continental",
   "time": "10 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/fried-eggs.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients (per serving)",
       "items": [
-        "2 large free-range eggs",
-        "1 tbsp unsalted butter (or light olive oil for a lighter taste)",
-        "Salt, to taste (preferably flaky sea salt)",
+        "2 large eggs",
+        "1 tbsp unsalted butter or olive oil",
+        "Salt, to taste",
         "Freshly ground black pepper, to taste",
-        "Optional: fresh herbs (chives, parsley, or tarragon)",
-        "Optional: a drizzle of truffle oil for a luxurious touch"
-      ]
-    },
-    {
-      "title": "Equipment",
-      "items": [
-        "Non-stick or well-seasoned stainless steel skillet",
-        "Spatula (preferably thin and flexible)",
-        "Lid for gentle steaming"
+        "Chopped chives or parsley, optional"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "1. Preheat the Pan",
+      "title": "Prepare the Pan and Eggs",
       "steps": [
-        "Place the pan on medium-low heat.",
-        "Add butter and let it melt slowly, forming a thin foam without browning. This ensures gentle cooking."
+        "Place a nonstick or well-seasoned skillet over medium-low heat.",
+        "Add the butter and allow it to melt and foam gently without browning.",
+        "Crack each egg into a small clean bowl first, checking for shell fragments."
       ]
     },
     {
-      "title": "2. Crack and Prepare Eggs",
+      "title": "Fry the Eggs",
       "steps": [
-        "Crack each egg into a small bowl to check for freshness and avoid shell fragments."
+        "Gently slide the eggs into the pan, keeping the yolks intact and leaving space between them.",
+        "Cook over low to medium-low heat until the whites are mostly set, about 2–3 minutes.",
+        "For sunny-side-up eggs with a more fully cooked top, cover the pan for 30–60 seconds to trap steam.",
+        "For over-easy eggs, slide a thin spatula underneath and turn carefully. Cook briefly on the second side."
       ]
     },
     {
-      "title": "3. Cooking the Eggs",
+      "title": "Season and Serve",
       "steps": [
-        "Gently slide the eggs into the pan, keeping yolks intact.",
-        "Cook slowly on low heat for 2–3 minutes for sunny-side-up, until whites are mostly set.",
-        "For a slightly runny yolk with cooked tops, cover with a lid for 30–60 seconds to steam lightly."
-      ]
-    },
-    {
-      "title": "4. Seasoning",
-      "steps": [
-        "Sprinkle salt and freshly cracked black pepper.",
-        "Optional: add finely chopped fresh herbs for aroma and visual appeal."
-      ]
-    },
-    {
-      "title": "5. Finishing Touch",
-      "steps": [
-        "Carefully lift the eggs with a spatula onto a pre-warmed plate.",
-        "Optional: drizzle a few drops of high-quality extra virgin olive oil or truffle oil."
-      ]
-    },
-    {
-      "title": "6. Serving",
-      "steps": [
-        "Serve immediately with toasted artisan bread, sautéed mushrooms, or as part of a continental breakfast plate."
+        "Season with salt and black pepper.",
+        "Transfer carefully to a warm plate and garnish with chopped herbs if desired.",
+        "Serve immediately with toast, sautéed mushrooms, or breakfast potatoes."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve immediately with toasted artisan bread, sautéed mushrooms, or as part of a continental breakfast plate."
+      "Serve with toasted bread, sautéed mushrooms, or grilled tomatoes.",
+      "Add to a continental breakfast plate with potatoes and fresh greens.",
+      "Finish with chopped chives or parsley."
     ]
   },
-
   "chefTips": [
-    "Use fresh, high-quality eggs—this is the most important factor.",
-    "Cook low and slow; high heat makes whites rubbery.",
-    "For restaurant plating, use a ring mold to shape toast or sautéed vegetables elegantly around the eggs.",
-    "Experiment with finishing salts like fleur de sel for that delicate crunch."
+    "Use a moderate-low heat so the whites set gently without becoming rubbery.",
+    "A lid helps cook the top of the white without needing to flip the egg.",
+    "Runny yolks are a personal preference but carry a food-safety risk; use pasteurized eggs for runny preparations, especially for people at higher risk, or cook until both white and yolk are firm.",
+    "Serve immediately for the best texture."
   ]
 }
