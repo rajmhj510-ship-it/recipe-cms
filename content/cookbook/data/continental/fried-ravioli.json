@@ -1,116 +1,125 @@
 {
   "id": "358",
   "title": "Fried Ravioli",
-  "description": "Fried Ravioli is a Continental / Italian-inspired fine dining dish featuring breaded and deep-fried ravioli with an elegant garnish, served with roasted tomato coulis or truffle aioli.",
-
+  "description": "Fresh ricotta-and-spinach ravioli are cooked until just tender, cooled, coated in breadcrumbs, and fried until crisp and golden. Serve as a starter with roasted tomato sauce or a garlic-herb dip.",
   "category": "Continental",
   "time": "1 hr 10 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/fried-ravioli.jpg",
-
   "ingredients": [
     {
-      "title": "For the Ravioli (fresh pasta dough)",
+      "title": "For the Pasta Dough",
       "items": [
-        "250 g Tipo \"00\" flour (or all-purpose flour, sifted)",
-        "2 whole eggs (large, free-range)",
+        "250 g Tipo 00 flour or all-purpose flour",
+        "2 large eggs",
         "1 egg yolk",
         "1 tsp olive oil",
-        "Pinch of sea salt"
+        "A pinch of salt"
       ]
     },
     {
-      "title": "Filling (classic ricotta & spinach)",
+      "title": "For the Ricotta and Spinach Filling",
       "items": [
-        "200 g ricotta cheese (well-drained)",
-        "100 g blanched spinach, finely chopped & squeezed dry",
-        "40 g Parmigiano Reggiano, finely grated",
-        "1 garlic clove, minced",
-        "Fresh nutmeg, finely grated (a pinch)",
-        "Salt & cracked black pepper, to taste"
+        "200 g ricotta, well drained",
+        "100 g spinach, blanched, squeezed dry, and finely chopped",
+        "40 g finely grated Parmesan",
+        "1 garlic clove, finely minced",
+        "A pinch of freshly grated nutmeg",
+        "Salt and black pepper, to taste"
       ]
     },
     {
-      "title": "For Coating & Frying",
+      "title": "For Cooking, Coating, and Frying",
       "items": [
-        "100 g plain flour (seasoned lightly)",
+        "Salted water, for cooking the ravioli",
+        "100 g all-purpose flour",
         "2 large eggs, beaten with 1 tbsp milk",
-        "150 g panko breadcrumbs (for extra crunch)",
-        "50 g fine Italian breadcrumbs (for texture balance)",
-        "1 tsp dried oregano or thyme (optional, mixed into breadcrumbs)",
-        "Sunflower oil or light olive oil (for frying, 170–175°C)"
+        "150 g panko breadcrumbs",
+        "50 g fine breadcrumbs",
+        "1 tsp dried oregano or thyme, optional",
+        "Neutral oil, for deep-frying"
       ]
     },
     {
-      "title": "Garnishes & Accompaniments",
+      "title": "For Serving",
       "items": [
-        "Basil or microgreens",
-        "Shaved Parmigiano Reggiano",
-        "Truffle aioli or roasted tomato coulis (for dipping/sauce)"
+        "Roasted tomato sauce or marinara",
+        "Fresh basil leaves",
+        "Shaved Parmesan"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Prepare Pasta Dough",
+      "title": "Make and Rest the Pasta Dough",
       "steps": [
-        "Make a well in the flour, add eggs, yolk, olive oil, and salt.",
-        "Knead until smooth (10 minutes), wrap in cling film, and rest 30 minutes."
+        "Place the flour on a clean work surface and make a well in the centre.",
+        "Add the eggs, egg yolk, olive oil, and salt. Gradually mix the flour into the eggs until a rough dough forms.",
+        "Knead for about 8–10 minutes until smooth and elastic. Wrap and rest at room temperature for 30 minutes."
       ]
     },
     {
-      "title": "Step 2 – Prepare Filling",
+      "title": "Prepare the Filling",
       "steps": [
-        "Mix ricotta, chopped spinach, Parmesan, garlic, nutmeg, salt, and pepper until smooth.",
-        "Taste and adjust seasoning—must be flavorful but balanced."
+        "Combine the well-drained ricotta, squeezed-dry spinach, Parmesan, garlic, nutmeg, salt, and pepper.",
+        "Mix until evenly combined. The filling should be firm, not watery. Refrigerate until needed."
       ]
     },
     {
-      "title": "Step 3 – Assemble Ravioli",
+      "title": "Shape the Ravioli",
       "steps": [
-        "Roll dough thin (1 mm) using a pasta machine.",
-        "Pipe or spoon filling onto one sheet, cover with another, press edges to seal.",
-        "Cut into ravioli shapes (square or round). Chill 10 minutes to firm up."
+        "Roll the pasta dough into thin sheets, about 1 mm thick, using a pasta machine or rolling pin.",
+        "Place small teaspoons of filling along one sheet, leaving space between each mound.",
+        "Brush lightly with water around the filling, cover with a second sheet, and press out air as you seal the edges.",
+        "Cut into squares or rounds and press the edges firmly closed."
       ]
     },
     {
-      "title": "Step 4 – Breading",
+      "title": "Cook and Cool the Ravioli",
       "steps": [
-        "Dredge each raviolo in seasoned flour → egg wash → breadcrumb mix.",
-        "Rest on a tray for 15 minutes to set coating."
+        "Bring a large pot of salted water to a gentle boil.",
+        "Cook the fresh ravioli in batches for about 2–3 minutes, or until the pasta is just tender and the ravioli float. Avoid a vigorous boil that could break the seams.",
+        "Lift out with a slotted spoon and drain well. Arrange in a single layer on a lightly oiled tray and cool completely.",
+        "Pat the cooled ravioli dry before breading."
       ]
     },
     {
-      "title": "Step 5 – Frying",
+      "title": "Bread the Ravioli",
       "steps": [
-        "Heat oil to 170–175°C.",
-        "Fry in small batches until golden brown (about 2 minutes each).",
-        "Drain on paper towels, season lightly with sea salt."
+        "Set out three shallow dishes: flour, beaten egg, and breadcrumbs mixed with oregano or thyme if using.",
+        "Dredge each cooked raviolo in flour, dip in egg, then coat evenly in breadcrumbs.",
+        "Arrange on a tray and refrigerate for 10–15 minutes so the coating sets."
       ]
     },
     {
-      "title": "Step 6 – Plating (Restaurant Style)",
+      "title": "Fry Until Crisp",
       "steps": [
-        "Swipe or pool tomato coulis / truffle aioli on plate.",
-        "Arrange 3–4 ravioli per portion, slightly stacked.",
-        "Garnish with micro basil, shaved Parmesan, and a drizzle of extra virgin olive oil."
+        "Heat the oil in a deep, heavy pot to 175°C (350°F).",
+        "Fry the ravioli in small batches for about 1–2 minutes, turning as needed, until golden and crisp.",
+        "Drain on a wire rack and season lightly with salt."
+      ]
+    },
+    {
+      "title": "Serve",
+      "steps": [
+        "Serve warm with roasted tomato sauce or marinara for dipping.",
+        "Finish with fresh basil and shaved Parmesan."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve with roasted tomato coulis or truffle aioli.",
-      "Serve as a fine dining starter with 3–5 ravioli per portion."
+      "Serve as a starter with roasted tomato sauce or marinara.",
+      "Garnish with fresh basil and shaved Parmesan.",
+      "Offer a garlic-herb dip as an alternative."
     ]
   },
-
   "chefTips": [
-    "Crisp-Coating Balance: Mix panko with fine breadcrumbs for a refined crunch, not overly rustic.",
-    "Sauce Pairing: A roasted tomato coulis brings acidity; truffle aioli adds luxury. Choose depending on menu style.",
-    "Portioning: Fine dining plating usually features 3–5 ravioli as a starter, not a heavy serving.",
-    "Wine Pairing: A crisp Pinot Grigio or sparkling Prosecco complements beautifully."
+    "Drain ricotta and squeeze the spinach very well so the filling does not make the pasta soggy.",
+    "Seal the ravioli carefully and press out trapped air to reduce splitting during cooking.",
+    "Cook fresh ravioli before breading; frying raw fresh pasta for only a minute or two will not cook it through.",
+    "Cool and dry the cooked ravioli before coating so the breadcrumbs adhere and the oil splatters less.",
+    "Fry in small batches and let the oil return to temperature between batches."
   ]
 }
