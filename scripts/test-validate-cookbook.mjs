@@ -57,6 +57,21 @@ try {
   assert.match(inconsistentIngredientOrder.stderr, /uses name-first formatting/);
   console.log("PASS: ingredient quantity-after-name formatting is flagged for editorial correction.");
 
+  const quantityAfterNameWithoutDash = validate({
+    ...baseRecipe,
+    ingredients: [{ title: "Ingredients", items: ["Salt 1 tbsp", "Garlic 4–5 cloves"] }],
+  });
+  assert.equal(quantityAfterNameWithoutDash.status, 0, quantityAfterNameWithoutDash.stderr);
+  assert.match(quantityAfterNameWithoutDash.stderr, /uses name-first formatting/);
+  console.log("PASS: name-first quantities without punctuation are flagged.");
+
+  const quantityFirst = validate({
+    ...baseRecipe,
+    ingredients: [{ title: "Ingredients", items: ["1 tbsp salt", "4–5 garlic cloves", "Salt, to taste"] }],
+  });
+  assert.equal(quantityFirst.status, 0, quantityFirst.stderr);
+  assert.doesNotMatch(quantityFirst.stderr, /uses name-first formatting/);
+  console.log("PASS: quantity-first and unquantified seasoning entries are accepted.");
   const index = validate([{ category: "Test", file: "data/test.json" }]);
   assert.equal(index.status, 0, index.stderr);
   assert.match(index.stdout, /1 non-recipe\/index JSON files/);
