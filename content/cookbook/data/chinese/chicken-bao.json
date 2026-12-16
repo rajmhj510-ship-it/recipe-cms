@@ -5,7 +5,6 @@
   "time": "2 hr 15 min",
   "difficulty": "Advanced",
   "image": "assets/images/chinese/chicken-bao.jpg",
-
   "ingredients": [
     {
       "title": "Bao Dough (Fluffy Mantou-style Bun)",
@@ -23,7 +22,7 @@
       "title": "Chicken Filling (Umami-rich, aromatic)",
       "items": [
         "400 g boneless chicken thighs, finely diced (or minced)",
-        "50 g napa cabbage, finely chopped, lightly salted, excess water squeezed",
+        "50 g napa cabbage, finely chopped, lightly salted, and squeezed dry",
         "30 g scallions, finely sliced",
         "20 g fresh ginger, minced",
         "15 g garlic, minced",
@@ -38,7 +37,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Make Bao Dough",
@@ -84,7 +82,6 @@
       ]
     }
   ],
-
   "chefTips": [
     "Chicken thigh stays juicy, but either thigh or breast is suitable when the filling reaches 74°C (165°F). Keep raw filling cold and avoid tasting it before cooking.",
     "Always proof twice: first bulk ferment, then shaped proof.",
