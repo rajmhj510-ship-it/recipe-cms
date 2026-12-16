@@ -2,42 +2,39 @@
   "id": "246",
   "title": "Cabbage Salad",
   "description": "Cabbage Salad is a fresh and colorful Chinese-inspired salad combining finely shredded green and purple cabbage, crisp carrots, bell peppers, and spring onions with a savory, tangy, lightly spicy sesame dressing. Toasted sesame seeds and roasted nuts add an elegant crunch, making it a refreshing restaurant-style side dish.",
-
   "category": "Chinese",
   "time": "20 min",
   "difficulty": "Easy",
   "image": "assets/images/chinese/cabbage-salad.jpg",
-
   "ingredients": [
     {
       "title": "For the Salad",
       "items": [
-        "Green cabbage – ½ small head, finely shredded",
-        "Purple cabbage – ½ small head, finely shredded",
-        "Carrots – 2 medium, julienned",
-        "Green onions – 4, thinly sliced diagonally",
-        "Red bell pepper – ½, thinly sliced",
-        "Fresh cilantro leaves – ¼ cup (optional)",
-        "Toasted sesame seeds – 2 tbsp",
-        "Crushed roasted peanuts or cashews – 2 tbsp (optional)"
+        "½ small head green cabbage, finely shredded",
+        "½ small head purple cabbage, finely shredded",
+        "2 medium carrots, julienned",
+        "4 green onions, thinly sliced diagonally",
+        "½ red bell pepper, thinly sliced",
+        "¼ cup fresh cilantro leaves (optional)",
+        "2 tbsp toasted sesame seeds",
+        "2 tbsp crushed roasted peanuts or cashews (optional)"
       ]
     },
     {
       "title": "For the Dressing",
       "items": [
-        "Soy sauce – 3 tbsp",
-        "Rice vinegar – 1 tbsp",
-        "Sesame oil – 1 tbsp",
-        "Sugar – 1 tsp (or honey for subtle sweetness)",
-        "Fresh ginger – 1 tsp, grated",
-        "Garlic – 1 small clove, finely minced",
-        "Chili oil – 1 tsp, or red chili flakes to taste",
-        "Neutral oil – 1–2 tbsp, such as vegetable or canola oil",
-        "Fish sauce – 1 tsp (optional, for extra umami)"
+        "3 tbsp soy sauce",
+        "1 tbsp rice vinegar",
+        "1 tbsp sesame oil",
+        "1 tsp sugar (or honey for subtle sweetness)",
+        "1 tsp fresh ginger, grated",
+        "1 small garlic clove, finely minced",
+        "1 tsp chili oil, or red chili flakes to taste",
+        "1–2 tbsp neutral oil, such as vegetable or canola oil",
+        "1 tsp fish sauce (optional, for extra umami)"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Vegetables",
@@ -76,7 +73,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -86,7 +82,6 @@
       "Add the nuts just before serving so they retain their crisp texture."
     ]
   },
-
   "chefTips": [
     "Use a sharp knife or mandoline to achieve fine, uniform cabbage and carrot slices for better texture and presentation.",
     "Taste the dressing before combining it with the vegetables; it should have a balanced salty, sweet, tangy, and spicy profile.",
