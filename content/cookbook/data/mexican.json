@@ -63,7 +63,7 @@
     "id": 607,
     "title": "Corn Tortillas (Gluten-Free)",
     "category": "Mexican",
-    "file": "data/mexican/corn-tortillas-.json",
+    "file": "data/mexican/corn-tortillas.json",
     "image": "assets/images/mexican/corn-tortillas.jpg",
     "description": "Authentic gluten-free corn tortillas made with masa harina, offering a soft, pliable texture and traditional corn flavor.",
     "time": "50 min",
@@ -237,6 +237,16 @@
     "image": "assets/images/mexican/mushroom-tostadas.jpg",
     "description": "Crispy tostadas topped with savory sautéed mushrooms, creamy lime dressing, queso fresco, and fresh Mexican garnishes.",
     "time": "35 min",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 625,
+    "title": "Mexican Street Corn Salad (Esquites)",
+    "category": "Mexican",
+    "file": "data/mexican/mexican-corn-salad.json",
+    "image": "assets/images/continental/mexican-corn-salad (esquites-style).jpg",
+    "description": "A warm Mexican street-corn salad with charred corn, creamy lime dressing, Cotija, chilli, and cilantro.",
+    "time": "30 min",
     "difficulty": "Easy"
   }
 ]
