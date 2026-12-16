@@ -1,102 +1,87 @@
 {
   "id": "310",
   "title": "Classic French Toast (Pain Perdu)",
-  "description": "Classic French Toast (Pain Perdu) is a timeless French breakfast made by soaking thick slices of brioche or challah in a rich vanilla custard before pan-frying to golden perfection. Crisp on the outside and soft, custardy within, it is elegantly finished with powdered sugar, maple syrup, and seasonal berries.",
-
+  "description": "Thick slices of day-old brioche or challah are dipped in a vanilla-scented egg custard and pan-cooked until golden outside and tender inside. Finish with berries, maple syrup, and a light dusting of icing sugar.",
   "category": "Continental",
-  "time": "20 min",
-  "difficulty": "Medium",
+  "time": "25 min",
+  "difficulty": "Easy",
   "image": "assets/images/continental/classic-french-toast.jpg",
-
   "ingredients": [
     {
-      "title": "For the Custard Base",
+      "title": "For the Custard",
       "items": [
-        "4 slices of brioche or challah (day-old, 1-inch thick)",
+        "4 thick slices day-old brioche or challah (about 2.5 cm thick)",
         "3 large eggs",
-        "120 ml (½ cup) heavy cream",
-        "60 ml (¼ cup) whole milk",
+        "120 ml whole milk",
+        "60 ml cream",
         "1 tbsp caster sugar",
-        "½ tsp pure vanilla extract",
-        "¼ tsp ground cinnamon (optional, for warmth)",
-        "A pinch of fine sea salt"
+        "½ tsp vanilla extract",
+        "¼ tsp ground cinnamon, optional",
+        "A small pinch of salt"
       ]
     },
     {
       "title": "For Cooking",
       "items": [
         "1 tbsp unsalted butter",
-        "1 tsp neutral oil (e.g., grapeseed, canola)"
+        "1 tsp neutral oil"
       ]
     },
     {
-      "title": "For Garnish / Plating",
+      "title": "For Serving",
       "items": [
-        "Powdered sugar, for dusting",
+        "Icing sugar, for dusting",
         "Maple syrup or honey",
-        "Seasonal berries (strawberries, blueberries, raspberries)",
-        "Mint leaves (optional)",
-        "Whipped cream or crème fraîche (optional)"
+        "Fresh seasonal berries",
+        "Mint leaves, optional",
+        "Whipped cream or crème fraîche, optional"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "1. Prepare the Custard",
+      "title": "Make the Custard",
       "steps": [
-        "In a mixing bowl, whisk together eggs, cream, milk, sugar, vanilla, cinnamon, and salt until smooth and slightly frothy.",
-        "Chef's Tip: Strain the mixture through a fine sieve for an extra-silky custard."
+        "Whisk the eggs, milk, cream, sugar, vanilla, cinnamon if using, and salt in a shallow dish until smooth.",
+        "For an especially smooth custard, pass it through a fine sieve."
       ]
     },
     {
-      "title": "2. Soak the Bread",
+      "title": "Soak the Bread",
       "steps": [
-        "Pour the custard into a shallow dish. Lay the brioche slices in it and let them soak for 20–30 seconds per side, just until the bread is saturated but not falling apart.",
-        "Professional Trick: Day-old bread holds shape better and absorbs custard more evenly."
+        "Place the bread slices in the custard one at a time. Turn to coat both sides and allow each slice to absorb the mixture for about 20–30 seconds per side.",
+        "Use day-old bread and avoid soaking so long that the slices become fragile or fall apart."
       ]
     },
     {
-      "title": "3. Preheat the Pan",
+      "title": "Pan-Cook Until Golden",
       "steps": [
-        "Heat a large non-stick skillet or griddle over medium-low heat. Add butter and oil — the oil prevents the butter from burning."
+        "Heat a wide nonstick skillet over medium-low heat. Add the butter and oil.",
+        "Cook the soaked slices in batches for about 3–4 minutes per side, adjusting the heat so the outside browns without burning.",
+        "For thick slices, transfer to a 180°C (350°F) oven for another 4–6 minutes. The custard in the centre should be fully set; for a temperature check, the centre should reach 71°C (160°F)."
       ]
     },
     {
-      "title": "4. Cook to Golden Perfection",
+      "title": "Finish and Serve",
       "steps": [
-        "Place the soaked bread slices onto the pan. Cook for 2–3 minutes per side, or until deep golden brown and slightly crisp on the outside."
-      ]
-    },
-    {
-      "title": "5. Finish in the Oven (Optional, Restaurant Method)",
-      "steps": [
-        "Transfer the toast to a 180°C (350°F) oven for 3–5 minutes to ensure the interior is warm and custardy."
-      ]
-    },
-    {
-      "title": "6. Plate Elegantly",
-      "steps": [
-        "Stack two slices on a pre-warmed plate. Dust lightly with powdered sugar, drizzle with warm maple syrup, and garnish with berries and mint. Add a quenelle of whipped cream or crème fraîche on the side."
+        "Arrange the French toast on warm plates.",
+        "Dust lightly with icing sugar and serve with maple syrup, berries, and whipped cream or crème fraîche if desired.",
+        "Serve immediately while the outside is crisp and the centre is tender."
       ]
     }
   ],
-
   "servingSuggestions": {
-    "title": "Serving Suggestion",
+    "title": "Serving Suggestions",
     "items": [
-      "Serve with:",
-      "Caramelized bananas or berry compote",
-      "Candied nuts",
-      "Espresso or cappuccino on the side for a full Continental brunch experience."
+      "Serve with fresh berries and maple syrup.",
+      "Add caramelized banana or a spoonful of berry compote.",
+      "Pair with coffee or tea for breakfast or brunch."
     ]
   },
-
   "chefTips": [
-    "Chef's Notes",
-    "Flavor Variations:",
-    "Add a splash of Grand Marnier, Cointreau, or dark rum to the custard for a French bistro twist.",
-    "Infuse the milk with a split vanilla bean or orange zest before whisking.",
-    "Texture Tip: The perfect French toast is crisp outside, custardy inside, never soggy."
+    "Day-old brioche or challah absorbs custard while holding its shape better than very fresh bread.",
+    "Cook over moderate heat so the centre has time to set before the outside becomes too dark.",
+    "Use a thermometer for thick slices; the egg custard should reach 71°C (160°F).",
+    "If cooking in batches, keep finished slices warm in a low oven and serve promptly."
   ]
 }
