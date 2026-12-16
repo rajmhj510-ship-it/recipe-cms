@@ -2,56 +2,53 @@
   "id": "245",
   "title": "Dan Dan Noodles",
   "description": "Dan Dan Noodles are a classic Sichuan dish featuring springy Chinese wheat noodles coated in a rich, spicy, nutty sauce made with sesame paste, Sichuan chili oil, black vinegar, and fragrant Sichuan pepper. Topped with savory crispy ground pork, spring onions, peanuts, and sesame seeds, this restaurant-style preparation delivers a layered balance of heat, umami, acidity, and aromatic richness.",
-
   "category": "Chinese",
   "time": "35 min",
   "difficulty": "Medium",
   "image": "assets/images/chinese/dan-dan-noodles.jpg",
-
   "ingredients": [
     {
       "title": "For the Dan Dan Sauce",
       "items": [
-        "Sichuan chili oil – 3 tbsp, preferably with chili sediment",
-        "Sesame paste – 2 tbsp (tahini may be used as a substitute)",
-        "Soy sauce – 2 tbsp",
-        "Chinese black vinegar – 1 tbsp",
-        "Shaoxing wine – 1 tsp",
-        "Sugar – 1 tsp",
-        "White pepper – ½ tsp",
-        "Sichuan peppercorns – 1 tsp, toasted and ground",
-        "Garlic – 1 clove, finely minced",
-        "Fresh ginger – 1 tsp, finely minced"
+        "3 tbsp Sichuan chili oil, preferably with chili sediment",
+        "2 tbsp sesame paste (or tahini)",
+        "2 tbsp soy sauce",
+        "1 tbsp Chinese black vinegar",
+        "1 tsp Shaoxing wine",
+        "1 tsp sugar",
+        "½ tsp white pepper",
+        "1 tsp Sichuan peppercorns, toasted and ground",
+        "1 garlic clove, finely minced",
+        "1 tsp fresh ginger, finely minced"
       ]
     },
     {
       "title": "For the Spicy Meat Topping",
       "items": [
-        "Ground pork – 200 g (7 oz), or ground beef",
-        "Vegetable oil – 1 tbsp",
-        "Soy sauce – 1 tbsp",
-        "Shaoxing wine – 1 tbsp",
-        "Sugar – 1 tsp",
-        "Chili flakes – 1 tsp (optional, for extra heat)"
+        "200 g (7 oz) ground pork or beef",
+        "1 tbsp vegetable oil",
+        "1 tbsp soy sauce",
+        "1 tbsp Shaoxing wine",
+        "1 tsp sugar",
+        "1 tsp chili flakes (optional, for extra heat)"
       ]
     },
     {
       "title": "For the Noodles",
       "items": [
-        "Fresh Chinese wheat noodles – 400 g (14 oz), thin or medium"
+        "400 g (14 oz) fresh Chinese wheat noodles, thin or medium"
       ]
     },
     {
       "title": "For Garnish",
       "items": [
-        "Spring onions – 2–3, finely chopped",
-        "Roasted peanuts – 1 tbsp, crushed",
-        "Sesame seeds – 1 tsp",
-        "Bok choy or spinach – blanched (optional)"
+        "2–3 spring onions, finely chopped",
+        "1 tbsp roasted peanuts, crushed",
+        "1 tsp sesame seeds",
+        "Blanched bok choy or spinach (optional)"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Dan Dan Sauce",
@@ -94,7 +91,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -104,7 +100,6 @@
       "Serve with additional Sichuan chili oil at the table for guests who prefer more heat."
     ]
   },
-
   "chefTips": [
     "Use homemade Sichuan chili oil when possible; infusing the oil with chili flakes, garlic, and Sichuan peppercorns gives superior depth.",
     "Toast Sichuan peppercorns lightly before grinding to maximize their citrusy aroma and characteristic numbing sensation.",
