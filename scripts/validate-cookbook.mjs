@@ -81,12 +81,13 @@ function validateImage(image, file) {
 }
 
 function validateIngredientFormatting(recipe, label) {
-  const quantityAfterName = /^[A-Za-z][^–—:]{0,80}\s+[–—:]\s*(?:\d|[¼½¾⅓⅔⅛⅜⅝⅞]|to taste\b|as needed\b|as required\b|for (?:serving|garnish|frying|cooking)\b|a pinch\b|a few\b|a handful\b)/i;
+  const quantityAfterName = /^[\p{L}][^–—:]{0,80}?(?:\s*[–—:,]\s*|\s+)(?=(?:\d+(?:[.,]\d+)?(?:\s*[-–]\s*\d+(?:[.,]\d+)?)?|\d+\s+\d+\/\d+|\d+\/\d+|[¼½¾⅓⅔⅛⅜⅝⅞])(?:\s|$))/iu;
+  const amountPhraseAfterName = /^[\p{L}][^–—:]{0,80}\s+[–—:]\s*(?:to taste\b|as needed\b|as required\b|for (?:serving|garnish|frying|cooking)\b|a pinch\b|a few\b|a handful\b)/i;
 
   (recipe.ingredients ?? []).forEach((section, sectionIndex) => {
     if (!section || !Array.isArray(section.items)) return;
     section.items.forEach((item, itemIndex) => {
-      if (typeof item === "string" && quantityAfterName.test(item.trim())) {
+      if (typeof item === "string" && (quantityAfterName.test(item.trim()) || amountPhraseAfterName.test(item.trim()))) {
         warnings.push(
           `${label}: ingredient ${sectionIndex + 1}.${itemIndex + 1} uses name-first formatting ("${item}"); use quantity-first formatting (for example, "1 tbsp salt").`,
         );
