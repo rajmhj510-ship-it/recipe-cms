@@ -1,111 +1,102 @@
 {
   "id": "369",
   "title": "Chicken Cordon Bleu",
-  "description": "A classic Continental dish featuring tender chicken breast stuffed with ham and Swiss cheese, coated in crisp breadcrumbs, and served with a rich Mornay or Dijon cream sauce.",
-
+  "description": "Chicken breasts are filled with cooked ham and Swiss-style cheese, rolled, breaded, and cooked until crisp and golden. Serve with a simple creamy Mornay-style sauce, lemon, and vegetables.",
   "category": "Continental",
   "time": "60 min",
-  "difficulty": "Professional",
+  "difficulty": "Medium",
   "image": "assets/images/continental/chicken-cordon-bleu.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken",
       "items": [
-        "Boneless chicken breasts – 4 pieces (about 180–200 g each)",
-        "Salt – to taste",
-        "White pepper – to taste",
-        "Dijon mustard – 2 tbsp (optional but recommended)",
-        "Sliced cooked ham – 4 slices (thin, good quality)",
-        "Swiss cheese (Emmental or Gruyère preferred) – 4 slices",
-        "All-purpose flour – ½ cup",
-        "Eggs – 2, beaten",
-        "Breadcrumbs (fine, preferably panko or fresh white) – 1 cup",
-        "Oil for shallow frying – as required",
-        "Butter – 1 tbsp (for richness during frying)"
+        "4 boneless, skinless chicken breasts (about 150–180 g each)",
+        "4 thin slices cooked ham",
+        "4 slices Swiss cheese, Emmental, or Gruyère",
+        "1 tbsp Dijon mustard, optional",
+        "Salt and white pepper, to taste",
+        "½ cup all-purpose flour",
+        "2 large eggs, beaten",
+        "1–1½ cups fine breadcrumbs or panko",
+        "Neutral oil, for shallow-frying"
       ]
     },
     {
-      "title": "For the Sauce (Classic Mornay or Dijon Cream Sauce)",
+      "title": "For the Mornay-Style Sauce",
       "items": [
-        "Unsalted butter – 2 tbsp",
-        "All-purpose flour – 2 tbsp",
-        "Milk – 1 cup, warm",
-        "Grated Gruyère or Parmesan cheese – 2 tbsp",
-        "Dijon mustard – 1 tsp",
-        "Salt & white pepper – to taste",
-        "Lemon juice – a few drops (optional, to brighten the flavor)"
+        "30 g unsalted butter",
+        "25 g all-purpose flour",
+        "250 ml milk, warmed",
+        "40 g finely grated Gruyère or Parmesan",
+        "1 tsp Dijon mustard, optional",
+        "Salt and white pepper, to taste",
+        "A few drops of lemon juice, optional"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Prepare the Chicken",
+      "title": "Prepare the Chicken",
       "steps": [
-        "Place each chicken breast between two sheets of plastic wrap or parchment paper.",
-        "Gently pound to an even thickness of about 1 cm (½ inch).",
-        "Season both sides with salt and white pepper.",
-        "Lightly brush one side with Dijon mustard."
+        "Place each chicken breast between two sheets of food-safe wrap or baking paper. Gently pound to an even thickness of about 6–8 mm.",
+        "Season both sides lightly with salt and white pepper. Spread a thin layer of Dijon mustard on the side that will hold the filling, if using.",
+        "Lay one slice of ham and one slice of cheese on each breast, leaving a small border around the edges."
       ]
     },
     {
-      "title": "Step 2 – Assemble",
+      "title": "Roll and Chill",
       "steps": [
-        "Lay a slice of ham and a slice of cheese over each flattened chicken breast.",
-        "Roll tightly like a roulade, tucking the ends to seal the filling.",
-        "Secure with toothpicks or wrap tightly in cling film and chill for 20–30 minutes to firm up."
+        "Fold the sides of each breast over the filling, then roll tightly into a compact parcel. Keep the ham and cheese enclosed.",
+        "Place seam-side down on a tray, cover, and refrigerate for 20–30 minutes to help the parcels hold their shape.",
+        "Remove any toothpicks or wrap before breading if used to secure the rolls."
       ]
     },
     {
-      "title": "Step 3 – Breading",
+      "title": "Bread the Chicken",
       "steps": [
-        "Dredge each roll lightly in flour, shaking off excess.",
-        "Dip in beaten egg, then coat evenly with breadcrumbs.",
-        "Chill again for 10–15 minutes to set the coating (ensures crispness)."
+        "Set out three shallow bowls: flour, beaten eggs, and breadcrumbs.",
+        "Dredge each chilled parcel in flour and shake off excess. Dip in egg, then coat thoroughly in breadcrumbs.",
+        "For a thicker crust, repeat the egg and breadcrumb coating. Refrigerate for 10 minutes so the coating adheres."
       ]
     },
     {
-      "title": "Step 4 – Frying & Finishing",
+      "title": "Cook the Chicken",
       "steps": [
-        "Heat oil and butter in a pan over medium heat.",
-        "Shallow-fry each roll until golden brown on all sides.",
-        "Transfer to a baking tray and finish in a preheated oven at 180°C (350°F) for 10–12 minutes, ensuring the internal cheese melts and the chicken is cooked through (core temp: 74°C / 165°F).",
-        "Rest for 5 minutes before slicing."
+        "Heat a shallow layer of oil in a heavy pan over medium heat. Brown the parcels on all sides, turning carefully, until the coating is golden.",
+        "Transfer to a rack set over a baking tray and bake at 180°C (350°F) for about 10–15 minutes, depending on thickness.",
+        "Check the thickest part of each chicken parcel with a food thermometer. The chicken must reach 74°C (165°F). Rest for 5 minutes before slicing."
       ]
     },
     {
-      "title": "Step 5 – Sauce Preparation",
+      "title": "Make the Sauce",
       "steps": [
-        "Melt butter in a small saucepan, add flour, and cook for 1 minute without browning.",
-        "Gradually whisk in warm milk until smooth and thickened.",
-        "Add cheese, mustard, salt, and pepper.",
-        "Finish with a few drops of lemon juice for brightness."
+        "While the chicken bakes, melt the butter in a small saucepan over medium-low heat.",
+        "Whisk in the flour and cook for about 1–2 minutes without browning.",
+        "Gradually whisk in the warm milk. Simmer gently for 4–5 minutes, stirring, until smooth and thickened.",
+        "Remove from the heat and stir in the grated cheese and Dijon mustard if using. Season with salt, white pepper, and a few drops of lemon juice."
       ]
     },
     {
-      "title": "Step 6 – Plating & Presentation",
+      "title": "Serve",
       "steps": [
-        "Slice the Chicken Cordon Bleu diagonally to reveal the cheese and ham layers.",
-        "Nap (not drown) with Mornay or Dijon cream sauce.",
-        "Garnish with microgreens or finely chopped parsley.",
-        "Serve with buttered vegetables, mashed potatoes, or a light garden salad."
+        "Slice the rested chicken parcels diagonally to show the ham and cheese filling.",
+        "Spoon a little warm sauce alongside or over the chicken.",
+        "Serve with buttered vegetables, mashed potatoes, or a crisp green salad."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve with buttered vegetables, mashed potatoes, or a light garden salad.",
-      "Serve immediately while the cheese is hot and melted.",
-      "Pair with a crisp green salad for a balanced meal."
+      "Serve with mashed potatoes or buttered seasonal vegetables.",
+      "Add a crisp green salad and lemon wedges to balance the rich filling.",
+      "Keep extra Mornay-style sauce on the side so the breadcrumb coating stays crisp."
     ]
   },
-
   "chefTips": [
-    "Use Gruyère or Emmental for an authentic nutty melt; mozzarella can be used for a milder flavor.",
-    "Chilling before frying helps retain shape and prevent cheese leakage.",
-    "For a lighter version, bake entirely in the oven after brushing with melted butter."
+    "Use thin, even chicken cutlets so the parcels cook evenly without over-browning.",
+    "Seal the filling fully inside the chicken; exposed cheese can leak during cooking.",
+    "Use a thermometer to confirm the chicken reaches 74°C (165°F). Color alone is not a reliable doneness check.",
+    "Allow the chicken to rest briefly before slicing so the hot cheese settles."
   ]
 }
