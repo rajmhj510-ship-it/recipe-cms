@@ -2,8 +2,8 @@
   "id": "223",
   "title": "Bok Choy with Black Mushrooms",
   "category": "Chinese",
-  "time": "",
-  "difficulty": "",  
+  "time": "20 min active + 30–45 min mushroom soaking",
+  "difficulty": "Easy",  
   "image": "assets/images/chinese/bok-choy-black-mushrooms.jpg",
  
   "ingredients": [
@@ -34,7 +34,7 @@
     {
       "title": "1. Rehydrate Mushrooms",
       "steps": [
-        "Soak dried black mushrooms in warm water for 30–45 minutes until soft.",
+        "Soak dried shiitake mushrooms in hot water for 30–45 minutes until fully softened. Keep the bowl covered while soaking.",
         "Remove stems and slice if large. Reserve soaking liquid, strain and keep for sauce."
       ]
     },
@@ -43,7 +43,7 @@
       "steps": [
         "Bring a pot of water to boil, add a pinch of salt.",
         "Blanch bok choy for 30–45 seconds until bright green and tender-crisp.",
-        "Immediately transfer to ice water to stop cooking. Drain and set aside."
+        "Drain well and set aside. An ice bath is optional; if used, use clean potable ice water and drain thoroughly."
       ]
     },
     {
@@ -79,8 +79,8 @@
   ],
   "chefTips": [
     "Use baby bok choy for a tender texture and elegant presentation.",
-    "Ensure high heat stir-frying to preserve color and crunch.",
-    "Mushroom soaking liquid can be used to enhance the umami depth of the sauce.",
+    "Use a hot wok and cook in batches if needed; avoid overcrowding so the bok choy stays crisp rather than steaming.",
+    "For extra umami, strain the mushroom soaking liquid through a fine sieve or coffee filter and use a little in the sauce; discard any grit.",
     "For a luxury version, drizzle a few drops of sesame oil or add a touch of Shaoxing wine while stir-frying."
   ]
 }

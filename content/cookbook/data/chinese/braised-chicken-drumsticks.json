@@ -2,8 +2,8 @@
   "id": 216,
   "title": "Braised Chicken Drumsticks",
   "category": "Chinese",
-  "time": "45 min",
-  "difficulty": "",
+  "time": "1 hr 15 min, plus 30 min marinating",
+  "difficulty": "Medium",
   "image": "assets/images/chinese/braised-chicken-drumsticks.jpg",
 
   "ingredients": [
@@ -52,7 +52,7 @@
       "steps": [
         "Pat chicken drumsticks dry.",
         "Mix marinade ingredients in a bowl, coat the drumsticks evenly.",
-        "Marinate for at least 30 minutes (overnight in the fridge for deeper flavor)."
+        "Cover and marinate for 30 minutes in the refrigerator, or up to overnight. Do not marinate at room temperature."
       ]
     },
     {
@@ -74,7 +74,7 @@
       "steps": [
         "Return drumsticks to the pan.",
         "Add light soy sauce, dark soy sauce, oyster sauce, and water/chicken stock.",
-        "Bring to a boil, then reduce to low heat. Cover and simmer for 25–30 minutes, turning occasionally."
+        "Bring to a boil, then reduce to a gentle simmer. Cover and cook for 25–35 minutes, turning occasionally, until the thickest part of each drumstick reaches 74°C (165°F) without touching the bone."
       ]
     },
     {
@@ -97,7 +97,7 @@
   "chefTips": [
     "Use bone-in chicken: Gives better flavor and moistness.",
     "Caramelize sugar properly: Adds depth of color and a subtle sweetness.",
-    "Low and slow braising: Ensures tender, juicy meat.",
+    "Braise gently until the thickest part of each drumstick reaches 74°C (165°F); timing varies with size. A food thermometer is more reliable than appearance.",
     "Finish with sesame oil: Adds that signature Chinese aroma.",
     "Optional: Add a few dried chili peppers or star anise during braising for aromatic complexity."
   ]

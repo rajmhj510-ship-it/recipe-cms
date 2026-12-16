@@ -2,7 +2,7 @@
   "id": 219,
   "title": "Chicken Bao",
   "category": "Chinese",
-  "time": "",
+  "time": "2 hr 15 min",
   "difficulty": "Advanced",
   "image": "assets/images/chinese/chicken-bao.jpg",
 
@@ -43,7 +43,7 @@
     {
       "title": "Make Bao Dough",
       "steps": [
-        "Dissolve yeast and sugar in warm water. Rest 5 minutes until foamy.",
+        "Stir yeast and sugar into warm water (about 38–40°C / 100–104°F). Rest 5–10 minutes; instant yeast may not foam noticeably, so check that it is within date.",
         "In a mixer bowl, combine flour, yeast mixture, oil, salt. Knead 8–10 min until smooth.",
         "Cover and proof in warm area 60–90 min until doubled.",
         "Punch down, knead briefly, rest 10 min.",
@@ -53,7 +53,7 @@
     {
       "title": "Prepare Chicken Filling",
       "steps": [
-        "Mix all filling ingredients in a bowl until tacky (stir in one direction for texture).",
+        "Mix the raw chicken with the remaining filling ingredients until tacky, keeping it refrigerated until assembly. Wash hands, utensils, and surfaces after handling raw chicken.",
         "Chill mixture for 20–30 minutes for easier handling."
       ]
     },
@@ -71,8 +71,8 @@
       "title": "Steaming",
       "steps": [
         "Prepare a bamboo steamer lined with parchment or cabbage leaves.",
-        "Steam over medium-high heat 12–14 min.",
-        "Turn off heat, rest 2 min before opening lid (prevents collapse)."
+        "Steam over steadily boiling water for 15–18 minutes, depending on bun size and steamer load. Check a bun from the center: the chicken filling must reach 74°C (165°F). If not, continue steaming and recheck.",
+        "Turn off the heat and rest 2 minutes before opening the lid gradually to reduce sudden temperature changes."
       ]
     },
     {
@@ -86,7 +86,7 @@
   ],
 
   "chefTips": [
-    "Use chicken thigh for succulence. Breast dries out.",
+    "Chicken thigh stays juicy, but either thigh or breast is suitable when the filling reaches 74°C (165°F). Keep raw filling cold and avoid tasting it before cooking.",
     "Always proof twice: first bulk ferment, then shaped proof.",
     "Don’t overfill; balance bun-to-filling ratio.",
     "Control steaming heat – medium-high prevents bursting."
