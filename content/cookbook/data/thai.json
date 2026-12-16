@@ -80,26 +80,6 @@
     "difficulty": "Medium"
   },
   {
-    "id": 809,
-    "title": "Fresh Thai Spring Rolls",
-    "category": "Thai",
-    "file": "data/thai/fresh-thai-spring-rolls.json",
-    "image": "assets/images/thai/fresh-thai-spring-rolls.jpg",
-    "description": "Fresh rice paper rolls packed with crisp vegetables, herbs, and served with flavorful dipping sauce.",
-    "time": "35 min",
-    "difficulty": "Easy"
-  },
-  {
-    "id": 810,
-    "title": "Hokkien Mee",
-    "category": "Thai",
-    "file": "data/thai/hokkien-mee.json",
-    "image": "assets/images/thai/hokkien-mee.jpg",
-    "description": "Thick yellow noodles stir-fried with seafood, vegetables, and a rich savory soy-based sauce.",
-    "time": "25 min",
-    "difficulty": "Medium"
-  },
-  {
     "id": 811,
     "title": "Tofu Larb",
     "category": "Thai",
@@ -117,6 +97,46 @@
     "image": "assets/images/thai/khao-soi-kai.jpg",
     "description": "Northern Thai coconut curry noodle soup topped with tender chicken and crispy fried noodles.",
     "time": "60 min",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 813,
+    "title": "Gai Pad Khing (Thai Ginger Chicken Stir-Fry)",
+    "category": "Thai",
+    "file": "data/thai/gai-pad-khing.json",
+    "image": "assets/images/thai/gai-pad-khing.jpg",
+    "description": "A Thai chicken stir-fry with fresh ginger, mushrooms, onion, peppers, and savoury sauce.",
+    "time": "30 min",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 814,
+    "title": "Gai Thod (Thai Fried Chicken)",
+    "category": "Thai",
+    "file": "data/thai/gai-thod.json",
+    "image": "assets/images/thai/gai-thod.jpg",
+    "description": "Thai fried chicken marinated with garlic, coriander root, white pepper, fish sauce, and soy.",
+    "time": "1 hr 30 min + 2–4 hr marinating",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 815,
+    "title": "Khao Moo Daeng (Thai Red BBQ Pork with Rice)",
+    "category": "Thai",
+    "file": "data/thai/khao-moo-daeng.json",
+    "image": "assets/images/thai/khao-moo-daeng.jpg",
+    "description": "Thai red barbecue pork served over jasmine rice with red gravy, cucumber, and hard-cooked egg.",
+    "time": "1 hr 15 min + 6–12 hr marinating",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 816,
+    "title": "Red Curry Paste (Nam Prik Gaeng Daeng)",
+    "category": "Thai",
+    "file": "data/thai/red-curry-paste.json",
+    "image": "assets/images/thai/thai-red-curry-paste-recipe.jpg",
+    "description": "A Thai red curry paste made with dried chillies, lemongrass, galangal, garlic, shallots, toasted spices, and shrimp paste.",
+    "time": "35 min",
     "difficulty": "Medium"
   }
 ]
