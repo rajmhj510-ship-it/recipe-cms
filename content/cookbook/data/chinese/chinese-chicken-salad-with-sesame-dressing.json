@@ -2,53 +2,50 @@
   "id": "247",
   "title": "Chinese Chicken Salad with Sesame Dressing",
   "description": "Chinese Chicken Salad with Sesame Dressing is a fresh, colorful restaurant-style salad featuring tender poached chicken, crisp mixed greens, shredded cabbage, carrots, cucumber, and bell peppers. A fragrant sesame dressing brings together savory soy sauce, tangy rice vinegar, toasted sesame oil, ginger, garlic, and a touch of sweetness, while toasted nuts and sesame seeds add satisfying crunch.",
-
   "category": "Chinese",
   "time": "35 min",
   "difficulty": "Easy",
   "image": "assets/images/chinese/chinese-chicken-salad-with-sesame-dressing.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken",
       "items": [
-        "Boneless, skinless chicken breasts – 2",
-        "Salt – 1 tsp",
-        "White pepper – ½ tsp",
-        "Sesame oil – 1 tsp",
-        "Water – 2 cups, for poaching"
+        "2 boneless, skinless chicken breasts",
+        "1 tsp salt",
+        "½ tsp white pepper",
+        "1 tsp sesame oil",
+        "2 cups water, for poaching"
       ]
     },
     {
       "title": "For the Salad",
       "items": [
-        "Mixed greens – 4 cups (romaine, napa cabbage, frisée)",
-        "Red cabbage – 1 cup, shredded",
-        "Carrots – 1 cup, shredded",
-        "Cucumber – 1 small, julienned",
-        "Red bell pepper – 1, thinly sliced",
-        "Green onions – 2, finely sliced",
-        "Fresh cilantro – ¼ cup, chopped (optional)",
-        "Toasted sliced almonds or cashews – ¼ cup",
-        "Toasted sesame seeds – 1 tbsp"
+        "4 cups mixed greens (romaine, napa cabbage, or frisée)",
+        "1 cup shredded red cabbage",
+        "1 cup shredded carrots",
+        "1 small cucumber, julienned",
+        "1 red bell pepper, thinly sliced",
+        "2 green onions, finely sliced",
+        "¼ cup fresh cilantro, chopped (optional)",
+        "¼ cup toasted sliced almonds or cashews",
+        "1 tbsp toasted sesame seeds"
       ]
     },
     {
       "title": "For the Sesame Dressing",
       "items": [
-        "Soy sauce – 3 tbsp",
-        "Rice vinegar – 2 tbsp",
-        "Sesame oil – 1 tbsp, toasted if available",
-        "Vegetable or neutral oil – 1 tbsp",
-        "Honey or sugar – 1 tbsp",
-        "Fresh ginger – 1 tsp, grated",
-        "Garlic – 1 clove, minced",
-        "Chili oil – 1 tsp (optional)",
-        "Mayonnaise or Greek yogurt – 2 tbsp (optional, for a creamy version)"
+        "3 tbsp soy sauce",
+        "2 tbsp rice vinegar",
+        "1 tbsp sesame oil, toasted if available",
+        "1 tbsp vegetable or neutral oil",
+        "1 tbsp honey or sugar",
+        "1 tsp fresh ginger, grated",
+        "1 garlic clove, minced",
+        "1 tsp chili oil (optional)",
+        "2 tbsp mayonnaise or Greek yogurt (optional, for a creamy version)"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Poaching the Chicken",
@@ -108,7 +105,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -118,7 +114,6 @@
       "For a more substantial meal, add crispy wonton strips or extra roasted cashews."
     ]
   },
-
   "chefTips": [
     "Poach the chicken at a gentle simmer rather than a rolling boil to keep the meat tender and juicy.",
     "Use an instant-read thermometer to ensure the chicken reaches 165°F (74°C) without overcooking.",
