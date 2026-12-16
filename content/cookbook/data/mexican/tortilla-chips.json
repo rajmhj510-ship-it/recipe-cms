@@ -1,73 +1,14 @@
 {
-  "id": "608",
-  "title": "Homemade Tortilla Chips (Totopos)",
-  "description": "Totopos are traditional Mexican tortilla chips made by frying corn tortillas until crisp and golden. Freshly made tortilla chips offer superior flavor and texture, making them perfect for serving with salsa, guacamole, queso fundido, or your favorite Mexican dips.",
-
-  "category": "Mexican",
-  "time": "40 min",
-  "difficulty": "Easy–Intermediate",
-  "image": "assets/images/mexican/tortilla-chips.jpg",
-
-  "ingredients": [
-    {
-      "title": "Ingredients",
-      "items": [
-        "Fresh corn tortillas (day-old preferred for better crisping) – 12",
-        "Neutral oil (corn, canola, or peanut) – 1½–2 cups, for frying",
-        "Fine sea salt – 1 tsp (or more, to taste)",
-        "Optional seasoning: smoked paprika, chili powder, or lime zest"
-      ]
-    }
+  "id":"608","title":"Homemade Tortilla Chips (Totopos)","description":"Totopos are crisp Mexican corn tortilla chips cut into wedges and fried until golden, then lightly salted while hot. They are ideal with salsa, guacamole, queso, or as the base for chilaquiles and nachos.","category":"Mexican","time":"35 min","difficulty":"Easy","image":"assets/images/mexican/tortilla-chips.jpg",
+  "ingredients":[{"title":"For the Totopos","items":["12 corn tortillas, preferably a day old","Neutral oil, enough for shallow or deep-frying","1 tsp fine sea salt, or to taste","½ tsp chilli powder or smoked paprika, optional","A little finely grated lime zest, optional"]}
   ],
-
-  "instruction": [
-    {
-      "title": "Step 1 – Prepare Tortillas",
-      "steps": [
-        "Cut each tortilla into 6 even wedges (triangular pieces).",
-        "Leave uncovered for 30–60 minutes to slightly dry—this helps achieve a crispier chip."
-      ]
-    },
-    {
-      "title": "Step 2 – Heat the Oil",
-      "steps": [
-        "In a heavy-bottomed pot or cast-iron skillet, heat oil to 175–180°C (350–360°F).",
-        "Test by dipping a tortilla piece: it should bubble immediately but not burn."
-      ]
-    },
-    {
-      "title": "Step 3 – Fry in Batches",
-      "steps": [
-        "Add a handful of tortilla wedges (do not overcrowd).",
-        "Fry 2–3 minutes, turning once, until golden and crisp."
-      ]
-    },
-    {
-      "title": "Step 4 – Drain & Season",
-      "steps": [
-        "Remove chips with a slotted spoon, place on a paper towel-lined tray.",
-        "Immediately sprinkle with fine sea salt (and optional spices)."
-      ]
-    },
-    {
-      "title": "Step 5 – Serve",
-      "steps": [
-        "Serve warm with salsa roja, guacamole, or queso fundido.",
-        "Can be stored in an airtight container for up to 2 days, but best enjoyed fresh."
-      ]
-    }
+  "instruction":[
+    {"title":"Prepare the Tortillas","steps":["Cut each tortilla into 6 even wedges.","If the tortillas are very fresh and moist, spread the wedges in a single layer and air-dry for 15–20 minutes."]},
+    {"title":"Heat the Oil","steps":["Pour oil into a heavy saucepan to a depth of about 4–5 cm, ensuring the pot is no more than half full.","Heat to 175–180°C (350–355°F). Use a thermometer for accuracy."]},
+    {"title":"Fry in Batches","steps":["Add a small handful of tortilla wedges without overcrowding the pot.","Fry for about 1–2 minutes, turning once, until crisp and lightly golden.","Transfer to a wire rack set over a tray to drain. Allow the oil to return to temperature between batches."]},
+    {"title":"Season and Cool","steps":["While the chips are still warm, sprinkle with salt and chilli powder or smoked paprika if using.","Add a little lime zest if desired; avoid fresh lime juice because it softens the chips.","Cool completely before storing."]},
+    {"title":"Serve or Store","steps":["Serve with salsa roja, salsa verde, guacamole, or queso fundido.","Once completely cool, store in an airtight container at room temperature for up to 3 days."]}
   ],
-
-  "servingSuggestions": {
-    "title": "Serving Suggestions",
-    "items": [
-      "Serve warm with salsa roja, guacamole, or queso fundido.",
-      "Enjoy alongside tacos, burritos, fajitas, or Mexican appetizers.",
-      "Use as a crunchy topping for soups, salads, or chilaquiles."
-    ]
-  },
-
-  "chefTips": [
-    "For restaurant-level flavor, lightly squeeze fresh lime juice over the hot chips before salting, or dust with a mix of salt + chili powder."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve with salsa roja, salsa verde, guacamole, or queso fundido.","Enjoy alongside tacos, burritos, and Mexican appetizers.","Use as a crunchy topping for soups, salads, or chilaquiles."]},
+  "chefTips":["Day-old tortillas contain less moisture and tend to crisp more easily.","Maintain the oil near 175–180°C (350–355°F); too cool makes greasy chips, while too hot browns them before they crisp.","Drain on a wire rack rather than stacking on paper towels, which can trap steam.","Season while warm so the salt adheres, then cool fully before storing."]
 }

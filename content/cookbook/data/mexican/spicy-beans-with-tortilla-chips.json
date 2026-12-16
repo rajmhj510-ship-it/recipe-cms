@@ -1,98 +1,15 @@
 {
-  "id": "615",
-  "title": "Spicy Beans with Tortilla Chips",
-  "description": "Spicy Beans with Tortilla Chips is a hearty Mexican appetizer featuring creamy, smoky black beans served with crispy homemade tortilla chips and topped with queso fresco, avocado, cilantro, and sour cream. Perfect for sharing as a snack or starter.",
-
-  "category": "Mexican",
-  "time": "30 min",
-  "difficulty": "Easy",
-  "image": "assets/images/mexican/spicy-beans-with-tortilla-chips.jpg",
-
-  "ingredients": [
-    {
-      "title": "For the Beans",
-      "items": [
-        "Cooked black beans (or 1 can, drained & rinsed) – 2 cups",
-        "Small onion, finely diced – 1",
-        "Garlic cloves, minced – 2",
-        "Small jalapeño, finely chopped (remove seeds for milder heat) – 1",
-        "Smoked paprika – ½ tsp",
-        "Cumin – ½ tsp",
-        "Chipotle chili powder – ¼ tsp (optional, for smoky heat)",
-        "Tomato paste – 1 tbsp",
-        "Vegetable or chicken stock – ½ cup",
-        "Olive oil – 1 tbsp",
-        "Salt & freshly ground black pepper – to taste",
-        "Juice of ½ lime"
-      ]
-    },
-    {
-      "title": "For the Toppings",
-      "items": [
-        "Crumbled queso fresco or Cotija cheese – ½ cup",
-        "Chopped fresh cilantro – ¼ cup",
-        "Sour cream or Mexican crema – ¼ cup",
-        "Small avocado, diced – 1",
-        "Small red onion, thinly sliced – 1",
-        "Fresh lime wedges – 1–2"
-      ]
-    },
-    {
-      "title": "For the Tortilla Chips",
-      "items": [
-        "Corn tortillas, cut into triangles – 6–8",
-        "Vegetable oil – 2–3 tbsp",
-        "Salt – to taste"
-      ]
-    }
+  "id":"615","title":"Spicy Black Beans with Tortilla Chips","description":"Creamy black beans simmered with onion, garlic, jalapeño, tomato paste, and smoky spices are served with crisp homemade tortilla chips. Finish with queso fresco, avocado, cilantro, and crema for a shareable Mexican-inspired starter or light meal.","category":"Mexican","time":"35 min","difficulty":"Easy","image":"assets/images/mexican/spicy-beans-with-tortilla-chips.jpg",
+  "ingredients":[
+    {"title":"For the Spicy Beans","items":["2 cups cooked black beans, or 1 can (about 400 g), rinsed and drained","1 small onion, finely diced","2 garlic cloves, minced","1 small jalapeño, finely chopped, deseeded for less heat","½ tsp smoked paprika","½ tsp ground cumin","¼ tsp chipotle chilli powder, optional","1 tbsp tomato paste","120 ml vegetable or chicken stock","1 tbsp olive oil","Salt and freshly ground black pepper, to taste","Juice of ½ lime"]},
+    {"title":"For the Toppings","items":["½ cup crumbled queso fresco or Cotija","¼ cup chopped fresh cilantro","¼ cup sour cream or Mexican crema","1 small avocado, diced","¼ small red onion, thinly sliced","Lime wedges"]},
+    {"title":"For the Tortilla Chips","items":["6–8 corn tortillas, cut into triangles","2–3 tbsp neutral oil","Salt, to taste"]}
   ],
-
-  "instruction": [
-    {
-      "title": "Step 1 – Prepare the Tortilla Chips (homemade for best texture)",
-      "steps": [
-        "Preheat oven to 375°F (190°C).",
-        "Toss tortilla triangles with oil and a pinch of salt.",
-        "Arrange in a single layer on a baking sheet.",
-        "Bake for 10–12 minutes, flipping halfway, until crisp and golden.",
-        "Tip: For extra flavor, sprinkle with smoked paprika or chili powder before baking."
-      ]
-    },
-    {
-      "title": "Step 2 – Cook the Spicy Beans",
-      "steps": [
-        "Heat olive oil in a medium skillet over medium heat.",
-        "Sauté onion, garlic, and jalapeño until soft and fragrant (3–4 minutes).",
-        "Stir in tomato paste, cumin, smoked paprika, and chipotle powder; cook 1 minute to bloom the spices.",
-        "Add the beans and stock; simmer for 5–7 minutes until thickened.",
-        "Mash slightly with a potato masher or the back of a spoon for a creamy, rustic texture.",
-        "Season with salt, pepper, and lime juice to taste."
-      ]
-    },
-    {
-      "title": "Step 3 – Assemble the Dish",
-      "steps": [
-        "Spread the warm spicy beans on a serving platter or individual bowls.",
-        "Arrange tortilla chips around or on top of the beans.",
-        "Garnish with queso fresco, diced avocado, cilantro, red onion, and a drizzle of sour cream.",
-        "Serve with lime wedges for squeezing."
-      ]
-    }
+  "instruction":[
+    {"title":"Bake the Tortilla Chips","steps":["Heat the oven to 190°C (375°F).","Toss the tortilla triangles with the oil and a pinch of salt.","Arrange in a single layer on a baking tray and bake for 10–12 minutes, turning once, until crisp and lightly golden.","Cool on a wire rack so they remain crisp."]},
+    {"title":"Cook the Spicy Beans","steps":["Heat the olive oil in a skillet over medium heat.","Add the onion and jalapeño and cook for 3–4 minutes until softened.","Add the garlic and cook for 30 seconds.","Stir in the tomato paste, cumin, smoked paprika, and chipotle powder if using. Cook for 1 minute.","Add the black beans and stock. Simmer for 5–7 minutes until thickened.","Mash a portion of the beans with the back of a spoon for a creamy, rustic texture.","Season with salt, pepper, and lime juice."]},
+    {"title":"Assemble and Serve","steps":["Spoon the warm beans into a shallow serving bowl.","Arrange the tortilla chips around the beans or serve them separately for dipping.","Top the beans with queso fresco, avocado, cilantro, red onion, and a drizzle of crema.","Serve with lime wedges while the chips are crisp."]}
   ],
-
-  "servingSuggestions": {
-    "title": "Serving Suggestions",
-    "items": [
-      "Serve warm with freshly baked tortilla chips.",
-      "Pair with guacamole, salsa roja, or pico de gallo.",
-      "Enjoy as a shared appetizer or a light meal."
-    ]
-  },
-
-  "chefTips": [
-    "Beans: Use freshly cooked beans for deeper flavor; canned is fine but rinse well to reduce excess salt.",
-    "Texture: Slightly mashing the beans keeps a rustic, creamy texture. Over-mashing makes it paste-like.",
-    "Spice Balance: Adjust jalapeño and chipotle powder to your desired heat level; add a pinch of sugar if beans taste too acidic.",
-    "Presentation: Serve in a shallow bowl with chips arranged around the edges and toppings artfully scattered."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve warm with freshly baked tortilla chips.","Pair with guacamole, salsa roja, or pico de gallo.","Enjoy as a shared appetizer or a light vegetarian meal."]},
+  "chefTips":["Rinse canned beans well to remove excess salt and packing liquid.","Mash only some of the beans to keep a mix of creamy and whole textures.","Adjust jalapeño and chipotle to your preferred heat level.","Keep the chips separate from the beans until serving so they do not become soggy."]
 }
