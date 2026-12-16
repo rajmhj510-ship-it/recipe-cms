@@ -1,89 +1,13 @@
 {
-  "id": "914",
-  "title": "Spaghetti Aglio e Olio",
-  "description": "Spaghetti Aglio e Olio is one of Italy's simplest and most iconic pasta dishes. Made with premium extra virgin olive oil, gently toasted garlic, red chili flakes, and fresh parsley, this classic recipe relies on quality ingredients and proper technique to create a silky, aromatic pasta with bold yet elegant flavor.",
-
-  "category": "Italian",
-  "time": "20 min",
-  "difficulty": "Easy",
-  "image": "assets/images/italian/spaghetti-aglio-e-olio.jpg",
-
-  "ingredients": [
-    {
-      "title": "Ingredients",
-      "items": [
-        "Spaghetti: 400 g (preferably 100% durum wheat, high-quality brand)",
-        "Garlic: 6–8 cloves, thinly sliced",
-        "Extra Virgin Olive Oil: 120 ml (use the best Italian EVOO available)",
-        "Red Chili Flakes: 1 tsp (adjust to taste)",
-        "Fresh Flat-Leaf Parsley: 20 g, finely chopped",
-        "Salt: for pasta water",
-        "Black Pepper: freshly ground, to taste",
-        "Optional Garnish: finely grated Parmigiano-Reggiano or Pecorino Romano (traditionalists often skip cheese)"
-      ]
-    }
+  "id":"914","title":"Spaghetti Aglio e Olio","description":"A classic Neapolitan pasta of spaghetti tossed with gently infused extra-virgin olive oil, sliced garlic, chilli, parsley, and starchy pasta water. The simple emulsion coats the pasta without cream or a heavy sauce.","category":"Italian","time":"20 min","difficulty":"Easy","image":"assets/images/italian/spaghetti-aglio-e-olio.jpg",
+  "ingredients":[{"title":"For the Pasta","items":["400 g spaghetti","Salt, for the cooking water"]},{"title":"For the Aglio e Olio","items":["80 ml extra-virgin olive oil","6 garlic cloves, thinly sliced","½–1 tsp dried red chilli flakes, to taste","20 g fresh flat-leaf parsley, finely chopped","Freshly ground black pepper, to taste","Optional: finely grated Pecorino Romano or Parmigiano-Reggiano, for serving"]}
   ],
-
-  "instruction": [
-    {
-      "title": "Step 1 – Prepare the Pasta Water",
-      "steps": [
-        "Bring a large pot of water to a rolling boil.",
-        "Salt generously (like seawater)."
-      ]
-    },
-    {
-      "title": "Step 2 – Cook the Pasta",
-      "steps": [
-        "Add spaghetti and cook 1–2 minutes less than package instructions (al dente).",
-        "Reserve 1 cup of pasta water before draining."
-      ]
-    },
-    {
-      "title": "Step 3 – Infuse the Oil",
-      "steps": [
-        "In a large, heavy-bottomed skillet, warm the olive oil over medium-low heat.",
-        "Add garlic slices and sauté slowly until golden (not brown, about 2–3 minutes).",
-        "Add chili flakes and stir for 30 seconds to release aroma."
-      ]
-    },
-    {
-      "title": "Step 4 – Combine Pasta and Oil",
-      "steps": [
-        "Add drained spaghetti directly into the skillet.",
-        "Toss gently over low heat, adding reserved pasta water gradually to create a silky emulsion."
-      ]
-    },
-    {
-      "title": "Step 5 – Finish with Parsley",
-      "steps": [
-        "Stir in chopped parsley.",
-        "Adjust seasoning with salt and freshly ground black pepper."
-      ]
-    },
-    {
-      "title": "Step 6 – Serve Immediately",
-      "steps": [
-        "Optionally, sprinkle a tiny amount of high-quality cheese for non-traditional touch.",
-        "Drizzle a few drops of premium EVOO on top for shine."
-      ]
-    }
+  "instruction":[
+    {"title":"Cook the Spaghetti","steps":["Bring a large pot of water to a boil. Salt it with about 8–10 g salt per litre of water.","Add the spaghetti and cook until just shy of al dente, following the packet timing.","Reserve at least 250 ml of starchy pasta water before draining."]},
+    {"title":"Infuse the Olive Oil","steps":["While the pasta cooks, warm the olive oil in a wide skillet over low to medium-low heat.","Add the sliced garlic and cook gently for 2–3 minutes, stirring, until pale golden and fragrant. Do not let it turn dark brown.","Add the chilli flakes and stir for about 15–20 seconds."]},
+    {"title":"Emulsify with the Pasta","steps":["Add the drained spaghetti to the skillet and toss to coat in the garlic oil.","Add a splash of reserved pasta water and toss vigorously over low heat until the oil and water form a light glossy emulsion.","Add more pasta water a little at a time until the sauce lightly coats the strands."]},
+    {"title":"Finish and Serve","steps":["Remove from the heat and stir through the chopped parsley.","Taste and adjust with black pepper and salt if needed.","Divide among warm plates and serve immediately. Offer cheese separately if desired."]}
   ],
-
-  "servingSuggestions": {
-    "title": "Serving Suggestions",
-    "items": [
-      "Serve immediately while hot.",
-      "Pair with crusty Italian bread or a fresh green salad.",
-      "Enjoy as a light main course or alongside grilled seafood."
-    ]
-  },
-
-  "chefTips": [
-    "Garlic slicing: Thin slices give a gentle, roasted flavor. Avoid mincing, which can burn.",
-    "Pasta water: Starchy water is key to binding the oil to spaghetti.",
-    "Olive oil quality: Invest in a fruity, peppery EVOO—it’s the main flavor.",
-    "Heat control: Keep garlic at low temperature; burnt garlic ruins the dish.",
-    "Serving timing: Serve immediately; this pasta doesn’t wait well."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve immediately while the pasta is glossy and hot.","Pair with crusty Italian bread or a fresh green salad.","Serve alongside grilled vegetables or seafood for a larger meal."]},
+  "chefTips":["Keep the garlic at low heat; burnt garlic will make the oil bitter.","Slice the garlic evenly so the pieces cook at the same rate.","Starchy pasta water is essential for emulsifying the oil into a light sauce.","Traditional Aglio e Olio is usually served without cheese, but it can be offered separately."]
 }
