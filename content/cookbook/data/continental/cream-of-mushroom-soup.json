@@ -1,98 +1,84 @@
 {
   "id": "377",
   "title": "Cream of Mushroom Soup",
-  "description": "A rich and velvety Continental soup made with fresh mushrooms, aromatics, cream, and stock, finished with elegant garnishes for a classic restaurant-style presentation.",
-
+  "description": "A creamy mushroom soup with deeply sautéed mushrooms, onion, thyme, and stock. Part of the mushrooms are blended into the soup while a few browned slices are reserved for garnish and texture.",
   "category": "Continental",
-  "time": "30 min",
-  "difficulty": "Moderate",
+  "time": "35 min",
+  "difficulty": "Easy",
   "image": "assets/images/continental/cream-of-mushroom-soup.jpg",
-
   "ingredients": [
     {
-      "title": "For the Soup Base",
+      "title": "For the Soup",
       "items": [
-        "Assorted fresh mushrooms (button, cremini, shiitake) – 300 g, finely sliced",
-        "Unsalted butter – 1 tbsp",
-        "Olive oil – 1 tbsp",
-        "Onion – 1 small, finely chopped",
-        "Garlic – 1 clove, minced",
-        "Fresh thyme – 1 sprig (or ¼ tsp dried thyme)",
-        "All-purpose flour – 1 tbsp",
-        "Vegetable or chicken stock – 500 ml (2 cups)",
-        "Heavy cream – 120 ml (½ cup)",
-        "Salt and freshly ground white pepper – to taste"
+        "300 g button or cremini mushrooms, cleaned and sliced",
+        "1 tbsp unsalted butter",
+        "1 tbsp olive oil",
+        "1 small onion, finely chopped",
+        "1 garlic clove, minced",
+        "1 sprig fresh thyme",
+        "1 tbsp all-purpose flour",
+        "500 ml vegetable or chicken stock",
+        "120 ml heavy cream",
+        "Salt and white pepper, to taste"
       ]
     },
     {
       "title": "For Garnish",
       "items": [
-        "A drizzle of cream or truffle oil",
-        "Sautéed mushroom slices",
-        "Fresh thyme or microgreens"
+        "A few reserved sautéed mushroom slices",
+        "A little cream, for drizzling",
+        "Fresh thyme leaves or chopped parsley",
+        "Truffle oil, optional"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Sauté the Aromatics",
+      "title": "Sauté the Aromatics and Mushrooms",
       "steps": [
-        "In a heavy-bottomed saucepan, heat butter and olive oil over medium heat.",
-        "Add onions and garlic; cook until soft and translucent."
+        "Heat the butter and olive oil in a saucepan over medium heat.",
+        "Add the onion and cook for 3–4 minutes until softened. Add the garlic and cook for 30 seconds.",
+        "Add the mushrooms and thyme. Cook for 8–10 minutes, stirring occasionally, until the mushrooms release their liquid and begin to brown.",
+        "Remove a few attractive mushroom slices for garnish."
       ]
     },
     {
-      "title": "Step 2 – Cook the Mushrooms",
+      "title": "Thicken the Soup Base",
       "steps": [
-        "Add sliced mushrooms and thyme.",
-        "Sauté for 8–10 minutes until mushrooms release their moisture and begin to caramelize."
+        "Sprinkle the flour over the mushrooms and stir for 1 minute to cook out the raw flour taste.",
+        "Gradually pour in the stock while stirring to prevent lumps.",
+        "Bring to a gentle simmer and cook for 10 minutes."
       ]
     },
     {
-      "title": "Step 3 – Build the Base",
+      "title": "Blend and Finish",
       "steps": [
-        "Sprinkle in the flour and cook for 1 minute to remove the raw taste.",
-        "Gradually add warm stock, stirring constantly to prevent lumps."
+        "Remove the thyme sprig. Blend the soup until smooth using an immersion blender, or transfer in batches to a heat-safe blender.",
+        "Return the soup to the pan and stir in the cream.",
+        "Season with salt and white pepper. Warm gently for 2–3 minutes without boiling."
       ]
     },
     {
-      "title": "Step 4 – Simmer & Blend",
+      "title": "Serve",
       "steps": [
-        "Simmer for 10–12 minutes.",
-        "Remove the thyme sprig and blend the soup until smooth (use a hand blender or countertop blender)."
-      ]
-    },
-    {
-      "title": "Step 5 – Finish with Cream",
-      "steps": [
-        "Return to the pot and stir in the cream.",
-        "Season with salt and white pepper.",
-        "Simmer gently for 2–3 minutes — do not boil."
-      ]
-    },
-    {
-      "title": "Step 6 – Presentation",
-      "steps": [
-        "Ladle into warm soup bowls.",
-        "Drizzle with cream or truffle oil.",
-        "Garnish with sautéed mushroom slices and thyme sprigs."
+        "Ladle into warmed bowls.",
+        "Top with the reserved mushroom slices, a little cream, and fresh thyme or parsley.",
+        "Add a few drops of truffle oil if desired."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
       "Serve hot with crusty bread or garlic toast.",
-      "Pair with a light green salad for a complete meal.",
-      "Best enjoyed immediately while warm."
+      "Pair with a light green salad for a simple lunch.",
+      "Garnish with browned mushroom slices and fresh herbs."
     ]
   },
-
   "chefTips": [
-    "For deeper flavor, mix wild mushrooms (porcini, morels) with button mushrooms.",
-    "Add a splash of dry white wine before adding stock for a gourmet touch.",
-    "For a vegan variation, use plant-based cream and vegetable stock."
+    "Cook the mushrooms until their moisture has evaporated and they begin to brown; this develops a deeper flavour.",
+    "Add stock gradually while stirring to keep the soup smooth.",
+    "For a lighter texture, replace part of the cream with milk.",
+    "Use vegetable stock for a vegetarian version and check that the stock contains no meat ingredients."
   ]
 }
