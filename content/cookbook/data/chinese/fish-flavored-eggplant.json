@@ -2,8 +2,8 @@
   "id": 220,
   "title": "Fish-Flavored Eggplant (Yúxiāng Qiézi)",
   "category": "Chinese",
-  "time": "",
-  "difficulty": "",
+  "time": "35 min",
+  "difficulty": "Medium",
   "image": "assets/images/chinese/fish-flavored-eggplant.jpg",
 
   "ingredients": [
@@ -58,14 +58,14 @@
       "title": "Shallow Fry",
       "steps": [
         "Heat oil in a wok to 180°C.",
-        "Fry eggplant batons in batches until surface lightly golden and interior just softened (1–2 min).",
+        "Fry eggplant batons in batches until lightly golden and fully tender inside, about 3–5 minutes depending on thickness. Do not overcrowd the wok.",
         "Remove and drain on paper towel. Pour off excess oil, leaving 2 tbsp in the wok."
       ]
     },
     {
       "title": "Build the Flavor Base",
       "steps": [
-        "On medium heat, fry minced pork until slightly crisp and browned.",
+        "If using pork, fry it over medium heat until browned and cooked through to 71°C (160°F). For a vegetarian version, omit it and proceed with the aromatics.",
         "Add garlic, ginger, scallion whites. Stir-fry until aromatic (about 20 sec).",
         "Add Pixian Doubanjiang. Fry until red oil separates (~30 sec)."
       ]
@@ -98,7 +98,7 @@
   "chefTips": [
     "Use Chinese or Japanese eggplants for best texture and flavor.",
     "Light cornstarch dusting and fast frying reduces oil absorption.",
-    "Authentic Pixian Doubanjiang is essential for real fish-fragrant flavor.",
+    "Pixian doubanjiang gives the characteristic savory, spicy fish-fragrant profile; despite the name, this dish traditionally contains no fish.",
     "Balance vinegar and sugar at the end for signature sweet-sour profile.",
     "Some chefs steam eggplant first, then flash-fry for a silkier texture."
   ]
