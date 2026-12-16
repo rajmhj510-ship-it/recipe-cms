@@ -1,75 +1,15 @@
 {
-  "id": "322",
-  "title": "Waldorf Salad",
-  "description": "Waldorf Salad is a timeless continental classic featuring crisp apples, celery, grapes, toasted walnuts, and a creamy mayonnaise dressing. Served over fresh lettuce and finished with parsley, this elegant salad offers the perfect balance of sweetness, crunch, and richness.",
-
-  "category": "Continental",
-  "time": "20 min",
-  "difficulty": "Easy",
-  "image": "assets/images/continental/waldorf-salad.jpg",
-
-  "ingredients": [
-    {
-      "title": "Ingredients",
-      "items": [
-        "Apples – 500 grams",
-        "Celery stalks – 80 grams",
-        "Mayonnaise – 4–5 tbsp (as needed)",
-        "Walnuts – 80 grams",
-        "Seedless grapes – 80 g (halved, red or green)",
-        "Salt & ground pepper – to taste",
-        "Crisp lettuce leaves – for bed of salad",
-        "Fresh parsley – finely chopped, for garnish"
-      ]
-    }
+  "id":"322","title":"Waldorf Salad","description":"A classic American salad created at the Waldorf Hotel, combining crisp apples, celery, grapes, and toasted walnuts in a light mayonnaise dressing. Served on lettuce leaves, it balances sweetness, acidity, crunch, and creaminess.","category":"Continental","time":"20 min, plus chilling","difficulty":"Easy","image":"assets/images/continental/waldorf-salad.jpg",
+  "ingredients":[
+    {"title":"For the Salad","items":["500 g crisp apples, such as Granny Smith, Gala, or Fuji","80 g celery stalks, thinly sliced","80 g seedless grapes, halved","80 g walnuts, lightly toasted and roughly chopped","4–5 tbsp mayonnaise","1 tbsp fresh lemon juice","1 tbsp plain yogurt or crème fraîche, optional","Salt and black pepper, to taste","Crisp lettuce leaves, for serving"]},
+    {"title":"For Garnish","items":["Chopped parsley, optional","A few walnut halves","Freshly ground black pepper"]}
   ],
-
-  "instruction": [
-    {
-      "title": "1. Prepare the Ingredients",
-      "steps": [
-        "Wash and core the apples. Dice them into bite-sized cubes.",
-        "Thinly slice the celery.",
-        "Halve the grapes lengthwise.",
-        "Toast the walnuts briefly in a dry skillet (2–3 minutes), then cool and chop."
-      ]
-    },
-    {
-      "title": "2. Mix the Salad",
-      "steps": [
-        "In a large bowl, combine diced apples, sliced celery, halved grapes, and chopped walnuts.",
-        "Add mayonnaise and gently mix until everything is well coated.",
-        "Season with salt and pepper to taste."
-      ]
-    },
-    {
-      "title": "3. Chill (Optional but Recommended)",
-      "steps": [
-        "Cover the bowl and refrigerate for 15–30 minutes to let the flavors meld."
-      ]
-    },
-    {
-      "title": "4. Serve",
-      "steps": [
-        "Line a serving plate or bowl with crisp lettuce leaves.",
-        "Spoon the salad mixture on top.",
-        "Garnish with fresh chopped parsley."
-      ]
-    }
+  "instruction":[
+    {"title":"Prepare the Ingredients","steps":["Wash, core, and dice the apples into bite-size pieces. Leave the peel on for colour and texture if desired.","Immediately toss the apple pieces with the lemon juice to slow browning.","Thinly slice the celery and halve the grapes.","Toast the walnuts in a dry skillet over medium-low heat for 2–3 minutes, stirring often, until fragrant. Cool and roughly chop."]},
+    {"title":"Make the Dressing","steps":["In a bowl, stir together the mayonnaise and yogurt or crème fraîche if using.","Season lightly with salt and black pepper."]},
+    {"title":"Combine the Salad","steps":["Add the apples, celery, grapes, and walnuts to a large bowl.","Fold in enough dressing to coat the ingredients lightly; avoid adding so much that the salad becomes heavy.","Taste and adjust the seasoning."]},
+    {"title":"Chill and Serve","steps":["Cover and refrigerate for 15–30 minutes if desired.","Arrange crisp lettuce leaves on a serving platter and spoon the salad on top.","Garnish with walnut halves, parsley, and freshly ground black pepper. Serve chilled."]}
   ],
-
-  "servingSuggestions": {
-    "title": "Serving Suggestions",
-    "items": [
-      "Serve chilled on a bed of crisp lettuce.",
-      "Pair with grilled chicken, roasted turkey, or freshly baked artisan bread for a light continental meal."
-    ]
-  },
-
-  "chefTips": [
-    "Use crisp apples such as Gala, Fuji, or Granny Smith for the best texture.",
-    "Toast the walnuts lightly to enhance their flavor and crunch.",
-    "For a lighter version, replace half of the mayonnaise with Greek yogurt.",
-    "Add a teaspoon of lemon juice to prevent the apples from browning."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve chilled on a bed of crisp lettuce as a starter or side salad.","Pair with roasted turkey, grilled chicken, or a light sandwich.","Serve with crusty bread for a simple lunch."]},
+  "chefTips":["Use crisp apples that hold their shape after cutting.","Toss apples with lemon juice promptly to slow browning.","Toast walnuts lightly and allow them to cool before adding.","Add dressing gradually; the salad should be lightly coated, not swimming in mayonnaise.","Keep refrigerated until serving and do not leave the salad at room temperature for more than 2 hours."]
 }
