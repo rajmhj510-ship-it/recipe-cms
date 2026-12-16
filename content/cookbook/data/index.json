@@ -35,12 +35,24 @@
     "category": "Indo-Chinese",
     "file": "data/indo-chinese.json"
   },
-    {
+  {
     "category": "Spanish",
     "file": "data/spanish.json"
   },
   {
     "category": "Turkish",
     "file": "data/turkish.json"
+  },
+  {
+    "category": "American",
+    "file": "data/american.json"
+  },
+  {
+    "category": "Malaysian",
+    "file": "data/malaysian.json"
+  },
+  {
+    "category": "Vietnamese",
+    "file": "data/vietnamese.json"
   }
 ]
