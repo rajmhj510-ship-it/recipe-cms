@@ -1,96 +1,92 @@
 {
   "id": "328",
   "title": "Chicken Hawaii Salad",
-  "description": "Chicken Hawaii Salad is a refreshing Continental salad featuring tender chicken breast, crisp vegetables, sweet pineapple, and a creamy Hawaiian-inspired dressing. It is a colorful and light dish, perfect as an appetizer or healthy main course.",
-
+  "description": "A fresh, colourful salad of cooked chicken, sweet pineapple, crisp lettuce, cucumber, celery, and bell pepper. A tangy mayonnaise-and-yogurt dressing brings the ingredients together for a light lunch or starter.",
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/chicken-hawaii-salad.jpg",
-
   "ingredients": [
+    {
+      "title": "For the Chicken",
+      "items": [
+        "300 g boneless, skinless chicken breast",
+        "1 tbsp olive oil",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
     {
       "title": "For the Salad",
       "items": [
-        "Boneless chicken breast, skinless – 250 g",
-        "Salt – ½ tsp",
-        "Freshly ground black pepper – ¼ tsp",
-        "Olive oil – 1 tbsp",
-        "Fresh pineapple chunks (½-inch cubes) – 1 cup",
-        "Iceberg lettuce, torn into bite-size pieces – 1 cup",
-        "Romaine lettuce, torn – 1 cup",
-        "Red bell pepper, julienned – ½ cup",
-        "Cucumber, thinly sliced – ½ cup",
-        "Celery, thinly sliced – ½ cup",
-        "Red onion, thin rings – ¼ cup",
-        "Cherry tomatoes, halved – ¼ cup",
-        "Toasted cashews or almonds – ¼ cup (optional)"
+        "1 cup fresh pineapple, cut into bite-size chunks",
+        "2 cups iceberg or romaine lettuce, washed, dried, and torn",
+        "½ cup red bell pepper, thinly sliced",
+        "½ cup cucumber, thinly sliced",
+        "¼ cup celery, thinly sliced",
+        "¼ cup red onion, thinly sliced",
+        "½ cup cherry tomatoes, halved",
+        "¼ cup toasted cashews or almonds, optional"
       ]
     },
     {
-      "title": "For the Dressing (Hawaiian-inspired)",
+      "title": "For the Dressing",
       "items": [
-        "Mayonnaise – 4 tbsp",
-        "Greek yogurt – 2 tbsp",
-        "Honey – 1 tbsp",
-        "Lemon juice (freshly squeezed) – 1 tbsp",
-        "Dijon mustard – 1 tsp",
-        "Apple cider vinegar – ½ tsp",
-        "Salt – to taste",
-        "White pepper – to taste"
+        "4 tbsp mayonnaise",
+        "2 tbsp plain Greek yogurt",
+        "1 tbsp honey",
+        "1 tbsp fresh lemon juice",
+        "1 tsp Dijon mustard",
+        "½ tsp apple cider vinegar",
+        "Salt and white pepper, to taste"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Prepare the Chicken",
+      "title": "Cook the Chicken",
       "steps": [
-        "Season chicken breast with salt and pepper.",
-        "Heat olive oil in a skillet over medium-high heat.",
-        "Sear chicken for 4–5 minutes on each side until golden brown and fully cooked (internal temperature 75°C / 165°F).",
-        "Rest for 5 minutes, then slice into thin strips or cubes."
+        "Pat the chicken dry and season both sides with salt and black pepper.",
+        "Heat the olive oil in a skillet over medium heat. Cook the chicken, turning once, until golden and cooked through; the thickest part must reach 74°C (165°F). Cooking time depends on thickness.",
+        "Transfer to a clean plate and rest for 5 minutes. Slice or dice the chicken, then refrigerate until cool if serving the salad cold."
       ]
     },
     {
-      "title": "Step 2 – Prepare the Dressing",
+      "title": "Mix the Dressing",
       "steps": [
-        "In a bowl, whisk together mayonnaise, Greek yogurt, honey, lemon juice, Dijon mustard, and apple cider vinegar.",
-        "Season with salt and white pepper.",
-        "Chill until ready to serve."
+        "Whisk together the mayonnaise, yogurt, honey, lemon juice, Dijon mustard, and apple cider vinegar until smooth.",
+        "Season with salt and white pepper. Cover and refrigerate until ready to use."
       ]
     },
     {
-      "title": "Step 3 – Assemble the Salad",
+      "title": "Prepare the Salad",
       "steps": [
-        "On a chilled plate, arrange iceberg and romaine lettuce as the base.",
-        "Layer bell pepper, cucumber, celery, onion, tomatoes, and pineapple.",
-        "Place chicken slices attractively on top."
+        "Make sure the lettuce and vegetables are washed and thoroughly dried.",
+        "Combine the lettuce, pineapple, bell pepper, cucumber, celery, red onion, and cherry tomatoes in a large bowl.",
+        "Add the cooled chicken and toss gently."
       ]
     },
     {
-      "title": "Step 4 – Finishing Touch",
+      "title": "Dress and Serve",
       "steps": [
-        "Drizzle dressing evenly over the salad or serve in a small ramekin on the side.",
-        "Sprinkle toasted nuts for extra crunch.",
-        "Garnish with a pineapple wedge and fresh mint sprig for presentation."
+        "Add enough dressing to lightly coat the salad, or serve it separately on the side.",
+        "Scatter the toasted nuts over the top just before serving.",
+        "Serve immediately while the vegetables are crisp."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve chilled as a light main course or appetizer.",
-      "Pair with crusty bread or garlic toast.",
-      "Accompany with a light white wine like Sauvignon Blanc or Chardonnay."
+      "Serve chilled as a light lunch or starter.",
+      "Pair with toasted baguette or whole-grain bread.",
+      "Keep extra dressing on the side so leftover salad does not become soggy."
     ]
   },
-
   "chefTips": [
-    "Plate in layers so each ingredient is visible, not just tossed.",
-    "Use white or neutral-colored plates to make colors pop.",
-    "Chill salad plates before serving to keep freshness.",
-    "Sprinkle toasted cashews or almonds just before serving to retain their crunch."
+    "Use ripe but firm pineapple so it stays distinct in the salad.",
+    "Dry lettuce and vegetables well; excess water dilutes the dressing.",
+    "Cook chicken to 74°C (165°F), then cool it promptly before adding it to a cold salad.",
+    "Keep the prepared salad refrigerated and do not leave it at room temperature for more than 2 hours."
   ]
 }

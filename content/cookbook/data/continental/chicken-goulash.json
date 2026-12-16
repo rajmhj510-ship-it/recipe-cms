@@ -1,114 +1,108 @@
 {
   "id": "372",
   "title": "Chicken Goulash",
-  "description": "A rich and comforting Continental chicken goulash made with tender marinated chicken, slow-cooked onions, paprika, bell peppers, and a creamy sour cream finish. Perfect served with spaetzle, mashed potatoes, or herbed rice.",
-
+  "description": "A paprika-rich chicken stew with softened onions, bell peppers, tomatoes, and caraway. This comforting goulash-style dish is finished with a spoonful of sour cream and is delicious with spaetzle, mashed potatoes, or rice.",
   "category": "Continental",
-  "time": "1 hr 40 min",
+  "time": "1 hr 20 min, plus optional marinating",
   "difficulty": "Medium",
   "image": "assets/images/continental/chicken-goulash.jpg",
-
   "ingredients": [
     {
-      "title": "For the Chicken & Marinade",
+      "title": "For the Chicken",
       "items": [
-        "Boneless chicken thighs or breasts – 800 g (cut into 2-inch cubes)",
-        "Olive oil – 2 tbsp",
-        "Smoked paprika (preferably Hungarian) – 1 tbsp",
-        "Sweet paprika – 1 tsp",
-        "Cayenne pepper – ½ tsp (adjust to taste)",
-        "Salt and cracked black pepper – to taste",
-        "Lemon juice – 1 tsp"
+        "800 g boneless, skinless chicken thighs, cut into 3–4 cm pieces",
+        "1 tbsp olive oil",
+        "1 tbsp sweet Hungarian paprika",
+        "1 tsp smoked paprika, optional",
+        "½ tsp salt, or to taste",
+        "¼ tsp black pepper",
+        "A pinch of cayenne pepper, optional"
       ]
     },
     {
       "title": "For the Goulash Base",
       "items": [
-        "Butter – 2 tbsp",
-        "Olive oil – 1 tbsp",
-        "Onions – 2 medium, finely sliced",
-        "Garlic – 4 cloves, minced",
-        "Red bell pepper – 1, finely diced",
-        "Yellow bell pepper – 1, finely diced",
-        "Ripe tomatoes – 2 medium, peeled and chopped (or 200 ml tomato purée)",
-        "Tomato paste – 1 tbsp",
-        "Caraway seeds – 1 tsp, lightly crushed",
-        "Dried thyme – 1 tsp",
-        "Bay leaf – 1",
-        "Chicken stock – 1 cup (or more as needed)",
-        "Dry white wine – 150 ml (optional but recommended)",
-        "Sour cream or crème fraîche – 100 ml",
-        "All-purpose flour – 1 tsp (optional, to thicken)"
+        "30 g unsalted butter",
+        "1 tbsp olive oil",
+        "2 medium onions, thinly sliced",
+        "3 garlic cloves, minced",
+        "1 red bell pepper, diced",
+        "1 yellow bell pepper, diced",
+        "2 medium ripe tomatoes, chopped (about 250 g)",
+        "1 tbsp tomato paste",
+        "1 tsp caraway seeds, lightly crushed",
+        "1 tsp dried thyme",
+        "1 bay leaf",
+        "250 ml chicken stock",
+        "150 ml dry white wine, optional",
+        "100 g sour cream or crème fraîche",
+        "1 tsp lemon juice, optional",
+        "Salt and black pepper, to taste"
       ]
     },
     {
-      "title": "For Finishing & Garnish",
+      "title": "To Serve",
       "items": [
-        "Fresh parsley – finely chopped",
-        "A drizzle of sour cream or a quenelle for plating",
-        "Buttered spaetzle, mashed potatoes, or herbed rice as accompaniment"
+        "Chopped fresh parsley",
+        "Buttered spaetzle, mashed potatoes, or rice"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Marinate the Chicken",
+      "title": "Season the Chicken",
       "steps": [
-        "Combine olive oil, both paprikas, cayenne, salt, pepper, and lemon juice.",
-        "Toss chicken pieces well and marinate for at least 30 minutes (or up to 4 hours in the refrigerator)."
+        "Pat the chicken dry. Toss with olive oil, salt, black pepper, and cayenne if using.",
+        "Measure the paprika separately so it can be added off the direct heat; paprika can turn bitter if scorched."
       ]
     },
     {
-      "title": "Step 2 – Prepare the Goulash Base",
+      "title": "Build the Onion and Pepper Base",
       "steps": [
-        "In a heavy-bottomed pan or Dutch oven, heat butter and olive oil over medium heat.",
-        "Add onions and sauté until golden brown (about 10–12 minutes).",
-        "Add garlic and caraway seeds, sauté for another 1 minute until fragrant.",
-        "Stir in the bell peppers and cook until soft, around 5–7 minutes.",
-        "Add tomato paste and cook until it deepens in color, then add chopped tomatoes.",
-        "Pour in white wine, deglaze the pan, and let it reduce by half."
+        "Heat the butter and olive oil in a heavy saucepan or Dutch oven over medium-low heat.",
+        "Add the onions and cook slowly for 10–12 minutes, stirring often, until soft and lightly golden.",
+        "Add the garlic and caraway seeds and cook for 30 seconds until fragrant.",
+        "Add the bell peppers and cook for 4–5 minutes until beginning to soften.",
+        "Remove the pan from the heat briefly and stir in the sweet paprika and smoked paprika if using. Return to low heat."
       ]
     },
     {
-      "title": "Step 3 – Cook the Chicken",
+      "title": "Add the Tomatoes and Simmer",
       "steps": [
-        "Add marinated chicken pieces to the pan; sear lightly on all sides.",
-        "Add chicken stock and thyme, bring to a simmer.",
-        "Cover and cook gently on low heat for 40–45 minutes, stirring occasionally, until the chicken is tender and the sauce is rich."
+        "Stir in the tomato paste and chopped tomatoes. Cook for 3–4 minutes until the tomatoes begin to break down.",
+        "Pour in the wine if using and simmer until reduced by about half.",
+        "Add the chicken stock and bay leaf. Return to a gentle simmer.",
+        "Add the chicken pieces and stir to coat. Cover partially and simmer gently for about 25–30 minutes, until the thighs are tender and the thickest pieces reach 74°C (165°F). Stir occasionally and add a splash of stock or water if the sauce becomes too thick."
       ]
     },
     {
-      "title": "Step 4 – Finish the Sauce",
+      "title": "Finish with Sour Cream",
       "steps": [
-        "Whisk sour cream with flour (if using), then temper it with a few tablespoons of the hot sauce before mixing it back into the goulash.",
-        "Simmer for another 5–7 minutes until creamy and well-blended.",
-        "Adjust seasoning with salt, pepper, or a hint more paprika."
+        "Remove the pan from the heat. In a small bowl, stir a few spoonfuls of the hot sauce into the sour cream to warm it gradually.",
+        "Stir the tempered sour cream into the goulash. Warm gently over low heat without boiling.",
+        "Taste and adjust salt, pepper, and lemon juice. Remove the bay leaf."
       ]
     },
     {
-      "title": "Step 5 – Plating (Restaurant Style)",
+      "title": "Serve",
       "steps": [
-        "Spoon a portion of the chicken goulash neatly onto the center of a warm plate.",
-        "Serve with a side of buttered spaetzle or smooth mashed potatoes.",
-        "Drizzle a swirl of sour cream and garnish with microgreens or parsley.",
-        "Optional: Add a few drops of paprika oil for a vibrant finish."
+        "Spoon the goulash into warm bowls and garnish with chopped parsley.",
+        "Serve with buttered spaetzle, mashed potatoes, or rice."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve with buttered spaetzle, mashed potatoes, or herbed rice.",
-      "Pair with a crisp Chardonnay or a light Pinot Noir.",
-      "Serve hot with a drizzle of sour cream."
+      "Serve with buttered spaetzle or egg noodles.",
+      "Mashed potatoes or steamed rice also work well with the paprika sauce.",
+      "Finish each serving with a small spoonful of sour cream and chopped parsley."
     ]
   },
-
   "chefTips": [
-    "Depth of flavor: Use smoked paprika and slow caramelized onions—they are key to a deep, authentic goulash flavor.",
-    "For a luxurious touch: Add a small knob of butter and a dash of cream just before serving.",
-    "Wine pairing: Serve with a crisp Chardonnay or a light Pinot Noir."
+    "Sweet Hungarian paprika provides the main flavor. Smoked paprika is optional and should be used sparingly.",
+    "Add paprika away from direct high heat so it does not scorch and become bitter.",
+    "Chicken thighs stay moist during simmering. If using chicken breast instead, add it later and cook only until it reaches 74°C (165°F).",
+    "Temper the sour cream and avoid boiling after adding it to reduce the risk of curdling."
   ]
 }
