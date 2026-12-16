@@ -1,105 +1,17 @@
 {
-  "id": "920",
-  "title": "Chicken Piccata",
-  "description": "Chicken Piccata is a classic Italian dish featuring tender pan-seared chicken breasts finished in a bright, velvety sauce made with white wine, fresh lemon juice, capers, and butter. Elegant yet simple, this restaurant-quality recipe delivers the perfect balance of richness, citrus, and briny flavors, making it an ideal choice for both casual dinners and fine dining.",
-
-  "category": "Italian",
-  "time": "35 min",
-  "difficulty": "Medium",
-  "image": "assets/images/italian/chicken-piccata.jpg",
-
-  "ingredients": [
-    {
-      "title": "Chicken",
-      "items": [
-        "4 boneless, skinless chicken breasts (about 6 oz each)",
-        "Salt and freshly ground black pepper",
-        "½ cup all-purpose flour, for dredging",
-        "3 tbsp olive oil",
-        "2 tbsp unsalted butter"
-      ]
-    },
-    {
-      "title": "Sauce",
-      "items": [
-        "¾ cup dry white wine (e.g., Pinot Grigio)",
-        "1 cup low-sodium chicken stock",
-        "2 tbsp fresh lemon juice (from 1-2 lemons)",
-        "2 tbsp capers, rinsed",
-        "2 tbsp unsalted butter (cold, for finishing)",
-        "2 tbsp finely chopped fresh parsley"
-      ]
-    },
-    {
-      "title": "Optional Garnish",
-      "items": [
-        "Lemon slices, lightly seared or fresh",
-        "Microgreens or small parsley sprigs"
-      ]
-    }
+  "id":"920","title":"Chicken Piccata","description":"Thin chicken cutlets are lightly floured, pan-seared until golden, and finished in a bright lemon, white-wine, caper, and butter sauce. Serve with angel-hair pasta, risotto, or sautéed seasonal vegetables.","category":"Italian","time":"35 min","difficulty":"Medium","image":"assets/images/italian/chicken-piccata.jpg",
+  "ingredients":[
+    {"title":"For the Chicken","items":["4 boneless, skinless chicken breasts (about 150–170 g each)","Salt and freshly ground black pepper","½ cup all-purpose flour, for dredging","3 tbsp olive oil","2 tbsp unsalted butter"]},
+    {"title":"For the Piccata Sauce","items":["180 ml dry white wine","250 ml low-sodium chicken stock","2 tbsp fresh lemon juice","2 tbsp capers, rinsed and drained","2 tbsp cold unsalted butter, cubed","2 tbsp finely chopped fresh parsley","Lemon slices, optional"]},
+    {"title":"For Serving","items":["Angel-hair pasta, risotto, mashed potatoes, or sautéed vegetables"]}
   ],
-
-  "instruction": [
-    {
-      "title": "Step 1 – Prepare the Chicken",
-      "steps": [
-        "Place chicken breasts between two sheets of plastic wrap.",
-        "Gently pound to ½-inch thickness using a meat mallet, ensuring even cooking.",
-        "Season both sides generously with salt and pepper.",
-        "Lightly dredge each piece in flour, shaking off excess."
-      ]
-    },
-    {
-      "title": "Step 2 – Sear the Chicken",
-      "steps": [
-        "Heat olive oil in a large skillet over medium-high heat until shimmering.",
-        "Add chicken, cooking 3–4 minutes per side, until golden brown.",
-        "Remove chicken from the pan and keep warm on a plate covered loosely with foil."
-      ]
-    },
-    {
-      "title": "Step 3 – Make the Piccata Sauce",
-      "steps": [
-        "In the same pan, reduce heat to medium.",
-        "Deglaze with white wine, scraping the browned bits from the pan.",
-        "Simmer for 2–3 minutes until wine reduces slightly.",
-        "Add chicken stock, lemon juice, and capers. Simmer for 4–5 minutes until slightly thickened.",
-        "Remove from heat and whisk in cold butter pieces to create a glossy, velvety sauce. Taste and adjust seasoning."
-      ]
-    },
-    {
-      "title": "Step 4 – Finish the Dish",
-      "steps": [
-        "Return chicken to the pan briefly to warm, coating with sauce.",
-        "Sprinkle with fresh parsley.",
-        "Optionally, garnish with lemon slices or microgreens."
-      ]
-    },
-    {
-      "title": "Step 5 – Plating",
-      "steps": [
-        "Place chicken breast slightly off-center on a warm plate.",
-        "Spoon sauce generously over the top, ensuring capers are visible.",
-        "Add lemon slice or microgreens for color contrast.",
-        "Serve immediately, paired with risotto, angel hair pasta, or sautéed vegetables."
-      ]
-    }
+  "instruction":[
+    {"title":"Prepare the Chicken","steps":["Place the chicken breasts between two sheets of food-safe wrap and pound gently to an even thickness of about 1 cm.","Season both sides with salt and black pepper.","Lightly dredge each cutlet in flour and shake off the excess."]},
+    {"title":"Sear the Chicken","steps":["Heat the olive oil and 1 tablespoon of butter in a large skillet over medium-high heat.","Cook the chicken in batches for about 3–4 minutes per side until golden and cooked through.","Check the thickest part of each cutlet; it must reach 74°C (165°F). Transfer to a clean plate and keep warm."]},
+    {"title":"Make the Piccata Sauce","steps":["Reduce the heat to medium and pour the white wine into the skillet, scraping up the browned bits.","Simmer for 2–3 minutes until reduced slightly.","Add the chicken stock, lemon juice, and capers. Simmer for 4–5 minutes until lightly reduced.","Remove the pan from the heat and whisk in the cold butter until the sauce is glossy. Taste and adjust seasoning."]},
+    {"title":"Finish the Dish","steps":["Return the chicken to the pan briefly to warm and coat with the sauce.","Sprinkle with fresh parsley and add lemon slices if desired."]},
+    {"title":"Serve","steps":["Place the chicken on warm plates and spoon the caper-lemon sauce over the top.","Serve immediately with pasta, risotto, mashed potatoes, or sautéed vegetables."]}
   ],
-
-  "servingSuggestions": {
-    "title": "Serving Suggestions",
-    "items": [
-      "Serve with creamy risotto, angel hair pasta, or buttery mashed potatoes.",
-      "Pair with sautéed seasonal vegetables or roasted asparagus.",
-      "Garnish with fresh parsley and lemon slices for an elegant presentation."
-    ]
-  },
-
-  "chefTips": [
-    "Pound evenly: Ensures the chicken cooks uniformly without drying out.",
-    "Deglaze with wine: Adds depth and acidity; never skip it.",
-    "Finish with cold butter: Emulsifies the sauce for a silky, glossy texture.",
-    "Capers: Rinse to remove excess salt; they provide a briny punch.",
-    "Heat management: Medium-high for searing, medium for sauce to avoid burning butter."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve with angel-hair pasta or creamy risotto.","Pair with sautéed asparagus or green beans.","Garnish with fresh parsley and lemon slices."]},
+  "chefTips":["Pound the chicken evenly so it cooks quickly and does not dry out.","Dredge lightly; excess flour can make the sauce pasty.","Rinse capers if they are very salty.","Finish the sauce with cold butter off the heat for a glossy emulsion.","White wine adds flavour but can be replaced with additional stock and a little lemon juice."]
 }
