@@ -1,98 +1,93 @@
 {
   "id": "335",
   "title": "Cilantro Yogurt Chicken",
-  "description": "Cilantro Yogurt Chicken is a Continental-inspired modern fusion dish featuring tender chicken marinated in Greek yogurt, fresh cilantro, garlic, and aromatic spices. Finished with a refreshing cilantro yogurt sauce, it is a light, flavorful, and elegant main course.",
-
+  "description": "Juicy chicken is marinated in thick yogurt, fresh cilantro, garlic, ginger, lemon, and warm spices, then roasted or pan-seared. A separate cool cilantro-yogurt sauce adds freshness at the table.",
   "category": "Continental",
-  "time": "50 min",
-  "difficulty": "Medium",
+  "time": "3 hr, including 2 hr marinating",
+  "difficulty": "Easy",
   "image": "assets/images/continental/cilantro-yogurt-chicken.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken Marinade",
       "items": [
-        "Boneless chicken thighs or breasts, trimmed – 600 g",
-        "Greek yogurt (thick, unsweetened) – 1 cup",
-        "Fresh cilantro leaves, chopped – 1/2 cup",
-        "Garlic, minced – 2–3 cloves",
-        "Fresh ginger, grated – 1-inch piece",
-        "Lemon juice – 1 tbsp",
-        "Smoked paprika – 1 tsp",
-        "Ground cumin – 1/2 tsp",
-        "White pepper (or black pepper) – 1/2 tsp",
-        "Salt – 1/2 tsp (adjust to taste)",
-        "Olive oil – 2 tbsp (optional, for richness)"
+        "600 g boneless, skinless chicken thighs or breasts",
+        "200 g thick plain Greek yogurt",
+        "½ cup finely chopped fresh cilantro leaves",
+        "2–3 garlic cloves, minced",
+        "1 tbsp freshly grated ginger",
+        "1 tbsp lemon juice",
+        "1 tsp sweet paprika",
+        "½ tsp ground cumin",
+        "½ tsp black or white pepper",
+        "½ tsp salt, or to taste",
+        "1 tbsp olive oil"
       ]
     },
     {
-      "title": "For the Cilantro Yogurt Sauce",
+      "title": "For the Separate Cilantro Yogurt Sauce",
       "items": [
-        "Greek yogurt – 1/2 cup",
-        "Fresh cilantro, finely chopped – 2 tbsp",
-        "Lemon juice – 1 tsp",
-        "Salt – to taste",
-        "Sugar – a pinch (optional, to balance acidity)"
+        "120 g plain Greek yogurt",
+        "2 tbsp finely chopped fresh cilantro",
+        "1 tsp lemon juice",
+        "A pinch of salt",
+        "A pinch of sugar, optional"
       ]
     },
     {
-      "title": "For Garnish",
+      "title": "For Serving",
       "items": [
-        "Microgreens or fresh cilantro sprigs",
-        "Lemon wedges"
+        "Fresh cilantro leaves",
+        "Lemon wedges",
+        "Roasted vegetables, herbed rice, or salad"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Marinate the Chicken",
+      "title": "Marinate the Chicken",
       "steps": [
-        "In a large bowl, combine yogurt, cilantro, garlic, ginger, lemon juice, paprika, cumin, pepper, salt, and olive oil.",
-        "Coat the chicken evenly with the marinade.",
-        "Cover and refrigerate for 2–4 hours, ideally overnight for maximum flavor."
+        "Stir together the yogurt, cilantro, garlic, ginger, lemon juice, paprika, cumin, pepper, salt, and olive oil.",
+        "Add the chicken and turn until every piece is coated. Cover and refrigerate for at least 2 hours, or up to 8 hours. Do not leave raw chicken to marinate at room temperature.",
+        "Keep the separate yogurt sauce ingredients away from the raw-chicken marinade."
       ]
     },
     {
-      "title": "Step 2 – Cook the Chicken",
+      "title": "Roast or Pan-Cook the Chicken",
       "steps": [
-        "Option 1: Preheat oven to 200°C (400°F). Place marinated chicken on a lined baking tray. Roast for 20–25 minutes until cooked through and slightly golden. Optional: Broil for 2–3 minutes for a crispy top.",
-        "Option 2: Heat 2 tbsp olive oil in a non-stick pan over medium-high heat. Sear chicken for 4–5 minutes per side until golden and cooked through."
+        "For roasting, heat the oven to 200°C (400°F). Remove excess marinade from the chicken and arrange the pieces in a single layer on a lined tray.",
+        "Roast for about 20–25 minutes for boneless thighs or until cooked through. Time varies with thickness; check the thickest part with a food thermometer and cook to 74°C (165°F).",
+        "For pan-cooking, heat a little oil in a skillet over medium heat. Cook the chicken in batches, turning as needed, until browned and the thickest part reaches 74°C (165°F).",
+        "Rest the cooked chicken for 5 minutes before slicing."
       ]
     },
     {
-      "title": "Step 3 – Prepare the Cilantro Yogurt Sauce",
+      "title": "Make the Fresh Yogurt Sauce",
       "steps": [
-        "Mix Greek yogurt, chopped cilantro, lemon juice, salt, and a pinch of sugar.",
-        "Chill until serving."
+        "Mix the Greek yogurt, cilantro, lemon juice, salt, and sugar if using.",
+        "Cover and refrigerate until serving. Do not use any marinade that has touched raw chicken as a dipping sauce."
       ]
     },
     {
-      "title": "Step 4 – Plating",
+      "title": "Plate and Serve",
       "steps": [
-        "Slice chicken into medallions.",
-        "Drizzle a thin layer of cilantro yogurt sauce on the plate.",
-        "Place chicken over the sauce.",
-        "Garnish with microgreens or cilantro sprigs and lemon wedges.",
-        "Serve with roasted vegetables, quinoa, or a light salad for a continental touch."
+        "Slice the rested chicken across the grain.",
+        "Serve with the chilled cilantro yogurt sauce, lemon wedges, and roasted vegetables, herbed rice, or salad.",
+        "Finish with fresh cilantro leaves."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve with roasted vegetables, quinoa, or a fresh green salad.",
-      "Pair with buttered baby potatoes or herb rice.",
-      "Garnish with fresh cilantro sprigs and lemon wedges before serving."
+      "Serve with roasted vegetables, quinoa, herbed rice, or a fresh green salad.",
+      "Offer the cilantro yogurt sauce separately so the chicken stays browned.",
+      "Add lemon wedges for extra freshness."
     ]
   },
-
   "chefTips": [
-    "Marinate the chicken overnight for deeper flavor and tenderness.",
-    "Use thick Greek yogurt to prevent the marinade from becoming runny.",
-    "Add half the cilantro to the marinade and the remaining half fresh in the sauce for a vibrant herbaceous note.",
-    "Slice the chicken at an angle and drizzle the sauce artistically for a fine-dining presentation.",
-    "For a modern European twist, add a subtle hint of truffle oil or smoked paprika."
+    "Thick, unsweetened yogurt clings to the chicken better than runny yogurt.",
+    "Marinate in the refrigerator and keep the raw-chicken marinade separate from the serving sauce.",
+    "Chicken breast can dry out more quickly than thighs; use a thermometer and remove it as soon as it reaches 74°C (165°F).",
+    "Reserve some fresh cilantro for the sauce rather than cooking all the herbs in the marinade."
   ]
 }
