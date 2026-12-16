@@ -1,0 +1,22 @@
+{
+  "id": "349",
+  "title": "Mexican Street Corn Salad (Esquites)",
+  "description": "A warm Mexican street-corn salad made with charred sweet corn, a creamy lime dressing, Cotija cheese, chilli, and fresh cilantro. It brings the flavours of elote to an easy-to-serve bowl.",
+  "category": "Mexican",
+  "time": "30 min",
+  "difficulty": "Easy",
+  "image": "assets/images/continental/mexican-corn-salad (esquites-style).jpg",
+  "ingredients": [
+    {"title": "For the Corn", "items": ["4 ears fresh corn, husks and silk removed (or about 500 g corn kernels)", "1 tbsp neutral oil or unsalted butter", "1 small shallot, finely diced, optional", "1 small jalapeño, finely chopped, to taste", "1 garlic clove, minced"]},
+    {"title": "For the Dressing", "items": ["80 g mayonnaise", "60 g Mexican crema or sour cream", "Juice of 1 lime, plus more to taste", "½ tsp smoked paprika or chilli powder", "½ tsp ground cumin", "A pinch of salt and black pepper"]},
+    {"title": "To Finish", "items": ["60 g Cotija cheese, finely crumbled (feta can be substituted)", "2 tbsp chopped fresh cilantro", "Lime wedges", "Extra chilli powder, optional"]}
+  ],
+  "instruction": [
+    {"title": "Char the Corn", "steps": ["Heat a grill pan or outdoor grill over medium-high heat.", "Brush the corn lightly with oil or butter and grill, turning regularly, for about 8–12 minutes until the kernels are tender and charred in spots.", "Allow the corn to cool enough to handle, then cut the kernels from the cobs. If using loose kernels, char them in a hot skillet in batches."]},
+    {"title": "Cook the Aromatics", "steps": ["Heat a little oil or butter in a skillet over medium heat.", "Add the shallot and cook for 2 minutes until softened. Add the garlic and jalapeño and cook for 30 seconds.", "Add the corn kernels and toss for 1–2 minutes. Remove from the heat and allow to cool slightly."]},
+    {"title": "Make the Dressing", "steps": ["Stir together the mayonnaise, crema, lime juice, paprika or chilli powder, cumin, salt, and black pepper.", "Taste and adjust the lime and chilli to your preference."]},
+    {"title": "Combine and Finish", "steps": ["Fold the warm corn into the dressing until lightly coated.", "Add half the Cotija and half the cilantro and mix gently.", "Transfer to a serving bowl and finish with the remaining Cotija, cilantro, and a pinch of chilli powder.", "Serve warm or at room temperature with lime wedges."]}
+  ],
+  "servingSuggestions": {"title": "Serving Suggestions", "items": ["Serve as a side dish with grilled chicken, fish, or tacos.", "Offer extra lime wedges and chilli powder at the table.", "Serve warm or at room temperature; refrigerate leftovers promptly."]},
+  "chefTips": ["Char the corn in batches if using kernels so the pan stays hot and the corn browns rather than steams.", "Cotija is salty, so taste the salad before adding more salt.", "Add the dressing while the corn is still slightly warm so it coats evenly without becoming oily.", "Keep leftovers refrigerated and use within 3 days."]
+}
