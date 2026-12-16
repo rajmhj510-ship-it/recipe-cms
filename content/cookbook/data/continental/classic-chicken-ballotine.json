@@ -1,124 +1,111 @@
 {
   "id": "366",
   "title": "Classic Chicken Ballotine",
-  "description": "A classic French chicken ballotine featuring tender chicken thighs stuffed with a light chicken mousse, gently poached, finished with a golden sear, and served with a velouté or jus.",
-
+  "description": "Boneless chicken thighs are filled with a light chicken mousse, rolled into neat parcels, roasted until safely cooked, and finished with a golden sear. Serve in medallions with a simple white-wine chicken jus and seasonal vegetables.",
   "category": "Continental",
   "time": "1 hr 30 min",
-  "difficulty": "Professional",
+  "difficulty": "Hard",
   "image": "assets/images/continental/classic-chicken-ballotine.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken",
       "items": [
-        "Boneless chicken thighs (skin on preferred) – 4",
-        "Salt and freshly ground black pepper – to taste",
-        "Olive oil – for searing",
-        "Butter – for basting"
+        "4 large boneless chicken thighs, skin-on if available",
+        "Salt and freshly ground black pepper, to taste",
+        "1 tbsp olive oil",
+        "1 tbsp butter, for basting"
       ]
     },
     {
-      "title": "For the Chicken Mousse (Stuffing)",
+      "title": "For the Chicken Mousse Filling",
       "items": [
-        "Chicken breast – 150 g, cubed",
-        "Heavy cream (cold) – 80 ml",
-        "Egg white – 1",
-        "Shallots – 1 tbsp, finely chopped",
-        "Fresh thyme leaves – 1 tsp",
-        "Finely diced mushrooms (optional: wild or button) – 50 g",
-        "Salt and white pepper – to taste"
+        "150 g boneless chicken breast, cut into small cubes and chilled",
+        "1 egg white",
+        "80 ml cold heavy cream",
+        "1 tbsp finely chopped shallot",
+        "1 tsp fresh thyme leaves",
+        "50 g mushrooms, finely diced and sautéed until dry, optional",
+        "Salt and white pepper, to taste"
       ]
     },
     {
-      "title": "For the Sauce (Velouté or Jus)",
+      "title": "For the White-Wine Jus",
       "items": [
-        "Shallot – 1, finely chopped",
-        "White wine – 100 ml",
-        "Chicken stock (reduced) – 200 ml",
-        "Heavy cream – 50 ml (optional, for velouté style)",
-        "Cold butter – 1 tbsp (for finishing)"
+        "1 shallot, finely chopped",
+        "100 ml dry white wine",
+        "200 ml chicken stock",
+        "1 tbsp cold butter",
+        "50 ml cream, optional",
+        "Salt and black pepper, to taste"
       ]
     },
     {
-      "title": "For Garnish (Optional)",
+      "title": "For Serving",
       "items": [
-        "Fine baby vegetables (baby carrots, haricots verts, asparagus tips)",
-        "Microgreens or chervil sprigs",
-        "Mashed or fondant potatoes"
+        "Baby carrots, green beans, or asparagus",
+        "Mashed potatoes or fondant potatoes",
+        "Fresh chervil or parsley"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Prepare the Chicken",
+      "title": "Prepare the Chicken Mousse",
       "steps": [
-        "Lay the chicken thighs skin-side down on a cutting board.",
-        "Trim off any excess fat. Lightly flatten the meat to an even thickness.",
-        "Season with salt and pepper."
+        "Keep the chicken breast, egg white, cream, and food-processor bowl very cold. This helps the mousse emulsify smoothly.",
+        "Pulse the chicken breast with the egg white, salt, and white pepper until finely ground.",
+        "With the processor running briefly, add the cold cream in a slow stream until a smooth, thick mousse forms. Do not over-process or allow the mixture to become warm.",
+        "Fold in the cooled sautéed mushrooms, shallot, and thyme. Cover and refrigerate while preparing the thighs."
       ]
     },
     {
-      "title": "Step 2 – Make the Chicken Mousse",
+      "title": "Fill and Roll the Thighs",
       "steps": [
-        "In a food processor, blend chicken breast, egg white, salt, and white pepper into a smooth paste.",
-        "Slowly add cold cream while blending until a light mousse forms.",
-        "Fold in sautéed mushrooms, shallots, and thyme.",
-        "Chill for 20 minutes."
+        "Lay each chicken thigh skin-side down between sheets of food-safe wrap or baking paper. Open out and gently flatten any thick areas to make an even sheet.",
+        "Season lightly. Spread a thin, even layer of chicken mousse over each thigh, leaving a small border around the edges.",
+        "Roll each thigh tightly into a cylinder, keeping the skin on the outside. Tie securely at intervals with kitchen twine so the filling stays enclosed.",
+        "Refrigerate the tied ballotines for 15–20 minutes while the oven heats to 180°C (350°F)."
       ]
     },
     {
-      "title": "Step 3 – Assemble the Ballotine",
+      "title": "Roast Until Cooked Through",
       "steps": [
-        "Spread a thin layer of mousse on each flattened chicken thigh.",
-        "Roll tightly into a cylinder, skin-side out.",
-        "Wrap each roll in plastic wrap or cling film, twisting the ends like a sausage.",
-        "Secure with kitchen twine if needed."
+        "Place the ballotines seam-side down in a lightly oiled roasting dish. Roast for about 25–35 minutes, depending on their diameter.",
+        "Check the centre of each roll with a food thermometer. Because the filling contains chicken mousse, the centre must reach 74°C (165°F) before serving.",
+        "Transfer to a clean plate and rest for 5–10 minutes. Remove the kitchen twine carefully."
       ]
     },
     {
-      "title": "Step 4 – Poach the Ballotine",
+      "title": "Make the White-Wine Jus",
       "steps": [
-        "Heat a pot of water to 85°C (185°F) — not boiling.",
-        "Submerge the wrapped ballotines and poach for 20–25 minutes until firm and cooked through.",
-        "Remove, cool slightly, then unwrap."
+        "While the chicken rests, soften the shallot in a small saucepan with a little butter.",
+        "Add the white wine and simmer until reduced by about half.",
+        "Add the chicken stock and simmer until lightly concentrated.",
+        "Stir in cream if using. Remove from the heat and whisk in the cold butter. Season to taste and keep warm without boiling."
       ]
     },
     {
-      "title": "Step 5 – Sear for Finish",
+      "title": "Sear and Serve",
       "steps": [
-        "Heat olive oil and butter in a pan over medium-high heat.",
-        "Sear the ballotines on all sides until the skin is golden and crisp.",
-        "Rest for 5 minutes before slicing."
-      ]
-    },
-    {
-      "title": "Step 6 – Prepare the Sauce",
-      "steps": [
-        "Sauté shallots in a little butter until translucent.",
-        "Deglaze with white wine, reducing by half.",
-        "Add chicken stock and reduce until thickened.",
-        "Stir in cream for a velouté-style sauce or whisk in butter off the heat for a glossy jus.",
-        "Season to taste."
+        "Heat the olive oil in a clean skillet over medium-high heat. Sear the cooked ballotines briefly on all sides until the exterior is golden. Add the butter and baste.",
+        "Slice into thick medallions with a sharp knife.",
+        "Arrange with the sauce, vegetables, and mashed or fondant potatoes. Garnish with chervil or parsley."
       ]
     }
   ],
-
   "servingSuggestions": {
-    "title": "Plating Suggestion (Fine Dining Style)",
+    "title": "Serving Suggestions",
     "items": [
-      "Slice the ballotine into 3–4 medallions and fan them neatly on the plate.",
-      "Spoon the sauce artfully around the chicken.",
-      "Arrange baby vegetables and a quenelle of mashed potato alongside.",
-      "Garnish with microgreens or chervil sprigs."
+      "Serve sliced into medallions with white-wine jus.",
+      "Pair with mashed potatoes and buttered green vegetables.",
+      "Add glazed baby carrots or asparagus for a more formal presentation."
     ]
   },
-
   "chefTips": [
-    "Keep all mousse ingredients cold to prevent splitting.",
-    "You can sous-vide the ballotines at 75°C for 1 hour for perfect texture.",
-    "Add truffle oil or diced foie gras to the mousse for luxury.",
-    "Always rest the meat before slicing for clean presentation."
+    "Keep the mousse ingredients and equipment cold so the filling stays smooth rather than splitting.",
+    "Sauté optional mushrooms until their moisture has evaporated and cool them completely before folding into the mousse.",
+    "Tie the rolls securely and leave a little space for even cooking; do not use ordinary cling film in the oven.",
+    "Use a thermometer to confirm 74°C (165°F) in the centre of the ballotine before serving.",
+    "Sear after roasting for a golden finish without risking an undercooked centre."
   ]
 }
