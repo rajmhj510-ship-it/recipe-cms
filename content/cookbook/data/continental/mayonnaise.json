@@ -1,7 +1,7 @@
 {
   "id": "392",
   "title": "Mayonnaise",
-  "description": "A classic French cold emulsified mother sauce made from egg yolk, neutral oil, mustard, and lemon juice or vinegar, forming the base for countless dressings, dips, and derivative sauces.",
+  "description": "A classic French cold emulsion made by gradually whisking neutral oil into egg yolk, mustard, and lemon juice or vinegar. Use as a sandwich spread, dip, or base for sauces such as tartar and rémoulade.",
   "category": "Continental",
   "time": "10 min",
   "difficulty": "Easy",
@@ -10,42 +10,37 @@
     {
       "title": "For the Mayonnaise",
       "items": [
-        "Egg yolk – 1 large (room temperature)",
-        "Dijon mustard – 1 tsp",
-        "Neutral oil (vegetable or grapeseed) – 150 ml (⅔ cup)",
-        "Fresh lemon juice or white wine vinegar – 1–2 tsp",
-        "Salt – to taste",
-        "White pepper – to taste"
+        "1 pasteurized egg yolk",
+        "1 tsp Dijon mustard",
+        "150 ml neutral oil, such as sunflower or grapeseed",
+        "1–2 tsp fresh lemon juice or white-wine vinegar",
+        "A pinch of salt",
+        "A pinch of white pepper"
       ]
     }
   ],
   "instruction": [
     {
-      "title": "Step 1 – Preparing the Base",
+      "title": "Prepare the Base",
       "steps": [
-        "Place the egg yolk, Dijon mustard, and a pinch of salt into a mixing bowl.",
-        "Whisk until the mixture is smooth and well combined."
+        "Place the pasteurized egg yolk, Dijon mustard, and a pinch of salt in a clean bowl.",
+        "Whisk until smooth and combined."
       ]
     },
     {
-      "title": "Step 2 – Creating the Emulsion",
+      "title": "Create the Emulsion",
       "steps": [
-        "Slowly drizzle in the neutral oil while whisking constantly to create a stable emulsion.",
-        "Once the mixture begins to thicken, continue adding the remaining oil in a thin, steady stream."
+        "Add the oil a few drops at a time while whisking continuously.",
+        "Once the mixture begins to thicken, continue adding the oil in a very thin steady stream while whisking.",
+        "If the mayonnaise becomes too thick before all the oil is added, whisk in a teaspoon of water or lemon juice."
       ]
     },
     {
-      "title": "Step 3 – Seasoning",
+      "title": "Season and Store",
       "steps": [
-        "Whisk in the lemon juice or white wine vinegar until the desired acidity is reached.",
-        "Season with salt and white pepper, adjusting the mustard or lemon juice if desired."
-      ]
-    },
-    {
-      "title": "Step 4 – Finishing",
-      "steps": [
-        "Transfer the mayonnaise to a clean container.",
-        "Cover and refrigerate until ready to use."
+        "Whisk in the lemon juice or vinegar to taste.",
+        "Season with salt and white pepper.",
+        "Transfer to a clean, covered container and refrigerate promptly."
       ]
     }
   ],
@@ -53,16 +48,16 @@
     "title": "Serving Suggestions",
     "items": [
       "Spread on sandwiches and burgers.",
-      "Use as the base for Aioli, Tartar Sauce, or Rémoulade.",
+      "Use as the base for aioli, tartar sauce, or rémoulade.",
       "Mix into potato salad, coleslaw, or pasta salad.",
       "Serve as a dip for seafood, fries, or fresh vegetables."
     ]
   },
   "chefTips": [
-    "Ensure all ingredients are at room temperature for a stable emulsion.",
-    "Add the oil very slowly at the beginning to prevent the mayonnaise from splitting.",
-    "If the mayonnaise breaks, whisk a fresh egg yolk in a clean bowl and gradually incorporate the split mixture.",
-    "Use a neutral-flavored oil for a smooth, balanced taste.",
-    "Store refrigerated and use within 2–3 days if made with raw egg."
+    "Use pasteurized egg yolk because the mayonnaise is not cooked.",
+    "Add the oil very slowly at the beginning to establish a stable emulsion.",
+    "If the mayonnaise splits, whisk a fresh pasteurized egg yolk in a clean bowl and gradually whisk in the broken mixture.",
+    "Use a neutral-flavoured oil; extra-virgin olive oil can make mayonnaise taste bitter.",
+    "Keep refrigerated at 4°C or below and use within 3 days."
   ]
 }
