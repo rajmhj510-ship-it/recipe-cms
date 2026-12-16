@@ -2,10 +2,9 @@
   "id": 209,
   "title": "Mantou (Chinese Steamed Buns)",
   "category": "Chinese",
-  "time": "",
-  "difficulty": "",
+  "time": "2 hr 30 min",
+  "difficulty": "Medium",
   "image": "assets/images/chinese/mantou.jpg",
-
   "ingredients": [
     {
       "title": "For the Dough:",
@@ -26,7 +25,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Activating the Yeast",
@@ -82,7 +80,6 @@
       ]
     }
   ],
-
   "chefTips": [
     "For extra fluffy buns, replace 50g of water with milk.",
     "Smooth buns create a cloud-like appearance; avoid cracks.",
