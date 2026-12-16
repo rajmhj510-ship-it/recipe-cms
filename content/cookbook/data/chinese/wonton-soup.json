@@ -2,49 +2,46 @@
   "id": "243",
   "title": "Wonton Soup",
   "description": "Wonton Soup is a classic Chinese comfort dish featuring delicate handmade wontons filled with savory pork, sweet shrimp, ginger, and spring onions, served in a clear aromatic chicken broth. The combination of tender dumplings, fragrant broth, and fresh garnishes creates a refined restaurant-style soup that is light yet deeply satisfying.",
-
   "category": "Chinese",
   "time": "45 min",
   "difficulty": "Medium",
   "image": "assets/images/chinese/wonton-soup.jpg",
-
   "ingredients": [
     {
       "title": "For the Wontons",
       "items": [
-        "Ground pork – 250 g (½ lb), preferably around 20% fat",
-        "Shrimp – 100 g, peeled, deveined, and finely chopped",
-        "Spring onions – 2, finely chopped",
-        "Fresh ginger – 1 tsp, finely grated",
-        "Soy sauce – 1 tsp",
-        "Sesame oil – 1 tsp",
-        "Salt – ½ tsp",
-        "White pepper – ¼ tsp",
-        "Wonton wrappers – 30–40"
+        "250 g ground pork (½ lb), preferably around 20% fat",
+        "100 g shrimp, peeled, deveined, and finely chopped",
+        "2 spring onions, finely chopped",
+        "1 tsp fresh ginger, finely grated",
+        "1 tsp soy sauce",
+        "1 tsp sesame oil",
+        "½ tsp salt",
+        "¼ tsp white pepper",
+        "30–40 wonton wrappers"
       ]
     },
     {
       "title": "For the Soup Broth",
       "items": [
-        "Chicken stock – 1 liter (4 cups), preferably homemade",
-        "Fresh ginger – 2 slices",
-        "Garlic – 2 cloves, smashed",
-        "Light soy sauce – 1 tbsp",
-        "Sesame oil – ½ tsp",
-        "Salt – to taste",
-        "Dried shiitake mushrooms – 2, soaked and sliced (optional)"
+        "1 L (4 cups) chicken stock, preferably homemade",
+        "2 slices fresh ginger",
+        "2 garlic cloves, smashed",
+        "1 tbsp light soy sauce",
+        "½ tsp sesame oil",
+        "Salt, to taste",
+        "2 dried shiitake mushrooms, soaked and sliced (optional)"
       ]
     },
     {
       "title": "For Garnish",
       "items": [
-        "Spring onions – chopped",
-        "Fresh cilantro – as needed",
-        "Chili oil – a few drops (optional)"
+        "Chopped spring onions",
+        "Fresh cilantro, as needed",
+        "A few drops of chili oil (optional)"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Wonton Filling",
@@ -92,7 +89,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -102,7 +98,6 @@
       "For a noodle variation, serve the wontons over thin egg noodles with the aromatic broth."
     ]
   },
-
   "chefTips": [
     "Use a clear, flavorful homemade chicken stock whenever possible for superior depth and clarity.",
     "Do not overfill the wonton wrappers, as excessive filling can cause them to split during cooking.",
