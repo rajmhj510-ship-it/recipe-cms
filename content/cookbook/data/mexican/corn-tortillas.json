@@ -1,97 +1,13 @@
 {
-  "id": "607",
-  "title": "Corn Tortillas (Gluten-Free)",
-  "description": "Traditional corn tortillas are made from nixtamalized masa harina, producing a naturally gluten-free tortilla with authentic corn flavor and a soft, tender texture. Freshly cooked tortillas are perfect for tacos, tostadas, enchiladas, and countless Mexican dishes.",
-
-  "category": "Mexican",
-  "time": "45 min",
-  "difficulty": "Easy",
-  "image": "assets/images/mexican/corn-tortillas.jpg",
-
-  "ingredients": [
-    {
-      "title": "Ingredients",
-      "items": [
-        "Masa harina (high-quality, nixtamalized corn flour – e.g., Masienda or Maseca) – 2 cups (240 g)",
-        "Warm water (filtered, ~100°F / 38°C) – 1½ cups (360 ml)",
-        "Sea salt (fine) – ½ tsp",
-        "Neutral oil (like avocado or sunflower) – 1 tsp (optional, for added pliability)"
-      ]
-    },
-    {
-      "title": "Equipment",
-      "items": [
-        "Tortilla press (lined with plastic or cut freezer bag)",
-        "Cast-iron comal or heavy skillet",
-        "Damp towel"
-      ]
-    }
+  "id":"607","title":"Corn Tortillas (Gluten-Free)","description":"Soft, pliable corn tortillas made from nixtamalized masa harina, warm water, and salt. These naturally gluten-free tortillas are pressed thin and cooked on a hot comal until they develop light brown spots and puff slightly.","category":"Mexican","time":"45 min","difficulty":"Easy","image":"assets/images/mexican/corn-tortillas.jpg",
+  "ingredients":[{"title":"For the Masa Dough","items":["240 g masa harina (nixtamalized corn flour)","300–360 ml warm water, added gradually","½ tsp fine salt","1 tsp neutral oil, optional"]}],
+  "instruction":[
+    {"title":"Mix the Masa","steps":["Combine the masa harina and salt in a large bowl.","Gradually add 300 ml warm water while mixing by hand until a soft dough forms.","Knead briefly until smooth. Add more water a tablespoon at a time if the dough cracks when pressed; add a little masa harina if it is sticky.","The dough should feel like soft playdough: moist and pliable, but not sticky."]},
+    {"title":"Rest and Portion","steps":["Cover the dough with a damp towel and rest for 20–30 minutes at room temperature so the masa fully hydrates.","Divide into about 18–20 balls of roughly 30 g each.","Keep the balls covered with a damp towel while working so they do not dry out."]},
+    {"title":"Press the Tortillas","steps":["Line a tortilla press with two pieces of food-safe plastic or a cut freezer bag.","Place one dough ball in the centre and press into a round about 12–15 cm (5–6 inches) wide and 2 mm thick.","Peel away the plastic carefully. If the edge cracks badly, knead a little more water into the dough."]},
+    {"title":"Cook on a Comal","steps":["Heat a dry cast-iron comal or heavy skillet over medium-high heat until hot.","Cook the first side for about 30–40 seconds, until the tortilla releases easily and small brown spots appear.","Flip and cook the second side for about 40–50 seconds.","Flip once more and cook for 10–20 seconds; the tortilla may puff slightly.","Adjust the heat so the tortillas cook through without scorching."]},
+    {"title":"Keep Warm and Serve","steps":["Stack cooked tortillas in a clean kitchen towel or tortilla warmer to keep them soft and warm.","Serve promptly with tacos, enchiladas, quesadillas, or other fillings."]}
   ],
-
-  "instruction": [
-    {
-      "title": "Step 1 – Mix the Dough (Masa)",
-      "steps": [
-        "In a large bowl, combine masa harina and salt.",
-        "Slowly add warm water, mixing with your hand until a soft, pliable dough forms.",
-        "The dough should feel like playdough — moist but not sticky.",
-        "If too dry, add 1 tsp water at a time. If too wet, sprinkle in a little more masa harina."
-      ]
-    },
-    {
-      "title": "Step 2 – Rest",
-      "steps": [
-        "Cover the dough with a damp towel and let it rest for 20–30 minutes at room temperature.",
-        "This allows the masa to fully hydrate, improving texture."
-      ]
-    },
-    {
-      "title": "Step 3 – Portion",
-      "steps": [
-        "Divide dough into 12–15 golf ball-sized pieces (about 30 g each).",
-        "Keep them covered with a damp towel to prevent drying."
-      ]
-    },
-    {
-      "title": "Step 4 – Press",
-      "steps": [
-        "Place one dough ball between sheets of plastic in the tortilla press.",
-        "Press firmly to form a 5–6 inch (12–15 cm) tortilla, about 2 mm thick."
-      ]
-    },
-    {
-      "title": "Step 5 – Cook (Professional Technique)",
-      "steps": [
-        "Heat a cast-iron comal or heavy skillet over medium-high until very hot.",
-        "Place tortilla on the dry comal.",
-        "First side: 40–50 seconds until edges begin to release.",
-        "Second side: 50–60 seconds.",
-        "Third flip: 20–30 seconds — the tortilla should puff slightly (a sign of perfect hydration and pressing).",
-        "Adjust timing depending on heat; tortillas should develop light brown spots but not burn."
-      ]
-    },
-    {
-      "title": "Step 6 – Hold & Serve",
-      "steps": [
-        "Stack tortillas in a clean kitchen towel to keep warm and pliable.",
-        "Serve within 30 minutes for best texture, or store wrapped in a towel inside a tortilla warmer."
-      ]
-    }
-  ],
-
-  "servingSuggestions": {
-    "title": "Serving Suggestions",
-    "items": [
-      "Perfect for tacos, tostadas, enchiladas, and quesadillas.",
-      "Pair with tacos al pastor, carnitas, grilled vegetables, or mole-based dishes.",
-      "Serve warm straight from the comal for the best flavor and texture."
-    ]
-  },
-
-  "chefTips": [
-    "Hydration is key: Different masa harina brands absorb water differently; always adjust slightly.",
-    "Puffing: Indicates steam expansion — essential for tenderness. If tortillas don’t puff, knead dough more or adjust hydration.",
-    "Make ahead: Tortillas can be reheated on a comal for 10–15 seconds per side.",
-    "Pairing: Ideal for tacos al pastor, carnitas, grilled vegetables, or mole-based dishes."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Use for tacos, tostadas, enchiladas, and quesadillas.","Pair with carnitas, grilled vegetables, beans, or mole-based dishes.","Serve warm straight from the comal for the best flavour and texture."]},
+  "chefTips":["Masa harina brands absorb different amounts of water, so add the water gradually and adjust by feel.","The dough should not crack at the edges when pressed; if it does, add a little water and knead again.","A tortilla that puffs slightly is a good sign that the dough is hydrated and the tortilla is cooking evenly.","Check the masa harina packaging if gluten cross-contact is a concern; use clean equipment and a separate work surface."]
 }
