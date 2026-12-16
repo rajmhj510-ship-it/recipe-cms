@@ -1,118 +1,114 @@
 {
   "id": "355",
   "title": "Fish Florentine",
-  "description": "Fish Florentine is a classic Continental dish featuring pan-seared white fish fillets served over a creamy Florentine spinach base, topped with rich Mornay sauce and baked until golden for an elegant restaurant-style presentation.",
-
+  "description": "Tender white fish is baked over a creamy spinach base and topped with a cheese-enriched Mornay sauce. The dish is finished in the oven until the sauce is bubbling and the fish is cooked through.",
   "category": "Continental",
   "time": "45 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/fish-florentine.jpg",
-
   "ingredients": [
     {
       "title": "For the Fish",
       "items": [
-        "White fish fillets (halibut, cod, sole, or sea bass) – 4 pieces (180–200 g each, skinless & boneless)",
-        "Lemon juice – 1 tbsp",
-        "Salt – ½ tsp",
-        "White pepper – ¼ tsp",
-        "Olive oil – 2 tbsp",
-        "Unsalted butter – 1 tbsp"
+        "4 skinless, boneless white-fish fillets (about 150–180 g each)",
+        "1 tbsp lemon juice",
+        "½ tsp salt",
+        "¼ tsp white pepper",
+        "1 tbsp olive oil",
+        "1 tbsp unsalted butter"
       ]
     },
     {
-      "title": "For the Florentine Spinach Base",
+      "title": "For the Spinach Base",
       "items": [
-        "Fresh spinach leaves – 400 g",
-        "Shallots – 2, finely chopped",
-        "Garlic – 2 cloves, minced",
-        "Unsalted butter – 2 tbsp",
-        "Heavy cream – 100 ml",
-        "Nutmeg – a pinch",
-        "Salt – to taste",
-        "Black pepper – to taste"
+        "400 g fresh spinach, washed",
+        "2 shallots, finely chopped",
+        "2 garlic cloves, minced",
+        "20 g unsalted butter",
+        "75 ml heavy cream",
+        "A pinch of ground nutmeg",
+        "Salt and black pepper, to taste"
       ]
     },
     {
-      "title": "For the Mornay Sauce (Cheesy White Sauce)",
+      "title": "For the Mornay Sauce",
       "items": [
-        "Unsalted butter – 2 tbsp",
-        "All-purpose flour – 2 tbsp",
-        "Warm milk – 250 ml",
-        "Gruyère or Parmesan cheese – 50 g, grated",
-        "Salt – to taste",
-        "White pepper – pinch",
-        "Dijon mustard – ½ tsp (optional, for depth)"
+        "30 g unsalted butter",
+        "25 g all-purpose flour",
+        "250 ml milk, warmed",
+        "50 g grated Gruyère or Parmesan",
+        "A pinch of white pepper",
+        "½ tsp Dijon mustard, optional",
+        "Salt, to taste"
       ]
     },
     {
-      "title": "Garnish",
+      "title": "For Garnish",
       "items": [
         "Lemon wedges",
-        "Microgreens or parsley sprigs",
-        "Extra grated Parmesan"
+        "Chopped parsley or chives",
+        "A little extra grated cheese"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Prepare the Fish",
+      "title": "Prepare the Spinach Base",
       "steps": [
-        "Pat the fish fillets dry.",
-        "Drizzle with lemon juice, season with salt and white pepper.",
-        "Heat olive oil and butter in a pan over medium-high heat.",
-        "Sear the fillets for 2–3 minutes per side until golden but just undercooked in the center (they will finish in the oven). Set aside."
+        "Wash the spinach thoroughly. Blanch in boiling water for 30–45 seconds, then transfer to ice water.",
+        "Drain and squeeze out as much liquid as possible. Roughly chop the spinach.",
+        "Melt the butter in a pan. Add the shallots and cook until soft, then add the garlic and cook for 30 seconds.",
+        "Add the spinach and cream. Season with nutmeg, salt, and pepper. Cook briefly until creamy but not watery. Set aside."
       ]
     },
     {
-      "title": "Step 2 – Make the Florentine Spinach",
+      "title": "Make the Mornay Sauce",
       "steps": [
-        "In a sauté pan, melt butter. Add shallots and garlic, cook until fragrant.",
-        "Add spinach, sauté until wilted.",
-        "Stir in cream, nutmeg, salt, and pepper.",
-        "Cook until creamy but not watery. Keep warm."
+        "Melt the butter in a saucepan over medium-low heat.",
+        "Whisk in the flour and cook for 1–2 minutes without browning.",
+        "Gradually whisk in the warm milk until smooth. Simmer gently for 4–5 minutes until thick enough to coat a spoon.",
+        "Remove from the heat and stir in the grated cheese and mustard if using. Season with salt and white pepper."
       ]
     },
     {
-      "title": "Step 3 – Prepare the Mornay Sauce",
+      "title": "Prepare the Fish",
       "steps": [
-        "In a saucepan, melt butter, stir in flour to make a roux.",
-        "Gradually whisk in warm milk until smooth.",
-        "Add cheese, whisk until melted and velvety.",
-        "Season with salt, pepper, and mustard if using."
+        "Heat the oven to 190°C (375°F). Pat the fish dry and season with lemon juice, salt, and white pepper.",
+        "Heat the olive oil and butter in a skillet over medium-high heat.",
+        "Sear the fish briefly, about 1 minute per side, just to add colour. It will finish cooking in the oven."
       ]
     },
     {
-      "title": "Step 4 – Assemble & Bake",
+      "title": "Assemble and Bake",
       "steps": [
-        "Preheat oven to 190°C (375°F).",
-        "In individual gratin dishes or a large baking dish, spread a layer of spinach Florentine.",
-        "Place seared fish fillets on top.",
-        "Spoon Mornay sauce generously over fish.",
-        "Sprinkle extra cheese.",
-        "Bake for 8–10 minutes until bubbling and golden on top."
+        "Spread the spinach mixture in a shallow ovenproof baking dish or four individual gratin dishes.",
+        "Arrange the fish fillets on top and spoon the Mornay sauce evenly over them.",
+        "Sprinkle with a little extra cheese if desired.",
+        "Bake for about 8–12 minutes, depending on the thickness of the fish. The sauce should bubble and the fish should be opaque and flake easily.",
+        "Check the thickest part of the fish with a food thermometer; it should reach 63°C (145°F). Add more baking time if needed."
       ]
     },
     {
-      "title": "Step 5 – Plating (Restaurant Style)",
+      "title": "Serve",
       "steps": [
-        "Place each fillet with its spinach base at the center of a warm plate.",
-        "Drizzle lightly with olive oil.",
-        "Garnish with microgreens, a lemon wedge, and a delicate Parmesan crisp if available.",
-        "Serve with a side of duchess potatoes or buttered asparagus for a complete fine dining plate."
+        "Rest the dish for 2 minutes before serving.",
+        "Garnish with parsley or chives and lemon wedges.",
+        "Serve with duchess potatoes, boiled new potatoes, or buttered asparagus."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve with a side of duchess potatoes or buttered asparagus for a complete fine dining plate."
+      "Serve with duchess potatoes or buttered new potatoes.",
+      "Pair with steamed asparagus or green beans.",
+      "Add lemon wedges and fresh parsley just before serving."
     ]
   },
-
   "chefTips": [
-    "For Michelin-level refinement, you can pipe the spinach base neatly into a ring mold before topping with fish and sauce, ensuring precision and elegance on the plate."
+    "Squeeze excess water from the spinach so the base does not become watery.",
+    "Keep the Mornay sauce thick enough to coat the fish without drowning it.",
+    "Fish thickness varies; use a thermometer and cook the thickest part to 63°C (145°F).",
+    "If the topping browns too quickly, loosely cover the dish with foil while the fish finishes cooking."
   ]
 }
