@@ -1101,7 +1101,7 @@
     "id": 520,
     "title": "South Indian Coconut-Based Gravy",
     "category": "Indian",
-    "file": "data/indian/south-indian-cbg.json",
+    "file": "data/indian/south-indian-coconut-based-gravy.json",
     "image": "assets/images/indian/south-indian-cbg.jpg",
     "time": "35 min",
     "difficulty": "Easy",
@@ -1111,21 +1111,11 @@
     "id": 521,
     "title": "White Gravy for Paneer or Chicken",
     "category": "Indian",
-    "file": "data/indian/white-gravy-for-paneer-or-chicken.json",
+    "file": "data/indian/white-gravy-cco.json",
     "image": "assets/images/indian/white-gravy-for-paneer-or-chicken.jpg",
     "time": "55 min",
     "difficulty": "Medium",
     "servings": 5
-  },
-  {
-    "id": 522,
-    "title": "Green Gravy (Hariyali Gravy)",
-    "category": "Indian",
-    "file": "data/indian/green-gravy.json",
-    "image": "assets/images/indian/green-gravy.jpg",
-    "time": "35 min",
-    "difficulty": "Easy",
-    "servings": 4
   },
   {
     "id": 523,
@@ -1147,7 +1137,7 @@
     "difficulty": "Medium",
     "servings": ""
   },
-    {
+  {
     "id": 525,
     "title": "Balushahi",
     "category": "Indian",
@@ -1156,5 +1146,25 @@
     "time": "90 min",
     "difficulty": "Medium",
     "servings": ""
+  },
+  {
+    "id": 526,
+    "title": "Coconut-Based Gravy (Thengai Kuzhambu Style)",
+    "category": "Indian",
+    "file": "data/indian/coconut-based-gravy.json",
+    "image": "assets/images/indian/coconut-based-gravy.jpg",
+    "description": "A South Indian-style coconut gravy with roasted spices, aromatics, and tamarind.",
+    "time": "30 min",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 527,
+    "title": "Kadai Mushroom",
+    "category": "Indian",
+    "file": "data/indian/kadai-mushroom.json",
+    "image": "assets/images/indian/kadai-mushroom.jpg",
+    "description": "Button mushrooms and bell pepper simmered in a spiced onion-tomato masala.",
+    "time": "40 min",
+    "difficulty": "Easy"
   }
 ]
