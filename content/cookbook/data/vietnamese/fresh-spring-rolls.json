@@ -1,0 +1,24 @@
+{
+  "id":"809",
+  "title":"Vietnamese Fresh Spring Rolls (Gỏi Cuốn)",
+  "description":"Fresh Vietnamese rice-paper rolls are filled with cooked shrimp, rice vermicelli, crisp vegetables, and fragrant mint, Thai basil, and cilantro. Serve chilled or cool with a creamy hoisin-peanut dipping sauce or sweet chilli sauce.",
+  "category":"Vietnamese",
+  "time":"40 min",
+  "difficulty":"Medium",
+  "image":"assets/images/thai/fresh-thai-spring-rolls.jpg",
+  "ingredients":[
+    {"title":"For the Rolls","items":["8 rice-paper wrappers (about 22 cm / 9 inches)","100 g dried rice vermicelli","8 medium shrimp, cooked, peeled, and sliced lengthwise","1 small carrot, cut into fine matchsticks","½ cucumber, deseeded and cut into matchsticks","1 cup shredded lettuce or red cabbage","½ cup bean sprouts","¼ cup fresh mint leaves","¼ cup fresh Thai basil leaves","¼ cup fresh cilantro leaves"]},
+    {"title":"For the Hoisin-Peanut Sauce","items":["⅓ cup smooth peanut butter","2 tbsp hoisin sauce","1 tbsp light soy sauce","1 tbsp fresh lime juice","1 tbsp brown or palm sugar","1 tsp sesame oil","60–80 ml warm water, as needed","1 tsp chilli sauce or red curry paste, optional"]},
+    {"title":"Alternative Dipping Sauce","items":["Thai sweet chilli sauce, for serving"]}
+  ],
+  "instruction":[
+    {"title":"Cook the Noodles and Shrimp","steps":["Cook the rice vermicelli according to the package instructions, usually 3–4 minutes in boiling water.","Drain and rinse under cold water until cool. Drain thoroughly and cut into shorter lengths if needed.","If starting with raw shrimp, poach in gently simmering water until opaque and firm; the thickest part should reach 63°C (145°F). Cool promptly, peel, and slice lengthwise."]},
+    {"title":"Prepare the Vegetables and Herbs","steps":["Wash and dry the lettuce, herbs, and bean sprouts thoroughly.","Cut the carrot and cucumber into fine matchsticks.","Arrange all fillings in separate bowls so they are ready for assembly."]},
+    {"title":"Make the Peanut Dipping Sauce","steps":["Whisk together the peanut butter, hoisin sauce, soy sauce, lime juice, sugar, and sesame oil.","Add warm water a little at a time until the sauce is smooth and pourable.","Stir in chilli sauce if desired. Taste and adjust the lime or sweetness."]},
+    {"title":"Soften the Rice Paper","steps":["Fill a wide shallow dish with room-temperature water.","Dip one rice-paper wrapper briefly, about 2–3 seconds, then lay it on a clean, slightly damp work surface. It will continue to soften as you fill it.","Do not soak until completely soft or it may tear and stick."]},
+    {"title":"Fill and Roll","steps":["Place a little lettuce, vermicelli, carrot, cucumber, bean sprouts, mint, basil, and cilantro in the lower third of the wrapper.","Add 2 shrimp halves near the centre, with the cut side facing up if you want the shrimp to show through.","Fold the bottom edge over the filling, fold in both sides, then roll firmly but gently to enclose the filling.","Repeat with the remaining wrappers and ingredients."]},
+    {"title":"Serve","steps":["Arrange the rolls seam-side down on a serving platter, leaving space between them so they do not stick.","Cover with a slightly damp clean towel if holding briefly.","Serve with the hoisin-peanut sauce or sweet chilli sauce."]}
+  ],
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Cut each roll in half diagonally and serve with peanut or sweet chilli dipping sauce.","Pair with a light noodle salad or Vietnamese-style soup.","Serve soon after assembly for the best rice-paper texture."]},
+  "chefTips":["Dip rice paper only briefly; it softens further on the work surface.","Drain noodles, vegetables, and shrimp thoroughly so the wrappers do not become wet and tear.","Do not overfill the rolls; a small amount of each filling makes them easier to wrap.","Keep cooked shrimp and assembled rolls refrigerated if not serving promptly; do not leave seafood rolls at room temperature for more than 2 hours."]
+}

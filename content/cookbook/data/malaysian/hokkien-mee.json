@@ -1,0 +1,24 @@
+{
+  "id":"809",
+  "title":"Malaysian Hokkien Mee (KL-Style)",
+  "description":"Thick yellow noodles are stir-fried over high heat with pork, prawns, squid, garlic, greens, and a dark soy-oyster sauce, then briefly braised in stock until glossy. This is a Malaysian-style Hokkien mee, distinct from the lighter Singaporean seafood-noodle version.",
+  "category":"Malaysian",
+  "time":"30 min",
+  "difficulty":"Medium",
+  "image":"assets/images/thai/hokkien-mee.jpg",
+  "ingredients":[
+    {"title":"For the Noodles and Protein","items":["300 g fresh thick yellow Hokkien noodles, rinsed and drained","150 g pork belly or shoulder, thinly sliced","100 g raw prawns, peeled and deveined","100 g squid, cleaned and sliced, optional"]},
+    {"title":"For the Vegetables and Aromatics","items":["1½ tbsp chopped garlic","1 small yellow onion, sliced","100 g Chinese cabbage or choy sum, cut into bite-size pieces","1 small handful bean sprouts, optional"]},
+    {"title":"For the Sauce","items":["1 tbsp light soy sauce","1 tbsp dark soy sauce","1½ tbsp oyster sauce","1 tsp fish sauce","½ tsp sugar","100 ml unsalted chicken or pork stock","A pinch of white pepper","½ tsp sesame oil, optional"]},
+    {"title":"For Garnish","items":["Fried shallots","Lime wedges","Fresh chilli in vinegar or sliced fresh chilli"]}
+  ],
+  "instruction":[
+    {"title":"Prepare the Sauce","steps":["Mix the light soy sauce, dark soy sauce, oyster sauce, fish sauce, sugar, stock, and white pepper in a small bowl.","Set aside near the stove; stir again before using."]},
+    {"title":"Cook the Pork and Seafood","steps":["Heat a large wok over medium-high heat and add a little neutral oil or pork fat.","Add the pork and stir-fry until browned and cooked through. Thin pork slices should reach at least 63°C (145°F), followed by a 3-minute rest, or be cooked until fully done.","Add the prawns and squid if using. Stir-fry until the prawns are opaque and the squid is just firm.","Transfer the cooked protein to a clean plate."]},
+    {"title":"Stir-Fry the Aromatics and Vegetables","steps":["Add a little more oil to the wok if needed.","Add the garlic and onion and stir-fry briefly until fragrant.","Add the Chinese cabbage or choy sum and cook for about 30–60 seconds."]},
+    {"title":"Toss and Braise the Noodles","steps":["Add the drained noodles and pour in the sauce mixture.","Toss over high heat until the noodles are evenly coated.","Return the cooked pork and seafood to the wok.","Cover briefly or toss continuously until the noodles have absorbed some of the sauce and are hot throughout, about 2–3 minutes.","Add the bean sprouts for the final 20–30 seconds if using."]},
+    {"title":"Finish and Serve","steps":["Drizzle with sesame oil if desired and toss once more.","Transfer to warm plates and top with fried shallots.","Serve immediately with lime wedges and chilli vinegar."]}
+  ],
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve immediately from the wok while the noodles are glossy and hot.","Add lime and chilli vinegar at the table to balance the rich sauce.","Pair with a light cucumber salad or clear soup."]},
+  "chefTips":["Use a large hot wok and cook in batches if necessary to avoid steaming the noodles.","Rinse fresh noodles briefly to separate them, then drain thoroughly before stir-frying.","Dark soy sauce gives colour; do not add too much or it can dominate the dish.","Cook seafood just until done so prawns remain juicy and squid stays tender.","This recipe is Malaysian-style Hokkien mee, not a Thai noodle dish."]
+}
