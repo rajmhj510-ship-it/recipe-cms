@@ -2,60 +2,57 @@
   "id": "237",
   "title": "Hot and Sour Soup (Suān Là Tāng)",
   "description": "Hot and Sour Soup is a classic Chinese soup known for its bold contrast of sourness, peppery heat, savory broth, tender mushrooms, bamboo shoots, tofu, and delicate egg ribbons. A rich clear stock combined with Chinkiang black vinegar and white pepper creates the characteristic balanced flavor, while cornstarch gives the soup a silky restaurant-style texture.",
-
   "category": "Chinese",
   "time": "45 min",
   "difficulty": "Professional",
   "image": "assets/images/chinese/hot-and-sour-soup.jpg",
-
   "ingredients": [
     {
       "title": "For the Broth Base",
       "items": [
-        "High-quality chicken stock – 6 cups, unsalted, clear, and rich",
-        "Dried shiitake mushrooms – 3, rehydrated in hot water, stems removed and thinly sliced",
-        "Bamboo shoots – ½ cup, julienned",
-        "Wood ear mushrooms – ½ cup, rehydrated and thinly sliced",
-        "Firm tofu – 100 g, cut into thin strips",
-        "Lean pork tenderloin or chicken breast – 100 g, julienned"
+        "6 cups high-quality chicken stock, unsalted, clear, and rich",
+        "3 dried shiitake mushrooms, rehydrated in hot water, stems removed and thinly sliced",
+        "½ cup bamboo shoots, julienned",
+        "½ cup rehydrated wood ear mushrooms, thinly sliced",
+        "100 g firm tofu, cut into thin strips",
+        "100 g lean pork tenderloin or chicken breast, julienned"
       ]
     },
     {
       "title": "For the Aromatics & Seasoning",
       "items": [
-        "Light soy sauce – 2 tbsp",
-        "Dark soy sauce – 1 tbsp",
-        "Shaoxing wine – 1 tbsp",
-        "White pepper – ½ tsp, freshly ground, plus more to taste",
-        "Ground Sichuan pepper – ½ tsp (optional)",
-        "Chinese black vinegar – 3 tbsp (Chinkiang preferred, adjusted to taste)",
-        "Sesame oil – ½ tsp"
+        "2 tbsp light soy sauce",
+        "1 tbsp dark soy sauce",
+        "1 tbsp Shaoxing wine",
+        "½ tsp freshly ground white pepper, plus more to taste",
+        "½ tsp ground Sichuan pepper (optional)",
+        "3 tbsp Chinese black vinegar (preferably Chinkiang; adjust to taste)",
+        "½ tsp sesame oil"
       ]
     },
     {
       "title": "For the Thickening",
       "items": [
-        "Cornstarch – 2½ tbsp",
-        "Cold water – 3 tbsp"
+        "2½ tbsp cornstarch",
+        "3 tbsp cold water"
       ]
     },
     {
       "title": "For the Egg Finish",
       "items": [
-        "Large eggs – 2, beaten"
+        "2 large eggs, beaten"
       ]
     },
     {
       "title": "For Garnish",
       "items": [
-        "Green onions – 2, finely sliced",
-        "Fresh cilantro leaves – optional",
-        "Extra Chinese black vinegar – optional",
-        "Chili oil – optional"
+        "2 green onions, finely sliced",
+        "Fresh cilantro leaves (optional)",
+        "Extra Chinese black vinegar (optional)",
+        "Chili oil (optional)"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Protein",
@@ -123,7 +120,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -133,7 +129,6 @@
       "For a vegetarian version, replace chicken stock and meat with vegetable stock and additional tofu or mushrooms."
     ]
   },
-
   "chefTips": [
     "Use a rich, clear stock for the best foundation; chicken bones simmered with ginger and scallions can produce an excellent homemade stock.",
     "Adjust sourness primarily with black vinegar and heat primarily with white pepper for a traditional flavor profile.",
