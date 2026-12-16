@@ -1,124 +1,19 @@
 {
-  "id": "356",
-  "title": "Poached Fish Florentine",
-  "description": "Poached Fish Florentine is a classic Continental dish featuring delicately poached white fish served on a Florentine spinach base and finished with a rich Mornay sauce for an elegant restaurant-style presentation.",
-
-  "category": "Continental",
-  "time": "55 min",
-  "difficulty": "Medium",
-  "image": "assets/images/continental/poached-fish-florentine.jpg",
-
-  "ingredients": [
-    {
-      "title": "Fish & Court Bouillon",
-      "items": [
-        "White fish fillets (sole, halibut, or cod – skinless, boneless) – 800 g (200 g each)",
-        "Water – 750 ml",
-        "Dry white wine – 250 ml",
-        "Onion – 1 medium, sliced",
-        "Carrot – 1 small, sliced",
-        "Celery stalk – 1, sliced",
-        "Lemon – ½, sliced",
-        "Bay leaf – 1",
-        "Parsley stems – a handful",
-        "Black peppercorns – 8–10, lightly crushed",
-        "Cloves – 2 (optional, for depth)",
-        "Salt – 1½ tsp"
-      ]
-    },
-    {
-      "title": "Florentine Spinach Base",
-      "items": [
-        "Fresh spinach – 400 g",
-        "Butter – 40 g",
-        "Shallots – 2, finely chopped",
-        "Nutmeg – a pinch (freshly grated)",
-        "Salt & white pepper – to taste"
-      ]
-    },
-    {
-      "title": "Mornay Sauce (Cheese-enriched Béchamel)",
-      "items": [
-        "Butter – 40 g",
-        "All-purpose flour – 40 g",
-        "Warm milk – 400 ml",
-        "Gruyère cheese – 60 g, grated",
-        "Parmesan cheese – 30 g, grated",
-        "Dijon mustard – ½ tsp (optional)",
-        "Salt & white pepper – to taste"
-      ]
-    },
-    {
-      "title": "Garnish",
-      "items": [
-        "Lemon wedges",
-        "Chive batons or microgreens"
-      ]
-    }
+  "id":"356","title":"Poached Fish Florentine","description":"Delicate white fish is gently poached in an aromatic court bouillon, placed on a buttery spinach base, and finished with a cheese-enriched Mornay sauce. Serve hot with lemon and seasonal vegetables.","category":"Continental","time":"55 min","difficulty":"Medium","image":"assets/images/continental/poached-fish-florentine.jpg",
+  "ingredients":[
+    {"title":"For the Court Bouillon","items":["750 ml water","250 ml dry white wine","1 medium onion, sliced","1 small carrot, sliced","1 celery stalk, sliced","½ lemon, sliced","1 bay leaf","A handful of parsley stems","8–10 black peppercorns, lightly crushed","2 whole cloves, optional","1 tsp salt"]},
+    {"title":"For the Fish","items":["800 g skinless, boneless white fish fillets, such as sole, halibut, or cod (4 portions)"]},
+    {"title":"For the Spinach Base","items":["400 g fresh spinach","40 g unsalted butter","2 shallots, finely chopped","A pinch of freshly grated nutmeg","Salt and white pepper, to taste"]},
+    {"title":"For the Mornay Sauce","items":["40 g unsalted butter","40 g all-purpose flour","400 ml warm milk","60 g grated Gruyère","30 g grated Parmesan","½ tsp Dijon mustard, optional","Salt and white pepper, to taste"]},
+    {"title":"For Garnish","items":["Lemon wedges","Chopped chives or microgreens"]}
   ],
-
-  "instruction": [
-    {
-      "title": "Step 1 – Prepare the Court Bouillon",
-      "steps": [
-        "Combine water, white wine, onion, carrot, celery, lemon, herbs, peppercorns, cloves, and salt in a wide pan.",
-        "Bring to a boil, reduce to a gentle simmer, and cook for 20–25 minutes.",
-        "Strain, reserving the aromatic liquid for poaching."
-      ]
-    },
-    {
-      "title": "Step 2 – Poach the Fish",
-      "steps": [
-        "Return the strained court bouillon to the poaching pan.",
-        "Bring to 80–85°C (gentle simmer, never boiling).",
-        "Slide in the fish fillets carefully.",
-        "Poach gently for 6–8 minutes, until the flesh turns opaque and flakes easily.",
-        "Lift out fillets with a slotted spatula, keep warm. Reserve a little bouillon for thinning the sauce if needed."
-      ]
-    },
-    {
-      "title": "Step 3 – Prepare the Spinach Florentine Base",
-      "steps": [
-        "Blanch spinach briefly in salted boiling water, shock in ice water, then squeeze dry.",
-        "In a sauté pan, melt butter, add shallots, and sweat until translucent.",
-        "Add spinach, season with salt, white pepper, and nutmeg.",
-        "Cook just until tender and aromatic. Keep warm."
-      ]
-    },
-    {
-      "title": "Step 4 – Make the Mornay Sauce",
-      "steps": [
-        "Melt butter in a saucepan, stir in flour, and cook 1–2 minutes (no browning).",
-        "Gradually whisk in warm milk until smooth and slightly thick.",
-        "Add Gruyère and Parmesan, whisking until melted.",
-        "Season with salt, white pepper, and Dijon mustard (optional).",
-        "For elegance, pass sauce through a fine chinois for silkiness."
-      ]
-    },
-    {
-      "title": "Step 5 – Assemble & Plate",
-      "steps": [
-        "On each warm plate, spoon a neat bed of spinach (use a ring mold for precision).",
-        "Place a poached fish fillet gently on top.",
-        "Nap generously with Mornay sauce.",
-        "Garnish with microgreens or chive batons, serve with a lemon wedge."
-      ]
-    }
+  "instruction":[
+    {"title":"Prepare the Court Bouillon","steps":["Combine the water, white wine, onion, carrot, celery, lemon, bay leaf, parsley stems, peppercorns, cloves if using, and salt in a wide pan.","Bring to a boil, reduce to a gentle simmer, and cook for 20–25 minutes.","Strain the liquid and return it to the clean pan."]},
+    {"title":"Poach the Fish","steps":["Bring the strained court bouillon to about 80–85°C (176–185°F), keeping it below a rolling boil.","Slide in the fish fillets and poach gently for about 6–8 minutes, depending on thickness.","Check the thickest part; fish should reach 63°C (145°F), turn opaque, and flake easily.","Lift the fillets out with a slotted spatula and keep warm while preparing the other components."]},
+    {"title":"Prepare the Spinach Base","steps":["Wash the spinach thoroughly. Blanch briefly in boiling salted water, then transfer to ice water.","Drain and squeeze out excess water. Roughly chop the spinach.","Melt the butter in a sauté pan. Add the shallots and cook until translucent.","Add the spinach, season with salt, white pepper, and nutmeg, and cook briefly until tender and not watery. Keep warm."]},
+    {"title":"Make the Mornay Sauce","steps":["Melt the butter in a saucepan over medium-low heat. Stir in the flour and cook for 1–2 minutes without browning.","Gradually whisk in the warm milk until smooth. Simmer gently for 4–5 minutes until thick enough to coat a spoon.","Remove from the heat and stir in the Gruyère and Parmesan until melted.","Season with salt, white pepper, and Dijon mustard if using. Strain if a very smooth sauce is desired."]},
+    {"title":"Assemble and Serve","steps":["Spoon a neat bed of spinach onto each warm plate.","Place a poached fish fillet on top and nap with the Mornay sauce.","Garnish with chives or microgreens and serve with a lemon wedge.","Serve immediately while the fish and sauce are hot."]}
   ],
-
-  "servingSuggestions": {
-    "title": "Serving Suggestions",
-    "items": [
-      "Serve with a lemon wedge.",
-      "Pair with a crisp Sancerre or Chablis."
-    ]
-  },
-
-  "chefTips": [
-    "Temperature control: Gentle poaching avoids tough, dry fish.",
-    "Color balance: Shocked spinach ensures a vibrant green base.",
-    "Sauce refinement: Always strain sauces for a professional silky finish.",
-    "Plating: Use clean lines; fish centered, spinach as base, sauce draped with control (not drowning).",
-    "Wine pairing: A crisp Sancerre or Chablis complements beautifully."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve with lemon wedges and steamed seasonal vegetables.","Pair with boiled new potatoes or duchess potatoes.","A crisp dry white wine such as Sancerre or Chablis complements the fish."]},
+  "chefTips":["Keep the court bouillon below a rolling boil when poaching fish so the flesh stays tender.","Squeeze excess water from the spinach to prevent a watery base.","Cook fish according to thickness and verify 63°C (145°F) in the centre.","Keep the Mornay sauce thick enough to coat the fish without drowning it."]
 }
