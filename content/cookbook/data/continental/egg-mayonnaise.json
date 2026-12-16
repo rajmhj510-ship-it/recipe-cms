@@ -1,100 +1,89 @@
 {
   "id": "378",
   "title": "Egg Mayonnaise",
-  "description": "A classic Continental appetizer featuring perfectly cooked eggs served with silky homemade mayonnaise, finished with capers, herbs, and elegant garnishes for a refined restaurant-style presentation.",
-
+  "description": "A simple Continental starter of firm-boiled eggs served with smooth homemade mayonnaise, capers, cornichons, and fresh herbs. The mayonnaise is made with pasteurized egg yolks and kept chilled until serving.",
   "category": "Continental",
   "time": "30 min",
-  "difficulty": "Medium",
+  "difficulty": "Easy",
   "image": "assets/images/continental/egg-mayonnaise.jpg",
-
   "ingredients": [
     {
       "title": "For the Eggs",
       "items": [
-        "Free-range eggs – 8",
-        "White wine vinegar – 1 tsp (optional, for poaching-style shell cooking)",
-        "Ice water – for cooling"
+        "8 large eggs",
+        "Cold water, enough to cover the eggs",
+        "Ice and cold water, for an ice bath"
       ]
     },
     {
       "title": "For the Mayonnaise",
       "items": [
-        "Egg yolks – 2",
-        "Dijon mustard – 1 tsp",
-        "White wine vinegar or lemon juice – 1 tbsp",
-        "Salt – to taste",
-        "Freshly ground white pepper – to taste",
-        "Neutral oil (grapeseed, sunflower, or light olive oil) – 250 ml",
-        "Optional: a few drops of truffle oil or lemon zest for sophistication"
+        "2 pasteurized egg yolks",
+        "1 tsp Dijon mustard",
+        "1 tbsp white-wine vinegar or lemon juice",
+        "250 ml neutral oil, such as sunflower or grapeseed",
+        "Salt and white pepper, to taste",
+        "A little lemon zest, optional"
       ]
     },
     {
       "title": "For the Garnish",
       "items": [
-        "Capers – 1 tbsp, rinsed",
-        "Cornichons or gherkins – finely chopped",
-        "Fresh chives or dill – finely chopped",
-        "Microgreens or baby lettuce – for plating",
-        "Cracked pink peppercorns – for garnish",
-        "Extra virgin olive oil – to drizzle"
+        "1 tbsp capers, rinsed and drained",
+        "2 cornichons or small gherkins, finely chopped",
+        "Fresh chives or dill, finely chopped",
+        "Baby lettuce or microgreens",
+        "Freshly ground black pepper"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Cook the Eggs",
+      "title": "Hard-Cook the Eggs",
       "steps": [
-        "Bring a large pot of water to a gentle boil.",
-        "Lower the eggs in carefully and cook for 8½ minutes for perfectly set yolks (creamy but firm).",
-        "Immediately plunge into ice water to stop cooking.",
-        "Once cooled, peel carefully and pat dry."
+        "Place the eggs in a single layer in a saucepan and cover with cold water by about 2.5 cm.",
+        "Bring the water to a boil. Once it reaches a steady boil, cover the pan, remove it from the heat, and leave the eggs for 10–12 minutes depending on size.",
+        "Transfer immediately to an ice bath and cool for at least 5 minutes.",
+        "Peel carefully, rinse away any shell fragments, and refrigerate until completely cold."
       ]
     },
     {
-      "title": "Step 2 – Make the Mayonnaise",
+      "title": "Make the Mayonnaise",
       "steps": [
-        "In a mixing bowl, whisk together egg yolks, Dijon mustard, and vinegar or lemon juice until smooth.",
-        "Slowly drizzle in the oil in a thin stream, whisking constantly to emulsify.",
-        "When thick and creamy, season with salt and white pepper.",
-        "Optionally, whisk in a few drops of truffle oil or lemon zest for a luxurious finish."
+        "In a clean bowl, whisk the pasteurized egg yolks with Dijon mustard and vinegar or lemon juice.",
+        "Add the oil a few drops at a time at first, whisking continuously. Once the mixture begins to thicken, add the remaining oil in a thin steady stream.",
+        "Season with salt and white pepper. Add a little lemon zest if desired.",
+        "Cover and refrigerate until needed."
       ]
     },
     {
-      "title": "Step 3 – Assembly",
+      "title": "Assemble the Eggs",
       "steps": [
-        "Halve the eggs neatly lengthwise.",
-        "Arrange them on chilled plates or a light salad base of baby greens.",
-        "Spoon or pipe the mayonnaise generously over or beside the eggs.",
-        "Sprinkle with capers, cornichons, chives, and cracked pink peppercorns.",
-        "Drizzle lightly with extra virgin olive oil."
+        "Cut the chilled eggs in half lengthwise and arrange them on a bed of dry baby lettuce or microgreens.",
+        "Spoon or pipe the mayonnaise over the eggs or place a small portion alongside each half.",
+        "Finish with capers, chopped cornichons, chives or dill, and freshly ground black pepper."
       ]
     },
     {
-      "title": "Step 4 – Presentation",
+      "title": "Serve Chilled",
       "steps": [
-        "Use white porcelain plates or slate boards.",
-        "Place two or three egg halves per serving, slightly overlapping.",
-        "Pipe the mayonnaise in elegant dollops or quenelles beside the eggs.",
-        "Garnish with microgreens and a fine drizzle of oil for shine."
+        "Serve immediately after assembling, or keep covered and refrigerated until serving.",
+        "Do not leave egg mayonnaise at room temperature for more than 2 hours."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve chilled as a classic Continental appetizer.",
-      "Pair with toasted sourdough or crusty bread.",
-      "Accompany with a crisp green salad for a light meal."
+      "Serve chilled as a starter with toasted sourdough or crusty bread.",
+      "Pair with a crisp green salad.",
+      "Garnish with capers, cornichons, and fresh chives."
     ]
   },
-
   "chefTips": [
-    "Add a splash of vinegar to the boiling water — it helps prevent egg whites from seeping if any shells crack.",
-    "The mayonnaise should coat a spoon and hold a soft peak — silky, not greasy.",
-    "For a luxurious finish, whisk in a few drops of truffle oil or lemon zest.",
-    "Try variations such as smoked salmon, caviar, or herbed mayonnaise for an elevated presentation."
+    "Cool the hard-cooked eggs promptly in an ice bath to stop carryover cooking and make peeling easier.",
+    "Use pasteurized egg yolks for homemade mayonnaise because the yolks are not cooked.",
+    "Add oil slowly at the beginning to help the mayonnaise emulsify without splitting.",
+    "Keep the finished mayonnaise and assembled eggs refrigerated until serving."
   ]
 }
