@@ -1,104 +1,92 @@
 {
   "id": "334",
   "title": "Creamy Cauliflower Soup",
-  "description": "Creamy Cauliflower Soup is a rich and velvety Continental soup made with tender cauliflower, aromatic vegetables, and finished with fresh cream. Smooth, comforting, and elegant, it is perfect as a starter or a light meal.",
-
+  "description": "A smooth, comforting soup of cauliflower, potato, leek, and garlic, enriched with cream and finished with fresh herbs. Potato gives the soup body while the cauliflower provides its delicate flavour.",
   "category": "Continental",
-  "time": "35 min",
+  "time": "40 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/creamy-cauliflower-soup.jpg",
-
   "ingredients": [
     {
       "title": "For the Soup",
       "items": [
-        "Cauliflower, chopped into florets – 1 medium",
-        "Onion, finely chopped – 1 small",
-        "Leek (white part only), thinly sliced – 1",
-        "Potato, peeled and diced – 1 medium",
-        "Garlic, minced – 2 cloves",
-        "Unsalted butter – 3 tbsp",
-        "Olive oil – 1 tbsp",
-        "Vegetable or chicken stock (preferably homemade) – 1 liter (4 cups)",
-        "Heavy cream (or crème fraîche for extra richness) – 200 ml",
-        "Salt – to taste",
-        "Freshly ground white pepper – to taste",
-        "Nutmeg, freshly grated – a pinch",
-        "Fresh chives or parsley, finely chopped – for garnish",
-        "Truffle oil – optional, for finishing"
+        "1 medium cauliflower (about 650 g), cut into florets",
+        "1 small onion, finely chopped",
+        "1 small leek, white part only, thinly sliced",
+        "1 medium potato, peeled and diced",
+        "2 garlic cloves, minced",
+        "30 g unsalted butter",
+        "1 tbsp olive oil",
+        "750 ml vegetable or light chicken stock",
+        "150 ml heavy cream",
+        "Salt and white pepper, to taste",
+        "A pinch of freshly grated nutmeg",
+        "1 tsp lemon juice, optional"
+      ]
+    },
+    {
+      "title": "For Garnish",
+      "items": [
+        "Chopped chives or parsley",
+        "A little cream, for swirling",
+        "A few small cooked cauliflower florets",
+        "Truffle oil, optional"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Sweat the Aromatics",
+      "title": "Sweat the Aromatics",
       "steps": [
-        "In a large saucepan, heat butter and olive oil over medium heat.",
-        "Add onion, leek, and garlic.",
-        "Sauté gently for 5–7 minutes until soft but not browned."
+        "Heat the butter and olive oil in a large saucepan over medium-low heat.",
+        "Add the onion and leek and cook for 4–5 minutes until soft.",
+        "Add the garlic and cook for 30 seconds without browning."
       ]
     },
     {
-      "title": "Step 2 – Cook the Vegetables",
+      "title": "Add the Vegetables and Stock",
       "steps": [
-        "Add cauliflower florets and diced potato to the pan.",
-        "Stir for 2–3 minutes to coat with the butter and aromatics."
+        "Add the cauliflower florets and diced potato. Stir to coat in the butter.",
+        "Pour in the stock and bring to a gentle simmer.",
+        "Cover partially and cook for 15–20 minutes until the cauliflower and potato are very tender."
       ]
     },
     {
-      "title": "Step 3 – Add Stock and Simmer",
+      "title": "Blend Until Smooth",
       "steps": [
-        "Pour in the stock and bring to a gentle boil.",
-        "Reduce heat, cover, and simmer for 20 minutes until the cauliflower and potato are tender."
+        "Remove the pan from the heat and blend carefully until smooth, using an immersion blender or a countertop blender in batches.",
+        "For an extra-silky texture, pass the soup through a fine sieve."
       ]
     },
     {
-      "title": "Step 4 – Blend to Perfection",
+      "title": "Enrich and Season",
       "steps": [
-        "Use an immersion blender (or transfer in batches to a countertop blender) to purée the soup until completely smooth.",
-        "For an ultra-silky texture, strain through a fine sieve."
+        "Return the soup to low heat and stir in the cream.",
+        "Season with salt, white pepper, and nutmeg. Add lemon juice if desired.",
+        "Warm gently without boiling. Add a little warm stock if the soup is too thick."
       ]
     },
     {
-      "title": "Step 5 – Enrich the Soup",
+      "title": "Serve",
       "steps": [
-        "Return the soup to low heat.",
-        "Stir in the heavy cream and season with salt, white pepper, and a pinch of nutmeg.",
-        "Warm gently—do not boil."
-      ]
-    },
-    {
-      "title": "Step 6 – Finish Like a Chef",
-      "steps": [
-        "Drizzle with a few drops of truffle oil if desired.",
-        "Adjust seasoning.",
-        "Keep warm until serving."
-      ]
-    },
-    {
-      "title": "Step 7 – Plating",
-      "steps": [
-        "Serve in pre-warmed bowls.",
-        "Garnish with finely chopped chives or parsley.",
-        "For a restaurant touch, add a swirl of cream or a small cauliflower floret on top."
+        "Ladle into warm bowls.",
+        "Garnish with chives or parsley, a swirl of cream, and small cooked cauliflower florets.",
+        "Add a few drops of truffle oil if desired."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve hot with crusty bread, garlic crostini, or buttered rolls.",
+      "Serve with crusty bread, garlic crostini, or buttered rolls.",
       "Garnish with fresh herbs and a swirl of cream.",
-      "Finish with a drizzle of truffle oil for an elegant presentation."
+      "A light green salad makes a good accompaniment."
     ]
   },
-
   "chefTips": [
-    "Roast the cauliflower lightly before cooking for a nuttier, deeper flavor.",
-    "For a vegan version, substitute butter with olive oil and cream with coconut or cashew cream.",
-    "A squeeze of lemon juice at the end brightens the soup beautifully.",
-    "Strain the soup through a fine sieve for an ultra-smooth restaurant-quality texture."
+    "Roast some of the cauliflower before adding it for a deeper, nuttier flavour.",
+    "Use vegetable stock and replace butter and cream with suitable plant-based alternatives for a vegan variation.",
+    "Blend in batches and follow the blender manufacturer's instructions for hot liquids.",
+    "Add a little lemon juice at the end to brighten the soup without making it taste sour."
   ]
 }
