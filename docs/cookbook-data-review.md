@@ -2,7 +2,7 @@
 
 - Recipe records scanned: 363
 - JSON files found: 375
-- Files changed by safe cleanup: 0
+- Files changed by safe cleanup: 3
 - Findings: 0
 
 ## Finding counts
