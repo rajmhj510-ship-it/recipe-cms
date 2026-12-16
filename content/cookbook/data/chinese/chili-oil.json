@@ -2,8 +2,8 @@
   "id": 203,
   "title": "Chili Oil",
   "category": "Chinese",
-  "time": "",
-  "difficulty": "",
+  "time": "35 min",
+  "difficulty": "Easy",
   "image": "assets/images/chinese/chili-oil.jpg",
 
   "ingredients": [
@@ -40,7 +40,7 @@
     {
       "title": "Strain the aromatics (optional)",
       "steps": [
-        "For a clear oil, strain the aromatics and discard them. For a rustic style, leave them in.",
+        "For safer storage, strain out and discard all fresh garlic, ginger, and shallot pieces after infusing; do not store fresh garlic or other moist aromatics submerged in oil.",
         "Place chili flakes, sugar, salt, and sesame seeds in a heatproof bowl."
       ]
     },
@@ -53,7 +53,7 @@
     {
       "title": "Cool and store",
       "steps": [
-        "Let the chili oil cool to room temperature, then transfer to a clean jar. It can be stored in the refrigerator for up to 1 month. The flavors will deepen over time."
+        "Cool promptly, transfer to a clean, dry, covered container, and refrigerate immediately. Because this recipe uses fresh garlic, ginger, and shallot, keep refrigerated and use within 4 days; freeze portions for longer storage. Do not store at room temperature."
       ]
     }
   ],
