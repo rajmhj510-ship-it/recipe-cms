@@ -2,57 +2,54 @@
   "id": "239",
   "title": "Vegetable Noodle Soup",
   "description": "Vegetable Noodle Soup is a comforting Chinese-style bowl featuring springy noodles, crisp seasonal vegetables, and a fragrant vegetable broth infused with ginger, garlic, green onion, soy sauce, and sesame oil. Light yet deeply savory, the soup balances tender vegetables with fresh garnishes and optional chili oil for a warm, aromatic finish.",
-
   "category": "Chinese",
   "time": "45 min",
   "difficulty": "Medium",
   "image": "assets/images/chinese/vegetable-noodle-soup.jpg",
-
   "ingredients": [
     {
       "title": "For the Broth",
       "items": [
-        "Vegetable stock – 6 cups",
-        "Water – 2 cups",
-        "Fresh ginger – 3 slices",
-        "Garlic – 3 cloves, smashed",
-        "Green onion – 2 stalks, cut into 2-inch pieces",
-        "Soy sauce – 1 tbsp",
-        "Shaoxing wine – 1 tbsp (optional)",
-        "Sesame oil – 1 tsp",
-        "White pepper – ½ tsp"
+        "6 cups vegetable stock",
+        "2 cups water",
+        "3 slices fresh ginger",
+        "3 garlic cloves, smashed",
+        "2 green onion stalks, cut into 2-inch pieces",
+        "1 tbsp soy sauce",
+        "1 tbsp Shaoxing wine (optional)",
+        "1 tsp sesame oil",
+        "½ tsp white pepper"
       ]
     },
     {
       "title": "For the Vegetables",
       "items": [
-        "Bok choy – 1 cup, halved lengthwise",
-        "Shiitake mushrooms – 1 cup, sliced",
-        "Carrot – 1 medium, julienned",
-        "Snow peas – ½ cup",
-        "Baby corn – ½ cup, halved",
-        "Zucchini – 1 small, julienned",
-        "Bean sprouts – ½ cup (optional)"
+        "1 cup bok choy, halved lengthwise",
+        "1 cup sliced shiitake mushrooms",
+        "1 medium carrot, julienned",
+        "½ cup snow peas",
+        "½ cup baby corn, halved",
+        "1 small zucchini, julienned",
+        "½ cup bean sprouts (optional)"
       ]
     },
     {
       "title": "For the Noodles",
       "items": [
-        "Chinese egg noodles or rice noodles – 200 g",
-        "Sesame oil – 1 tsp, for tossing noodles"
+        "200 g Chinese egg noodles or rice noodles",
+        "1 tsp sesame oil, for tossing the noodles"
       ]
     },
     {
       "title": "For Garnish",
       "items": [
-        "Green onions – chopped, as needed",
-        "Fresh cilantro – as needed",
-        "Chili oil – optional",
-        "Toasted sesame seeds – as needed"
+        "Chopped green onions, as needed",
+        "Fresh cilantro, as needed",
+        "Chili oil (optional)",
+        "Toasted sesame seeds, as needed"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Broth",
@@ -99,7 +96,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -109,7 +105,6 @@
       "Serve in pre-warmed bowls to maintain the soup's temperature."
     ]
   },
-
   "chefTips": [
     "Use homemade vegetable stock whenever possible for greater depth and natural sweetness.",
     "Cut all vegetables uniformly for even cooking and a polished restaurant-style presentation.",
