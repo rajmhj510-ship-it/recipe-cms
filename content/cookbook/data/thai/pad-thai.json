@@ -2,7 +2,7 @@
   "id":801,"title":"Pad Thai","description":"Thailand's iconic stir-fried rice noodles are tossed with a balanced tamarind, fish sauce, and palm sugar dressing, then combined with shrimp, tofu, egg, bean sprouts, and spring onion. Finish with crushed peanuts, lime, and chilli to taste.","category":"Thai","time":"35 min","difficulty":"Medium","image":"assets/images/thai/pad-thai.jpg",
   "ingredients":[
     {"title":"For the Pad Thai Sauce","items":["2 tbsp tamarind paste","2 tbsp fish sauce","1½ tbsp palm sugar or brown sugar","1 tbsp fresh lime juice","1 tsp light soy sauce, optional"]},
-    {"title":"For the Noodles and Protein","items":["200 g dried medium-width rice noodles","2 tbsp neutral oil","2 garlic cloves, minced","2 shallots, thinly sliced","150 g raw shrimp, peeled and deveined","100 g firm tofu, cut into small cubes","2 large eggs, lightly beaten"]},
+    {"title":"For the Noodles and Protein","items":["200 g dried medium-width rice noodles","2 tbsp neutral oil","2 garlic cloves, minced","2 shallots, thinly sliced","150 g raw shrimp, peeled and deveined","100 g firm tofu, cut into small cubes","150 g boneless chicken breast or thigh, thinly sliced (optional alternative to shrimp)","2 large eggs, lightly beaten"]},
     {"title":"For the Vegetables and Garnish","items":["1 cup bean sprouts","3 spring onions, cut into short lengths","¼ cup roasted peanuts, crushed","2 tbsp chopped fresh cilantro","Lime wedges","Red chilli flakes, to taste","A little extra bean sprouts, for serving"]}
   ],
   "instruction":[
