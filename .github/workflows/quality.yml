@@ -94,6 +94,9 @@ jobs:
       - name: Validate cookbook JSON and images
         run: node scripts/validate-cookbook.mjs
 
+      - name: Audit recipe index, IDs, and cuisine assignments
+        run: npm run cookbook:audit-index
+
       - name: Test cookbook validator failure cases
         run: node scripts/test-validate-cookbook.mjs
 
