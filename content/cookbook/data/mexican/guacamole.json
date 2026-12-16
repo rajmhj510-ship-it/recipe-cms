@@ -1,64 +1,12 @@
 {
-  "id": 604,
-  "title": "Guacamole",
-  "category": "Mexican",
-  "time": "15 min",
-  "difficulty": "Easy",
-  "image": "assets/images/mexican/guacamole.jpg",
-
-  "ingredients": [
-    {
-      "title": "Ingredients (Yield: About 2 cups)",
-      "items": [
-        "3 ripe Hass avocados",
-        "1 small white onion, finely minced",
-        "1–2 serrano or jalapeño chiles, deseeded and finely minced",
-        "1 medium ripe tomato, deseeded and finely diced",
-        "1/4 cup fresh cilantro, finely chopped",
-        "Juice of 1–2 limes (to taste)",
-        "1/2 tsp sea salt (adjust to taste)",
-        "1/4 tsp freshly ground black pepper",
-        "Optional: 1/4 tsp ground cumin for depth"
-      ]
-    }
+  "id":"604","title":"Guacamole","description":"A fresh Mexican avocado dip made with ripe Hass avocados, lime, white onion, chilli, cilantro, and salt. Keep it chunky or mash it smooth, and serve with tortilla chips, tacos, quesadillas, or grilled vegetables.","category":"Mexican","time":"15 min","difficulty":"Easy","image":"assets/images/mexican/guacamole.jpg",
+  "ingredients":[{"title":"For the Guacamole (makes about 2 cups)","items":["3 ripe Hass avocados","1 small white onion, finely minced","1 small serrano or jalapeño chilli, finely minced, deseeded for less heat","¼ cup chopped fresh cilantro","Juice of 1–2 limes, to taste","½ tsp fine sea salt, or to taste","1 small ripe tomato, deseeded and finely diced, optional","A pinch of ground cumin, optional"]}],
+  "instruction":[
+    {"title":"Prepare the Avocados","steps":["Cut the avocados in half lengthwise and remove the pits carefully.","Scoop the flesh into a medium bowl.","Mash with a fork or potato masher to your preferred texture, leaving some small chunks if desired."]},
+    {"title":"Add the Aromatics","steps":["Fold in the minced onion, chilli, cilantro, lime juice, and salt.","Add the tomato and cumin if using."]},
+    {"title":"Taste and Adjust","steps":["Mix gently until combined without overworking the avocado.","Taste and adjust the lime, chilli, and salt."]},
+    {"title":"Serve or Store Briefly","steps":["Serve immediately with tortilla chips or alongside tacos and quesadillas.","If preparing a little ahead, transfer to an airtight container and press food-safe wrap directly against the surface to limit air exposure.","Refrigerate promptly and use within 24 hours for the best colour and freshness."]}
   ],
-
-  "instruction": [
-    {
-      "title": "Prepare the Avocados",
-      "steps": [
-        "Cut avocados in half, remove pit, and scoop flesh into a bowl.",
-        "Mash using fork or potato masher to desired texture (chunky or smooth)."
-      ]
-    },
-    {
-      "title": "Mix Aromatics",
-      "steps": [
-        "Add onion, chiles, tomato, and cilantro to mashed avocado.",
-        "Gently fold everything together without overmixing."
-      ]
-    },
-    {
-      "title": "Season",
-      "steps": [
-        "Add lime juice, salt, pepper, and optional cumin.",
-        "Taste and adjust seasoning as needed."
-      ]
-    },
-    {
-      "title": "Rest & Serve",
-      "steps": [
-        "Let sit for 5–10 minutes for flavors to blend.",
-        "Serve immediately for best freshness."
-      ]
-    }
-  ],
-
-  "chefTips": [
-    "Use ripe Hass avocados for best creaminess.",
-    "Do not over-mash—texture is important.",
-    "Balance lime carefully to avoid overpowering flavor.",
-    "Serve fresh to prevent browning and oxidation.",
-    "Optional garnish: olive oil drizzle or cilantro topping."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve with warm tortilla chips.","Add to tacos, burritos, quesadillas, or nachos.","Pair with grilled vegetables, chicken, or fish."]},
+  "chefTips":["Use ripe Hass avocados that yield slightly to gentle pressure but are not mushy.","Add lime gradually; too much can overpower the fresh avocado flavour.","Keep some texture rather than over-mashing.","Prepare close to serving time because avocado oxidizes and darkens when exposed to air."]
 }
