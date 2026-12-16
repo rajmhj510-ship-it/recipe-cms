@@ -1,93 +1,84 @@
 {
   "id": "380",
   "title": "Chicken à la Kiev",
-  "description": "A classic Continental dish featuring tender chicken breast stuffed with herb butter, coated in crisp breadcrumbs, and cooked until golden with a rich molten center.",
-
+  "description": "A classic breaded chicken dish filled with chilled parsley-and-garlic butter. The chicken is sealed, crumbed, fried until golden, and finished in the oven so the centre cooks through while the herb butter melts inside.",
   "category": "Continental",
   "time": "65 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/chicken-a-la-kiev.jpg",
-
   "ingredients": [
     {
-      "title": "For the Herb Butter Filling (Beurre Maître d’Hôtel)",
+      "title": "For the Herb Butter",
       "items": [
-        "Unsalted butter – 150 g (softened)",
-        "Fresh parsley – 2 tbsp, finely chopped",
-        "Garlic – 2 cloves, finely minced",
-        "Lemon juice – 1 tsp",
-        "Salt – to taste",
-        "Cracked black pepper – a pinch"
+        "150 g unsalted butter, softened",
+        "2 tbsp finely chopped fresh parsley",
+        "2 garlic cloves, finely minced",
+        "1 tsp lemon juice",
+        "¼ tsp fine salt, or to taste",
+        "A pinch of black pepper"
       ]
     },
     {
-      "title": "For the Chicken",
+      "title": "For the Chicken and Coating",
       "items": [
-        "Chicken breasts – 4 large (skinless, boneless)",
-        "Salt – to taste",
-        "White pepper – a pinch",
-        "All-purpose flour – ½ cup",
-        "Eggs – 2 (beaten)",
-        "Breadcrumbs (fine panko or fresh white) – 1 cup",
-        "Oil (for deep frying) – as needed",
-        "Clarified butter – 1 tbsp (optional, for finishing in oven)"
+        "4 boneless, skinless chicken breasts (about 150–180 g each)",
+        "Salt and white pepper, to taste",
+        "½ cup all-purpose flour",
+        "2 large eggs, beaten",
+        "1–1½ cups fine breadcrumbs or panko",
+        "Neutral oil, for shallow or deep frying"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Prepare the Compound Butter",
+      "title": "Prepare and Chill the Herb Butter",
       "steps": [
-        "In a bowl, combine softened butter, parsley, garlic, lemon juice, salt, and pepper.",
-        "Mix until smooth.",
-        "Shape into a log using cling film, roll tightly, and freeze until firm (about 30 minutes)."
+        "Mix the softened butter with parsley, garlic, lemon juice, salt, and black pepper.",
+        "Spoon the butter onto baking paper or food-safe wrap and shape it into a compact log. Wrap tightly and freeze until firm, about 20–30 minutes.",
+        "Cut the firm butter into four portions and keep chilled until needed."
       ]
     },
     {
-      "title": "Step 2 – Prepare the Chicken",
+      "title": "Prepare and Fill the Chicken",
       "steps": [
-        "Butterfly each chicken breast, creating a deep pocket or flatten gently with a mallet between cling films — about 1 cm thick.",
-        "Season lightly with salt and white pepper.",
-        "Slice the chilled butter into thick pieces and place one in the center of each breast.",
-        "Fold the sides inward and roll tightly like a parcel, sealing all edges to prevent leakage.",
-        "Wrap in cling film and freeze for 20–25 minutes to firm up."
+        "Place each chicken breast between two sheets of food-safe wrap. Gently pound to an even thickness of about 5–7 mm, taking care not to tear the meat.",
+        "Season both sides lightly with salt and white pepper.",
+        "Place one portion of cold herb butter near the centre of each breast. Fold the sides over the butter, then roll tightly into a sealed parcel.",
+        "Place each parcel seam-side down on a tray, cover, and chill for 15–20 minutes to help it hold its shape."
       ]
     },
     {
-      "title": "Step 3 – Coat and Crumb",
+      "title": "Coat the Chicken",
       "steps": [
-        "Dredge each chicken roll in flour (shake off excess).",
-        "Dip in beaten egg, then coat evenly with breadcrumbs.",
-        "For an extra-crisp shell, repeat the egg and breadcrumb coating once more.",
-        "Chill for 10 minutes to set the crust."
+        "Set up three shallow bowls: flour, beaten egg, and breadcrumbs.",
+        "Dredge each chilled parcel in flour and shake off excess. Dip in egg, then coat completely in breadcrumbs.",
+        "For a stronger crust, repeat the egg and breadcrumb coating. Check that the ends and seams are fully covered.",
+        "Refrigerate the coated parcels for 10 minutes while the oven heats to 180°C (350°F)."
       ]
     },
     {
-      "title": "Step 4 – Fry and Finish",
+      "title": "Fry and Finish in the Oven",
       "steps": [
-        "Heat oil to 170°C (340°F) in a deep fryer or heavy pan.",
-        "Fry each chicken roll until golden brown, about 5–6 minutes, turning occasionally.",
-        "Transfer to a baking tray and finish in a preheated oven (180°C / 350°F) for 7–10 minutes, or until the internal temperature reaches 74°C (165°F).",
-        "Rest for 3 minutes before serving."
+        "Heat 2–3 cm of neutral oil in a heavy pan to about 170°C (340°F). Carefully fry the parcels, turning gently, until the coating is evenly golden, about 3–4 minutes in total.",
+        "Transfer to a rack set over a baking tray. Bake at 180°C (350°F) for about 10–15 minutes, depending on thickness.",
+        "Check the centre of the chicken with a food thermometer. It must reach 74°C (165°F) before serving; add oven time if needed.",
+        "Rest for 3 minutes before cutting or serving so the hot butter does not spill immediately."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve with pommes purée (silky mashed potatoes) or truffled potato fondant.",
-      "Pair with French beans almondine or buttered asparagus tips.",
-      "Finish with a light drizzle of herb butter reduction or lemon beurre blanc.",
-      "Garnish with microgreens and a lemon wedge for brightness."
+      "Serve with mashed potatoes or buttered new potatoes.",
+      "Pair with green beans, asparagus, or buttered peas.",
+      "Add a lemon wedge and a simple green salad to balance the rich herb butter."
     ]
   },
-
   "chefTips": [
-    "Seal well: Any gaps in the chicken will cause the butter to leak during cooking.",
-    "Freeze before frying: This helps keep the butter intact and ensures a perfect molten center.",
-    "Double-crumbing ensures a crisp, restaurant-style crust.",
-    "Use clarified butter for finishing—it adds richness and a golden sheen."
+    "Keep the butter very cold and seal every edge of the chicken parcel to reduce leakage.",
+    "Pound the chicken to an even thickness so it cooks at a consistent rate.",
+    "Use a thermometer rather than relying only on frying and oven times; thick parcels may need longer in the oven.",
+    "Do not overcrowd the pan. Fry in batches if necessary and allow the oil to return to temperature."
   ]
 }
