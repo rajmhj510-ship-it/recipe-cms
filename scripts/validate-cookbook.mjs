@@ -82,12 +82,13 @@ function validateImage(image, file) {
 
 function validateIngredientFormatting(recipe, label) {
   const quantityAfterName = /^[\p{L}][^–—:]{0,80}?(?:\s*[–—:,]\s*|\s+)(?=(?:\d+(?:[.,]\d+)?(?:\s*[-–]\s*\d+(?:[.,]\d+)?)?|\d+\s+\d+\/\d+|\d+\/\d+|[¼½¾⅓⅔⅛⅜⅝⅞])(?:\s|$))/iu;
+  const quantityFirstLeadIn = /^(?:about|approximately|approx\.?|around|roughly|optional\s*:|or substitute with\s*:|juice of\b|zest of\b|finely grated zest of\b|a few\b|few\b|a pinch\b|a handful\b)/i;
   const amountPhraseAfterName = /^[\p{L}][^–—:]{0,80}\s+[–—:]\s*(?:to taste\b|as needed\b|as required\b|for (?:serving|garnish|frying|cooking)\b|a pinch\b|a few\b|a handful\b)/i;
 
   (recipe.ingredients ?? []).forEach((section, sectionIndex) => {
     if (!section || !Array.isArray(section.items)) return;
     section.items.forEach((item, itemIndex) => {
-      if (typeof item === "string" && (quantityAfterName.test(item.trim()) || amountPhraseAfterName.test(item.trim()))) {
+      if (typeof item === "string" && !quantityFirstLeadIn.test(item.trim()) && !/^water,\s*enough to cover\b/i.test(item.trim()) && !/\b\d+\s*:\s*\d+\b/.test(item.trim()) && (quantityAfterName.test(item.trim()) || amountPhraseAfterName.test(item.trim()))) {
         warnings.push(
           `${label}: ingredient ${sectionIndex + 1}.${itemIndex + 1} uses name-first formatting ("${item}"); use quantity-first formatting (for example, "1 tbsp salt").`,
         );
