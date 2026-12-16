@@ -2,49 +2,46 @@
   "id": "1004",
   "title": "Manchow Soup",
   "description": "Manchow Soup is a popular Indo-Chinese restaurant-style soup packed with finely chopped vegetables, aromatic garlic, ginger, green chilies, soy sauce, and chili sauce. A lightly thickened savory broth is finished with spring onions, crispy fried garlic, and crunchy fried noodles for the signature contrast of textures and flavors.",
-
   "category": "Indo-Chinese",
   "time": "30 min",
   "difficulty": "Medium",
   "image": "assets/images/indo-chinese/manchow-soup.jpg",
-
   "ingredients": [
     {
       "title": "For the Soup Base",
       "items": [
-        "Garlic – 1 tbsp, finely chopped",
-        "Ginger – 1 tbsp, finely chopped",
-        "Green chilies – 2–3, finely chopped",
-        "Onion – 1 medium, finely chopped",
-        "Cabbage – 1 cup, finely shredded",
-        "Carrot – ½ cup, julienned",
-        "Bell peppers – ½ cup, finely chopped",
-        "Mushrooms – 4–5, finely chopped (optional)",
-        "Spring onions – 3–4, white and green parts separated",
-        "Vegetable or chicken stock – 4 cups",
-        "Soy sauce – 2 tbsp",
-        "Chili sauce – 1 tbsp",
-        "Black pepper powder – 1 tsp",
-        "Salt – to taste",
-        "Cornstarch – 1 tbsp",
-        "Water – 2 tbsp"
+        "1 tbsp garlic, finely chopped",
+        "1 tbsp ginger, finely chopped",
+        "2–3 green chilies, finely chopped",
+        "1 medium onion, finely chopped",
+        "1 cup cabbage, finely shredded",
+        "½ cup carrot, julienned",
+        "½ cup bell peppers, finely chopped",
+        "4–5 mushrooms, finely chopped (optional)",
+        "3–4 spring onions, white and green parts separated",
+        "4 cups vegetable or chicken stock",
+        "2 tbsp soy sauce",
+        "1 tbsp chili sauce",
+        "1 tsp black pepper powder",
+        "Salt, to taste",
+        "1 tbsp cornstarch",
+        "2 tbsp water"
       ]
     },
     {
       "title": "For the Crispy Garlic Garnish",
       "items": [
-        "Garlic – 2–3 cloves, finely sliced",
-        "Oil – 1 tbsp"
+        "2–3 garlic cloves, finely sliced",
+        "1 tbsp oil"
       ]
     },
     {
       "title": "For the Fried Noodle Garnish",
       "items": [
-        "Thin crispy fried noodles – ½ cup"
+        "½ cup thin, crispy fried noodles"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Vegetables",
@@ -107,7 +104,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -117,7 +113,6 @@
       "Serve in warm bowls to maintain the soup's temperature."
     ]
   },
-
   "chefTips": [
     "Keep the vegetables slightly crunchy; overcooking will make the soup lose its characteristic texture.",
     "Use a flavorful homemade stock instead of water whenever possible for greater depth.",
