@@ -1,111 +1,93 @@
 {
   "id": "342",
   "title": "Cream of Spinach Soup",
-  "description": "Cream of Spinach Soup is a classic Continental soup made with fresh spinach, aromatic vegetables, and a rich blend of cream and milk. Smooth, velvety, and vibrant in color, it is an elegant starter finished with crème fraîche and crisp garnishes.",
-
+  "description": "A velvety spinach soup made with fresh spinach, potato, leek, and stock, finished with milk and cream. Blanching and cooling the spinach before blending helps retain its fresh green colour.",
   "category": "Continental",
   "time": "35 min",
-  "difficulty": "Medium",
+  "difficulty": "Easy",
   "image": "assets/images/continental/cream-of-spinach-soup.jpg",
-
   "ingredients": [
     {
-      "title": "For the Soup Base",
+      "title": "For the Soup",
       "items": [
-        "Fresh spinach leaves (cleaned, stems trimmed) – 400 g",
-        "Unsalted butter – 40 g",
-        "Olive oil – 1 tbsp",
-        "Shallots, finely chopped – 2",
-        "Leek (white part only), thinly sliced – 1 small",
-        "Garlic, lightly crushed – 2 cloves",
-        "Celery stalk, finely diced – 1 small",
-        "Potato, peeled and diced – 1 medium",
-        "Vegetable stock (or light chicken stock), hot – 750 ml",
-        "Heavy cream – 150 ml",
-        "Whole milk – 150 ml",
-        "Fresh nutmeg, grated – a pinch",
-        "Salt – to taste",
-        "White pepper – to taste"
+        "400 g fresh spinach leaves, washed and thick stems removed",
+        "30 g unsalted butter",
+        "1 tbsp olive oil",
+        "2 shallots, finely chopped",
+        "1 small leek, white part only, thinly sliced",
+        "2 garlic cloves, lightly crushed",
+        "1 small celery stalk, finely diced",
+        "1 medium potato, peeled and diced",
+        "650 ml hot vegetable or light chicken stock",
+        "100 ml whole milk",
+        "100 ml heavy cream",
+        "A pinch of freshly grated nutmeg",
+        "Salt and white pepper, to taste"
       ]
     },
     {
       "title": "For Garnish",
       "items": [
-        "Crème fraîche or lightly whipped cream – 2 tbsp",
-        "Extra virgin olive oil – a drizzle",
-        "Crisp Parmesan tuile or croutons",
-        "Microgreens or chive tips"
+        "2 tbsp crème fraîche or cream",
+        "A drizzle of olive oil",
+        "Chopped chives or parsley",
+        "Croutons or a Parmesan crisp, optional"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Prepare the Spinach",
+      "title": "Blanch the Spinach",
       "steps": [
-        "Blanch spinach leaves for 30–40 seconds in boiling salted water.",
-        "Immediately shock in ice water to preserve the color.",
-        "Drain and squeeze dry gently."
+        "Bring a large pot of salted water to a boil. Add the spinach and blanch for 30–45 seconds until wilted.",
+        "Transfer immediately to a bowl of ice water to stop the cooking and help preserve the colour.",
+        "Drain and squeeze out excess water. Set aside."
       ]
     },
     {
-      "title": "Step 2 – Build the Flavor Base",
+      "title": "Build the Soup Base",
       "steps": [
-        "Heat butter and olive oil in a heavy-bottom saucepan over medium-low heat.",
-        "Sweat shallots, leek, garlic, and celery until soft and translucent without browning.",
-        "Add diced potato, season lightly with salt, and cook for 2–3 minutes."
+        "Heat the butter and olive oil in a saucepan over medium-low heat.",
+        "Add the shallots, leek, garlic, and celery. Cook gently for 4–5 minutes until softened without browning.",
+        "Add the diced potato and stir for 1–2 minutes."
       ]
     },
     {
-      "title": "Step 3 – Add the Stock",
+      "title": "Simmer Until Tender",
       "steps": [
-        "Pour in the hot vegetable stock and bring to a gentle simmer.",
-        "Cook until the potato is tender, about 12–15 minutes."
+        "Pour in the hot stock and bring to a gentle simmer.",
+        "Cook for 12–15 minutes, until the potato is completely tender when pierced with a knife."
       ]
     },
     {
-      "title": "Step 4 – Incorporate the Spinach",
+      "title": "Blend and Enrich",
       "steps": [
-        "Add the blanched spinach to the pot.",
-        "Stir and cook for 2–3 minutes to preserve the color and freshness."
+        "Add the blanched spinach and cook for 1–2 minutes.",
+        "Remove from the heat and blend carefully until smooth, working in batches if using a countertop blender.",
+        "Return to the pan and stir in the milk and cream.",
+        "Season with salt, white pepper, and nutmeg. Warm gently without boiling."
       ]
     },
     {
-      "title": "Step 5 – Blend",
+      "title": "Finish and Serve",
       "steps": [
-        "Transfer the soup to a high-speed blender and blend until silky smooth.",
-        "Return the soup to the pot.",
-        "Stir in the cream and milk, then season with salt, white pepper, and a pinch of nutmeg."
-      ]
-    },
-    {
-      "title": "Step 6 – Strain for Fineness",
-      "steps": [
-        "Pass the soup through a fine chinois or muslin-lined sieve for a luxurious texture."
-      ]
-    },
-    {
-      "title": "Step 7 – Finish & Serve",
-      "steps": [
-        "Ladle the soup into pre-warmed bowls.",
-        "Swirl in crème fraîche, drizzle with olive oil, top with a Parmesan tuile or crisp croutons, and finish with microgreens."
+        "For an especially smooth texture, pass the soup through a fine sieve.",
+        "Ladle into warm bowls and finish with crème fraîche, olive oil, chives, and croutons if desired."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
       "Serve hot with crusty bread or garlic crostini.",
-      "Garnish with crème fraîche, Parmesan tuile, and microgreens.",
-      "Pair with a light white wine or sparkling water."
+      "Garnish with crème fraîche and chopped chives.",
+      "Add a Parmesan crisp or croutons for texture."
     ]
   },
-
   "chefTips": [
-    "Blanching the spinach before blending helps maintain its vibrant emerald color.",
-    "Replace half the cream with mascarpone or add a touch of truffle oil for a luxurious variation.",
-    "Use a high-powered blender for a smooth, velvety texture.",
-    "Strain the soup through a fine sieve for a restaurant-quality finish."
+    "Wash spinach thoroughly because grit can remain between the leaves.",
+    "Blanching and cooling the spinach separately helps preserve its colour.",
+    "Do not boil vigorously after adding the milk and cream.",
+    "Blend hot soup in small batches and vent the blender according to its instructions."
   ]
 }
