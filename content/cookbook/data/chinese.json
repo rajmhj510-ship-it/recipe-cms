@@ -243,6 +243,16 @@
     "difficulty": "Easy"
   },
   {
+    "id": 228,
+    "title": "Chicken Chili",
+    "category": "Chinese",
+    "file": "data/chinese/chicken-chili.json",
+    "image": "assets/images/chinese/chicken-chili-la-zi-ji-inspired.jpg",
+    "description": "An Indo-Chinese chicken stir-fry with peppers, onions, ginger, garlic, and a glossy chilli sauce.",
+    "time": "40 min",
+    "difficulty": "Medium"
+  },
+  {
     "id": 230,
     "title": "Hot Garlic with Chinese Vegetables",
     "category": "Chinese",
