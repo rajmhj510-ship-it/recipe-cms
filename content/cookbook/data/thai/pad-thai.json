@@ -1,121 +1,19 @@
 {
-  "id": 801,
-  "title": "Pad Thai",
-  "description": "Pad Thai is Thailand’s iconic stir-fried noodle dish, known for its perfect balance of sweet, sour, salty, and savory flavors. Made with chewy rice noodles, tamarind-based sauce, shrimp, tofu, eggs, fresh vegetables, and crushed peanuts, this classic street-food favorite delivers the signature flavors of Thai cuisine in every bite.",
-  "category": "Thai",
-  "time": "35 min",
-  "difficulty": "Medium",
-  "image": "assets/images/thai/pad-thai.jpg",
-
-  "ingredients": [
-    {
-      "title": "For the Pad Thai Sauce",
-      "items": [
-        "Tamarind paste – 3 tbsp",
-        "Fish sauce – 3 tbsp",
-        "Palm sugar or brown sugar – 2 tbsp",
-        "Lime juice – 1 tbsp",
-        "Soy sauce – 1 tsp (optional, for extra color and umami)"
-      ]
-    },
-    {
-      "title": "For the Pad Thai",
-      "items": [
-        "Rice noodles – 200 g (7 oz), medium-width flat noodles",
-        "Vegetable oil – 2 tbsp (peanut or canola oil preferred)",
-        "Garlic – 2 cloves, minced",
-        "Shallots – 2, thinly sliced",
-        "Shrimp – 150 g (5 oz), peeled and deveined (or chicken/tofu)",
-        "Eggs – 2, lightly beaten",
-        "Firm tofu – 100 g (3.5 oz), cut into small cubes",
-        "Bean sprouts – 1 cup",
-        "Spring onions – 3, chopped",
-        "Roasted peanuts – ¼ cup, crushed",
-        "Fresh cilantro – chopped, for garnish",
-        "Lime wedges – for serving",
-        "Red chili flakes – optional"
-      ]
-    }
+  "id":801,"title":"Pad Thai","description":"Thailand's iconic stir-fried rice noodles are tossed with a balanced tamarind, fish sauce, and palm sugar dressing, then combined with shrimp, tofu, egg, bean sprouts, and spring onion. Finish with crushed peanuts, lime, and chilli to taste.","category":"Thai","time":"35 min","difficulty":"Medium","image":"assets/images/thai/pad-thai.jpg",
+  "ingredients":[
+    {"title":"For the Pad Thai Sauce","items":["2 tbsp tamarind paste","2 tbsp fish sauce","1½ tbsp palm sugar or brown sugar","1 tbsp fresh lime juice","1 tsp light soy sauce, optional"]},
+    {"title":"For the Noodles and Protein","items":["200 g dried medium-width rice noodles","2 tbsp neutral oil","2 garlic cloves, minced","2 shallots, thinly sliced","150 g raw shrimp, peeled and deveined","100 g firm tofu, cut into small cubes","2 large eggs, lightly beaten"]},
+    {"title":"For the Vegetables and Garnish","items":["1 cup bean sprouts","3 spring onions, cut into short lengths","¼ cup roasted peanuts, crushed","2 tbsp chopped fresh cilantro","Lime wedges","Red chilli flakes, to taste","A little extra bean sprouts, for serving"]}
   ],
-
-  "instruction": [
-    {
-      "title": "Step 1 – Preparing the Rice Noodles",
-      "steps": [
-        "Soak rice noodles in warm water for about 30 minutes until flexible but still slightly firm.",
-        "Drain well and set aside before stir-frying."
-      ]
-    },
-    {
-      "title": "Step 2 – Making the Pad Thai Sauce",
-      "steps": [
-        "Combine tamarind paste, fish sauce, palm sugar, lime juice, and soy sauce in a bowl.",
-        "Stir until the sugar dissolves completely.",
-        "Taste and adjust to achieve a balanced sweet, sour, and salty flavor."
-      ]
-    },
-    {
-      "title": "Step 3 – Cooking the Protein",
-      "steps": [
-        "Heat 1 tablespoon of oil in a wok over medium-high heat.",
-        "Add tofu and shrimp, then stir-fry until cooked through.",
-        "Remove from the wok and set aside."
-      ]
-    },
-    {
-      "title": "Step 4 – Sautéing Aromatics",
-      "steps": [
-        "Add the remaining oil to the wok.",
-        "Add garlic and shallots, then stir-fry for about 30 seconds until fragrant."
-      ]
-    },
-    {
-      "title": "Step 5 – Cooking the Eggs",
-      "steps": [
-        "Push the aromatics to one side of the wok.",
-        "Pour in beaten eggs and scramble gently until just set."
-      ]
-    },
-    {
-      "title": "Step 6 – Adding Noodles & Sauce",
-      "steps": [
-        "Add drained rice noodles to the wok.",
-        "Pour the prepared sauce over the noodles.",
-        "Toss quickly until the noodles are evenly coated and absorb the sauce."
-      ]
-    },
-    {
-      "title": "Step 7 – Combining the Dish",
-      "steps": [
-        "Return shrimp and tofu to the wok.",
-        "Add bean sprouts and spring onions.",
-        "Stir-fry everything together for 1–2 minutes until heated through while keeping the vegetables fresh."
-      ]
-    },
-    {
-      "title": "Step 8 – Serving",
-      "steps": [
-        "Transfer Pad Thai to serving plates.",
-        "Top with crushed peanuts, cilantro, and chili flakes.",
-        "Serve immediately with lime wedges on the side."
-      ]
-    }
+  "instruction":[
+    {"title":"Soak the Rice Noodles","steps":["Place the rice noodles in a large bowl and cover with warm water.","Soak according to the packet instructions, usually 20–30 minutes, until flexible but still firm in the centre.","Drain thoroughly. Do not fully cook the noodles during soaking; they will finish in the wok."]},
+    {"title":"Make the Sauce","steps":["Combine the tamarind paste, fish sauce, palm sugar, lime juice, and soy sauce if using.","Stir until the sugar dissolves. Taste and adjust so the sauce is balanced between sour, salty, and sweet."]},
+    {"title":"Cook the Tofu and Shrimp","steps":["Heat 1 tablespoon of oil in a wok over medium-high heat.","Add the tofu and cook until lightly golden on several sides. Transfer to a plate.","Add the shrimp and stir-fry until opaque and firm. If using chicken instead, cook until the thickest pieces reach 74°C (165°F). Transfer to the plate."]},
+    {"title":"Cook the Aromatics and Eggs","steps":["Add the remaining oil to the wok.","Add the garlic and shallots and stir-fry for about 30 seconds until fragrant.","Push the aromatics to one side and pour in the beaten eggs.","Scramble gently until just set."]},
+    {"title":"Toss the Noodles with Sauce","steps":["Add the drained noodles and pour the sauce around the edge of the wok.","Toss continuously over medium-high heat until the noodles soften and absorb the sauce.","If the noodles remain firm or the wok looks dry, add a tablespoon of water at a time and continue tossing."]},
+    {"title":"Finish the Pad Thai","steps":["Return the cooked tofu and shrimp to the wok.","Add the bean sprouts and spring onions and toss for 30–60 seconds until just warmed but still crisp.","Remove from the heat and fold in half the crushed peanuts and cilantro."]},
+    {"title":"Serve","steps":["Divide among warm plates.","Top with the remaining peanuts and extra bean sprouts.","Serve immediately with lime wedges and chilli flakes on the side."]}
   ],
-
-  "servingSuggestions": {
-    "title": "Serving Suggestions",
-    "items": [
-      "Serve hot with extra crushed peanuts and lime wedges for a traditional Thai presentation.",
-      "Add chili flakes or fresh chili for guests who prefer extra heat.",
-      "Pair with Thai iced tea or a refreshing cucumber salad for a complete meal."
-    ]
-  },
-
-  "chefTips": [
-    "Use good-quality tamarind paste for authentic Pad Thai flavor and natural acidity.",
-    "Balance the sauce carefully — sweetness from palm sugar, sourness from tamarind and lime, and saltiness from fish sauce should work together.",
-    "Avoid over-soaking noodles; slightly firm noodles absorb sauce better and maintain the ideal chewy texture.",
-    "Cook quickly over high heat to create authentic wok hei and prevent soggy noodles.",
-    "Prepare all ingredients before cooking because Pad Thai comes together very quickly in the wok."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve hot with crushed peanuts, lime wedges, and chilli flakes.","Pair with a fresh cucumber salad or Thai iced tea.","Offer extra bean sprouts and herbs at the table."]},
+  "chefTips":["Prepare all ingredients before heating the wok; Pad Thai cooks quickly.","Soak noodles only until flexible; over-soaked noodles become mushy when stir-fried.","Adjust the sauce before adding it to the wok; brands of tamarind paste vary in strength.","Cook shrimp until opaque and firm, or chicken to 74°C (165°F).","Use a wide hot wok and cook in batches if needed to avoid steaming the noodles."]
 }
