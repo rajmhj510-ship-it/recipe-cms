@@ -2,46 +2,43 @@
   "id": "233",
   "title": "Julienne Carrot Salad",
   "description": "Julienne Carrot Salad is a fresh, vibrant Chinese-style salad featuring finely cut carrots, crisp cucumber, red bell pepper, and scallions tossed in a fragrant sesame-soy dressing. Rice vinegar, ginger, garlic, and a touch of sugar create a balanced sweet, tangy, and savory profile, while toasted sesame seeds and peanuts add aroma and crunch.",
-
   "category": "Chinese",
   "time": "20 min",
   "difficulty": "Medium",
   "image": "assets/images/chinese/julienne-carrot-salad.jpg",
-
   "ingredients": [
     {
       "title": "For the Vegetables",
       "items": [
-        "Carrots – 4 large, peeled",
-        "Cucumber – 1 small, peeled and deseeded (optional)",
-        "Red bell pepper – 1 small, julienned",
-        "Scallions (spring onions) – 2–3, thinly sliced",
-        "Fresh chili – 1 small, finely julienned (optional)"
+        "4 large carrots, peeled",
+        "1 small cucumber, peeled and deseeded (optional)",
+        "1 small red bell pepper, julienned",
+        "2–3 scallions (spring onions), thinly sliced",
+        "1 small fresh chili, finely julienned (optional)"
       ]
     },
     {
       "title": "For the Dressing",
       "items": [
-        "Rice vinegar – 2 tbsp",
-        "Light soy sauce – 1 tbsp",
-        "Toasted sesame oil – 1 tsp",
-        "Sugar or honey – 1 tsp",
-        "Salt – ½ tsp, adjusted to taste",
-        "Fresh ginger – 1 tsp, finely grated",
-        "Garlic – 1 clove, minced",
-        "Neutral oil – 1 tbsp (canola or peanut oil)"
+        "2 tbsp rice vinegar",
+        "1 tbsp light soy sauce",
+        "1 tsp toasted sesame oil",
+        "1 tsp sugar or honey",
+        "½ tsp salt (adjust to taste)",
+        "1 tsp fresh ginger, finely grated",
+        "1 garlic clove, minced",
+        "1 tbsp neutral oil (canola or peanut oil)"
       ]
     },
     {
       "title": "For Garnish",
       "items": [
-        "Toasted sesame seeds – 1 tbsp",
-        "Fresh cilantro leaves – optional",
-        "Crushed roasted peanuts – optional"
+        "1 tbsp toasted sesame seeds",
+        "Fresh cilantro leaves (optional)",
+        "Crushed roasted peanuts (optional)"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Vegetables",
@@ -92,7 +89,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -101,7 +97,6 @@
       "Garnish with toasted sesame seeds and crushed peanuts for additional texture and visual appeal."
     ]
   },
-
   "chefTips": [
     "Use precise, uniform julienne cuts so the vegetables have consistent texture and are evenly coated with dressing.",
     "Balance rice vinegar and sugar carefully to achieve the ideal sweet, tangy, and savory flavor.",
