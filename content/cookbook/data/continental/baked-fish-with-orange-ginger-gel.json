@@ -1,111 +1,100 @@
 {
   "id": "318",
   "title": "Baked Fish with Orange-Ginger Gel",
-  "description": "Baked Fish with Orange-Ginger Gel is a contemporary continental seafood dish featuring perfectly baked fish complemented by a vibrant citrus-ginger gel and an optional silky beurre blanc. Finished with seasonal vegetables and elegant garnishes, this fine-dining recipe delivers delicate flavors with refined restaurant-style presentation.",
-
+  "description": "Tender oven-finished white fish is served with a bright orange-and-ginger gel, seasonal vegetables, and an optional classic beurre blanc. The citrus gel adds a clean sweet-tart contrast while the butter sauce provides richness.",
   "category": "Continental",
   "time": "45 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/baked-fish-with-orange-ginger-gel.jpg",
-
   "ingredients": [
     {
       "title": "For the Fish",
       "items": [
-        "4 fillets of sea bass, halibut, or cod (skin on, ~150g each)",
+        "4 white-fish fillets, such as sea bass, halibut, or cod (about 150 g each)",
         "2 tbsp olive oil",
-        "Sea salt flakes, to taste",
+        "Fine sea salt, to taste",
         "White pepper, to taste"
       ]
     },
     {
       "title": "For the Orange-Ginger Gel",
       "items": [
-        "300 ml fresh orange juice (strained)",
-        "30 g fresh ginger (sliced)",
-        "10 g sugar (adjust based on orange sweetness)",
+        "300 ml fresh orange juice, strained",
+        "30 g fresh ginger, thinly sliced",
+        "10 g sugar, or to taste",
         "½ tsp lemon juice",
-        "2 g agar-agar powder (approx. 1 tsp)"
+        "2 g agar-agar powder"
       ]
     },
     {
-      "title": "For the Beurre Blanc (Optional Sauce Base)",
+      "title": "For the Optional Beurre Blanc",
       "items": [
         "100 ml dry white wine",
-        "2 tbsp white wine vinegar",
-        "1 shallot, finely chopped",
+        "2 tbsp white-wine vinegar",
+        "1 small shallot, finely chopped",
         "100 g cold unsalted butter, cubed",
-        "Sea salt, to taste"
+        "Fine sea salt, to taste"
       ]
     },
     {
-      "title": "Garnishes & Accompaniments",
+      "title": "For the Vegetables and Garnish",
       "items": [
-        "Blanched baby carrots, asparagus tips, or baby courgettes",
-        "Micro herbs (coriander, basil, or pea shoots)",
-        "Edible flowers (optional, for plating)"
+        "300 g baby carrots, asparagus, or baby courgettes, trimmed",
+        "1 tsp butter, for reheating the vegetables",
+        "A small handful of micro herbs",
+        "Edible flowers, optional"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Prepare the Orange-Ginger Gel",
+      "title": "Make the Orange-Ginger Gel",
       "steps": [
-        "In a small saucepan, combine orange juice, ginger slices, and sugar.",
-        "Simmer gently for 8–10 minutes to infuse, then strain.",
-        "Stir in lemon juice and agar-agar. Bring back to a boil for 1–2 minutes.",
-        "Pour into a shallow tray and refrigerate until set.",
-        "Once firm, blend into a smooth gel. Pass through a fine sieve into a squeeze bottle for plating."
+        "Combine the orange juice, ginger, and sugar in a small saucepan. Bring to a gentle simmer and cook for 8–10 minutes to infuse.",
+        "Strain the liquid, return it to the clean pan, and whisk in the agar-agar and lemon juice.",
+        "Bring to a full boil, whisking, and boil for 1–2 minutes so the agar-agar activates. Pour into a shallow heatproof dish.",
+        "Cool briefly, then refrigerate until completely firm, about 20–30 minutes depending on the depth of the dish.",
+        "Break the set gel into pieces and blend until smooth. Pass through a fine sieve and transfer to a squeeze bottle or small bowl."
       ]
     },
     {
-      "title": "Step 2 – Cook the Fish",
+      "title": "Prepare the Optional Beurre Blanc",
       "steps": [
-        "Preheat oven to 170°C (fan) / 185°C (conventional).",
-        "Pat fish dry, season with sea salt and white pepper.",
-        "Heat olive oil in a non-stick pan. Sear fish skin-side down for 2 minutes until crisp.",
-        "Transfer pan to oven and bake for 6–8 minutes (depending on thickness). The fish should be just cooked, moist, and flaky."
+        "Simmer the wine, vinegar, and shallot in a small saucepan until reduced to about 1–2 tablespoons of liquid.",
+        "Reduce the heat to low. Whisk in the cold butter a few cubes at a time, allowing each addition to emulsify before adding more. Do not let the sauce boil.",
+        "Strain if desired, season lightly with salt, and keep warm without overheating."
       ]
     },
     {
-      "title": "Step 3 – Beurre Blanc (Optional)",
+      "title": "Cook the Fish",
       "steps": [
-        "In a saucepan, reduce wine, vinegar, and shallot until about 2 tbsp remain.",
-        "Lower heat and whisk in butter cubes gradually, ensuring sauce stays emulsified.",
-        "Strain and keep warm."
+        "Heat the oven to 185°C conventional (or 170°C fan). Pat the fillets thoroughly dry and season both sides with salt and white pepper.",
+        "Heat the olive oil in an oven-safe pan over medium-high heat. If the fish has skin, place it skin-side down and sear for about 2 minutes until the skin begins to crisp.",
+        "Turn the fillets carefully, then transfer the pan to the oven. Bake for about 4–8 minutes, depending on thickness, until the fish is opaque and flakes easily.",
+        "For a reliable doneness check, cook the thickest part to 63°C. Avoid relying on time alone because fillet thickness varies."
       ]
     },
     {
-      "title": "Step 4 – Vegetables",
+      "title": "Cook the Vegetables and Plate",
       "steps": [
-        "Blanch baby vegetables in salted water until just tender.",
-        "Shock in ice water to preserve color, then reheat gently in butter before serving."
-      ]
-    },
-    {
-      "title": "Step 5 – Plating (Fine Dining Style)",
-      "steps": [
-        "Place fish slightly off-center on the plate.",
-        "Dot or swipe orange-ginger gel artistically around the fish.",
-        "Arrange baby vegetables neatly, adding height and color contrast.",
-        "Spoon beurre blanc lightly around (not over) the fish for refinement.",
-        "Finish with micro herbs and, if available, a small edible flower for elegance."
+        "Blanch the prepared vegetables in boiling salted water until just tender. Transfer briefly to ice water, then drain well.",
+        "Reheat the vegetables in a little butter just before serving.",
+        "Place a fish fillet on each warm plate. Add small dots or a short swipe of orange-ginger gel and arrange the vegetables alongside.",
+        "Spoon the beurre blanc around the fish if using. Finish with micro herbs and edible flowers, if desired, and serve immediately."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve immediately with the orange-ginger gel, beurre blanc, and seasonal vegetables for an elegant fine-dining presentation."
+      "Serve immediately with the orange-ginger gel, seasonal vegetables, and optional beurre blanc.",
+      "A simple steamed potato or a small portion of herbed rice makes the dish a more substantial main course."
     ]
   },
-
   "chefTips": [
-    "The balance of the dish comes from the citrus freshness, the subtle heat of ginger, and the richness of the beurre blanc.",
-    "Do not overpower the fish—keep flavors delicate and precise.",
-    "Blend and strain the gel thoroughly for a perfectly smooth restaurant-quality finish.",
-    "Serve on warm plates to maintain the ideal serving temperature."
+    "Use a mild, firm white fish and keep the seasoning restrained so the citrus and ginger remain noticeable.",
+    "Agar-agar must reach a full boil to set reliably; blending the chilled gel produces the smooth, pipeable texture.",
+    "Prepare the gel and beurre blanc reduction ahead, but cook the fish just before serving.",
+    "Beurre blanc can split if it becomes too hot. Keep it warm over very low heat and whisk in a teaspoon of cold water if it begins to separate."
   ]
 }

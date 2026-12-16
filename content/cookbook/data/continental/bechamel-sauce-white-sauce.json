@@ -1,71 +1,72 @@
 {
   "id": "387",
   "title": "Béchamel Sauce (White Sauce)",
-  "description": "One of the five classic French mother sauces, made with a white roux and milk to create a smooth, creamy base for gratins, lasagna, pasta dishes, and numerous derived sauces.",
+  "description": "A classic French white sauce made by whisking milk into a pale butter-and-flour roux. Its smooth, gently seasoned texture makes it a useful base for gratins, lasagna, baked pasta, and Mornay sauce.",
   "category": "Continental",
   "time": "20 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/béchamel-sauce.jpg",
   "ingredients": [
     {
-      "title": "For the Béchamel Sauce",
+      "title": "For the Béchamel",
       "items": [
-        "Unsalted butter – 2 tbsp",
-        "All-purpose flour – 2 tbsp",
-        "Hot milk – 500 ml (2 cups)",
-        "Salt – to taste",
-        "White pepper – to taste",
-        "Ground nutmeg – a pinch (optional)",
-        "Bay leaf – 1 (optional)",
-        "Small onion studded with 1 clove – 1 (optional)"
+        "30 g unsalted butter",
+        "30 g all-purpose flour",
+        "500 ml milk, warmed",
+        "½ tsp fine salt, or to taste",
+        "A pinch of white pepper",
+        "A small pinch of freshly grated nutmeg, optional",
+        "1 bay leaf, optional",
+        "¼ small onion studded with 1 whole clove, optional"
       ]
     }
   ],
   "instruction": [
     {
-      "title": "Step 1 – Preparing the Roux",
+      "title": "Infuse the Milk (Optional)",
       "steps": [
-        "Melt the butter in a saucepan over low heat.",
-        "Add the flour and whisk continuously for 2–3 minutes to form a smooth white roux without allowing it to brown."
+        "Warm the milk gently with the bay leaf and clove-studded onion, if using. Do not let it boil.",
+        "Remove the pan from the heat and leave the milk to infuse for 5 minutes. Remove the aromatics before using."
       ]
     },
     {
-      "title": "Step 2 – Adding the Milk",
+      "title": "Make the White Roux",
       "steps": [
-        "Gradually whisk in the hot milk, adding a little at a time to prevent lumps.",
-        "Continue whisking until the mixture is smooth and well combined."
+        "Melt the butter in a heavy-based saucepan over low to medium-low heat.",
+        "Add the flour and whisk continuously for about 2 minutes. Keep the roux pale; it should smell lightly biscuity but should not brown."
       ]
     },
     {
-      "title": "Step 3 – Simmering the Sauce",
+      "title": "Add the Milk and Simmer",
       "steps": [
-        "Add the bay leaf and clove-studded onion if using.",
-        "Simmer gently for 10–15 minutes, whisking occasionally until the sauce becomes smooth and thick."
+        "Gradually whisk the warm milk into the roux, adding it in several small additions at first and whisking smooth after each addition.",
+        "Once all the milk is incorporated, bring the sauce to a gentle simmer while whisking.",
+        "Cook gently for 8–10 minutes, stirring and scraping the base of the pan, until the flour taste has cooked out and the sauce coats the back of a spoon."
       ]
     },
     {
-      "title": "Step 4 – Seasoning & Finishing",
+      "title": "Season and Finish",
       "steps": [
-        "Remove the bay leaf and onion.",
-        "Season with salt, white pepper, and a pinch of ground nutmeg.",
-        "For an ultra-smooth finish, strain the sauce through a fine sieve or chinois before serving."
+        "Season with salt, white pepper, and a small pinch of nutmeg.",
+        "Remove from the heat. For an especially smooth sauce, pass it through a fine sieve.",
+        "Use immediately, or cover the surface directly with food-safe wrap to limit skin formation while cooling."
       ]
     }
   ],
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Use as the base for lasagna and baked pasta dishes.",
-      "Pour over vegetables for gratins.",
-      "Mix with cheese to prepare Mornay sauce.",
-      "Serve as the foundation for macaroni and cheese or Croque Monsieur."
+      "Use as the sauce layer in lasagna and baked pasta dishes.",
+      "Pour over cooked vegetables before topping with cheese and baking as a gratin.",
+      "Whisk in grated cheese off the heat to make Mornay sauce.",
+      "Use as a base for Croque Monsieur or a creamy vegetable bake."
     ]
   },
   "chefTips": [
-    "Always use hot milk with a warm roux for a lump-free sauce.",
-    "Cook the roux gently without browning to preserve the classic white color.",
-    "Whisk continuously while adding the milk for a silky, smooth texture.",
-    "For a restaurant-quality finish, strain the sauce before serving.",
-    "Béchamel is the base for many classic sauces, including Mornay, Soubise, and Crème sauces."
+    "Use equal weights of butter and flour for a balanced roux; this recipe uses 30 g of each for 500 ml milk.",
+    "Add the milk gradually and whisk well to prevent lumps.",
+    "Keep the roux pale for a white sauce. A browned roux produces a different flavor and color.",
+    "If the sauce becomes too thick, whisk in a little warm milk. If it is too thin, simmer gently for a few more minutes.",
+    "Refrigerate leftovers promptly in a covered container and reheat gently, whisking in a splash of milk to restore the texture."
   ]
 }

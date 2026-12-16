@@ -1,116 +1,93 @@
 {
   "id": "375",
   "title": "Chicken à la King",
-  "description": "A classic Continental chicken dish featuring tender poached chicken, mushrooms, and bell peppers in a rich velouté cream sauce, traditionally served over puff pastry, rice pilaf, or fresh egg noodles.",
-
+  "description": "Tender poached chicken, mushrooms, and green pepper are folded into a creamy chicken velouté enriched with cream and a little dry sherry. Serve the comforting sauce over puff-pastry shells, rice pilaf, or egg noodles.",
   "category": "Continental",
   "time": "50 min",
-  "difficulty": "Intermediate",
+  "difficulty": "Medium",
   "image": "assets/images/continental/chicken-à-la-king.jpg",
-
   "ingredients": [
     {
-      "title": "For the Chicken & Stock",
+      "title": "For the Poached Chicken and Stock",
       "items": [
-        "Chicken breasts (skinless, boneless) – 2 large",
-        "Carrot – 1 small, roughly chopped",
-        "Onion – 1 small, roughly chopped",
-        "Celery stalk – 1, roughly chopped",
-        "Bay leaf – 1",
-        "Black peppercorns – 1 tsp",
-        "Fresh thyme – 1 sprig",
-        "Cold water – 1 L (4 cups)",
-        "Alternatively, use 500 g cooked roast chicken, cubed, and 1 L good-quality chicken stock."
+        "2 boneless, skinless chicken breasts (about 450–500 g total)",
+        "1 small carrot, roughly chopped",
+        "1 small onion, roughly chopped",
+        "1 celery stalk, roughly chopped",
+        "1 bay leaf",
+        "½ tsp black peppercorns",
+        "1 sprig fresh thyme",
+        "1 litre cold water, or enough to cover the chicken"
       ]
     },
     {
-      "title": "For the Sauté & Sauce",
+      "title": "For the Sauce",
       "items": [
-        "Unsalted butter – 2 tbsp",
-        "Olive oil – 1 tbsp",
-        "Onion – 1 small, finely diced",
-        "Green bell pepper – 1 small, finely diced",
-        "Button mushrooms – 150 g, sliced thinly",
-        "All-purpose flour – 2 tbsp",
-        "Chicken stock – 250 ml (1 cup)",
-        "Heavy cream (35%) – 125 ml (½ cup)",
-        "Dry sherry or white wine – 60 ml (¼ cup) (optional but traditional)",
-        "Dijon mustard – ½ tsp",
-        "Lemon juice – 1 tsp",
-        "Salt & white pepper – to taste",
-        "Fresh parsley – 2 tbsp, chopped"
+        "30 g unsalted butter",
+        "1 tbsp olive oil",
+        "1 small onion, finely diced",
+        "1 small green bell pepper, deseeded and diced",
+        "150 g button mushrooms, thinly sliced",
+        "25 g all-purpose flour",
+        "250 ml reserved chicken stock",
+        "125 ml heavy cream",
+        "60 ml dry sherry, optional",
+        "½ tsp Dijon mustard, optional",
+        "1 tsp lemon juice, or to taste",
+        "Salt and white pepper, to taste",
+        "2 tbsp chopped fresh parsley"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Poach the Chicken",
+      "title": "Poach the Chicken",
       "steps": [
-        "In a saucepan, combine chicken, carrot, onion, celery, bay leaf, thyme, peppercorns, and water.",
-        "Bring to a gentle simmer (do not boil).",
-        "Poach for 12–15 minutes, until chicken is just cooked through.",
-        "Remove chicken and strain the stock.",
-        "Reserve the stock and dice the chicken into ¾-inch (2 cm) cubes."
+        "Place the chicken, carrot, onion, celery, bay leaf, peppercorns, thyme, and cold water in a saucepan. The chicken should be covered; add a little more water if needed.",
+        "Bring slowly to a gentle simmer. Keep the liquid below a rolling boil and skim any foam from the surface.",
+        "Poach gently for about 12–18 minutes, depending on the thickness of the breasts. Check the thickest part with a food thermometer; it must reach 74°C (165°F).",
+        "Transfer the chicken to a clean plate and rest briefly. Strain the poaching liquid and reserve 250 ml for the sauce, plus extra for adjusting the consistency.",
+        "Cut the chicken into bite-size pieces once cool enough to handle."
       ]
     },
     {
-      "title": "Step 2 – Prepare the Sauté Base",
+      "title": "Cook the Vegetables",
       "steps": [
-        "Heat butter and olive oil over medium heat.",
-        "Add onion and green pepper; sweat until translucent (about 3 minutes).",
-        "Add mushrooms and cook until softened and lightly browned.",
-        "Stir in flour and cook for 1–2 minutes to form a light roux."
+        "Heat the butter and olive oil in a wide saucepan over medium heat.",
+        "Add the diced onion and green pepper. Cook for 3–4 minutes until beginning to soften.",
+        "Add the mushrooms and cook until their released moisture has evaporated and they begin to brown lightly."
       ]
     },
     {
-      "title": "Step 3 – Make the Velouté Cream Sauce",
+      "title": "Make the Creamy Velouté",
       "steps": [
-        "Gradually whisk in chicken stock until smooth and slightly thickened.",
-        "Stir in cream, sherry, and Dijon mustard.",
-        "Simmer gently for 5 minutes until the sauce coats the back of a spoon.",
-        "Adjust seasoning with salt, white pepper, and lemon juice."
+        "Sprinkle the flour over the vegetables and stir for 1–2 minutes to cook out the raw flour taste without browning it.",
+        "Gradually whisk in the reserved chicken stock until smooth. Bring to a gentle simmer and cook for 3–4 minutes until lightly thickened.",
+        "Stir in the cream, sherry, and Dijon mustard if using. Simmer gently for another 2–3 minutes; do not boil rapidly.",
+        "Season with salt, white pepper, and lemon juice. If the sauce is too thick, loosen it with a little more reserved stock."
       ]
     },
     {
-      "title": "Step 4 – Finish the Dish",
+      "title": "Finish and Serve",
       "steps": [
-        "Add diced chicken to the sauce and simmer gently for 2–3 minutes.",
-        "Stir in chopped parsley just before serving.",
-        "The texture should be velvety and rich, not too thick—like a light cream stew."
-      ]
-    },
-    {
-      "title": "Step 5 – Professional Presentation",
-      "steps": [
-        "Serve over buttered puff pastry shells (Vol-au-Vent style) for the classic presentation.",
-        "Alternatively, serve on a bed of buttered rice pilaf.",
-        "Or serve with fresh tagliatelle or egg noodles for a bistro-style presentation."
-      ]
-    },
-    {
-      "title": "Step 6 – Garnish",
-      "steps": [
-        "Garnish with chiffonade of parsley.",
-        "Add fine julienne of red pepper (blanched for color contrast).",
-        "Finish with a drizzle of cream or truffle oil (optional for haute cuisine plating)."
+        "Fold the cooked chicken into the sauce and simmer gently for 2–3 minutes until piping hot.",
+        "Stir in the chopped parsley and taste for seasoning.",
+        "Serve over warm puff-pastry shells, rice pilaf, or egg noodles."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve over buttered puff pastry shells (Vol-au-Vent style).",
-      "Serve on a bed of buttered rice pilaf.",
-      "Serve with fresh tagliatelle or egg noodles."
+      "Spoon into baked vol-au-vent or puff-pastry shells for a classic presentation.",
+      "Serve over buttered rice pilaf or egg noodles.",
+      "Add steamed green beans or peas on the side."
     ]
   },
-
   "chefTips": [
-    "Stock Quality: A clear, aromatic chicken stock defines the depth of flavor. Avoid using cubes for restaurant-standard results.",
-    "Mushroom Technique: Sauté until moisture evaporates before adding flour—this prevents a floury taste.",
-    "Sherry/Wine: Dry sherry (Fino or Amontillado) adds authentic Continental richness and aroma.",
-    "Consistency: Sauce should nappe the spoon—glossy, smooth, and flowing."
+    "Poach the chicken gently and verify 74°C (165°F) in the thickest part; boiling hard can make the meat tough.",
+    "Cook the mushrooms until their moisture has evaporated before adding the flour so the sauce does not become watery.",
+    "Add the stock gradually while whisking to keep the sauce smooth.",
+    "Dry sherry adds depth but can be omitted; adjust the lemon juice to keep the finished sauce balanced."
   ]
 }

@@ -1,105 +1,96 @@
 {
   "id": "376",
   "title": "Buffalo Wings",
-  "description": "Classic crispy Buffalo Wings made using the double-fry technique and tossed in a rich buttery hot sauce. Served with blue cheese dressing, celery, and carrot sticks for the authentic restaurant-style experience.",
-
+  "description": "Crisp chicken wings are fried until cooked through, then tossed in a tangy, buttery hot-pepper sauce. Serve immediately with celery, carrot sticks, and blue-cheese dressing or ranch.",
   "category": "Continental",
-  "time": "35 min",
+  "time": "45 min, plus optional 1–12 hr chilling",
   "difficulty": "Medium",
   "image": "assets/images/continental/buffalo-wings.jpg",
-
   "ingredients": [
     {
       "title": "For the Wings",
       "items": [
-        "Chicken wings – 2 lbs (1 kg), split into drumettes and flats, tips removed",
-        "Kosher salt – 2 tsp",
-        "Baking powder – 1 tsp (NOT baking soda — this helps crispiness)",
-        "Black pepper – ½ tsp",
-        "Garlic powder – ½ tsp"
+        "1 kg chicken wings, separated into drumettes and flats, tips removed",
+        "2 tsp kosher salt, or to taste",
+        "½ tsp black pepper",
+        "½ tsp garlic powder",
+        "1 tsp baking powder, optional for a drier, crisper surface"
       ]
     },
     {
       "title": "For Frying",
       "items": [
-        "Neutral oil (peanut, canola, or vegetable) – enough to submerge wings",
-        "Oil temperature – 350°F / 175°C"
+        "Neutral high-heat oil, such as canola or vegetable oil, for deep-frying"
       ]
     },
     {
       "title": "For the Buffalo Sauce",
       "items": [
-        "Unsalted butter – ½ cup (120 g)",
-        "Frank's RedHot Original – ½ cup (120 ml)",
-        "White vinegar – 1 tbsp",
-        "Worcestershire sauce – 1 tsp",
-        "Cayenne pepper – ½ tsp (adjust to heat preference)",
-        "Smoked paprika – ½ tsp",
-        "Garlic powder – a pinch",
-        "Salt – a pinch"
+        "120 g unsalted butter",
+        "120 ml cayenne-style hot-pepper sauce",
+        "1 tbsp white vinegar",
+        "1 tsp Worcestershire sauce",
+        "¼–½ tsp cayenne pepper, to taste",
+        "½ tsp smoked paprika, optional",
+        "A small pinch of garlic powder"
       ]
     },
     {
       "title": "For Serving",
       "items": [
-        "Blue cheese dressing or ranch",
         "Celery sticks",
-        "Carrot sticks"
+        "Carrot sticks",
+        "Blue-cheese dressing or ranch"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Dry and Season the Wings",
+      "title": "Dry and Season the Wings",
       "steps": [
-        "Pat wings completely dry with paper towels — moisture prevents crisping.",
-        "Toss in a bowl with salt, baking powder, pepper, and garlic powder.",
-        "Lay out on a rack (over a tray) and refrigerate uncovered for at least 1 hour (up to 12 hours)."
+        "Pat the wings very dry with paper towels. Moisture on the surface causes splattering and prevents crisping.",
+        "Toss the wings with salt, pepper, garlic powder, and baking powder if using.",
+        "For a drier surface, arrange the wings on a rack over a tray and refrigerate uncovered for 1–12 hours. This is optional and is not included in the active cooking time."
       ]
     },
     {
-      "title": "Step 2 – Fry the Wings (Double-Fry Technique)",
+      "title": "Fry Until Cooked Through",
       "steps": [
-        "Heat oil to 250°F / 120°C for the first fry.",
-        "Fry wings for 8 minutes, then remove to a rack or paper towel.",
-        "Increase oil temperature to 375°F / 190°C.",
-        "Fry wings again for 2–3 minutes, until golden brown and crisp.",
-        "Drain well."
+        "Heat the oil in a deep, heavy pot or fryer to 160°C (325°F). Do not fill the pot more than halfway.",
+        "Working in small batches, lower the wings carefully into the oil. Fry for about 8–12 minutes, turning as needed, until golden and the thickest pieces reach an internal temperature of 74°C (165°F). Time varies with wing size and batch temperature.",
+        "Transfer the cooked wings to a wire rack. Allow the oil to return to temperature before the next batch."
       ]
     },
     {
-      "title": "Step 3 – Make the Buffalo Sauce",
+      "title": "Make the Buffalo Sauce",
       "steps": [
-        "In a small saucepan, melt butter over low heat.",
-        "Add Frank's RedHot, vinegar, Worcestershire, cayenne, paprika, garlic powder, and salt.",
-        "Whisk until smooth and emulsified (do not boil).",
-        "Keep warm."
+        "Melt the butter in a small saucepan over low heat.",
+        "Whisk in the hot-pepper sauce, vinegar, Worcestershire sauce, cayenne, paprika, and garlic powder until smooth.",
+        "Keep the sauce warm over very low heat. Do not boil it, as overheating can cause the butter to separate."
       ]
     },
     {
-      "title": "Step 4 – Toss and Serve",
+      "title": "Crisp, Toss, and Serve",
       "steps": [
-        "Immediately toss hot wings in the warm sauce until evenly coated.",
-        "Serve right away with blue cheese dressing, celery, and carrot sticks."
+        "For extra-crisp wings, raise the frying oil to 190°C (375°F) and return the cooked wings in small batches for 1–2 minutes, watching closely so they do not become too dark.",
+        "Drain briefly on a wire rack, then toss the hot wings with just enough warm Buffalo sauce to coat.",
+        "Serve immediately with celery, carrot sticks, and blue-cheese dressing or ranch."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve with blue cheese dressing or ranch.",
-      "Accompany with celery and carrot sticks.",
-      "Serve immediately while hot and crispy."
+      "Serve hot with celery and carrot sticks.",
+      "Offer blue-cheese dressing or ranch on the side.",
+      "Keep extra sauce separate so the wings stay crisp until served."
     ]
   },
-
   "chefTips": [
-    "Pat wings completely dry before seasoning for maximum crispiness.",
-    "Double-frying gives the restaurant-level crispy texture without overcooking the meat.",
-    "Balance the sauce by adding more butter for a milder flavor or more hot sauce for extra heat.",
-    "Use clarified butter for an extra smooth, glossy sauce.",
-    "After saucing, flash the wings in a 425°F (220°C) oven for 2 minutes to lock in the glaze."
+    "Dry wings thoroughly before frying and avoid overcrowding the pot; adding too many wings at once lowers the oil temperature.",
+    "Use a food thermometer to confirm that every batch reaches 74°C (165°F) in the thickest part, away from the bone.",
+    "The second fry is only for crisping. Do not use it as a substitute for cooking the chicken through.",
+    "Toss the wings in sauce just before serving to preserve the crisp coating.",
+    "Never add wet or frozen wings to hot oil. Lower them gently and keep children and water away from the fryer."
   ]
 }
