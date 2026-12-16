@@ -2,56 +2,53 @@
   "id": "2001",
   "title": "Churros",
   "description": "Churros are a classic Spanish-style fried pastry known for their deeply crisp ridged exterior, tender and lightly airy center, delicate cinnamon-sugar coating, and rich chocolate dipping sauce. The professional texture comes from properly cooked choux-style dough, controlled egg incorporation, a large star nozzle, and frying at a precise temperature.",
-
   "category": "Spanish",
   "time": "60 min",
   "difficulty": "Medium",
   "image": "assets/images/spanish/churros.jpg",
-
   "ingredients": [
     {
       "title": "For the Churros Dough",
       "items": [
-        "Water – 250 ml",
-        "Whole milk – 60 ml",
-        "Unsalted butter – 50 g",
-        "Neutral cooking oil – 15 g",
-        "Granulated sugar – 15 g",
-        "Fine sea salt – 3 g",
-        "Maida (all-purpose flour) – 150 g",
-        "Whole eggs – 100 g (approximately 2 large eggs), beaten",
-        "Vanilla extract – 1 tsp",
-        "Orange zest – finely grated from ½ orange, optional"
+        "250 ml water",
+        "60 ml whole milk",
+        "50 g unsalted butter",
+        "15 g neutral cooking oil",
+        "15 g granulated sugar",
+        "3 g fine sea salt",
+        "150 g maida (all-purpose flour)",
+        "100 g beaten whole eggs (approximately 2 large eggs)",
+        "1 tsp vanilla extract",
+        "Finely grated zest of ½ orange (optional)"
       ]
     },
     {
       "title": "For Frying",
       "items": [
-        "Neutral cooking oil such as sunflower, canola, or refined peanut oil – approximately 1.5–2 litres",
-        "Frying temperature – 175–180°C"
+        "Approximately 1.5–2 L neutral cooking oil, such as sunflower, canola, or refined peanut oil",
+        "Frying temperature: 175–180°C"
       ]
     },
     {
       "title": "For the Cinnamon Sugar",
       "items": [
-        "Superfine granulated sugar – 150 g",
-        "Ground cinnamon – 5 g",
-        "Fine sea salt – 1 g"
+        "150 g superfine granulated sugar",
+        "5 g ground cinnamon",
+        "1 g fine sea salt"
       ]
     },
     {
       "title": "For the Chocolate Dipping Sauce",
       "items": [
-        "Heavy cream – 150 g",
-        "Dark chocolate, 60–70% cocoa – 100 g, finely chopped",
-        "Unsalted butter – 20 g",
-        "Glucose syrup or mild honey – 15 g",
-        "Vanilla extract – ½ tsp",
-        "Fine sea salt – 1 small pinch"
+        "150 g heavy cream",
+        "100 g dark chocolate (60–70% cocoa), finely chopped",
+        "20 g unsalted butter",
+        "15 g glucose syrup or mild honey",
+        "½ tsp vanilla extract",
+        "A small pinch of fine sea salt"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Churros Dough",
@@ -133,7 +130,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -145,7 +141,6 @@
       "For individual portions, serve 3–4 medium churros per person with a separate dipping sauce."
     ]
   },
-
   "chefTips": [
     "Cook the flour mixture on the stovetop before adding the eggs. Properly drying the dough is essential for a crisp exterior and stable interior.",
     "Do not add the eggs while the dough is extremely hot, as excessive heat can partially cook the eggs and produce an uneven dough.",
