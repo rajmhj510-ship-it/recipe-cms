@@ -81,7 +81,7 @@ function validateImage(image, file) {
 }
 
 function validateIngredientFormatting(recipe, label) {
-  const quantityAfterName = /^[A-Za-z][^–—:]{0,80}\\s+[–—:]\\s*(?:\\d|[¼½¾⅓⅔⅛⅜⅝⅞]|to taste\\b|as needed\\b|as required\\b|for (?:serving|garnish|frying|cooking)\\b|a pinch\\b|a few\\b|a handful\\b)/i;
+  const quantityAfterName = /^[A-Za-z][^–—:]{0,80}\s+[–—:]\s*(?:\d|[¼½¾⅓⅔⅛⅜⅝⅞]|to taste\b|as needed\b|as required\b|for (?:serving|garnish|frying|cooking)\b|a pinch\b|a few\b|a handful\b)/i;
 
   (recipe.ingredients ?? []).forEach((section, sectionIndex) => {
     if (!section || !Array.isArray(section.items)) return;
