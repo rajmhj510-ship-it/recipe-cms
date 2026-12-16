@@ -49,6 +49,14 @@ try {
   assert.match(valid.stdout, /Cookbook validation passed/);
   console.log("PASS: complete recipes are accepted.");
 
+  const inconsistentIngredientOrder = validate({
+    ...baseRecipe,
+    ingredients: [{ title: "Ingredients", items: ["Salt – 1 tbsp"] }],
+  });
+  assert.equal(inconsistentIngredientOrder.status, 0, inconsistentIngredientOrder.stderr);
+  assert.match(inconsistentIngredientOrder.stderr, /uses name-first formatting/);
+  console.log("PASS: ingredient quantity-after-name formatting is flagged for editorial correction.");
+
   const index = validate([{ category: "Test", file: "data/test.json" }]);
   assert.equal(index.status, 0, index.stderr);
   assert.match(index.stdout, /1 non-recipe\/index JSON files/);
