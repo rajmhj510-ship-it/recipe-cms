@@ -1,85 +1,75 @@
 {
   "id": "368",
   "title": "Chilled Watermelon & Feta Soup",
-  "description": "A refreshing chilled Continental soup made with fresh watermelon, cucumber, bell pepper, and mint, finished with crumbled feta and elegant garnishes. Perfect as a light appetizer or cold summer soup.",
-
+  "description": "A refreshing cold summer soup blending ripe watermelon with cucumber, red pepper, tomato, mint, and lime. Crumbled feta adds a salty contrast, while toasted seeds or nuts provide crunch.",
   "category": "Continental",
-  "time": "3 hr",
-  "difficulty": "Medium",
+  "time": "2 hr 20 min, including chilling",
+  "difficulty": "Easy",
   "image": "assets/images/continental/chilled-watermelon-&-feta-soup.jpg",
-
   "ingredients": [
     {
-      "title": "For the Soup Base",
+      "title": "For the Soup",
       "items": [
-        "Fresh seedless watermelon – 800 g (cubed)",
-        "Cucumber – ½ medium (peeled, deseeded, and chopped)",
-        "Red bell pepper – ½ (chopped)",
-        "Tomato – 1 small (peeled and deseeded)",
-        "Fresh lime juice – 1 tbsp",
-        "Extra virgin olive oil – 2 tbsp",
-        "Fresh mint leaves – 8–10",
-        "Salt – to taste",
-        "Cracked black pepper – to taste"
+        "800 g ripe seedless watermelon, cubed and chilled",
+        "½ medium cucumber, peeled, seeded, and chopped",
+        "½ red bell pepper, chopped",
+        "1 small ripe tomato, chopped",
+        "1 tbsp fresh lime juice",
+        "1 tsp red-wine vinegar, optional",
+        "2 tbsp extra-virgin olive oil",
+        "8–10 fresh mint leaves",
+        "Black pepper, to taste",
+        "Salt, only if needed after adding the feta"
       ]
     },
     {
-      "title": "For Garnish & Topping",
+      "title": "For the Garnish",
       "items": [
-        "Feta cheese – 80 g (crumbled finely)",
-        "Watermelon balls – a few (small, melon-balled)",
-        "Microgreens or baby basil – a few sprigs",
-        "Toasted pine nuts or pumpkin seeds – 1 tbsp (optional for crunch)",
-        "Olive oil – for drizzling",
-        "Balsamic reduction – a few drops (optional, for plating)"
+        "80 g feta cheese, crumbled",
+        "A few small watermelon balls or finely diced watermelon",
+        "A few mint leaves or microgreens",
+        "1 tbsp toasted pumpkin seeds or pine nuts, optional",
+        "A little extra-virgin olive oil, for drizzling"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Prepare the Base",
+      "title": "Blend the Soup",
       "steps": [
-        "Combine watermelon cubes, cucumber, bell pepper, tomato, mint leaves, lime juice, and olive oil in a blender.",
-        "Blend until perfectly smooth."
+        "Place the chilled watermelon, cucumber, bell pepper, tomato, lime juice, vinegar if using, olive oil, and mint in a blender.",
+        "Blend until completely smooth. Work in batches if needed and avoid overfilling the blender."
       ]
     },
     {
-      "title": "Step 2 – Season & Strain",
+      "title": "Season and Chill",
       "steps": [
-        "Taste and adjust salt and pepper.",
-        "Strain through a fine sieve for a velvety texture (for fine-dining presentation)."
+        "Taste the soup and add black pepper. Add salt sparingly or wait until serving because feta is already salty.",
+        "For a smoother finish, pass the soup through a fine sieve. This is optional.",
+        "Transfer to a covered container and refrigerate for at least 2 hours, until thoroughly chilled."
       ]
     },
     {
-      "title": "Step 3 – Chill",
+      "title": "Garnish and Serve",
       "steps": [
-        "Refrigerate the soup for at least 2–3 hours before serving.",
-        "Serve it ice-cold — this is key to its refreshing flavor."
-      ]
-    },
-    {
-      "title": "Step 4 – Plating & Garnish",
-      "steps": [
-        "Pour the chilled soup into chilled shallow bowls.",
-        "Garnish elegantly with crumbled feta, a few watermelon balls, microgreens, and toasted nuts.",
-        "Drizzle lightly with olive oil and a drop or two of balsamic reduction for contrast."
+        "Stir the chilled soup and taste again; adjust the lime juice or seasoning if needed.",
+        "Pour into chilled bowls. Top with crumbled feta, watermelon pieces, mint, and toasted seeds or nuts.",
+        "Finish with a light drizzle of olive oil and serve immediately."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve ice-cold as an appetizer or cold summer soup.",
-      "Pair with a small brioche crisp or toasted baguette slice.",
-      "Best enjoyed immediately after garnishing."
+      "Serve well chilled as a summer starter or light lunch.",
+      "Accompany with toasted baguette or crisp flatbread.",
+      "Add the feta and crunchy garnish just before serving so they retain their texture."
     ]
   },
-
   "chefTips": [
-    "Use very ripe watermelon for natural sweetness — no need for added sugar.",
-    "A hint of chili or pink peppercorn adds an exciting gourmet twist.",
-    "Serve with a small brioche crisp or toasted baguette slice on the side."
+    "Use ripe, flavourful watermelon and chill it before blending for a naturally sweet, refreshing soup.",
+    "Taste before adding salt; feta can provide enough seasoning on its own.",
+    "Keep the blended soup covered and refrigerated until serving. Do not leave it at room temperature for more than 2 hours.",
+    "For a gentle heat, add a small pinch of chilli or freshly cracked pink peppercorn."
   ]
 }
