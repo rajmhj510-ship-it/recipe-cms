@@ -1,126 +1,124 @@
 {
   "id": "373",
   "title": "Grilled Chicken with Tuscan Potatoes, Buttered Vegetables & Chicken Jus",
-  "description": "A classic Continental main course featuring herb-marinated grilled chicken served with crispy Tuscan potatoes, buttered seasonal vegetables, and a rich chicken jus.",
-
+  "description": "Herb-seasoned grilled chicken is served with golden garlic-rosemary potatoes, buttered seasonal vegetables, and a reduced chicken jus. Prepare the potatoes and sauce while the chicken marinates for an organised main course.",
   "category": "Continental",
-  "time": "2 hr 45 min",
+  "time": "2 hr 45 min, including 2 hr marinating",
   "difficulty": "Medium",
   "image": "assets/images/continental/grilled-chicken-with-tuscan-potatoes-buttered-vegetables-&-chicken-jus.jpg",
-
   "ingredients": [
     {
-      "title": "For the Grilled Chicken",
+      "title": "For the Chicken",
       "items": [
-        "Boneless chicken breasts (skin-on preferred) – 4",
-        "Olive oil – 2 tbsp",
-        "Garlic paste – 2 tsp",
-        "Lemon zest – 1 tsp",
-        "Lemon juice – 1 tbsp",
-        "Smoked paprika – 1 tsp",
-        "Thyme leaves (fresh) – 1 tsp",
-        "Rosemary, finely chopped – 1 tsp",
-        "Salt & freshly ground pepper – to taste"
+        "4 boneless, skinless chicken breasts (about 150–180 g each)",
+        "2 tbsp olive oil",
+        "2 tsp garlic paste",
+        "1 tsp lemon zest",
+        "1 tbsp lemon juice",
+        "1 tsp sweet or smoked paprika",
+        "1 tsp fresh thyme leaves",
+        "1 tsp finely chopped rosemary",
+        "Salt and black pepper, to taste"
       ]
     },
     {
       "title": "For the Tuscan Potatoes",
       "items": [
-        "Baby potatoes – 500 g, halved",
-        "Olive oil – 2 tbsp",
-        "Butter – 1 tbsp",
-        "Garlic – 2 cloves, smashed",
-        "Rosemary, chopped – 1 tsp",
-        "Chili flakes – ½ tsp (optional)",
-        "Salt & pepper – to taste"
+        "500 g baby potatoes, halved",
+        "2 tbsp olive oil",
+        "1 tbsp butter",
+        "2 garlic cloves, lightly crushed",
+        "1 tsp chopped fresh rosemary",
+        "½ tsp chilli flakes, optional",
+        "Salt and black pepper, to taste"
       ]
     },
     {
       "title": "For the Buttered Vegetables",
       "items": [
-        "Baby carrots – ½ cup",
-        "Green beans – ½ cup",
-        "Broccoli florets – ½ cup",
-        "Butter – 1 tbsp",
-        "Salt & pepper – to taste",
-        "Lemon juice – 1 tsp"
+        "100 g baby carrots",
+        "100 g green beans, trimmed",
+        "100 g broccoli florets",
+        "20 g butter",
+        "Salt and black pepper, to taste",
+        "1 tsp lemon juice"
       ]
     },
     {
-      "title": "For the Chicken Jus (Classic Reduction)",
+      "title": "For the Chicken Jus",
       "items": [
-        "Chicken stock (preferably homemade) – 1 cup",
-        "Onion – ½ small, chopped",
-        "Garlic – 1 clove, crushed",
-        "Butter – 1 tbsp",
-        "Thyme – ½ tsp",
-        "Red wine – 2 tbsp (optional)",
-        "Salt & pepper – to taste"
+        "250 ml chicken stock",
+        "½ small onion, finely chopped",
+        "1 garlic clove, crushed",
+        "1 tsp fresh thyme leaves",
+        "2 tbsp dry red or white wine, optional",
+        "1 tbsp cold unsalted butter",
+        "Black pepper, to taste"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Prepare the Grilled Chicken",
+      "title": "Marinate the Chicken",
       "steps": [
-        "In a bowl, mix olive oil, garlic, lemon zest, lemon juice, paprika, thyme, rosemary, salt, and pepper.",
-        "Marinate chicken for at least 2 hours (or overnight for best flavor).",
-        "Preheat a grill pan or charcoal grill.",
-        "Grill chicken 4–5 minutes per side until golden, char-marked, and the internal temperature reaches 75°C (165°F).",
-        "Rest the chicken for 5 minutes before plating."
+        "Mix the olive oil, garlic, lemon zest, lemon juice, paprika, thyme, rosemary, salt, and pepper.",
+        "Coat the chicken, cover, and refrigerate for 2 hours. Do not leave raw chicken at room temperature."
       ]
     },
     {
-      "title": "Step 2 – Prepare the Tuscan Potatoes",
+      "title": "Cook the Tuscan Potatoes",
       "steps": [
-        "Boil potatoes until just tender; drain well.",
-        "In a skillet, heat olive oil and butter, add garlic and rosemary.",
-        "Add potatoes, season, and sauté until golden and crisp.",
-        "Sprinkle chili flakes for a subtle kick."
+        "Place the potatoes in a saucepan, cover with cold salted water, and simmer for 8–10 minutes until just beginning to soften. Drain well and allow steam to escape.",
+        "Heat the olive oil and butter in a wide skillet. Add the garlic and rosemary and cook briefly until fragrant.",
+        "Add the potatoes and cook, turning occasionally, until golden and crisp. Season with salt, pepper, and chilli flakes if using."
       ]
     },
     {
-      "title": "Step 3 – Prepare the Buttered Vegetables",
+      "title": "Make the Chicken Jus",
       "steps": [
-        "Blanch vegetables in salted boiling water until just tender.",
-        "Refresh in ice water to retain color.",
-        "Toss in butter, season, and finish with lemon juice just before serving."
+        "Soften the onion in a small saucepan with a little oil or butter.",
+        "Add the garlic and thyme. Pour in the wine if using and simmer until reduced.",
+        "Add the chicken stock and simmer until reduced by about half and lightly concentrated.",
+        "Strain if desired, remove from the heat, and whisk in the cold butter. Keep warm without boiling."
       ]
     },
     {
-      "title": "Step 4 – Prepare the Chicken Jus",
+      "title": "Prepare the Vegetables",
       "steps": [
-        "Sauté onion and garlic in butter until golden.",
-        "Add thyme and deglaze with red wine (if using).",
-        "Add chicken stock and simmer until reduced by half.",
-        "Strain and finish with a knob of cold butter for sheen and richness."
+        "Blanch the carrots in salted boiling water for 3–4 minutes. Add the beans and broccoli for the final 2 minutes.",
+        "Drain and refresh briefly in ice water. Drain thoroughly.",
+        "Just before serving, reheat the vegetables in the butter, season with salt and pepper, and finish with lemon juice."
       ]
     },
     {
-      "title": "Step 5 – Plating & Presentation",
+      "title": "Grill the Chicken",
       "steps": [
-        "Spoon a bed of Tuscan potatoes slightly off-center.",
-        "Slice grilled chicken on a bias and fan it neatly beside the potatoes.",
-        "Arrange buttered vegetables in a line or cluster for color balance.",
-        "Drizzle chicken jus elegantly around or under the chicken slices.",
-        "Finish with microgreens or a sprig of thyme, and a light drizzle of olive oil."
+        "Heat a grill pan or outdoor grill over medium heat and lightly oil the surface.",
+        "Grill the chicken, turning as needed, until browned and cooked through. Cooking time depends on thickness.",
+        "Check the thickest part of each breast with a food thermometer; it must reach 74°C (165°F). Rest on a clean plate for 5 minutes before slicing."
+      ]
+    },
+    {
+      "title": "Plate and Serve",
+      "steps": [
+        "Arrange the potatoes on warm plates and fan the sliced chicken beside them.",
+        "Add the buttered vegetables and spoon the chicken jus around or over the chicken.",
+        "Finish with fresh thyme or parsley and serve immediately."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve hot as a complete Continental main course.",
-      "Pair with crusty bread or a light green salad.",
-      "Enjoy with a glass of dry white wine or light red wine."
+      "Serve as a complete main course with potatoes and seasonal vegetables.",
+      "Add crusty bread to enjoy the chicken jus.",
+      "A light green salad can be served alongside."
     ]
   },
-
   "chefTips": [
-    "For a smoky note, grill over charcoal instead of a grill pan.",
-    "Keep the jus glossy by whisking in cold butter just before service (classic monter au beurre technique).",
-    "Always rest grilled meats to retain juices."
+    "Parboiling the potatoes before pan-crisping helps them become tender inside and golden outside.",
+    "Marinate chicken in the refrigerator and discard any marinade that has touched raw chicken.",
+    "Reduce the jus gently and whisk in cold butter off the heat for a glossy finish.",
+    "Use a thermometer to confirm 74°C (165°F) in the thickest part of each chicken breast."
   ]
 }
