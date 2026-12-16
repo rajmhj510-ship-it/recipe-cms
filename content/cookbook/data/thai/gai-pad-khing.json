@@ -1,113 +1,17 @@
 {
-  "id": 814,
-  "title": "Gai Pad Khing – Thai Ginger Chicken Stir-Fry",
-  "description": "Gai Pad Khing is a classic Thai stir-fry known for its bold ginger aroma, tender chicken, earthy mushrooms, and perfectly balanced savory sauce. Quick-cooked over high heat, this dish combines fresh ginger warmth, umami-rich seasonings, and crisp vegetables for an authentic Thai wok experience.",
-  "category": "Thai",
-  "time": "20 min",
-  "difficulty": "Easy",
-  "image": "assets/images/thai/gai-pad-khing.jpg",
-
-  "ingredients": [
-    {
-      "title": "For the Chicken & Vegetables",
-      "items": [
-        "Chicken breast or thigh – 300 g, thinly sliced",
-        "Fresh ginger – 100 g, julienned into fine matchsticks",
-        "Yellow onion – 1 medium, sliced",
-        "Straw mushrooms or oyster mushrooms – 150 g, halved",
-        "Red chili (prik chee faa) – 1 small, thinly sliced",
-        "Spring onions – 2, cut into 1-inch pieces",
-        "Wood ear mushrooms – 1 handful, soaked if dried (optional)"
-      ]
-    },
-    {
-      "title": "For the Sauce Mix",
-      "items": [
-        "Oyster sauce – 1½ tbsp",
-        "Light soy sauce – 1 tbsp",
-        "Fish sauce – ½ tbsp",
-        "Dark soy sauce – ½ tsp (for color)",
-        "Palm sugar or regular sugar – 1 tsp",
-        "Chicken stock or water – 2 tbsp"
-      ]
-    },
-    {
-      "title": "For Aromatics & Cooking",
-      "items": [
-        "Garlic – 2 cloves, finely chopped",
-        "Neutral cooking oil – 2 tbsp (rice bran, soybean, or canola)",
-        "Freshly ground white pepper – to finish"
-      ]
-    }
+  "id":"803","title":"Gai Pad Khing (Thai Ginger Chicken Stir-Fry)","description":"A quick Thai stir-fry of chicken, generous fresh ginger, mushrooms, onion, and peppers in a savoury sauce of oyster sauce, soy, fish sauce, and stock. Serve hot over jasmine rice for a fragrant weeknight meal.","category":"Thai","time":"30 min","difficulty":"Easy","image":"assets/images/thai/gai-pad-khing.jpg",
+  "ingredients":[
+    {"title":"For the Stir-Fry","items":["400 g boneless, skinless chicken breast or thigh, thinly sliced","50 g fresh ginger, peeled and cut into fine matchsticks","1 medium onion, sliced","1 red bell pepper, sliced","150 g mushrooms, sliced","2 spring onions, cut into short lengths","2 tbsp neutral oil"]},
+    {"title":"For the Sauce","items":["1½ tbsp oyster sauce","1 tbsp light soy sauce","1 tsp dark soy sauce","1 tbsp fish sauce","1 tsp sugar","100 ml unsalted chicken stock or water","½ tsp white pepper"]},
+    {"title":"For Serving","items":["Steamed jasmine rice","Fresh cilantro, optional","Sliced red chilli, optional"]}
   ],
-
-  "instruction": [
-    {
-      "title": "Step 1 – Preparing the Sauce",
-      "steps": [
-        "Combine oyster sauce, light soy sauce, fish sauce, dark soy sauce, sugar, and chicken stock in a small bowl.",
-        "Stir well until the sugar dissolves completely. Set aside."
-      ]
-    },
-    {
-      "title": "Step 2 – Heating the Wok",
-      "steps": [
-        "Heat a seasoned wok over high heat until lightly smoking.",
-        "Add oil and swirl it around the wok to coat the surface evenly."
-      ]
-    },
-    {
-      "title": "Step 3 – Cooking the Aromatics & Chicken",
-      "steps": [
-        "Add chopped garlic and stir-fry for 5–7 seconds until fragrant without browning.",
-        "Add sliced chicken and stir-fry quickly until the chicken is about 70% cooked."
-      ]
-    },
-    {
-      "title": "Step 4 – Adding Ginger & Vegetables",
-      "steps": [
-        "Add onion, mushrooms, and half of the julienned ginger.",
-        "Stir-fry over high heat, allowing the vegetables to develop a light char while maintaining their texture."
-      ]
-    },
-    {
-      "title": "Step 5 – Building the Flavor",
-      "steps": [
-        "Pour in the prepared sauce mixture.",
-        "Toss everything together until the chicken is fully cooked and the sauce lightly coats all ingredients."
-      ]
-    },
-    {
-      "title": "Step 6 – Fresh Ginger Finish",
-      "steps": [
-        "Add the remaining ginger, spring onions, and sliced chili.",
-        "Toss briefly for 10–15 seconds to preserve freshness and aroma."
-      ]
-    },
-    {
-      "title": "Step 7 – Serving",
-      "steps": [
-        "Transfer immediately to a serving plate.",
-        "Finish with freshly ground white pepper and serve hot."
-      ]
-    }
+  "instruction":[
+    {"title":"Prepare the Ingredients","steps":["Slice the chicken thinly across the grain.","Cut the ginger into fine matchsticks and prepare the vegetables.","Mix the oyster sauce, light soy, dark soy, fish sauce, sugar, stock, and white pepper in a small bowl."]},
+    {"title":"Stir-Fry the Chicken","steps":["Heat a wok or large skillet over high heat until hot.","Add the oil and swirl to coat the surface.","Add the chicken in a single layer and stir-fry for 3–4 minutes until lightly browned and nearly cooked through. Cook in batches if the pan is crowded."]},
+    {"title":"Add Ginger and Vegetables","steps":["Add the ginger, onion, bell pepper, and mushrooms.","Stir-fry for 2–3 minutes until the vegetables begin to soften and the ginger is fragrant."]},
+    {"title":"Add the Sauce and Finish","steps":["Pour in the sauce mixture and toss to coat all the ingredients.","Cook for another 2–3 minutes until the sauce is lightly reduced and glossy.","Check the thickest chicken pieces with a food thermometer; they must reach 74°C (165°F).","Add the spring onions and toss briefly."]},
+    {"title":"Serve","steps":["Transfer to a warm serving plate.","Garnish with cilantro or sliced chilli if desired.","Serve immediately with steamed jasmine rice."]}
   ],
-
-  "servingSuggestions": {
-    "title": "Serving Suggestions",
-    "items": [
-      "Serve traditionally with steamed jasmine rice to absorb the savory ginger sauce.",
-      "Pair with Thai cucumber salad or a light soup for a balanced meal.",
-      "Serve immediately after cooking to enjoy the fresh ginger aroma and wok-fired texture."
-    ]
-  },
-
-  "chefTips": [
-    "Slice ginger into thin, even matchsticks rather than chunks for the best texture and flavor release.",
-    "Add ginger in two stages — early cooking creates deep warmth, while late addition preserves freshness and spice.",
-    "Maintain high heat throughout cooking to achieve authentic Thai wok hei (smoky wok aroma).",
-    "Avoid overcrowding the wok, as excess moisture will steam the ingredients instead of stir-frying them.",
-    "For extra tender chicken, marinate with a little cornstarch and light soy sauce for 10 minutes before cooking.",
-    "Balance the sauce carefully — fish sauce adds saltiness, while sugar rounds out the flavors."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve hot over steamed jasmine rice.","Pair with a simple cucumber salad or stir-fried greens.","Add sliced fresh chilli for extra heat."]},
+  "chefTips":["Cut the ginger into fine matchsticks so it softens quickly and distributes evenly.","Use a hot wok and cook in batches if necessary to avoid steaming the chicken.","Do not add the sauce until the chicken and vegetables have begun to brown.","Cook chicken to 74°C (165°F) before serving."]
 }
