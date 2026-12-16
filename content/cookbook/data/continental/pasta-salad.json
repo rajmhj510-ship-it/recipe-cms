@@ -1,103 +1,18 @@
 {
-  "id": "360",
-  "title": "Pasta Salad",
-  "description": "A refreshing pasta salad made with al dente pasta, fresh vegetables, feta cheese, and a light homemade dressing. Perfect as a side dish or a main course with optional protein upgrades.",
-  "category": "Salad",
-  "time": "30 min",
-  "difficulty": "Easy",
-  "image": "assets/images/continental/pasta-salad.jpg",
-  "ingredients": [
-    {
-      "title": "For the Pasta Base",
-      "items": [
-        "Farfalle or penne pasta – 250 g (al dente)",
-        "Olive oil – 1 tbsp",
-        "Salt – for boiling"
-      ]
-    },
-    {
-      "title": "For the Salad Mix",
-      "items": [
-        "Cherry tomatoes – 1 cup (halved)",
-        "Cucumber – 1 medium (deseeded, diced)",
-        "Red onion – 1 small (finely sliced, soaked in ice water)",
-        "Kalamata olives – ½ cup (pitted, halved)",
-        "Roasted bell peppers – ½ cup (julienned)",
-        "Feta cheese – 100 g (crumbled or cubed)",
-        "Fresh parsley – 2 tbsp (chopped)",
-        "Fresh basil leaves – 1 tbsp (hand-torn)"
-      ]
-    },
-    {
-      "title": "For the Dressing (Emulsion Style)",
-      "items": [
-        "Extra virgin olive oil – 60 ml (cold-pressed)",
-        "Red wine vinegar – 2 tbsp (or white balsamic for a softer touch)",
-        "Dijon mustard – 1 tsp",
-        "Honey – ½ tsp (optional, for balance)",
-        "Garlic – 1 clove (roasted, minced)",
-        "Salt & freshly cracked black pepper – to taste"
-      ]
-    },
-    {
-      "title": "Optional Upgrades (For Luxury Plating)",
-      "items": [
-        "Toasted pine nuts or walnuts (for crunch)",
-        "Grilled chicken, smoked salmon, or prawns (protein upgrade)",
-        "Microgreens for garnish"
-      ]
-    }
+  "id":"360","title":"Mediterranean Pasta Salad","description":"A colourful pasta salad with al dente farfalle or penne, tomatoes, cucumber, olives, roasted peppers, feta, and a simple red-wine vinaigrette. Serve chilled or at room temperature as a side dish or light lunch.","category":"Continental","time":"30 min","difficulty":"Easy","image":"assets/images/continental/pasta-salad.jpg",
+  "ingredients":[
+    {"title":"For the Pasta","items":["250 g farfalle or penne pasta","1 tbsp olive oil","Salt, for the cooking water"]},
+    {"title":"For the Salad","items":["1 cup cherry tomatoes, halved","1 medium cucumber, deseeded and diced","1 small red onion, thinly sliced","½ cup pitted Kalamata olives, halved","½ cup roasted bell peppers, sliced","100 g feta, crumbled or cubed","2 tbsp chopped fresh parsley","1 tbsp torn fresh basil leaves"]},
+    {"title":"For the Dressing","items":["60 ml extra-virgin olive oil","2 tbsp red-wine vinegar","1 tsp Dijon mustard","½ tsp honey, optional","1 garlic clove, finely grated or roasted and mashed","Salt and freshly ground black pepper, to taste"]},
+    {"title":"Optional Additions","items":["Toasted pine nuts or walnuts","Grilled chicken, cooked prawns, or chickpeas","Microgreens, for garnish"]}
   ],
-  "instruction": [
-    {
-      "title": "Step 1 – Cook the Pasta",
-      "steps": [
-        "Boil pasta in salted water until just al dente.",
-        "Drain, toss with a drizzle of olive oil, and spread on a tray to cool (prevents sticking)."
-      ]
-    },
-    {
-      "title": "Step 2 – Prepare Vegetables",
-      "steps": [
-        "Roast bell peppers until slightly charred, peel skin, and slice.",
-        "Soak onions in ice water for 5 minutes to mellow sharpness."
-      ]
-    },
-    {
-      "title": "Step 3 – Make Dressing",
-      "steps": [
-        "In a bowl, whisk Dijon, vinegar, honey, garlic, salt, and pepper.",
-        "Slowly drizzle in olive oil while whisking to create a light emulsion."
-      ]
-    },
-    {
-      "title": "Step 4 – Assemble Salad",
-      "steps": [
-        "In a large chilled mixing bowl, combine pasta, vegetables, and herbs.",
-        "Gently fold in feta cheese.",
-        "Toss with dressing just before serving."
-      ]
-    },
-    {
-      "title": "Step 5 – Plating (Restaurant Style)",
-      "steps": [
-        "Serve in shallow white bowls for contrast.",
-        "Garnish with microgreens, a drizzle of olive oil, and toasted pine nuts.",
-        "Add a protein upgrade if making a main course version."
-      ]
-    }
+  "instruction":[
+    {"title":"Cook the Pasta","steps":["Bring a large pot of water to a boil and salt it generously.","Cook the pasta according to the packet instructions until just al dente.","Drain and rinse briefly with cool water if serving cold. Drain thoroughly and toss with a little olive oil to prevent sticking. Spread on a tray to cool."]},
+    {"title":"Prepare the Vegetables","steps":["Wash and dry the vegetables.","Thinly slice the red onion. If its flavour is too sharp, soak it in ice water for 5 minutes, then drain and pat dry.","Cut the tomatoes, cucumber, olives, and roasted peppers into bite-size pieces."]},
+    {"title":"Make the Dressing","steps":["Whisk together the vinegar, Dijon mustard, honey if using, garlic, salt, and pepper.","Slowly drizzle in the olive oil while whisking until lightly emulsified.","Taste and adjust the acidity and seasoning."]},
+    {"title":"Assemble the Salad","steps":["Combine the cooled pasta, tomatoes, cucumber, onion, olives, roasted peppers, parsley, and basil in a large bowl.","Add the dressing and toss until evenly coated.","Fold in the feta gently so it keeps some shape.","Cover and refrigerate for at least 15 minutes if serving chilled."]},
+    {"title":"Serve","steps":["Taste again before serving; cold pasta can need a little extra seasoning or vinegar.","Garnish with toasted nuts or microgreens if desired.","Serve chilled or at room temperature."]}
   ],
-  "servingSuggestions": {
-    "title": "Pairing Suggestions",
-    "items": [
-      "White wine: Sauvignon Blanc or Pinot Grigio (bright acidity balances richness).",
-      "Red wine: Light Pinot Noir (if served with smoked salmon or chicken)."
-    ]
-  },
-  "chefTips": [
-    "Cook the pasta just until al dente for the best texture.",
-    "Cool the pasta before mixing to prevent sticking.",
-    "Toss with dressing just before serving for the freshest flavor.",
-    "Use toasted pine nuts and microgreens for a restaurant-style finish."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve as a side dish with grilled chicken, fish, or vegetables.","Add chickpeas or grilled chicken to make it a more substantial main course.","Pair with crusty bread and a simple green salad."]},
+  "chefTips":["Cook the pasta just until al dente; overcooked pasta becomes soft after dressing.","Drain the pasta and vegetables well so excess water does not dilute the vinaigrette.","Add feta after tossing the pasta so it does not break down completely.","Keep the salad refrigerated and do not leave it at room temperature for more than 2 hours."]
 }
