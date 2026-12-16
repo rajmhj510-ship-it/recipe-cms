@@ -1,101 +1,16 @@
 {
-  "id": "341",
-  "title": "Mixed Green Julienne Salad",
-  "description": "Mixed Green Julienne Salad is a refined Continental salad featuring crisp mixed greens, finely julienned vegetables, toasted pine nuts, and Parmesan shavings, lightly dressed with a classic vinaigrette. Fresh, colorful, and elegantly plated, it is perfect as a fine dining starter.",
-
-  "category": "Continental",
-  "time": "20 min",
-  "difficulty": "Easy",
-  "image": "assets/images/continental/mixed-green-julienne-salad.jpg",
-
-  "ingredients": [
-    {
-      "title": "For the Salad Base",
-      "items": [
-        "Mesclun mix (young mixed greens: arugula, frisée, oak leaf, baby spinach, red chard) – 60 g",
-        "Belgian endive, thin julienne – 30 g",
-        "Carrots, fine julienne – 40 g",
-        "Cucumber, fine julienne (seeds removed) – 40 g",
-        "Red bell pepper, fine julienne – 30 g",
-        "Yellow bell pepper, fine julienne – 30 g",
-        "Radish, fine julienne – 20 g"
-      ]
-    },
-    {
-      "title": "For Garnish & Accents",
-      "items": [
-        "Parmesan shavings (or aged Manchego) – 30 g",
-        "Toasted pine nuts (or candied walnuts for variation) – 20 g",
-        "Microgreens (e.g., red amaranth or micro basil)",
-        "Edible flowers (optional)"
-      ]
-    },
-    {
-      "title": "For the Continental Vinaigrette",
-      "items": [
-        "Extra virgin olive oil (cold-pressed, fruity) – 40 ml",
-        "White wine vinegar (or champagne vinegar) – 15 ml",
-        "Dijon mustard – 1 tsp",
-        "Honey (or agave) – ½ tsp",
-        "Sea salt – a pinch",
-        "Freshly ground black pepper – a pinch"
-      ]
-    }
+  "id":"341","title":"Mixed Green Julienne Salad","description":"A crisp salad of tender mixed greens and finely cut vegetables, finished with Parmesan, toasted nuts, and a light Dijon vinaigrette. The vegetables add colour and crunch while the greens keep the salad fresh and delicate.","category":"Continental","time":"20 min","difficulty":"Easy","image":"assets/images/continental/mixed-green-julienne-salad.jpg",
+  "ingredients":[
+    {"title":"For the Salad","items":["100 g mixed baby greens, such as arugula, frisée, oak leaf, or baby spinach","1 small Belgian endive, thinly sliced","1 small carrot, cut into fine matchsticks","½ cucumber, seeds removed and cut into matchsticks","½ red bell pepper, cut into matchsticks","½ yellow bell pepper, cut into matchsticks","2 radishes, cut into matchsticks"]},
+    {"title":"For the Garnish","items":["30 g Parmesan shavings","20 g toasted pine nuts or chopped walnuts","A few microgreens, optional"]},
+    {"title":"For the Vinaigrette","items":["40 ml extra-virgin olive oil","15 ml white-wine or champagne vinegar","1 tsp Dijon mustard","½ tsp honey, optional","A pinch of salt","A pinch of black pepper"]}
   ],
-
-  "instruction": [
-    {
-      "title": "Step 1 – Prepare the Vegetables",
-      "steps": [
-        "Wash and pat dry all greens.",
-        "Julienne carrots, cucumber, peppers, radish, and endive into fine, uniform matchsticks."
-      ]
-    },
-    {
-      "title": "Step 2 – Make the Vinaigrette",
-      "steps": [
-        "In a bowl, whisk together Dijon mustard, honey, vinegar, salt, and pepper.",
-        "Slowly drizzle in olive oil, whisking continuously until emulsified.",
-        "Taste and adjust the seasoning."
-      ]
-    },
-    {
-      "title": "Step 3 – Assemble the Salad",
-      "steps": [
-        "In a chilled stainless-steel bowl, lightly toss the mixed greens with the julienned vegetables.",
-        "Dress with just enough vinaigrette to coat evenly."
-      ]
-    },
-    {
-      "title": "Step 4 – Plate Like Fine Dining",
-      "steps": [
-        "Using a ring mold, neatly layer the salad in the center of a chilled white plate.",
-        "Sprinkle toasted pine nuts and Parmesan shavings over the top.",
-        "Garnish with microgreens and edible flowers if available."
-      ]
-    },
-    {
-      "title": "Step 5 – Final Touch",
-      "steps": [
-        "Drizzle a few decorative drops of vinaigrette around the plate.",
-        "Serve immediately while crisp and fresh."
-      ]
-    }
+  "instruction":[
+    {"title":"Prepare the Greens and Vegetables","steps":["Wash the greens and dry thoroughly in a salad spinner or clean towel.","Cut the carrot, cucumber, peppers, radishes, and endive into fine, even matchsticks.","Keep the prepared vegetables and greens chilled until ready to assemble."]},
+    {"title":"Make the Vinaigrette","steps":["Whisk together the vinegar, Dijon mustard, honey if using, salt, and pepper.","Slowly whisk in the olive oil until lightly emulsified.","Taste and adjust the acidity and seasoning."]},
+    {"title":"Dress the Salad","steps":["Combine the mixed greens and julienned vegetables in a large chilled bowl.","Add just enough vinaigrette to coat lightly and toss gently.","Divide among chilled plates or a serving platter."]},
+    {"title":"Finish and Serve","steps":["Top with Parmesan shavings and toasted nuts.","Add microgreens if desired and serve immediately."]}
   ],
-
-  "servingSuggestions": {
-    "title": "Serving Suggestions",
-    "items": [
-      "Serve chilled as a light appetizer or accompaniment.",
-      "Pair with grilled chicken, seafood, or roasted meats.",
-      "Enjoy with Sauvignon Blanc or Pinot Grigio, or sparkling water with citrus zest."
-    ]
-  },
-
-  "chefTips": [
-    "Keep all vegetables uniformly julienned for a refined presentation.",
-    "Dress the salad just before serving to maintain freshness and crispness.",
-    "Use chilled plates for a professional restaurant-style presentation.",
-    "Finish with edible flowers and microgreens for an elegant fine dining touch."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve as a light starter or side salad.","Pair with grilled chicken, seafood, or roasted vegetables.","Add chickpeas or white beans to make it a more substantial vegetarian meal."]},
+  "chefTips":["Dry the greens thoroughly so the vinaigrette clings instead of becoming diluted.","Cut the vegetables into similar-sized matchsticks for even texture and an attractive presentation.","Dress just before serving to keep the leaves crisp.","Toast nuts in a dry pan over medium-low heat, stirring often, until fragrant; cool before adding."]
 }
