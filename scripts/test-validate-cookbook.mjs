@@ -72,6 +72,21 @@ try {
   assert.equal(quantityFirst.status, 0, quantityFirst.stderr);
   assert.doesNotMatch(quantityFirst.stderr, /uses name-first formatting/);
   console.log("PASS: quantity-first and unquantified seasoning entries are accepted.");
+  const validQuantityFirstPhrases = validate({
+    ...baseRecipe,
+    ingredients: [{ title: "Ingredients", items: [
+      "About 3–4 tbsp extra-virgin olive oil",
+      "Juice of 1 lemon",
+      "A few saffron strands, soaked in 1 tbsp warm milk",
+      "Optional: 1 tsp MSG",
+      "Water, enough to cover the eggs by about 2.5 cm",
+      "Ghee and oil (50:50 mix), for shallow-frying",
+      "OR substitute with: ½ tsp instant yeast + ¼ tsp sugar",
+    ] }],
+  });
+  assert.equal(validQuantityFirstPhrases.status, 0, validQuantityFirstPhrases.stderr);
+  assert.doesNotMatch(validQuantityFirstPhrases.stderr, /uses name-first formatting/);
+  console.log("PASS: quantity-first qualifiers, juice/zest phrases, descriptive water, and ratios are not false positives.");
   const index = validate([{ category: "Test", file: "data/test.json" }]);
   assert.equal(index.status, 0, index.stderr);
   assert.match(index.stdout, /1 non-recipe\/index JSON files/);
