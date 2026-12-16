@@ -1,97 +1,17 @@
 {
-  "id": "806",
-  "title": "Sweet Eggplant and Oyster Mushroom Stir-Fry",
-  "description": "Sweet Eggplant and Oyster Mushroom Stir-Fry is a comforting Thai-style vegetable dish that combines tender eggplant, juicy oyster mushrooms, fragrant aromatics, and a savory-sweet sauce. Finished with fresh Thai basil, it pairs perfectly with steamed jasmine rice.",
-
-  "category": "Thai",
-  "time": "30 min",
-  "difficulty": "Easy",
-  "image": "assets/images/thai/thai-sweet-eggplant-and-oyster-mushroom-stir-fry.jpg",
-
-  "ingredients": [
-    {
-      "title": "Ingredients",
-      "items": [
-        "Thai eggplant – 1 medium, cut into bite-sized pieces",
-        "Oyster mushrooms – 100 g, cleaned and separated",
-        "Vegetable oil – 1 tbsp",
-        "Garlic – 1.5 cloves, minced (or 1 large clove)",
-        "Shallot – 1, thinly sliced",
-        "Thai bird’s eye chilies – 1–2, sliced (adjust to taste)",
-        "Oyster sauce – 1 tbsp",
-        "Soy sauce – 1/2 tbsp",
-        "Palm sugar (or brown sugar) – 1/2 tbsp",
-        "Tamarind paste – 1/2 tbsp (optional)",
-        "Water or vegetable broth – 50 ml",
-        "Fresh Thai basil leaves – for garnish",
-        "Cornstarch – 1/2 tsp mixed with 1 tbsp water (optional)"
-      ]
-    }
+  "id":"806","title":"Sweet Eggplant and Oyster Mushroom Stir-Fry","description":"Tender Thai eggplant and oyster mushrooms are stir-fried with garlic, shallot, fresh chilli, and a balanced savoury-sweet sauce, then finished with fragrant Thai basil. Serve hot with steamed jasmine rice.","category":"Thai","time":"30 min","difficulty":"Easy","image":"assets/images/thai/thai-sweet-eggplant-and-oyster-mushroom-stir-fry.jpg",
+  "ingredients":[
+    {"title":"For the Stir-Fry","items":["300 g Thai eggplants, quartered, or 1 large Asian eggplant cut into bite-size pieces","150 g oyster mushrooms, cleaned and separated","2 tbsp neutral oil, divided","2 garlic cloves, minced","1 shallot, thinly sliced","1–2 Thai bird's-eye chillies, sliced, to taste"]},
+    {"title":"For the Sauce","items":["1 tbsp oyster sauce","½ tbsp light soy sauce","½ tbsp palm or brown sugar","½ tbsp tamarind paste, optional","50 ml water or vegetable stock","½ tsp cornstarch mixed with 1 tbsp cold water, optional"]},
+    {"title":"To Finish","items":["A handful of fresh Thai basil leaves","Freshly ground white pepper, to taste"]}
   ],
-
-  "instruction": [
-    {
-      "title": "Step 1 – Prepare the Eggplants",
-      "steps": [
-        "Soak the cut eggplants in salted water for 10 minutes to reduce bitterness and prevent browning. Drain well."
-      ]
-    },
-    {
-      "title": "Step 2 – Cook the Eggplants",
-      "steps": [
-        "Heat 1 tablespoon of oil in a wok or large skillet over medium-high heat.",
-        "Add the eggplants and stir-fry for 5–7 minutes until softened and lightly browned.",
-        "Remove and set aside."
-      ]
-    },
-    {
-      "title": "Step 3 – Sauté Aromatics",
-      "steps": [
-        "In the same pan, add the remaining oil.",
-        "Add garlic, shallots, and chilies.",
-        "Stir-fry until fragrant (about 1–2 minutes)."
-      ]
-    },
-    {
-      "title": "Step 4 – Add Mushrooms",
-      "steps": [
-        "Toss in the oyster mushrooms and stir-fry for 3–4 minutes until they start to soften."
-      ]
-    },
-    {
-      "title": "Step 5 – Combine and Sauce",
-      "steps": [
-        "Return the eggplants to the pan.",
-        "Add oyster sauce, soy sauce, palm sugar, tamarind paste (if using), and water/broth.",
-        "Stir everything together."
-      ]
-    },
-    {
-      "title": "Step 6 – Simmer",
-      "steps": [
-        "Let the mixture simmer for 3–5 minutes so the eggplant and mushrooms absorb the sauce flavors.",
-        "If you want a thicker sauce, stir in the cornstarch slurry and cook until the sauce thickens."
-      ]
-    },
-    {
-      "title": "Step 7 – Finish and Serve",
-      "steps": [
-        "Turn off heat and stir in fresh Thai basil leaves.",
-        "Serve hot with steamed jasmine rice."
-      ]
-    }
+  "instruction":[
+    {"title":"Prepare the Eggplant","steps":["Cut the eggplant into bite-size pieces. If using Thai eggplant, quarter each small fruit lengthwise.","Soak in lightly salted water for 10 minutes if desired, then drain and pat dry."]},
+    {"title":"Cook the Eggplant","steps":["Heat 1 tablespoon of oil in a wok or large skillet over medium-high heat.","Add the eggplant and stir-fry for 5–7 minutes until softened and lightly browned.","Transfer to a plate."]},
+    {"title":"Sauté the Aromatics and Mushrooms","steps":["Add the remaining tablespoon of oil to the wok.","Add the garlic, shallot, and chillies and stir-fry for about 30 seconds until fragrant.","Add the oyster mushrooms and cook for 3–4 minutes until softened and lightly browned."]},
+    {"title":"Add the Sauce","steps":["Return the eggplant to the wok.","Stir together the oyster sauce, soy sauce, palm sugar, tamarind if using, and water or stock.","Pour the sauce into the wok and toss to coat. Simmer for 2–3 minutes so the vegetables absorb the flavour.","If a thicker sauce is desired, stir in the cornstarch slurry and cook briefly until glossy."]},
+    {"title":"Finish and Serve","steps":["Turn off the heat and fold in the Thai basil leaves.","Season with white pepper and taste for balance.","Serve hot with steamed jasmine rice."]}
   ],
-
-  "servingSuggestions": {
-    "title": "Serving Suggestions",
-    "items": [
-      "Serve hot with steamed jasmine rice."
-    ]
-  },
-
-  "chefTips": [
-    "Adjust chilies for desired spiciness.",
-    "Palm sugar gives the authentic mild sweetness, but brown sugar works well as a substitute.",
-    "Tamarind paste adds a hint of sourness to balance the sweetness — feel free to skip if you prefer."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve hot with steamed jasmine rice.","Pair with tofu, grilled chicken, or another Thai stir-fry for a larger meal.","Garnish with extra Thai basil and sliced chilli."]},
+  "chefTips":["Use 300 g of small Thai eggplants or one large Asian eggplant; ordinary globe eggplant has a different texture.","Cook eggplant until tender before adding the sauce so it does not remain spongy.","Use both tablespoons of oil as listed: one for eggplant and one for the aromatics and mushrooms.","Adjust palm sugar and tamarind to balance sweet, salty, and sour flavours."]
 }

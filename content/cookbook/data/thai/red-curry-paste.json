@@ -1,63 +1,17 @@
 {
-  "id": "802",
-  "title": "Red Curry Paste (Nam Prik Gaeng Daeng)",
-  "description": "Red Curry Paste (Nam Prik Gaeng Daeng) is a classic Thai curry paste made with dried red chilies, roasted spices, fragrant herbs, and shrimp paste. It is the foundation of many authentic Thai curries, delivering bold aroma, vibrant color, and balanced heat.",
-  "category": "Thai",
-  "time": "30 min",
-  "difficulty": "Medium",
-  "image": "assets/images/thai/thai-red-curry-paste-recipe.jpg",
-  "ingredients": [
-    {
-      "title": "Spices (dry-roasted)",
-      "items": [
-        "1 tsp coriander seeds",
-        "1 tsp cumin seeds",
-        "½ tsp white peppercorns"
-      ]
-    },
-    {
-      "title": "Fresh aromatics",
-      "items": [
-        "10–12 dried long red chilies (seeds removed, soaked in warm water for 15 mins)",
-        "5 cloves garlic",
-        "3 small shallots",
-        "1 stalk lemongrass (tender part only, finely sliced)",
-        "1 tbsp galangal (or ginger if unavailable)",
-        "1 tsp kaffir lime zest (or substitute with lime zest + pinch of fresh bay leaf)",
-        "1 tbsp chopped fresh coriander root (or stems if unavailable)"
-      ]
-    },
-    {
-      "title": "Seasoning",
-      "items": [
-        "½ tsp shrimp paste (or 1 tsp miso for vegetarian version)",
-        "1–2 tsp salt (to help with grinding)"
-      ]
-    }
+  "id":"802","title":"Red Curry Paste (Nam Prik Gaeng Daeng)","description":"A classic Thai red curry paste made with softened dried red chillies, lemongrass, galangal, garlic, shallots, coriander root, toasted spices, and shrimp paste. Use it as the base for red curry with chicken, seafood, tofu, or vegetables.","category":"Thai","time":"35 min","difficulty":"Medium","image":"assets/images/thai/thai-red-curry-paste-recipe.jpg",
+  "ingredients":[
+    {"title":"For the Toasted Spices","items":["1 tsp coriander seeds","1 tsp cumin seeds","½ tsp white peppercorns"]},
+    {"title":"For the Aromatics","items":["10–12 dried long red chillies, stems and seeds removed","5 garlic cloves","3 small shallots","1 stalk lemongrass, tender inner part only, finely sliced","1 tbsp chopped fresh galangal","1 tsp finely grated kaffir lime zest or finely minced makrut lime leaf","1 tbsp chopped coriander root or lower stems"]},
+    {"title":"For Seasoning","items":["½ tsp shrimp paste, or 1 tsp miso for a vegetarian variation","½ tsp fine salt"]}
   ],
-  "instruction": [
-    {
-      "title": "Method",
-      "steps": [
-        "1. Toast Spices:\n• In a dry pan over medium heat, toast coriander seeds, cumin seeds, and peppercorns until fragrant. Cool, then grind into powder with a mortar & pestle or spice grinder.",
-        "2. Pound Aromatics:\n• In a granite mortar & pestle (or food processor), pound drained chilies with salt, garlic, shallots, lemongrass, galangal, lime zest, and coriander root until smooth.",
-        "3. Add Shrimp Paste & Spices:\n• Pound in ground spices and shrimp paste until fully integrated into a thick, aromatic paste."
-      ]
-    }
+  "instruction":[
+    {"title":"Soak the Chillies","steps":["Place the dried chillies in a heatproof bowl and cover with warm water.","Soak for 15–20 minutes until softened, then drain thoroughly and pat dry."]},
+    {"title":"Toast and Grind the Spices","steps":["Toast the coriander seeds, cumin seeds, and white peppercorns in a dry skillet over low heat for 1–2 minutes until fragrant.","Cool completely and grind to a fine powder."]},
+    {"title":"Pound the Aromatics","steps":["Pound the lemongrass, galangal, garlic, shallots, lime zest or leaf, coriander root, and salt in a mortar until finely broken down.","Add the softened chillies and continue pounding until a thick paste forms."]},
+    {"title":"Finish the Paste","steps":["Add the ground spices and shrimp paste or miso.","Pound until smooth and aromatic. If using a food processor, pulse in short bursts and scrape down the sides.","Avoid adding much water; if a little is needed for blending, use the paste promptly or freeze it."]},
+    {"title":"Store","steps":["Transfer to a clean, dry airtight container.","Refrigerate and use within 4–5 days, or freeze in small portions for up to 3 months."]}
   ],
-  "servingSuggestions": {
-    "title": "Storage",
-    "items": [
-      "Refrigerator: In a sealed container up to 1 week.",
-      "Freezer: Up to 3 months. Freeze in small portions.",
-      "About ½ cup of curry paste—enough for 2–3 dishes."
-    ]
-  },
-  "chefTips": [
-    "Toast spices gently to bring out maximum aroma.",
-    "Use a mortar & pestle for the most authentic texture.",
-    "Soak dried chilies until soft before grinding.",
-    "Fresh galangal and kaffir lime zest give the best flavor.",
-    "Freeze in small portions for easy future use."
-  ]
+  "servingSuggestions":{"title":"How to Use the Paste","items":["Use 2–3 tablespoons as the base for Thai red curry.","Fry briefly in coconut cream before adding stock, protein, and vegetables.","Use with chicken, prawns, tofu, or seasonal vegetables."]},
+  "chefTips":["Soak dried chillies until fully soft so they blend smoothly.","Toast spices gently and cool before grinding.","Shrimp paste is salty; adjust the final curry seasoning after adding fish sauce.","Use a clean, dry spoon when removing paste from the storage jar."]
 }
