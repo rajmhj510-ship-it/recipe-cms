@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1002,
+    "title": "Malaysian Hokkien Mee (KL-Style)",
+    "category": "Malaysian",
+    "file": "data/malaysian/hokkien-mee.json",
+    "image": "assets/images/thai/hokkien-mee.jpg",
+    "time": "30 min",
+    "difficulty": "Medium"
+  }
+]
