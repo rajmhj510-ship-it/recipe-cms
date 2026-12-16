@@ -2,57 +2,54 @@
   "id": "244",
   "title": "Homemade Chinese Noodles with Stir-Fried Vegetables",
   "description": "Homemade Chinese Noodles with Stir-Fried Vegetables combines fresh hand-cut noodles with crisp colorful vegetables tossed in a savory soy and oyster sauce glaze. The noodles are kneaded, rested, rolled, and cut by hand before being quickly stir-fried over high heat for a glossy restaurant-style finish with authentic wok hei.",
-
   "category": "Chinese",
   "time": "1 hr 30 min",
   "difficulty": "Medium",
   "image": "assets/images/chinese/homemade-chinese-noodles-with-stir-fried-vegetables.jpg",
-
   "ingredients": [
     {
       "title": "For the Homemade Noodles",
       "items": [
-        "All-purpose flour – 300 g (2½ cups), high-protein flour preferred",
-        "Water – 120–150 ml (½–⅔ cup), room temperature; add gradually as needed",
-        "Salt – 1 tsp",
-        "Vegetable oil – 1 tsp"
+        "300 g (2½ cups) all-purpose flour (high-protein flour preferred)",
+        "120–150 ml (½–⅔ cup) room-temperature water, added gradually as needed",
+        "1 tsp salt",
+        "1 tsp vegetable oil"
       ]
     },
     {
       "title": "For the Stir-Fried Vegetables",
       "items": [
-        "Vegetable oil – 2 tbsp (peanut oil preferred)",
-        "Garlic – 2 cloves, finely chopped",
-        "Fresh ginger – 1 tsp, julienned",
-        "Carrot – 1 medium, julienned",
-        "Red bell pepper – ½, thinly sliced",
-        "Yellow bell pepper – ½, thinly sliced",
-        "Snow peas – 100 g, trimmed",
-        "Shiitake mushrooms – 100 g, sliced",
-        "Spring onions – 3, cut into 5 cm strips"
+        "2 tbsp vegetable oil (peanut oil preferred)",
+        "2 garlic cloves, finely chopped",
+        "1 tsp fresh ginger, julienned",
+        "1 medium carrot, julienned",
+        "½ red bell pepper, thinly sliced",
+        "½ yellow bell pepper, thinly sliced",
+        "100 g snow peas, trimmed",
+        "100 g shiitake mushrooms, sliced",
+        "3 spring onions, cut into 5 cm strips"
       ]
     },
     {
       "title": "For the Stir-Fry Sauce",
       "items": [
-        "Light soy sauce – 3 tbsp",
-        "Dark soy sauce – 1 tbsp",
-        "Oyster sauce – 1 tbsp",
-        "Sugar – 1 tsp",
-        "Sesame oil – 1 tsp",
-        "Vegetable stock – 60 ml (¼ cup)"
+        "3 tbsp light soy sauce",
+        "1 tbsp dark soy sauce",
+        "1 tbsp oyster sauce",
+        "1 tsp sugar",
+        "1 tsp sesame oil",
+        "60 ml (¼ cup) vegetable stock"
       ]
     },
     {
       "title": "For Garnish",
       "items": [
-        "Toasted sesame seeds – as needed",
-        "Fresh coriander leaves – as needed",
-        "Chili oil – a few drops, optional"
+        "Toasted sesame seeds, as needed",
+        "Fresh coriander leaves, as needed",
+        "A few drops of chili oil (optional)"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Making the Noodle Dough",
@@ -122,7 +119,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -132,7 +128,6 @@
       "Serve immediately after stir-frying to preserve the glossy noodles and crisp vegetables."
     ]
   },
-
   "chefTips": [
     "Use high-protein flour when possible for noodles with a pleasantly chewy, elastic texture.",
     "Resting the dough is essential because it relaxes the gluten and makes rolling and cutting easier.",
