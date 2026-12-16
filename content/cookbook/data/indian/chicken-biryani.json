@@ -1,9 +1,10 @@
 {
+  "id": 498,
   "title": "Chicken Biryani",
   "category": "Indian",
   "image": "assets/images/indian/chicken-biryani.jpg",
   "servings": "4",
-  "time": "Prep Time: 30 minutes | Marination Time: 2–4 hours (overnight ideal) | Cooking Time: 60 minutes",
+  "time": "Prep: 30 min | Marination: 2–4 hr | Cooking: about 60 min",
   "ingredients": [
     {
       "title": "For the Chicken Marinade",
@@ -71,7 +72,7 @@
       "steps": [
         "Heat ghee + oil in a heavy-bottom biryani pot (or Dutch oven).",
         "Add marinated chicken and cook on medium-high until sealed (about 5 min).",
-        "Lower heat, cover, and cook 10–12 min until chicken is 70% done (gravy thickens).",
+        "Lower the heat, cover and cook for about 10–12 minutes, stirring carefully once if needed. The chicken does not need to be fully cooked at this stage, but it must finish cooking safely during dum; keep the gravy moist enough to steam the rice.",
         "Remove from heat – keep chicken in the pot."
       ]
     },
@@ -79,7 +80,7 @@
       "title": "4. Parboil the Rice",
       "steps": [
         "Boil water with whole spices & salt.",
-        "Add soaked rice and cook until 70% cooked (grain should still have a firm core).",
+        "Add the drained rice and boil until the grains are about 70% cooked: the outside should be softened while the centre remains firm. Drain immediately. Do not taste rice that has been in contact with raw chicken or utensils.",
         "Drain immediately to stop cooking."
       ]
     },
@@ -96,8 +97,8 @@
     {
       "title": "6. Dum Cooking",
       "steps": [
-        "Stovetop: Place pot over low flame, put a heavy skillet/tawa underneath to diffuse heat, cook 25–30 min.",
-        "Oven: Preheat to 180°C (356°F), bake covered for 25 min."
+        "Stovetop: Seal the pot and cook over very low heat, using a heat diffuser or heavy tawa if needed, for about 25–30 minutes. Check that the chicken in the thickest pieces reaches 74°C and the rice is fully tender before serving. If not, cover and continue cooking, adding a little hot water if the base is drying.",
+        "Oven: Preheat to 180°C (356°F) and bake the tightly covered pot for about 25–30 minutes. Check the thickest chicken pieces reach 74°C and the rice is fully cooked; continue covered if needed."
       ]
     },
     {
@@ -114,11 +115,8 @@
     "Layering Aroma: The final drizzle of saffron milk + kewra water gives that signature “royal” fragrance.",
     "Onions: Uniformly golden fried onions make a massive flavor difference.",
     "Marination: Overnight marination allows deeper spice penetration and tender meat.",
-    "Heat Control: Low and slow dum ensures rice absorbs flavor without overcooking."
+    "The dum time is an estimate and depends on pot size, heat and chicken-piece size. Verify that the thickest chicken pieces reach 74°C and the rice is tender before serving."
   ],
-  "cookTime": 44,
-  "timeIsEstimated": true,
   "description": "Chicken Biryani is a layered Indian rice dish made with marinated chicken, fragrant basmati rice, whole spices, saffron, and herbs. The chicken and rice are partially cooked separately, then layered and finished together using the traditional dum-steaming method.",
-  "difficulty": "Hard",
-  "descriptionIsGenerated": false
+  "difficulty": "Hard"
 }
