@@ -1,86 +1,14 @@
 {
-  "id": "383",
-  "title": "Waffle",
-  "description": "Light and crisp homemade waffles with a fluffy interior, perfect for breakfast or dessert. Serve warm with your favorite toppings for a classic Continental treat.",
-
-  "category": "Continental",
-  "time": "27 min",
-  "difficulty": "Easy",
-  "image": "assets/images/continental/waffle.jpg",
-
-  "ingredients": [
-    {
-      "title": "For the Waffle Batter",
-      "items": [
-        "All-purpose flour – 2 cups (250 g)",
-        "Sugar – 2 tbsp",
-        "Baking powder – 1 tbsp",
-        "Salt – ½ tsp",
-        "Large eggs – 2, separated",
-        "Whole milk – 1¾ cups (420 ml)",
-        "Unsalted butter – ½ cup (115 g), melted",
-        "Pure vanilla extract – 1 tsp",
-        "Optional: Cinnamon – ¼ tsp for subtle warmth"
-      ]
-    }
+  "id":"383","title":"Classic Waffles","description":"Golden homemade waffles with a crisp outside and a light, fluffy centre. The batter is enriched with melted butter and vanilla, while whipped egg whites give the waffles extra lift. Serve warm with berries, maple syrup, or whipped cream.","category":"Continental","time":"30 min","difficulty":"Easy","image":"assets/images/continental/waffle.jpg",
+  "ingredients":[{"title":"For the Waffle Batter","items":["250 g all-purpose flour","2 tbsp sugar","2 tsp baking powder","½ tsp fine salt","2 large eggs, separated","420 ml whole milk","115 g unsalted butter, melted and slightly cooled","1 tsp vanilla extract","¼ tsp ground cinnamon, optional","Neutral oil or melted butter, for the waffle iron"]},{"title":"For Serving","items":["Fresh berries","Maple syrup or honey","Whipped cream or yogurt, optional","Icing sugar, optional"]}
   ],
-
-  "instruction": [
-    {
-      "title": "Step 1 – Prepare the Dry Ingredients",
-      "steps": [
-        "In a large bowl, whisk together flour, sugar, baking powder, salt, and cinnamon (if using)."
-      ]
-    },
-    {
-      "title": "Step 2 – Prepare the Wet Ingredients",
-      "steps": [
-        "In another bowl, whisk together egg yolks, milk, melted butter, and vanilla extract until smooth."
-      ]
-    },
-    {
-      "title": "Step 3 – Whip the Egg Whites",
-      "steps": [
-        "In a clean bowl, beat the egg whites until stiff peaks form. This gives the waffle extra lightness."
-      ]
-    },
-    {
-      "title": "Step 4 – Combine Batter",
-      "steps": [
-        "Slowly fold the wet ingredients into the dry ingredients until just combined.",
-        "Gently fold in the whipped egg whites, keeping as much air as possible."
-      ]
-    },
-    {
-      "title": "Step 5 – Cook the Waffles",
-      "steps": [
-        "Preheat your waffle iron and lightly grease with butter or oil.",
-        "Pour batter into the iron (usually about ¾ cup per waffle, depending on size).",
-        "Cook for 4–6 minutes, until golden brown and crisp."
-      ]
-    },
-    {
-      "title": "Step 6 – Serve",
-      "steps": [
-        "Serve immediately for the best texture.",
-        "Optional toppings: fresh berries, whipped cream, maple syrup, chocolate sauce, or a dusting of powdered sugar."
-      ]
-    }
+  "instruction":[
+    {"title":"Mix the Dry Ingredients","steps":["Whisk together the flour, sugar, baking powder, salt, and cinnamon if using in a large bowl."]},
+    {"title":"Mix the Wet Ingredients","steps":["In a separate bowl, whisk the egg yolks with the milk, melted butter, and vanilla until combined.","Pour the wet ingredients into the dry ingredients and fold gently until just combined. A few small lumps are fine."]},
+    {"title":"Whip the Egg Whites","steps":["In a clean bowl, beat the egg whites until they form soft peaks.","Fold the whipped whites gently into the batter in two additions, keeping as much air as possible."]},
+    {"title":"Cook the Waffles","steps":["Preheat the waffle iron according to the manufacturer's instructions and lightly grease it.","Pour in enough batter to cover the cooking surface without overfilling; the amount depends on the size of the iron.","Close the lid and cook for about 4–6 minutes, or until the waffles are golden and crisp. Follow the appliance's indicator if it has one.","Transfer cooked waffles to a wire rack. Keep warm in a 90°C (200°F) oven if making several batches; do not stack while hot."]},
+    {"title":"Serve","steps":["Serve immediately with fresh berries and maple syrup.","Add whipped cream or yogurt and a light dusting of icing sugar if desired."]}
   ],
-
-  "servingSuggestions": {
-    "title": "Serving Suggestions",
-    "items": [
-      "Serve with fresh berries and whipped cream.",
-      "Drizzle with maple syrup or chocolate sauce.",
-      "Finish with a dusting of powdered sugar."
-    ]
-  },
-
-  "chefTips": [
-    "For crispier waffles, use a bit more melted butter or a touch of cornstarch in the flour.",
-    "Folding in the whipped egg whites at the end makes a noticeably fluffier interior.",
-    "Keep cooked waffles warm in a 90°C (200°F) oven on a rack to keep them crisp without steaming.",
-    "Serve with a small quenelle of butter or a drizzle of sauce for restaurant-quality plating."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve with fresh berries and maple syrup.","Add whipped cream, yogurt, or fruit compote.","For a savoury brunch, serve with eggs and sautéed mushrooms."]},
+  "chefTips":["Do not overmix the batter; overworking develops gluten and makes waffles tough.","Folding in whipped egg whites gives a lighter interior, but fold gently so the batter does not deflate.","Grease the waffle iron lightly between batches if needed.","Cool leftover waffles on a rack, then refrigerate promptly or freeze. Reheat in a toaster or oven to restore crispness."]
 }
