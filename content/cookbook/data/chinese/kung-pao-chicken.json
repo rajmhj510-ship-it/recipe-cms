@@ -2,50 +2,46 @@
   "id": "202",
   "title": "Kung Pao Chicken",
   "description": "Kung Pao Chicken is a classic Sichuan dish featuring tender diced chicken tossed with dried red chilies, fragrant Sichuan peppercorns, roasted peanuts, and scallions in a glossy sweet, savory, and tangy sauce. High-heat wok cooking creates an aromatic, smoky finish characteristic of professional restaurant-style preparation.",
-
   "category": "Chinese",
   "time": "35 min",
   "difficulty": "Professional",
-
   "image": "assets/images/chinese/kung-pao-chicken.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken Marinade",
       "items": [
-        "Boneless, skinless chicken thighs – 500 g (1 lb), diced into 1.5 cm cubes",
-        "Shaoxing wine – 1 tbsp (or dry sherry)",
-        "Light soy sauce – 1 tbsp",
-        "Dark soy sauce – 1 tsp",
-        "Cornstarch – 1 tsp",
-        "Sesame oil – 1 tsp"
+        "500 g (1 lb) boneless, skinless chicken thighs, diced into 1.5 cm cubes",
+        "1 tbsp Shaoxing wine (or dry sherry)",
+        "1 tbsp light soy sauce",
+        "1 tsp dark soy sauce",
+        "1 tsp cornstarch",
+        "1 tsp sesame oil"
       ]
     },
     {
       "title": "For the Sauce",
       "items": [
-        "Light soy sauce – 2 tbsp",
-        "Dark soy sauce – 1 tbsp",
-        "Chinkiang black vinegar – 1 tbsp",
-        "Shaoxing wine – 2 tsp",
-        "Sugar – 1 tbsp (rock sugar preferred)",
-        "Cornstarch – 1 tsp, mixed with 2 tsp water"
+        "2 tbsp light soy sauce",
+        "1 tbsp dark soy sauce",
+        "1 tbsp Chinkiang black vinegar",
+        "2 tsp Shaoxing wine",
+        "1 tbsp sugar (rock sugar preferred)",
+        "1 tsp cornstarch, mixed with 2 tsp water"
       ]
     },
     {
       "title": "For the Aromatics & Main Dish",
       "items": [
-        "Dried red chilies – 8–10 (facing heaven chilies preferred)",
-        "Sichuan peppercorns – 1 tbsp, lightly toasted",
-        "Garlic – 3 cloves, finely chopped",
-        "Fresh ginger – 2 tsp, finely chopped",
-        "Scallions – 4, white and green parts separated",
-        "Roasted peanuts – ½ cup, unsalted and skinless",
-        "Neutral oil – 3 tbsp (peanut or grapeseed oil recommended)"
+        "8–10 dried red chilies (preferably facing-heaven chilies)",
+        "1 tbsp Sichuan peppercorns, lightly toasted",
+        "3 garlic cloves, finely chopped",
+        "2 tsp fresh ginger, finely chopped",
+        "4 scallions, white and green parts separated",
+        "½ cup unsalted, skinless roasted peanuts",
+        "3 tbsp neutral oil (preferably peanut or grapeseed oil)"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Marinating the Chicken",
@@ -96,7 +92,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -105,7 +100,6 @@
       "Serve immediately while the sauce is glossy and the peanuts remain crisp."
     ]
   },
-
   "chefTips": [
     "For a stronger Sichuan kick, leave the chili seeds intact; remove them for milder heat.",
     "Roast peanuts fresh whenever possible for maximum aroma and crunch.",
