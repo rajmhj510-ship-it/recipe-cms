@@ -6,7 +6,7 @@
     "file": "data/thai/pad-thai.json",
     "image": "assets/images/thai/pad-thai.jpg",
     "description": "Thailand's iconic stir-fried rice noodles tossed with shrimp, tofu, eggs, peanuts, and tamarind sauce.",
-    "time": "1 hr 20 min",
+    "time": "35 min",
     "difficulty": "Medium"
   },
   {
@@ -36,7 +36,7 @@
     "file": "data/thai/chicken-satay-with-peanut-sauce.json",
     "image": "assets/images/thai/thai-chicken-satay-with-peanut-sauce.jpg",
     "description": "Grilled marinated chicken skewers served with a rich, creamy, and flavorful peanut dipping sauce.",
-    "time": "40 min",
+    "time": "45 min + 2–4 hr marinating",
     "difficulty": "Medium"
   },
   {
