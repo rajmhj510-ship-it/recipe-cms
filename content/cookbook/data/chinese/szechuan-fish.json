@@ -5,35 +5,34 @@
   "time": "",
   "difficulty": "",
   "image": "assets/images/chinese/fish-szechuan-sauce.jpg",
-
   "ingredients": [
     {
       "title": "For the Fish:",
       "items": [
-        "500g white fish fillets (cod, seabass, or tilapia), skinless",
+        "500 g skinless white fish fillets (cod, seabass, or tilapia)",
         "1 tsp salt",
-        "1/2 tsp white pepper",
+        "½ tsp white pepper",
         "1 tsp Shaoxing wine (optional)",
-        "2 tbsp cornstarch (for light coating)",
-        "3 tbsp vegetable oil (for pan-frying)"
+        "2 tbsp cornstarch, for a light coating",
+        "3 tbsp vegetable oil, for pan-frying"
       ]
     },
     {
       "title": "For the Szechuan Sauce:",
       "items": [
         "2 tbsp vegetable oil",
-        "5-6 dried red chilies (adjust to heat preference), cut into halves",
-        "1 tbsp Szechuan peppercorns, lightly crushed",
+        "5–6 dried red chilies, halved (adjust to taste)",
+        "1 tbsp Sichuan peppercorns, lightly crushed",
         "3 garlic cloves, minced",
-        "1-inch piece ginger, minced",
+        "1-inch piece of ginger, minced",
         "2 scallions, sliced into 2-inch sections",
-        "1/4 cup chicken or fish stock",
+        "¼ cup chicken or fish stock",
         "2 tbsp soy sauce",
         "1 tbsp black vinegar (Chinkiang vinegar)",
-        "1 tbsp Doubanjiang (Sichuan chili bean paste)",
+        "1 tbsp doubanjiang (Sichuan chili bean paste)",
         "1 tsp sugar",
-        "1/2 tsp sesame oil",
-        "1 tsp cornstarch mixed with 2 tsp water (slurry, optional for thicker sauce)"
+        "½ tsp sesame oil",
+        "1 tsp cornstarch mixed with 2 tsp water (optional slurry for a thicker sauce)"
       ]
     },
     {
@@ -44,7 +43,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Fish",
@@ -77,7 +75,6 @@
       ]
     }
   ],
-
   "chefTips": [
     "Crisp Fish: Ensure the fish is patted dry and the pan is hot enough before frying. This keeps the fish tender inside but crisp outside.",
     "Flavor Balance: Doubanjiang is salty and spicy; taste and adjust soy or sugar to achieve a balanced heat and umami.",
