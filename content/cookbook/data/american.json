@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1001,
+    "title": "Baked Macaroni and Cheese",
+    "category": "American",
+    "file": "data/american/mac-and-cheese.json",
+    "image": "assets/images/italian/mac-and-cheese.jpg",
+    "time": "50 min",
+    "difficulty": "Easy"
+  }
+]
