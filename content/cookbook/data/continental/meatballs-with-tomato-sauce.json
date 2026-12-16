@@ -1,105 +1,105 @@
 {
   "id": "320",
   "title": "Meatballs with Tomato Sauce",
-  "description": "Meatballs with Tomato Sauce is a classic continental comfort dish featuring tender, juicy beef meatballs gently simmered in a rich, aromatic tomato sauce. Finished with Parmesan and fresh parsley, this restaurant-style recipe pairs perfectly with pasta, mashed potatoes, or crusty artisan bread.",
-
+  "description": "Tender beef meatballs are browned in a skillet and gently simmered in a simple tomato, garlic, and herb sauce until cooked through. Serve with pasta, mashed potatoes, or crusty bread.",
   "category": "Continental",
-  "time": "45 min",
+  "time": "50 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/meatballs-with-tomato-sauce.jpg",
-
   "ingredients": [
     {
       "title": "For the Meatballs",
       "items": [
-        "500g ground beef (or a mix of beef and pork for extra flavor)",
-        "1 small onion, finely chopped",
-        "2 cloves garlic, minced",
-        "1/2 cup fresh breadcrumbs",
-        "1/4 cup grated Parmesan cheese",
+        "500 g ground beef, or a mixture of beef and pork",
+        "1 small onion, finely grated or minced",
+        "2 garlic cloves, minced",
+        "60 g fresh or dry breadcrumbs",
+        "30 g finely grated Parmesan",
         "1 large egg",
-        "2 tbsp fresh parsley, chopped",
+        "2 tbsp chopped fresh parsley",
         "1 tsp dried oregano",
         "1 tsp salt",
-        "1/2 tsp black pepper",
-        "1/4 tsp nutmeg (optional)",
-        "2 tbsp olive oil (for frying)"
+        "½ tsp black pepper",
+        "A pinch of ground nutmeg, optional",
+        "1 tbsp olive oil, for browning"
       ]
     },
     {
       "title": "For the Tomato Sauce",
       "items": [
-        "2 cups canned crushed tomatoes",
-        "1 small onion, finely chopped",
-        "2 cloves garlic, minced",
         "1 tbsp olive oil",
-        "1 tsp dried basil",
-        "Salt and pepper to taste",
-        "A pinch of sugar (to balance acidity)"
+        "1 small onion, finely chopped",
+        "2 garlic cloves, minced",
+        "400–500 g canned crushed tomatoes",
+        "½ tsp dried basil or oregano",
+        "Salt and black pepper, to taste",
+        "A pinch of sugar, only if needed to balance acidity"
+      ]
+    },
+    {
+      "title": "For Serving",
+      "items": [
+        "Cooked pasta, mashed potatoes, or crusty bread",
+        "Extra grated Parmesan",
+        "Chopped fresh parsley or basil"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "1. Prepare the Meatball Mixture",
+      "title": "Mix and Shape the Meatballs",
       "steps": [
-        "In a large bowl, combine ground meat, chopped onion, minced garlic, breadcrumbs, Parmesan, egg, parsley, oregano, salt, pepper, and nutmeg.",
-        "Mix gently but thoroughly until well combined. Avoid overmixing to keep the meatballs tender."
+        "Combine the ground meat, onion, garlic, breadcrumbs, Parmesan, egg, parsley, oregano, salt, pepper, and nutmeg if using.",
+        "Mix gently until just combined. If the mixture feels very wet, add a little more breadcrumb; if dry, add a tablespoon of water or milk.",
+        "Shape into evenly sized balls about 3–4 cm wide and refrigerate for 10 minutes."
       ]
     },
     {
-      "title": "2. Form the Meatballs",
+      "title": "Brown the Meatballs",
       "steps": [
-        "Using your hands or a scoop, shape the mixture into uniform balls, about 1.5 inches in diameter."
+        "Heat the olive oil in a wide skillet over medium heat.",
+        "Brown the meatballs in batches, turning gently to colour several sides. They do not need to be fully cooked at this stage.",
+        "Transfer to a clean plate."
       ]
     },
     {
-      "title": "3. Cook the Meatballs",
+      "title": "Make the Tomato Sauce",
       "steps": [
-        "Heat olive oil in a large skillet over medium heat.",
-        "Brown the meatballs on all sides (about 5–7 minutes). They don’t need to be fully cooked through at this point.",
-        "Remove and set aside."
+        "In the same skillet, add the olive oil if needed. Cook the onion over medium heat for 4–5 minutes until softened.",
+        "Add the garlic and cook for 30 seconds.",
+        "Stir in the crushed tomatoes and dried basil or oregano. Bring to a gentle simmer.",
+        "Cook for 8–10 minutes, then taste and season with salt, pepper, and a pinch of sugar only if the tomatoes are very acidic."
       ]
     },
     {
-      "title": "4. Make the Tomato Sauce",
+      "title": "Simmer the Meatballs in the Sauce",
       "steps": [
-        "In the same skillet, add a bit more olive oil if needed.",
-        "Sauté chopped onion and garlic until translucent.",
-        "Add crushed tomatoes, basil, salt, pepper, and sugar.",
-        "Simmer for 10 minutes."
+        "Return the browned meatballs and any resting juices to the skillet.",
+        "Cover partially and simmer gently for 10–15 minutes, turning the meatballs once, until cooked through.",
+        "Check the centre of the largest meatball with a food thermometer. Ground beef or pork should reach 71°C (160°F).",
+        "If the sauce becomes too thick before the meatballs are cooked, add a splash of water."
       ]
     },
     {
-      "title": "5. Combine Meatballs and Sauce",
+      "title": "Serve",
       "steps": [
-        "Gently place the browned meatballs into the sauce.",
-        "Cover and simmer for 10–15 minutes until meatballs are cooked through and tender."
-      ]
-    },
-    {
-      "title": "6. Serve",
-      "steps": [
-        "Garnish with fresh parsley or extra Parmesan.",
-        "Serve with pasta, mashed potatoes, or crusty bread."
+        "Spoon the meatballs and sauce over cooked pasta or serve with mashed potatoes or crusty bread.",
+        "Finish with Parmesan and chopped parsley or basil."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve with freshly cooked pasta for a classic continental meal.",
-      "Pair with creamy mashed potatoes for a comforting alternative.",
-      "Enjoy with warm crusty artisan bread to soak up the rich tomato sauce."
+      "Serve over spaghetti or another cooked pasta.",
+      "Pair with mashed potatoes for a comforting alternative.",
+      "Serve with crusty bread to enjoy the tomato sauce."
     ]
   },
-
   "chefTips": [
-    "Mix the meat gently to keep the meatballs tender and juicy.",
-    "Brown the meatballs well before simmering to develop deep flavor.",
-    "Allow the meatballs to finish cooking slowly in the tomato sauce for maximum tenderness.",
-    "Finish with freshly grated Parmesan and chopped parsley just before serving for restaurant-quality presentation."
+    "Mix the meat gently to keep the meatballs tender.",
+    "Brown the meatballs in batches so they develop colour rather than steam.",
+    "Finish cooking the meatballs in the simmering sauce and verify 71°C (160°F) in the centre.",
+    "Taste the tomatoes before adding sugar; good-quality canned tomatoes may not need it."
   ]
 }

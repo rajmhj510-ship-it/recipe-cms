@@ -1,126 +1,102 @@
 {
   "id": "350",
-  "title": "Kentucky Fried Chicken",
-  "description": "Kentucky Fried Chicken is a classic Continental-style crispy fried chicken featuring tender, buttermilk-marinated chicken coated in a flavorful seasoned crust and deep-fried until perfectly golden. Served with creamy mashed potatoes, charred vegetables, and a spiced aioli, it delivers a refined restaurant-quality dining experience.",
-
+  "title": "Southern-Style Buttermilk Fried Chicken",
+  "description": "Bone-in chicken pieces are marinated in seasoned buttermilk, coated in a spiced flour crust, and fried until crisp and golden. This home-style Southern-inspired fried chicken is served with mashed potatoes, vegetables, or a simple gravy.",
   "category": "Continental",
-  "time": "50 min (plus marination)",
+  "time": "50 min, plus 6 hr or overnight marinating",
   "difficulty": "Medium",
   "image": "assets/images/continental/kentucky-fried-chicken.jpg",
-
   "ingredients": [
     {
-      "title": "For the Chicken Marinade",
+      "title": "For the Chicken and Marinade",
       "items": [
-        "Whole chicken (1.2–1.5 kg), cut into 8–10 pieces – 1",
-        "Buttermilk (or whole milk + 1 tbsp lemon juice) – 500 ml",
-        "Garlic powder – 2 tsp",
-        "Onion powder – 2 tsp",
-        "Smoked paprika – 1 tsp",
-        "Cayenne pepper – 1 tsp",
-        "Salt – 2 tsp",
-        "Cracked black pepper – 1 tsp",
-        "Worcestershire sauce – 1 tbsp"
+        "1 whole chicken (about 1.2–1.5 kg), cut into 8–10 pieces",
+        "500 ml buttermilk",
+        "2 tsp garlic powder",
+        "2 tsp onion powder",
+        "1 tsp sweet or smoked paprika",
+        "½ tsp cayenne pepper, or to taste",
+        "2 tsp salt",
+        "1 tsp black pepper",
+        "1 tbsp Worcestershire sauce, optional"
       ]
     },
     {
-      "title": "For the Coating",
+      "title": "For the Seasoned Coating",
       "items": [
-        "All-purpose flour – 2 cups",
-        "Cornstarch – ½ cup",
-        "Baking powder – 1 tsp",
-        "Salt – 2 tsp",
-        "White pepper – 1 tsp",
-        "Black pepper – 1 tsp",
-        "Smoked paprika – 1 tsp",
-        "Ground mustard seed – 1 tsp",
-        "Celery salt – 1 tsp",
-        "Dried oregano – 1 tsp",
-        "Dried thyme – 1 tsp",
-        "Ground ginger – ½ tsp",
-        "Ground nutmeg – ½ tsp"
+        "250 g all-purpose flour",
+        "60 g cornstarch",
+        "1 tsp baking powder",
+        "2 tsp salt",
+        "1 tsp white pepper",
+        "1 tsp black pepper",
+        "1 tsp paprika",
+        "½ tsp ground mustard",
+        "½ tsp celery salt",
+        "1 tsp dried oregano",
+        "1 tsp dried thyme",
+        "½ tsp ground ginger",
+        "¼ tsp ground nutmeg"
       ]
     },
     {
-      "title": "For Frying",
+      "title": "For Frying and Serving",
       "items": [
-        "Neutral frying oil (peanut, sunflower, or refined canola) – as required",
-        "Clarified butter (ghee), optional – 1 tbsp"
-      ]
-    },
-    {
-      "title": "For Continental Plating & Accompaniments",
-      "items": [
-        "Truffle mashed potatoes or garlic mashed potatoes",
-        "Charred seasonal vegetables (asparagus, baby carrots, zucchini)",
-        "Spiced aioli or paprika mayonnaise",
-        "Microgreens or fresh parsley for garnish"
+        "Neutral oil, enough for deep-frying",
+        "Garlic or plain mashed potatoes",
+        "Seasonal vegetables",
+        "Gravy or paprika mayonnaise, optional"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Marinate the Chicken",
+      "title": "Marinate the Chicken",
       "steps": [
-        "In a large bowl, combine buttermilk, garlic powder, onion powder, smoked paprika, cayenne pepper, salt, black pepper, and Worcestershire sauce.",
-        "Add the chicken pieces and coat thoroughly.",
-        "Cover and refrigerate for at least 6 hours, preferably overnight."
+        "Whisk the buttermilk with the garlic powder, onion powder, paprika, cayenne, salt, black pepper, and Worcestershire sauce if using.",
+        "Add the chicken pieces and turn to coat. Cover and refrigerate for at least 6 hours or overnight.",
+        "Keep the chicken refrigerated throughout marinating. Do not reuse the marinade after it has touched raw chicken."
       ]
     },
     {
-      "title": "Step 2 – Prepare the Coating",
+      "title": "Prepare the Coating",
       "steps": [
-        "Mix the flour, cornstarch, baking powder, salt, peppers, paprika, mustard seed, celery salt, oregano, thyme, ginger, and nutmeg in a large bowl.",
-        "Remove the chicken from the marinade and shake off excess liquid.",
-        "Coat each piece generously in the seasoned flour mixture, pressing firmly to create a thick, craggy crust.",
-        "Place the coated chicken on a wire rack and let it rest for 15 minutes."
+        "Mix the flour, cornstarch, baking powder, salt, white pepper, black pepper, paprika, mustard, celery salt, oregano, thyme, ginger, and nutmeg in a wide bowl.",
+        "Lift the chicken from the marinade and allow excess liquid to drip away.",
+        "Dredge each piece thoroughly in the seasoned flour, pressing the coating into the surface to form a craggy crust.",
+        "Place the coated chicken on a clean wire rack and rest for 10–15 minutes while the oil heats."
       ]
     },
     {
-      "title": "Step 3 – Fry the Chicken",
+      "title": "Fry the Chicken",
       "steps": [
-        "Heat the oil to 165–170°C (325–340°F).",
-        "Add the optional clarified butter for additional flavor.",
-        "Fry the chicken in batches without overcrowding the pan.",
-        "Cook until the coating is golden brown and the internal temperature reaches 74°C (165°F).",
-        "Drain on a wire rack to maintain maximum crispness."
+        "Heat the oil in a deep, heavy pot or fryer to 165–170°C (330–340°F). Do not fill the pot more than halfway.",
+        "Fry the chicken in small batches, turning as needed. Smaller pieces may take about 10–12 minutes and larger bone-in pieces longer; keep the oil temperature steady.",
+        "Check each piece with a food thermometer, avoiding the bone. Chicken must reach 74°C (165°F at the thickest part). Continue cooking if needed.",
+        "Transfer to a wire rack to drain. Allow the oil to return to temperature between batches."
       ]
     },
     {
-      "title": "Step 4 – Plate Like Fine Dining",
+      "title": "Serve",
       "steps": [
-        "Arrange 2–3 pieces of crispy fried chicken on a warm serving plate.",
-        "Add a quenelle of truffle or garlic mashed potatoes.",
-        "Neatly arrange the charred seasonal vegetables alongside.",
-        "Serve with a small ramekin of spiced aioli or paprika mayonnaise."
-      ]
-    },
-    {
-      "title": "Step 5 – Final Touch",
-      "steps": [
-        "Garnish with fresh microgreens or chopped parsley.",
-        "Optionally drizzle parsley oil around the plate for an elegant finish.",
-        "Serve immediately while the chicken is hot and crispy."
+        "Arrange the fried chicken on a warm serving platter.",
+        "Serve with mashed potatoes, seasonal vegetables, and gravy or paprika mayonnaise if desired.",
+        "Serve hot while the crust is crisp."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve hot with garlic or truffle mashed potatoes.",
-      "Pair with charred seasonal vegetables for a balanced meal.",
-      "Enjoy with spiced aioli, paprika mayonnaise, or classic gravy.",
-      "Pair with Chardonnay, sparkling wine, or iced lemonade."
+      "Serve with garlic mashed potatoes and gravy.",
+      "Pair with coleslaw, corn, or seasonal vegetables.",
+      "Add pickles or a fresh salad to balance the rich coating."
     ]
   },
-
   "chefTips": [
-    "Double dredge the chicken by dipping it back into the buttermilk and flour for an extra crispy crust.",
-    "Maintain the oil temperature between 165–170°C to ensure even cooking and a crisp coating.",
-    "Drain fried chicken on a wire rack instead of paper towels to preserve its crunch.",
-    "Allow the chicken to marinate overnight for maximum tenderness and flavor.",
-    "Serve immediately after frying for the best texture and restaurant-quality presentation."
+    "Marinate in the refrigerator and keep raw chicken separate from ready-to-eat food.",
+    "Use a thermometer to check every piece, especially larger bone-in portions; the centre must reach 74°C (165°F).",
+    "Fry in batches and keep the oil between 165–170°C so the crust browns without burning before the chicken cooks through.",
+    "Drain on a wire rack rather than stacking the pieces, which traps steam and softens the crust."
   ]
 }

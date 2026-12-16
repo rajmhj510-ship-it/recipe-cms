@@ -1,68 +1,69 @@
 {
   "id": "391",
   "title": "Hollandaise Sauce",
-  "description": "One of the five classic French mother sauces, made by emulsifying egg yolks with warm clarified butter and brightened with lemon juice, creating a rich, velvety sauce for eggs, fish, and vegetables.",
+  "description": "A classic French mother sauce made by emulsifying egg yolks with warm butter and bright lemon juice. Its rich, silky texture is traditionally served with eggs, asparagus, vegetables, and fish.",
   "category": "Continental",
   "time": "20 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/hollandaise-sauce.jpg",
   "ingredients": [
     {
-      "title": "For the Hollandaise Sauce",
+      "title": "For the Hollandaise",
       "items": [
-        "Egg yolks – 3",
-        "Warm clarified butter – 150 g (⅔ cup)",
-        "Fresh lemon juice (or white wine vinegar reduction) – 1 tbsp",
-        "Salt – to taste",
-        "Cayenne pepper or white pepper – a pinch"
+        "3 pasteurized egg yolks",
+        "1 tbsp fresh lemon juice",
+        "150 g unsalted butter, melted and kept warm",
+        "A pinch of salt",
+        "A pinch of cayenne or white pepper",
+        "1–2 tsp warm water, as needed"
       ]
     }
   ],
   "instruction": [
     {
-      "title": "Step 1 – Preparing the Bain-Marie",
+      "title": "Set Up the Bain-Marie",
       "steps": [
-        "Fill a saucepan with a small amount of water and bring it to a gentle simmer.",
-        "Place the egg yolks and lemon juice in a heatproof stainless-steel bowl over the bain-marie, ensuring the bowl does not touch the simmering water."
+        "Bring a small amount of water to a gentle simmer in a saucepan.",
+        "Place the pasteurized egg yolks and lemon juice in a heatproof bowl. Set it over the pan, ensuring the base of the bowl does not touch the water."
       ]
     },
     {
-      "title": "Step 2 – Whisking the Egg Yolks",
+      "title": "Whisk the Egg Yolks",
       "steps": [
-        "Whisk the egg yolk mixture continuously until it becomes pale, thick, and forms ribbons.",
-        "Remove the bowl from direct heat once the desired consistency is reached."
+        "Whisk continuously over the gentle steam until the yolks become pale, thick, and form ribbons.",
+        "If the bowl becomes too hot or the yolks begin to look grainy, lift it off the pan and continue whisking away from the heat."
       ]
     },
     {
-      "title": "Step 3 – Creating the Emulsion",
+      "title": "Build the Emulsion",
       "steps": [
-        "Slowly drizzle in the warm clarified butter while whisking constantly.",
-        "Continue whisking until the sauce becomes thick, glossy, and silky with a stable emulsion."
+        "Remove the bowl from the heat. Add the warm melted butter a few drops at a time while whisking constantly.",
+        "Once the emulsion begins to thicken, continue adding the butter in a slow, steady stream.",
+        "Whisk until the sauce is thick, smooth, and glossy."
       ]
     },
     {
-      "title": "Step 4 – Seasoning & Finishing",
+      "title": "Season and Serve",
       "steps": [
-        "Season with salt and a pinch of cayenne pepper or white pepper.",
-        "Adjust the acidity with additional lemon juice if desired.",
-        "Serve immediately or keep warm over lukewarm water, avoiding excessive heat to prevent the sauce from splitting."
+        "Season with salt and cayenne or white pepper.",
+        "Adjust the acidity with a little more lemon juice. If the sauce is too thick, whisk in warm water a teaspoon at a time.",
+        "Serve promptly. Do not hold the sauce at room temperature for an extended period or attempt to reheat it rapidly."
       ]
     }
   ],
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve over Eggs Benedict for a classic brunch dish.",
-      "Pair with steamed asparagus, broccoli, or other tender vegetables.",
-      "Drizzle over poached or grilled fish.",
-      "Use as the base for Béarnaise, Mousseline, or Maltaise sauces."
+      "Spoon over Eggs Benedict or poached eggs.",
+      "Serve with steamed asparagus, broccoli, or green beans.",
+      "Pair with poached fish or grilled vegetables.",
+      "Use as the base for Béarnaise, Mousseline, or Maltaise sauce variations."
     ]
   },
   "chefTips": [
-    "Maintain gentle heat throughout the process to avoid scrambling the egg yolks.",
-    "Add the clarified butter slowly to achieve a smooth and stable emulsion.",
-    "If the sauce becomes too thick, whisk in a teaspoon of warm water to loosen it.",
-    "Serve immediately for the best texture and flavor, as Hollandaise does not reheat well.",
-    "Avoid overheating the finished sauce, as excessive heat can cause it to split."
+    "Use pasteurized egg yolks because the sauce is not cooked to a firm set.",
+    "Add the butter slowly at first to establish a stable emulsion.",
+    "Keep the heat gentle; excessive heat can scramble the yolks or split the sauce.",
+    "Serve soon after making for the best texture and food safety."
   ]
 }

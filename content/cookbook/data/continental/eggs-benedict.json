@@ -1,106 +1,97 @@
 {
   "id": "308",
   "title": "Eggs Benedict",
-  "description": "Eggs Benedict is a classic continental breakfast featuring toasted English muffins topped with Canadian bacon, perfectly poached eggs, and silky Hollandaise sauce. This elegant brunch favorite is finished with refined garnishes for a restaurant-quality presentation.",
-
+  "description": "Toasted English muffin halves are topped with warm Canadian bacon, softly poached eggs, and a rich lemon Hollandaise. Serve immediately for a classic brunch dish.",
   "category": "Continental",
   "time": "35 min",
-  "difficulty": "Advanced",
+  "difficulty": "Medium",
   "image": "assets/images/continental/eggs-benedict.jpg",
-
   "ingredients": [
     {
-      "title": "For the Hollandaise Sauce",
+      "title": "For the Hollandaise",
       "items": [
-        "3 large egg yolks",
+        "3 pasteurized egg yolks",
         "1 tbsp fresh lemon juice",
-        "½ cup (115 g) unsalted butter, melted and warm",
-        "Pinch of cayenne pepper or white pepper",
-        "Salt to taste",
-        "(Optional) ½ tsp white wine vinegar reduction for extra depth"
+        "115 g unsalted butter, melted and warm",
+        "A pinch of cayenne or white pepper",
+        "Salt, to taste",
+        "1–2 tsp warm water, as needed to adjust consistency"
       ]
     },
     {
       "title": "For the Poached Eggs",
       "items": [
-        "4 large eggs (fresh, cold)",
-        "1 tbsp white vinegar",
-        "1 liter water"
+        "4 large fresh eggs",
+        "1 tbsp white vinegar, optional",
+        "1 litre water"
       ]
     },
     {
       "title": "For the Base",
       "items": [
-        "2 English muffins, halved and lightly toasted",
-        "4 slices Canadian bacon or smoked ham (alternatively, pancetta or prosciutto)",
-        "Butter for toasting"
+        "2 English muffins, split and toasted",
+        "4 slices Canadian bacon or cooked ham",
+        "A little butter, for the muffins"
       ]
     },
     {
-      "title": "For Garnish (Restaurant Touch)",
+      "title": "For Garnish",
       "items": [
-        "Microgreens or chervil sprigs",
-        "Paprika dust or lemon zest",
-        "A drizzle of truffle oil (optional, for luxury plating)"
+        "Chopped chives or parsley",
+        "A light dusting of paprika",
+        "Microgreens, optional"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "1. Make the Hollandaise",
+      "title": "Make the Hollandaise",
       "steps": [
-        "In a stainless-steel bowl, whisk egg yolks and lemon juice until pale and slightly thickened.",
-        "Place the bowl over a pot of simmering water (bain-marie). The bottom should not touch the water.",
-        "Whisk constantly while slowly drizzling in the warm melted butter.",
-        "Continue whisking until the sauce is thick, smooth, and glossy.",
-        "Add salt, white pepper, and a touch of cayenne.",
-        "Keep warm (around 55–60°C / 130–140°F) until service.",
-        "Chef's Tip: If the sauce thickens too much, whisk in 1 tsp of warm water to loosen it."
+        "Place the pasteurized egg yolks and lemon juice in a heatproof bowl.",
+        "Set the bowl over a saucepan of gently simmering water, ensuring the base does not touch the water. Whisk continuously until the yolks are pale and thick.",
+        "Remove the bowl from the heat. Slowly drizzle in the warm melted butter while whisking constantly, starting with a few drops at a time.",
+        "Whisk until smooth and glossy. Season with salt and cayenne or white pepper. Add a teaspoon of warm water if the sauce is too thick.",
+        "Use promptly. Keep the sauce gently warm only while assembling; do not leave it standing at room temperature."
       ]
     },
     {
-      "title": "2. Poach the Eggs",
+      "title": "Poach the Eggs",
       "steps": [
-        "Bring water and vinegar to a gentle simmer (not a boil).",
-        "Crack each egg into a small bowl.",
-        "Swirl the water to create a vortex and slide in one egg at a time.",
-        "Poach for 2½–3 minutes for a soft center.",
-        "Remove with a slotted spoon, drain on a paper towel, and trim edges neatly for clean presentation.",
-        "Chef's Tip: Use only very fresh eggs—the whites will hold shape beautifully."
+        "Fill a wide saucepan with the water and bring it to a gentle simmer. Add vinegar if using.",
+        "Crack each egg into a separate small cup. Stir the water gently to create a slight movement, not a strong whirlpool.",
+        "Slide the eggs into the water one at a time, leaving space between them. Poach for about 3–4 minutes for set whites and soft yolks.",
+        "Lift out with a slotted spoon and drain on a clean towel. Trim wispy edges if desired."
       ]
     },
     {
-      "title": "3. Prepare the Base",
+      "title": "Prepare the Muffins and Bacon",
       "steps": [
-        "Toast English muffins until golden brown.",
-        "Lightly butter each half.",
-        "Pan-sear or warm the Canadian bacon until slightly caramelized."
+        "Toast the English muffin halves until golden and lightly butter them.",
+        "Warm the Canadian bacon or cooked ham in a skillet until hot."
       ]
     },
     {
-      "title": "4. Assemble the Dish",
+      "title": "Assemble and Serve",
       "steps": [
-        "On each plate, place two muffin halves.",
-        "Top each with a slice of bacon, then a poached egg.",
-        "Spoon warm Hollandaise generously over the top.",
-        "Garnish with microgreens, a dusting of paprika, and a drizzle of truffle oil for an elegant finish."
+        "Place two muffin halves on each plate and top each with a slice of warm bacon.",
+        "Set one poached egg on each muffin half.",
+        "Spoon Hollandaise over the eggs and finish with chives or parsley and a light dusting of paprika.",
+        "Serve immediately with sautéed asparagus or a small green salad."
       ]
     }
   ],
-
   "servingSuggestions": {
-    "title": "Suggested Pairing",
+    "title": "Serving Suggestions",
     "items": [
-      "Drink: Classic Mimosa or a crisp Sauvignon Blanc.",
-      "Side: Sautéed asparagus tips or truffled potato rösti."
+      "Serve with sautéed asparagus, spinach, or grilled tomatoes.",
+      "Add a small green salad or crisp potato rösti.",
+      "Serve immediately while the eggs and Hollandaise are warm."
     ]
   },
-
   "chefTips": [
-    "Serve on a pre-warmed white porcelain plate.",
-    "Spoon the sauce in a controlled pour — don't drown the egg.",
-    "Add a few dots of chive oil or balsamic glaze on the side for visual contrast.",
-    "A small salad of baby greens dressed with lemon vinaigrette pairs beautifully."
+    "Use very fresh eggs for poaching; the whites hold together more neatly.",
+    "Use pasteurized egg yolks for Hollandaise because the yolks are only gently heated.",
+    "Keep the Hollandaise warm, not hot, and make it close to serving time.",
+    "If the sauce becomes too thick, whisk in warm water a teaspoon at a time."
   ]
 }

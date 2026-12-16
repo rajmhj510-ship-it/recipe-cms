@@ -1,86 +1,70 @@
 {
   "id": "311",
-  "title": "Hash Brown Potato",
-  "description": "Hash Brown Potato is a classic continental breakfast side made from grated potatoes cooked until perfectly golden and crisp on the outside while remaining tender inside. This professional restaurant-style method produces a beautifully lacy crust with exceptional texture and flavor.",
-
+  "title": "Hash Brown Potatoes",
+  "description": "Grated potatoes are squeezed dry, seasoned simply, and pan-fried until the outside is crisp and golden and the centre is tender. Serve hot as a breakfast side or as a base for eggs and smoked fish.",
   "category": "Continental",
   "time": "35 min",
-  "difficulty": "Medium",
+  "difficulty": "Easy",
   "image": "assets/images/continental/hash-brown-potato.jpg",
-
   "ingredients": [
     {
-      "title": "Ingredients (Serves 4)",
+      "title": "For the Hash Browns",
       "items": [
-        "4 medium Russet potatoes (starchy variety, ~600 g)",
-        "2 tbsp clarified butter (or unsalted butter + oil mix for flavor & stability)",
-        "2 tbsp neutral oil (canola, sunflower, or grapeseed)",
-        "1 small shallot, very finely minced (optional, for aromatic depth)",
-        "1 tsp fine sea salt",
+        "600 g starchy potatoes, such as Russet",
+        "2 tbsp neutral oil",
+        "2 tbsp clarified butter or unsalted butter",
+        "1 small shallot, finely minced, optional",
+        "1 tsp fine salt, or to taste",
         "½ tsp freshly ground black pepper",
-        "1 tsp fresh chives or parsley, finely chopped (for garnish)"
+        "1 tbsp chopped chives or parsley, for garnish"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "1. Prep the Potatoes",
+      "title": "Grate and Dry the Potatoes",
       "steps": [
         "Peel the potatoes and grate them on the large holes of a box grater.",
-        "Immediately rinse the grated potatoes in ice-cold water until the water runs clear (this removes excess starch and prevents gumminess).",
-        "Drain and squeeze out moisture thoroughly using a clean kitchen towel or cheesecloth—dryness is key to crispness."
+        "Rinse the grated potato briefly in cold water to remove loose surface starch, then drain very well.",
+        "Place the grated potato in a clean tea towel and squeeze firmly until as much moisture as possible has been removed. Dry potatoes brown more effectively."
       ]
     },
     {
-      "title": "2. Par-Cook (for Extra Crispness)",
+      "title": "Season and Shape",
       "steps": [
-        "Place the squeezed potatoes in a bowl and cover with boiling water for 1–2 minutes.",
-        "Drain and chill in ice water, then squeeze dry again.",
-        "This step gelatinizes starch slightly, giving a restaurant-style crust."
+        "Place the dried potato in a bowl and mix with the salt, pepper, and shallot if using.",
+        "Divide into four portions and shape into loose patties about 1–1.5 cm thick. Do not compact them too tightly."
       ]
     },
     {
-      "title": "3. Season & Bind",
+      "title": "Pan-Fry Until Crisp",
       "steps": [
-        "Mix the potatoes with a little salt, pepper, and optional shallots.",
-        "Optional: Add 1 tbsp flour or 1 lightly beaten egg if you want a more uniform patty, but purists use only potatoes."
+        "Heat the oil and butter in a wide nonstick or well-seasoned skillet over medium heat.",
+        "Add the patties, leaving space between them. Press gently with a spatula to make even contact with the pan.",
+        "Cook for about 5–7 minutes on the first side without moving them, until deep golden and crisp.",
+        "Turn carefully and cook for another 5–7 minutes until the second side is golden and the centre is tender. Lower the heat if the outside browns too quickly."
       ]
     },
     {
-      "title": "4. Cook",
+      "title": "Finish and Serve",
       "steps": [
-        "Heat a non-stick pan or cast-iron skillet over medium heat.",
-        "Add butter and oil mixture.",
-        "Spread a thin, even layer of potatoes (about ½ inch thick) and gently press with a spatula.",
-        "Cook slowly for 6–8 minutes per side, resisting the urge to flip too early.",
-        "The exterior should be golden brown, crisp, and lacy, while the inside remains tender."
-      ]
-    },
-    {
-      "title": "5. Finish & Plate",
-      "steps": [
-        "Transfer to a paper towel briefly to remove excess oil.",
-        "Plate as a round or square portion, garnish with fresh chives or parsley.",
-        "Serve hot."
+        "Transfer to a wire rack or paper towel briefly to remove excess oil.",
+        "Garnish with chives or parsley and serve hot."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Breakfast Plate: With poached eggs, smoked salmon, or classic English breakfast elements.",
-      "Fine Dining: As a crisp potato base for seared beef medallions or grilled fish.",
-      "Garnish Upgrade: Top with crème fraîche and caviar for a luxurious touch."
+      "Serve with fried or poached eggs and grilled tomatoes.",
+      "Top with smoked salmon and a spoonful of crème fraîche.",
+      "Use as a crisp potato side for grilled fish or steak."
     ]
   },
-
   "chefTips": [
-    "Immediately rinse the grated potatoes in ice-cold water until the water runs clear (this removes excess starch and prevents gumminess).",
-    "Drain and squeeze out moisture thoroughly using a clean kitchen towel or cheesecloth—dryness is key to crispness.",
-    "This step gelatinizes starch slightly, giving a restaurant-style crust.",
-    "Cook slowly for 6–8 minutes per side, resisting the urge to flip too early.",
-    "The exterior should be golden brown, crisp, and lacy, while the inside remains tender."
+    "Squeeze out as much moisture as possible before frying; wet potatoes steam rather than crisp.",
+    "Avoid adding egg or flour unless you specifically want a firmer, bound potato cake.",
+    "Do not crowd the pan. Cook in batches if necessary so the oil temperature stays steady.",
+    "Turn only once the first side has formed a firm golden crust."
   ]
 }
