@@ -1,99 +1,95 @@
 {
   "id": "379",
   "title": "Chicken Soup",
-  "description": "A classic Continental chicken soup made with a clear homemade stock, tender shredded chicken, and delicate vegetables. Light, refined, and perfect as a comforting starter or light main course.",
-
+  "description": "A comforting clear chicken soup made with a gently simmered homemade stock, tender shredded chicken, and finely diced vegetables. A little white wine and cream are optional finishes for a richer Continental-style bowl.",
   "category": "Continental",
   "time": "95 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/chicken-soup.jpg",
-
   "ingredients": [
     {
-      "title": "For the Chicken Stock (Base)",
+      "title": "For the Chicken Stock",
       "items": [
-        "Whole chicken – 1 (about 1.2 kg), cut into pieces",
-        "Cold water – 2 L",
-        "Large onion – 1, halved (leave skin on for color)",
-        "Carrots – 2, roughly chopped",
-        "Celery stalks – 2, roughly chopped",
-        "Leek – 1, cleaned and sliced",
-        "Garlic cloves – 4, crushed",
-        "Whole peppercorns – 6–8",
-        "Bay leaves – 2",
-        "Fresh thyme – 2 sprigs",
-        "Parsley stems – 1 small bunch",
-        "Salt – to taste"
+        "1.2 kg bone-in chicken pieces, such as backs, wings, or thighs",
+        "2 litres cold water",
+        "1 large onion, quartered",
+        "2 carrots, roughly chopped",
+        "2 celery stalks, roughly chopped",
+        "1 leek, cleaned and sliced",
+        "2 garlic cloves, lightly crushed",
+        "6–8 whole black peppercorns",
+        "2 bay leaves",
+        "2 sprigs fresh thyme",
+        "A small handful of parsley stems"
       ]
     },
     {
       "title": "For the Soup",
       "items": [
-        "Unsalted butter – 1 tbsp",
-        "Olive oil – 1 tbsp",
-        "Small onion – 1, finely diced",
-        "Medium carrot – 1, finely diced",
-        "Celery stalk – 1, finely diced",
-        "Leek (white part) – 1, finely sliced",
-        "All-purpose flour – 1 tbsp (optional, for slight thickening)",
-        "Clarified chicken stock – 500 ml",
-        "Cooked shredded chicken breast – 200 g",
-        "Dry white wine – 100 ml (optional but adds refinement)",
-        "Cream – 1 tbsp (optional, for Continental richness)",
-        "Salt and white pepper – to taste",
-        "Fresh parsley or chives – finely chopped (for garnish)"
+        "1 tbsp unsalted butter",
+        "1 tbsp olive oil",
+        "1 small onion, finely diced",
+        "1 medium carrot, finely diced",
+        "1 celery stalk, finely diced",
+        "½ leek, white part only, finely sliced",
+        "500 ml strained chicken stock, plus extra as needed",
+        "200 g cooked chicken, shredded and checked for bones",
+        "100 ml dry white wine, optional",
+        "1 tbsp all-purpose flour, optional for a slightly thicker soup",
+        "1 tbsp cream, optional",
+        "Salt and white pepper, to taste",
+        "2 tbsp chopped parsley or chives"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Prepare the Chicken Stock",
+      "title": "Make the Chicken Stock",
       "steps": [
-        "Combine chicken, cold water, and all aromatics in a large stockpot.",
-        "Bring to a gentle simmer — never a rolling boil (this keeps the stock clear).",
-        "Skim foam frequently for the first 15 minutes.",
-        "Simmer uncovered for about 1 hour.",
-        "Strain through a fine sieve or muslin cloth.",
-        "Skim any fat off the surface. Set aside or refrigerate overnight for clarity."
+        "Place the chicken pieces in a stockpot and cover with the cold water. Bring slowly to a gentle simmer and skim the surface during the first 10–15 minutes.",
+        "Add the onion, carrots, celery, leek, garlic, peppercorns, bay leaves, thyme, and parsley stems.",
+        "Maintain a gentle simmer for about 45–60 minutes, until the chicken meat is cooked through. Check the thickest piece with a food thermometer; it must reach 74°C (165°F).",
+        "Remove the chicken pieces with tongs. When cool enough to handle, remove the meat, discard skin and bones, and reserve about 200 g for the soup. Return the bones to the pot and simmer the stock for another 20–30 minutes.",
+        "Strain the stock through a fine sieve. Skim excess fat from the surface."
       ]
     },
     {
-      "title": "Step 2 – Make the Soup Base",
+      "title": "Prepare the Soup Vegetables",
       "steps": [
-        "In a heavy-bottomed pot, heat butter and olive oil over medium-low heat.",
-        "Add diced onion, carrot, celery, and leek — sweat gently until translucent (no browning).",
-        "Stir in flour (if using) and cook for 1 minute to form a light roux.",
-        "Deglaze with white wine; reduce by half.",
-        "Add hot clarified stock and simmer 10–15 minutes until vegetables are tender.",
-        "Stir in shredded chicken and cream (optional).",
-        "Season with salt and white pepper."
+        "Heat the butter and olive oil in a clean saucepan over medium-low heat.",
+        "Add the diced onion, carrot, celery, and leek. Sweat gently for 5–7 minutes until softened without browning.",
+        "If using flour, stir it through the vegetables and cook for 1 minute."
       ]
     },
     {
-      "title": "Step 3 – To Serve",
+      "title": "Finish the Soup",
       "steps": [
-        "Ladle into pre-warmed soup bowls.",
-        "Garnish lightly with chopped parsley or chives.",
-        "Serve with toasted baguette slices or buttered brioche croutons."
+        "Add the white wine if using and simmer until reduced by about half.",
+        "Pour in 500 ml of the strained hot chicken stock, whisking if flour was added. Simmer for 10–15 minutes until the vegetables are tender.",
+        "Stir in the reserved shredded chicken and heat until piping hot. Add more stock if a lighter consistency is preferred.",
+        "Stir in the cream if using. Season with salt and white pepper, then remove from the heat."
+      ]
+    },
+    {
+      "title": "Serve",
+      "steps": [
+        "Ladle into warmed bowls and garnish with parsley or chives.",
+        "Serve with toasted baguette slices or croutons."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve hot with toasted baguette slices.",
-      "Pair with buttered brioche croutons.",
-      "Enjoy as a light main course or elegant starter."
+      "Serve hot with toasted baguette slices or crisp croutons.",
+      "Offer extra chopped parsley or chives at the table.",
+      "For a heartier bowl, add cooked noodles or small pasta shapes."
     ]
   },
-
   "chefTips": [
-    "A crystal-clear stock is the hallmark of a professional Continental soup.",
-    "Clarity and depth of flavor define Continental soups — avoid over-seasoning.",
-    "Use fresh herbs only; dried herbs dull the refined flavor profile.",
-    "A dash of sherry or white wine before serving adds sophistication.",
-    "For a luxury variant, add a poached quail egg or a few drops of truffle oil just before serving."
+    "Keep the stock at a gentle simmer rather than a rolling boil for a cleaner result.",
+    "Remove the chicken once it reaches 74°C (165°F); simmering the meat for the full stock time can make it dry.",
+    "Check carefully for small bones when removing meat from the cooked chicken pieces.",
+    "Cool leftover soup promptly in shallow containers and refrigerate within 2 hours."
   ]
 }
