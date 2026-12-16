@@ -2,41 +2,38 @@
   "id": "234",
   "title": "Chinese Cucumber Salad",
   "description": "Chinese Cucumber Salad is a refreshing Sichuan-style cold dish made with smashed cucumbers tossed in a bright, aromatic dressing of fresh garlic, light soy sauce, Chinese black vinegar, sesame oil, sugar, and chili oil. The smashed cucumber technique creates a rustic texture with plenty of cracks for the savory, tangy, and spicy dressing to cling to.",
-
   "category": "Chinese",
   "time": "30 min",
   "difficulty": "Easy",
   "image": "assets/images/chinese/chinese-cucumber-salad.jpg",
-
   "ingredients": [
     {
       "title": "For the Cucumbers",
       "items": [
-        "Kirby or English cucumbers – 2 large",
-        "Salt – 1–2 tsp"
+        "2 large Kirby or English cucumbers",
+        "1–2 tsp salt"
       ]
     },
     {
       "title": "For the Dressing",
       "items": [
-        "Garlic – 2 cloves, finely minced",
-        "Light soy sauce – 1 tbsp",
-        "Chinese black vinegar – 1 tsp (or rice vinegar)",
-        "Sesame oil – 1 tsp",
-        "Sugar – 1 tsp",
-        "Chili oil – ½ tsp, adjusted to taste"
+        "2 garlic cloves, finely minced",
+        "1 tbsp light soy sauce",
+        "1 tsp Chinese black vinegar (or rice vinegar)",
+        "1 tsp sesame oil",
+        "1 tsp sugar",
+        "½ tsp chili oil (adjust to taste)"
       ]
     },
     {
       "title": "For Garnish",
       "items": [
-        "Toasted sesame seeds – 1 tsp",
-        "Fresh cilantro – optional",
-        "Scallions – optional, chopped"
+        "1 tsp toasted sesame seeds",
+        "Fresh cilantro (optional)",
+        "Chopped scallions (optional)"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Cucumbers",
@@ -77,7 +74,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -86,7 +82,6 @@
       "Serve on a chilled shallow plate and garnish immediately before serving for a professional presentation."
     ]
   },
-
   "chefTips": [
     "Smashing the cucumbers instead of thinly slicing them creates a rustic texture and provides more surface area for the dressing to cling to.",
     "Taste the dressing before combining and adjust the sweetness, saltiness, acidity, and heat for a balanced flavor.",
