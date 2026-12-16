@@ -2,51 +2,48 @@
   "id": "1002",
   "title": "Chicken Manchow Soup",
   "description": "Chicken Manchow Soup is a bold Indo-Chinese restaurant-style soup combining tender chicken, finely chopped vegetables, aromatic garlic, ginger, green chilies, soy sauce, and chili sauce in a rich chicken broth. Lightly thickened for a silky texture and finished with crispy fried noodles, garlic, and chicken, it delivers a satisfying contrast of heat, crunch, and savory depth.",
-
   "category": "Indo-Chinese",
   "time": "35 min",
   "difficulty": "Medium",
   "image": "assets/images/indo-chinese/chicken-manchow-soup.jpg",
-
   "ingredients": [
     {
       "title": "For the Soup Base",
       "items": [
-        "Garlic – 1 tbsp, finely chopped",
-        "Ginger – 1 tbsp, finely chopped",
-        "Green chilies – 2–3, finely chopped",
-        "Onion – 1 medium, finely chopped",
-        "Cabbage – 1 cup, finely shredded",
-        "Carrot – ½ cup, julienned",
-        "Bell peppers – ½ cup, finely chopped",
-        "Mushrooms – ½ cup, finely chopped (optional)",
-        "Spring onions – 3–4, white and green parts separated",
-        "Cooked chicken – 1 cup, shredded or finely diced",
-        "Chicken stock – 4 cups",
-        "Soy sauce – 2 tbsp",
-        "Chili sauce – 1 tbsp",
-        "Black pepper powder – 1 tsp",
-        "Salt – to taste",
-        "Cornstarch – 1 tbsp",
-        "Water – 2 tbsp"
+        "1 tbsp garlic, finely chopped",
+        "1 tbsp ginger, finely chopped",
+        "2–3 green chilies, finely chopped",
+        "1 medium onion, finely chopped",
+        "1 cup cabbage, finely shredded",
+        "½ cup carrot, julienned",
+        "½ cup bell peppers, finely chopped",
+        "½ cup mushrooms, finely chopped (optional)",
+        "3–4 spring onions, white and green parts separated",
+        "1 cup cooked chicken, shredded or finely diced",
+        "4 cups chicken stock",
+        "2 tbsp soy sauce",
+        "1 tbsp chili sauce",
+        "1 tsp black pepper powder",
+        "Salt, to taste",
+        "1 tbsp cornstarch",
+        "2 tbsp water"
       ]
     },
     {
       "title": "For Crispy Garlic & Chicken Garnish",
       "items": [
-        "Garlic – 2 cloves, finely sliced",
-        "Oil – 1 tbsp",
-        "Chicken breast – 2–3 small pieces, lightly fried or sautéed"
+        "2 garlic cloves, finely sliced",
+        "1 tbsp oil",
+        "2–3 small pieces of chicken breast, lightly fried or sautéed"
       ]
     },
     {
       "title": "For the Fried Noodle Garnish",
       "items": [
-        "Thin crispy fried noodles – ½ cup"
+        "½ cup thin, crispy fried noodles"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Vegetables & Chicken",
@@ -115,7 +112,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -125,7 +121,6 @@
       "Offer additional chili sauce or chili oil on the side for guests who prefer extra heat."
     ]
   },
-
   "chefTips": [
     "Keep the vegetables slightly crunchy rather than fully soft for the characteristic Manchow Soup texture.",
     "Use homemade chicken stock whenever possible for greater depth and richness.",
