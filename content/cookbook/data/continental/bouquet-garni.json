@@ -1,49 +1,54 @@
 {
   "id": "384",
   "title": "Bouquet Garni",
-  "description": "A classic French bundle of aromatic herbs used to infuse stocks, soups, sauces, and stews with subtle herbal flavor before being removed prior to serving.",
-
+  "description": "Bouquet garni is a classic French bundle of herbs used to gently flavor stocks, soups, sauces, braises, and stews. The bundle is removed before serving, leaving the liquid aromatic without loose herb pieces.",
   "category": "Continental",
   "time": "5 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/bouquet-garni.jpg",
-
   "ingredients": [
     {
       "title": "Classic Bouquet Garni",
       "items": [
-        "Bay leaf – 1",
-        "Fresh thyme – 2–3 sprigs",
-        "Parsley stems – 4–5",
-        "Leek – 1 small piece (optional)",
-        "Celery – 1 small stalk (optional)",
-        "Fresh rosemary – 1 small sprig (optional)"
+        "1 bay leaf",
+        "3–4 fresh thyme sprigs",
+        "4–5 parsley stems",
+        "1 small rosemary sprig, optional",
+        "1 small piece of leek or celery, optional",
+        "A length of kitchen twine, or a small piece of cheesecloth and kitchen twine"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Prepare the Bouquet Garni",
+      "title": "Assemble the Herb Bundle",
       "steps": [
-        "Gather the bay leaf, thyme, parsley stems, and any optional herbs or vegetables.",
-        "Tie the herbs together securely with kitchen twine, or wrap them in cheesecloth and tie into a compact bundle."
+        "Rinse the herbs and pat them dry. Trim the leek or celery, if using.",
+        "Place the bay leaf, thyme, parsley stems, and optional herbs together. Tie them securely with kitchen twine.",
+        "If the herbs are loose or finely chopped, place them in cheesecloth and tie it into a secure sachet. Leave enough twine to retrieve the bundle easily."
       ]
     },
     {
-      "title": "Step 2 – Use in Cooking",
+      "title": "Infuse and Remove",
       "steps": [
-        "Add the bouquet garni to stocks, soups, sauces, braises, or stews at the beginning of cooking.",
-        "Allow it to simmer gently, releasing its aromatic flavors throughout the cooking process.",
-        "Remove and discard the bouquet garni before serving."
+        "Add the bundle to stock, soup, sauce, or a braise while the liquid is beginning to simmer.",
+        "Simmer gently so the herbs infuse the liquid without breaking apart.",
+        "Remove the bundle with tongs before serving and discard it."
       ]
     }
   ],
-
+  "servingSuggestions": {
+    "title": "How to Use It",
+    "items": [
+      "Add to chicken, beef, or vegetable stock during simmering.",
+      "Use in soups, tomato sauces, braises, and slow-cooked stews.",
+      "Choose herbs to suit the dish; a lighter fish stock may need a smaller, milder bundle."
+    ]
+  },
   "chefTips": [
-    "Use fresh herbs whenever possible for the best aroma and flavor.",
-    "Parsley stems are highly aromatic and should always be included.",
-    "Customize the bouquet with rosemary, tarragon, savory, or leek depending on the dish.",
-    "Always remove the bouquet garni before serving."
+    "Parsley stems are useful because they hold together well and add a fresh herbal note, but the exact combination is flexible.",
+    "Avoid tying the bundle too tightly around the herbs; hot liquid should be able to circulate through it.",
+    "Use a sachet for peppercorns, cloves, or other small whole spices so they can be removed easily.",
+    "Always remove the bundle before serving to avoid an unpleasant mouthful of tough herbs or bay leaf."
   ]
 }
