@@ -5,7 +5,6 @@
   "time": "35 mins",
   "difficulty": "Medium",
   "image": "assets/images/chinese/vegetable-manchurian.jpg",
-
   "ingredients": [
     {
       "title": "Manchurian Balls",
@@ -18,8 +17,8 @@
         "2 tbsp cornflour",
         "1–2 green chilies, finely chopped (optional)",
         "1 tsp ginger-garlic paste",
-        "Salt & pepper to taste",
-        "Oil for deep frying"
+        "Salt and pepper, to taste",
+        "Oil, for deep-frying"
       ]
     },
     {
@@ -36,18 +35,17 @@
         "1 tsp vinegar",
         "½–1 cup vegetable stock or water",
         "1–2 tsp cornflour slurry (1 tsp cornflour + 2 tbsp water)",
-        "Salt & pepper to taste"
+        "Salt and pepper, to taste"
       ]
     },
     {
       "title": "Garnish",
       "items": [
         "Spring onion greens",
-        "Optional: few drops sesame oil"
+        "A few drops of sesame oil (optional)"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "1. Prepare Manchurian Balls",
@@ -80,7 +78,6 @@
       ]
     }
   ],
-
   "chefTips": [
     "Do not overmix vegetables or balls will become dense.",
     "Keep oil medium-hot for crispy texture.",
