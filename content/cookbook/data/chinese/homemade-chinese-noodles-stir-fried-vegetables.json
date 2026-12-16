@@ -4,8 +4,8 @@
   "description": "Homemade Chinese Noodles with Stir-Fried Vegetables combines fresh hand-cut noodles with crisp colorful vegetables tossed in a savory soy and oyster sauce glaze. The noodles are kneaded, rested, rolled, and cut by hand before being quickly stir-fried over high heat for a glossy restaurant-style finish with authentic wok hei.",
 
   "category": "Chinese",
-  "time": "60 min",
-  "difficulty": "Professional",
+  "time": "1 hr 30 min",
+  "difficulty": "Medium",
   "image": "assets/images/chinese/homemade-chinese-noodles-with-stir-fried-vegetables.jpg",
 
   "ingredients": [
@@ -13,7 +13,7 @@
       "title": "For the Homemade Noodles",
       "items": [
         "All-purpose flour – 300 g (2½ cups), high-protein flour preferred",
-        "Water – 120 ml (½ cup), room temperature",
+        "Water – 120–150 ml (½–⅔ cup), room temperature; add gradually as needed",
         "Salt – 1 tsp",
         "Vegetable oil – 1 tsp"
       ]
@@ -58,7 +58,7 @@
       "title": "Step 1 – Making the Noodle Dough",
       "steps": [
         "Combine the flour and salt in a large mixing bowl.",
-        "Gradually add the room-temperature water and vegetable oil while mixing.",
+        "Gradually add 120 ml of the room-temperature water and the vegetable oil while mixing. Add a little more water, as needed, until a firm but workable dough forms; flour absorption varies.",
         "Knead until a dough forms.",
         "Continue kneading for approximately 10 minutes until the dough becomes smooth and elastic.",
         "Cover with a damp cloth and rest the dough for 30 minutes."
@@ -94,7 +94,7 @@
     {
       "title": "Step 5 – Stir-Frying the Vegetables",
       "steps": [
-        "Heat a wok over high heat until very hot and lightly smoking.",
+        "Heat a wok over high heat until very hot and the surface is shimmering; avoid letting oil smoke heavily.",
         "Add the vegetable or peanut oil.",
         "Add garlic and ginger and stir-fry for approximately 10 seconds until fragrant.",
         "Add carrots, red and yellow bell peppers, and shiitake mushrooms.",
