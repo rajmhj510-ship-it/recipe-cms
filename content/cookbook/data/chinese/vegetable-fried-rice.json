@@ -2,56 +2,53 @@
   "id": "231",
   "title": "Vegetable Fried Rice",
   "description": "Vegetable Fried Rice is a classic Chinese-style wok dish made with fluffy, separate grains of jasmine or basmati rice tossed with colorful vegetables, aromatic garlic, ginger, onions, and savory soy sauce. High-heat cooking creates a lightly smoky wok hei character while sesame oil adds a fragrant finish.",
-
   "category": "Chinese",
   "time": "30 min",
   "difficulty": "Medium",
   "image": "assets/images/chinese/vegetable-fried-rice.jpg",
-
   "ingredients": [
     {
       "title": "For the Rice",
       "items": [
-        "Long-grain jasmine rice or basmati rice – 2 cups",
-        "Water – 2½ cups",
-        "Salt – 1 tsp",
-        "Oil – 1 tsp"
+        "2 cups long-grain jasmine rice or basmati rice",
+        "2½ cups water",
+        "1 tsp salt",
+        "1 tsp oil"
       ]
     },
     {
       "title": "For the Vegetables",
       "items": [
-        "Carrot – 1 medium, finely diced",
-        "Peas – ½ cup, fresh or frozen",
-        "Red bell pepper – ½, finely diced",
-        "Green bell pepper – ½, finely diced",
-        "Spring onions (scallions) – 4–5, finely chopped",
-        "Onion – 1 small, finely chopped",
-        "Garlic – 2–3 cloves, minced",
-        "Fresh ginger – 1-inch piece, finely grated"
+        "1 medium carrot, finely diced",
+        "½ cup fresh or frozen peas",
+        "½ red bell pepper, finely diced",
+        "½ green bell pepper, finely diced",
+        "4–5 spring onions (scallions), finely chopped",
+        "1 small onion, finely chopped",
+        "2–3 garlic cloves, minced",
+        "1-inch piece of fresh ginger, finely grated"
       ]
     },
     {
       "title": "For the Sauce & Seasoning",
       "items": [
-        "Soy sauce – 2–3 tbsp (light soy for flavor and dark soy for color)",
-        "Oyster sauce – 1 tbsp (optional)",
-        "White pepper or black pepper – ½ tsp",
-        "Sesame oil – 1 tsp",
-        "Salt – to taste",
-        "Vegetable oil – 2–3 tbsp for frying"
+        "2–3 tbsp soy sauce (light soy for flavor and dark soy for color)",
+        "1 tbsp oyster sauce (optional)",
+        "½ tsp white or black pepper",
+        "1 tsp sesame oil",
+        "Salt, to taste",
+        "2–3 tbsp vegetable oil, for frying"
       ]
     },
     {
       "title": "For Garnish",
       "items": [
-        "Fresh coriander (cilantro) – as needed",
-        "Fried shallots – as needed",
-        "Toasted sesame seeds – as needed"
+        "Fresh coriander (cilantro), as needed",
+        "Fried shallots, as needed",
+        "Toasted sesame seeds, as needed"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Rice",
@@ -106,7 +103,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -115,7 +111,6 @@
       "Garnish with spring onions, fried shallots, toasted sesame seeds, or fresh coriander for extra texture and freshness."
     ]
   },
-
   "chefTips": [
     "Use day-old refrigerated rice whenever possible; cold, dry grains remain separate and prevent soggy fried rice.",
     "Cook over high heat to develop the signature smoky wok hei flavor.",
