@@ -1,104 +1,16 @@
 {
-  "id": "348",
-  "title": "Potato & Leek Soup",
-  "description": "Potato & Leek Soup is a classic Continental soup featuring sweet leeks, tender potatoes, and a rich, velvety broth finished with milk and cream. Smooth, elegant, and comforting, it is ideal as a refined starter served with crispy leek garnish and fresh chives.",
-
-  "category": "Continental",
-  "time": "55 min",
-  "difficulty": "Easy",
-  "image": "assets/images/continental/potato-&-leek-soup.jpg",
-
-  "ingredients": [
-    {
-      "title": "For the Soup Base",
-      "items": [
-        "Leeks (white and light green parts only), finely sliced and washed – 500 g",
-        "Floury potatoes (Yukon Gold / Maris Piper / Desiree), peeled and diced – 400 g",
-        "Medium onion, finely chopped – 1",
-        "Unsalted butter – 50 g",
-        "Extra virgin olive oil – 1 tbsp",
-        "Chicken stock or vegetable stock – 1 L",
-        "Full-fat milk – 250 ml",
-        "Double cream (optional) – 100 ml",
-        "Bay leaf – 1",
-        "Fresh thyme – 2–3 sprigs",
-        "Fine sea salt – to taste",
-        "White pepper – to taste"
-      ]
-    },
-    {
-      "title": "For Garnish",
-      "items": [
-        "Finely snipped chives or chive batons",
-        "Crispy fried leek julienne or potato strings",
-        "Herb oil or truffle oil – a light drizzle (optional)",
-        "Microgreens (optional)"
-      ]
-    }
+  "id":"348","title":"Vichyssoise (Chilled Potato & Leek Soup)","description":"A classic chilled French soup of gently cooked leeks, potatoes, stock, milk, and cream, blended until smooth and served cold with chives. It is a refreshing summer version of the traditional potato-and-leek soup.","category":"Continental","time":"3 hr, including chilling","difficulty":"Easy","image":"assets/images/continental/potato-&-leek-soup.jpg",
+  "ingredients":[
+    {"title":"For the Soup","items":["500 g leeks, white and light-green parts only, cleaned and finely sliced","400 g floury or all-purpose potatoes, peeled and diced","1 medium onion, finely chopped","50 g unsalted butter","1 tbsp olive oil","1 litre chicken or vegetable stock","250 ml whole milk","100 ml heavy cream","1 bay leaf","2–3 sprigs fresh thyme","Salt and white pepper, to taste"]},
+    {"title":"For Garnish","items":["Finely snipped chives","Crème fraîche, optional","A few drops of olive oil","Crispy leek julienne, optional"]}
   ],
-
-  "instruction": [
-    {
-      "title": "Step 1 – Sweat the Aromatics",
-      "steps": [
-        "Heat the butter and olive oil in a heavy-bottomed saucepan over low heat.",
-        "Add the chopped onion and sliced leeks with a pinch of salt.",
-        "Cook gently for 8–10 minutes until softened without allowing any colour to develop."
-      ]
-    },
-    {
-      "title": "Step 2 – Build the Soup",
-      "steps": [
-        "Add the diced potatoes, bay leaf, and thyme.",
-        "Stir well to coat the vegetables in the butter mixture.",
-        "Pour in the hot stock and bring to a gentle simmer.",
-        "Cook for 20–25 minutes until the potatoes are completely tender."
-      ]
-    },
-    {
-      "title": "Step 3 – Blend the Soup",
-      "steps": [
-        "Remove the bay leaf and thyme sprigs.",
-        "Blend the soup using a high-speed blender or immersion blender until completely smooth.",
-        "For an ultra-silky finish, strain through a fine chinois or muslin cloth."
-      ]
-    },
-    {
-      "title": "Step 4 – Finish the Soup",
-      "steps": [
-        "Return the soup to the saucepan over low heat.",
-        "Stir in the milk and gently reheat without boiling.",
-        "Add the cream if using.",
-        "Season with fine sea salt and freshly ground white pepper.",
-        "Adjust the consistency with a little extra warm stock or milk if required."
-      ]
-    },
-    {
-      "title": "Step 5 – Presentation",
-      "steps": [
-        "Ladle the hot soup into pre-warmed shallow bowls.",
-        "Garnish with crispy fried leek julienne or potato strings.",
-        "Sprinkle with finely snipped chives.",
-        "Finish with a drizzle of herb oil or truffle oil and garnish with microgreens if desired.",
-        "Serve immediately."
-      ]
-    }
+  "instruction":[
+    {"title":"Prepare the Leeks","steps":["Trim the root ends and dark green tops. Slice the leeks lengthwise and wash thoroughly between the layers to remove grit.","Cut into thin half-moons and drain well."]},
+    {"title":"Sweat the Vegetables","steps":["Heat the butter and olive oil in a heavy saucepan over low heat.","Add the onion and leeks with a pinch of salt.","Cook gently for 8–10 minutes until soft and translucent without browning."]},
+    {"title":"Simmer the Soup","steps":["Add the diced potatoes, bay leaf, and thyme.","Pour in the stock and bring to a gentle simmer.","Cook for 20–25 minutes until the potatoes are completely tender."]},
+    {"title":"Blend and Enrich","steps":["Remove the bay leaf and thyme sprigs.","Blend briefly with an immersion blender until smooth, avoiding prolonged high-speed blending that can make potato soup gluey.","Stir in the milk and cream. Season with salt and white pepper.","Cool promptly in shallow containers, then cover and refrigerate until thoroughly chilled, at least 2 hours."]},
+    {"title":"Serve Cold","steps":["Stir the chilled soup and check the consistency. Add a little cold milk if it has thickened too much.","Ladle into chilled bowls and garnish with chives, crème fraîche, or crispy leek julienne.","Serve cold and keep refrigerated until serving."]}
   ],
-
-  "servingSuggestions": {
-    "title": "Serving Suggestions",
-    "items": [
-      "Serve hot with warm artisan sourdough and cultured butter.",
-      "Pair with Gruyère gougères or Parmesan crisps for an elegant starter.",
-      "Garnish with crispy leek, fresh chives, and a drizzle of herb or truffle oil for a fine dining presentation."
-    ]
-  },
-
-  "chefTips": [
-    "Sweat the leeks gently without browning to preserve their delicate sweetness and colour.",
-    "Use a high-quality stock for the best depth of flavour.",
-    "Blend while the soup is still hot and strain through a fine chinois for a silky-smooth texture.",
-    "Do not boil after adding the milk and cream to prevent splitting.",
-    "The soup base can be prepared in advance; add the milk, cream, and garnishes just before serving."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve well chilled as a summer starter.","Pair with crusty bread, Gruyère gougères, or Parmesan crisps.","Finish with chives and a little crème fraîche."]},
+  "chefTips":["Wash leeks thoroughly because grit often remains between the layers.","Sweat the leeks gently without browning to preserve their mild sweetness.","Blend only until smooth; overworking potatoes can create a gluey texture.","Cool promptly and keep refrigerated at 4°C (40°F) or below until serving.","This is a chilled soup; do not leave it at room temperature for more than 2 hours."]
 }
