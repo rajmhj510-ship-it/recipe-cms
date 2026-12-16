@@ -6,7 +6,6 @@
   "time": "1 hr 30 min",
   "difficulty": "Medium",
   "image": "/cookbook/images/turkish/adana-kebab.webp",
-
   "ingredients": [
     {
       "title": "Kebab Mixture",
@@ -34,7 +33,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Mixture",
@@ -59,7 +57,7 @@
       "steps": [
         "Prepare a very hot charcoal grill.",
         "Place the kebabs over high heat.",
-        "Grill for approximately 3 to 4 minutes per side.",
+        "Grill for approximately 3 to 4 minutes per side, turning as needed, until the centre of the thickest kebab reaches 71°C (160°F).",
         "Turn frequently enough to cook evenly while developing deep char.",
         "Grill the green peppers and tomatoes alongside the kebabs."
       ]
@@ -83,7 +81,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Traditional Grill Presentation",
     "items": [
@@ -94,7 +91,6 @@
       "Pair with ayran or a fresh Turkish salad."
     ]
   },
-
   "chefTips": [
     "Use lamb with enough natural fat for a juicy kebab.",
     "Traditional tail fat provides exceptional flavor and texture.",
