@@ -1,97 +1,15 @@
 {
-  "id": "365",
-  "title": "Pineapple Gazpacho (Chilled Pineapple and Vegetable Soup)",
-  "description": "A refreshing chilled Continental soup made with fresh pineapple, vegetables, olive oil, and citrus. Served cold with elegant fine-dining garnishes for a bright and tropical appetizer.",
-
-  "category": "Continental",
-  "time": "2 hr 20 min",
-  "difficulty": "Professional",
-  "image": "assets/images/continental/pineapple-gazpacho.jpg",
-
-  "ingredients": [
-    {
-      "title": "Gazpacho Base",
-      "items": [
-        "Fresh ripe pineapple – 500 g (core removed, chopped)",
-        "Yellow bell pepper – 1 medium (chopped)",
-        "Cucumber – 1 small (peeled, deseeded, chopped)",
-        "Celery stalk – 1 (chopped)",
-        "Shallot – 1 small (finely chopped)",
-        "Fresh ginger – 10 g (peeled)",
-        "Garlic – ½ clove (microplaned)",
-        "Lime juice – 30 ml (freshly squeezed)",
-        "Extra virgin olive oil – 40 ml (cold-pressed, fruity profile)",
-        "Rice vinegar or white wine vinegar – 15 ml",
-        "Sea salt – to taste (approx. 3 g)",
-        "White pepper – a pinch",
-        "Ice cubes – a few, to chill during blending"
-      ]
-    },
-    {
-      "title": "For the Garnish (Fine-Dining Presentation)",
-      "items": [
-        "Micro herbs – a mix of basil, coriander, and red amaranth",
-        "Diced pineapple brunoise – 2 tbsp",
-        "Cucumber brunoise – 2 tbsp",
-        "Red chili – finely sliced (optional, for contrast)",
-        "Pickled shallot rings – few pieces",
-        "Olive oil pearls or basil oil – for finish",
-        "Edible flowers – optional, for presentation"
-      ]
-    }
+  "id":"365","title":"Pineapple Gazpacho (Chilled Pineapple and Vegetable Soup)","description":"A refreshing chilled soup inspired by Spanish gazpacho, blending ripe pineapple with cucumber, yellow pepper, celery, ginger, lime, and olive oil. Its balance of sweet fruit, fresh vegetables, and citrus makes a bright summer starter.","category":"Continental","time":"2 hr 20 min, including chilling","difficulty":"Easy","image":"assets/images/continental/pineapple-gazpacho.jpg",
+  "ingredients":[
+    {"title":"For the Gazpacho","items":["500 g ripe pineapple, peeled, cored, and chopped","1 medium yellow bell pepper, chopped","1 small cucumber, peeled and deseeded","1 celery stalk, chopped","1 small shallot, chopped","10 g fresh ginger, peeled and chopped","½ small garlic clove, finely grated","30 ml fresh lime juice","40 ml extra-virgin olive oil","15 ml rice vinegar or white-wine vinegar","½ tsp fine salt, or to taste","A pinch of white pepper"]},
+    {"title":"For the Garnish","items":["2 tbsp finely diced pineapple","2 tbsp finely diced cucumber","A few fresh basil or cilantro leaves","A little red chilli, finely sliced, optional","A drizzle of olive oil"]}
   ],
-
-  "instruction": [
-    {
-      "title": "Step 1 – Prepare the Base",
-      "steps": [
-        "In a blender, combine pineapple, yellow bell pepper, cucumber, celery, shallot, ginger, and garlic.",
-        "Add lime juice, vinegar, olive oil, salt, and pepper.",
-        "Blend until completely smooth — about 2–3 minutes on high speed.",
-        "Add ice cubes while blending to maintain a bright, fresh color and prevent oxidation."
-      ]
-    },
-    {
-      "title": "Step 2 – Refine the Texture",
-      "steps": [
-        "Pass the mixture through a fine chinois or muslin cloth to achieve a silky, velvety texture.",
-        "Adjust seasoning — balance sweetness, acidity, and salinity carefully.",
-        "Aim for a bright, tropical acidity with subtle vegetal depth."
-      ]
-    },
-    {
-      "title": "Step 3 – Chill",
-      "steps": [
-        "Refrigerate for at least 2 hours before serving.",
-        "Serve at 4–6°C for best mouthfeel and aromatic expression."
-      ]
-    },
-    {
-      "title": "Step 4 – Plating (Restaurant-Style Presentation)",
-      "steps": [
-        "Pour the chilled gazpacho into a pre-chilled glass bowl or white rimmed plate.",
-        "Arrange pineapple and cucumber brunoise at the center.",
-        "Add pickled shallot rings and a few micro herbs.",
-        "Drizzle with basil oil or place a few olive oil pearls.",
-        "Garnish with edible flowers for color contrast.",
-        "Optional fine-dining touch: serve with a compressed pineapple cube (vacuum-sealed with lime zest and a hint of chili) or a parmesan tuille on the side for texture."
-      ]
-    }
+  "instruction":[
+    {"title":"Blend the Soup","steps":["Chill the pineapple and vegetables before blending if possible.","Place the pineapple, bell pepper, cucumber, celery, shallot, ginger, and garlic in a blender.","Add the lime juice, vinegar, olive oil, salt, and white pepper.","Blend until completely smooth, working in batches if needed. Do not overfill the blender with liquid."]},
+    {"title":"Adjust the Texture and Seasoning","steps":["For a very smooth soup, pass the mixture through a fine sieve. This is optional.","Taste and adjust the balance of sweetness, acidity, and salt. Add a little more lime juice or vinegar if the pineapple is very sweet.","Do not add ice cubes unless you specifically want to thin the soup; chilling the ingredients first avoids dilution."]},
+    {"title":"Chill","steps":["Transfer the gazpacho to a covered container and refrigerate for at least 2 hours, until thoroughly chilled.","Keep refrigerated at 4°C (40°F) or below until serving.","Stir before serving and taste again, as cold temperatures can mute seasoning."]},
+    {"title":"Serve","steps":["Pour into chilled bowls or small glasses.","Garnish with diced pineapple and cucumber, fresh herbs, and a little olive oil.","Add a few slices of chilli if a gentle heat is desired."]}
   ],
-
-  "servingSuggestions": {
-    "title": "Wine Pairing",
-    "items": [
-      "A chilled Sauvignon Blanc complements the tropical and vegetal notes.",
-      "Albariño is another excellent pairing.",
-      "Serve well chilled as an appetizer or amuse-bouche."
-    ]
-  },
-
-  "chefTips": [
-    "Flavor balance: The key is harmony between pineapple sweetness, cucumber freshness, and citrus-lime acidity.",
-    "Add ice cubes while blending to maintain a bright, fresh color and prevent oxidation.",
-    "Pass the gazpacho through a fine chinois for a silky, restaurant-quality texture.",
-    "Gazpacho base can be stored refrigerated (airtight) for up to 48 hours; stir before serving."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve well chilled as a summer starter or amuse-bouche.","Pair with toasted sourdough or crisp flatbread.","Use small glasses for an appetizer portion or shallow bowls for a light lunch."]},
+  "chefTips":["Use ripe, fragrant pineapple for the best natural sweetness.","Balance the pineapple with enough lime or vinegar so the soup does not taste like a smoothie.","Chill the ingredients before blending instead of adding ice, which can dilute the flavour.","Keep the soup covered and refrigerated; use within 2 days."]
 }
