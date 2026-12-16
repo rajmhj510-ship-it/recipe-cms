@@ -1,110 +1,18 @@
 {
-  "id": "344",
-  "title": "Potato Croquettes",
-  "description": "Potato Croquettes are a classic Continental appetizer made with creamy mashed potatoes, Parmesan cheese, and herbs, coated in crispy panko breadcrumbs and deep-fried until golden brown. Crisp on the outside and soft on the inside, they are perfect with aioli or herb cream sauce.",
-
-  "category": "Continental",
-  "time": "70 min",
-  "difficulty": "Medium",
-  "image": "assets/images/continental/potato-croquettes.jpg",
-
-  "ingredients": [
-    {
-      "title": "For the Croquette Base",
-      "items": [
-        "Starchy potatoes (Yukon Gold / Russet), peeled and boiled – 600 g",
-        "Unsalted butter – 40 g",
-        "Egg yolks – 2",
-        "Parmesan cheese, finely grated – 40 g",
-        "Nutmeg, freshly grated – a pinch (optional)",
-        "Salt – to taste",
-        "White pepper – to taste",
-        "Fresh parsley, finely chopped – 1 tbsp"
-      ]
-    },
-    {
-      "title": "For the Coating",
-      "items": [
-        "All-purpose flour – ½ cup",
-        "Whole eggs, beaten – 2",
-        "Panko breadcrumbs – 1½ cups"
-      ]
-    },
-    {
-      "title": "For Frying",
-      "items": [
-        "Neutral oil (grapeseed, canola, or refined sunflower) – for deep frying"
-      ]
-    },
-    {
-      "title": "For Garnish",
-      "items": [
-        "Microgreens or chervil sprigs",
-        "Truffle oil – a few drops (optional)",
-        "Aioli, saffron mayo, or herb cream sauce"
-      ]
-    }
+  "id":"344","title":"Potato Croquettes","description":"Smooth mashed potatoes are enriched with butter, Parmesan, herbs, and pasteurized egg yolks, shaped into small cylinders, crumbed, and fried until crisp and golden. Serve with aioli or a fresh herb dip.","category":"Continental","time":"70 min","difficulty":"Medium","image":"assets/images/continental/potato-croquettes.jpg",
+  "ingredients":[
+    {"title":"For the Croquette Base","items":["600 g starchy potatoes, peeled and boiled","40 g unsalted butter","2 pasteurized egg yolks","40 g finely grated Parmesan","A pinch of freshly grated nutmeg, optional","Salt and white pepper, to taste","1 tbsp finely chopped fresh parsley"]},
+    {"title":"For the Coating","items":["½ cup all-purpose flour","2 large eggs, beaten","1½ cups panko breadcrumbs"]},
+    {"title":"For Frying","items":["Neutral oil, for deep-frying"]},
+    {"title":"For Serving","items":["Aioli, saffron mayonnaise, or herb sauce","Chopped parsley or chives","Truffle oil, optional"]}
   ],
-
-  "instruction": [
-    {
-      "title": "Step 1 – Prepare the Potato Mixture",
-      "steps": [
-        "Boil potatoes until tender. Drain well and return to the pot over low heat to evaporate excess moisture.",
-        "Pass the potatoes through a ricer or fine sieve until smooth.",
-        "While still warm, fold in butter, Parmesan, egg yolks, nutmeg, salt, white pepper, and parsley.",
-        "Spread the mixture on a tray, cover, and refrigerate for 30–40 minutes until firm."
-      ]
-    },
-    {
-      "title": "Step 2 – Shape the Croquettes",
-      "steps": [
-        "Using cold hands or a piping bag, form the mixture into cylinders or quenelle shapes (about 30–35 g each).",
-        "Place on a tray and refrigerate for another 15 minutes."
-      ]
-    },
-    {
-      "title": "Step 3 – Coat the Croquettes",
-      "steps": [
-        "Roll each croquette in flour and shake off the excess.",
-        "Dip into the beaten eggs.",
-        "Coat evenly with panko breadcrumbs.",
-        "For an extra crispy finish, repeat the egg and breadcrumb coating."
-      ]
-    },
-    {
-      "title": "Step 4 – Fry",
-      "steps": [
-        "Heat the oil to 175–180°C (350–355°F).",
-        "Fry the croquettes in small batches for about 3 minutes until golden brown and crisp.",
-        "Drain on paper towels or a wire rack."
-      ]
-    },
-    {
-      "title": "Step 5 – Presentation",
-      "steps": [
-        "Arrange 3–4 croquettes on a white serving plate.",
-        "Serve with a quenelle of aioli or saffron mayonnaise.",
-        "Garnish with microgreens and a light drizzle of truffle oil.",
-        "Serve immediately while hot and crisp."
-      ]
-    }
+  "instruction":[
+    {"title":"Prepare the Potato Mixture","steps":["Boil the potatoes in salted water until tender. Drain thoroughly and return to the pot over low heat for 1–2 minutes to evaporate excess moisture.","Pass the potatoes through a ricer or fine sieve until smooth.","While still warm, fold in the butter, Parmesan, pasteurized egg yolks, nutmeg, salt, white pepper, and parsley.","Spread the mixture on a shallow tray, cover, and refrigerate for 30–40 minutes until firm."]},
+    {"title":"Shape the Croquettes","steps":["With lightly floured hands, shape the cold mixture into cylinders or small oval croquettes, about 30–35 g each.","Arrange on a tray and refrigerate for another 15 minutes."]},
+    {"title":"Coat the Croquettes","steps":["Place the flour, beaten eggs, and panko in three separate shallow dishes.","Roll each croquette in flour and shake off excess.","Dip in egg, then coat evenly in panko. For a thicker crust, repeat the egg and breadcrumb coating.","Return the coated croquettes to the refrigerator for 10 minutes so the coating adheres."]},
+    {"title":"Fry Until Golden","steps":["Heat the oil in a deep, heavy pot to 175–180°C (350–355°F). Do not fill the pot more than halfway.","Fry the croquettes in small batches for about 3–4 minutes, turning gently, until evenly golden and hot in the centre.","Transfer to a wire rack to drain. Allow the oil to return to temperature between batches."]},
+    {"title":"Serve","steps":["Arrange 3–4 croquettes on a warm plate.","Serve with aioli, saffron mayonnaise, or herb sauce.","Garnish with parsley or chives and a few drops of truffle oil if desired. Serve immediately."]}
   ],
-
-  "servingSuggestions": {
-    "title": "Serving Suggestions",
-    "items": [
-      "Serve hot with aioli, saffron mayonnaise, or herb cream sauce.",
-      "Pair with a fresh green salad or roasted vegetables.",
-      "Garnish with microgreens and a drizzle of truffle oil for a fine dining presentation."
-    ]
-  },
-
-  "chefTips": [
-    "Ensure the potatoes are completely dry before mixing to prevent soggy croquettes.",
-    "Use a potato ricer for a smooth, lump-free texture.",
-    "Double breading creates an extra crispy crust.",
-    "Maintain the oil temperature between 175–180°C for even frying.",
-    "Serve immediately to enjoy maximum crispness."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve hot with aioli, saffron mayonnaise, or herb sauce.","Pair with a fresh green salad or roasted vegetables.","Offer as a starter or as a side dish with grilled meats."]},
+  "chefTips":["Dry the potatoes thoroughly before mashing so the mixture is firm enough to shape.","Use a potato ricer for a smooth, lump-free texture.","Chill the shaped croquettes before breading and frying to help them hold together.","Fry in small batches at 175–180°C (350–355°F) and avoid overcrowding the pot.","Use pasteurized egg yolks because they are mixed into the potato base and are not separately cooked."]
 }

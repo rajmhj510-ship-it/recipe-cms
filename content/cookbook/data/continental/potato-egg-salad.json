@@ -1,104 +1,17 @@
 {
-  "id": "333",
-  "title": "Potato Egg Salad",
-  "description": "Potato Egg Salad is a classic Continental salad made with tender baby potatoes, hard-boiled eggs, fresh herbs, and a creamy Dijon dressing. It is a refreshing and flavorful dish, perfect as a light meal, side dish, or appetizer.",
-
-  "category": "Continental",
-  "time": "30 min",
-  "difficulty": "Easy",
-  "image": "assets/images/continental/potato-egg-salad.jpg",
-
-  "ingredients": [
-    {
-      "title": "For the Salad Base",
-      "items": [
-        "Baby potatoes (preferably Yukon Gold or new potatoes) – 500 g",
-        "Large eggs – 4",
-        "Fine green peas (optional, blanched) – 50 g",
-        "Red onion, finely diced – 1 small",
-        "Celery stalk, finely diced – 1",
-        "Fresh chives, finely chopped – 1 tbsp",
-        "Fresh parsley, finely chopped – 1 tbsp"
-      ]
-    },
-    {
-      "title": "For the Dressing",
-      "items": [
-        "High-quality mayonnaise – 3 tbsp",
-        "Dijon mustard – 1 tsp",
-        "White wine vinegar – 1 tsp",
-        "Lemon juice (freshly squeezed) – 1 tsp",
-        "Extra virgin olive oil – 1 tsp",
-        "Salt – to taste",
-        "Freshly ground black pepper – to taste",
-        "Smoked paprika – a pinch (optional)"
-      ]
-    },
-    {
-      "title": "For Garnish",
-      "items": [
-        "Microgreens or fresh herbs (chervil, parsley)",
-        "Paprika or smoked paprika",
-        "Olive oil – for drizzling"
-      ]
-    }
+  "id":"333","title":"Potato Egg Salad","description":"Tender baby potatoes and hard-cooked eggs are tossed with celery, red onion, fresh herbs, and a creamy Dijon-mayonnaise dressing. Serve chilled as a light lunch, picnic dish, or side for grilled meats and seafood.","category":"Continental","time":"35 min, plus chilling","difficulty":"Easy","image":"assets/images/continental/potato-egg-salad.jpg",
+  "ingredients":[
+    {"title":"For the Salad","items":["500 g baby or new potatoes","4 large eggs","50 g green peas, optional, blanched and cooled","1 small red onion, finely diced","1 celery stalk, finely diced","1 tbsp finely chopped fresh chives","1 tbsp finely chopped fresh parsley"]},
+    {"title":"For the Dressing","items":["3 tbsp mayonnaise","1 tsp Dijon mustard","1 tsp white-wine vinegar","1 tsp fresh lemon juice","1 tsp extra-virgin olive oil","Salt and freshly ground black pepper, to taste","A pinch of smoked paprika, optional"]},
+    {"title":"For Garnish","items":["Chopped chives or parsley","A light dusting of paprika","A few microgreens, optional"]}
   ],
-
-  "instruction": [
-    {
-      "title": "Step 1 – Prepare the Potatoes",
-      "steps": [
-        "Wash potatoes thoroughly.",
-        "Boil in salted water until just tender (about 12–15 min depending on size).",
-        "Drain and cool slightly, then peel if desired.",
-        "Cut into uniform bite-sized cubes."
-      ]
-    },
-    {
-      "title": "Step 2 – Cook the Eggs",
-      "steps": [
-        "Place eggs in a saucepan, cover with water, and bring to a boil.",
-        "Once boiling, turn off the heat, cover, and let sit for 9–10 minutes for hard-boiled perfection.",
-        "Cool in ice water, peel, and cut into quarters or cubes."
-      ]
-    },
-    {
-      "title": "Step 3 – Make the Dressing",
-      "steps": [
-        "In a small bowl, whisk together mayonnaise, Dijon mustard, white wine vinegar, lemon juice, olive oil, salt, pepper, and smoked paprika.",
-        "Adjust seasoning to taste."
-      ]
-    },
-    {
-      "title": "Step 4 – Assemble the Salad",
-      "steps": [
-        "In a large mixing bowl, combine potatoes, eggs, peas, onion, celery, and herbs.",
-        "Gently fold in the dressing until everything is lightly coated.",
-        "Avoid overmixing to keep the potatoes intact."
-      ]
-    },
-    {
-      "title": "Step 5 – Plate Professionally",
-      "steps": [
-        "Use a ring mold to plate for a clean, restaurant-style presentation.",
-        "Garnish with microgreens, a light sprinkle of paprika, and a drizzle of olive oil."
-      ]
-    }
+  "instruction":[
+    {"title":"Cook the Potatoes","steps":["Wash the potatoes and place them in a saucepan. Cover with cold salted water.","Bring to a gentle boil and cook for about 12–15 minutes, depending on size, until just tender when pierced with a knife.","Drain and allow to cool until easy to handle. Peel if desired, then cut into even bite-size pieces."]},
+    {"title":"Hard-Cook the Eggs","steps":["Place the eggs in a saucepan and cover with cold water by about 2.5 cm.","Bring to a boil, then reduce to a gentle simmer for 9–10 minutes for firm yolks.","Transfer immediately to an ice bath and cool for at least 5 minutes.","Peel and cut into quarters or bite-size pieces."]},
+    {"title":"Make the Dressing","steps":["Whisk together the mayonnaise, Dijon mustard, vinegar, lemon juice, olive oil, salt, pepper, and smoked paprika if using.","Taste and adjust the acidity and seasoning."]},
+    {"title":"Assemble the Salad","steps":["Combine the cooled potatoes, eggs, peas if using, red onion, celery, chives, and parsley in a large bowl.","Add the dressing and fold gently until the ingredients are lightly coated. Avoid breaking up the potatoes and eggs.","Cover and refrigerate for at least 20 minutes to chill and allow the flavours to develop."]},
+    {"title":"Serve","steps":["Taste the chilled salad and adjust the seasoning if needed.","Transfer to a serving bowl or chilled platter and garnish with herbs and paprika.","Keep refrigerated until serving."]}
   ],
-
-  "servingSuggestions": {
-    "title": "Serving Suggestions",
-    "items": [
-      "Serve chilled as a light meal, appetizer, or side dish.",
-      "Pair with grilled chicken, roasted meats, or seafood.",
-      "Accompany with crusty bread or toasted baguette slices."
-    ]
-  },
-
-  "chefTips": [
-    "Keep potatoes slightly firm; overcooked potatoes make the salad mushy.",
-    "Use Dijon mustard and a hint of vinegar to balance the richness of eggs and mayonnaise.",
-    "Serve on a chilled plate or platter, adding microgreens for a fresh, upscale look.",
-    "Add a few slices of smoked salmon or roasted bell peppers for a premium variation."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve chilled as a light lunch, starter, or side dish.","Pair with grilled chicken, roasted meats, or seafood.","Accompany with crusty bread or toasted baguette slices."]},
+  "chefTips":["Keep the potatoes slightly firm; overcooked potatoes make the salad mushy.","Cool the potatoes and eggs before mixing with mayonnaise.","Use Dijon mustard and a little vinegar to balance the richness of the eggs and dressing.","Keep the finished salad refrigerated and do not leave it at room temperature for more than 2 hours."]
 }

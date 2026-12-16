@@ -1,78 +1,13 @@
 {
-  "id": "326",
-  "title": "Pomme Purée (French Mashed Potatoes) – Joël Robuchon Style",
-  "description": "Pomme Purée is a classic French mashed potato preparation renowned for its exceptionally smooth, silky texture and rich buttery flavor. Made famous by Joël Robuchon, it is the perfect accompaniment to roasted meats, poultry, and fine dining dishes.",
-
-  "category": "Continental",
-  "time": "40 min",
-  "difficulty": "Easy",
-  "image": "assets/images/continental/pomme-puree-french-mashed-potatoes.jpg",
-
-  "ingredients": [
-    {
-      "title": "For the Pomme Purée",
-      "items": [
-        "Yukon Gold potatoes (waxy potatoes work best; avoid starchy ones like Russet) – 1 kg (2.2 lbs)",
-        "Unsalted butter, cold and cubed – 125 g",
-        "Whole milk, warmed – 100 ml",
-        "Salt – to taste"
-      ]
-    }
+  "id":"326","title":"Pomme Purée (French Mashed Potatoes)","description":"A classic French potato purée with an exceptionally smooth, silky texture. Potatoes are passed through a ricer and enriched gradually with butter and warm milk, making an elegant accompaniment to roasted meats, poultry, and rich sauces.","category":"Continental","time":"45 min","difficulty":"Medium","image":"assets/images/continental/pomme-puree-french-mashed-potatoes.jpg",
+  "ingredients":[{"title":"For the Pomme Purée","items":["1 kg Yukon Gold or other yellow-fleshed potatoes","125 g unsalted butter, cold and cubed","100–150 ml whole milk, warmed","Salt, to taste"]}],
+  "instruction":[
+    {"title":"Prepare the Potatoes","steps":["Peel the potatoes and cut into large, even chunks.","Place in a saucepan and cover with cold salted water.","Bring to a gentle boil, then simmer until very tender when pierced with a knife, about 20–25 minutes depending on size."]},
+    {"title":"Drain and Dry","steps":["Drain the potatoes thoroughly and return them to the warm pan.","Set over low heat for 1–2 minutes, shaking the pan gently, to evaporate excess moisture."]},
+    {"title":"Rice the Potatoes","steps":["Pass the hot potatoes through a potato ricer or food mill into a clean saucepan.","Do not use a blender or food processor; overworking the starch can make the purée gluey."]},
+    {"title":"Incorporate the Butter","steps":["Place the saucepan over very low heat.","Add the cold butter a few cubes at a time, stirring constantly until each addition is absorbed before adding more.","Continue until the purée is smooth and glossy."]},
+    {"title":"Finish with Milk","steps":["Gradually add the warm milk, mixing until the purée reaches a soft, silky consistency.","Season with salt to taste. For an especially refined texture, pass once through a fine sieve.","Serve immediately while hot."]}
   ],
-
-  "instruction": [
-    {
-      "title": "Step 1 – Prepare the Potatoes",
-      "steps": [
-        "Peel and cut the potatoes into large, even chunks.",
-        "Rinse under cold water to remove excess starch.",
-        "Place potatoes in a pot with cold salted water.",
-        "Bring to a gentle simmer and cook until very tender (about 25–30 minutes)."
-      ]
-    },
-    {
-      "title": "Step 2 – Drain and Dry",
-      "steps": [
-        "Drain the potatoes and return them to the pot.",
-        "Place over low heat for 1–2 minutes, stirring, to evaporate any moisture."
-      ]
-    },
-    {
-      "title": "Step 3 – Mash Thoroughly",
-      "steps": [
-        "Pass through a food mill or fine ricer for an ultra-smooth texture.",
-        "Avoid a blender or food processor—they'll turn it gluey."
-      ]
-    },
-    {
-      "title": "Step 4 – Incorporate Butter",
-      "steps": [
-        "Over very low heat, stir in the cold butter gradually, mixing constantly until fully absorbed.",
-        "The key is to emulsify it slowly for a creamy finish."
-      ]
-    },
-    {
-      "title": "Step 5 – Finish the Purée",
-      "steps": [
-        "Gradually pour in the warm milk, mixing until it reaches a silky consistency.",
-        "Adjust seasoning with salt."
-      ]
-    }
-  ],
-
-  "servingSuggestions": {
-    "title": "Serving Suggestions",
-    "items": [
-      "Serve with roasted chicken, grilled steak, or braised meats.",
-      "Pairs perfectly with rich sauces such as mushroom velouté, demi-glace, or jus.",
-      "Serve immediately while hot for the best texture."
-    ]
-  },
-
-  "chefTips": [
-    "Pass the finished purée through a fine mesh tamis or sieve for an extra smooth finish.",
-    "For a slightly lighter version, reduce the butter to 150 g—but Robuchon used a 2:1 potato-to-butter ratio.",
-    "Always use warm milk to maintain a smooth emulsion.",
-    "Avoid using a blender or food processor, as it will make the potatoes gluey."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve with roasted chicken, grilled steak, or braised meats.","Pair with mushroom velouté, demi-glace, or a rich pan jus.","Serve immediately as a smooth side dish."]},
+  "chefTips":["Use potatoes of similar size so they cook evenly.","Dry the potatoes briefly after draining; excess water makes the purée loose.","Use a ricer or food mill rather than a blender or food processor.","Add warm milk gradually and adjust the amount to the potato variety and desired consistency.","The butter quantity is a rich home-style proportion; increase it only if you intentionally want a much richer restaurant-style purée."]
 }
