@@ -1,131 +1,17 @@
 {
-  "id": 813,
-  "title": "Khao Moo Daeng – Thai Red BBQ Pork with Rice",
-  "description": "Khao Moo Daeng is a famous Thai street-food dish featuring tender red-charred BBQ pork served over fragrant jasmine rice with a rich sweet-savory red sauce. Traditionally accompanied by Chinese sausage, soft-boiled egg, fresh cucumber, and herbs, this dish balances caramelized pork, umami sauce, and refreshing garnishes for a complete Thai comfort meal.",
-  "category": "Thai",
-  "time": "1 hr 5 min",
-  "difficulty": "Medium",
-  "image": "assets/images/thai/khao-moo-daeng.jpg",
-
-  "ingredients": [
-    {
-      "title": "For Moo Daeng (Red BBQ Pork)",
-      "items": [
-        "Pork shoulder or pork neck – 1 kg, well-marbled and tender",
-        "Light soy sauce – 3 tbsp",
-        "Oyster sauce – 2 tbsp",
-        "Hoisin sauce – 2 tbsp",
-        "Honey – 2 tbsp",
-        "Palm sugar – 1½ tbsp",
-        "Shaoxing wine or dry sherry – 2 tbsp",
-        "Chinese five-spice powder – 1 tsp",
-        "White pepper – ½ tsp",
-        "Garlic – 4 cloves, minced",
-        "Red food coloring – a drop (optional, for traditional color)",
-        "Sesame oil – 1 tbsp"
-      ]
-    },
-    {
-      "title": "For Nam Daeng (Red Sauce)",
-      "items": [
-        "Pork roasting drippings – 2 tbsp",
-        "Chicken or pork stock – 2 cups",
-        "Oyster sauce – 3 tbsp",
-        "Dark soy sauce – 1 tsp",
-        "Sweet soy sauce – 2 tsp",
-        "Hoisin sauce – 1 tbsp",
-        "Palm sugar – 2 tbsp",
-        "Tomato paste – 1 tsp",
-        "Chinese five-spice powder – ½ tsp",
-        "Cornstarch slurry – 2 tsp cornstarch mixed with 2 tbsp water"
-      ]
-    },
-    {
-      "title": "For Jasmine Rice",
-      "items": [
-        "Thai jasmine rice – rinsed well and steamed until fluffy",
-        "Keep warm before plating"
-      ]
-    },
-    {
-      "title": "For Accompaniments & Garnish",
-      "items": [
-        "Fresh cucumber slices",
-        "Scallions – julienned",
-        "Fresh cilantro leaves",
-        "Soft-boiled egg – cooked for 6 minutes with slightly runny yolk",
-        "Chinese sausage (lap cheong) – steamed and thinly sliced",
-        "Crispy pork belly slices – optional"
-      ]
-    }
+  "id":"805","title":"Khao Moo Daeng (Thai Red BBQ Pork with Rice)","description":"Thai red barbecue pork is marinated with five-spice, garlic, soy, honey, and red bean curd, roasted until glazed and tender, then sliced over jasmine rice with a savoury red gravy, cucumber, and hard-cooked egg.","category":"Thai","time":"1 hr 15 min, plus 6–12 hr marinating","difficulty":"Medium","image":"assets/images/thai/khao-moo-daeng.jpg",
+  "ingredients":[
+    {"title":"For the Red BBQ Pork","items":["900 g boneless pork shoulder or pork neck, cut into long strips about 3–4 cm thick","3 tbsp light soy sauce","2 tbsp oyster sauce","2 tbsp hoisin sauce","2 tbsp honey or maltose","1 tbsp red fermented bean curd and 1 tsp of its liquid","1 tbsp Shaoxing wine or dry sherry","2 garlic cloves, minced","1 tsp Chinese five-spice powder","½ tsp white pepper","½ tsp red food colouring, optional"]},
+    {"title":"For the Red Gravy","items":["250 ml unsalted chicken stock","2 tbsp light soy sauce","1 tbsp oyster sauce","1 tbsp hoisin sauce","1 tbsp honey or palm sugar","1 tsp sesame oil","1½ tsp cornstarch mixed with 2 tbsp cold water","A pinch of white pepper"]},
+    {"title":"For Serving","items":["Steamed jasmine rice","½ cucumber, sliced","2 hard-cooked eggs, halved","Chopped cilantro or spring onion","Fresh chilli in vinegar, optional"]}
   ],
-
-  "instruction": [
-    {
-      "title": "Step 1 – Preparing Moo Daeng (Red BBQ Pork)",
-      "steps": [
-        "Slice pork into long strips approximately 4 cm thick.",
-        "Combine all marinade ingredients and coat the pork thoroughly.",
-        "Cover and refrigerate for 6–12 hours to allow the flavors to penetrate.",
-        "Roast at 200°C (390°F) for 20 minutes, brushing with marinade every 10 minutes.",
-        "Reduce heat to 160°C (320°F) and continue roasting for another 20–25 minutes until caramelized and glossy.",
-        "Rest the pork before slicing thinly for serving."
-      ]
-    },
-    {
-      "title": "Step 2 – Preparing Nam Daeng (Red Sauce)",
-      "steps": [
-        "Heat pork roasting drippings in a saucepan.",
-        "Add stock, oyster sauce, soy sauces, hoisin sauce, palm sugar, tomato paste, and spices.",
-        "Simmer for 10–15 minutes until the sauce becomes rich and glossy.",
-        "Adjust sweetness and seasoning until balanced.",
-        "Add cornstarch slurry to lightly thicken the sauce.",
-        "Strain the sauce for a smooth restaurant-style finish."
-      ]
-    },
-    {
-      "title": "Step 3 – Preparing the Rice",
-      "steps": [
-        "Cook Thai jasmine rice until soft, fluffy, and aromatic.",
-        "Keep the rice warm until ready for plating."
-      ]
-    },
-    {
-      "title": "Step 4 – Preparing Accompaniments",
-      "steps": [
-        "Slice fresh cucumber and prepare scallion julienne.",
-        "Steam and thinly slice Chinese sausage if using.",
-        "Prepare soft-boiled eggs by cooking for 6 minutes, then halving them.",
-        "Prepare crispy pork belly slices if adding extra texture."
-      ]
-    },
-    {
-      "title": "Step 5 – Restaurant-Style Plating",
-      "steps": [
-        "Shape jasmine rice into a neat dome on the plate.",
-        "Arrange Moo Daeng slices over the rice in a fan shape.",
-        "Add Chinese sausage slices, crispy pork belly, and half a soft-boiled egg.",
-        "Spoon the glossy red sauce generously over the pork while keeping some rice visible.",
-        "Garnish with cucumber slices, cilantro, and scallion julienne.",
-        "Serve with chili vinegar dipping sauce on the side for extra acidity if desired."
-      ]
-    }
+  "instruction":[
+    {"title":"Marinate the Pork","steps":["Mix the soy sauce, oyster sauce, hoisin, honey, red fermented bean curd and its liquid, wine, garlic, five-spice, white pepper, and food colouring if using.","Rub the marinade over the pork strips, cover, and refrigerate for 6–12 hours."]},
+    {"title":"Roast the Pork","steps":["Heat the oven to 190°C (375°F).","Place the pork on a rack over a foil-lined roasting tray and reserve the marinade separately.","Roast for about 25–35 minutes, turning and brushing with a little reserved marinade that has been brought to a full boil first.","Check the thickest part of the pork with a food thermometer. Whole pork should reach 63°C (145°F), followed by a 3-minute rest. Continue roasting in 5-minute intervals if needed.","Rest the pork on a clean board for at least 3 minutes before slicing."]},
+    {"title":"Make the Red Gravy","steps":["Combine the chicken stock, soy sauce, oyster sauce, hoisin, honey, sesame oil, and white pepper in a saucepan.","Bring to a gentle simmer and cook for 2–3 minutes.","Whisk the cornstarch slurry again and add gradually, stirring until the gravy is glossy and lightly thickened.","Taste and adjust the seasoning."]},
+    {"title":"Prepare the Accompaniments","steps":["Cook the jasmine rice and keep it hot.","Hard-cook the eggs until the whites and yolks are set, then peel and halve.","Slice the cucumber and prepare the cilantro or spring onion."]},
+    {"title":"Plate and Serve","steps":["Slice the rested pork across the grain into thin pieces.","Spoon jasmine rice onto each plate and arrange the pork alongside or over the rice.","Ladle the red gravy over the pork and rice.","Add cucumber, egg halves, and fresh herbs. Serve immediately."]}
   ],
-
-  "servingSuggestions": {
-    "title": "Serving Suggestions",
-    "items": [
-      "Serve hot over jasmine rice with plenty of red sauce for the classic Thai street-food experience.",
-      "Pair with cucumber slices and fresh herbs to balance the sweetness and richness of the pork.",
-      "Add chili vinegar or Nam Jim-style dipping sauce for a spicy and tangy contrast."
-    ]
-  },
-
-  "chefTips": [
-    "Charcoal roasting adds authentic smoky flavor; brush the pork with diluted honey during the final minutes for a professional glaze.",
-    "Rest the roasted pork before slicing to keep the meat juicy and tender.",
-    "The red sauce should be silky and glossy — straining it creates a refined restaurant-quality finish.",
-    "Balance is essential: sweet caramelized pork, savory sauce, refreshing cucumber, and fluffy rice should complement each other.",
-    "Choose well-marbled pork shoulder or neck for the most tender texture."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve over steamed jasmine rice with red gravy.","Add cucumber slices and hard-cooked egg for a traditional-style plate.","Offer chilli vinegar or pickled vegetables on the side."]},
+  "chefTips":["Cut the pork into even strips so it cooks at a similar rate.","Keep the pork refrigerated during marinating and never brush it with raw marinade unless the marinade is boiled first.","Use a thermometer to confirm 63°C (145°F), followed by a 3-minute rest, for whole pork cuts.","Allow the pork to rest before slicing so the juices settle.","Hard-cooked eggs are a safer option than runny eggs for a shared meal."]
 }
