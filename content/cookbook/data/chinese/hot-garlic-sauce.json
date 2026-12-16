@@ -2,10 +2,9 @@
   "id": 206,
   "title": "Hot Garlic Sauce",
   "category": "Chinese",
-  "time": "",
-  "difficulty": "",
+  "time": "20 min",
+  "difficulty": "Easy",
   "image": "assets/images/chinese/hot-garlic-sauce.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients (makes ~1 cup / 240 ml)",
@@ -24,7 +23,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare aromatics",
@@ -66,12 +64,11 @@
     {
       "title": "Cool & store",
       "steps": [
-        "Use immediately or store in a sealed jar.",
-        "Keeps refrigerated for up to 1 week."
+        "Use immediately, or cool promptly and transfer to a clean sealed jar.",
+        "Refrigerate within 2 hours and use within 4 days; freeze portions for longer storage."
       ]
     }
   ],
-
   "chefTips": [
     "Avoid browning garlic — it becomes bitter.",
     "Mix fresh chilies + chili paste for better depth of heat.",

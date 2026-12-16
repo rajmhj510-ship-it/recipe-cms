@@ -5,7 +5,6 @@
   "time": "30 min",
   "difficulty": "Medium",
   "image": "assets/images/chinese/hot-chili-sauce.jpg",
-
   "ingredients": [
     {
       "title": "Main Base",
@@ -37,7 +36,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1: Prep the Chilies",
@@ -73,21 +71,18 @@
     {
       "title": "Step 5: Finish & Store",
       "steps": [
-        "Let cool completely.",
-        "Store in a clean glass jar covered with oil.",
-        "Rest for 24 hours for best flavor."
+        "Cool promptly, then transfer to a clean glass jar.",
+        "Refrigerate within 2 hours; do not leave the sauce at room temperature to rest.",
+        "Keep refrigerated and use within 4 days, or freeze portions for longer storage."
       ]
     }
   ],
-
   "chefTips": [
     "Use enough oil to fully preserve and mellow the chili paste.",
     "Pixian doubanjiang gives authentic Sichuan depth.",
-    "Flavor improves significantly after 1 day resting.",
+    "Flavor develops as it rests in the refrigerator; keep chilled and use within 4 days.",
     "Do not burn aromatics during oil infusion.",
-
     "───────── Culinary Uses ─────────",
     "This sauce pairs perfectly with dim sum, noodles, dumplings, stir-fries, or grilled meats."
-    
   ]
 }

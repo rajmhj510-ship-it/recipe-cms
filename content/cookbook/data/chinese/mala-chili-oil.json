@@ -5,7 +5,6 @@
   "time": "30 min",
   "difficulty": "Medium",
   "image": "assets/images/chinese/mala-chili-oil.jpg",
-
   "ingredients": [
     {
       "title": "Chili Oil Base",
@@ -33,7 +32,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Toast Sichuan Peppercorns",
@@ -60,7 +58,7 @@
     {
       "title": "Pour Hot Oil",
       "steps": [
-        "Remove aromatics if desired.",
+        "Strain out and discard all fresh garlic, ginger, and shallot pieces; do not leave fresh aromatics in the oil during storage.",
         "Heat oil to 135–150°C (275–300°F).",
         "Carefully pour over chili mixture until it sizzles."
       ]
@@ -68,14 +66,12 @@
     {
       "title": "Cool & Store",
       "steps": [
-        "Let oil cool completely.",
-        "Transfer to a clean jar.",
-        "Rest for 24 hours for best flavor.",
-        "Store up to 1 month in refrigerator."
+        "Cool promptly, then transfer to a clean jar.",
+        "Refrigerate within 2 hours. Let the flavour develop in the refrigerator for up to 24 hours.",
+        "Keep refrigerated and use within 4 days, or freeze portions for longer storage."
       ]
     }
   ],
-
   "chefTips": [
     "Use a mix of coarse and fine chili flakes for depth of heat.",
     "Adjust Sichuan peppercorn quantity for numbing effect.",

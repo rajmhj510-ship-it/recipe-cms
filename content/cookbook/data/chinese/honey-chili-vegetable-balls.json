@@ -2,10 +2,9 @@
   "id": "224",
   "title": "Honey Chili Vegetable Balls",
   "category": "Chinese",
-  "time": "",
-  "difficulty": "",
+  "time": "40 min",
+  "difficulty": "Medium",
   "image": "assets/images/chinese/honey-chili-vegetable-balls.jpg",
-  
   "ingredients": [
     {
       "title": "For the Vegetable Balls",
@@ -50,7 +49,7 @@
     {
       "title": "1. Prepare the Vegetable Balls",
       "steps": [
-        "In a large mixing bowl, combine cabbage, carrot, capsicum, spring onions, and paneer/tofu.",
+        "Combine cabbage, carrot, capsicum, and spring onions. Squeeze out excess moisture from the cabbage and carrot before adding paneer or tofu.",
         "Add cornflour, all-purpose flour, ginger-garlic paste, salt, and pepper. Mix well.",
         "Adjust the consistency by adding a little water if needed. The mixture should hold together when shaped.",
         "Shape the mixture into small balls (about 1.5 inches in diameter)."
@@ -59,8 +58,8 @@
     {
       "title": "2. Fry the Vegetable Balls",
       "steps": [
-        "Heat oil in a deep pan over medium heat.",
-        "Deep fry the balls until golden brown and crispy.",
+        "Heat oil to about 170–175°C (340–350°F) in a deep pan; maintain the temperature between batches.",
+        "Fry the balls in batches until evenly golden and crisp, turning as needed. Avoid overcrowding the pan.",
         "Remove and drain on paper towels."
       ]
     },

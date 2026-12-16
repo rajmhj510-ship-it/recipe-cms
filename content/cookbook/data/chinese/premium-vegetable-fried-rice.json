@@ -2,12 +2,10 @@
   "id": "232",
   "title": "Premium Vegetable Fried Rice",
   "description": "Premium Vegetable Fried Rice is an elevated restaurant-style fried rice featuring fragrant jasmine or basmati rice tossed with colorful crisp vegetables, earthy mushrooms, sweet baby corn, and roasted cashews. High-heat wok cooking develops a smoky wok hei character, while soy sauce, sesame oil, and aromatic garlic and ginger create a rich and balanced finish.",
-
   "category": "Chinese",
   "time": "30 min",
   "difficulty": "Professional",
   "image": "assets/images/chinese/premium-vegetable-fried-rice.jpg",
-
   "ingredients": [
     {
       "title": "For the Rice",
@@ -59,14 +57,13 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Rice",
       "steps": [
         "Cook the rice with water, salt, and 1 tsp oil until tender.",
-        "Spread the cooked rice out and allow it to cool completely.",
-        "For the best texture, refrigerate the rice overnight so the grains become firm and separate."
+        "Spread the cooked rice in a shallow tray to cool rapidly.",
+        "Refrigerate within 1 hour and use within 24 hours. Keep the rice chilled until stir-frying; do not leave cooked rice at room temperature."
       ]
     },
     {
@@ -116,7 +113,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -126,9 +122,8 @@
       "Serve immediately so the vegetables and cashews retain their contrasting textures."
     ]
   },
-
   "chefTips": [
-    "Use day-old refrigerated rice for the best texture; firm, cold grains are less likely to become mushy.",
+    "Use chilled rice that was cooled promptly and refrigerated within 1 hour; use within 24 hours for food safety and the best texture.",
     "Maintain high heat throughout the stir-frying process to develop authentic wok hei.",
     "Cook the vegetables in stages so each ingredient retains its ideal texture and color.",
     "Roast the cashews separately and add them at the end to preserve their crunch.",

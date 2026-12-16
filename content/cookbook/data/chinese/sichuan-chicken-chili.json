@@ -2,10 +2,9 @@
   "id": 207,
   "title": "Sichuan Chicken Chili",
   "category": "Chinese",
-  "time": "20–30 min + 10–15 min",
-  "difficulty": "",
+  "time": "30–40 min",
+  "difficulty": "Medium",
   "image": "assets/images/chinese/sichuan-chicken-chili.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken:",
@@ -40,7 +39,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Marinate the Chicken:",
@@ -53,7 +51,7 @@
       "title": "Fry the Chicken:",
       "steps": [
         "Heat oil to 180°C (350°F) in a wok or saucepan.",
-        "Fry the chicken in small batches for 2–3 minutes, until golden and just crisp.",
+        "Fry the chicken in small batches until lightly golden, then check the thickest pieces reach 74°C (165°F). Continue cooking in the final stir-fry if needed.",
         "Drain on paper towels or a wire rack."
       ]
     },
@@ -64,12 +62,11 @@
         "On medium heat, add Sichuan peppercorns and fry for 15 seconds until fragrant.",
         "Add dried chilies, stir-fry until slightly puffed but not burned (20–30 seconds).",
         "Add ginger, garlic, and scallion. Stir until aromatic.",
-        "Add the fried chicken and stir-fry over high heat for 1–2 minutes to combine flavors.",
+        "Add the fried chicken and stir-fry over high heat for 1–2 minutes to combine flavors; recheck that the thickest pieces remain at 74°C (165°F).",
         "Taste and adjust salt. Optionally add a pinch of sugar and few drops sesame oil."
       ]
     }
   ],
-
   "chefTips": [
     "-----------Serving Suggestions-----------",
     "Serve immediately on a hot plate.",
