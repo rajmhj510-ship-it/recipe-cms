@@ -3,9 +3,9 @@
   "title": "Dan Dan Noodles",
   "description": "Dan Dan Noodles are a classic Sichuan dish featuring springy Chinese wheat noodles coated in a rich, spicy, nutty sauce made with sesame paste, Sichuan chili oil, black vinegar, and fragrant Sichuan pepper. Topped with savory crispy ground pork, spring onions, peanuts, and sesame seeds, this restaurant-style preparation delivers a layered balance of heat, umami, acidity, and aromatic richness.",
 
-  "category": "Sichuan, China",
+  "category": "Chinese",
   "time": "35 min",
-  "difficulty": "Professional",
+  "difficulty": "Medium",
   "image": "assets/images/chinese/dan-dan-noodles.jpg",
 
   "ingredients": [
@@ -67,9 +67,9 @@
       "steps": [
         "Heat vegetable oil in a wok or skillet over medium heat.",
         "Add the ground pork and break it apart with a spatula.",
-        "Cook until the meat begins to brown.",
+        "Cook, breaking the meat into small pieces, until no pink remains and the ground pork reaches 71°C (160°F) on an instant-read thermometer.",
         "Add soy sauce, Shaoxing wine, sugar, and chili flakes if using.",
-        "Continue cooking for approximately 5–6 minutes until the pork is deeply browned and slightly crisp around the edges.",
+        "Continue cooking for approximately 5–6 minutes until the pork is deeply browned and slightly crisp around the edges, confirming it has reached 71°C (160°F). ",
         "Remove from the heat and keep warm."
       ]
     },
