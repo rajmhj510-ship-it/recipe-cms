@@ -5,7 +5,6 @@
   "time": "",
   "difficulty": "",
   "image": "assets/images/chinese/spring-rolls.jpg",
-
   "ingredients": [
     {
       "title": "For the Wrappers:",
@@ -20,11 +19,11 @@
     {
       "title": "For the Filling:",
       "items": [
-        "200g ground pork or chicken (optional for vegetarian: use tofu or mushrooms)",
-        "1 cup shredded cabbage (Napa cabbage preferred)",
+        "200 g ground pork or chicken (or tofu or mushrooms for a vegetarian version)",
+        "1 cup shredded cabbage (preferably napa cabbage)",
         "½ cup shredded carrots",
         "½ cup bean sprouts",
-        "2-3 shiitake mushrooms, thinly sliced",
+        "2–3 shiitake mushrooms, thinly sliced",
         "2 garlic cloves, minced",
         "1 tsp fresh ginger, minced",
         "2 green onions, finely chopped",
@@ -32,17 +31,16 @@
         "1 tsp oyster sauce (or vegetarian mushroom sauce)",
         "½ tsp sesame oil",
         "¼ tsp white pepper",
-        "1 tsp cornstarch (for binding)"
+        "1 tsp cornstarch, for binding"
       ]
     },
     {
       "title": "For Frying:",
       "items": [
-        "Vegetable oil (enough for deep frying)"
+        "Vegetable oil, enough for deep-frying"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Wrappers (if making from scratch):",
@@ -80,7 +78,6 @@
       ]
     }
   ],
-
   "chefTips": [
     "Double-fry for extra crispiness: fry once lightly, cool, then fry again until golden.",
     "Don’t overfill wrappers to ensure tight rolling and even cooking.",
