@@ -2,10 +2,9 @@
   "id": 208,
   "title": "Thenthuk (Tibetan Soup)",
   "category": "Tibetan",
-  "time": "",
-  "difficulty": "",
+  "time": "50 min",
+  "difficulty": "Medium",
   "image": "assets/images/chinese/thenthuk.jpg",
-
   "ingredients": [
     {
       "title": "For the Dough:",
@@ -42,12 +41,11 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Dough:",
       "steps": [
-        "In a mixing bowl, combine flour and salt. Gradually add water while kneading until a smooth, elastic dough forms.",
+        "In a mixing bowl, combine flour and salt. Gradually add water and sesame oil while kneading until a smooth, elastic dough forms.",
         "Cover with a damp cloth and let rest for 20–30 minutes."
       ]
     },
@@ -55,7 +53,7 @@
       "title": "Prepare the Broth:",
       "steps": [
         "Heat a wok or deep pot with a little oil. Sauté garlic and ginger until fragrant.",
-        "Add chicken slices and cook until lightly golden.",
+        "Add chicken slices and cook until lightly golden. Continue cooking through the simmering stage until the thickest piece reaches 74°C (165°F).",
         "Add mushrooms, carrot, and cabbage. Stir-fry for 2–3 minutes.",
         "Pour in stock, soy sauce, and Shaoxing wine. Bring to a boil, then reduce heat and simmer for 10 minutes.",
         "Adjust seasoning with salt, white pepper, and sesame oil."
@@ -78,7 +76,6 @@
       ]
     }
   ],
-
   "chefTips": [
     "Use homemade chicken stock for deeper flavor.",
     "Slightly undercook vegetables so they retain crunch.",

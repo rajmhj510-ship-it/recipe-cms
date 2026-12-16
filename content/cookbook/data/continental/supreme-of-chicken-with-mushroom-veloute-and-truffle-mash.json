@@ -1,18 +1,118 @@
 {
-  "id":"325","title":"Supreme of Chicken with Mushroom Velouté & Truffle Mash","description":"Pan-seared, oven-finished chicken breast is served with a smooth mushroom velouté, buttery truffle mashed potatoes, and glazed seasonal vegetables. A refined Continental main course for a special meal.","category":"Continental","time":"60 min","difficulty":"Medium","image":"assets/images/continental/supreme-of-chicken-with-mushroom-velouté-&-Truffle-mash.jpg",
-  "ingredients":[
-    {"title":"For the Chicken","items":["2 skin-on boneless chicken breasts, about 180–200 g each","Salt and white pepper, to taste","1 tbsp clarified butter or neutral oil","1 tsp unsalted butter","1 sprig fresh thyme, optional"]},
-    {"title":"For the Mushroom Velouté","items":["1 tbsp unsalted butter","1 small shallot, minced","100 g mushrooms, finely chopped","1 tbsp all-purpose flour","250 ml unsalted chicken stock","75 ml heavy cream","30 ml dry white wine, optional","A few drops of lemon juice","Salt and white pepper, to taste"]},
-    {"title":"For the Truffle Mash","items":["300 g Yukon Gold or other yellow-fleshed potatoes","40 g unsalted butter","50 ml warm cream or milk","½ tsp truffle oil or 1 tsp finely chopped black truffle","Salt, to taste"]},
-    {"title":"For the Vegetables","items":["200 g seasonal baby vegetables, such as carrots, green beans, and zucchini","1 tsp butter","Salt, to taste","Fresh thyme or parsley, for garnish"]}
+  "id": "323",
+  "title": "Supreme of Chicken with Mushroom Velouté & Truffle Mash",
+  "description": "Pan-seared, oven-finished chicken breast is served with a smooth mushroom velouté, buttery truffle mashed potatoes, and glazed seasonal vegetables. A refined Continental main course for a special meal.",
+  "category": "Continental",
+  "time": "60 min",
+  "difficulty": "Medium",
+  "image": "assets/images/continental/supreme-of-chicken-with-mushroom-velouté-&-Truffle-mash.jpg",
+  "ingredients": [
+    {
+      "title": "For the Chicken",
+      "items": [
+        "2 skin-on boneless chicken breasts, about 180–200 g each",
+        "Salt and white pepper, to taste",
+        "1 tbsp clarified butter or neutral oil",
+        "1 tsp unsalted butter",
+        "1 sprig fresh thyme, optional"
+      ]
+    },
+    {
+      "title": "For the Mushroom Velouté",
+      "items": [
+        "1 tbsp unsalted butter",
+        "1 small shallot, minced",
+        "100 g mushrooms, finely chopped",
+        "1 tbsp all-purpose flour",
+        "250 ml unsalted chicken stock",
+        "75 ml heavy cream",
+        "30 ml dry white wine, optional",
+        "A few drops of lemon juice",
+        "Salt and white pepper, to taste"
+      ]
+    },
+    {
+      "title": "For the Truffle Mash",
+      "items": [
+        "300 g Yukon Gold or other yellow-fleshed potatoes",
+        "40 g unsalted butter",
+        "50 ml warm cream or milk",
+        "½ tsp truffle oil or 1 tsp finely chopped black truffle",
+        "Salt, to taste"
+      ]
+    },
+    {
+      "title": "For the Vegetables",
+      "items": [
+        "200 g seasonal baby vegetables, such as carrots, green beans, and zucchini",
+        "1 tsp butter",
+        "Salt, to taste",
+        "Fresh thyme or parsley, for garnish"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Prepare the Truffle Mash","steps":["Peel and cut the potatoes into even chunks. Place in cold salted water and simmer until tender, about 15–20 minutes.","Drain thoroughly and return to the warm pan for 1 minute to remove excess moisture.","Mash or rice while hot. Stir in the butter and warm cream until smooth.","Add truffle oil or chopped truffle sparingly and season with salt. Cover and keep warm."]},
-    {"title":"Make the Mushroom Velouté","steps":["Melt the butter in a saucepan over medium-low heat. Add the shallot and cook until softened.","Add the mushrooms and cook until their moisture has evaporated and they begin to brown lightly.","Stir in the flour and cook for 1 minute.","Gradually whisk in the hot chicken stock until smooth. Simmer gently for 8–10 minutes.","Stir in the cream and white wine if using. Simmer briefly until the sauce coats a spoon.","Strain for a smooth finish if desired. Season with salt, white pepper, and a few drops of lemon juice. Keep warm without boiling."]},
-    {"title":"Cook the Chicken","steps":["Pat the chicken dry and season with salt and white pepper.","Heat the clarified butter or oil in an oven-safe skillet over medium heat.","Place the chicken skin-side down and sear for 4–5 minutes until the skin is golden and crisp.","Turn the chicken, add the butter and thyme if using, and baste briefly.","Transfer the skillet to an oven preheated to 180°C (350°F). Roast until the thickest part reaches 74°C (165°F), usually another 6–12 minutes depending on thickness.","Transfer to a clean plate and rest for 5 minutes before slicing."]},
-    {"title":"Glaze the Vegetables","steps":["Blanch firm vegetables such as carrots and green beans in boiling salted water until just tender.","Drain and reheat briefly in butter with a pinch of salt. Cook tender vegetables such as zucchini separately for a shorter time."]},
-    {"title":"Plate and Serve","steps":["Spoon a portion of truffle mash onto each warm plate.","Slice the rested chicken and arrange beside the mash.","Spoon mushroom velouté over or alongside the chicken.","Arrange the glazed vegetables and finish with fresh thyme or parsley. Serve immediately."]}
+  "instruction": [
+    {
+      "title": "Prepare the Truffle Mash",
+      "steps": [
+        "Peel and cut the potatoes into even chunks. Place in cold salted water and simmer until tender, about 15–20 minutes.",
+        "Drain thoroughly and return to the warm pan for 1 minute to remove excess moisture.",
+        "Mash or rice while hot. Stir in the butter and warm cream until smooth.",
+        "Add truffle oil or chopped truffle sparingly and season with salt. Cover and keep warm."
+      ]
+    },
+    {
+      "title": "Make the Mushroom Velouté",
+      "steps": [
+        "Melt the butter in a saucepan over medium-low heat. Add the shallot and cook until softened.",
+        "Add the mushrooms and cook until their moisture has evaporated and they begin to brown lightly.",
+        "Stir in the flour and cook for 1 minute.",
+        "Gradually whisk in the hot chicken stock until smooth. Simmer gently for 8–10 minutes.",
+        "Stir in the cream and white wine if using. Simmer briefly until the sauce coats a spoon.",
+        "Strain for a smooth finish if desired. Season with salt, white pepper, and a few drops of lemon juice. Keep warm without boiling."
+      ]
+    },
+    {
+      "title": "Cook the Chicken",
+      "steps": [
+        "Pat the chicken dry and season with salt and white pepper.",
+        "Heat the clarified butter or oil in an oven-safe skillet over medium heat.",
+        "Place the chicken skin-side down and sear for 4–5 minutes until the skin is golden and crisp.",
+        "Turn the chicken, add the butter and thyme if using, and baste briefly.",
+        "Transfer the skillet to an oven preheated to 180°C (350°F). Roast until the thickest part reaches 74°C (165°F), usually another 6–12 minutes depending on thickness.",
+        "Transfer to a clean plate and rest for 5 minutes before slicing."
+      ]
+    },
+    {
+      "title": "Glaze the Vegetables",
+      "steps": [
+        "Blanch firm vegetables such as carrots and green beans in boiling salted water until just tender.",
+        "Drain and reheat briefly in butter with a pinch of salt. Cook tender vegetables such as zucchini separately for a shorter time."
+      ]
+    },
+    {
+      "title": "Plate and Serve",
+      "steps": [
+        "Spoon a portion of truffle mash onto each warm plate.",
+        "Slice the rested chicken and arrange beside the mash.",
+        "Spoon mushroom velouté over or alongside the chicken.",
+        "Arrange the glazed vegetables and finish with fresh thyme or parsley. Serve immediately."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve hot with truffle mashed potatoes and glazed seasonal vegetables.","Pair with a lightly oaked Chardonnay or Viognier.","Finish with a small spoonful of mushroom velouté around the chicken."]},
-  "chefTips":["Pat the chicken skin dry before searing for better browning.","Use a thermometer to confirm 74°C (165°F) in the thickest part of the chicken.","Cook mushrooms until their moisture has evaporated before adding flour.","Use truffle oil sparingly; a little is enough to flavour the mash.","Rest the chicken for 5 minutes before slicing to retain its juices."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with truffle mashed potatoes and glazed seasonal vegetables.",
+      "Pair with a lightly oaked Chardonnay or Viognier.",
+      "Finish with a small spoonful of mushroom velouté around the chicken."
+    ]
+  },
+  "chefTips": [
+    "Pat the chicken skin dry before searing for better browning.",
+    "Use a thermometer to confirm 74°C (165°F) in the thickest part of the chicken.",
+    "Cook mushrooms until their moisture has evaporated before adding flour.",
+    "Use truffle oil sparingly; a little is enough to flavour the mash.",
+    "Rest the chicken for 5 minutes before slicing to retain its juices."
+  ]
 }

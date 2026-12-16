@@ -1,16 +1,89 @@
 {
-  "id":"341","title":"Mixed Green Julienne Salad","description":"A crisp salad of tender mixed greens and finely cut vegetables, finished with Parmesan, toasted nuts, and a light Dijon vinaigrette. The vegetables add colour and crunch while the greens keep the salad fresh and delicate.","category":"Continental","time":"20 min","difficulty":"Easy","image":"assets/images/continental/mixed-green-julienne-salad.jpg",
-  "ingredients":[
-    {"title":"For the Salad","items":["100 g mixed baby greens, such as arugula, frisée, oak leaf, or baby spinach","1 small Belgian endive, thinly sliced","1 small carrot, cut into fine matchsticks","½ cucumber, seeds removed and cut into matchsticks","½ red bell pepper, cut into matchsticks","½ yellow bell pepper, cut into matchsticks","2 radishes, cut into matchsticks"]},
-    {"title":"For the Garnish","items":["30 g Parmesan shavings","20 g toasted pine nuts or chopped walnuts","A few microgreens, optional"]},
-    {"title":"For the Vinaigrette","items":["40 ml extra-virgin olive oil","15 ml white-wine or champagne vinegar","1 tsp Dijon mustard","½ tsp honey, optional","A pinch of salt","A pinch of black pepper"]}
+  "id": "339",
+  "title": "Mixed Green Julienne Salad",
+  "description": "A crisp salad of tender mixed greens and finely cut vegetables, finished with Parmesan, toasted nuts, and a light Dijon vinaigrette. The vegetables add colour and crunch while the greens keep the salad fresh and delicate.",
+  "category": "Continental",
+  "time": "20 min",
+  "difficulty": "Easy",
+  "image": "assets/images/continental/mixed-green-julienne-salad.jpg",
+  "ingredients": [
+    {
+      "title": "For the Salad",
+      "items": [
+        "100 g mixed baby greens, such as arugula, frisée, oak leaf, or baby spinach",
+        "1 small Belgian endive, thinly sliced",
+        "1 small carrot, cut into fine matchsticks",
+        "½ cucumber, seeds removed and cut into matchsticks",
+        "½ red bell pepper, cut into matchsticks",
+        "½ yellow bell pepper, cut into matchsticks",
+        "2 radishes, cut into matchsticks"
+      ]
+    },
+    {
+      "title": "For the Garnish",
+      "items": [
+        "30 g Parmesan shavings",
+        "20 g toasted pine nuts or chopped walnuts",
+        "A few microgreens, optional"
+      ]
+    },
+    {
+      "title": "For the Vinaigrette",
+      "items": [
+        "40 ml extra-virgin olive oil",
+        "15 ml white-wine or champagne vinegar",
+        "1 tsp Dijon mustard",
+        "½ tsp honey, optional",
+        "A pinch of salt",
+        "A pinch of black pepper"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Prepare the Greens and Vegetables","steps":["Wash the greens and dry thoroughly in a salad spinner or clean towel.","Cut the carrot, cucumber, peppers, radishes, and endive into fine, even matchsticks.","Keep the prepared vegetables and greens chilled until ready to assemble."]},
-    {"title":"Make the Vinaigrette","steps":["Whisk together the vinegar, Dijon mustard, honey if using, salt, and pepper.","Slowly whisk in the olive oil until lightly emulsified.","Taste and adjust the acidity and seasoning."]},
-    {"title":"Dress the Salad","steps":["Combine the mixed greens and julienned vegetables in a large chilled bowl.","Add just enough vinaigrette to coat lightly and toss gently.","Divide among chilled plates or a serving platter."]},
-    {"title":"Finish and Serve","steps":["Top with Parmesan shavings and toasted nuts.","Add microgreens if desired and serve immediately."]}
+  "instruction": [
+    {
+      "title": "Prepare the Greens and Vegetables",
+      "steps": [
+        "Wash the greens and dry thoroughly in a salad spinner or clean towel.",
+        "Cut the carrot, cucumber, peppers, radishes, and endive into fine, even matchsticks.",
+        "Keep the prepared vegetables and greens chilled until ready to assemble."
+      ]
+    },
+    {
+      "title": "Make the Vinaigrette",
+      "steps": [
+        "Whisk together the vinegar, Dijon mustard, honey if using, salt, and pepper.",
+        "Slowly whisk in the olive oil until lightly emulsified.",
+        "Taste and adjust the acidity and seasoning."
+      ]
+    },
+    {
+      "title": "Dress the Salad",
+      "steps": [
+        "Combine the mixed greens and julienned vegetables in a large chilled bowl.",
+        "Add just enough vinaigrette to coat lightly and toss gently.",
+        "Divide among chilled plates or a serving platter."
+      ]
+    },
+    {
+      "title": "Finish and Serve",
+      "steps": [
+        "Top with Parmesan shavings and toasted nuts.",
+        "Add microgreens if desired and serve immediately."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve as a light starter or side salad.","Pair with grilled chicken, seafood, or roasted vegetables.","Add chickpeas or white beans to make it a more substantial vegetarian meal."]},
-  "chefTips":["Dry the greens thoroughly so the vinaigrette clings instead of becoming diluted.","Cut the vegetables into similar-sized matchsticks for even texture and an attractive presentation.","Dress just before serving to keep the leaves crisp.","Toast nuts in a dry pan over medium-low heat, stirring often, until fragrant; cool before adding."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve as a light starter or side salad.",
+      "Pair with grilled chicken, seafood, or roasted vegetables.",
+      "Add chickpeas or white beans to make it a more substantial vegetarian meal."
+    ]
+  },
+  "chefTips": [
+    "Dry the greens thoroughly so the vinaigrette clings instead of becoming diluted.",
+    "Cut the vegetables into similar-sized matchsticks for even texture and an attractive presentation.",
+    "Dress just before serving to keep the leaves crisp.",
+    "Toast nuts in a dry pan over medium-low heat, stirring often, until fragrant; cool before adding."
+  ]
 }

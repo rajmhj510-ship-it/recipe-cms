@@ -1,14 +1,67 @@
 {
-  "id":"327","title":"Pineapple, Cheese & Cherry Sticks","description":"A simple retro-style canapé of juicy pineapple, mild cheese, and bright maraschino cherries threaded onto small skewers. These sweet-savoury bites are quick to assemble for buffets, cocktail parties, and festive platters.","category":"Continental","time":"15 min","difficulty":"Easy","image":"assets/images/continental/pineapple-cheese-&-cherry-sticks.jpg",
-  "ingredients":[
-    {"title":"For the Canapés","items":["200 g mild cheddar or Emmental, cut into 1.5 cm cubes","200 g fresh or canned pineapple, cut into bite-size chunks and well drained","12–15 maraschino cherries, drained and patted dry","Fresh parsley or mint, finely chopped, optional","A pinch of freshly ground black pepper, optional","12–15 cocktail picks or canapé skewers"]},
-    {"title":"Optional Garnishes","items":["A little balsamic glaze","Microgreens or fresh herbs"]}
+  "id": "325",
+  "title": "Pineapple, Cheese & Cherry Sticks",
+  "description": "A simple retro-style canapé of juicy pineapple, mild cheese, and bright maraschino cherries threaded onto small skewers. These sweet-savoury bites are quick to assemble for buffets, cocktail parties, and festive platters.",
+  "category": "Continental",
+  "time": "15 min",
+  "difficulty": "Easy",
+  "image": "assets/images/continental/pineapple-cheese-&-cherry-sticks.jpg",
+  "ingredients": [
+    {
+      "title": "For the Canapés",
+      "items": [
+        "200 g mild cheddar or Emmental, cut into 1.5 cm cubes",
+        "200 g fresh or canned pineapple, cut into bite-size chunks and well drained",
+        "12–15 maraschino cherries, drained and patted dry",
+        "Fresh parsley or mint, finely chopped, optional",
+        "A pinch of freshly ground black pepper, optional",
+        "12–15 cocktail picks or canapé skewers"
+      ]
+    },
+    {
+      "title": "Optional Garnishes",
+      "items": [
+        "A little balsamic glaze",
+        "Microgreens or fresh herbs"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Prepare the Ingredients","steps":["If using canned pineapple, drain thoroughly. Pat the pineapple and cherries dry so excess moisture does not make the cheese slippery.","Cut the cheese into even cubes about 1.5 cm wide."]},
-    {"title":"Assemble the Sticks","steps":["Thread one pineapple chunk, one cheese cube, and one cherry onto each cocktail pick.","Arrange the canapés on a chilled serving platter in neat rows or a circular pattern."]},
-    {"title":"Finish and Serve","steps":["Add a little chopped parsley or mint if desired.","Drizzle very lightly with balsamic glaze if using; avoid adding too much because the fruit is already sweet.","Cover and refrigerate until serving. Serve chilled."]}
+  "instruction": [
+    {
+      "title": "Prepare the Ingredients",
+      "steps": [
+        "If using canned pineapple, drain thoroughly. Pat the pineapple and cherries dry so excess moisture does not make the cheese slippery.",
+        "Cut the cheese into even cubes about 1.5 cm wide."
+      ]
+    },
+    {
+      "title": "Assemble the Sticks",
+      "steps": [
+        "Thread one pineapple chunk, one cheese cube, and one cherry onto each cocktail pick.",
+        "Arrange the canapés on a chilled serving platter in neat rows or a circular pattern."
+      ]
+    },
+    {
+      "title": "Finish and Serve",
+      "steps": [
+        "Add a little chopped parsley or mint if desired.",
+        "Drizzle very lightly with balsamic glaze if using; avoid adding too much because the fruit is already sweet.",
+        "Cover and refrigerate until serving. Serve chilled."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve chilled as part of a canapé or cheese platter.","Arrange alongside crackers, olives, and fresh fruit.","Offer as a simple sweet-savoury bite at a buffet or cocktail party."]},
-  "chefTips":["Pat the pineapple and cherries dry to prevent the canapés from becoming slippery.","Use a firm cheese that holds its shape when cubed.","Assemble shortly before serving and keep refrigerated; do not leave dairy-based canapés at room temperature for more than 2 hours.","Avoid torching the cheese on the skewers; it can melt unevenly and make the fruit difficult to handle."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve chilled as part of a canapé or cheese platter.",
+      "Arrange alongside crackers, olives, and fresh fruit.",
+      "Offer as a simple sweet-savoury bite at a buffet or cocktail party."
+    ]
+  },
+  "chefTips": [
+    "Pat the pineapple and cherries dry to prevent the canapés from becoming slippery.",
+    "Use a firm cheese that holds its shape when cubed.",
+    "Assemble shortly before serving and keep refrigerated; do not leave dairy-based canapés at room temperature for more than 2 hours.",
+    "Avoid torching the cheese on the skewers; it can melt unevenly and make the fruit difficult to handle."
+  ]
 }

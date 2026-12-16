@@ -1,17 +1,97 @@
 {
-  "id":"337","title":"Russian Salad (Olivier Salad)","description":"A chilled salad of diced potatoes, carrots, peas, pickles, hard-cooked eggs, and optional cooked chicken or ham, folded through a creamy mustard mayonnaise dressing. Cut the ingredients evenly for the classic balanced texture.","category":"Continental","time":"45 min, plus chilling","difficulty":"Easy","image":"assets/images/continental/russian-salad.jpg",
-  "ingredients":[
-    {"title":"For the Salad","items":["300 g waxy potatoes, peeled and diced","2 medium carrots, peeled and diced","100 g green peas, fresh or frozen","3 large hard-cooked eggs, peeled and diced","100 g dill pickles or cornichons, finely diced","½ small red onion, finely diced, optional","100 g cooked chicken breast or cooked ham, diced, optional"]},
-    {"title":"For the Dressing","items":["120 g mayonnaise","1 tsp Dijon mustard","2 tsp lemon juice or pickle brine","Salt and white pepper, to taste","A small pinch of sugar, optional"]},
-    {"title":"For Garnish","items":["Chopped fresh parsley or dill","A few thin pickle slices","Microgreens, optional"]}
+  "id": "335",
+  "title": "Russian Salad (Olivier Salad)",
+  "description": "A chilled salad of diced potatoes, carrots, peas, pickles, hard-cooked eggs, and optional cooked chicken or ham, folded through a creamy mustard mayonnaise dressing. Cut the ingredients evenly for the classic balanced texture.",
+  "category": "Continental",
+  "time": "45 min, plus chilling",
+  "difficulty": "Easy",
+  "image": "assets/images/continental/russian-salad.jpg",
+  "ingredients": [
+    {
+      "title": "For the Salad",
+      "items": [
+        "300 g waxy potatoes, peeled and diced",
+        "2 medium carrots, peeled and diced",
+        "100 g green peas, fresh or frozen",
+        "3 large hard-cooked eggs, peeled and diced",
+        "100 g dill pickles or cornichons, finely diced",
+        "½ small red onion, finely diced, optional",
+        "100 g cooked chicken breast or cooked ham, diced, optional"
+      ]
+    },
+    {
+      "title": "For the Dressing",
+      "items": [
+        "120 g mayonnaise",
+        "1 tsp Dijon mustard",
+        "2 tsp lemon juice or pickle brine",
+        "Salt and white pepper, to taste",
+        "A small pinch of sugar, optional"
+      ]
+    },
+    {
+      "title": "For Garnish",
+      "items": [
+        "Chopped fresh parsley or dill",
+        "A few thin pickle slices",
+        "Microgreens, optional"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Cook the Vegetables","steps":["Place the diced potatoes in a saucepan of salted water and simmer until just tender, about 8–10 minutes. Drain well.","Cook the carrots separately until tender but still holding their shape, about 5–7 minutes.","Add the peas for the final 2–3 minutes of cooking, then drain.","Spread the vegetables on a shallow tray and cool promptly."]},
-    {"title":"Prepare the Eggs and Other Ingredients","steps":["Hard-cook the eggs, cool in an ice bath, peel, and dice.","Dice the pickles and cooked chicken or ham if using.","Make sure all cooked ingredients are completely cool before adding mayonnaise."]},
-    {"title":"Make the Dressing","steps":["Mix the mayonnaise, Dijon mustard, lemon juice or pickle brine, salt, white pepper, and sugar if using.","Taste and adjust the acidity and seasoning."]},
-    {"title":"Combine and Chill","steps":["Place the cooled potatoes, carrots, peas, eggs, pickles, onion, and chicken or ham if using in a large bowl.","Fold in the dressing gently until the ingredients are lightly coated.","Cover and refrigerate for at least 1 hour."]},
-    {"title":"Serve","steps":["Stir gently and taste again before serving.","Transfer to a serving bowl and garnish with parsley or dill and pickle slices.","Keep refrigerated until serving."]}
+  "instruction": [
+    {
+      "title": "Cook the Vegetables",
+      "steps": [
+        "Place the diced potatoes in a saucepan of salted water and simmer until just tender, about 8–10 minutes. Drain well.",
+        "Cook the carrots separately until tender but still holding their shape, about 5–7 minutes.",
+        "Add the peas for the final 2–3 minutes of cooking, then drain.",
+        "Spread the vegetables on a shallow tray and cool promptly."
+      ]
+    },
+    {
+      "title": "Prepare the Eggs and Other Ingredients",
+      "steps": [
+        "Hard-cook the eggs, cool in an ice bath, peel, and dice.",
+        "Dice the pickles and cooked chicken or ham if using.",
+        "Make sure all cooked ingredients are completely cool before adding mayonnaise."
+      ]
+    },
+    {
+      "title": "Make the Dressing",
+      "steps": [
+        "Mix the mayonnaise, Dijon mustard, lemon juice or pickle brine, salt, white pepper, and sugar if using.",
+        "Taste and adjust the acidity and seasoning."
+      ]
+    },
+    {
+      "title": "Combine and Chill",
+      "steps": [
+        "Place the cooled potatoes, carrots, peas, eggs, pickles, onion, and chicken or ham if using in a large bowl.",
+        "Fold in the dressing gently until the ingredients are lightly coated.",
+        "Cover and refrigerate for at least 1 hour."
+      ]
+    },
+    {
+      "title": "Serve",
+      "steps": [
+        "Stir gently and taste again before serving.",
+        "Transfer to a serving bowl and garnish with parsley or dill and pickle slices.",
+        "Keep refrigerated until serving."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve chilled as an appetizer, side dish, or picnic salad.","Pair with roasted chicken, grilled meats, or crusty bread.","For a vegetarian version, omit the chicken and ham."]},
-  "chefTips":["Cut the potatoes, carrots, eggs, and pickles into even small cubes for a consistent texture.","Do not overcook the vegetables; they should remain distinct rather than turn mushy.","Cool cooked ingredients promptly before mixing with mayonnaise.","Keep the finished salad refrigerated at 4°C (40°F) or below and do not leave it at room temperature for more than 2 hours."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve chilled as an appetizer, side dish, or picnic salad.",
+      "Pair with roasted chicken, grilled meats, or crusty bread.",
+      "For a vegetarian version, omit the chicken and ham."
+    ]
+  },
+  "chefTips": [
+    "Cut the potatoes, carrots, eggs, and pickles into even small cubes for a consistent texture.",
+    "Do not overcook the vegetables; they should remain distinct rather than turn mushy.",
+    "Cool cooked ingredients promptly before mixing with mayonnaise.",
+    "Keep the finished salad refrigerated at 4°C (40°F) or below and do not leave it at room temperature for more than 2 hours."
+  ]
 }

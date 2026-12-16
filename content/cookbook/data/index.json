@@ -54,5 +54,9 @@
   {
     "category": "Vietnamese",
     "file": "data/vietnamese.json"
+  },
+  {
+    "category": "Tibetan",
+    "file": "data/tibetan.json"
   }
 ]

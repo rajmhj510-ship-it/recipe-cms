@@ -1,16 +1,92 @@
 {
-  "id":"330","title":"Pan-Seared Pork Chops with Mustard Cream Sauce","description":"Bone-in pork chops are seared until golden, rested until juicy, and served with a smooth Dijon mustard cream sauce. Pair with mashed potatoes and green vegetables for a comforting Continental main course.","category":"Continental","time":"35 min","difficulty":"Medium","image":"assets/images/continental/pan-seared-pork-chops-with-mustard-cream-sauce.jpg",
-  "ingredients":[
-    {"title":"For the Pork Chops","items":["4 bone-in pork chops (about 200–250 g each, 2.5 cm thick)","1 tbsp olive oil","1 tbsp unsalted butter","Salt and freshly ground black pepper, to taste","1 sprig fresh rosemary or thyme, optional"]},
-    {"title":"For the Mustard Cream Sauce","items":["2 tbsp unsalted butter","1 medium shallot, finely minced","120 ml dry white wine","150 ml unsalted chicken stock","150 ml heavy cream","1½ tbsp Dijon mustard","1 tsp whole-grain mustard, optional","Salt and black pepper, to taste"]},
-    {"title":"For Garnish","items":["Fresh parsley, finely chopped"]}
+  "id": "328",
+  "title": "Pan-Seared Pork Chops with Mustard Cream Sauce",
+  "description": "Bone-in pork chops are seared until golden, rested until juicy, and served with a smooth Dijon mustard cream sauce. Pair with mashed potatoes and green vegetables for a comforting Continental main course.",
+  "category": "Continental",
+  "time": "35 min",
+  "difficulty": "Medium",
+  "image": "assets/images/continental/pan-seared-pork-chops-with-mustard-cream-sauce.jpg",
+  "ingredients": [
+    {
+      "title": "For the Pork Chops",
+      "items": [
+        "4 bone-in pork chops (about 200–250 g each, 2.5 cm thick)",
+        "1 tbsp olive oil",
+        "1 tbsp unsalted butter",
+        "Salt and freshly ground black pepper, to taste",
+        "1 sprig fresh rosemary or thyme, optional"
+      ]
+    },
+    {
+      "title": "For the Mustard Cream Sauce",
+      "items": [
+        "2 tbsp unsalted butter",
+        "1 medium shallot, finely minced",
+        "120 ml dry white wine",
+        "150 ml unsalted chicken stock",
+        "150 ml heavy cream",
+        "1½ tbsp Dijon mustard",
+        "1 tsp whole-grain mustard, optional",
+        "Salt and black pepper, to taste"
+      ]
+    },
+    {
+      "title": "For Garnish",
+      "items": [
+        "Fresh parsley, finely chopped"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Prepare the Pork Chops","steps":["Pat the pork chops dry with paper towels so they brown well.","Season both sides with salt and pepper. If the chops have been brined, pat them dry and use less or no additional salt."]},
-    {"title":"Sear and Rest the Pork","steps":["Heat the olive oil and butter in a heavy skillet over medium-high heat until shimmering.","Add the pork chops and sear for about 3–4 minutes per side, adjusting for thickness, until well browned.","Add the rosemary or thyme during the final minute and baste the chops with the butter.","Check the centre of each chop with a food thermometer. Whole pork chops should reach 63°C (145°F), followed by a 3-minute rest.","Transfer to a clean plate and rest while making the sauce."]},
-    {"title":"Make the Mustard Cream Sauce","steps":["Pour off excess fat from the skillet, leaving about 1 teaspoon of the drippings.","Add the butter and shallot. Cook over medium heat for 1–2 minutes until softened.","Deglaze with the white wine, scraping up the browned bits. Simmer until reduced by about half.","Stir in the chicken stock and reduce slightly.","Lower the heat, add the cream, and simmer gently until the sauce coats the back of a spoon.","Whisk in the Dijon and whole-grain mustard. Season to taste with salt and pepper. Do not boil rapidly."]},
-    {"title":"Serve","steps":["Return the rested pork chops to the pan briefly if needed to warm them, or plate them and spoon the sauce over the top.","Garnish with chopped parsley.","Serve with buttery mashed potatoes, steamed green beans, or sautéed spinach."]}
+  "instruction": [
+    {
+      "title": "Prepare the Pork Chops",
+      "steps": [
+        "Pat the pork chops dry with paper towels so they brown well.",
+        "Season both sides with salt and pepper. If the chops have been brined, pat them dry and use less or no additional salt."
+      ]
+    },
+    {
+      "title": "Sear and Rest the Pork",
+      "steps": [
+        "Heat the olive oil and butter in a heavy skillet over medium-high heat until shimmering.",
+        "Add the pork chops and sear for about 3–4 minutes per side, adjusting for thickness, until well browned.",
+        "Add the rosemary or thyme during the final minute and baste the chops with the butter.",
+        "Check the centre of each chop with a food thermometer. Whole pork chops should reach 63°C (145°F), followed by a 3-minute rest.",
+        "Transfer to a clean plate and rest while making the sauce."
+      ]
+    },
+    {
+      "title": "Make the Mustard Cream Sauce",
+      "steps": [
+        "Pour off excess fat from the skillet, leaving about 1 teaspoon of the drippings.",
+        "Add the butter and shallot. Cook over medium heat for 1–2 minutes until softened.",
+        "Deglaze with the white wine, scraping up the browned bits. Simmer until reduced by about half.",
+        "Stir in the chicken stock and reduce slightly.",
+        "Lower the heat, add the cream, and simmer gently until the sauce coats the back of a spoon.",
+        "Whisk in the Dijon and whole-grain mustard. Season to taste with salt and pepper. Do not boil rapidly."
+      ]
+    },
+    {
+      "title": "Serve",
+      "steps": [
+        "Return the rested pork chops to the pan briefly if needed to warm them, or plate them and spoon the sauce over the top.",
+        "Garnish with chopped parsley.",
+        "Serve with buttery mashed potatoes, steamed green beans, or sautéed spinach."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve with buttery mashed potatoes or pomme purée.","Pair with steamed green beans or sautéed spinach.","Enjoy with a glass of dry white wine such as Sauvignon Blanc."]},
-  "chefTips":["Pat the pork chops dry before searing for a golden crust.","Allow the chops to rest for 3 minutes after reaching 63°C (145°F).","For deeper flavour, brine the chops in a 5% salt solution (50 g salt per litre of water) for 2–4 hours; pat dry and reduce the seasoning salt afterward.","Keep the cream sauce at a gentle simmer so it stays smooth."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with buttery mashed potatoes or pomme purée.",
+      "Pair with steamed green beans or sautéed spinach.",
+      "Enjoy with a glass of dry white wine such as Sauvignon Blanc."
+    ]
+  },
+  "chefTips": [
+    "Pat the pork chops dry before searing for a golden crust.",
+    "Allow the chops to rest for 3 minutes after reaching 63°C (145°F).",
+    "For deeper flavour, brine the chops in a 5% salt solution (50 g salt per litre of water) for 2–4 hours; pat dry and reduce the seasoning salt afterward.",
+    "Keep the cream sauce at a gentle simmer so it stays smooth."
+  ]
 }

@@ -63,15 +63,6 @@
     "difficulty": "Medium"
   },
   {
-    "id": 208,
-    "title": "Thenthuk (Tibetan Soup)",
-    "category": "Chinese",
-    "file": "data/chinese/thenthuk.json",
-    "image": "assets/images/chinese/thenthuk.jpg",
-    "time": "30 min",
-    "difficulty": "Medium"
-  },
-  {
     "id": 209,
     "title": "Mantou",
     "category": "Chinese",

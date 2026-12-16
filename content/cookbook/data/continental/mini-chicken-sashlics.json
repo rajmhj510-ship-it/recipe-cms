@@ -1,17 +1,101 @@
 {
-  "id":"348","title":"Mini Chicken Shashliks","description":"Small skewers of yogurt-marinated chicken are grilled with colourful peppers, zucchini, and red onion, then brushed with a light balsamic-butter glaze. Serve as a party starter or with rice and salad for a main course.","category":"Continental","time":"2 hr 45 min, including 2 hr marinating","difficulty":"Medium","image":"assets/images/continental/mini-chicken-sashlics.jpg",
-  "ingredients":[
-    {"title":"For the Chicken Marinade","items":["500 g boneless chicken breast or thigh, cut into 2–3 cm cubes","2 tbsp thick plain Greek yogurt","1 tbsp olive oil","1 tbsp Dijon mustard","1 tsp garlic paste","1 tsp ginger paste","1 tsp sweet paprika","½ tsp white or black pepper","½ tsp dried thyme","½ tsp dried oregano","1 tbsp lemon juice","¾ tsp salt, or to taste"]},
-    {"title":"For the Vegetables","items":["1 red bell pepper, cut into 2–3 cm pieces","1 yellow bell pepper, cut into 2–3 cm pieces","1 small zucchini, cut into thick half-moons","1 red onion, cut into petals"]},
-    {"title":"For the Glaze","items":["1 tbsp butter","1 tsp olive oil","1 tsp Worcestershire sauce","1 tsp balsamic glaze","A pinch of salt"]}
+  "id": "346",
+  "title": "Mini Chicken Shashliks",
+  "description": "Small skewers of yogurt-marinated chicken are grilled with colourful peppers, zucchini, and red onion, then brushed with a light balsamic-butter glaze. Serve as a party starter or with rice and salad for a main course.",
+  "category": "Continental",
+  "time": "2 hr 45 min, including 2 hr marinating",
+  "difficulty": "Medium",
+  "image": "assets/images/continental/mini-chicken-sashlics.jpg",
+  "ingredients": [
+    {
+      "title": "For the Chicken Marinade",
+      "items": [
+        "500 g boneless chicken breast or thigh, cut into 2–3 cm cubes",
+        "2 tbsp thick plain Greek yogurt",
+        "1 tbsp olive oil",
+        "1 tbsp Dijon mustard",
+        "1 tsp garlic paste",
+        "1 tsp ginger paste",
+        "1 tsp sweet paprika",
+        "½ tsp white or black pepper",
+        "½ tsp dried thyme",
+        "½ tsp dried oregano",
+        "1 tbsp lemon juice",
+        "¾ tsp salt, or to taste"
+      ]
+    },
+    {
+      "title": "For the Vegetables",
+      "items": [
+        "1 red bell pepper, cut into 2–3 cm pieces",
+        "1 yellow bell pepper, cut into 2–3 cm pieces",
+        "1 small zucchini, cut into thick half-moons",
+        "1 red onion, cut into petals"
+      ]
+    },
+    {
+      "title": "For the Glaze",
+      "items": [
+        "1 tbsp butter",
+        "1 tsp olive oil",
+        "1 tsp Worcestershire sauce",
+        "1 tsp balsamic glaze",
+        "A pinch of salt"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Marinate the Chicken","steps":["Mix the yogurt, olive oil, Dijon mustard, garlic, ginger, paprika, pepper, thyme, oregano, lemon juice, and salt.","Add the chicken and coat evenly. Cover and refrigerate for at least 2 hours. Do not marinate at room temperature."]},
-    {"title":"Prepare the Skewers","steps":["If using wooden skewers, soak them in water for at least 20 minutes.","Thread the chicken and vegetables alternately onto the skewers, leaving a little space between pieces so heat can circulate.","Discard the marinade that has touched the raw chicken."]},
-    {"title":"Grill the Skewers","steps":["Heat a grill pan or outdoor grill over medium heat and lightly oil the cooking surface.","Grill the skewers, turning regularly, for about 10–14 minutes depending on the size of the chicken pieces.","Check the thickest chicken piece with a food thermometer; it must reach 74°C (165°F). If the vegetables char before the chicken is cooked, move the skewers to a cooler part of the grill."]},
-    {"title":"Make and Apply the Glaze","steps":["Melt the butter with the olive oil in a small pan.","Stir in the Worcestershire sauce and balsamic glaze.","Brush the cooked skewers with the glaze just before serving."]},
-    {"title":"Serve","steps":["Arrange the skewers on a platter and serve with garlic aioli, paprika mayonnaise, or a fresh salad.","Garnish with chopped parsley or cilantro if desired."]}
+  "instruction": [
+    {
+      "title": "Marinate the Chicken",
+      "steps": [
+        "Mix the yogurt, olive oil, Dijon mustard, garlic, ginger, paprika, pepper, thyme, oregano, lemon juice, and salt.",
+        "Add the chicken and coat evenly. Cover and refrigerate for at least 2 hours. Do not marinate at room temperature."
+      ]
+    },
+    {
+      "title": "Prepare the Skewers",
+      "steps": [
+        "If using wooden skewers, soak them in water for at least 20 minutes.",
+        "Thread the chicken and vegetables alternately onto the skewers, leaving a little space between pieces so heat can circulate.",
+        "Discard the marinade that has touched the raw chicken."
+      ]
+    },
+    {
+      "title": "Grill the Skewers",
+      "steps": [
+        "Heat a grill pan or outdoor grill over medium heat and lightly oil the cooking surface.",
+        "Grill the skewers, turning regularly, for about 10–14 minutes depending on the size of the chicken pieces.",
+        "Check the thickest chicken piece with a food thermometer; it must reach 74°C (165°F). If the vegetables char before the chicken is cooked, move the skewers to a cooler part of the grill."
+      ]
+    },
+    {
+      "title": "Make and Apply the Glaze",
+      "steps": [
+        "Melt the butter with the olive oil in a small pan.",
+        "Stir in the Worcestershire sauce and balsamic glaze.",
+        "Brush the cooked skewers with the glaze just before serving."
+      ]
+    },
+    {
+      "title": "Serve",
+      "steps": [
+        "Arrange the skewers on a platter and serve with garlic aioli, paprika mayonnaise, or a fresh salad.",
+        "Garnish with chopped parsley or cilantro if desired."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve hot as a starter with garlic aioli or paprika mayonnaise.","Pair with rice, flatbread, or a fresh green salad for a main course.","Add lemon wedges for extra freshness."]},
-  "chefTips":["Cut the chicken into evenly sized pieces so they cook at the same rate.","Marinate in the refrigerator and never reuse the raw-chicken marinade as a serving sauce.","Use a thermometer to confirm 74°C (165°F) in the thickest chicken piece.","Do not pack the skewers tightly; a little space helps the chicken cook evenly."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot as a starter with garlic aioli or paprika mayonnaise.",
+      "Pair with rice, flatbread, or a fresh green salad for a main course.",
+      "Add lemon wedges for extra freshness."
+    ]
+  },
+  "chefTips": [
+    "Cut the chicken into evenly sized pieces so they cook at the same rate.",
+    "Marinate in the refrigerator and never reuse the raw-chicken marinade as a serving sauce.",
+    "Use a thermometer to confirm 74°C (165°F) in the thickest chicken piece.",
+    "Do not pack the skewers tightly; a little space helps the chicken cook evenly."
+  ]
 }

@@ -1,0 +1,12 @@
+[
+  {
+    "id": 208,
+    "title": "Thenthuk (Tibetan Soup)",
+    "category": "Tibetan",
+    "file": "data/chinese/thenthuk.json",
+    "image": "assets/images/chinese/thenthuk.jpg",
+    "description": "A traditional Tibetan hand-pulled noodle soup with chicken or vegetable stock, tender vegetables, and warming aromatics.",
+    "time": "50 min",
+    "difficulty": "Medium"
+  }
+]
