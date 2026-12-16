@@ -1,82 +1,17 @@
 {
-  "id": "804",
-  "title": "Chicken Satay with Peanut Sauce",
-  "description": "Chicken Satay is a classic Thai street food featuring tender marinated chicken skewers grilled over high heat and served with a rich, creamy peanut sauce. Balanced with sweet, savory, tangy, and smoky flavors, it is perfect as an appetizer or main course.",
-
-  "category": "Thai",
-  "time": "4 hr 30 min",
-  "difficulty": "Medium",
-  "image": "assets/images/thai/thai-chicken-satay-with-peanut-sauce.jpg",
-
-  "ingredients": [
-    {
-      "title": "For the Chicken Satay",
-      "items": [
-        "600g (1.3 lbs) boneless, skinless chicken thighs (preferred for juiciness)",
-        "2 tbsp coconut milk",
-        "1 tbsp soy sauce",
-        "1 tbsp fish sauce",
-        "2 tsp palm sugar (or light brown sugar)",
-        "2 tsp ground coriander",
-        "1 tsp ground cumin",
-        "1 tsp turmeric powder",
-        "1 tsp curry powder (yellow Thai or Madras)",
-        "2 garlic cloves, finely grated",
-        "1 tbsp lemongrass, finely minced (white tender part only)",
-        "1 tbsp vegetable oil",
-        "Bamboo skewers (soaked in water 30 mins)"
-      ]
-    },
-    {
-      "title": "For the Peanut Sauce",
-      "items": [
-        "200 ml coconut milk (full-fat, unsweetened)",
-        "4 tbsp roasted unsalted peanuts (ground into paste, or smooth natural peanut butter)",
-        "1 tbsp Thai red curry paste",
-        "1½ tbsp palm sugar (or brown sugar)",
-        "2 tbsp tamarind paste (or substitute with 1½ tbsp rice vinegar + ½ tbsp lime juice)",
-        "1 tbsp fish sauce",
-        "1 tbsp soy sauce",
-        "½ tsp chili flakes (optional, for heat)"
-      ]
-    },
-    {
-      "title": "For Garnish & Serving",
-      "items": [
-        "Fresh cucumber slices or Thai cucumber relish (ajard)",
-        "Cilantro sprigs",
-        "Lime wedges",
-        "Toasted crushed peanuts"
-      ]
-    }
+  "id":"801","title":"Thai Chicken Satay with Peanut Sauce","description":"Tender chicken strips are marinated with coconut milk, curry paste, turmeric, and warm spices, threaded onto skewers, and grilled until lightly charred. Serve with a creamy peanut dipping sauce and a refreshing cucumber relish.","category":"Thai","time":"45 min, plus 2–4 hr marinating","difficulty":"Medium","image":"assets/images/thai/chicken-satay-with-peanut-sauce.jpg",
+  "ingredients":[
+    {"title":"For the Chicken and Marinade","items":["600 g boneless, skinless chicken thighs or breast, cut into long strips","120 ml coconut milk","1 tbsp Thai red curry paste","1 tsp ground turmeric","1 tsp ground coriander","½ tsp ground cumin","1 tbsp fish sauce","1 tbsp light soy sauce","1 tbsp palm or brown sugar","1 tbsp neutral oil","Wooden or metal skewers"]},
+    {"title":"For the Peanut Sauce","items":["200 ml coconut milk","1½ tbsp Thai red curry paste","100 g smooth peanut butter","1 tbsp tamarind paste or lime juice","1 tbsp palm or brown sugar","1 tbsp fish sauce","60–100 ml water, as needed","A pinch of salt, to taste"]},
+    {"title":"For the Cucumber Relish","items":["½ cucumber, finely diced","1 small shallot, finely sliced","1 small red chilli, thinly sliced, optional","60 ml rice vinegar","1 tbsp sugar","A pinch of salt"]}
   ],
-
-  "instruction": [
-    {
-      "title": "Method",
-      "steps": [
-        "Step 1: Marinate the Chicken\n• Slice chicken thighs into long strips (about 1.5 cm wide).\n• Mix coconut milk, soy sauce, fish sauce, palm sugar, coriander, cumin, turmeric, curry powder, garlic, lemongrass, and vegetable oil in a bowl.\n• Add chicken strips, coat well, cover, and marinate at least 4 hours (overnight preferred).",
-        "Step 2: Prepare the Peanut Sauce\n• Heat a small saucepan over medium heat. Add a spoonful of coconut milk and the curry paste; sauté until fragrant (about 1 minute).\n• Add the remaining coconut milk, ground peanuts, palm sugar, tamarind paste, fish sauce, and soy sauce.\n• Simmer gently for 5–7 minutes until thickened. Adjust seasoning (balance of sweet, sour, salty, and nutty).\n• Keep warm until serving.",
-        "Step 3: Grill the Satay\n• Thread marinated chicken strips onto skewers (weave them for even cooking).\n• Preheat grill or cast-iron griddle until very hot.\n• Grill skewers for 2–3 minutes per side until lightly charred and cooked through (internal temp 74°C / 165°F).\n• Brush lightly with coconut milk or marinade during grilling for extra juiciness.",
-        "Step 4: Plate & Serve\n• Place 3–4 skewers per plate, slightly leaning over each other.\n• Drizzle a little peanut sauce artistically on the side, serve the rest in a ramekin.\n• Garnish with cucumber relish, lime wedge, cilantro sprig, and a sprinkle of crushed peanuts."
-      ]
-    }
+  "instruction":[
+    {"title":"Marinate the Chicken","steps":["Mix the coconut milk, curry paste, turmeric, coriander, cumin, fish sauce, soy sauce, sugar, and oil.","Reserve 2 tablespoons of the clean marinade before adding the chicken; keep it refrigerated for brushing if desired.","Add the chicken strips to the remaining marinade, cover, and refrigerate for 2–4 hours. Do not marinate at room temperature."]},
+    {"title":"Prepare the Peanut Sauce","steps":["Warm the coconut milk in a small saucepan over medium-low heat.","Stir in the red curry paste and cook for 1–2 minutes until fragrant.","Add the peanut butter, tamarind or lime juice, palm sugar, and fish sauce.","Whisk in water gradually until the sauce reaches a smooth, spoonable consistency.","Taste and adjust the balance of sweet, salty, sour, and heat. Keep warm over very low heat."]},
+    {"title":"Make the Cucumber Relish","steps":["Stir together the rice vinegar, sugar, and salt until dissolved.","Add the cucumber, shallot, and chilli if using.","Set aside for at least 10 minutes so the flavours develop."]},
+    {"title":"Skewer and Grill the Chicken","steps":["If using wooden skewers, soak them in water for 20–30 minutes.","Thread the marinated chicken strips onto the skewers, leaving a little space between pieces.","Heat a grill or grill pan to medium-high and lightly oil the cooking surface.","Grill the skewers for about 8–12 minutes, turning regularly, until browned and cooked through.","Check the thickest chicken piece with a food thermometer; it must reach 74°C (165°F). Brush only with the reserved clean marinade or fresh coconut milk, never with marinade that touched raw chicken."]},
+    {"title":"Serve","steps":["Arrange the satay skewers on a platter.","Serve with warm peanut sauce and cucumber relish.","Garnish with chopped cilantro or crushed roasted peanuts if desired."]}
   ],
-
-  "servingSuggestions": {
-    "title": "Serving Suggestions",
-    "items": [
-      "Serve with Thai cucumber relish (ajard).",
-      "Pair with jasmine rice or sticky rice.",
-      "Serve extra peanut sauce on the side.",
-      "Enjoy with fresh lime wedges and toasted peanuts."
-    ]
-  },
-
-  "chefTips": [
-    "Char is key: Aim for light caramelization without burning, which deepens flavor.",
-    "Balance flavors: Thai cooking is about harmony—taste the peanut sauce and adjust: add sugar if too sour, tamarind if too sweet, or fish sauce if flat.",
-    "Texture contrast: Always serve with something refreshing (ajard, cucumber relish) to cut through richness.",
-    "Presentation: Keep skewers neatly aligned, sauce cleanly plated, and garnish intentionally."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve as an appetizer with peanut sauce and cucumber relish.","Pair with jasmine rice or a Thai papaya salad for a main course.","Offer lime wedges and extra chilli on the side."]},
+  "chefTips":["Chicken thighs remain juicy on the grill, while breast cooks more quickly.","Marinate in the refrigerator and reserve any clean basting liquid before adding raw chicken.","Do not reuse raw-chicken marinade as a dipping sauce.","Cook chicken to 74°C (165°F) in the thickest part and avoid charring the outside before the centre is done."]
 }
