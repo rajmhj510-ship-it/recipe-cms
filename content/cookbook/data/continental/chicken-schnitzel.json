@@ -1,101 +1,88 @@
 {
   "id": "371",
   "title": "Chicken Schnitzel",
-  "description": "A classic Continental chicken schnitzel featuring thinly pounded chicken breasts coated in crisp golden breadcrumbs and shallow-fried until perfectly crunchy. Served with lemon wedges and traditional accompaniments.",
-
+  "description": "Thin chicken cutlets are coated in seasoned breadcrumbs and shallow-fried until crisp and golden. Serve hot with lemon wedges, parsley, and a simple potato or green salad.",
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/chicken-schnitzel.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken",
       "items": [
-        "Boneless chicken breasts – 4 pieces (approx. 180–200 g each)",
-        "Salt – to taste",
-        "White pepper – to taste",
-        "Lemon juice – 1 tbsp",
-        "Dijon mustard – 1 tsp (optional, for added flavor)"
+        "4 boneless, skinless chicken breast cutlets (about 150 g each)",
+        "½ tsp salt, or to taste",
+        "¼ tsp white or black pepper",
+        "1 tsp Dijon mustard, optional"
       ]
     },
     {
-      "title": "For the Coating",
+      "title": "For the Breading",
       "items": [
-        "All-purpose flour – ½ cup",
-        "Eggs – 2, lightly beaten",
-        "Milk – 2 tbsp (to loosen eggs)",
-        "Breadcrumbs – 1½ cups (preferably fine, golden crumbs)",
-        "Parmesan cheese (grated) – 2 tbsp (optional, for extra crispness and flavor)"
+        "½ cup all-purpose flour",
+        "2 large eggs",
+        "2 tbsp milk or water",
+        "1½ cups fine dry breadcrumbs",
+        "2 tbsp finely grated Parmesan, optional"
       ]
     },
     {
-      "title": "For Frying",
+      "title": "For Frying and Serving",
       "items": [
-        "Clarified butter or neutral oil – for shallow frying (approx. 200 ml)"
-      ]
-    },
-    {
-      "title": "For Garnish & Serving",
-      "items": [
+        "About 200 ml neutral oil or clarified butter, as needed for shallow-frying",
         "Lemon wedges",
-        "Fresh parsley – chopped",
-        "Classic accompaniments: potato salad, mashed potatoes, or buttered vegetables"
+        "Chopped fresh parsley"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Prepare the Chicken",
+      "title": "Prepare the Chicken",
       "steps": [
-        "Trim chicken breasts and butterfly them horizontally.",
-        "Place between two sheets of plastic wrap and gently pound with a meat mallet until about ¼ inch (6 mm) thick.",
-        "Season both sides with salt, pepper, lemon juice, and mustard (if using).",
-        "Rest for 5–10 minutes."
+        "If using whole chicken breasts, slice each horizontally into cutlets. Place between two sheets of food-safe wrap or baking paper.",
+        "Pound gently to an even thickness of about 6 mm. Avoid tearing the meat.",
+        "Season both sides with salt and pepper. Spread a very thin layer of Dijon mustard on one side if desired."
       ]
     },
     {
-      "title": "Step 2 – Breading Procedure",
+      "title": "Set Up the Breading Station",
       "steps": [
-        "Dredge each schnitzel in flour, shaking off excess.",
-        "Dip into the egg-milk mixture ensuring even coating.",
-        "Finally, coat with breadcrumbs (and Parmesan, if using).",
-        "Press gently to help the crumbs adhere well.",
-        "Lay on a tray and chill for 10–15 minutes (helps coating stay intact)."
+        "Place the flour in one shallow bowl.",
+        "In a second bowl, beat the eggs with the milk or water.",
+        "Place the breadcrumbs and Parmesan, if using, in a third bowl.",
+        "Coat each cutlet first in flour, shaking off excess, then in egg, and finally in breadcrumbs. Press the crumbs lightly so they adhere without compacting them too firmly.",
+        "Arrange the breaded cutlets in a single layer and chill for 10 minutes if time allows."
       ]
     },
     {
-      "title": "Step 3 – Cooking",
+      "title": "Shallow-Fry the Schnitzel",
       "steps": [
-        "Heat clarified butter or oil in a wide sauté pan over medium-high heat (approx. 170–175°C).",
-        "Fry schnitzels one or two at a time, 2–3 minutes per side, until golden brown and crisp.",
-        "Drain on paper towels."
+        "Heat a shallow layer of oil or clarified butter in a wide frying pan to about 170–175°C (340–350°F).",
+        "Fry one or two cutlets at a time, without crowding the pan, for about 2–3 minutes per side until golden and crisp.",
+        "Check the thickest part of each cutlet with a food thermometer. Chicken must reach 74°C (165°F). If the coating browns before the centre is cooked, finish briefly in a 180°C (350°F) oven.",
+        "Transfer to a wire rack to drain and keep the coating crisp. Let the oil return to temperature between batches."
       ]
     },
     {
-      "title": "Step 4 – Serving & Presentation",
+      "title": "Serve",
       "steps": [
-        "Plate the schnitzel slightly overlapping or at an angle.",
-        "Garnish with a lemon wedge and fresh parsley.",
-        "Serve with potato salad, buttered vegetables, or a light cucumber-dill salad for a Continental-style presentation.",
-        "Optionally drizzle with a touch of brown butter and capers for an elevated restaurant finish."
+        "Serve immediately with lemon wedges and chopped parsley.",
+        "Accompany with potato salad, cucumber-dill salad, or buttered vegetables."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve with potato salad, mashed potatoes, or buttered vegetables.",
-      "Add a light cucumber-dill salad for a Continental-style presentation.",
-      "Serve immediately with fresh lemon wedges."
+      "Serve with lemon wedges and a simple cucumber-dill salad.",
+      "Pair with warm potato salad or buttered vegetables.",
+      "Add a spoonful of cranberry compote or a light mustard sauce if desired."
     ]
   },
-
   "chefTips": [
-    "Use clarified butter for authentic flavor and even browning.",
-    "Rest the fried schnitzels on a wire rack to stay crisp.",
-    "For a gourmet twist, pair with cranberry compote or mustard cream sauce."
+    "Pound the chicken to an even thickness so it cooks quickly and evenly.",
+    "Do not press the breadcrumbs too firmly onto the cutlet; a light coating fries up crisp.",
+    "Use a thermometer to verify 74°C (165°F) because browning does not confirm the chicken is cooked through.",
+    "Drain on a wire rack rather than stacking the schnitzels, which traps steam and softens the crust."
   ]
 }
