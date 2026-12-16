@@ -2,7 +2,7 @@
   "id": "225",
   "title": "Glass Noodle Salad",
   "category": "Chinese",
-  "time": "30 mins",
+  "time": "30 min",
   "difficulty": "Easy",
   "image": "assets/images/chinese/glass-noodle-salad.jpg",
 
@@ -67,8 +67,8 @@
       "title": "2. Prepare Vegetables and Protein",
       "steps": [
         "Julienne cucumber, carrot, and red bell pepper.",
-        "Slice spring onions and blanch bean sprouts if using.",
-        "Slice protein into bite-sized pieces."
+        "Slice spring onions and blanch bean sprouts in boiling water until just tender, then drain and cool promptly.",
+        "Use only fully cooked, chilled protein. Keep it refrigerated until assembly and slice it with clean utensils."
       ]
     },
     {
@@ -88,7 +88,7 @@
       "title": "5. Garnish and Serve",
       "steps": [
         "Sprinkle sesame seeds, herbs, and peanuts on top.",
-        "Serve immediately or chilled."
+        "Serve immediately or keep chilled until serving. Refrigerate leftovers within 2 hours (1 hour above 32°C / 90°F) and use within 3 days."
       ]
     }
   ],
