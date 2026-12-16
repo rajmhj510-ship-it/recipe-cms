@@ -2,36 +2,33 @@
   "id": 101,
   "title": "Falafel",
   "description": "Falafel is a beloved Middle Eastern street food made from soaked chickpeas, fresh herbs, and aromatic spices. Crispy on the outside and tender inside, it is traditionally served in warm pita bread or as part of a mezze platter with tahini and fresh vegetables.",
-
   "category": "Arabic",
   "time": "45 min",
   "difficulty": "Medium",
   "image": "assets/images/arabic/falafel.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients (Makes ~20 falafel balls)",
       "items": [
-        "Chickpeas (dry, not canned) – 250 g (1 ¼ cups), soaked overnight (12–18 hours)",
-        "Onion – 1 medium, finely chopped",
-        "Garlic – 4–5 cloves",
-        "Fresh parsley – 1 cup, tightly packed",
-        "Fresh cilantro (coriander leaves) – 1 cup, tightly packed",
-        "Fresh dill (optional, adds depth) – ½ cup",
-        "Baking soda – 1 tsp (activated in water right before frying)",
-        "Ground cumin – 2 tsp",
-        "Ground coriander – 2 tsp",
-        "Ground black pepper – 1 tsp",
-        "Aleppo pepper or chili flakes – ½ tsp (optional for heat)",
-        "Salt – 1½ tsp (adjust to taste)",
-        "Sesame seeds (toasted) – 2 tbsp",
-        "Flour or chickpea flour – 1–2 tbsp (only if mix is too wet)",
-        "Cold water – as needed (few tsp)",
-        "Oil for frying – neutral (sunflower, peanut, or corn oil)"
+        "250 g (1¼ cups) dried chickpeas (not canned), soaked overnight for 12–18 hours",
+        "1 medium onion, finely chopped",
+        "4–5 garlic cloves",
+        "1 cup tightly packed fresh parsley",
+        "1 cup tightly packed fresh cilantro (coriander leaves)",
+        "½ cup fresh dill (optional)",
+        "1 tsp baking soda (activate in water just before frying)",
+        "2 tsp ground cumin",
+        "2 tsp ground coriander",
+        "1 tsp ground black pepper",
+        "½ tsp Aleppo pepper or chili flakes (optional)",
+        "1½ tsp salt (adjust to taste)",
+        "2 tbsp toasted sesame seeds",
+        "1–2 tbsp flour or chickpea flour (only if the mixture is too wet)",
+        "A few teaspoons of cold water, as needed",
+        "Neutral oil, for frying (sunflower, peanut, or corn oil)"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Soak Chickpeas",
@@ -66,7 +63,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -75,7 +71,6 @@
       "Modern touch: Garnish with microgreens, pomegranate seeds, or sumac onions for elevated presentation."
     ]
   },
-
   "chefTips": [
     "Never use canned chickpeas – they make falafel mushy.",
     "Chill the mixture before frying to avoid breaking apart.",
