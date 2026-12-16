@@ -2,52 +2,49 @@
   "id": 3001,
   "title": "Tulumba",
   "description": "Traditional Turkish Tulumba is a classic syrup-soaked fried pastry celebrated for its deeply golden, crisp ridges and light, slightly chewy center. Hot, freshly fried tulumba are soaked briefly in cold syrup, creating the characteristic contrast of crisp exterior and sweet, well-absorbed syrup.",
-  
   "category": "Turkish",
   "time": "90 min",
   "difficulty": "Professional",
   "image": "assets/images/turkish/tulumba.jpg",
-
   "ingredients": [
     {
       "title": "For the Syrup",
       "items": [
-        "Granulated sugar – 500 g",
-        "Water – 400 ml",
-        "Fresh lemon juice – 10 g (approximately 2 tsp)",
-        "Lemon peel – 1 small strip (optional)"
+        "500 g granulated sugar",
+        "400 ml water",
+        "10 g fresh lemon juice (approximately 2 tsp)",
+        "1 small strip of lemon peel (optional)"
       ]
     },
     {
       "title": "For the Tulumba Dough",
       "items": [
-        "Water – 250 ml",
-        "Unsalted butter – 50 g",
-        "Sunflower oil – 15 ml",
-        "Granulated sugar – 5 g",
-        "Sea salt – 2 g",
-        "All-purpose flour – 150 g",
-        "Fine semolina – 20 g",
-        "Cornstarch – 10 g",
-        "Eggs – 3 large (approximately 150 g without shells)"
+        "250 ml water",
+        "50 g unsalted butter",
+        "15 ml sunflower oil",
+        "5 g granulated sugar",
+        "2 g sea salt",
+        "150 g all-purpose flour",
+        "20 g fine semolina",
+        "10 g cornstarch",
+        "3 large eggs (approximately 150 g without shells)"
       ]
     },
     {
       "title": "For Frying",
       "items": [
-        "Neutral high-smoke-point oil (sunflower or canola) – approximately 1.5–2 L"
+        "Approximately 1.5–2 L neutral high-smoke-point oil (sunflower or canola)"
       ]
     },
     {
       "title": "Garnishes & Accompaniments",
       "items": [
-        "Ground pistachios – optional",
-        "Turkish tea or coffee – to serve",
-        "Lemon slices – optional"
+        "Ground pistachios (optional)",
+        "Turkish tea or coffee, to serve",
+        "Lemon slices (optional)"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Syrup",
@@ -126,7 +123,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -136,7 +132,6 @@
       "Optional lemon slices can be served alongside."
     ]
   },
-
   "chefTips": [
     "Use cold syrup and hot tulumba for the best texture and syrup absorption.",
     "Cook the flour and semolina mixture properly before incorporating the eggs to develop the dough structure.",
