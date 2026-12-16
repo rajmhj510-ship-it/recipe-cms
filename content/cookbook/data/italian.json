@@ -1,5 +1,15 @@
 [
   {
+    "id": 361,
+    "title": "Spaghetti with Bolognese-Style Ragù",
+    "category": "Italian",
+    "file": "data/italian/spaghetti-bolognese.json",
+    "image": "assets/images/continental/spaghetti-bolognese.jpg",
+    "description": "Spaghetti with a slow-simmered beef and pork ragù, tomato, wine, milk, and aromatics.",
+    "time": "3 hr 30 min",
+    "difficulty": "Medium"
+  },
+  {
     "id": 901,
     "title": "Chicken Cacciatore",
     "category": "Italian",
@@ -93,7 +103,7 @@
     "id": 910,
     "title": "Poulet à la Pizza (Chicken Pizza)",
     "category": "Italian",
-    "file": "data/italian/poulet-a-la-pizza-chicken-pizza.json",
+    "file": "data/italian/poulet-a-la-pizza.json",
     "image": "assets/images/italian/poulet-à-la-pizza.jpg",
     "description": "Wood-fired style chicken pizza with mozzarella and San Marzano tomato sauce.",
     "time": "32 min",
@@ -118,16 +128,6 @@
     "description": "Authentic Roman pasta with guanciale, Pecorino Romano, eggs, and black pepper.",
     "time": "25 min",
     "difficulty": "Medium"
-  },
-  {
-    "id": 913,
-    "title": "Mac and Cheese",
-    "category": "Italian",
-    "file": "data/italian/mac-and-cheese.json",
-    "image": "assets/images/italian/mac-and-cheese.jpg",
-    "description": "Creamy baked pasta with a blend of premium Italian cheeses.",
-    "time": "45 min",
-    "difficulty": "Easy"
   },
   {
     "id": 914,
