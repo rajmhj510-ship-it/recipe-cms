@@ -2,10 +2,9 @@
   "id": 217,
   "title": "Soft Fried Chicken with Hot Bean Sauce",
   "category": "Chinese",
-  "time": "",
-  "difficulty": "",
+  "time": "About 45 min",
+  "difficulty": "Medium",
   "image": "assets/images/chinese/soft-fried-chicken-with-hot-bean-sauce.jpg",
-
   "ingredients": [
     {
       "title": "For the Chicken",
@@ -40,7 +39,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Marinate the Chicken",
@@ -61,7 +59,7 @@
       "steps": [
         "Heat oil in a wok or deep fryer to 170–180°C (340–355°F).",
         "Lightly coat chicken pieces with potato starch.",
-        "Fry in batches until golden but still soft inside (do not over-fry). Drain on paper towels."
+        "Fry in batches until golden and crisp, then check the thickest pieces reach 74°C (165°F). Continue cooking if needed; do not rely on colour alone."
       ]
     },
     {
@@ -77,7 +75,7 @@
       "steps": [
         "Pour the prepared hot bean sauce into the wok with aromatics.",
         "Bring to a simmer for 1–2 minutes.",
-        "Add fried chicken and toss gently to coat. Heat through for another minute."
+        "Add the fried chicken and toss gently to coat. Simmer until the sauce is hot throughout and recheck that the thickest chicken pieces reach 74°C (165°F)."
       ]
     },
     {
@@ -88,7 +86,6 @@
       ]
     }
   ],
-
   "chefTips": [
     "Soft chicken texture: Marinate with egg white and cornstarch to get silky, tender restaurant-style mouthfeel.",
     "Control spice: Doubanjiang is very salty and spicy — adjust according to taste.",

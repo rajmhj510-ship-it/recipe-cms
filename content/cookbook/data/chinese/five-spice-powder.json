@@ -2,25 +2,22 @@
   "id": 227,
   "title": "Five-Spice Powder",
   "description": "A fragrant and aromatic Chinese spice blend made from toasted Sichuan peppercorns, fennel seeds, star anise, cloves, and cassia cinnamon. This homemade five-spice powder adds a warm, savory, slightly sweet, and peppery flavor to meats, stir-fries, braises, vegetables, tofu, and marinades.",
-  
   "category": "Chinese",
   "time": "10 min",
   "difficulty": "Easy",
   "image": "assets/images/chinese/five-spice-powder.jpg",
-
   "ingredients": [
     {
       "title": "Spice Blend",
       "items": [
-        "2 tbsp Sichuan peppercorns",
+        "1 tbsp Sichuan peppercorns",
         "2 tbsp fennel seeds",
         "2 whole star anise",
         "1 tsp whole cloves",
-        "1 small piece Chinese cinnamon (cassia), broken into pieces"
+        "1 piece Chinese cinnamon (cassia), about 2 inches long"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Toast the Spices",
@@ -47,7 +44,6 @@
       ]
     }
   ],
-
   "chefTips": [
     "Toast the whole spices gently to release their natural oils and deepen the flavor.",
     "Use Chinese cinnamon (cassia) rather than regular sweet cinnamon for a more traditional flavor.",

@@ -6,7 +6,6 @@
   "difficulty": "Medium",
   "Servings": "4 portions",
   "image": "assets/images/chinese/hot-garlic-chicken.jpg",
-
   "ingredients": [
     {
       "title": "For Chicken",
@@ -49,7 +48,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Marinate & Prep Chicken",
@@ -62,7 +60,7 @@
       "title": "Fry Chicken",
       "steps": [
         "Heat a wok with 2 tbsp oil until smoking hot.",
-        "Sear chicken pieces on high heat until golden and 80% cooked. Remove and set aside."
+        "Sear chicken pieces on high heat until lightly golden; they will finish cooking in the sauce."
       ]
     },
     {
@@ -80,6 +78,7 @@
       "steps": [
         "Return chicken to wok, toss well.",
         "Stir in cornstarch slurry gradually to get a glossy, thick sauce that coats the chicken.",
+        "Simmer gently until the thickest chicken pieces reach 74°C (165°F), checking with an instant-read thermometer; continue cooking if needed.",
         "Adjust seasoning with salt and a touch of sesame oil for aroma."
       ]
     },
@@ -91,7 +90,6 @@
       ]
     }
   ],
-
   "chefTips": [
     "High heat wok cooking is essential for the smoky \"wok hei\" flavor.",
     "Balance spicy, tangy, sweet, and umami elements carefully.",

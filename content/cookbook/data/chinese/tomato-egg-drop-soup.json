@@ -2,10 +2,9 @@
   "id": 212,
   "title": "Tomato Egg Drop Soup",
   "category": "Chinese",
-  "time": "10 min + 15 min",
-  "difficulty": "",
+  "time": "25 min",
+  "difficulty": "Easy",
   "image": "assets/images/chinese/tomato-egg-drop-soup.jpg",
-
   "ingredients": [
     {
       "title": "Soup Base",
@@ -37,7 +36,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Tomatoes",
@@ -72,7 +70,6 @@
       ]
     }
   ],
-
   "chefTips": [
     "Use ripe tomatoes for natural sweetness and better color.",
     "Strain soup if you prefer a smoother texture.",
