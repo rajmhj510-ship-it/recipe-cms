@@ -1,89 +1,14 @@
 {
-  "id": "905",
-  "title": "Enriched Pizza Dough",
-  "description": "Enriched Pizza Dough",
-
-  "category": "Italian",
-  "time": "48 hr",
-  "difficulty": "Medium",
-  "image": "assets/images/italian/enriched-pizza-dough.jpg",
-
-  "ingredients": [
-    {
-      "title": "Ingredients",
-      "items": [
-        "00 Pizza Flour – 1000 g (high-protein Italian flour, ~12.5% protein)",
-        "Water (cool, filtered) – 600 g (60%)",
-        "Whole Milk – 100 g (10%)",
-        "Olive Oil (extra-virgin, delicate) – 50 g (5%)",
-        "Unsalted Butter (softened) – 30 g (3%)",
-        "Egg Yolk – 40 g (about 2 yolks, optional – gives rich color/flavor)",
-        "Sugar (fine) – 20 g (2%)",
-        "Salt (fine sea salt) – 20 g (2%)",
-        "Fresh Yeast – 10 g (or 3.5 g instant dry yeast)"
-      ]
-    }
+  "id":"905","title":"Enriched Pizza Dough","description":"A soft, flavourful pizza dough enriched with milk, olive oil, butter, and egg yolk. A long, cool fermentation develops flavour while the enriched crumb bakes tender with a golden, lightly crisp crust.","category":"Italian","time":"28–52 hr, including cold fermentation","difficulty":"Medium","image":"assets/images/italian/enriched-pizza-dough.jpg",
+  "ingredients":[{"title":"For the Dough","items":["1,000 g strong 00 pizza flour (about 12–13% protein)","600 g cool water","100 g whole milk","50 g extra-virgin olive oil","30 g unsalted butter, softened","40 g egg yolk (about 2 yolks), optional","20 g fine sugar","20 g fine sea salt","3 g fresh yeast or 1 g instant dry yeast"]}],
+  "instruction":[
+    {"title":"Autolyse","steps":["Combine the flour, water, and milk in a mixer bowl or large mixing bowl.","Mix until no dry flour remains. Cover and rest for 20–30 minutes."]},
+    {"title":"Mix and Develop the Dough","steps":["Add the yeast, sugar, and egg yolk if using. Mix on low speed until incorporated.","Add the salt and mix until the dough begins to develop strength.","Gradually add the olive oil and softened butter in small portions, allowing each addition to incorporate before adding more.","Knead until smooth, elastic, and moderately strong; a small piece should stretch into a thin membrane without tearing immediately.","Aim for a final dough temperature of about 24–25°C (75–77°F)."]},
+    {"title":"Bulk Fermentation","steps":["Place the dough in a lightly oiled covered container.","Leave at room temperature for about 1–2 hours, until it has risen by roughly 50% and feels aerated. Avoid waiting for a full doubling if the room is warm."]},
+    {"title":"Divide and Cold-Ferment","steps":["Turn the dough onto a lightly floured surface and divide into 7 portions of about 265 g each.","Shape into smooth, tight balls and place in lightly oiled, covered dough trays with enough room to expand.","Refrigerate at about 4°C (39°F) for 24–48 hours."]},
+    {"title":"Final Proof","steps":["Remove the dough balls from the refrigerator about 2–3 hours before baking, depending on room temperature.","Keep covered while they warm and relax. The dough should feel airy and extensible but still hold its shape."]},
+    {"title":"Shape and Bake","steps":["Preheat a baking steel or stone at the oven's maximum temperature for at least 45 minutes; 250–300°C (480–570°F) is ideal for a home oven.","Stretch each dough ball gently into a round, keeping air in the rim. Avoid using a rolling pin if you want a puffy edge.","Add toppings sparingly so the centre does not become soggy.","Bake in a home oven for about 5–8 minutes, depending on temperature and topping load, until the base is cooked and the crust is golden.","In a dedicated pizza oven at about 400–450°C (750–840°F), baking may take roughly 90–120 seconds; turn as needed for even colour."]}
   ],
-
-  "instruction": [
-    {
-      "title": "Step 1 – Autolyse",
-      "steps": [
-        "In a spiral mixer or by hand, combine flour, water, and milk until no dry spots remain.",
-        "Rest 30 minutes, covered, to hydrate the flour."
-      ]
-    },
-    {
-      "title": "Step 2 – Mix & Develop Gluten",
-      "steps": [
-        "Add yeast, sugar, and egg yolk. Mix on low speed until incorporated.",
-        "Gradually add salt, then olive oil and butter in small portions, mixing until the dough is smooth, silky, and moderately strong (windowpane test).",
-        "Final dough temperature: 24–25°C (75–77°F)."
-      ]
-    },
-    {
-      "title": "Step 3 – Bulk Fermentation",
-      "steps": [
-        "Place in a lightly oiled container.",
-        "Bulk rise 2–3 hours at 24°C (75°F) until just doubled."
-      ]
-    },
-    {
-      "title": "Step 4 – Cold Fermentation",
-      "steps": [
-        "Gently degas, divide into 250 g portions, shape into tight balls.",
-        "Place in lightly oiled dough trays, cover.",
-        "Refrigerate at 4°C (39°F) for 24–48 hours (flavor develops)."
-      ]
-    },
-    {
-      "title": "Step 5 – Final Proof",
-      "steps": [
-        "Remove dough balls from fridge 2–3 hours before baking.",
-        "Dough should be airy, extensible, but still hold structure."
-      ]
-    },
-    {
-      "title": "Step 6 – Baking",
-      "steps": [
-        "Preheat oven with baking steel/stone to 300°C (575°F) or as hot as possible.",
-        "Stretch dough gently into round, maintaining air in edges.",
-        "Top minimally (this dough shines with quality ingredients).",
-        "Bake 90–120 seconds in a pizza oven or 5–7 minutes in a deck/stone oven until golden, puffed, and slightly caramelized."
-      ]
-    }
-  ],
-
-  "servingSuggestions": {
-    "title": "Yield",
-    "items": [
-      "~4 x 250 g dough balls (for 4 pizzas, 10–12 inch each)."
-    ]
-  },
-
-  "chefTips": [
-    "Texture: Enriched dough gives a tender crumb, slightly brioche-like but still structured enough for pizza.",
-    "Best Pairings: White pizzas (bianca), truffle, prosciutto, burrata, smoked mozzarella, roasted vegetables, or delicate seafood toppings.",
-    "Restaurant Tip: Brush crust edges lightly with olive oil or clarified butter before baking for enhanced sheen and flavor."
-  ]
+  "servingSuggestions":{"title":"Yield and Uses","items":["Makes about 7 dough balls of approximately 265 g each.","Suitable for 11–12 inch pizzas, depending on how thinly the dough is stretched.","Works particularly well with white pizzas, roasted vegetables, prosciutto, burrata, or smoked mozzarella."]},
+  "chefTips":["This is an enriched dough, so the crumb is softer and more tender than a lean Neapolitan-style dough.","The yeast amount is intentionally low for a 24–48 hour cold fermentation; keep the dough refrigerated during that stage.","If the dough is difficult to stretch, cover and rest it for another 10–15 minutes rather than forcing it.","Avoid overloading the centre with toppings, as enriched dough can brown before a very wet centre cooks through.","Brush the crust lightly with olive oil after baking if desired."]
 }
