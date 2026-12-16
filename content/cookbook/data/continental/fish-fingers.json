@@ -1,102 +1,92 @@
 {
   "id": "340",
   "title": "Fish Fingers",
-  "description": "Fish Fingers are a classic Continental appetizer made with firm white fish coated in a crispy panko breadcrumb crust and fried until golden brown. Served with tartar sauce or lemon-dill aioli, they are crunchy on the outside and tender inside.",
-
+  "description": "Firm white fish is cut into even batons, coated in seasoned panko breadcrumbs, and fried until crisp and golden. Serve hot with tartar sauce, lemon wedges, and a fresh salad.",
   "category": "Continental",
   "time": "40 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/fish-fingers.jpg",
-
   "ingredients": [
     {
       "title": "For the Fish Fingers",
       "items": [
-        "Firm white fish fillets (cod, haddock, halibut, or seabass), skinless and boneless – 500 g",
-        "Sea salt – 1 tsp",
-        "White pepper – ½ tsp",
-        "Lemon zest – 1 tsp",
-        "Fresh parsley, finely chopped – 1 tbsp",
-        "All-purpose flour (seasoned lightly with salt & pepper) – 2 tbsp",
-        "Eggs, beaten with 1 tbsp cold water – 2",
-        "Panko breadcrumbs – 100 g",
-        "Parmesan, finely grated – 30 g (optional)",
-        "Smoked paprika – ½ tsp"
+        "500 g firm white fish fillets, such as cod or haddock, skinless and boneless",
+        "1 tsp fine salt, or to taste",
+        "½ tsp white or black pepper",
+        "1 tsp finely grated lemon zest",
+        "1 tbsp chopped fresh parsley",
+        "½ cup all-purpose flour, lightly seasoned",
+        "2 large eggs, beaten with 1 tbsp cold water",
+        "100 g panko breadcrumbs",
+        "30 g finely grated Parmesan, optional",
+        "½ tsp paprika, optional"
       ]
     },
     {
-      "title": "For the Accompaniment",
+      "title": "For Frying and Serving",
       "items": [
-        "Homemade tartar sauce or lemon-dill aioli – 150 g",
-        "Lemon – 1, cut into wedges",
-        "Microgreens or lightly dressed mesclun salad"
-      ]
-    },
-    {
-      "title": "For Frying",
-      "items": [
-        "Neutral oil with a high smoke point (sunflower, grapeseed, or peanut oil)"
+        "Neutral oil, for deep-frying",
+        "150 g tartar sauce or lemon-dill mayonnaise",
+        "1 lemon, cut into wedges",
+        "A small green salad, optional"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Prepare the Fish",
+      "title": "Prepare the Fish",
       "steps": [
-        "Cut fish fillets into even batons (approx. 2 cm × 8 cm).",
-        "Pat dry thoroughly with kitchen towel.",
-        "Season with salt, pepper, lemon zest, and parsley.",
-        "Let rest for 10 minutes."
+        "Check the fish carefully for bones and remove any skin.",
+        "Cut into even batons about 2 cm thick and 7–8 cm long.",
+        "Pat thoroughly dry with paper towels, then season with salt, pepper, lemon zest, and parsley."
       ]
     },
     {
-      "title": "Step 2 – Prepare the Coating",
+      "title": "Set Up the Coating Station",
       "steps": [
-        "Mix panko breadcrumbs, Parmesan, and smoked paprika.",
-        "Set up a dredging station with flour, egg wash, and breadcrumb mixture."
+        "Place the seasoned flour in one shallow dish.",
+        "Place the beaten eggs in a second dish.",
+        "Mix the panko with Parmesan and paprika if using in a third dish."
       ]
     },
     {
-      "title": "Step 3 – Coat the Fish",
+      "title": "Coat the Fish",
       "steps": [
         "Dredge each fish baton in flour and shake off the excess.",
-        "Dip into the egg wash, then coat generously in the panko mixture.",
-        "Press lightly so the crumbs adhere.",
-        "Lay on parchment and refrigerate for 20 minutes to help the crust set."
+        "Dip in beaten egg, allowing excess to drip away.",
+        "Coat evenly in the panko mixture and press lightly so the crumbs adhere.",
+        "Arrange on a tray and refrigerate for 10–15 minutes while the oil heats."
       ]
     },
     {
-      "title": "Step 4 – Frying",
+      "title": "Fry Until Cooked Through",
       "steps": [
-        "Heat oil in a deep pan to 180°C (350°F).",
-        "Fry fish fingers in small batches for 2–3 minutes until golden brown and crisp.",
-        "Remove and drain on a wire rack."
+        "Heat the oil in a deep, heavy pot to 175–180°C (350–355°F). Do not fill the pot more than halfway.",
+        "Fry the fish fingers in small batches for about 2–4 minutes, turning once, until golden and crisp.",
+        "Check the thickest piece; fish should reach 63°C (145°F) and turn opaque and flake easily.",
+        "Transfer to a wire rack to drain. Allow the oil to return to temperature between batches."
       ]
     },
     {
-      "title": "Step 5 – Serving",
+      "title": "Serve",
       "steps": [
-        "Plate with a quenelle of tartar sauce or lemon-dill aioli.",
-        "Serve with lemon wedges and microgreens.",
-        "Optional: Dust the plate rim with smoked paprika or serve atop a pea purée."
+        "Serve hot with tartar sauce, lemon wedges, and a small green salad.",
+        "French fries or coleslaw make a good side for a more substantial meal."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve hot with tartar sauce or lemon-dill aioli.",
+      "Serve hot with tartar sauce or lemon-dill mayonnaise.",
       "Pair with French fries, coleslaw, or a fresh green salad.",
-      "Garnish with lemon wedges and microgreens for an elegant presentation."
+      "Add lemon wedges just before serving."
     ]
   },
-
   "chefTips": [
-    "Panko breadcrumbs create a light, crispy coating, while Parmesan adds extra umami flavor.",
-    "Refrigerate the coated fish for 20 minutes before frying to help the coating stay intact.",
-    "Drain on a wire rack instead of paper towels to maintain crispness.",
-    "For a lighter version, bake at 200°C (400°F) with a drizzle of olive oil, turning once for even browning."
+    "Pat the fish dry before coating so the crumbs adhere and the oil splatters less.",
+    "Panko gives a light, crisp coating; fine breadcrumbs can be used for a more compact crust.",
+    "Fry in small batches and verify that the fish reaches 63°C (145°F) at the thickest point.",
+    "Drain on a wire rack rather than stacking the fish fingers, which traps steam."
   ]
 }

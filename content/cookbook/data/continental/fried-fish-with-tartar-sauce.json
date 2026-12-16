@@ -1,100 +1,105 @@
 {
-  "id": 301,
+  "id": "301",
   "title": "Fried Fish with Tartar Sauce",
+  "description": "Firm white-fish fillets are coated in a light, crisp batter and fried until golden. Serve with a tangy homemade tartar sauce, lemon wedges, and fries or a fresh salad.",
   "category": "Continental",
   "time": "50 min",
   "difficulty": "Medium",
   "image": "assets/images/continental/fried-fish-with-tartar-sauce.jpg",
-
   "ingredients": [
     {
-      "title": "For the Fish",
+      "title": "For the Fish and Batter",
       "items": [
-        "White fish fillets (cod, haddock, or halibut) – 800 g (approx. 200 g each, skinless & boneless)",
-        "All-purpose flour – 100 g",
-        "Cornstarch – 50 g",
-        "Baking powder – ½ tsp",
-        "Cold sparkling water (or chilled beer for beer-batter style) – 200 ml",
-        "Egg – 1",
-        "Sea salt – to taste",
-        "Freshly ground black pepper – to taste",
-        "Oil (neutral, high smoke point: sunflower or canola) – for deep-frying"
+        "800 g firm white fish fillets, such as cod or haddock, skinless and boneless",
+        "100 g all-purpose flour, plus a little extra for dusting",
+        "50 g cornstarch",
+        "½ tsp baking powder",
+        "1 large egg",
+        "200 ml very cold sparkling water",
+        "½ tsp salt, plus more to taste",
+        "Black pepper, to taste",
+        "Neutral oil, for deep-frying"
       ]
     },
     {
       "title": "For the Tartar Sauce",
       "items": [
-        "Mayonnaise – 200 g (high-quality, preferably homemade)",
-        "Cornichons (finely chopped) – 30 g",
-        "Capers (rinsed, finely chopped) – 20 g",
-        "Shallot (finely minced) – 1 small",
-        "Fresh parsley (finely chopped) – 1 tbsp",
-        "Fresh dill (finely chopped) – 1 tsp",
-        "Lemon juice – 1 tbsp",
-        "Dijon mustard – 1 tsp",
-        "Sea salt & white pepper – to taste"
+        "200 g mayonnaise",
+        "30 g cornichons, finely chopped",
+        "20 g capers, rinsed and finely chopped",
+        "1 small shallot, finely minced",
+        "1 tbsp chopped fresh parsley",
+        "1 tsp chopped fresh dill",
+        "1 tbsp lemon juice",
+        "1 tsp Dijon mustard",
+        "Black pepper, to taste"
       ]
     },
     {
-      "title": "Garnishes & Accompaniments",
+      "title": "For Serving",
       "items": [
         "Lemon wedges",
-        "Microgreens or parsley sprigs",
-        "Hand-cut fries or roasted baby potatoes (optional)"
+        "Hand-cut fries or roasted potatoes, optional",
+        "A small green salad, optional"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Prepare the Tartar Sauce",
+      "title": "Make the Tartar Sauce",
       "steps": [
-        "In a bowl, combine mayonnaise, chopped cornichons, capers, shallot, parsley, dill, lemon juice, and Dijon mustard.",
-        "Season lightly with sea salt and white pepper.",
-        "Mix until smooth and well combined. Cover and refrigerate for at least 30 minutes to let the flavors meld."
-      ]
-    },
-    {
-      "title": "Prepare the Batter",
-      "steps": [
-        "In a chilled mixing bowl, whisk together flour, cornstarch, baking powder, and a pinch of salt.",
-        "Make a well in the center and add the egg.",
-        "Slowly whisk in the cold sparkling water (or beer) until the batter is smooth and slightly thick but still flowing.",
-        "Tip: Keep the batter cold for extra crispiness."
+        "Mix the mayonnaise, cornichons, capers, shallot, parsley, dill, lemon juice, and Dijon mustard in a bowl.",
+        "Season with black pepper and taste before adding salt because the capers and cornichons are already salty.",
+        "Cover and refrigerate for at least 20 minutes to allow the flavours to develop."
       ]
     },
     {
       "title": "Prepare the Fish",
       "steps": [
-        "Pat fish fillets completely dry with paper towels.",
-        "Season lightly with salt and pepper.",
-        "Dust each fillet in a little plain flour to help the batter stick."
+        "Cut the fish into even portions. Check carefully for bones and remove any skin.",
+        "Pat the fillets thoroughly dry and season lightly with salt and black pepper.",
+        "Dust each portion with a little plain flour and shake off the excess."
       ]
     },
     {
-      "title": "Frying",
+      "title": "Mix the Batter",
       "steps": [
-        "Heat oil in a deep pan or fryer to 180°C (350°F).",
-        "Dip each fillet into the batter, allowing excess to drip off.",
-        "Gently lower into hot oil and fry for 4–6 minutes, until golden brown and crisp.",
-        "Drain on a rack or paper towels."
+        "Whisk the flour, cornstarch, baking powder, and salt together in a chilled bowl.",
+        "Make a well in the centre and add the egg.",
+        "Gradually whisk in the cold sparkling water until the batter is smooth but still lightly thick. Do not overmix.",
+        "Keep the batter cold and use it promptly."
       ]
     },
     {
-      "title": "Plating",
+      "title": "Fry the Fish",
       "steps": [
-        "Place fish fillet on a warm plate.",
-        "Serve with a quenelle or ramekin of tartar sauce.",
-        "Garnish with lemon wedge and microgreens/parsley.",
-        "Optional: Add crispy fries or roasted baby potatoes for a full continental-style presentation."
+        "Heat the oil in a deep, heavy pot to 175–180°C (350–355°F). Do not fill the pot more than halfway.",
+        "Dip each floured fish portion into the batter, allow excess to drip away, and lower carefully into the oil.",
+        "Fry in small batches for about 4–6 minutes, turning if needed, until crisp and golden.",
+        "Check the thickest part of the fish; it should reach 63°C (145°F), appear opaque, and flake easily.",
+        "Transfer to a wire rack to drain and let the oil return to temperature between batches."
+      ]
+    },
+    {
+      "title": "Serve",
+      "steps": [
+        "Serve the fried fish immediately with chilled tartar sauce and lemon wedges.",
+        "Add fries or roasted potatoes and a small green salad if desired."
       ]
     }
   ],
-
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with tartar sauce and lemon wedges.",
+      "Pair with fries, roasted potatoes, or a crisp green salad.",
+      "Keep the tartar sauce chilled and serve it separately."
+    ]
+  },
   "chefTips": [
-    "Use sparkling water/beer ice cold—it ensures a light, airy batter.",
-    "Do not overcrowd the fryer; fry in batches for even cooking.",
-    "Rest fish on a rack instead of paper towels to keep it crisp.",
-    "For extra refinement: add a touch of finely grated lemon zest into the tartar sauce."
+    "Keep the sparkling water and batter cold for a lighter coating.",
+    "Pat the fish dry before dusting so the batter adheres evenly.",
+    "Do not overcrowd the fryer; small batches help maintain oil temperature.",
+    "Use a thermometer to confirm the fish reaches 63°C (145°F) at its thickest point."
   ]
 }

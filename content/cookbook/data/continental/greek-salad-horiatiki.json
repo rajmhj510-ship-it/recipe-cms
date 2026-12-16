@@ -1,100 +1,71 @@
 {
   "id": "370",
   "title": "Greek Salad (Horiatiki)",
-  "description": "A classic Mediterranean salad made with ripe tomatoes, cucumber, bell pepper, red onion, Kalamata olives, and a slab of authentic Greek feta, finished with a traditional Greek vinaigrette.",
+  "description": "A traditional Greek village salad of ripe tomatoes, cucumber, green pepper, red onion, Kalamata olives, and a thick piece of feta. Finished simply with extra-virgin olive oil, red-wine vinegar, and dried oregano.",
   "category": "Continental",
   "time": "20 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/greek-salad.jpg",
   "ingredients": [
     {
-      "title": "Fresh Vegetables",
+      "title": "For the Salad",
       "items": [
-        "Ripe tomatoes – 3 medium (cut into irregular wedges, not cubes)",
-        "Cucumber – 1 medium (partially peeled, halved lengthwise, and sliced thick on a bias)",
-        "Red onion – ½ medium (thinly sliced into rings)",
-        "Green bell pepper – 1 small (thinly sliced into rings)",
-        "Kalamata olives – 12–15 pcs (whole or pitted)",
-        "Capers – 1 tbsp (optional but adds authentic briny depth)"
+        "3 ripe but firm tomatoes, cut into wedges",
+        "1 medium cucumber, partially peeled and cut into thick half-moons",
+        "½ medium red onion, thinly sliced",
+        "1 small green bell pepper, thinly sliced",
+        "12–15 Kalamata olives",
+        "150 g Greek feta, served as one thick slab or large pieces"
       ]
     },
     {
-      "title": "Cheese",
+      "title": "For the Dressing",
       "items": [
-        "Greek feta cheese – 150 g (cut into a thick slab, not crumbled)"
-      ]
-    },
-    {
-      "title": "For the Dressing (Classic Greek Vinaigrette)",
-      "items": [
-        "Extra virgin olive oil – ¼ cup (high-quality, fruity)",
-        "Red wine vinegar – 1½ tbsp",
-        "Fresh lemon juice – ½ tbsp",
-        "Dried oregano – ½ tsp (plus extra for garnish)",
-        "Sea salt – to taste",
-        "Freshly ground black pepper – to taste"
-      ]
-    },
-    {
-      "title": "For Garnish (Optional)",
-      "items": [
-        "Fresh oregano or microgreens",
-        "Drizzle of olive oil"
+        "60 ml extra-virgin olive oil",
+        "1 tbsp red-wine vinegar",
+        "½ tsp dried oregano, plus extra for garnish",
+        "Freshly ground black pepper, to taste",
+        "A little salt, only if needed"
       ]
     }
   ],
   "instruction": [
     {
-      "title": "Step 1 – Prepare the Vegetables",
+      "title": "Prepare the Vegetables",
       "steps": [
-        "Wash and pat dry all vegetables.",
-        "Slice as directed for visual variety—chunky, rustic cuts that retain texture."
+        "Wash and dry the vegetables thoroughly.",
+        "Cut the tomatoes into wedges, slice the cucumber into thick half-moons, and thinly slice the onion and green pepper."
       ]
     },
     {
-      "title": "Step 2 – Assemble the Salad",
+      "title": "Assemble the Salad",
       "steps": [
-        "In a large mixing bowl, combine tomatoes, cucumber, bell pepper, onion, olives, and capers.",
-        "Do not add feta yet."
+        "Arrange the tomatoes, cucumber, onion, green pepper, and Kalamata olives in a shallow serving dish.",
+        "Place the feta on top in one slab or a few large pieces. Do not crumble it into the salad."
       ]
     },
     {
-      "title": "Step 3 – Dress the Vegetables",
+      "title": "Dress and Finish",
       "steps": [
-        "In a small bowl, whisk olive oil, vinegar, lemon juice, oregano, salt, and pepper until emulsified.",
-        "Pour over the vegetables and toss gently to coat evenly.",
-        "Allow it to marinate for 5–10 minutes for flavor absorption."
-      ]
-    },
-    {
-      "title": "Step 4 – Plating (Restaurant Presentation)",
-      "steps": [
-        "Place the tossed vegetables neatly in a chilled shallow bowl or on a flat plate.",
-        "Lay the slab of feta on top of the salad (not mixed in).",
-        "Sprinkle a little oregano and cracked black pepper on the feta.",
-        "Drizzle a touch of extra virgin olive oil over everything for shine."
-      ]
-    },
-    {
-      "title": "Step 5 – Final Touch",
-      "steps": [
-        "Garnish with a few fresh oregano leaves or microgreens for an elegant finish.",
-        "Serve immediately."
+        "Drizzle the olive oil and red-wine vinegar over the vegetables and feta.",
+        "Sprinkle with dried oregano and freshly ground black pepper.",
+        "Taste the vegetables before adding salt because feta and olives are already salty.",
+        "Serve immediately with crusty bread to mop up the dressing."
       ]
     }
   ],
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve chilled as a salad or appetizer.",
-      "Pairs well with grilled meats, seafood, or warm crusty bread.",
-      "Best enjoyed fresh after dressing."
+      "Serve as a side salad with grilled fish, chicken, or lamb.",
+      "Pair with warm pita or crusty bread.",
+      "Serve freshly dressed so the vegetables remain crisp."
     ]
   },
   "chefTips": [
-    "Always use ripe but firm tomatoes and cold, crisp cucumbers.",
-    "Never crumble the feta in an authentic Greek salad—serve it as a slab.",
-    "Chill the serving plate slightly before plating for a refined presentation.",
-    "For an elevated version, use PDO (Protected Designation of Origin) feta and single-estate olive oil."
+    "Use ripe, flavourful tomatoes and crisp cucumber; the quality of the vegetables defines the salad.",
+    "Traditional Horiatiki is served without lettuce and uses a slab of feta rather than crumbled cheese.",
+    "A simple drizzle of olive oil and red-wine vinegar is enough; avoid overpowering the fresh vegetables with a heavy dressing.",
+    "Add salt only after tasting because feta and olives contribute plenty of salt."
   ]
 }
