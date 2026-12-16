@@ -2,52 +2,49 @@
   "id": "230",
   "title": "Hot Garlic with Chinese Vegetables",
   "description": "Hot Garlic with Chinese Vegetables is a vibrant restaurant-style stir-fry combining crisp bok choy, Chinese broccoli, snow peas, shiitake mushrooms, and carrots with an aromatic hot garlic sauce. Fresh garlic, ginger, and chilies provide bold heat, while soy and oyster sauces create a rich savory glaze that coats the vegetables while keeping them tender-crisp.",
-
   "category": "Chinese",
   "time": "25 min",
   "difficulty": "Medium",
   "image": "assets/images/chinese/hot-garlic-with-chinese-vegetables.jpg",
-
   "ingredients": [
     {
       "title": "For the Vegetables",
       "items": [
-        "Bok choy – 1 cup, cut into halves or quarters",
-        "Chinese broccoli (gai lan) – 1 cup, trimmed",
-        "Snow peas or sugar snap peas – 1 cup",
-        "Shiitake mushrooms – 1 cup, sliced",
-        "Carrot – 1 medium, julienned"
+        "1 cup bok choy, cut into halves or quarters",
+        "1 cup Chinese broccoli (gai lan), trimmed",
+        "1 cup snow peas or sugar snap peas",
+        "1 cup shiitake mushrooms, sliced",
+        "1 medium carrot, julienned"
       ]
     },
     {
       "title": "For the Aromatics",
       "items": [
-        "Garlic – 6–8 cloves, finely minced",
-        "Fresh red chilies – 1–2, sliced (optional)",
-        "Fresh ginger – 1 tsp, finely minced"
+        "6–8 garlic cloves, finely minced",
+        "1–2 fresh red chilies, sliced (optional)",
+        "1 tsp fresh ginger, finely minced"
       ]
     },
     {
       "title": "For the Sauce",
       "items": [
-        "Light soy sauce – 2 tbsp",
-        "Oyster sauce – 1 tbsp",
-        "Dark soy sauce – 1 tsp",
-        "Sugar – 1 tsp",
-        "White pepper – ½ tsp",
-        "Vegetable stock or water – 2–3 tbsp",
-        "Cornstarch – 1 tsp (optional, for slight thickening)"
+        "2 tbsp light soy sauce",
+        "1 tbsp oyster sauce",
+        "1 tsp dark soy sauce",
+        "1 tsp sugar",
+        "½ tsp white pepper",
+        "2–3 tbsp vegetable stock or water",
+        "1 tsp cornstarch (optional, for slight thickening)"
       ]
     },
     {
       "title": "For Cooking & Finishing",
       "items": [
-        "Vegetable oil – 2 tbsp (or peanut oil)",
-        "Sesame oil – ½ tsp"
+        "2 tbsp vegetable or peanut oil",
+        "½ tsp sesame oil"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Vegetables",
@@ -107,7 +104,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -116,7 +112,6 @@
       "Add tofu, baby corn, or bell peppers for a more substantial vegetarian meal."
     ]
   },
-
   "chefTips": [
     "Use a very hot wok and keep the vegetables moving to develop the characteristic smoky wok hei flavor.",
     "Avoid overcooking the vegetables; tender-crisp texture, vibrant color, and fresh flavor are key.",
