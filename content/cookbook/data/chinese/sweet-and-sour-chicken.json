@@ -5,18 +5,17 @@
   "time": "About 40 min",
   "difficulty": "Medium",
   "image": "assets/images/chinese/sweet-and-sour-chicken.jpg",
-
   "ingredients": [
     {
       "title": "Ingredients",
       "items": [
-        "500g (1 lb) boneless chicken breast or thighs, cut into bite-sized pieces",
+        "500 g (1 lb) boneless chicken breast or thighs, cut into bite-sized pieces",
         "1 large egg",
         "½ cup cornstarch",
         "¼ cup all-purpose flour",
         "½ tsp salt",
         "¼ tsp white pepper",
-        "Oil for deep-frying"
+        "Oil, for deep-frying"
       ]
     },
     {
@@ -40,7 +39,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Chicken",
@@ -83,7 +81,6 @@
       ]
     }
   ],
-
   "chefTips": [
     "Use chicken thighs for juicier meat.",
     "Fry chicken twice for extra crispiness.",
