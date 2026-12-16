@@ -24,9 +24,9 @@ function walk(directory) {
 function normalize(value) {
   return String(value)
     .toLowerCase()
-    .replace(/[^\\p{L}\\p{N}]+/gu, " ")
+    .replace(/[^\p{L}\p{N}]+/gu, " ")
     .trim()
-    .replace(/\\s+/g, " ");
+    .replace(/\s+/g, " ");
 }
 
 for (const file of walk(dataRoot)) {
