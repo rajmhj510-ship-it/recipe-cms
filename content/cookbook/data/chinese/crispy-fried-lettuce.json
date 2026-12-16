@@ -2,41 +2,38 @@
   "id": "236",
   "title": "Crispy Fried Lettuce",
   "description": "Crispy Fried Lettuce is a delicate Chinese-style appetizer featuring fresh romaine or iceberg lettuce lightly coated in seasoned cornstarch and quickly deep-fried until crisp on the outside while remaining tender inside. A fragrant garlic and chili finish, with optional soy, oyster sauce, and sesame oil, adds savory depth without overpowering the fresh character of the lettuce.",
-
   "category": "Chinese",
   "time": "20 min",
   "difficulty": "Medium",
   "image": "assets/images/chinese/crispy-fried-lettuce.jpg",
-
   "ingredients": [
     {
       "title": "For the Lettuce",
       "items": [
-        "Romaine or iceberg lettuce – 1 medium head, firm and fresh",
-        "Cornstarch – ½ cup",
-        "All-purpose flour – 2 tbsp (optional)",
-        "Salt – ½ tsp",
-        "White pepper – ¼ tsp"
+        "1 medium head romaine or iceberg lettuce, firm and fresh",
+        "½ cup cornstarch",
+        "2 tbsp all-purpose flour (optional)",
+        "½ tsp salt",
+        "¼ tsp white pepper"
       ]
     },
     {
       "title": "For Frying",
       "items": [
-        "Vegetable oil or peanut oil – 2–3 cups for deep-frying"
+        "2–3 cups vegetable or peanut oil, for deep-frying"
       ]
     },
     {
       "title": "For the Aromatic Finish",
       "items": [
-        "Garlic – 2 cloves, finely minced",
-        "Sesame oil – ½ tsp (optional)",
-        "Light soy sauce – 1 tsp (optional)",
-        "Oyster sauce – 1 tsp (optional)",
-        "Chili flakes or fresh chili – ½ tsp (optional)"
+        "2 garlic cloves, finely minced",
+        "½ tsp sesame oil (optional)",
+        "1 tsp light soy sauce (optional)",
+        "1 tsp oyster sauce (optional)",
+        "½ tsp chili flakes or fresh chili (optional)"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Lettuce",
@@ -88,7 +85,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -97,7 +93,6 @@
       "Serve on a wide platter and garnish lightly with scallions or sesame seeds for an elegant presentation."
     ]
   },
-
   "chefTips": [
     "Make sure the lettuce is completely dry before frying, as moisture can cause oil splattering and reduce crispness.",
     "Use a high-smoke-point oil such as peanut or sunflower oil for quick, controlled frying.",
