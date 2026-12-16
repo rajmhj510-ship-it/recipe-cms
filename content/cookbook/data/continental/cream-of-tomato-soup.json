@@ -1,103 +1,92 @@
 {
   "id": "323",
   "title": "Cream of Tomato Soup",
-  "description": "Cream of Tomato Soup is a smooth, velvety soup made with tomatoes, mirepoix, stock, and finished with milk and fresh cream. It is a classic soup with a rich flavor and silky texture, commonly served as an appetizer.",
-
+  "description": "A smooth tomato soup made with ripe tomatoes, aromatic vegetables, a light roux, and stock, then finished with milk and cream. A gentle simmer balances the tomato's acidity and develops a rounded flavour.",
   "category": "Continental",
-  "time": "45 min",
+  "time": "50 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/cream-of-tomato-soup.jpg",
-
   "ingredients": [
     {
-      "title": "Base",
+      "title": "For the Soup Base",
       "items": [
-        "Butter – 40 g",
-        "All-purpose flour – 30 g",
-        "Mirepoix – 80 g (finely chopped onions, carrots, and celery in 2:1:1 ratio)",
-        "Chopped tomatoes (fresh or canned) – 150 g",
-        "Tomato purée – 100 ml",
-        "Chicken or vegetable stock – 1 L"
+        "1 kg ripe tomatoes, roughly chopped, or canned chopped tomatoes",
+        "40 g unsalted butter",
+        "30 g all-purpose flour",
+        "100 g mirepoix (about 50 g onion, 25 g carrot, and 25 g celery), finely chopped",
+        "2 tbsp tomato paste",
+        "700 ml vegetable or chicken stock",
+        "2 garlic cloves, minced",
+        "1 small bay leaf",
+        "2 sprigs fresh thyme",
+        "A few fresh basil leaves"
       ]
     },
     {
-      "title": "Flavoring & Seasoning",
+      "title": "For Finishing",
       "items": [
-        "Garlic – 2–3 cloves, finely chopped",
-        "Fresh basil leaves – a few",
-        "Bouquet garni – 1 bundle (thyme, bay leaf, parsley stems)",
-        "Ham or bacon skin – 1 small piece (optional, for extra depth)",
-        "Salt – to taste",
-        "Freshly ground black pepper – to taste"
-      ]
-    },
-    {
-      "title": "Finishing & Garnish",
-      "items": [
-        "Milk – 150 ml",
-        "Fresh cream – 60 ml",
-        "Fresh parsley – a few sprigs, chopped (for garnish)",
-        "Bread croutons – as required (toasted or fried)"
+        "150 ml whole milk",
+        "60 ml heavy cream",
+        "Salt and black pepper, to taste",
+        "Chopped parsley or basil, for garnish",
+        "Croutons or toasted bread, for serving"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Preparing the Base",
+      "title": "Cook the Aromatics",
       "steps": [
-        "Heat the butter in a heavy-bottomed saucepan over medium heat.",
-        "Add the mirepoix (onion, carrot, celery) and sauté until soft and translucent.",
-        "Stir in the garlic and cook briefly (about 30 seconds), without allowing it to brown.",
-        "Sprinkle in the flour and cook gently, stirring constantly, to form a blond roux (do not let it color)."
+        "Melt the butter in a heavy-based saucepan over medium-low heat.",
+        "Add the onion, carrot, and celery. Cook gently for 5–7 minutes until soft without browning.",
+        "Add the garlic and tomato paste. Cook for 1 minute, stirring."
       ]
     },
     {
-      "title": "Step 2 – Building the Soup",
+      "title": "Make the Roux and Add the Tomatoes",
       "steps": [
-        "Gradually whisk in the stock to avoid lumps.",
-        "Add the chopped tomatoes and cook until softened.",
-        "Stir in the tomato purée and mix well.",
-        "Add the bouquet garni, basil leaves, and ham/bacon skin (if using)."
+        "Stir in the flour and cook for 1–2 minutes to form a pale roux.",
+        "Gradually whisk in the stock until smooth.",
+        "Add the chopped tomatoes, bay leaf, thyme, and basil."
       ]
     },
     {
-      "title": "Step 3 – Simmering",
+      "title": "Simmer",
       "steps": [
-        "Bring to a boil, then reduce to a gentle simmer for 25–30 minutes.",
-        "Remove the bouquet garni and ham/bacon skin."
+        "Bring the soup to a gentle simmer, stirring occasionally.",
+        "Cook uncovered for 25–30 minutes until the tomatoes and vegetables are very soft and the flavours have developed.",
+        "Remove the bay leaf and thyme stems."
       ]
     },
     {
-      "title": "Step 4 – Finishing",
+      "title": "Blend and Finish",
       "steps": [
-        "Purée the soup using a hand blender, or pass it through a fine sieve for a smooth texture.",
-        "Return the soup to the pan, stir in the milk and cream, and reheat gently (do not boil).",
-        "Season to taste with salt and freshly ground black pepper."
+        "Blend until smooth using an immersion blender, or transfer in batches to a heat-safe blender.",
+        "For a finer finish, pass the soup through a fine sieve.",
+        "Return to the pan and stir in the milk and cream.",
+        "Season with salt and black pepper. Warm gently without boiling."
       ]
     },
     {
-      "title": "Step 5 – Serving",
+      "title": "Serve",
       "steps": [
-        "Serve hot, garnished with chopped parsley and croutons."
+        "Ladle into warmed bowls and garnish with chopped parsley or basil.",
+        "Serve with croutons or toasted bread."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve hot, garnished with chopped parsley and croutons.",
-      "Accompany with toasted garlic bread or crusty bread.",
-      "Enjoy as an appetizer or a light meal."
+      "Serve hot with toasted garlic bread or crusty bread.",
+      "Garnish with fresh basil, a little cream, or croutons.",
+      "Serve as a starter or with a cheese sandwich for lunch."
     ]
   },
-
   "chefTips": [
-    "Do not allow the roux to brown; it should remain blond.",
-    "Gradually whisk in the stock to avoid lumps.",
-    "Pass the soup through a fine sieve for an extra smooth texture.",
-    "Do not boil after adding the milk and cream.",
-    "Use fresh basil for the best aroma and flavor."
+    "Use ripe, flavourful tomatoes; if they are very acidic, simmer a little longer before adjusting the seasoning.",
+    "Cook the flour briefly in the butter before adding stock to avoid a raw flour taste.",
+    "Blend carefully in batches when the soup is hot.",
+    "Do not boil after adding the milk and cream. For a dairy-free variation, use olive oil and an unsweetened plant-based cream."
   ]
 }

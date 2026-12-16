@@ -1,87 +1,80 @@
 {
   "id": "329",
   "title": "Cream of Green Peas Soup",
-  "description": "Cream of Green Peas Soup is a smooth and velvety Continental soup made with tender green peas, aromatic vegetables, and finished with fresh cream. It offers a delicate sweetness, vibrant green color, and a rich, creamy texture, making it an elegant appetizer.",
-
+  "description": "A smooth, fresh-tasting soup made with green peas, onion, leek, and stock, then finished with a little cream. A short cooking time helps preserve the peas' sweet flavour and bright colour.",
   "category": "Continental",
-  "time": "35 min",
+  "time": "30 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/cream-of-green-peas-soup.jpg",
-
   "ingredients": [
     {
       "title": "For the Soup",
       "items": [
-        "Green peas (fresh or frozen) – 500 g",
-        "Butter – 40 g",
-        "Onion, finely chopped – 1 medium (about 100 g)",
-        "Leek, white part only, sliced – 1 (optional, for depth of flavor)",
-        "Garlic, minced – 1 clove",
-        "Vegetable or chicken stock – 750 ml",
-        "Fresh cream (heavy cream) – 120 ml",
-        "Salt – to taste",
-        "White pepper powder – to taste",
-        "Nutmeg, freshly grated – a pinch (optional)",
-        "Fresh parsley or mint leaves – for garnish"
+        "500 g fresh or frozen green peas",
+        "30 g unsalted butter",
+        "1 medium onion (about 100 g), finely chopped",
+        "1 small leek, white part only, thinly sliced, optional",
+        "1 garlic clove, minced",
+        "650 ml vegetable or light chicken stock",
+        "100 ml heavy cream",
+        "Salt and white pepper, to taste",
+        "A small pinch of freshly grated nutmeg, optional",
+        "Fresh mint or parsley, for garnish"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Prepare the Aromatics",
+      "title": "Soften the Aromatics",
       "steps": [
-        "Heat butter in a heavy-bottomed saucepan over medium heat.",
-        "Add onion and leek, sauté gently until translucent (do not brown).",
-        "Add minced garlic and cook for another 30 seconds until fragrant."
+        "Melt the butter in a saucepan over medium-low heat.",
+        "Add the onion and leek, if using, and cook for 4–5 minutes until soft and translucent without browning.",
+        "Add the garlic and cook for about 30 seconds until fragrant."
       ]
     },
     {
-      "title": "Step 2 – Cook the Peas",
+      "title": "Cook the Peas",
       "steps": [
-        "Add the green peas and stir for 2–3 minutes to coat with the butter and aromatics.",
-        "Pour in the stock, bring to a gentle boil, then reduce heat to a simmer.",
-        "Cook for 10–12 minutes, until peas are tender but still vibrant in color."
+        "Add the peas and stir to coat in the butter and aromatics.",
+        "Pour in the stock and bring to a gentle simmer.",
+        "Cook fresh peas for about 5–7 minutes or frozen peas for about 3–5 minutes, just until tender and bright green."
       ]
     },
     {
-      "title": "Step 3 – Blend to Smoothness",
+      "title": "Blend Until Smooth",
       "steps": [
-        "Remove from heat and let cool slightly.",
-        "Blend the soup in batches in a high-speed blender until silky smooth.",
-        "Strain through a fine mesh sieve if you want an extra-smooth, velvety texture."
+        "Remove the pan from the heat. Blend carefully with an immersion blender until smooth, or transfer in batches to a heat-safe blender.",
+        "For a finer texture, pass the soup through a fine-mesh sieve."
       ]
     },
     {
-      "title": "Step 4 – Finish with Cream",
+      "title": "Finish with Cream",
       "steps": [
-        "Return the soup to low heat.",
-        "Stir in fresh cream, season with salt, white pepper, and nutmeg.",
-        "Heat gently—do not boil after adding cream to avoid curdling."
+        "Return the soup to low heat and stir in the cream.",
+        "Season with salt, white pepper, and nutmeg if using.",
+        "Warm gently without boiling. If the soup is thicker than desired, add a little warm stock."
       ]
     },
     {
-      "title": "Step 5 – Serve",
+      "title": "Serve",
       "steps": [
-        "Ladle into warm soup bowls.",
-        "Garnish with a swirl of cream, a few whole blanched peas, and fresh parsley or mint leaves."
+        "Ladle into warmed bowls.",
+        "Garnish with a small swirl of cream and chopped mint or parsley. Serve hot."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve hot with crusty bread or garlic crostini.",
-      "Garnish with a swirl of fresh cream and blanched peas.",
-      "Enjoy as an elegant appetizer or a light meal."
+      "Serve with crusty bread or garlic crostini.",
+      "Garnish with a few whole peas and fresh mint.",
+      "Serve as a light starter or pair with a sandwich for lunch."
     ]
   },
-
   "chefTips": [
-    "Add a pinch of baking soda to the cooking water or stock to keep the peas bright green.",
-    "Strain the blended soup through a fine mesh sieve for an extra-smooth texture.",
-    "For a lighter version, replace part of the cream with milk or omit it entirely for a Potage Saint-Germain style.",
-    "Do not boil the soup after adding the cream to prevent curdling."
+    "Avoid overcooking the peas; a short simmer helps retain their fresh flavour and green colour.",
+    "Do not add baking soda to the soup. It can soften the peas excessively and affect flavour.",
+    "For a lighter soup, replace some of the cream with milk or omit it.",
+    "Blend in batches and follow the blender manufacturer's guidance for hot liquids."
   ]
 }

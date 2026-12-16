@@ -1,70 +1,72 @@
 {
   "id": "357",
   "title": "Court Bouillon (for Poaching Fish)",
-  "description": "Court Bouillon is a classic Continental aromatic poaching liquid made with water, white wine, vegetables, herbs, and spices. It provides delicate flavor and moisture, making it ideal for poaching fish while preserving its natural texture.",
-
+  "description": "A lightly seasoned aromatic poaching liquid made with water, white wine, lemon, vegetables, and herbs. Court bouillon gives delicate fish a gentle flavour without overpowering it.",
   "category": "Continental",
-  "time": "25 min",
+  "time": "30 min",
   "difficulty": "Easy",
   "image": "assets/images/continental/court-bouillon (for poaching fish).jpg",
-
   "ingredients": [
     {
       "title": "For the Court Bouillon",
       "items": [
-        "Water – 750 ml",
-        "Dry white wine – 250 ml",
-        "Onion – 1 medium, sliced",
-        "Carrot – 1 small, sliced",
-        "Celery stalk – 1, sliced",
-        "Lemon – ½ (sliced)",
-        "Bay leaf – 1",
-        "Parsley stems – a small handful",
-        "Black peppercorns – 8–10, lightly crushed",
-        "Cloves – 2 (optional, studded into onion for depth)",
-        "Salt – 1½ tsp"
+        "750 ml water",
+        "250 ml dry white wine",
+        "1 medium onion, thinly sliced",
+        "1 small carrot, thinly sliced",
+        "1 celery stalk, thinly sliced",
+        "½ lemon, thinly sliced",
+        "1 bay leaf",
+        "A small handful of parsley stems",
+        "8–10 black peppercorns, lightly crushed",
+        "2 whole cloves, optional",
+        "1 tsp fine salt, or to taste"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Step 1 – Combine aromatics",
+      "title": "Combine the Aromatics",
       "steps": [
-        "Place water, white wine, onion, carrot, celery, lemon slices, herbs, and spices in a saucepan. Add salt."
+        "Place the water, white wine, onion, carrot, celery, lemon, bay leaf, parsley stems, peppercorns, cloves if using, and salt in a saucepan.",
+        "Bring the liquid just to a boil, then immediately reduce the heat to a gentle simmer."
       ]
     },
     {
-      "title": "Step 2 – Simmer gently",
+      "title": "Infuse the Liquid",
       "steps": [
-        "Bring to a boil, then reduce heat and simmer gently for 20–25 minutes."
+        "Simmer gently for 20–25 minutes so the vegetables and herbs flavour the liquid.",
+        "Avoid a vigorous boil, which can make the liquid cloudy and concentrate the wine's sharper flavours."
       ]
     },
     {
-      "title": "Step 3 – Strain",
+      "title": "Strain",
       "steps": [
-        "Pass through a fine strainer to remove solids, leaving a clear, aromatic liquid."
+        "Pour the liquid through a fine-mesh sieve, discarding the vegetables and herbs.",
+        "Taste and adjust the seasoning. The court bouillon should be lightly seasoned, not salty."
       ]
     },
     {
-      "title": "Step 4 – Use immediately",
+      "title": "Poach the Fish",
       "steps": [
-        "Keep hot and use for poaching fish, or cool quickly and refrigerate for up to 2 days."
+        "Return the strained liquid to a wide pan and heat to the temperature required by the fish recipe, usually a gentle poaching temperature below a rolling boil.",
+        "Add the fish and poach gently until opaque and cooked through. Timing depends on the type and thickness of the fish.",
+        "Use the court bouillon immediately, or cool it promptly in a shallow container and refrigerate."
       ]
     }
   ],
-
   "servingSuggestions": {
-    "title": "Serving Suggestions",
+    "title": "How to Use It",
     "items": [
-      "Use immediately for poaching fish.",
-      "Cool quickly and refrigerate for up to 2 days if not using immediately."
+      "Use as the poaching liquid for delicate white fish, salmon, or shellfish.",
+      "Strain and use a small amount as the base for a light fish sauce.",
+      "Discard the liquid after poaching raw seafood; do not serve it as a ready-to-eat broth unless it is brought to a full boil first."
     ]
   },
-
   "chefTips": [
-    "Always simmer, never boil, to avoid harsh flavors.",
-    "For extra finesse, add a splash of Champagne vinegar just before straining.",
-    "If poaching delicate white fish, you can enrich the bouillon with a small knob of butter at the end."
+    "Keep the seasoning restrained so the court bouillon complements rather than masks the fish.",
+    "A splash of Champagne or white-wine vinegar can be used in place of some lemon, but add it sparingly.",
+    "Bring the liquid to a gentle simmer before adding delicate fish; avoid a rolling boil.",
+    "Cool unused court bouillon promptly and refrigerate in a covered container for up to 2 days."
   ]
 }
