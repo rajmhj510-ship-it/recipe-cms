@@ -2,57 +2,54 @@
   "id": "1003",
   "title": "Vegetable Manchow Soup",
   "description": "Vegetable Manchow Soup is a vibrant Indo-Chinese soup packed with crisp vegetables, aromatic seasoning, and a lightly thickened savory broth. Finished with fresh bean sprouts, spring onions, and crunchy fried noodles, it delivers the signature combination of silky soup and crisp textures found in restaurant-style Manchow Soup.",
-
   "category": "Indo-Chinese",
   "time": "45 min",
   "difficulty": "Medium",
   "image": "assets/images/indo-chinese/vegetable-manchow-soup.jpg",
-
   "ingredients": [
     {
       "title": "For the Soup Base",
       "items": [
-        "Vegetable stock – 6 cups",
-        "Water – 1 cup",
-        "Soy sauce – 1 tbsp",
-        "White pepper – 1 tsp",
-        "Salt – 1 tsp, adjusted to taste",
-        "Sesame oil – 1 tsp",
-        "Sugar – 1 tsp"
+        "6 cups vegetable stock",
+        "1 cup water",
+        "1 tbsp soy sauce",
+        "1 tsp white pepper",
+        "1 tsp salt (adjust to taste)",
+        "1 tsp sesame oil",
+        "1 tsp sugar"
       ]
     },
     {
       "title": "For the Vegetables",
       "items": [
-        "Carrots – ½ cup, julienned",
-        "Cabbage – ½ cup, shredded",
-        "Bean sprouts – ½ cup",
-        "Spring onions – ½ cup, chopped",
-        "Bell peppers – ½ cup, thinly sliced (optional)",
-        "Mushrooms – ½ cup, sliced (shiitake or button)"
+        "½ cup carrots, julienned",
+        "½ cup cabbage, shredded",
+        "½ cup bean sprouts",
+        "½ cup spring onions, chopped",
+        "½ cup bell peppers, thinly sliced (optional)",
+        "½ cup mushrooms (shiitake or button), sliced"
       ]
     },
     {
       "title": "For Thickening",
       "items": [
-        "Cornstarch – 2 tbsp",
-        "Water – 3 tbsp"
+        "2 tbsp cornstarch",
+        "3 tbsp water"
       ]
     },
     {
       "title": "For the Optional Egg Finish",
       "items": [
-        "Eggs – 2, lightly beaten"
+        "2 eggs, lightly beaten"
       ]
     },
     {
       "title": "For the Signature Topping",
       "items": [
-        "Thin crispy fried noodles – 1 cup"
+        "1 cup thin, crispy fried noodles"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Vegetables",
@@ -114,7 +111,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -124,7 +120,6 @@
       "Offer chili sauce or chili oil on the side for guests who prefer additional heat."
     ]
   },
-
   "chefTips": [
     "Use fresh, colorful vegetables for better flavor, texture, and visual appeal.",
     "Keep the vegetables slightly crunchy rather than overcooking them.",
