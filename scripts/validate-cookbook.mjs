@@ -87,8 +87,8 @@ function validateIngredientFormatting(recipe, label) {
 
   (recipe.ingredients ?? []).forEach((section, sectionIndex) => {
     if (!section || !Array.isArray(section.items)) return;
-      if (typeof item === "string" && !quantityFirstLeadIn.test(item.trim()) && !/^water,\\s*enough to cover\\b/i.test(item.trim()) && !/\\b\\d+\\s*:\\s*\\d+\\b/.test(item.trim()) && (quantityAfterName.test(item.trim()) || amountPhraseAfterName.test(item.trim()))) {
-      if (typeof item === "string" && (quantityAfterName.test(item.trim()) || amountPhraseAfterName.test(item.trim()))) {
+    section.items.forEach((item, itemIndex) => {
+      if (typeof item === "string" && !quantityFirstLeadIn.test(item.trim()) && !/^water,\s*enough to cover\b/i.test(item.trim()) && !/\b\d+\s*:\s*\d+\b/.test(item.trim()) && (quantityAfterName.test(item.trim()) || amountPhraseAfterName.test(item.trim()))) {
         warnings.push(
           `${label}: ingredient ${sectionIndex + 1}.${itemIndex + 1} uses name-first formatting ("${item}"); use quantity-first formatting (for example, "1 tbsp salt").`,
         );
