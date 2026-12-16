@@ -2,40 +2,37 @@
   "id": "1005",
   "title": "Potato Chili",
   "description": "Potato Chili is a crispy and flavorful Indo-Chinese style dish featuring golden potatoes tossed in a spicy, tangy, savory chili sauce. Fragrant dried chilies, Sichuan peppercorns, garlic, ginger, and fermented chili bean paste create layers of heat and umami, while vinegar and sugar provide a balanced sweet-sour finish.",
-
   "category": "Indo-Chinese",
   "time": "50 min",
   "difficulty": "Medium",
   "image": "assets/images/indo-chinese/potato-chili.jpg",
-
   "ingredients": [
     {
       "title": "For the Potato",
       "items": [
-        "Potatoes (Yukon Gold or Russet) – 500 g, peeled and cut into thin strips or bite-sized cubes",
-        "Cornstarch – 2 tbsp",
-        "Salt – 1 tsp",
-        "Vegetable oil – 2–3 tbsp for pan-frying, or as needed for deep-frying"
+        "500 g potatoes (Yukon Gold or Russet), peeled and cut into thin strips or bite-sized cubes",
+        "2 tbsp cornstarch",
+        "1 tsp salt",
+        "2–3 tbsp vegetable oil for pan-frying, or as needed for deep-frying"
       ]
     },
     {
       "title": "For the Chili Sauce",
       "items": [
-        "Dried red chilies – 2–3, broken in half",
-        "Sichuan peppercorns – 1 tsp (optional)",
-        "Garlic – 3 cloves, finely minced",
-        "Ginger – 1-inch piece, finely minced",
-        "Spring onions – 2, white and green parts separated and chopped",
-        "Doubanjiang (fermented chili bean paste) – 1 tbsp (optional but recommended)",
-        "Soy sauce – 1 tbsp",
-        "Chinese black vinegar or rice vinegar – 1 tbsp",
-        "Sugar – 1 tsp",
-        "Water or chicken/vegetable stock – 2 tbsp",
-        "Sesame oil – 1 tsp"
+        "2–3 dried red chilies, broken in half",
+        "1 tsp Sichuan peppercorns (optional)",
+        "3 garlic cloves, finely minced",
+        "1-inch piece of ginger, finely minced",
+        "2 spring onions, white and green parts separated and chopped",
+        "1 tbsp doubanjiang (fermented chili bean paste) (optional)",
+        "1 tbsp soy sauce",
+        "1 tbsp Chinese black vinegar or rice vinegar",
+        "1 tsp sugar",
+        "2 tbsp water or chicken/vegetable stock",
+        "1 tsp sesame oil"
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Step 1 – Preparing the Potatoes",
@@ -74,7 +71,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -84,7 +80,6 @@
       "For a protein-rich version, add thinly sliced chicken, beef, or tofu."
     ]
   },
-
   "chefTips": [
     "Double-frying the potatoes, or frying them and briefly tossing them in a very hot pan, helps maintain their crisp texture after adding the sauce.",
     "Balance the sweet, sour, spicy, and umami flavors carefully by adjusting the sugar, vinegar, soy sauce, and chili paste.",
