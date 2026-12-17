@@ -50,8 +50,8 @@
     "category": "Indian",
     "file": "data/indian/makhani-gravy.json",
     "image": "assets/images/indian/makhani-gravy.jpg",
-    "time": "90 min",
-    "difficulty": ""
+    "time": "1 hr 15 min",
+    "difficulty": "Medium"
   },
   {
     "id": 407,
@@ -140,8 +140,8 @@
     "category": "Indian",
     "file": "data/indian/hara-bhara-kebab.json",
     "image": "assets/images/indian/hara-bhara-kebab.jpg",
-    "time": "40 min",
-    "difficulty": "Medium"
+    "time": "45 min",
+    "difficulty": "Easy"
   },
   {
     "id": 417,
@@ -311,7 +311,7 @@
     "category": "Indian",
     "file": "data/indian/peda.json",
     "image": "assets/images/indian/peda.jpg",
-    "time": "40 min",
+    "time": "35–40 min",
     "difficulty": "Easy"
   },
   {
@@ -928,7 +928,7 @@
     "category": "Indian",
     "file": "data/indian/idiyappam.json",
     "image": "assets/images/indian/idiyappam.jpg",
-    "time": "30 min",
+    "time": "40 min",
     "difficulty": "Medium"
   },
   {
