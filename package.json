@@ -26,7 +26,9 @@
     "cookbook:audit-editorial": "node scripts/audit-cookbook-editorial.mjs",
     "cookbook:estimate-times": "node scripts/estimate-recipe-times.mjs",
     "test:recipe-time-validator": "node scripts/test-validate-recipe-times.mjs",
-    "cookbook:validate-times": "node scripts/validate-recipe-times.mjs"
+    "cookbook:validate-times": "node scripts/validate-recipe-times.mjs",
+    "test:auth-signup-gate": "node --experimental-strip-types scripts/test-auth-signup-gate.mjs",
+    "test:password-reset-security": "node scripts/test-password-reset-security.mjs"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",
@@ -36,7 +38,8 @@
     "pg": "^8.23.0",
     "prisma": "7.10.1",
     "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "react-dom": "19.2.8",
+    "@neon/auth": "^0.8.2"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
