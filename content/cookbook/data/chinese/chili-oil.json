@@ -18,7 +18,7 @@
         "1 tsp Sichuan peppercorns",
         "2 star anise",
         "1 small cinnamon stick",
-        "2–3 bay leaves (optional)",
+        "2–3 bay leaves (optional, if using)",
         "3 garlic cloves, smashed",
         "1-inch piece of ginger, sliced",
         "1 small shallot, thinly sliced",
@@ -32,14 +32,14 @@
     {
       "title": "Prepare the aromatics",
       "steps": [
-        "In a small saucepan, combine the oil with garlic, ginger, shallot, star anise, cinnamon, bay leaves, and Sichuan peppercorns. Heat over low-medium heat for about 10–15 minutes, stirring occasionally. The goal is to infuse the oil without burning the aromatics."
+        "In a small saucepan, combine the oil with garlic, ginger, shallot, star anise, cinnamon, Sichuan peppercorns and the optional bay leaves if using. Heat over low-medium heat for about 10–15 minutes, stirring occasionally. Infuse without burning the aromatics."
       ]
     },
     {
-      "title": "Strain the aromatics (optional)",
+      "title": "Strain the Aromatics for Safe Storage",
       "steps": [
-        "For safer storage, strain out and discard all fresh garlic, ginger, and shallot pieces after infusing; do not store fresh garlic or other moist aromatics submerged in oil.",
-        "Place chili flakes, sugar, salt, and sesame seeds in a heatproof bowl."
+        "For safer storage, strain out and discard all fresh garlic, ginger and shallot pieces after infusing; do not store fresh garlic or other moist aromatics submerged in oil.",
+        "Place the chili flakes, sugar, salt and optional sesame seeds if using in a heatproof bowl."
       ]
     },
     {
@@ -58,8 +58,7 @@
   "chefTips": [
     "Balance heat and aroma: Use half toasted chili flakes and half raw for layered flavor.",
     "Use high-quality oil: A neutral oil with a clean taste lets the spices shine.",
-    "Infuse slowly: Low and slow heating prevents bitterness from burned spices.",
-    "Optional finishing touches: Add finely chopped fried shallots, garlic chips, or crushed toasted peanuts for texture."
+    "Infuse slowly: Low and slow heating prevents bitterness from burned spices."
   ],
   "description": "A fragrant Chinese chili oil made by infusing neutral oil with Sichuan peppercorns, star anise, cinnamon, garlic, ginger and shallot, then pouring it over crushed chili flakes. Use a little at a time to add warmth and aroma to noodles, dumplings and stir-fries; refrigerate promptly."
 }
