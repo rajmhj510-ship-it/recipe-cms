@@ -1,7 +1,7 @@
 {
   "id":"601","title":"Chimichangas","description":"Large flour tortillas are filled with seasoned cooked chicken or beef, sautéed peppers and onions, and cheese, then folded into secure parcels and fried until crisp and golden. Serve with guacamole, crema, salsa, and lime.","category":"Mexican","time":"45 min","difficulty":"Medium","image":"assets/images/mexican/chimichanga.jpg",
   "ingredients":[
-    {"title":"For the Filling","items":["2 cups (about 300 g) cooked shredded chicken or cooked ground beef","1 cup sautéed onion and mixed bell peppers","2 garlic cloves, minced","1 tsp ground cumin","1 tsp smoked paprika","½ tsp chilli powder, optional","Salt and black pepper, to taste","½ cup shredded cheddar or Monterey Jack","2 tbsp chopped fresh cilantro","2–4 tbsp chicken or beef broth, only if needed for moisture"]},
+    {"title":"For the Filling","items":["2 cups (about 300 g) cooked shredded chicken or cooked ground beef","1 cup sliced onion and mixed bell peppers, combined","2 garlic cloves, minced","1 tsp ground cumin","1 tsp smoked paprika","½ tsp chilli powder, optional","Salt and black pepper, to taste","½ cup shredded cheddar or Monterey Jack","2 tbsp chopped fresh cilantro","2–4 tbsp chicken or beef broth, only if needed for moisture"]},
     {"title":"For Assembly","items":["4 large flour tortillas (25–30 cm / 10–12 inches)","½ cup extra shredded cheese"]},
     {"title":"For Frying","items":["Neutral oil, enough for deep-frying in a heavy pot"]}
   ],
