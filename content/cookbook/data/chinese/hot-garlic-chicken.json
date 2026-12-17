@@ -2,9 +2,8 @@
   "id": 213,
   "title": "Hot Garlic Chicken",
   "category": "Chinese",
-  "time": "Servings: 4 portions | Time: Prep: 20 mins | Cooking: 15 mins",
+  "time": "Prep: 20 min | Cooking: 15 min",
   "difficulty": "Medium",
-  "Servings": "4 portions",
   "image": "assets/images/chinese/hot-garlic-chicken.jpg",
   "ingredients": [
     {
@@ -97,5 +96,6 @@
     "Keep vegetables crunchy; don’t overcook.",
     "Sauce should be thick, glossy, and cling to chicken, not watery."
   ],
-  "description": "A bold Chinese-style stir-fry of chicken pieces coated in a glossy garlic-chili sauce with ginger, onion and bell pepper. Soy, vinegar, ketchup and a little sugar balance the heat; serve hot with steamed rice or noodles."
+  "description": "A bold Chinese-style stir-fry of chicken pieces coated in a glossy garlic-chili sauce with ginger, onion and bell pepper. Soy, vinegar, ketchup and a little sugar balance the heat; serve hot with steamed rice or noodles.",
+  "servings": "4 portions"
 }

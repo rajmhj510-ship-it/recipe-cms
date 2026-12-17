@@ -42,7 +42,7 @@
     "file": "data/indian/red-gravy.json",
     "image": "assets/images/indian/red-gravy.jpg",
     "time": "90 min",
-    "difficulty": ""
+    "difficulty": "Medium"
   },
   {
     "id": 406,
@@ -95,7 +95,7 @@
     "category": "Indian",
     "file": "data/indian/pakoda-onion-base.json",
     "image": "assets/images/indian/pakoda-onion-base.jpg",
-    "time": "30 min",
+    "time": "35 min",
     "difficulty": "Easy"
   },
   {
@@ -104,7 +104,7 @@
     "category": "Indian",
     "file": "data/indian/vegetable-pakoda-fritters.json",
     "image": "assets/images/indian/vegetable-pakoda-fritters.jpg",
-    "time": "30 min",
+    "time": "35 min",
     "difficulty": "Easy"
   },
   {
@@ -113,7 +113,7 @@
     "category": "Indian",
     "file": "data/indian/vegetable-pakoda.json",
     "image": "assets/images/indian/vegetable-pakoda.jpg",
-    "time": "30 min",
+    "time": "35 min",
     "difficulty": "Easy"
   },
   {
@@ -158,8 +158,8 @@
     "category": "Indian",
     "file": "data/indian/paneer-tikka.json",
     "image": "assets/images/indian/paneer-tikka.jpg",
-    "time": "20 min",
-    "difficulty": "Medium"
+    "time": "1 hr 30 min (including at least 1 hr marination)",
+    "difficulty": "Easy"
   },
   {
     "id": 419,
@@ -464,7 +464,7 @@
     "category": "Indian",
     "file": "data/indian/gajar-ka-halwa.json",
     "image": "assets/images/indian/gajar-ka-halwa.jpg",
-    "time": "100 min",
+    "time": "1 hr 40 min–2 hr",
     "difficulty": "Medium"
   },
   {
@@ -748,8 +748,8 @@
     "category": "Indian",
     "file": "data/indian/vegetable-jhalfrezi.json",
     "image": "assets/images/indian/vegetable-jhalfrezi.jpg",
-    "time": "25 min",
-    "difficulty": ""
+    "time": "Prep: 20 min | Cooking: 25 min",
+    "difficulty": "Easy"
   },
   {
     "id": 483,
@@ -847,8 +847,8 @@
     "category": "Indian",
     "file": "data/indian/pork-vindaloo.json",
     "image": "assets/images/indian/pork-vindaloo.jpg",
-    "time": "1 hr 15 min",
-    "difficulty": ""
+    "time": "Prep: 20 min (plus at least 4 hr marination) | Cook: 1 hr 30 min–2 hr",
+    "difficulty": "Medium"
   },
   {
     "id": 494,
@@ -901,8 +901,8 @@
     "category": "Indian",
     "file": "data/indian/nargisi-kofta.json",
     "image": "assets/images/indian/nargisi-kofta.jpg",
-    "time": "45 min",
-    "difficulty": ""
+    "time": "1 hr 30 min",
+    "difficulty": "Medium"
   },
   {
     "id": 500,
@@ -946,7 +946,7 @@
     "category": "Indian",
     "file": "data/indian/neer-dosa.json",
     "image": "assets/images/indian/neer-dosa.jpg",
-    "time": "5 hr 15 min",
+    "time": "5–7 hr (including soaking and resting; no fermentation)",
     "difficulty": "Easy"
   },
   {
