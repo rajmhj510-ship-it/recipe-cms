@@ -6,8 +6,8 @@
     "file": "data/arabic/falafel.json",
     "image": "assets/images/arabic/falafel.jpg",
     "description": "Golden and crispy chickpea fritters seasoned with fresh herbs and aromatic Middle Eastern spices.",
-    "time": "30 min",
-    "difficulty": "Easy"
+    "time": "About 45 min, plus 12–18 hr soaking",
+    "difficulty": "Medium"
   },
   {
     "id": 102,
@@ -16,7 +16,7 @@
     "file": "data/arabic/hummus.json",
     "image": "assets/images/arabic/hummus.jpg",
     "description": "Creamy chickpea dip blended with tahini, garlic, lemon juice, and extra virgin olive oil.",
-    "time": "15 min",
+    "time": "About 1 hr 45 min, plus 12 hr soaking",
     "difficulty": "Easy"
   },
   {
@@ -26,7 +26,7 @@
     "file": "data/arabic/chicken-shawarma.json",
     "image": "assets/images/arabic/chicken-shawarma.jpg",
     "description": "Juicy marinated chicken roasted with bold spices and served with classic shawarma accompaniments.",
-    "time": "15 min",
+    "time": "About 4 hr 30 min (includes at least 4 hr marination)",
     "difficulty": "Easy"
   },
   {

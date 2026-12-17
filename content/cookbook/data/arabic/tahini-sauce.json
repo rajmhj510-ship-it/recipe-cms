@@ -1,7 +1,7 @@
 {
   "id": 105,
   "title": "Tahini Sauce",
-  "description": "This tahini is perfect for:\nfalafel, roasted vegetables, shawarma, grilled meats, or as a dip with warm bread.",
+  "description": "A creamy, tangy tahini sauce made by whisking pure sesame paste with fresh lemon juice, garlic, and cold water. Add the water gradually for a smooth, pourable consistency, then finish with olive oil and spices if desired.",
   "category": "Arabic",
   "time": "10 min",
   "difficulty": "Easy",
@@ -23,13 +23,33 @@
   ],
   "instruction": [
     {
-      "title": "Instructions",
+      "title": "Prepare the Tahini Base",
       "steps": [
-        "1. Prepare Tahini Base:\n• Stir the tahini paste in its jar until smooth and uniform.\n• Transfer to a mixing bowl.",
-        "2. Add Lemon & Garlic:\n• Mix in the fresh lemon juice and minced garlic. At this stage, the mixture may thicken—this is normal.",
-        "3. Incorporate Water Slowly:\n• Add cold water gradually, 1–2 tbsp at a time, whisking continuously until you reach a smooth, pourable consistency.\n• Tip: Professional chefs aim for a sauce that coats the back of a spoon but isn’t runny.",
-        "4. Season & Adjust:\n• Add salt, optional cumin, and taste.\n• Adjust lemon or salt to balance tang and richness.",
-        "5. Finish with Olive Oil:\n• Whisk in 1–2 tsp extra-virgin olive oil for a silky finish.\n• For presentation, drizzle a little olive oil on top, sprinkle paprika or chopped parsley.",
+        "Stir the tahini paste in its jar until smooth and uniform, then transfer it to a mixing bowl."
+      ]
+    },
+    {
+      "title": "Add Lemon and Garlic",
+      "steps": [
+        "Whisk in the fresh lemon juice and minced garlic. The mixture may thicken at first; this is normal."
+      ]
+    },
+    {
+      "title": "Thin to the Right Consistency",
+      "steps": [
+        "Add the cold water gradually, 1–2 tbsp at a time, whisking continuously until smooth and pourable. Aim for a sauce that coats the back of a spoon without running like water."
+      ]
+    },
+    {
+      "title": "Season and Finish",
+      "steps": [
+        "Add the salt and optional cumin. Taste and adjust the lemon and salt to balance the flavour.",
+        "Whisk in the optional olive oil if using. For serving, drizzle a little olive oil over the top and add the optional paprika or Aleppo pepper."
+      ]
+    },
+    {
+      "title": "Store Safely",
+      "steps": [
         "Transfer leftovers to a clean, sealed container. Refrigerate within 2 hours and use within 4 days because the sauce contains fresh garlic."
       ]
     }
