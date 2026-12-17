@@ -112,3 +112,10 @@ Member accounts use Neon Managed Auth and are separate from the admin-password l
 The member sign-up API is explicitly gated. Use branch-scoped Preview variables that point only to the isolated Neon development branch; do not rely on shared Preview or production database variables. Local development and Preview default to enabled; production defaults to disabled unless `NEON_AUTH_SIGNUP_ENABLED=true` is deliberately set. Keep production registration disabled until custom SMTP, email verification, trusted production origins, and the production cookie secret are configured and tested. Never reuse the development Auth URL or development cookie secret in production.
 
 Run `npm run test:auth-signup-gate` to verify the production-default-closed behavior and Auth configuration checks. Admin authentication remains independent of member accounts.
+
+
+## GitHub cookbook publishing
+
+Production deployments apply Prisma migrations and then run the cookbook importer against `content/cookbook/data`. New GitHub-managed recipes are created in the database automatically. For existing recipes, the importer only fills missing timing, serving, text-yield, and legacy image fields; it does not overwrite editor-maintained titles, descriptions, ingredients, or instructions.
+
+Run `npm run cookbook:import:dry-run` to preview changes locally, or `npm run cookbook:import` to apply them against the configured database.
