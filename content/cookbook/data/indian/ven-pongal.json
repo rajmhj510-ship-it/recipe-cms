@@ -12,13 +12,8 @@
         "1 cup rice (preferably Sona Masoori or Ponni)",
         "¼ cup moong dal (yellow split gram)",
         "4 cups water (adjust to the desired consistency)",
-        "1 tsp ginger, finely chopped or grated",
-        "1 tsp coarsely crushed black pepper",
-        "2 green chilies, slit lengthwise",
-        "8–10 curry leaves",
         "2 tbsp ghee (preferably homemade), for mixing into the cooked Pongal",
-        "Salt, to taste",
-        "A pinch of hing (asafoetida) (optional)"
+        "Salt, to taste"
       ]
     },
     {
@@ -26,10 +21,13 @@
       "items": [
         "1–2 tsp ghee",
         "½ tsp mustard seeds",
-        "5–6 curry leaves",
-        "15–18 cashew nuts, divided",
         "1 tsp cumin seeds",
-        "1 tsp ghee, for optional finishing drizzle"
+        "1 tsp ginger, finely chopped or grated",
+        "1 tsp coarsely crushed black pepper",
+        "2 green chilies, slit lengthwise",
+        "8–10 curry leaves",
+        "15–18 cashew nuts",
+        "A pinch of hing (asafoetida) (optional)"
       ]
     }
   ],
@@ -44,32 +42,25 @@
     {
       "title": "Cooking Pongal",
       "steps": [
-        "In a heavy-bottomed pan or pressure cooker, add the washed rice and soaked moong dal.",
-        "Pressure cook:",
-        "Pressure-cook until the rice and dal are completely soft and beginning to break down. Whistle count varies by cooker; follow the manufacturer's instructions and allow pressure to release safely before opening.",
-        "Once cooked, mash slightly with the back of a ladle to get a creamy texture.",
-        "Stir in the listed 2 tbsp ghee and mix until the Pongal is creamy."
+        "For either method, combine the washed rice and soaked moong dal with the listed 4 cups water and salt.",
+        "Pressure-cooker method: Cook according to the pressure cooker's instructions until the rice and dal are very soft and beginning to break down. Allow pressure to release safely before opening.",
+        "Stovetop method: Bring the rice, dal and water to a boil in a heavy-bottomed pan. Reduce to a gentle simmer, cover partially and cook for about 25–35 minutes, stirring often and adding a little hot water if needed, until very soft and porridge-like.",
+        "Mash lightly with the back of a ladle, then stir in the listed 2 tbsp ghee until creamy."
       ]
     },
     {
       "title": "Fry Cashews",
       "steps": [
-        "Heat 1–2 tsp of the listed tempering ghee in a small pan and fry the 15–18 cashews until golden. Remove and set aside."
+        "Heat the listed 1–2 tsp tempering ghee in a small pan. Fry the cashews until golden, then remove and set aside."
       ]
     },
     {
       "title": "Tempering (Tadka)",
       "steps": [
-        "In the same ghee, add the mustard seeds and cumin seeds.",
-        "When they splutter, add the curry leaves and fried cashews.",
-        "Pour this tempering over the cooked Pongal."
-      ]
-    },
-    {
-      "title": "Finishing Touch",
-      "steps": [
-        "Drizzle with the listed 1 tsp ghee for a rich finish, if desired.",
-        "Serve hot with Coconut Chutney and Sambar."
+        "In the same pan, add cumin seeds, crushed black pepper and mustard seeds. Let them sizzle briefly.",
+        "Add ginger, green chilies and optional hing; sauté briefly until fragrant.",
+        "Add curry leaves carefully and let them crackle, then return the fried cashews to the pan.",
+        "Pour the tempering over the cooked Pongal and mix well."
       ]
     }
   ],
@@ -77,8 +68,7 @@
     "Consistency: Pongal should be soft, slightly loose, but not watery. Think creamy porridge.",
     "Freshly cracked black pepper and ginger give the dish its characteristic warmth; add them to taste.",
     "Ghee is the secret for richness—don’t skimp.",
-    "Cashews should be golden and crisp, not burnt.",
-    "Optional: Add a tiny dollop of butter on top before serving for luxury finish."
+    "Cashews should be golden and crisp, not burnt."
   ],
   "description": "Ven pongal is a comforting South Indian savoury rice-and-moong-dal porridge seasoned with ginger, black pepper, cumin, curry leaves and cashews fried in ghee. Its texture should be soft and creamy, and it is traditionally served hot with coconut chutney and sambar."
 }
