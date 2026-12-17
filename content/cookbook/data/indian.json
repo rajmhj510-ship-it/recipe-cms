@@ -356,7 +356,7 @@
     "category": "Indian",
     "file": "data/indian/doodh-barfi.json",
     "image": "assets/images/indian/doodh-barfi.jpg",
-    "time": "90 min",
+    "time": "About 2–3 hr (milk reduction time varies)",
     "difficulty": "Medium"
   },
   {
@@ -509,7 +509,7 @@
     "category": "Indian",
     "file": "data/indian/dhaniya-chutney.json",
     "image": "assets/images/indian/dhaniya-chutney.jpg",
-    "time": "10 min",
+    "time": "15 min",
     "difficulty": "Easy"
   },
   {
@@ -784,8 +784,8 @@
     "category": "Indian",
     "file": "data/indian/chicken-tikka-masala.json",
     "image": "assets/images/indian/chicken-tikka-masala.jpg",
-    "time": "45 min",
-    "difficulty": ""
+    "time": "Prep: 25 min | Marination: 2–3 hr (or overnight) | Cooking: about 45 min",
+    "difficulty": "Medium"
   },
   {
     "id": 487,
@@ -820,8 +820,8 @@
     "category": "Indian",
     "file": "data/indian/chicken-vindaloo.json",
     "image": "assets/images/indian/chicken-vindaloo.jpg",
-    "time": "1 hr",
-    "difficulty": ""
+    "time": "1 hr 30 min (plus 2–3 hr marination)",
+    "difficulty": "Medium"
   },
   {
     "id": 491,
