@@ -19,6 +19,7 @@ const fixture = {
   prepTime: 25,
   cookTime: 12,
   timeIsEstimated: true,
+  servings: 4,
   ingredients: [
     {
       title: "Ingredients",
@@ -219,6 +220,12 @@ try {
     timeIsEstimated: true,
   });
   console.log("PASS: estimated timing values and provenance persist during import.");
+  const importedServings = await client.query(
+    'SELECT servings FROM "Recipe" WHERE slug = $1',
+    ["atomic-import-rollback-fixture"],
+  );
+  assert.equal(importedServings.rows[0].servings, 4);
+  console.log("PASS: explicit source serving counts persist during import.");
   await client.query(
     'UPDATE "Recipe" SET "prepTime" = 77, "cookTime" = 88, "timeIsEstimated" = false WHERE slug = $1',
     ["atomic-import-rollback-fixture"],
@@ -239,6 +246,31 @@ try {
     timeIsEstimated: false,
   });
   console.log("PASS: re-import preserves editor-maintained recipe timings.");
+
+  await client.query(
+    'UPDATE "Recipe" SET servings = NULL WHERE slug = $1',
+    ["atomic-import-rollback-fixture"],
+  );
+  writeFileSync(
+    path.join(fixtureDir, "atomic-import-rollback-fixture.json"),
+    JSON.stringify({ ...fixture, servings: 6 }, null, 2),
+  );
+  const dryRunServingUpdate = runImporter();
+  assert.equal(dryRunServingUpdate.status, 0, dryRunServingUpdate.output);
+  assert.match(dryRunServingUpdate.output, /Serving updates planned: 1/);
+  const beforeServingApply = await client.query('SELECT servings FROM "Recipe" WHERE slug = $1', ["atomic-import-rollback-fixture"]);
+  assert.equal(beforeServingApply.rows[0].servings, null);
+  const appliedServingUpdate = runImporter(["--apply"]);
+  assert.equal(appliedServingUpdate.status, 0, appliedServingUpdate.output);
+  const afterServingApply = await client.query('SELECT servings FROM "Recipe" WHERE slug = $1', ["atomic-import-rollback-fixture"]);
+  assert.equal(afterServingApply.rows[0].servings, 6);
+  await client.query('UPDATE "Recipe" SET servings = 5 WHERE slug = $1', ["atomic-import-rollback-fixture"]);
+  writeFileSync(path.join(fixtureDir, "atomic-import-rollback-fixture.json"), JSON.stringify({ ...fixture, servings: 8 }, null, 2));
+  const preservedServingsImport = runImporter(["--apply"]);
+  assert.equal(preservedServingsImport.status, 0, preservedServingsImport.output);
+  const preservedServings = await client.query('SELECT servings FROM "Recipe" WHERE slug = $1', ["atomic-import-rollback-fixture"]);
+  assert.equal(preservedServings.rows[0].servings, 5);
+  console.log("PASS: source serving counts fill missing values but preserve editor-maintained values.");
 
 
   // Source JSON can correct an importer-managed image path without overwriting

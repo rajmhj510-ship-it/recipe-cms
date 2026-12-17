@@ -7,6 +7,8 @@ const dataRoot = path.resolve(
 const warnings = [];
 let recipeCount = 0;
 let metadataComplete = 0;
+let servingsComplete = 0;
+let missingServings = 0;
 let duplicateStepCount = 0;
 let duplicateIngredientCount = 0;
 
@@ -42,7 +44,7 @@ for (const file of walk(dataRoot)) {
   const label = path.relative(process.cwd(), file);
   const missing = [];
 
-  for (const field of ["description", "time", "difficulty", "servings"]) {
+  for (const field of ["description", "time", "difficulty"]) {
     if (typeof recipe[field] !== "string" && typeof recipe[field] !== "number") {
       missing.push(field);
     } else if (!String(recipe[field]).trim()) {
@@ -50,6 +52,13 @@ for (const file of walk(dataRoot)) {
     }
   }
 
+  if (Number.isInteger(recipe.servings) && recipe.servings > 0) {
+    servingsComplete++;
+  } else if (recipe.servings == null) {
+    missingServings++;
+  } else {
+    warnings.push(`${label}: servings must be a positive integer when supplied.`);
+  }
   if (missing.length) {
     warnings.push(`${label}: missing editorial metadata: ${missing.join(", ")}.`);
   } else {
@@ -83,12 +92,14 @@ for (const file of walk(dataRoot)) {
 }
 
 console.log(`Editorial audit reviewed ${recipeCount} recipe files.`);
-console.log(`Complete core metadata (description, time, difficulty, servings): ${metadataComplete}/${recipeCount}.`);
+console.log(`Complete core metadata (description, time, difficulty): ${metadataComplete}/${recipeCount}.`);
+console.log(`Explicit numeric serving counts: ${servingsComplete}/${recipeCount}.`);
+console.log(`Serving counts not supplied: ${missingServings} (not inferred from ingredient quantities).`);
 console.log(`Exact repeated steps: ${duplicateStepCount}; exact repeated ingredient entries: ${duplicateIngredientCount}.`);
 
 if (warnings.length) {
   console.warn(`\\nEditorial follow-ups (${warnings.length}):`);
   for (const warning of warnings) console.warn(`- ${warning}`);
 } else {
-  console.log("No missing core metadata or exact duplicate ingredient/instruction entries found.");
+  console.log("No missing core metadata, invalid serving counts, or exact duplicate ingredient/instruction entries found.");
 }

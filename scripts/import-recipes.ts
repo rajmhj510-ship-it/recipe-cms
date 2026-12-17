@@ -96,6 +96,8 @@ async function main() {
   let pendingContent = 0;
   let planned = 0;
   let plannedImageUpdates = 0;
+  let updatedServings = 0;
+  let plannedServingUpdates = 0;
 
   for (const file of files) {
     try {
@@ -176,6 +178,21 @@ async function main() {
         const sourceCookTime = Number.isInteger(recipe.cookTime) && recipe.cookTime >= 0
           ? recipe.cookTime
           : undefined;
+        const sourceServings = Number.isInteger(recipe.servings) && recipe.servings > 0
+          ? recipe.servings
+          : undefined;
+        // Only copy explicit positive-integer yields; never infer servings from ingredients.
+        if (existing.servings == null && sourceServings !== undefined) {
+          if (applyChanges) {
+            await prisma.recipe.update({
+              where: { id: existing.id },
+              data: { servings: sourceServings },
+            });
+            updatedServings++;
+          } else {
+            plannedServingUpdates++;
+          }
+        }
         if (existing.prepTime === null && existing.cookTime === null &&
             sourcePrepTime !== undefined && sourceCookTime !== undefined && applyChanges) {
           await prisma.recipe.update({
@@ -257,6 +274,9 @@ async function main() {
                 typeof recipe.description === "string"
                   ? recipe.description
                   : undefined,
+              servings: Number.isInteger(recipe.servings) && recipe.servings > 0
+                ? recipe.servings
+                : undefined,
               image: imageUrl(recipe.image),
               imagePath:
                 typeof recipe.image === "string" ? recipe.image : undefined,
@@ -395,6 +415,8 @@ async function main() {
   console.log(`Pending content review: ${pendingContent}`);
   console.log(`Would import: ${planned}`);
   console.log(`Image updates planned: ${plannedImageUpdates}`);
+  console.log(`Existing serving counts updated: ${updatedServings}`);
+  console.log(`Serving updates planned: ${plannedServingUpdates}`);
   if (!applyChanges) console.log("No database changes were made.");
   if (failed > 0) process.exitCode = 1;
 }
