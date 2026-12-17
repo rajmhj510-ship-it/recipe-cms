@@ -33,7 +33,14 @@
         "1 tbsp urad dal",
         "2 tbsp oil or ghee",
         "Salt, to taste",
-        "Fresh coriander leaves, chopped"
+        "Fresh coriander leaves, chopped",
+        "Water, as needed to soften the potato masala"
+      ]
+    },
+    {
+      "title": "For Cooking the Dosas",
+      "items": [
+        "Oil or ghee, as needed for greasing the griddle and cooking"
       ]
     }
   ],
@@ -53,7 +60,7 @@
       "steps": [
         "Heat oil or ghee in a pan.",
         "Add mustard seeds and allow them to splutter.",
-        "Add chana dal, urad dal, dry red chilies, and curry leaves.",
+        "Add chana dal, urad dal, optional dried red chilies, and curry leaves.",
         "Add green chilies, grated ginger, and sliced onions. Sauté until the onions become translucent.",
         "Mix in turmeric powder and salt.",
         "Add the mashed potatoes and combine well.",
