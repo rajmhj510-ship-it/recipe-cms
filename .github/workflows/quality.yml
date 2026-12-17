@@ -58,6 +58,15 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Audit dependencies
+        run: npm audit
+
+      - name: Test member signup gate
+        run: npm run test:auth-signup-gate
+
+      - name: Test password reset security
+        run: npm run test:password-reset-security
+
       - name: Generate Prisma client
         run: npx prisma generate
 
