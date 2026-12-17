@@ -1,72 +1,13 @@
 {
-  "id": "602",
-  "title": "Salsa Roja (Roasted Red Salsa)",
-  "description": "A versatile Mexican red salsa made by charring ripe tomatoes, onion, garlic, and fresh chiles, then blending with cilantro and lime. Adjust the chilli level to suit your taste and serve with tacos, eggs, grilled meats, or tortilla chips.",
-  "category": "Mexican",
-  "time": "20 min",
-  "difficulty": "Easy",
-  "image": "assets/images/mexican/salsa-roja.jpg",
-  "ingredients": [
-    {
-      "title": "For the Salsa Roja (makes about 2 cups)",
-      "items": [
-        "6 ripe medium Roma or vine-ripened tomatoes",
-        "2–3 red jalapeño or serrano chiles, to taste",
-        "1 small white onion, roughly chopped",
-        "3 garlic cloves, unpeeled",
-        "½ cup fresh cilantro leaves and tender stems",
-        "1 tbsp fresh lime juice",
-        "1 tsp fine sea salt, or to taste",
-        "½ tsp freshly ground black pepper",
-        "1 tsp neutral oil, optional"
-      ]
-    }
+  "id":"602","title":"Salsa Roja (Roasted Red Salsa)","description":"A versatile Mexican red salsa made by charring ripe tomatoes, onion, garlic, and fresh chiles, then blending with cilantro and lime. Adjust the chilli level to suit your taste and serve with tacos, eggs, grilled meats, or tortilla chips.","category":"Mexican","time":"20 min","difficulty":"Easy","image":"assets/images/mexican/salsa-roja.jpg",
+  "ingredients":[{"title":"For the Salsa Roja (makes about 2 cups)","items":["6 ripe medium Roma or vine-ripened tomatoes","2–3 red jalapeño or serrano chiles, to taste","1 small white onion, roughly chopped","3 garlic cloves, unpeeled","½ cup fresh cilantro leaves and tender stems","1 tbsp fresh lime juice","1 tsp fine sea salt, or to taste","½ tsp freshly ground black pepper","1 tsp neutral oil, optional"]}
   ],
-  "instruction": [
-    {
-      "title": "Char the Vegetables",
-      "steps": [
-        "Heat a dry skillet, comal, or grill pan over medium-high heat.",
-        "Add the tomatoes, chiles, onion, and garlic. Turn regularly until softened and lightly charred in spots, about 8–10 minutes total.",
-        "Remove the garlic skin once cool enough to handle."
-      ]
-    },
-    {
-      "title": "Blend the Salsa",
-      "steps": [
-        "Transfer the roasted vegetables to a blender or food processor.",
-        "Add the cilantro, lime juice, salt, and black pepper.",
-        "Pulse until smooth or slightly chunky, according to preference."
-      ]
-    },
-    {
-      "title": "Taste and Adjust",
-      "steps": [
-        "Taste and adjust the salt, lime, and chilli level.",
-        "For a smoother salsa, pass through a fine sieve if desired.",
-        "For a deeper cooked flavour, heat the optional 1 tsp neutral oil in a small pan, add the blended salsa and simmer for 3–5 minutes, then cool. If omitting the oil, serve the salsa fresh after blending."
-      ]
-    },
-    {
-      "title": "Serve or Store",
-      "steps": [
-        "Serve fresh at room temperature or lightly chilled with tacos, tortilla chips, grilled meats, or eggs.",
-        "Cool promptly, cover, and refrigerate leftovers within 2 hours. Use within 4 days."
-      ]
-    }
+  "instruction":[
+    {"title":"Char the Vegetables","steps":["Heat a dry skillet, comal, or grill pan over medium-high heat.","Add the tomatoes, chiles, onion, and garlic. Turn regularly until softened and lightly charred in spots, about 8–10 minutes total.","Remove the garlic skin once cool enough to handle."]},
+    {"title":"Blend the Salsa","steps":["Transfer the roasted vegetables to a blender or food processor.","Add the cilantro, lime juice, salt, and black pepper.","Pulse until smooth or slightly chunky, according to preference."]},
+    {"title":"Taste and Adjust","steps":["Taste and adjust the salt, lime, and chilli level.","For a smoother salsa, pass through a fine sieve if desired.","For a deeper cooked flavour, heat the optional 1 tsp neutral oil in a small pan, add the blended salsa and simmer for 3–5 minutes, then cool. If omitting the oil, serve the salsa fresh after blending."]},
+    {"title":"Serve or Store","steps":["Serve fresh at room temperature or lightly chilled with tacos, tortilla chips, grilled meats, or eggs.","Cool promptly, cover, and refrigerate leftovers within 2 hours. Use within 4 days."]}
   ],
-  "servingSuggestions": {
-    "title": "Serving Suggestions",
-    "items": [
-      "Serve with tacos, quesadillas, eggs, or grilled meats.",
-      "Use as a dip for tortilla chips.",
-      "Spoon over enchiladas, burritos, or breakfast huevos rancheros."
-    ]
-  },
-  "chefTips": [
-    "Roma tomatoes are less watery and work especially well for salsa.",
-    "Roasting enhances sweetness and adds smoky depth.",
-    "Remove some chile seeds for a milder salsa, or add another chile for more heat.",
-    "Add lime gradually so the acidity does not overpower the roasted vegetables."
-  ]
+  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve with tacos, quesadillas, eggs, or grilled meats.","Use as a dip for tortilla chips.","Spoon over enchiladas, burritos, or breakfast huevos rancheros."]},
+  "chefTips":["Roma tomatoes are less watery and work especially well for salsa.","Roasting enhances sweetness and adds smoky depth.","Remove some chile seeds for a milder salsa, or add another chile for more heat.","Add lime gradually so the acidity does not overpower the roasted vegetables."]
 }
