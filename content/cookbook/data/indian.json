@@ -212,7 +212,7 @@
     "category": "Indian",
     "file": "data/indian/paneer-shami-kebab.json",
     "image": "assets/images/indian/paneer-shami-kebab.jpg",
-    "time": "30 min",
+    "time": "1 hr 15 min (including soaking and chilling)",
     "difficulty": "Medium"
   },
   {
@@ -248,8 +248,8 @@
     "category": "Indian",
     "file": "data/indian/paya-sorba.json",
     "image": "assets/images/indian/paya-sorba.jpg",
-    "time": "3–4 hrs",
-    "difficulty": "Hard"
+    "time": "1 hr 30 min–4 hr (depending on pressure cooker or stovetop method)",
+    "difficulty": "Medium"
   },
   {
     "id": 429,
@@ -883,8 +883,8 @@
     "category": "Indian",
     "file": "data/indian/special-fish-curry.json",
     "image": "assets/images/indian/special-fish-curry.jpg",
-    "time": "30 min",
-    "difficulty": ""
+    "time": "Prep: 30 min | Cook: 40 min",
+    "difficulty": "Medium"
   },
   {
     "id": 498,
@@ -1034,7 +1034,7 @@
     "file": "data/indian/tomato-rice.json",
     "image": "assets/images/indian/tomato-rice.jpg",
     "time": "45 min",
-    "difficulty": "Medium",
+    "difficulty": "Easy",
     "servings": 4
   },
   {
@@ -1083,7 +1083,7 @@
     "category": "Indian",
     "file": "data/indian/plain-rice.json",
     "image": "assets/images/indian/plain-rice.jpg",
-    "time": "30 min",
+    "time": "45–50 min, including soaking",
     "difficulty": "Easy",
     "servings": 4
   },
