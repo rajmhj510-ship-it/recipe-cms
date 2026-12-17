@@ -1,17 +1,101 @@
 {
-  "id":"616","title":"Chicken Tacos","description":"Juicy marinated chicken thighs are grilled or pan-seared, sliced, and served in warm corn tortillas with smoky roasted tomato salsa, crisp cabbage, crema, and queso fresco. Finish with fresh lime and cilantro.","category":"Mexican","time":"1 hr 30 min","difficulty":"Easy","image":"assets/images/mexican/chicken-tacos.jpg",
-  "ingredients":[
-    {"title":"For the Chicken Marinade","items":["500 g boneless, skinless chicken thighs","2 tbsp olive oil","2 garlic cloves, minced","1 tsp smoked paprika","1 tsp ground cumin","½ tsp chilli powder, or to taste","½ tsp dried oregano","Juice of 1 lime","Salt and black pepper, to taste"]},
-    {"title":"For the Roasted Tomato Salsa","items":["2 medium ripe tomatoes","1 small white onion, quartered","1 fresh jalapeño, stem removed and deseeded if desired","½ cup fresh cilantro leaves and tender stems","Juice of 1 lime","Salt, to taste"]},
-    {"title":"For the Tacos","items":["8 small corn tortillas","½ small red cabbage, finely shredded","60 g queso fresco, crumbled","2 tbsp Mexican crema or sour cream","Lime wedges, for serving"]}
+  "id": "616",
+  "title": "Chicken Tacos",
+  "description": "Juicy marinated chicken thighs are grilled or pan-seared, sliced, and served in warm corn tortillas with smoky roasted tomato salsa, crisp cabbage, crema, and queso fresco. Finish with fresh lime and cilantro.",
+  "category": "Mexican",
+  "time": "About 1 hr 30 min (with 1 hr marination; longer if marinated up to 4 hr)",
+  "difficulty": "Easy",
+  "image": "assets/images/mexican/chicken-tacos.jpg",
+  "ingredients": [
+    {
+      "title": "For the Chicken Marinade",
+      "items": [
+        "500 g boneless, skinless chicken thighs",
+        "2 tbsp olive oil",
+        "2 garlic cloves, minced",
+        "1 tsp smoked paprika",
+        "1 tsp ground cumin",
+        "½ tsp chilli powder, or to taste",
+        "½ tsp dried oregano",
+        "Juice of 1 lime",
+        "Salt and black pepper, to taste"
+      ]
+    },
+    {
+      "title": "For the Roasted Tomato Salsa",
+      "items": [
+        "2 medium ripe tomatoes",
+        "1 small white onion, quartered",
+        "1 fresh jalapeño, stem removed and deseeded if desired",
+        "½ cup fresh cilantro leaves and tender stems",
+        "Juice of 1 lime",
+        "Salt, to taste"
+      ]
+    },
+    {
+      "title": "For the Tacos",
+      "items": [
+        "8 small corn tortillas",
+        "½ small red cabbage, finely shredded",
+        "60 g queso fresco, crumbled",
+        "2 tbsp Mexican crema or sour cream",
+        "Lime wedges, for serving"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Marinate the Chicken","steps":["Mix the olive oil, garlic, paprika, cumin, chilli powder, oregano, lime juice, salt, and pepper.","Add the chicken thighs and turn to coat. Cover and refrigerate for 1–4 hours; do not marinate at room temperature."]},
-    {"title":"Make the Roasted Tomato Salsa","steps":["Heat a dry skillet or grill pan over medium-high heat.","Char the tomatoes, onion, and jalapeño, turning until softened and blistered in spots.","Blend or pulse with cilantro, lime juice, and salt until the salsa reaches the texture you prefer. Taste and adjust."]},
-    {"title":"Cook the Chicken","steps":["Heat a cast-iron skillet or grill over medium-high heat and lightly oil the surface.","Cook the chicken thighs, turning as needed, until browned and cooked through.","Check the thickest part of each thigh with a food thermometer; it must reach 74°C (165°F).","Rest on a clean plate for 5 minutes, then slice thinly across the grain."]},
-    {"title":"Warm the Tortillas","steps":["Warm the corn tortillas on a dry skillet or comal for about 20–30 seconds per side until pliable and lightly toasted.","Keep them wrapped in a clean towel while assembling."]},
-    {"title":"Assemble the Tacos","steps":["Fill each tortilla with sliced chicken and shredded cabbage.","Add roasted tomato salsa, a little crema, and crumbled queso fresco.","Serve with lime wedges and extra salsa."]}
+  "instruction": [
+    {
+      "title": "Marinate the Chicken",
+      "steps": [
+        "Mix the olive oil, garlic, paprika, cumin, chilli powder, oregano, lime juice, salt, and pepper.",
+        "Add the chicken thighs and turn to coat. Cover and refrigerate for 1–4 hours; do not marinate at room temperature."
+      ]
+    },
+    {
+      "title": "Make the Roasted Tomato Salsa",
+      "steps": [
+        "Heat a dry skillet or grill pan over medium-high heat.",
+        "Char the tomatoes, onion, and jalapeño, turning until softened and blistered in spots.",
+        "Blend or pulse with cilantro, lime juice, and salt until the salsa reaches the texture you prefer. Taste and adjust."
+      ]
+    },
+    {
+      "title": "Cook the Chicken",
+      "steps": [
+        "Heat a cast-iron skillet or grill over medium-high heat and lightly oil the surface.",
+        "Cook the chicken thighs, turning as needed, until browned and cooked through.",
+        "Check the thickest part of each thigh with a food thermometer; it must reach 74°C (165°F).",
+        "Rest on a clean plate for 5 minutes, then slice thinly across the grain."
+      ]
+    },
+    {
+      "title": "Warm the Tortillas",
+      "steps": [
+        "Warm the corn tortillas on a dry skillet or comal for about 20–30 seconds per side until pliable and lightly toasted.",
+        "Keep them wrapped in a clean towel while assembling."
+      ]
+    },
+    {
+      "title": "Assemble the Tacos",
+      "steps": [
+        "Fill each tortilla with sliced chicken and shredded cabbage.",
+        "Add roasted tomato salsa, a little crema, and crumbled queso fresco.",
+        "Serve with lime wedges and extra salsa."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve immediately with extra salsa and lime wedges.","Pair with Mexican rice, refried beans, or grilled corn.","Add guacamole and tortilla chips for a complete meal."]},
-  "chefTips":["Chicken thighs stay juicy, but they must still reach 74°C (165°F) in the thickest part.","Marinate in the refrigerator and limit the lime-based marinade to a few hours for the best texture.","Char the tomatoes and jalapeño for a deeper smoky salsa.","Warm tortillas just before serving so they remain flexible."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve immediately with extra salsa and lime wedges.",
+      "Pair with Mexican rice, refried beans, or grilled corn.",
+      "Add guacamole and tortilla chips for a complete meal."
+    ]
+  },
+  "chefTips": [
+    "Chicken thighs stay juicy, but they must still reach 74°C (165°F) in the thickest part.",
+    "Marinate in the refrigerator and limit the lime-based marinade to a few hours for the best texture.",
+    "Char the tomatoes and jalapeño for a deeper smoky salsa.",
+    "Warm tortillas just before serving so they remain flexible."
+  ]
 }
