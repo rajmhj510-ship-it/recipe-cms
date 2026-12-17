@@ -720,7 +720,7 @@
     "file": "data/indian/palak-paneer.json",
     "image": "assets/images/indian/palak-paneer.jpg",
     "time": "40 min",
-    "difficulty": "Medium",
+    "difficulty": "Easy",
     "servings": 4
   },
   {
@@ -937,7 +937,7 @@
     "category": "Indian",
     "file": "data/indian/goan-sannas.json",
     "image": "assets/images/indian/goan-sannas.jpg",
-    "time": "8 hr 30 min",
+    "time": "16–20 hr (including rice soaking and fermentation; varies with temperature)",
     "difficulty": "Medium"
   },
   {
