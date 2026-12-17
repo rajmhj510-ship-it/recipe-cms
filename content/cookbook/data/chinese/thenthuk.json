@@ -20,7 +20,7 @@
       "items": [
         "6 cups chicken or vegetable stock (preferably homemade)",
         "200 g chicken breast or thigh, thinly sliced",
-        "100g shiitake or oyster mushrooms, sliced",
+        "100 g shiitake or oyster mushrooms, sliced",
         "1 medium carrot, julienned",
         "1 cup Napa cabbage, thinly sliced",
         "2 stalks spring onion, chopped",
@@ -29,7 +29,8 @@
         "1 tbsp soy sauce",
         "1 tbsp Shaoxing wine (optional, for authentic depth)",
         "1 tsp sesame oil",
-        "Salt and white pepper, to taste"
+        "Salt and white pepper, to taste",
+        "1 tbsp neutral oil, for sautéing the aromatics and chicken"
       ]
     },
     {
@@ -52,10 +53,10 @@
     {
       "title": "Prepare the Broth:",
       "steps": [
-        "Heat a wok or deep pot with a little oil. Sauté garlic and ginger until fragrant.",
+        "Heat the listed 1 tbsp neutral oil in a wok or deep pot. Sauté garlic and ginger until fragrant.",
         "Add chicken slices and cook until lightly golden. Continue cooking through the simmering stage until the thickest piece reaches 74°C (165°F).",
         "Add mushrooms, carrot, and cabbage. Stir-fry for 2–3 minutes.",
-        "Pour in stock, soy sauce, and Shaoxing wine. Bring to a boil, then reduce heat and simmer for 10 minutes.",
+        "Pour in stock, soy sauce and the optional Shaoxing wine if using. Bring to a boil, then reduce heat and simmer for 10 minutes.",
         "Adjust seasoning with salt, white pepper, and sesame oil."
       ]
     },
@@ -71,7 +72,7 @@
       "title": "Finish & Serve:",
       "steps": [
         "Ladle the soup with noodles and chicken into bowls.",
-        "Garnish with spring onion, cilantro, and optional chili oil or fried shallots.",
+        "Garnish with spring onion and fresh cilantro if using; add the optional chili oil or crispy fried shallots if desired.",
         "Serve piping hot."
       ]
     }
@@ -80,8 +81,7 @@
     "Use homemade chicken stock for deeper flavor.",
     "Slightly undercook vegetables so they retain crunch.",
     "Pull noodles directly into the broth for authentic texture.",
-    "A touch of sesame oil at the end elevates aroma.",
-    "Optional: Add soft-boiled egg or tofu for variation."
+    "A touch of sesame oil at the end elevates aroma."
   ],
   "description": "Thenthuk is a hearty Tibetan hand-pulled noodle soup with a warming chicken or vegetable-stock broth, tender chicken, mushrooms, carrot and napa cabbage. Pieces of simple wheat dough are stretched directly into the simmering soup and cooked until tender."
 }
