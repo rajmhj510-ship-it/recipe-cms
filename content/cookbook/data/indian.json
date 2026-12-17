@@ -428,7 +428,7 @@
     "category": "Indian",
     "file": "data/indian/gulab-jamun.json",
     "image": "assets/images/indian/gulab-jamun.jpg",
-    "time": "60 min",
+    "time": "2 hr 30 min",
     "difficulty": "Medium"
   },
   {
@@ -563,7 +563,7 @@
     "category": "Indian",
     "file": "data/indian/fried-green-chili.json",
     "image": "assets/images/indian/fried-green-chili.jpg",
-    "time": "25 min",
+    "time": "40 min",
     "difficulty": "Medium"
   },
   {
@@ -690,7 +690,7 @@
     "file": "data/indian/gobi-masala.json",
     "image": "assets/images/indian/gobi-masala.jpg",
     "time": "40 min",
-    "difficulty": "Medium",
+    "difficulty": "Easy",
     "servings": 4
   },
   {
@@ -874,8 +874,8 @@
     "category": "Indian",
     "file": "data/indian/fish-curry.json",
     "image": "assets/images/indian/fish-curry.jpg",
-    "time": "25 min",
-    "difficulty": ""
+    "time": "40 min",
+    "difficulty": "Easy"
   },
   {
     "id": 497,
