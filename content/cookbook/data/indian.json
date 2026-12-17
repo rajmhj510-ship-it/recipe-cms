@@ -919,7 +919,7 @@
     "category": "Indian",
     "file": "data/indian/idli.json",
     "image": "assets/images/indian/idli.jpg",
-    "time": "12 hr 30 min",
+    "time": "14–18 hr (including soaking and fermentation; varies with room temperature)",
     "difficulty": "Medium"
   },
   {
@@ -994,7 +994,7 @@
     "file": "data/indian/aloo-paratha.json",
     "image": "assets/images/indian/aloo-paratha.jpg",
     "time": "50 min",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "servings": 4
   },
   {
@@ -1013,7 +1013,7 @@
     "category": "Indian",
     "file": "data/indian/sambar.json",
     "image": "assets/images/indian/sambar.jpg",
-    "time": "45 min",
+    "time": "50 min",
     "difficulty": "Medium",
     "servings": 6
   },
