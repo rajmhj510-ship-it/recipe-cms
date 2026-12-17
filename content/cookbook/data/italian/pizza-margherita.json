@@ -1,17 +1,94 @@
 {
-  "id":"908","title":"Pizza Margherita","description":"A classic Neapolitan-inspired pizza topped with uncooked crushed tomatoes, fresh mozzarella, basil, and extra-virgin olive oil. A simple topping and well-fermented dough let the crust and ingredients shine.","category":"Italian","time":"24–48 hr, including fermentation","difficulty":"Medium","image":"assets/images/italian/pizza-margherita.jpg",
-  "ingredients":[
-    {"title":"For the Dough","items":["300 g 00 pizza flour","195 ml cool water","6 g fine sea salt","1 g fresh yeast or 0.3 g instant dry yeast"]},
-    {"title":"For the Tomato Sauce","items":["400 g canned whole peeled tomatoes, preferably San Marzano-style","1 tbsp extra-virgin olive oil","A pinch of fine sea salt","2–3 fresh basil leaves","1 small garlic clove, lightly crushed, optional"]},
-    {"title":"For the Topping","items":["250 g fresh mozzarella di bufala or fior di latte, drained and torn","Extra-virgin olive oil, for drizzling","8–10 fresh basil leaves"]}
+  "id": "908",
+  "title": "Pizza Margherita",
+  "description": "A classic Neapolitan-inspired pizza topped with uncooked crushed tomatoes, fresh mozzarella, basil, and extra-virgin olive oil. A simple topping and well-fermented dough let the crust and ingredients shine.",
+  "category": "Italian",
+  "time": "28–52 hr, including 24–48 hr cold fermentation, bulk rest, final proof and baking.",
+  "difficulty": "Medium",
+  "image": "assets/images/italian/pizza-margherita.jpg",
+  "ingredients": [
+    {
+      "title": "For the Dough",
+      "items": [
+        "300 g 00 pizza flour",
+        "195 ml cool water",
+        "6 g fine sea salt",
+        "1 g fresh yeast or 0.3 g instant dry yeast"
+      ]
+    },
+    {
+      "title": "For the Tomato Sauce",
+      "items": [
+        "400 g canned whole peeled tomatoes, preferably San Marzano-style",
+        "1 tbsp extra-virgin olive oil",
+        "A pinch of fine sea salt",
+        "2–3 fresh basil leaves",
+        "1 small garlic clove, lightly crushed, optional"
+      ]
+    },
+    {
+      "title": "For the Topping",
+      "items": [
+        "250 g fresh mozzarella di bufala or fior di latte, drained and torn",
+        "Extra-virgin olive oil, for drizzling",
+        "8–10 fresh basil leaves"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Mix the Dough","steps":["Dissolve the yeast in the water.","Add the flour gradually and mix until a rough dough forms.","Add the salt and knead for about 8–10 minutes until smooth and elastic."]},
-    {"title":"Ferment the Dough","steps":["Cover and rest at room temperature for about 1 hour.","Refrigerate, covered, for 24–48 hours at about 4°C (39°F).","Remove from the refrigerator about 2 hours before baking. Divide into two equal portions of about 250 g, shape into balls, and keep covered while they relax."]},
-    {"title":"Prepare the Tomato Sauce","steps":["Crush the tomatoes by hand or pass them through a food mill; keep a little texture.","Stir in olive oil, salt, and torn basil. Add the crushed garlic if desired, then remove it before using.","Do not cook the sauce; it will cook on the pizza."]},
-    {"title":"Shape and Assemble","steps":["Preheat a pizza stone or steel at the oven's maximum temperature, ideally 250–300°C (480–570°F), for at least 45 minutes.","Stretch each dough ball gently into a 25–30 cm (10–12 inch) round, leaving a raised rim. Do not use a rolling pin.","Spread a thin layer of tomato sauce over each base.","Add the drained mozzarella and a few basil leaves. Drizzle lightly with olive oil."]},
-    {"title":"Bake","steps":["Bake each pizza on the hot stone or steel for about 5–8 minutes, depending on oven temperature, until the rim is puffed and browned and the cheese is melted.","In a dedicated pizza oven at about 430°C (800°F), bake for about 60–90 seconds, turning as needed.","Finish with fresh basil and serve immediately."]}
+  "instruction": [
+    {
+      "title": "Mix the Dough",
+      "steps": [
+        "Dissolve the yeast in the water.",
+        "Add the flour gradually and mix until a rough dough forms.",
+        "Add the salt and knead for about 8–10 minutes until smooth and elastic."
+      ]
+    },
+    {
+      "title": "Ferment the Dough",
+      "steps": [
+        "Cover and rest at room temperature for about 1 hour.",
+        "Refrigerate, covered, for 24–48 hours at about 4°C (39°F).",
+        "Remove from the refrigerator about 2 hours before baking. Divide into two equal portions of about 250 g, shape into balls, and keep covered while they relax."
+      ]
+    },
+    {
+      "title": "Prepare the Tomato Sauce",
+      "steps": [
+        "Crush the tomatoes by hand or pass them through a food mill; keep a little texture.",
+        "Stir in olive oil, salt, and torn basil. Add the crushed garlic if desired, then remove it before using.",
+        "Do not cook the sauce; it will cook on the pizza."
+      ]
+    },
+    {
+      "title": "Shape and Assemble",
+      "steps": [
+        "Preheat a pizza stone or steel at the oven's maximum temperature, ideally 250–300°C (480–570°F), for at least 45 minutes.",
+        "Stretch each dough ball gently into a 25–30 cm (10–12 inch) round, leaving a raised rim. Do not use a rolling pin.",
+        "Spread a thin layer of tomato sauce over each base.",
+        "Add the drained mozzarella and a few basil leaves. Drizzle lightly with olive oil."
+      ]
+    },
+    {
+      "title": "Bake",
+      "steps": [
+        "Bake each pizza on the hot stone or steel for about 5–8 minutes, depending on oven temperature, until the rim is puffed and browned and the cheese is melted.",
+        "In a dedicated pizza oven at about 430°C (800°F), bake for about 60–90 seconds, turning as needed.",
+        "Finish with fresh basil and serve immediately."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Yield","items":["Makes 2 medium pizzas, about 25–30 cm (10–12 inches) each.","Serve with a simple green salad or antipasti."]},
-  "chefTips":["Drain fresh mozzarella well so it does not release excess water on the pizza.","Use a thin layer of sauce; too much liquid can leave the centre soggy.","Keep the dough covered while it proofs and rests.","A thoroughly preheated stone or steel helps create a well-baked base in a home oven."]
+  "servingSuggestions": {
+    "title": "Yield",
+    "items": [
+      "Makes 2 medium pizzas, about 25–30 cm (10–12 inches) each.",
+      "Serve with a simple green salad or antipasti."
+    ]
+  },
+  "chefTips": [
+    "Drain fresh mozzarella well so it does not release excess water on the pizza.",
+    "Use a thin layer of sauce; too much liquid can leave the centre soggy.",
+    "Keep the dough covered while it proofs and rests.",
+    "A thoroughly preheated stone or steel helps create a well-baked base in a home oven."
+  ]
 }
