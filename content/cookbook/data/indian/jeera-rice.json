@@ -3,7 +3,7 @@
   "title": "Jeera Rice",
   "description": "A simple yet aromatic Indian rice dish prepared with fragrant basmati rice, cumin seeds, and whole spices. Perfect as an accompaniment to dals, curries, and kebabs.",
   "category": "Indian",
-  "time": "35 min (including soaking)",
+  "time": "40–50 min (including 20–30 min soaking)",
   "difficulty": "Easy",
   "image": "assets/images/indian/jeera-rice.jpg",
   "ingredients": [
@@ -55,7 +55,7 @@
     {
       "title": "Step 5: Add Water and Salt",
       "steps": [
-        "For absorption cooking, add about 1½ cups water for 1 cup soaked basmati rice; use up to 1¾ cups if your rice or pan needs it. Bring to a boil, then reduce the heat.",
+        "For absorption cooking, add about 1½ cups water for 1 cup soaked basmati rice; use up to 1¾ cups if your rice or pan needs it. Add the listed salt, bring to a boil, then reduce the heat.",
         "Stir once gently."
       ]
     },
