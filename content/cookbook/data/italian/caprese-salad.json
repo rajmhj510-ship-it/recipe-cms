@@ -1,12 +1,78 @@
 {
-  "id":"911","title":"Caprese Salad (Insalata Caprese)","description":"A simple Italian salad of ripe tomatoes, fresh mozzarella, basil, and extra-virgin olive oil. This dish depends on good ingredients and careful seasoning; a little aged balsamic is an optional modern finish rather than a traditional requirement.","category":"Italian","time":"15 min","difficulty":"Easy","image":"assets/images/italian/caprese-salad.jpg",
-  "ingredients":[{"title":"For the Salad","items":["3 ripe medium tomatoes, cut into ½ cm slices","250 g fresh mozzarella or buffalo mozzarella, drained and sliced","A handful of fresh basil leaves","2 tbsp extra-virgin olive oil","Fine sea salt, to taste","Freshly ground black pepper, to taste","1 tsp aged balsamic vinegar or balsamic glaze, optional"]},{"title":"Optional Garnishes","items":["A few microgreens or basil sprouts","Toasted pine nuts, optional","A little basil oil, optional"]}],
-  "instruction":[
-    {"title":"Prepare the Tomatoes and Mozzarella","steps":["Bring the tomatoes to room temperature if they have been refrigerated.","Slice the tomatoes and mozzarella into pieces of similar thickness.","If the mozzarella is very wet, drain it briefly on a clean paper towel."]},
-    {"title":"Season the Tomatoes","steps":["Arrange the tomato slices on a serving platter.","Season lightly with salt and black pepper and leave for 5 minutes so the juices begin to collect."]},
-    {"title":"Assemble the Salad","steps":["Alternate the tomato and mozzarella slices on the platter.","Tuck fresh basil leaves between the slices."]},
-    {"title":"Dress and Serve","steps":["Drizzle with extra-virgin olive oil just before serving.","Add a little aged balsamic only if desired; use it sparingly so it does not overpower the tomato and mozzarella.","Finish with a little more black pepper and serve at room temperature."]}
+  "id": "911",
+  "title": "Caprese Salad (Insalata Caprese)",
+  "description": "A simple Italian salad of ripe tomatoes, fresh mozzarella, basil, and extra-virgin olive oil. This dish depends on good ingredients and careful seasoning; a little aged balsamic is an optional modern finish rather than a traditional requirement.",
+  "category": "Italian",
+  "time": "15 min",
+  "difficulty": "Easy",
+  "image": "assets/images/italian/caprese-salad.jpg",
+  "ingredients": [
+    {
+      "title": "For the Salad",
+      "items": [
+        "3 ripe medium tomatoes, cut into ½ cm slices",
+        "250 g fresh mozzarella or buffalo mozzarella, drained and sliced",
+        "A handful of fresh basil leaves",
+        "2 tbsp extra-virgin olive oil",
+        "Fine sea salt, to taste",
+        "Freshly ground black pepper, to taste",
+        "1 tsp aged balsamic vinegar or balsamic glaze, optional"
+      ]
+    },
+    {
+      "title": "Optional Garnishes",
+      "items": [
+        "A few microgreens or basil sprouts",
+        "Toasted pine nuts, optional",
+        "A little basil oil, optional"
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve as an antipasto or light lunch.","Pair with crusty Italian bread or focaccia.","Serve alongside grilled vegetables or a simple pasta dish."]},
-  "chefTips":["Use ripe, flavourful tomatoes and fresh mozzarella; ingredient quality matters more than elaborate garnishes.","Do not serve the tomatoes straight from the refrigerator; room-temperature tomatoes have better flavour.","Dress just before serving so the salad does not sit in excess liquid.","Balsamic vinegar is optional and is not essential to a traditional Insalata Caprese."]
+  "instruction": [
+    {
+      "title": "Prepare the Tomatoes and Mozzarella",
+      "steps": [
+        "Bring the tomatoes to room temperature if they have been refrigerated.",
+        "Slice the tomatoes and mozzarella into pieces of similar thickness.",
+        "If the mozzarella is very wet, drain it briefly on a clean paper towel."
+      ]
+    },
+    {
+      "title": "Season the Tomatoes",
+      "steps": [
+        "Arrange the tomato slices on a serving platter.",
+        "Season lightly with salt and black pepper and leave for 5 minutes so the juices begin to collect."
+      ]
+    },
+    {
+      "title": "Assemble the Salad",
+      "steps": [
+        "Alternate the tomato and mozzarella slices on the platter.",
+        "Tuck fresh basil leaves between the slices."
+      ]
+    },
+    {
+      "title": "Dress and Serve",
+      "steps": [
+        "Drizzle with extra-virgin olive oil just before serving.",
+        "Add a little aged balsamic only if desired; use it sparingly so it does not overpower the tomato and mozzarella.",
+        "Finish with a little more black pepper and serve at room temperature.",
+        "Add the optional microgreens, toasted pine nuts or basil oil if desired."
+      ]
+    }
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve as an antipasto or light lunch.",
+      "Pair with crusty Italian bread or focaccia.",
+      "Serve alongside grilled vegetables or a simple pasta dish."
+    ]
+  },
+  "chefTips": [
+    "Use ripe, flavourful tomatoes and fresh mozzarella; ingredient quality matters more than elaborate garnishes.",
+    "Do not serve the tomatoes straight from the refrigerator; room-temperature tomatoes have better flavour.",
+    "Dress just before serving so the salad does not sit in excess liquid.",
+    "Balsamic vinegar is optional and is not essential to a traditional Insalata Caprese."
+  ]
 }
