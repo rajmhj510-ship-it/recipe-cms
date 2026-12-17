@@ -4,7 +4,7 @@
   "description": "Chicken Shawarma is one of the Middle East's most popular street foods, featuring tender, spice-marinated chicken roasted until lightly charred and juicy. Traditionally served in warm pita bread with garlic sauce, fresh vegetables, and pickles, it delivers bold flavors in every bite.",
 
   "category": "Arabic",
-  "time": "4 hr 30 min (including marination)",
+  "time": "About 4 hr 30 min (includes 4 hr minimum marination; longer if overnight)",
   "difficulty": "Easy",
   "image": "assets/images/arabic/chicken-shawarma.jpg",
 
@@ -58,7 +58,7 @@
       "title": "Marinate the Chicken",
       "steps": [
         "Slice chicken thighs into thin strips (or leave whole if you’ll slice after cooking).",
-        "In a large bowl, combine garlic, spices, yogurt, olive oil, lemon juice, onion, and vinegar.",
+        "In a large bowl, combine garlic, spices, yogurt, olive oil, and lemon juice; add the optional onion and vinegar if using.",
         "Add chicken and coat well. Cover and refrigerate for at least 4 hours, preferably overnight. This ensures maximum flavor infusion."
       ]
     },
