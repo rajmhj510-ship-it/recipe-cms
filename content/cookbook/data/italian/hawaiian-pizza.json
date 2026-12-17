@@ -1,17 +1,97 @@
 {
-  "id":"906","title":"Hawaiian Pizza","description":"A sweet-savoury pizza topped with tomato, mozzarella, cooked ham, and lightly charred pineapple. This popular modern pizza is baked on a hot stone or steel until the crust is crisp and the cheese is bubbling.","category":"Italian","time":"24 hr, including cold fermentation","difficulty":"Medium","image":"assets/images/italian/hawaiian-pizza.jpg",
-  "ingredients":[
-    {"title":"For the Dough","items":["250 g 00 or strong bread flour","160 ml cool water","5 g fine sea salt","2 g fresh yeast or 0.7 g instant dry yeast","1 tsp extra-virgin olive oil"]},
-    {"title":"For the Tomato Sauce","items":["150 g canned whole peeled tomatoes, crushed by hand","1 tbsp extra-virgin olive oil","1 small garlic clove, lightly crushed, optional","A pinch of dried oregano","A pinch of fine sea salt"]},
-    {"title":"For the Toppings","items":["150 g fresh mozzarella (fior di latte), drained and torn into small pieces","70 g cooked ham or prosciutto cotto, sliced","60 g fresh pineapple, cut into small cubes and patted dry","2–3 fresh basil leaves","Extra-virgin olive oil, for drizzling"]}
+  "id": "906",
+  "title": "Hawaiian Pizza",
+  "description": "A sweet-savoury pizza topped with tomato, mozzarella, cooked ham, and lightly charred pineapple. This popular modern pizza is baked on a hot stone or steel until the crust is crisp and the cheese is bubbling.",
+  "category": "Italian",
+  "time": "16–23 hr, including 12–18 hr cold fermentation",
+  "difficulty": "Medium",
+  "image": "assets/images/italian/hawaiian-pizza.jpg",
+  "ingredients": [
+    {
+      "title": "For the Dough",
+      "items": [
+        "250 g 00 or strong bread flour",
+        "160 ml cool water",
+        "5 g fine sea salt",
+        "2 g fresh yeast or 0.7 g instant dry yeast",
+        "1 tsp extra-virgin olive oil"
+      ]
+    },
+    {
+      "title": "For the Tomato Sauce",
+      "items": [
+        "150 g canned whole peeled tomatoes, crushed by hand",
+        "1 tbsp extra-virgin olive oil",
+        "1 small garlic clove, lightly crushed, optional",
+        "A pinch of dried oregano",
+        "A pinch of fine sea salt"
+      ]
+    },
+    {
+      "title": "For the Toppings",
+      "items": [
+        "150 g fresh mozzarella (fior di latte), drained and torn into small pieces",
+        "70 g cooked ham or prosciutto cotto, sliced",
+        "60 g fresh pineapple, cut into small cubes and patted dry",
+        "2–3 fresh basil leaves",
+        "Extra-virgin olive oil, for drizzling"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Mix and Knead the Dough","steps":["Dissolve the yeast in the water.","Add the flour gradually and mix until a rough dough forms.","Add the salt and olive oil. Knead for 8–10 minutes until smooth and elastic.","Cover and rest at room temperature for 45–60 minutes."]},
-    {"title":"Cold-Ferment and Proof","steps":["Transfer the covered dough to the refrigerator for 12–18 hours.","Remove from the refrigerator 2–3 hours before baking, shape into a tight ball, and keep covered until relaxed and puffy."]},
-    {"title":"Prepare the Sauce and Toppings","steps":["Crush the tomatoes by hand and mix with olive oil, oregano, and salt. If using garlic, infuse it in the oil briefly and remove before mixing.","Drain the mozzarella well and pat the pineapple dry. Lightly char the pineapple in a hot skillet or grill pan for 1–2 minutes if desired; cool before using.","Keep the ham and toppings chilled until assembly."]},
-    {"title":"Shape and Assemble","steps":["Preheat the oven with a pizza stone or steel at its maximum temperature, ideally 250–300°C (480–570°F), for at least 45 minutes.","Stretch the dough gently into a 30 cm (12 inch) round, leaving a slightly raised rim. Avoid using a rolling pin.","Spread a thin layer of tomato sauce over the base.","Scatter the mozzarella, cooked ham, and pineapple evenly over the pizza. Drizzle lightly with olive oil."]},
-    {"title":"Bake and Serve","steps":["Bake on the preheated stone or steel for about 6–8 minutes, depending on oven temperature, until the crust is golden and the cheese is bubbling.","In a dedicated pizza oven at about 430°C (800°F), baking may take around 90 seconds; turn as needed.","Finish with fresh basil, slice, and serve hot."]}
+  "instruction": [
+    {
+      "title": "Mix and Knead the Dough",
+      "steps": [
+        "Dissolve the yeast in the water.",
+        "Add the flour gradually and mix until a rough dough forms.",
+        "Add the salt and olive oil. Knead for 8–10 minutes until smooth and elastic.",
+        "Cover and rest at room temperature for 45–60 minutes."
+      ]
+    },
+    {
+      "title": "Cold-Ferment and Proof",
+      "steps": [
+        "Transfer the covered dough to the refrigerator for 12–18 hours.",
+        "Remove from the refrigerator 2–3 hours before baking, shape into a tight ball, and keep covered until relaxed and puffy."
+      ]
+    },
+    {
+      "title": "Prepare the Sauce and Toppings",
+      "steps": [
+        "Crush the tomatoes by hand and mix with olive oil, oregano, and salt. If using garlic, infuse it in the oil briefly and remove before mixing.",
+        "Drain the mozzarella well and pat the pineapple dry. Lightly char the pineapple in a hot skillet or grill pan for 1–2 minutes if desired; cool before using.",
+        "Keep the ham and toppings chilled until assembly."
+      ]
+    },
+    {
+      "title": "Shape and Assemble",
+      "steps": [
+        "Preheat the oven with a pizza stone or steel at its maximum temperature, ideally 250–300°C (480–570°F), for at least 45 minutes.",
+        "Stretch the dough gently into a 30 cm (12 inch) round, leaving a slightly raised rim. Avoid using a rolling pin.",
+        "Spread a thin layer of tomato sauce over the base.",
+        "Scatter the mozzarella, cooked ham, and pineapple evenly over the pizza. Drizzle lightly with olive oil."
+      ]
+    },
+    {
+      "title": "Bake and Serve",
+      "steps": [
+        "Bake on the preheated stone or steel for about 6–8 minutes, depending on oven temperature, until the crust is golden and the cheese is bubbling.",
+        "In a dedicated pizza oven at about 430°C (800°F), baking may take around 90 seconds; turn as needed.",
+        "Finish with fresh basil, slice, and serve hot."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Yield","items":["Makes 1 large pizza, about 30 cm (12 inches).","Serves 2–3 as a main course."]},
-  "chefTips":["Drain and pat dry the pineapple and mozzarella to prevent a wet centre.","Lightly charring the pineapple adds caramelized flavour and reduces excess surface moisture.","Keep the dough covered during proofing so it does not form a dry skin.","Use a hot stone or steel and avoid overloading the pizza with toppings."]
+  "servingSuggestions": {
+    "title": "Yield",
+    "items": [
+      "Makes 1 large pizza, about 30 cm (12 inches).",
+      "Serves 2–3 as a main course."
+    ]
+  },
+  "chefTips": [
+    "Drain and pat dry the pineapple and mozzarella to prevent a wet centre.",
+    "Lightly charring the pineapple adds caramelized flavour and reduces excess surface moisture.",
+    "Keep the dough covered during proofing so it does not form a dry skin.",
+    "Use a hot stone or steel and avoid overloading the pizza with toppings."
+  ]
 }
