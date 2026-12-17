@@ -1,17 +1,100 @@
 {
-  "id":"617","title":"Chicken Quesadillas","description":"Seasoned chicken, sautéed peppers and onions, and melting cheese are folded inside flour tortillas and toasted until crisp and golden. Cut into wedges and serve with salsa, guacamole, crema, and lime.","category":"Mexican","time":"40 min","difficulty":"Easy","image":"assets/images/mexican/chicken-quesadillas.jpg",
-  "ingredients":[
-    {"title":"For the Chicken","items":["500 g boneless, skinless chicken breast","2 tbsp olive oil","1 tsp smoked paprika","1 tsp ground cumin","½ tsp chilli powder","½ tsp garlic powder","Salt and black pepper, to taste","Juice of ½ lime"]},
-    {"title":"For the Quesadillas","items":["4 large flour tortillas (25–30 cm / 10–12 inches)","150 g shredded Oaxaca, Chihuahua, Monterey Jack, or Mexican melting cheese","½ red bell pepper, thinly sliced","½ yellow bell pepper, thinly sliced","1 small red onion, thinly sliced","Chopped fresh cilantro, optional"]},
-    {"title":"For Serving","items":["Sour cream or Mexican crema","Guacamole or sliced avocado","Pico de gallo or fresh salsa","Lime wedges"]}
+  "id": "617",
+  "title": "Chicken Quesadillas",
+  "description": "Seasoned chicken, sautéed peppers and onions, and melting cheese are folded inside flour tortillas and toasted until crisp and golden. Cut into wedges and serve with salsa, guacamole, crema, and lime.",
+  "category": "Mexican",
+  "time": "40 min",
+  "difficulty": "Easy",
+  "image": "assets/images/mexican/chicken-quesadillas.jpg",
+  "ingredients": [
+    {
+      "title": "For the Chicken",
+      "items": [
+        "500 g boneless, skinless chicken breast",
+        "2 tbsp olive oil",
+        "1 tsp smoked paprika",
+        "1 tsp ground cumin",
+        "½ tsp chilli powder",
+        "½ tsp garlic powder",
+        "Salt and black pepper, to taste",
+        "Juice of ½ lime"
+      ]
+    },
+    {
+      "title": "For the Quesadillas",
+      "items": [
+        "4 large flour tortillas (25–30 cm / 10–12 inches)",
+        "150 g shredded Oaxaca, Chihuahua, Monterey Jack, or Mexican melting cheese",
+        "½ red bell pepper, thinly sliced",
+        "½ yellow bell pepper, thinly sliced",
+        "1 small red onion, thinly sliced",
+        "Chopped fresh cilantro, optional",
+        "1 tbsp neutral oil or butter, for optional skillet greasing"
+      ]
+    },
+    {
+      "title": "For Serving",
+      "items": [
+        "Sour cream or Mexican crema",
+        "Guacamole or sliced avocado",
+        "Pico de gallo or fresh salsa",
+        "Lime wedges"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Season and Cook the Chicken","steps":["Slice the chicken into even strips.","Toss with olive oil, paprika, cumin, chilli powder, garlic powder, salt, pepper, and lime juice.","Heat a skillet over medium-high heat. Cook the chicken in batches until browned and cooked through.","Check the thickest pieces with a food thermometer; chicken must reach 74°C (165°F). Transfer to a clean plate and rest briefly."]},
-    {"title":"Sauté the Vegetables","steps":["In the same skillet, cook the bell peppers and onion for 2–3 minutes until slightly softened but still crisp.","Remove from the pan and set aside."]},
-    {"title":"Assemble the Quesadillas","steps":["Lay a tortilla flat and scatter cheese over one half.","Add cooked chicken and sautéed vegetables, then sprinkle a little more cheese over the filling to help it hold together.","Fold the tortilla in half and press gently."]},
-    {"title":"Toast Until Crisp","steps":["Heat a clean skillet over medium heat and brush lightly with oil or butter if desired.","Cook each folded quesadilla for about 2–3 minutes per side until golden and the cheese is fully melted.","Transfer to a board and rest for 1 minute before cutting."]},
-    {"title":"Serve","steps":["Cut each quesadilla into 3–4 wedges.","Garnish with cilantro and serve with crema, guacamole, salsa, and lime wedges."]}
+  "instruction": [
+    {
+      "title": "Season and Cook the Chicken",
+      "steps": [
+        "Slice the chicken into even strips.",
+        "Toss with olive oil, paprika, cumin, chilli powder, garlic powder, salt, pepper, and lime juice.",
+        "Heat a skillet over medium-high heat. Cook the chicken in batches until browned and cooked through.",
+        "Check the thickest pieces with a food thermometer; chicken must reach 74°C (165°F). Transfer to a clean plate and rest briefly."
+      ]
+    },
+    {
+      "title": "Sauté the Vegetables",
+      "steps": [
+        "In the same skillet, cook the bell peppers and onion for 2–3 minutes until slightly softened but still crisp.",
+        "Remove from the pan and set aside."
+      ]
+    },
+    {
+      "title": "Assemble the Quesadillas",
+      "steps": [
+        "Lay a tortilla flat and scatter cheese over one half.",
+        "Add cooked chicken and sautéed vegetables, then sprinkle a little more cheese over the filling to help it hold together.",
+        "Fold the tortilla in half and press gently."
+      ]
+    },
+    {
+      "title": "Toast Until Crisp",
+      "steps": [
+        "Heat a clean skillet over medium heat and lightly grease it with the listed oil or butter if needed.",
+        "Cook each folded quesadilla for about 2–3 minutes per side until golden and the cheese is fully melted.",
+        "Transfer to a board and rest for 1 minute before cutting."
+      ]
+    },
+    {
+      "title": "Serve",
+      "steps": [
+        "Cut each quesadilla into 3–4 wedges.",
+        "Garnish with cilantro and serve with crema, guacamole, salsa, and lime wedges."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve hot with sour cream, guacamole, pico de gallo, or fresh salsa.","Pair with Mexican rice, refried beans, or a fresh salad.","Add lime wedges for extra freshness."]},
-  "chefTips":["Use a good melting cheese such as Oaxaca or Chihuahua; Monterey Jack is a useful substitute.","Do not overload the tortillas, or the filling may fall out before the cheese melts.","Cook the chicken fully before assembling and verify 74°C (165°F).","Keep the heat at medium so the tortilla browns before the cheese burns."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with sour cream, guacamole, pico de gallo, or fresh salsa.",
+      "Pair with Mexican rice, refried beans, or a fresh salad.",
+      "Add lime wedges for extra freshness."
+    ]
+  },
+  "chefTips": [
+    "Use a good melting cheese such as Oaxaca or Chihuahua; Monterey Jack is a useful substitute.",
+    "Do not overload the tortillas, or the filling may fall out before the cheese melts.",
+    "Cook the chicken fully before assembling and verify 74°C (165°F).",
+    "Keep the heat at medium so the tortilla browns before the cheese burns."
+  ]
 }
