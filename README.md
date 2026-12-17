@@ -101,3 +101,6 @@ Admin login rate limits are stored in PostgreSQL so they are shared across appli
 Cookbook recipes are registered through `content/cookbook/data/index.json` and their cuisine indexes. Before changing recipe content or adding a recipe, keep the recipe file ID and category aligned with its index entry and use a unique ID across the full cookbook.
 
 Run `npm run validate:cookbook` to validate recipe JSON and required content, and `npm run cookbook:audit-index` to verify that every recipe file is indexed exactly once with a matching ID and cuisine. Both checks are included in the GitHub Actions quality workflow.
+
+
+Recipe yield data supports numeric servings (used for ingredient scaling) and text yield labels (for example, `Makes 8 rolls` or `12–15 chops`). The importer preserves explicit labels and does not infer yields from ingredient quantities.

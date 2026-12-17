@@ -17,6 +17,7 @@ model Recipe {
   cookTime            Int?
   timeIsEstimated     Boolean              @default(false)
   servings            Int?
+  yieldLabel          String?
   featured            Boolean              @default(false)
   favorite            Boolean              @default(false)
   createdAt           DateTime             @default(now())

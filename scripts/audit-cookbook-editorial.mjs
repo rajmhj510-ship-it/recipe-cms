@@ -7,7 +7,8 @@ const dataRoot = path.resolve(
 const warnings = [];
 let recipeCount = 0;
 let metadataComplete = 0;
-let servingsComplete = 0;
+let numericServingsComplete = 0;
+let yieldLabelsComplete = 0;
 let missingServings = 0;
 let duplicateStepCount = 0;
 let duplicateIngredientCount = 0;
@@ -53,11 +54,13 @@ for (const file of walk(dataRoot)) {
   }
 
   if (Number.isInteger(recipe.servings) && recipe.servings > 0) {
-    servingsComplete++;
+    numericServingsComplete++;
+  } else if (typeof recipe.servings === "string" && recipe.servings.trim()) {
+    yieldLabelsComplete++;
   } else if (recipe.servings == null) {
     missingServings++;
   } else {
-    warnings.push(`${label}: servings must be a positive integer when supplied.`);
+    warnings.push(`${label}: servings must be a positive integer or a non-empty yield label when supplied.`);
   }
   if (missing.length) {
     warnings.push(`${label}: missing editorial metadata: ${missing.join(", ")}.`);
@@ -93,7 +96,8 @@ for (const file of walk(dataRoot)) {
 
 console.log(`Editorial audit reviewed ${recipeCount} recipe files.`);
 console.log(`Complete core metadata (description, time, difficulty): ${metadataComplete}/${recipeCount}.`);
-console.log(`Explicit numeric serving counts: ${servingsComplete}/${recipeCount}.`);
+console.log(`Numeric serving counts: ${numericServingsComplete}/${recipeCount}.`);
+console.log(`Text yield labels: ${yieldLabelsComplete}/${recipeCount}.`);
 console.log(`Serving counts not supplied: ${missingServings} (not inferred from ingredient quantities).`);
 console.log(`Exact repeated steps: ${duplicateStepCount}; exact repeated ingredient entries: ${duplicateIngredientCount}.`);
 

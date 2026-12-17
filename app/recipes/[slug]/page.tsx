@@ -121,6 +121,9 @@ export default async function RecipePage({ params }: RecipePageProps) {
       ? recipe.prepTime + recipe.cookTime
       : null;
 
+  const yieldText = recipe.yieldLabel || (recipe.servings ? String(recipe.servings) : null);
+  const recipeYieldValue = recipe.yieldLabel || (recipe.servings ? `${recipe.servings} servings` : undefined);
+  const yieldHeading = recipe.yieldLabel ? "Yield" : "Servings";
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://rcms26.vercel.app";
   const absoluteRecipeImage = resolveRecipeImageUrl(recipe.image, siteUrl);
 
@@ -135,7 +138,7 @@ export default async function RecipePage({ params }: RecipePageProps) {
     prepTime: recipe.timeIsEstimated ? undefined : minutesToIsoDuration(recipe.prepTime),
     cookTime: recipe.timeIsEstimated ? undefined : minutesToIsoDuration(recipe.cookTime),
     totalTime: !recipe.timeIsEstimated && totalTime !== null ? `PT${totalTime}M` : undefined,
-    recipeYield: recipe.servings ? `${recipe.servings} servings` : undefined,
+    recipeYield: recipeYieldValue,
     recipeIngredient: recipe.ingredientSections.flatMap((section) =>
       section.items.map((item) => item.text)
     ),
@@ -215,16 +218,16 @@ export default async function RecipePage({ params }: RecipePageProps) {
                     <p className="mt-1 text-xl font-bold text-gray-900">{totalTime} min</p>
                   </div>
                 )}
-                {recipe.servings !== null && totalTime === null && (
+                {yieldText && totalTime === null && (
                   <div className="rounded-2xl bg-orange-50 p-5">
-                    <p className="text-sm font-medium text-gray-500">Servings</p>
-                    <p className="mt-1 text-xl font-bold text-gray-900">{recipe.servings}</p>
+                    <p className="text-sm font-medium text-gray-500">{yieldHeading}</p>
+                    <p className="mt-1 text-xl font-bold text-gray-900">{yieldText}</p>
                   </div>
                 )}
               </div>
 
-              {recipe.servings !== null && totalTime !== null && (
-                <p className="mt-3 text-sm text-gray-500 print:hidden">Makes {recipe.servings} servings</p>
+              {yieldText && totalTime !== null && (
+                <p className="mt-3 text-sm text-gray-500 print:hidden">{yieldHeading}: {yieldText}</p>
               )}
 
               <nav aria-label="Recipe sections" className="mt-8 flex flex-wrap gap-2 border-y border-gray-100 py-4 print:hidden">
