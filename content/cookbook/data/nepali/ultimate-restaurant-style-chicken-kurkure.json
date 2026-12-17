@@ -1,5 +1,5 @@
 {
-  "id": "704",
+  "id": 704,
   "title": "Chicken Kurkure (Breadcrumb-Coated)",
   "description": "A crisp, spiced chicken-finger appetizer with a light flour-and-breadcrumb coating. This version uses a simpler coating than the cornflake-crusted Chicken Kurkure recipe, and is best served immediately with mint chutney or a dip.",
   "category": "Nepali",
@@ -58,13 +58,13 @@
         "Add ginger-garlic paste, chopped green chilies, coriander powder, Kashmiri chili powder, black pepper, optional garam masala if using, lemon juice or vinegar, and salt.",
         "Add yogurt if using for extra tenderness.",
         "Mix thoroughly until the chicken is evenly coated.",
-        "Cover and marinate for 30–60 minutes. For best flavor, refrigerate and marinate longer."
+        "Cover and marinate for 30–60 minutes in the refrigerator. For best flavor, it may be refrigerated for longer."
       ]
     },
     {
       "title": "Step 2: Prepare the Coating",
       "steps": [
-        "In a shallow bowl, combine corn flour, all-purpose flour, and breadcrumbs.",
+        "In a shallow bowl, combine cornflour, all-purpose flour, and breadcrumbs.",
         "Add a pinch of salt and chili powder if desired.",
         "Mix well so the coating ingredients are evenly distributed."
       ]
@@ -108,7 +108,7 @@
   },
   "chefTips": [
     "Yogurt trick – Add 1 tbsp yogurt to the marinade to keep the chicken tender and juicy.",
-    "Corn flour + maida – Keep the ratio around 2:1 for a crisp, light coating.",
+    "Cornflour + maida – Keep the ratio around 2:1 for a crisp, light coating.",
     "Breadcrumbs – Use coarse breadcrumbs for a more textured and crunchy exterior.",
     "Oil control – Maintain the oil around 170–175°C; oil that is too hot can burn the coating while oil that is too cool can make it greasy.",
     "Avoid overcrowding – Fry in small batches so the oil temperature stays stable and the chicken becomes evenly crisp.",
