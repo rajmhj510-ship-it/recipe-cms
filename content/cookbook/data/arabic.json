@@ -126,7 +126,7 @@
     "file": "data/arabic/fattoush-salad.json",
     "image": "assets/images/arabic/fattoush-salad.jpg",
     "description": "Fresh garden vegetables tossed with crispy pita chips and tangy sumac vinaigrette.",
-    "time": "30 min",
+    "time": "25 min",
     "difficulty": "Easy"
   },
   {
@@ -136,7 +136,7 @@
     "file": "data/arabic/kabsa.json",
     "image": "assets/images/arabic/kabsa.jpg",
     "description": "Classic Arabian rice dish cooked with fragrant spices and tender meat for rich flavor.",
-    "time": "2.5–3 hrs",
+    "time": "90 min with chicken; about 2 hr 30 min with lamb",
     "difficulty": "Hard"
   },
   {
@@ -146,8 +146,8 @@
     "file": "data/arabic/chicken-kabsa.json",
     "image": "assets/images/arabic/chicken-kabsa.jpg",
     "description": "Aromatic spiced rice served with juicy chicken in a comforting traditional Arabian style.",
-    "time": "2 hrs",
-    "difficulty": "Medium"
+    "time": "About 2 hr 30 min (includes at least 1 hr marination)",
+    "difficulty": "Hard"
   },
   {
     "id": 116,
@@ -156,8 +156,8 @@
     "file": "data/arabic/maklouba.json",
     "image": "assets/images/arabic/maklouba.jpg",
     "description": "Layered rice, vegetables, and meat flipped upside down for an impressive presentation.",
-    "time": "1.5–2 hrs",
-    "difficulty": "Medium"
+    "time": "2 hr 30 min",
+    "difficulty": "Hard"
   },
   {
     "id": 117,
@@ -166,7 +166,7 @@
     "file": "data/arabic/mansaf.json",
     "image": "assets/images/arabic/mansaf.jpg",
     "description": "Jordan's national dish featuring tender lamb, aromatic rice, and creamy fermented yogurt sauce.",
-    "time": "2 hrs",
+    "time": "2 hr 30 min",
     "difficulty": "Hard"
   },
   {
@@ -186,8 +186,8 @@
     "file": "data/arabic/kofta.json",
     "image": "assets/images/arabic/kofta.jpg",
     "description": "Perfectly seasoned minced meat shaped into skewers or patties and grilled until juicy.",
-    "time": "45 min",
-    "difficulty": "Easy"
+    "time": "1 hr 30 min",
+    "difficulty": "Medium"
   },
   {
     "id": 120,
@@ -196,7 +196,7 @@
     "file": "data/arabic/shakshuka.json",
     "image": "assets/images/arabic/shakshuka.jpg",
     "description": "Poached eggs simmered in a rich tomato sauce with peppers, garlic, and warming spices.",
-    "time": "30 min",
+    "time": "45 min",
     "difficulty": "Easy"
   },
   {
@@ -206,8 +206,8 @@
     "file": "data/arabic/kibbeh.json",
     "image": "assets/images/arabic/kibbeh.jpg",
     "description": "Crispy bulgur shells filled with savory minced meat, onions, herbs, and pine nuts.",
-    "time": "1.5 hrs",
-    "difficulty": "Medium"
+    "time": "1 hr 45 min",
+    "difficulty": "Hard"
   },
   {
     "id": 122,
@@ -216,7 +216,7 @@
     "file": "data/arabic/shish-tawook.json",
     "image": "assets/images/arabic/shish-tawook.jpg",
     "description": "Tender grilled chicken skewers marinated with yogurt, garlic, lemon, and aromatic spices.",
-    "time": "1 hr 30 min",
+    "time": "1 hr 30 min, plus at least 4 hr marinating",
     "difficulty": "Medium"
   }
 ]
