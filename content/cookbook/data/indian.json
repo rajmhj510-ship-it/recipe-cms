@@ -730,7 +730,7 @@
     "file": "data/indian/paneer-butter-masala.json",
     "image": "assets/images/indian/paneer-butter-masala.jpg",
     "time": "45 min",
-    "difficulty": "Medium",
+    "difficulty": "Easy",
     "servings": 4
   },
   {
@@ -838,8 +838,8 @@
     "category": "Indian",
     "file": "data/indian/tandoori-chicken.json",
     "image": "assets/images/indian/tandoori-chicken.jpg",
-    "time": "6–8 hr",
-    "difficulty": ""
+    "time": "8 hr 45 min",
+    "difficulty": "Medium"
   },
   {
     "id": 493,
@@ -955,7 +955,7 @@
     "category": "Indian",
     "file": "data/indian/masala-dosa.json",
     "image": "assets/images/indian/masala-dosa.jpg",
-    "time": "14 hr",
+    "time": "14–18 hr (including soaking and fermentation; varies with room temperature)",
     "difficulty": "Medium"
   },
   {
