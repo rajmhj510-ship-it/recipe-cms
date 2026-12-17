@@ -811,7 +811,7 @@
     "category": "Indian",
     "file": "data/indian/chicken-biryani.json",
     "image": "assets/images/indian/chicken-biryani.jpg",
-    "time": "60 min",
+    "time": "Prep: 30 min | Marination: at least 2 hr (up to overnight) | Cooking: about 60 min",
     "difficulty": ""
   },
   {
@@ -856,7 +856,7 @@
     "category": "Indian",
     "file": "data/indian/fish-amritsari.json",
     "image": "assets/images/indian/fish-amritsari.jpg",
-    "time": "25 min",
+    "time": "40 min",
     "difficulty": ""
   },
   {
