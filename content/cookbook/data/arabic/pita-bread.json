@@ -28,16 +28,44 @@
   ],
   "instruction": [
     {
-      "title": "Method",
+      "title": "Activate the Yeast",
       "steps": [
-        "1. Activate Yeast:\n• Mix warm water, sugar, and yeast.\n• Let sit 5–10 minutes until frothy.",
-        "2. Make Dough:\n• In a large bowl, combine flour and salt.\n• Make a well in the center, pour in the yeast mixture and olive oil.\n• Mix until a rough dough forms.",
-        "3. Knead:\n• Knead on a lightly floured surface 8–10 minutes until smooth, elastic, and slightly tacky.\n• Tip: Use the palm and push technique like professional bakers.",
-        "4. First Proof:\n• Place dough in a lightly oiled bowl, cover with a damp cloth or cling film.\n• Let rise 1–2 hours until doubled in size.",
-        "5. Shape Pitas:\n• Punch down dough, divide into 80–90g pieces.\n• Roll each into a ball, then roll into a 6–7 inch (15–18 cm) circle, 4–5 mm thick.\n• Important: Even thickness ensures proper pocket formation.",
-        "6. Second Proof:\n• Place circles on a lightly floured tray, cover with a cloth, and let rest 30 minutes.",
-        "7. Bake:\n• Option A – Oven (Professional Style): Preheat oven to 250°C (480°F) with a baking stone or tray inside. Slide dough onto the hot stone/tray. Bake 3–5 minutes until puffed and lightly golden.\n• Option B – Stovetop (Authentic Arabic): Heat a heavy skillet over medium-high heat. Cook each circle 1–2 minutes per side until puffed and golden spots appear.",
-        "8. Cool:\n• Transfer to a clean cloth, cover, and let cool.\n• Pitas will deflate slightly but retain a pocket."
+        "Mix the warm water, sugar, and yeast. Leave for 5–10 minutes until foamy."
+      ]
+    },
+    {
+      "title": "Make and Knead the Dough",
+      "steps": [
+        "Combine the flour and salt in a large bowl. Make a well and add the yeast mixture and olive oil.",
+        "Mix until a rough dough forms, then knead by hand for 8–10 minutes until smooth, elastic, and slightly tacky."
+      ]
+    },
+    {
+      "title": "First Rise",
+      "steps": [
+        "Place the dough in a lightly oiled bowl, cover, and leave to rise for 1–2 hours until doubled in size."
+      ]
+    },
+    {
+      "title": "Shape and Rest",
+      "steps": [
+        "Punch down the dough and divide into 8–10 portions of about 80–90 g each.",
+        "Shape into balls, then roll each into a 15–18 cm (6–7 inch) round about 4–5 mm thick.",
+        "Cover and rest the rounds for 30 minutes."
+      ]
+    },
+    {
+      "title": "Bake or Cook on the Stovetop",
+      "steps": [
+        "For the oven method, preheat the oven to 250°C (480°F) with a baking stone or heavy tray inside. Bake each pita for 3–5 minutes until puffed and lightly golden.",
+        "For the stovetop method, heat a heavy skillet over medium-high heat and cook each round for 1–2 minutes per side until puffed and spotted."
+      ]
+    },
+    {
+      "title": "Cool and Serve",
+      "steps": [
+        "Transfer the pitas to a clean cloth, cover, and let cool. They may deflate slightly while retaining their pocket.",
+        "Serve warm or store cooled pitas in an airtight container."
       ]
     }
   ],

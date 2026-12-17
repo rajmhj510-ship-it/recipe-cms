@@ -21,13 +21,38 @@
   ],
   "instruction": [
     {
-      "title": "Method",
+      "title": "Prepare and Knead the Dough",
       "steps": [
-        "1. Dough Preparation:\n• In a large mixing bowl (or stand mixer), combine warm water, sugar, and yeast. Let sit 5 minutes until foamy.\n• Add flour and salt gradually, mixing until a shaggy dough forms.\n• Knead (10 min by hand or 6 min with dough hook) until smooth, elastic, and slightly tacky.\n• Add olive oil during kneading to develop a silky dough.",
-        "2. First Rise:\n• Place dough in a lightly oiled bowl, cover with a damp cloth, and let rise 1–1.5 hours until doubled in size.",
-        "3. Shaping:\n• Punch down gently.\n• Divide into 8 equal balls (about 105–110 g each).\n• Cover with a cloth and let rest 15 min.\n• Roll each ball into a flat round (20 cm / 8-inch, about 5 mm thick). Keep covered to prevent drying.",
-        "4. Baking (Restaurant Technique):\n• Option A – Oven: Preheat oven to 250°C / 480°F with a pizza stone or heavy baking steel inside. Place 2–3 rounds directly on the hot stone. Bake 2–3 minutes until puffed and lightly golden.\n• Option B – Cast Iron Pan: Heat pan over high heat until very hot. Cook 1–2 minutes per side, pressing gently to encourage puffing.",
-        "5. Finishing:\n• Keep baked Khubz wrapped in a clean towel to retain softness.\n• Brush lightly with olive oil for sheen (optional)."
+        "Combine the warm water, sugar, and yeast in a large bowl and leave for about 5 minutes until foamy.",
+        "Add the flour and salt gradually, mixing until a shaggy dough forms.",
+        "Knead by hand for about 10 minutes or with a dough hook for about 6 minutes until smooth and elastic. Work in the olive oil as you knead."
+      ]
+    },
+    {
+      "title": "First Rise",
+      "steps": [
+        "Place the dough in a lightly oiled bowl, cover, and leave to rise for 1–1½ hours until doubled in size."
+      ]
+    },
+    {
+      "title": "Shape the Flatbreads",
+      "steps": [
+        "Punch down the dough and divide into 8 equal balls, about 105–110 g each.",
+        "Cover and rest for 15 minutes, then roll each ball into a 20 cm (8-inch) round about 5 mm thick. Keep covered to prevent drying."
+      ]
+    },
+    {
+      "title": "Bake or Cook on a Pan",
+      "steps": [
+        "For the oven method, preheat the oven to 250°C (480°F) with a pizza stone or heavy tray inside. Bake 2–3 rounds at a time for 2–3 minutes until puffed and lightly golden.",
+        "For the pan method, heat a cast-iron skillet over high heat and cook each round for 1–2 minutes per side, pressing gently if needed to encourage puffing."
+      ]
+    },
+    {
+      "title": "Finish and Serve",
+      "steps": [
+        "Keep the baked khubz wrapped in a clean towel to retain softness. Brush lightly with the remaining olive oil if desired.",
+        "Serve warm."
       ]
     }
   ],

@@ -2,12 +2,10 @@
   "id": 112,
   "title": "Tabouleh",
   "description": "Tabouleh is a traditional Arabic parsley salad made with fine bulgur wheat, fresh herbs, tomatoes, onions, and a bright lemon-olive oil dressing. It is known for its refreshing, zesty flavor and is commonly served as part of a mezze platter.",
-
   "category": "Arabic",
   "time": "45 min",
   "difficulty": "Easy",
   "image": "assets/images/arabic/tabouleh.jpg",
-
   "ingredients": [
     {
       "title": "For the base",
@@ -30,28 +28,52 @@
     {
       "title": "Dressing",
       "items": [
-        "½ cup freshly squeezed lemon juice (about 3–4 lemons)",
-        "½ cup high-quality extra virgin olive oil",
+        "¼ cup freshly squeezed lemon juice (about 2 lemons)",
+        "¼ cup high-quality extra-virgin olive oil",
         "Salt, to taste",
         "Freshly ground black pepper, to taste",
         "Optional: pinch of allspice or sumac for depth"
       ]
     }
   ],
-
   "instruction": [
     {
-      "title": "Instructions",
+      "title": "Soak the Bulgur",
       "steps": [
-        "1. Prep the bulgur:\\n• Place bulgur in a heatproof bowl.\\n• Pour boiling water over it, just enough to cover.\\n• Cover and let it sit for 15–20 minutes until tender but not mushy.\\n• Drain any excess water and fluff with a fork.",
-        "2. Prep herbs and vegetables:\\n• Finely chop parsley and mint using a sharp knife to avoid bruising.\\n• Dice tomatoes and onion uniformly; prepare the optional cucumber if using.",
-        "3. Combine ingredients:\\n• In a large bowl, combine bulgur, parsley, mint, tomatoes, and onions.\\n• Add the prepared cucumber only if using it.\\n• Toss gently but thoroughly.",
-        "4. Make the dressing:\\n• Whisk together lemon juice, olive oil, salt, pepper, and optional spices.\\n• Pour over the salad and mix well.",
-        "5. Rest and serve:\\n• Chill for at least 30 minutes to allow flavors to meld.\\n• Taste and adjust seasoning before serving.\\n• Serve in a wide, shallow bowl and garnish with a few of the listed mint leaves if desired."
+        "Place the fine bulgur in a heatproof bowl with a pinch of salt.",
+        "Add boiling water just to cover, then cover the bowl and leave for 15–20 minutes until tender but not mushy.",
+        "Drain any excess water thoroughly and fluff with a fork."
+      ]
+    },
+    {
+      "title": "Prepare the Herbs and Vegetables",
+      "steps": [
+        "Finely chop the parsley and mint by hand to avoid bruising.",
+        "Dice the tomatoes and onion uniformly. Prepare the optional cucumber if using."
+      ]
+    },
+    {
+      "title": "Combine the Salad",
+      "steps": [
+        "Combine the bulgur, parsley, mint, tomatoes, onion, and optional cucumber in a large bowl.",
+        "Toss gently but thoroughly."
+      ]
+    },
+    {
+      "title": "Make and Add the Dressing",
+      "steps": [
+        "Whisk together the lemon juice, olive oil, salt, pepper, and optional allspice or sumac.",
+        "Pour the dressing over the salad and mix well."
+      ]
+    },
+    {
+      "title": "Rest and Serve",
+      "steps": [
+        "Refrigerate for at least 30 minutes to allow the flavours to meld.",
+        "Taste and adjust the seasoning, then serve in a wide, shallow bowl. Garnish with a few reserved mint leaves if desired."
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
@@ -61,7 +83,6 @@
       "Serve chilled as a refreshing side salad"
     ]
   },
-
   "chefTips": [
     "Maintain a high parsley-to-bulgur ratio for authentic freshness.",
     "Always chop herbs by hand to preserve texture and color.",

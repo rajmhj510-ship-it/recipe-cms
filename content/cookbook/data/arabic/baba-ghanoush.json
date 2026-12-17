@@ -23,13 +23,38 @@
   ],
   "instruction": [
     {
-      "title": "Instructions",
+      "title": "Roast the Eggplants",
       "steps": [
-        "1. Roast the Eggplants:\n• Preheat your oven to 220°C (425°F) or prepare a grill.\n• Prick the eggplants with a fork to prevent bursting.\n• Roast for 30–40 minutes, turning occasionally, until the skin is charred and the flesh is soft.\n• Let cool slightly, then peel off the skin carefully.\n• Chef Tip: For authentic smoky flavor, lightly char over an open flame before peeling.",
-        "2. Prepare the Eggplant Purée:\n• Scoop the flesh into a mixing bowl.\n• Mash using a fork or food processor until smooth but slightly textured.",
-        "3. Season:\n• Add tahini, garlic, lemon juice, cumin, and salt.\n• Mix gently until combined.\n• Adjust balance: more lemon for acidity, more tahini for creaminess.",
-        "4. Plate and Garnish:\n• Spoon into a shallow serving dish.\n• Drizzle with olive oil.\n• Sprinkle with the optional parsley, pomegranate seeds, or smoked paprika if using.",
-        "5. Serve:\n• Serve chilled or at room temperature with warm pita bread or mezze platter."
+        "Preheat the oven to 220°C (425°F) or prepare a grill.",
+        "Prick the eggplants several times with a fork to prevent bursting.",
+        "Roast or grill for 30–40 minutes, turning occasionally, until the skins are charred and the flesh is very soft.",
+        "Cool slightly, peel away the skin, and drain the flesh in a sieve to remove excess liquid."
+      ]
+    },
+    {
+      "title": "Prepare the Eggplant",
+      "steps": [
+        "Scoop the flesh into a bowl and mash with a fork or food processor until smooth but still slightly textured."
+      ]
+    },
+    {
+      "title": "Season the Dip",
+      "steps": [
+        "Add the tahini, garlic, lemon juice, cumin, and salt.",
+        "Mix gently until combined. Taste and adjust the lemon, tahini, and salt."
+      ]
+    },
+    {
+      "title": "Plate and Garnish",
+      "steps": [
+        "Spoon the baba ghanoush into a shallow serving dish and make a shallow swirl.",
+        "Drizzle with olive oil and add parsley, pomegranate seeds, or smoked paprika if using."
+      ]
+    },
+    {
+      "title": "Serve",
+      "steps": [
+        "Serve chilled or at room temperature with warm pita bread or as part of a mezze platter."
       ]
     }
   ],

@@ -56,8 +56,8 @@
     "file": "data/arabic/baba-ghanoush.json",
     "image": "assets/images/arabic/baba-ghanoush.jpg",
     "description": "Smoky roasted eggplant dip mixed with tahini, garlic, lemon, and olive oil.",
-    "time": "45 min",
-    "difficulty": "Easy"
+    "time": "50 min",
+    "difficulty": "Medium"
   },
   {
     "id": 107,
@@ -66,7 +66,7 @@
     "file": "data/arabic/labneh.json",
     "image": "assets/images/arabic/labneh.jpg",
     "description": "Thick and creamy strained yogurt traditionally served with olive oil, herbs, and warm bread.",
-    "time": "24–48 hrs",
+    "time": "24–48 hr",
     "difficulty": "Medium"
   },
   {
@@ -76,7 +76,7 @@
     "file": "data/arabic/pita-bread.json",
     "image": "assets/images/arabic/pita-bread.jpg",
     "description": "Soft, fluffy pocket bread perfect for wraps, sandwiches, and dipping into flavorful spreads.",
-    "time": "2 hrs",
+    "time": "2 hr 30 min",
     "difficulty": "Medium"
   },
   {
@@ -96,7 +96,7 @@
     "file": "data/arabic/khubz.json",
     "image": "assets/images/arabic/khubz.jpg",
     "description": "Traditional Arabic flatbread with a soft interior and lightly crisp golden crust.",
-    "time": "2 hrs",
+    "time": "1 hr 30 min",
     "difficulty": "Medium"
   },
   {
@@ -116,7 +116,7 @@
     "file": "data/arabic/tabouleh.json",
     "image": "assets/images/arabic/tabouleh.jpg",
     "description": "Refreshing parsley salad with bulgur, tomatoes, mint, and a bright lemon dressing.",
-    "time": "30 min",
+    "time": "45 min",
     "difficulty": "Easy"
   },
   {
