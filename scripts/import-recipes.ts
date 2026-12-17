@@ -98,6 +98,8 @@ async function main() {
   let plannedImageUpdates = 0;
   let updatedServings = 0;
   let plannedServingUpdates = 0;
+  let updatedYieldLabels = 0;
+  let plannedYieldLabelUpdates = 0;
 
   for (const file of files) {
     try {
@@ -156,6 +158,18 @@ async function main() {
         });
       }
 
+      const rawYield = typeof recipe.servings === "string" && recipe.servings.trim()
+        ? recipe.servings.trim()
+        : undefined;
+      const explicitServingMatch = rawYield?.match(/^(?:servings?|serves)\s*:?\s*(\d+)$/i)
+        ?? rawYield?.match(/^(\d+)\s+(?:portions?|servings?)$/i);
+      const sourceServings = Number.isInteger(recipe.servings) && recipe.servings > 0
+        ? recipe.servings
+        : explicitServingMatch ? Number(explicitServingMatch[1]) : undefined;
+      const sourceYieldLabel = rawYield && !explicitServingMatch
+        ? rawYield.replace(/^(?:yield|makes|servings?|serves)\s*:?\s*/i, "").trim() || undefined
+        : undefined;
+
       if (existing) {
         const sourceImage =
           typeof recipe.image === "string" ? recipe.image : undefined;
@@ -178,9 +192,7 @@ async function main() {
         const sourceCookTime = Number.isInteger(recipe.cookTime) && recipe.cookTime >= 0
           ? recipe.cookTime
           : undefined;
-        const sourceServings = Number.isInteger(recipe.servings) && recipe.servings > 0
-          ? recipe.servings
-          : undefined;
+
         // Only copy explicit positive-integer yields; never infer servings from ingredients.
         if (existing.servings == null && sourceServings !== undefined) {
           if (applyChanges) {
@@ -191,6 +203,17 @@ async function main() {
             updatedServings++;
           } else {
             plannedServingUpdates++;
+          }
+        }
+        if (existing.yieldLabel == null && sourceYieldLabel !== undefined) {
+          if (applyChanges) {
+            await prisma.recipe.update({
+              where: { id: existing.id },
+              data: { yieldLabel: sourceYieldLabel },
+            });
+            updatedYieldLabels++;
+          } else {
+            plannedYieldLabelUpdates++;
           }
         }
         if (existing.prepTime === null && existing.cookTime === null &&
@@ -274,9 +297,8 @@ async function main() {
                 typeof recipe.description === "string"
                   ? recipe.description
                   : undefined,
-              servings: Number.isInteger(recipe.servings) && recipe.servings > 0
-                ? recipe.servings
-                : undefined,
+              servings: sourceServings,
+              yieldLabel: sourceYieldLabel,
               image: imageUrl(recipe.image),
               imagePath:
                 typeof recipe.image === "string" ? recipe.image : undefined,
@@ -417,6 +439,8 @@ async function main() {
   console.log(`Image updates planned: ${plannedImageUpdates}`);
   console.log(`Existing serving counts updated: ${updatedServings}`);
   console.log(`Serving updates planned: ${plannedServingUpdates}`);
+  console.log(`Existing yield labels updated: ${updatedYieldLabels}`);
+  console.log(`Yield label updates planned: ${plannedYieldLabelUpdates}`);
   if (!applyChanges) console.log("No database changes were made.");
   if (failed > 0) process.exitCode = 1;
 }

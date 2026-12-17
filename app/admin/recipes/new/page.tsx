@@ -27,6 +27,7 @@ async function createRecipe(formData: FormData) {
   const prepTimeValue = String(formData.get("prepTime") || "");
   const cookTimeValue = String(formData.get("cookTime") || "");
   const servingsValue = String(formData.get("servings") || "");
+  const yieldLabel = String(formData.get("yieldLabel") || "").trim();
 
   if (!title || !slug || !ingredientsText || !instructionsText) {
     throw new Error(
@@ -43,8 +44,8 @@ async function createRecipe(formData: FormData) {
     throw new Error("Slug must contain only lowercase letters, numbers, and hyphens.");
   }
 
-  if (description.length > 5000 || title.length > 200) {
-    throw new Error("Title or description is too long.");
+  if (description.length > 5000 || title.length > 200 || yieldLabel.length > 120) {
+    throw new Error("Title, description, or yield label is too long.");
   }
 
   if (image && !isValidRecipeImage(image)) {
@@ -107,6 +108,7 @@ async function createRecipe(formData: FormData) {
         prepTime,
         cookTime,
         servings,
+        yieldLabel: yieldLabel || null,
         featured: formData.get("featured") === "on",
         favorite: formData.get("favorite") === "on",
         categoryId,
@@ -256,6 +258,11 @@ export default async function NewRecipePage() {
             </div>
           </div>
 
+          <div>
+            <label className="mb-2 block text-sm font-medium text-gray-700">Yield label (optional)</label>
+            <input type="text" name="yieldLabel" maxLength={120} placeholder="Makes 6 medium parathas" className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none focus:border-black" />
+            <p className="mt-1 text-sm text-gray-500">Use for item counts or batch yields that are not a serving count.</p>
+          </div>
           <ImageUrlPreview defaultValue="" cookbookImages={cookbookImages} />
 
           <div>

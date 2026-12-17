@@ -271,6 +271,45 @@ try {
   const preservedServings = await client.query('SELECT servings FROM "Recipe" WHERE slug = $1', ["atomic-import-rollback-fixture"]);
   assert.equal(preservedServings.rows[0].servings, 5);
   console.log("PASS: source serving counts fill missing values but preserve editor-maintained values.");
+  await client.query(
+    'UPDATE "Recipe" SET "yieldLabel" = NULL WHERE slug = $1',
+    ["atomic-import-rollback-fixture"],
+  );
+  writeFileSync(
+    path.join(fixtureDir, "atomic-import-rollback-fixture.json"),
+    JSON.stringify({ ...fixture, servings: "Makes 8 test rolls" }, null, 2),
+  );
+  const dryRunYieldUpdate = runImporter();
+  assert.equal(dryRunYieldUpdate.status, 0, dryRunYieldUpdate.output);
+  assert.match(dryRunYieldUpdate.output, /Yield label updates planned: 1/);
+  const beforeYieldApply = await client.query(
+    'SELECT "yieldLabel" FROM "Recipe" WHERE slug = $1',
+    ["atomic-import-rollback-fixture"],
+  );
+  assert.equal(beforeYieldApply.rows[0].yieldLabel, null);
+  const appliedYieldUpdate = runImporter(["--apply"]);
+  assert.equal(appliedYieldUpdate.status, 0, appliedYieldUpdate.output);
+  const afterYieldApply = await client.query(
+    'SELECT "yieldLabel" FROM "Recipe" WHERE slug = $1',
+    ["atomic-import-rollback-fixture"],
+  );
+  assert.equal(afterYieldApply.rows[0].yieldLabel, "8 test rolls");
+  await client.query(
+    'UPDATE "Recipe" SET "yieldLabel" = $1 WHERE slug = $2',
+    ["Editor-maintained yield", "atomic-import-rollback-fixture"],
+  );
+  writeFileSync(
+    path.join(fixtureDir, "atomic-import-rollback-fixture.json"),
+    JSON.stringify({ ...fixture, servings: "Makes 10 test rolls" }, null, 2),
+  );
+  const preservedYieldImport = runImporter(["--apply"]);
+  assert.equal(preservedYieldImport.status, 0, preservedYieldImport.output);
+  const preservedYield = await client.query(
+    'SELECT "yieldLabel" FROM "Recipe" WHERE slug = $1',
+    ["atomic-import-rollback-fixture"],
+  );
+  assert.equal(preservedYield.rows[0].yieldLabel, "Editor-maintained yield");
+  console.log("PASS: source yield labels are imported without overwriting editor-maintained labels.");
 
 
   // Source JSON can correct an importer-managed image path without overwriting
