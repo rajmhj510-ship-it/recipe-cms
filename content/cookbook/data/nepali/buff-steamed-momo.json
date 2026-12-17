@@ -36,13 +36,20 @@
         "Lukewarm water, as needed",
         "1 tsp oil"
       ]
+    },
+    {
+      "title": "For Steaming",
+      "items": [
+        "Oil, as needed for greasing the steamer tray",
+        "Cabbage leaves, as needed for lining the steamer (optional)"
+      ]
     }
   ],
   "instruction": [
     {
       "title": "Dough",
       "steps": [
-        "Mix flour + salt + oil.",
+        "Combine the flour, salt and 1 tsp oil in a mixing bowl.",
         "Add water slowly and knead into a smooth, tight dough.",
         "Cover and rest for 20–25 minutes.",
         "Resting helps gluten form and makes wrappers stretch without tearing."
@@ -62,7 +69,7 @@
       "steps": [
         "Divide dough into small balls (approx. 10–12 g each).",
         "Roll into thin edges with slightly thicker center wrappers.",
-        "Fill with 1 tbsp meat.",
+        "Place about 1 tbsp of the meat filling in the centre of each wrapper.",
         "Fold into pleat style (round or half-moon).",
         "Thin edges give elegant restaurant-style finish."
       ]
@@ -70,7 +77,7 @@
     {
       "title": "Steaming",
       "steps": [
-        "Grease steamer tray or line with cabbage leaves.",
+        "Lightly grease the steamer tray with oil, or line it with the optional cabbage leaves.",
         "Arrange momos leaving space between each.",
         "Steam over steadily boiling water for about 10–12 minutes, depending on momo size. Check the centre of a large momo; ground buffalo filling must reach 71°C (160°F). Continue steaming and recheck if needed."
       ]
