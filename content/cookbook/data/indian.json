@@ -87,7 +87,8 @@
     "file": "data/indian/samosa.json",
     "image": "assets/images/indian/samosa.jpg",
     "time": "45 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Crisp, golden Indian pastries filled with a warmly spiced potato and pea mixture. The pastry is folded into triangles and fried until flaky, then served hot with chutney."
   },
   {
     "id": 411,
@@ -105,7 +106,8 @@
     "file": "data/indian/vegetable-pakoda-fritters.json",
     "image": "assets/images/indian/vegetable-pakoda-fritters.jpg",
     "time": "35 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Crisp Indian vegetable pakodas made by coating onion, potato, carrot, and spinach in a seasoned chickpea-flour batter with rice flour for extra crunch. Fry in small batches and serve hot with chutney."
   },
   {
     "id": 413,
@@ -412,7 +414,8 @@
     "file": "data/indian/suji-halawa.json",
     "image": "assets/images/indian/suji-halawa.jpg",
     "time": "30 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "A comforting Indian semolina halwa made by roasting suji in ghee, then simmering it with hot water and sugar until soft and glossy. Cardamom and toasted nuts add fragrance and crunch."
   },
   {
     "id": 447,
@@ -522,7 +525,8 @@
     "file": "data/indian/tomato-chutney.json",
     "image": "assets/images/indian/tomato-chutney.jpg",
     "time": "30 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "A tangy-sweet Indian tomato chutney simmered with aromatics and spices until thick and spoonable. Serve as a condiment with snacks, dosas, idli, or rice dishes."
   },
   {
     "id": 459,
@@ -745,7 +749,8 @@
     "file": "data/indian/vegetable-korma.json",
     "image": "assets/images/indian/vegetable-korma.jpg",
     "time": "35 min",
-    "difficulty": ""
+    "difficulty": "",
+    "description": "A gently spiced Indian vegetable korma with a creamy sauce built from the listed aromatics, nuts, dairy, and coconut ingredients. Mixed vegetables simmer until tender and absorb the fragrant sauce."
   },
   {
     "id": 482,
