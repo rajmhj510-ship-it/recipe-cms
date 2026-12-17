@@ -35,7 +35,8 @@
         "3 garlic cloves, finely chopped",
         "1-inch piece of ginger, finely chopped",
         "2 scallions, white and green parts separated and chopped",
-        "1 red chili, sliced diagonally (optional)"
+        "1 red chili, sliced diagonally (optional)",
+        "1 tbsp neutral oil, for stir-frying the aromatics"
       ]
     }
   ],
@@ -58,14 +59,14 @@
       "title": "Fry the Chicken",
       "steps": [
         "Heat oil in a wok or deep fryer to 170–180°C (340–355°F).",
-        "Lightly coat chicken pieces with potato starch.",
+        "Lightly coat the chicken pieces with the listed potato starch or cornstarch.",
         "Fry in batches until golden and crisp, then check the thickest pieces reach 74°C (165°F). Continue cooking if needed; do not rely on colour alone."
       ]
     },
     {
       "title": "Stir-Fry Aromatics",
       "steps": [
-        "In a clean wok, heat 1 tbsp oil over medium-high heat.",
+        "In a clean wok, heat the listed 1 tbsp neutral oil over medium-high heat.",
         "Add garlic, ginger, and the white part of the scallions. Stir-fry until aromatic.",
         "Add the sliced chili if using."
       ]
@@ -88,9 +89,7 @@
   ],
   "chefTips": [
     "Soft chicken texture: Marinate with egg white and cornstarch to get silky, tender restaurant-style mouthfeel.",
-    "Control spice: Doubanjiang is very salty and spicy — adjust according to taste.",
-    "Double frying: Fry chicken twice (160°C then 180°C) for extra crispiness outside while keeping inside soft.",
-    "Sauce consistency: It should cling lightly to the chicken. If too thin, add ½ tsp cornstarch slurry."
+    "Control spice: Doubanjiang is very salty and spicy — adjust according to taste."
   ],
   "description": "Tender marinated chicken pieces are coated in starch and fried until crisp, then tossed in a savory, spicy doubanjiang sauce with garlic, ginger and scallions. Serve immediately with steamed rice or noodles so the chicken retains its texture."
 }
