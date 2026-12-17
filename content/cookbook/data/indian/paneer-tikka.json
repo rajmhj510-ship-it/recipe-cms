@@ -21,7 +21,8 @@
         "1 tsp coriander powder",
         "1 tbsp lemon juice",
         "2 tbsp mustard oil or vegetable oil",
-        "Salt, to taste"
+        "Salt, to taste",
+        "½ tsp smoked paprika (optional, for a smoky variation)"
       ]
     },
     {
@@ -40,6 +41,12 @@
         "Chaat masala, as needed",
         "Green chutney, for serving"
       ]
+    },
+    {
+      "title": "For Cooking",
+      "items": [
+        "1 tbsp neutral oil, as needed for greasing the tray or pan and brushing during grilling"
+      ]
     }
   ],
   "instruction": [
@@ -47,7 +54,7 @@
       "title": "Prepare the Marinade",
       "steps": [
         "Add thick yogurt or hung curd to a large mixing bowl and whisk until smooth.",
-        "Add ginger-garlic paste, red chili powder, turmeric powder, coriander powder, garam masala, chaat masala, lemon juice, salt, and oil.",
+        "Add ginger-garlic paste, red chili powder, turmeric powder, coriander powder, garam masala, chaat masala, lemon juice, salt, optional smoked paprika, and the listed mustard or vegetable oil.",
         "Mix thoroughly until the spices are evenly combined.",
         "Add gram flour and stir until a smooth, thick marinade forms."
       ]
@@ -75,7 +82,6 @@
         "Preheat the oven to 200°C / 400°F.",
         "Place the skewers on a greased baking tray or grill rack.",
         "Bake for about 15–20 minutes, turning halfway through, until the vegetables are tender and the paneer is heated through with lightly charred edges. Avoid prolonged cooking, which can make paneer rubbery.",
-        "Cook until the paneer is heated through and the edges are lightly charred.",
         "For extra smoky char, broil for 2–3 minutes at the end."
       ]
     },
@@ -85,7 +91,7 @@
         "Preheat the grill or BBQ to medium-high heat.",
         "Place the skewers on the grill and cook for 10–12 minutes.",
         "Turn the skewers occasionally so the paneer and vegetables cook evenly.",
-        "Brush lightly with butter or oil during grilling to keep the paneer juicy."
+        "Brush lightly with a little of the listed cooking oil during grilling, if needed."
       ]
     },
     {
@@ -108,11 +114,10 @@
   ],
   "chefTips": [
     "Yogurt: Use hung curd to remove excess water and create a thick marinade that sticks well to the paneer.",
-    "Flavor: Mustard oil or ghee adds a more authentic smoky, tandoori-style flavor.",
+    "Mustard oil gives the marinade a characteristic pungent note; use vegetable oil for a milder flavor.",
     "Heat: High cooking heat helps develop the signature golden and lightly charred edges.",
     "Spacing: Do not overcrowd the skewers or pan; leave space between pieces for even cooking.",
-    "Paneer texture: Avoid overcooking, as paneer can become firm and chewy.",
-    "For a smoky aroma, use smoked paprika or a little smoked ghee; do not place burning charcoal inside an enclosed kitchen."
+    "Paneer texture: Avoid overcooking, as paneer can become firm and chewy."
   ],
   "description": "Paneer Tikka consists of paneer cubes and optional onion, capsicum and tomatoes marinated in thick yogurt, gram flour, lemon, mustard oil and tandoori spices. The skewers are roasted, grilled or pan-cooked until the edges are lightly charred; serve with green chutney and lemon."
 }
