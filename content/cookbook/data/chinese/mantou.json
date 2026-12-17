@@ -9,12 +9,12 @@
     {
       "title": "For the Dough:",
       "items": [
-        "500g all-purpose flour (or 00 flour for a softer texture)",
-        "250ml warm water (approx. 38–40°C)",
-        "50g granulated sugar",
-        "7g instant yeast (1 packet)",
-        "5g salt",
-        "20ml vegetable oil (optional, for softer texture)"
+        "500 g all-purpose flour (or 00 flour for a softer texture)",
+        "250 ml warm water (approx. 38–40°C)",
+        "50 g granulated sugar",
+        "7 g instant yeast (1 packet)",
+        "5 g salt",
+        "20 ml vegetable oil (optional, for softer texture)"
       ]
     },
     {
@@ -39,7 +39,7 @@
         "In a large mixing bowl, combine flour and salt.",
         "Gradually add the yeast mixture while stirring with a wooden spoon or dough hook.",
         "Knead the dough for 10–12 minutes (or 6–8 min in a stand mixer) until smooth and elastic.",
-        "Incorporate oil, kneading until fully absorbed."
+        "If using the optional oil, incorporate it gradually, kneading until fully absorbed."
       ]
     },
     {
@@ -81,10 +81,8 @@
     }
   ],
   "chefTips": [
-    "For extra fluffy buns, replace 50g of water with milk.",
     "Smooth buns create a cloud-like appearance; avoid cracks.",
-    "Do not overcrowd the steamer; buns expand during cooking.",
-    "Add condensed milk or pumpkin puree for flavor variations."
+    "Do not overcrowd the steamer; buns expand during cooking."
   ],
   "description": "Mantou are soft, lightly sweet Chinese steamed wheat buns made from a simple yeast-raised dough. These plain, fluffy buns are steamed until tender and can be served warm on their own or alongside savory dishes."
 }
