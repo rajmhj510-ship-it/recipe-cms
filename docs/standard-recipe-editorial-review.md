@@ -44,6 +44,10 @@ A recipe is not a PASS merely because it parses, has an image, or has non-empty 
 ## Quantity and method checks
 
 - Normalize units only when conversion is unambiguous. Preserve the original value in review notes when conversion could change meaning.
+- Use quantity-first ordering whenever an ingredient has a measurable amount: write `1 tbsp salt`, `250 g paneer`, or `2 medium onions`, not `salt – 1 tbsp` or `paneer 250 g`.
+- For unmeasured ingredients, lead with the ingredient name and state its use clearly: `Salt, to taste`, `Neutral oil, for deep-frying`, or `Fresh coriander, for garnish`.
+- Keep units beside the amount, use a consistent unit style, and place preparation details after the ingredient (for example, `1 tbsp ginger, grated`).
+- State alternatives and optionality unambiguously, and ensure the method uses the same choice and amount (for example, `2 tbsp ghee or neutral oil` must not become an unlisted fat in the method).
 - Distinguish weight, volume, count, and “to taste” quantities. Do not silently convert between weight and volume.
 - Check that ingredient names are specific enough to buy and prepare (for example, distinguish fresh herbs from dried herbs when it matters).
 - Ensure every ingredient is used in the instructions, and investigate every instruction ingredient that is absent from the ingredient list.
