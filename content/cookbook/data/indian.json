@@ -5,7 +5,7 @@
     "category": "Indian",
     "file": "data/indian/chicken-chettinad.json",
     "image": "assets/images/indian/chicken-chettinad.jpg",
-    "time": "40 min",
+    "time": "1 hr",
     "difficulty": "Medium"
   },
   {
@@ -203,7 +203,7 @@
     "category": "Indian",
     "file": "data/indian/chicken-boti-kabab.json",
     "image": "assets/images/indian/chicken-boti-kabab.jpg",
-    "time": "20 min",
+    "time": "5 hr (includes at least 4 hr marination)",
     "difficulty": "Medium"
   },
   {
@@ -775,8 +775,8 @@
     "category": "Indian",
     "file": "data/indian/chicken-curry.json",
     "image": "assets/images/indian/chicken-curry.jpg",
-    "time": "60 min",
-    "difficulty": ""
+    "time": "About 3 hr 30 min (including at least 2 hr marination)",
+    "difficulty": "Medium"
   },
   {
     "id": 486,
@@ -983,7 +983,7 @@
     "category": "Indian",
     "file": "data/indian/chole-bhature.json",
     "image": "assets/images/indian/chole-bhature.jpg",
-    "time": "1 hr",
+    "time": "About 11 hr (includes overnight chickpea soaking and 2 hr dough rest)",
     "difficulty": "Medium",
     "servings": 4
   },
