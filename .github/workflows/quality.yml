@@ -69,6 +69,11 @@ jobs:
 
       - name: Test recipe time estimator
         run: npm run test:recipe-time-estimator
+      - name: Test partial estimated recipe timing validation
+        run: npm run test:recipe-time-validator
+
+      - name: Validate estimated recipe timing values
+        run: npm run cookbook:validate-times
 
       - name: Test recipe duplicate audit
         run: npm run test:recipe-duplicate-audit
