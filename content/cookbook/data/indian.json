@@ -285,7 +285,8 @@
     "file": "data/indian/rava-kesari.json",
     "image": "assets/images/indian/rava-kesari.jpg",
     "time": "35 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "A South Indian semolina dessert cooked with ghee and sugar, then scented with cardamom and saffron. Cashews and raisins add texture to this soft, glossy sweet."
   },
   {
     "id": 433,
@@ -420,7 +421,8 @@
     "file": "data/indian/rasmalai.json",
     "image": "assets/images/indian/rasmalai.jpg",
     "time": "90 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Soft chhena patties soaked in sugar syrup and served chilled in a creamy, cardamom-scented milk rabri. Finish with the listed nuts and saffron for a celebratory Indian dessert."
   },
   {
     "id": 448,
@@ -474,7 +476,8 @@
     "file": "data/indian/kheer.json",
     "image": "assets/images/indian/kheer.jpg",
     "time": "1 hr 15 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "A classic Indian rice pudding simmered slowly in milk until creamy, then sweetened with sugar and scented with cardamom. Finish with saffron, toasted nuts, or raisins where listed for a rich, comforting dessert."
   },
   {
     "id": 454,
@@ -546,7 +549,8 @@
     "file": "data/indian/raita.json",
     "image": "assets/images/indian/raita.jpg",
     "time": "10 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "A cooling yogurt side dish mixed with fresh cucumber and herbs, lightly seasoned with roasted cumin and salt. Serve chilled alongside spicy curries, biryani, or flatbreads."
   },
   {
     "id": 462,
@@ -621,7 +625,8 @@
     "image": "assets/images/indian/rajma-masala.jpg",
     "time": "1 hr",
     "difficulty": "Medium",
-    "servings": 4
+    "servings": 4,
+    "description": "North Indian kidney beans simmered in an onion-tomato masala with ginger, garlic, and warming spices until thick and deeply flavored. Serve with steamed rice."
   },
   {
     "id": 470,
