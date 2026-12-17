@@ -28,13 +28,19 @@
         "¼ tsp red chili powder (adjust to taste)",
         "¼ tsp turmeric powder",
         "Salt, to taste",
-        "Optional: 1 small onion, finely chopped"
+        "1 small onion, finely chopped (optional)"
       ]
     },
     {
       "title": "For Cooking",
       "items": [
         "Ghee or oil, as required"
+      ]
+    },
+    {
+      "title": "For Serving",
+      "items": [
+        "Butter, for serving (optional)"
       ]
     }
   ],
@@ -43,7 +49,7 @@
       "title": "Step 1: Prepare the Dough",
       "steps": [
         "In a mixing bowl, combine wheat flour and salt.",
-        "Gradually add water and knead into a soft, pliable dough.",
+        "Gradually add the water and optional oil, if using, and knead into a soft, pliable dough.",
         "Cover with a damp cloth and rest for 20–30 minutes."
       ]
     },
