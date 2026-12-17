@@ -1,17 +1,96 @@
 {
-  "id":"909","title":"Neapolitan Pizza (Pizza Napoletana)","description":"A traditional Neapolitan-style pizza with a soft, airy rim, a thin centre, simple raw tomato sauce, fresh mozzarella, and basil. The dough ferments slowly before being hand-stretched and baked at very high heat.","category":"Italian","time":"12–24 hr, including fermentation","difficulty":"Medium","image":"assets/images/italian/pizza-napoletana.jpg",
-  "ingredients":[
-    {"title":"For the Dough","items":["600 g 00 pizza flour","380 ml water","15 g fine sea salt","2 g fresh yeast or 0.7 g instant dry yeast"]},
-    {"title":"For the Tomato Sauce","items":["400 g canned whole peeled San Marzano-style tomatoes","1 tbsp extra-virgin olive oil","A pinch of fine sea salt","2–3 fresh basil leaves"]},
-    {"title":"For Each Pizza","items":["80–100 g fresh mozzarella di bufala or fior di latte, well drained and torn","2–3 fresh basil leaves","1–2 tsp extra-virgin olive oil"]}
+  "id": "909",
+  "title": "Neapolitan Pizza (Pizza Napoletana)",
+  "description": "A traditional Neapolitan-style pizza with a soft, airy rim, a thin centre, simple raw tomato sauce, fresh mozzarella, and basil. The dough ferments slowly before being hand-stretched and baked at very high heat.",
+  "category": "Italian",
+  "time": "Fermentation: 9–14 hr at room temperature, or up to 24 hr refrigerated; add shaping, preheating and baking time.",
+  "difficulty": "Medium",
+  "image": "assets/images/italian/pizza-napoletana.jpg",
+  "ingredients": [
+    {
+      "title": "For the Dough",
+      "items": [
+        "600 g 00 pizza flour",
+        "380 ml water",
+        "15 g fine sea salt",
+        "2 g fresh yeast or 0.7 g instant dry yeast"
+      ]
+    },
+    {
+      "title": "For the Tomato Sauce",
+      "items": [
+        "400 g canned whole peeled San Marzano-style tomatoes",
+        "1 tbsp extra-virgin olive oil",
+        "A pinch of fine sea salt",
+        "2–3 fresh basil leaves"
+      ]
+    },
+    {
+      "title": "For Each Pizza",
+      "items": [
+        "80–100 g fresh mozzarella di bufala or fior di latte, well drained and torn",
+        "2–3 fresh basil leaves",
+        "1–2 tsp extra-virgin olive oil"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Mix and Knead the Dough","steps":["Dissolve the yeast in the water.","Add the flour gradually and mix until a rough dough forms.","Add the salt and continue mixing until incorporated.","Knead by hand for about 10–15 minutes or in a mixer on low speed until smooth and elastic."]},
-    {"title":"Bulk Ferment and Divide","steps":["Cover the dough and rest at room temperature for about 1–2 hours, until slightly expanded.","Divide into four portions of about 250 g each and shape into tight balls.","Place in a covered dough box or lightly floured tray, leaving room between the balls.","Proof at a cool room temperature for about 8–12 hours, or refrigerate for up to 24 hours and allow the dough to warm and relax before shaping."]},
-    {"title":"Prepare the Sauce","steps":["Crush the tomatoes by hand or pass through a food mill; keep a little texture.","Stir in the olive oil, salt, and torn basil.","Do not cook the sauce before assembling the pizza."]},
-    {"title":"Shape and Assemble","steps":["Preheat a dedicated pizza oven to about 430–480°C (800–900°F), or heat a home-oven stone or steel at the maximum temperature for at least 45 minutes.","Press one dough ball from the centre outward, leaving a 2–3 cm rim for the cornicione.","Stretch gently to about 25–28 cm (10–11 inches); do not use a rolling pin.","Spread 2–3 tablespoons of tomato sauce over the centre, leaving the rim clear.","Add the drained mozzarella, basil, and a light drizzle of olive oil."]},
-    {"title":"Bake","steps":["In a dedicated pizza oven, bake for about 60–90 seconds, turning as needed, until the rim is puffed and spotted.","In a home oven with a preheated stone or steel at 280–300°C (535–570°F), bake for about 5–7 minutes, adjusting for the oven and crust colour.","Serve immediately."]}
+  "instruction": [
+    {
+      "title": "Mix and Knead the Dough",
+      "steps": [
+        "Dissolve the yeast in the water.",
+        "Add the flour gradually and mix until a rough dough forms.",
+        "Add the salt and continue mixing until incorporated.",
+        "Knead by hand for about 10–15 minutes or in a mixer on low speed until smooth and elastic."
+      ]
+    },
+    {
+      "title": "Bulk Ferment and Divide",
+      "steps": [
+        "Cover the dough and rest at room temperature for about 1–2 hours, until slightly expanded.",
+        "Divide into four portions of about 250 g each and shape into tight balls.",
+        "Place in a covered dough box or lightly floured tray, leaving room between the balls.",
+        "Proof at a cool room temperature for about 8–12 hours, or refrigerate for up to 24 hours and allow the dough to warm and relax before shaping."
+      ]
+    },
+    {
+      "title": "Prepare the Sauce",
+      "steps": [
+        "Crush the tomatoes by hand or pass through a food mill; keep a little texture.",
+        "Stir in the olive oil, salt, and torn basil.",
+        "Do not cook the sauce before assembling the pizza."
+      ]
+    },
+    {
+      "title": "Shape and Assemble",
+      "steps": [
+        "Preheat a dedicated pizza oven to about 430–480°C (800–900°F), or heat a home-oven stone or steel at the maximum temperature for at least 45 minutes.",
+        "Press one dough ball from the centre outward, leaving a 2–3 cm rim for the cornicione.",
+        "Stretch gently to about 25–28 cm (10–11 inches); do not use a rolling pin.",
+        "Spread 2–3 tablespoons of tomato sauce over the centre, leaving the rim clear.",
+        "Add the drained mozzarella, basil, and a light drizzle of olive oil."
+      ]
+    },
+    {
+      "title": "Bake",
+      "steps": [
+        "In a dedicated pizza oven, bake for about 60–90 seconds, turning as needed, until the rim is puffed and spotted.",
+        "In a home oven with a preheated stone or steel at 280–300°C (535–570°F), bake for about 5–7 minutes, adjusting for the oven and crust colour.",
+        "Serve immediately."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Yield","items":["Makes 4 pizzas of about 250 g dough each.","Serve with a simple green salad or antipasti."]},
-  "chefTips":["The hallmark of Neapolitan pizza is a soft, airy cornicione and a thin centre.","Keep toppings minimal and drain mozzarella well to avoid a watery centre.","Use a very hot stone or steel in a home oven; preheat it thoroughly.","Fermentation time depends on room temperature and yeast activity; the dough should be airy and extensible, not collapsed."]
+  "servingSuggestions": {
+    "title": "Yield",
+    "items": [
+      "Makes 4 pizzas of about 250 g dough each.",
+      "Serve with a simple green salad or antipasti."
+    ]
+  },
+  "chefTips": [
+    "The hallmark of Neapolitan pizza is a soft, airy cornicione and a thin centre.",
+    "Keep toppings minimal and drain mozzarella well to avoid a watery centre.",
+    "Use a very hot stone or steel in a home oven; preheat it thoroughly.",
+    "Fermentation time depends on room temperature and yeast activity; the dough should be airy and extensible, not collapsed."
+  ]
 }
