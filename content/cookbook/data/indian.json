@@ -59,8 +59,8 @@
     "category": "Indian",
     "file": "data/indian/white-gravy.json",
     "image": "assets/images/indian/white-gravy.jpg",
-    "time": "90 min",
-    "difficulty": ""
+    "time": "About 60 min (includes 20 min soaking)",
+    "difficulty": "Medium"
   },
   {
     "id": 408,
@@ -131,7 +131,7 @@
     "category": "Indian",
     "file": "data/indian/vegetable-cutlets.json",
     "image": "assets/images/indian/vegetable-cutlets.jpg",
-    "time": "40 min",
+    "time": "50 min",
     "difficulty": "Easy"
   },
   {
@@ -185,7 +185,7 @@
     "category": "Indian",
     "file": "data/indian/chicken-seekh-kabab.json",
     "image": "assets/images/indian/chicken-seekh-kabab.jpg",
-    "time": "25 min",
+    "time": "1 hr 30 min (including chilling)",
     "difficulty": "Medium"
   },
   {
@@ -293,7 +293,7 @@
     "category": "Indian",
     "file": "data/indian/sandesh.json",
     "image": "assets/images/indian/sandesh.jpg",
-    "time": "60 min",
+    "time": "45 min",
     "difficulty": "Medium"
   },
   {
@@ -482,7 +482,7 @@
     "category": "Indian",
     "file": "data/indian/shahi-tukda.json",
     "image": "assets/images/indian/shahi-tukda.jpg",
-    "time": "60 min",
+    "time": "1 hr",
     "difficulty": "Medium"
   },
   {
@@ -829,8 +829,8 @@
     "category": "Indian",
     "file": "data/indian/chicken-tandoori.json",
     "image": "assets/images/indian/chicken-tandoori.jpg",
-    "time": "45 min",
-    "difficulty": ""
+    "time": "7 hr (includes at least 6 hr marination)",
+    "difficulty": "Medium"
   },
   {
     "id": 492,
