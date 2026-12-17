@@ -3,7 +3,7 @@
   "title": "Rava Coconut Laddu",
   "category": "Indian",
   "image": "assets/images/indian/rava-coconut-laddu.jpg",
-  "time": "40 mins",
+  "time": "40 min",
   "difficulty": "Easy",
   "servings": 18,
   "ingredients": [
@@ -52,7 +52,7 @@
       "title": "Step 4: Bind the Laddus",
       "steps": [
         "Let the mixture cool just enough to handle.",
-        "Grease your palms with a little ghee and shape the mixture into smooth, round laddus.",
+        "Use the remaining 1 tbsp ghee to grease your palms lightly, then shape the mixture into smooth, round laddus.",
         "Press a cashew or raisin on top for garnish."
       ]
     },
@@ -70,5 +70,6 @@
     "Binding: Slightly undercooked sugar syrup leads to softer laddus; overcooking makes them hard.",
     "Presentation: Uniform size and smooth finish elevate it to restaurant style.",
     "Fresh coconut and milk make these laddus perishable. Refrigerate promptly and avoid relying on a fixed one-week room-temperature shelf life."
-  ]
+  ],
+  "description": "Soft, fragrant Indian laddus made with roasted semolina, fresh coconut, cardamom, cashews, and raisins, bound with warm milk and sugar. These tender sweets are shaped while warm and refrigerated because they contain fresh coconut and milk."
 }
