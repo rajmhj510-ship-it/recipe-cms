@@ -329,7 +329,7 @@
     "category": "Indian",
     "file": "data/indian/jalebi.json",
     "image": "assets/images/indian/jalebi.jpg",
-    "time": "12 hr",
+    "time": "About 5–13 hr (including 4–12 hr fermentation, depending on temperature)",
     "difficulty": "Medium"
   },
   {
@@ -865,8 +865,8 @@
     "category": "Indian",
     "file": "data/indian/chicken-65.json",
     "image": "assets/images/indian/chicken-65.jpg",
-    "time": "45 min",
-    "difficulty": ""
+    "time": "About 1 hr 15 min (plus optional 6–8 hr refrigerated marination)",
+    "difficulty": "Medium"
   },
   {
     "id": 496,
