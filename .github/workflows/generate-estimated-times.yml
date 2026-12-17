@@ -1,0 +1,79 @@
+name: Generate estimated recipe times
+
+on:
+  push:
+    branches:
+      - feat/estimated-recipe-prep-cook-times
+    paths:
+      - scripts/estimate-recipe-times.mjs
+      - scripts/test-estimate-recipe-times.mjs
+      - .github/workflows/generate-estimated-times.yml
+  workflow_dispatch:
+    inputs:
+      refresh:
+        description: "Recalculate existing generated estimates (otherwise fill missing values)"
+        type: boolean
+        required: false
+        default: false
+      write:
+        description: "Write proposed estimate changes to cookbook JSON (otherwise dry-run)"
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  estimate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out feature branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Preview recipe estimate changes
+        run: |
+          ARGS=()
+          if [ "${{ github.event_name }}" = "push" ] || [ "${{ inputs.refresh }}" = "true" ]; then
+            ARGS+=(--refresh-estimates)
+          fi
+          node scripts/estimate-recipe-times.mjs "${ARGS[@]}"
+
+  write-estimates:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.write == true }}
+    needs: estimate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Check out feature branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Write explicitly approved recipe estimate changes
+        run: |
+          ARGS=(--write)
+          if [ "${{ inputs.refresh }}" = "true" ]; then
+            ARGS+=(--refresh-estimates)
+          fi
+          node scripts/estimate-recipe-times.mjs "${ARGS[@]}"
+      - name: Commit reviewed recipe JSON values
+        run: |
+          if [ -z "$(git status --porcelain -- content/cookbook/data)" ]; then
+            echo "No recipe timing changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/cookbook/data
+          git commit -m "data: add reviewed recipe preparation and cook times"
+          git push
