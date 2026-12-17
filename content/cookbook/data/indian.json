@@ -964,7 +964,7 @@
     "category": "Indian",
     "file": "data/indian/dosa.json",
     "image": "assets/images/indian/dosa.jpg",
-    "time": "9 hr 30 min",
+    "time": "14–18 hr (including soaking and fermentation; varies with room temperature)",
     "difficulty": "Medium"
   },
   {
@@ -1073,7 +1073,7 @@
     "category": "Indian",
     "file": "data/indian/jeera-rice.json",
     "image": "assets/images/indian/jeera-rice.jpg",
-    "time": "25 min",
+    "time": "40–50 min (including 20–30 min soaking)",
     "difficulty": "Easy",
     "servings": 4
   },
