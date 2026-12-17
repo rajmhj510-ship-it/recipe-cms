@@ -2,8 +2,8 @@
   "id": 218,
   "title": "Shredded Chicken with Black Bean Sauce",
   "category": "Chinese",
-  "time": "",
-  "difficulty": "",
+  "time": "About 40 min",
+  "difficulty": "Medium",
   "image": "assets/images/chinese/shredded-chicken-with-black-bean-sauce.jpg",
   "ingredients": [
     {
@@ -14,7 +14,8 @@
         "1/2 tsp white pepper",
         "1 tsp Shaoxing wine (or dry sherry)",
         "1 tsp sesame oil",
-        "Ice water (for poaching)"
+        "Cold water, enough to cover the chicken",
+        "Ice water, for chilling the chicken after poaching"
       ]
     },
     {
@@ -45,11 +46,11 @@
     {
       "title": "Poach and Shred the Chicken",
       "steps": [
-        "Place chicken breasts in a pot and cover with cold water (or a mixture of water + ice for tender texture).",
+        "Place the chicken breasts in a pot and cover with cold water by about 2–3 cm. Keep a separate bowl of ice water ready for chilling the chicken after poaching.",
         "Add salt, white pepper, Shaoxing wine and the listed 1 tsp sesame oil.",
         "Bring to a gentle simmer (not rolling boil) over medium heat.",
         "Poach for 10–12 minutes until cooked through (internal temp ~165°F / 74°C).",
-        "Remove from water and immediately plunge into ice water to stop cooking.",
+        "Remove the chicken from the poaching liquid and immediately transfer it to the prepared ice water to stop carryover cooking.",
         "Drain and shred chicken finely using forks or your hands. Set aside."
       ]
     },
