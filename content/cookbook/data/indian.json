@@ -338,8 +338,8 @@
     "category": "Indian",
     "file": "data/indian/kulfi.json",
     "image": "assets/images/indian/kulfi.jpg",
-    "time": "8 hr",
-    "difficulty": "Easy"
+    "time": "8 hr 45 min",
+    "difficulty": "Medium"
   },
   {
     "id": 439,
@@ -401,7 +401,7 @@
     "category": "Indian",
     "file": "data/indian/kopra-paak.json",
     "image": "assets/images/indian/kopra-paak.jpg",
-    "time": "50 min",
+    "time": "2 hr",
     "difficulty": "Medium"
   },
   {
@@ -473,8 +473,8 @@
     "category": "Indian",
     "file": "data/indian/kheer.json",
     "image": "assets/images/indian/kheer.jpg",
-    "time": "60 min",
-    "difficulty": "Easy"
+    "time": "1 hr 15 min",
+    "difficulty": "Medium"
   },
   {
     "id": 454,
@@ -793,8 +793,8 @@
     "category": "Indian",
     "file": "data/indian/kori-gassi.json",
     "image": "assets/images/indian/kori-gassi.jpg",
-    "time": "50 min",
-    "difficulty": ""
+    "time": "Prep: 20 min | Cooking: about 50 min",
+    "difficulty": "Medium"
   },
   {
     "id": 488,
@@ -802,8 +802,8 @@
     "category": "Indian",
     "file": "data/indian/hyderabadi-dum-biryani.json",
     "image": "assets/images/indian/hyderabadi-dum-biryani.jpg",
-    "time": "1–1.5 hr",
-    "difficulty": ""
+    "time": "Prep: 40 min | Marination: 2 hr or overnight | Cooking: about 60–75 min",
+    "difficulty": "Medium"
   },
   {
     "id": 489,
