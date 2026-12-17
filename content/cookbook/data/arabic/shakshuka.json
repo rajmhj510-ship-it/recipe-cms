@@ -49,13 +49,43 @@
   ],
   "instruction": [
     {
-      "title": "Method",
+      "title": "Prepare the Base",
       "steps": [
-        "1. Prepare the Base:\n• Heat olive oil in a large skillet over medium heat.\n• Sauté onions for 3–4 minutes until soft.\n• Add bell peppers and cook 5 minutes until tender.\n• Add garlic and cook 30 seconds until fragrant.",
-        "2. Build the Flavors:\n• Add cumin, paprika, coriander, turmeric, and the optional chili flakes if using; toast for 1 minute.\n• Stir in tomato paste and cook 1–2 minutes.\n• Add tomatoes and stock, season with salt and pepper; add the optional sugar if needed.\n• Simmer 10–15 minutes until thick but still saucy.",
-        "3. Finish the Sauce:\n• Stir in half the parsley and cilantro.\n• Adjust seasoning and create small wells for eggs.",
-        "4. Cook the Eggs:\n• Crack eggs into wells.\n• Cover and cook 5–8 minutes. For runny yolks, use pasteurized shell eggs; otherwise cook until both whites and yolks are firm.\n• Alternatively, bake at 180°C (350°F) for 5 minutes.",
-        "5. Plate and Serve:\n• Garnish with the remaining herbs and the optional cheese if using.\n• Drizzle olive oil and add optional za’atar or harissa.\n• Serve with warm bread or pita."
+        "Heat the olive oil in a large skillet over medium heat.",
+        "Sauté the onions for 3–4 minutes until soft. Add the bell peppers and cook for about 5 minutes until tender.",
+        "Add the garlic and cook for 30 seconds until fragrant."
+      ]
+    },
+    {
+      "title": "Build the Flavors",
+      "steps": [
+        "Add the cumin, paprika, coriander, turmeric, and optional chili flakes if using; toast for 1 minute.",
+        "Stir in the tomato paste and cook for 1–2 minutes.",
+        "Add the tomatoes and stock, season with salt and pepper, and add the optional sugar if needed.",
+        "Simmer for 10–15 minutes until thick but still saucy."
+      ]
+    },
+    {
+      "title": "Finish the Sauce",
+      "steps": [
+        "Stir in half the parsley and cilantro.",
+        "Adjust the seasoning and create small wells for the eggs."
+      ]
+    },
+    {
+      "title": "Cook the Eggs",
+      "steps": [
+        "Crack the eggs into the wells.",
+        "Cover and cook for 5–8 minutes. For runny yolks, use pasteurized shell eggs; otherwise cook until both whites and yolks are firm.",
+        "Alternatively, bake at 180°C (350°F) for about 5 minutes, checking doneness."
+      ]
+    },
+    {
+      "title": "Plate and Serve",
+      "steps": [
+        "Garnish with the remaining herbs and optional cheese if using.",
+        "Drizzle with olive oil and add optional za’atar or harissa.",
+        "Serve with warm bread or pita."
       ]
     }
   ],

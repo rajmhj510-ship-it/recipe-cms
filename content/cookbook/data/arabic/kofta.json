@@ -36,12 +36,32 @@
   ],
   "instruction": [
     {
-      "title": "Preparation Method",
+      "title": "Prepare the Kofta Mixture",
       "steps": [
-        "1. Prepare the Kofta Mixture:\n• Combine ground meat, grated onion, garlic, parsley, coriander, and spices in a large bowl.\n• Mix gently until evenly incorporated.\n• Cover and refrigerate for at least 1 hour or overnight.",
-        "2. Shape the Kofta:\n• Wet hands with cold water or oil.\n• Shape mixture into oval logs or form onto skewers.",
-        "3. Cook:\nGrill Method:\n• Preheat grill to medium-high heat.\n• Grill koftas 3–4 minutes per side until charred; check the centre reaches 71°C (160°F) before serving.\n\nPan Method:\n• Heat olive oil in a skillet.\n• Sear koftas on all sides for 8–10 minutes; check the centre reaches 71°C (160°F) before serving.",
-        "4. Serve:\n• Arrange on platter with grilled vegetables and sauces.\n• Serve with bread or rice.\n• Garnish with parsley, sumac, or pomegranate seeds."
+        "Combine the ground meat, grated onion, garlic, parsley, coriander, and spices in a large bowl.",
+        "Mix gently until evenly incorporated. Cover and refrigerate for at least 1 hour or overnight."
+      ]
+    },
+    {
+      "title": "Shape the Kofta",
+      "steps": [
+        "Wet your hands with cold water or a little oil to prevent sticking.",
+        "Shape the mixture into oval logs or form it around skewers."
+      ]
+    },
+    {
+      "title": "Grill or Pan-Cook",
+      "steps": [
+        "For grilling, preheat a grill to medium-high heat. Grill the koftas for 3–4 minutes per side until charred and cooked through.",
+        "For pan-cooking, heat the listed olive oil in a skillet. Sear the koftas on all sides for about 8–10 minutes, turning as needed.",
+        "For either method, check the centre of the thickest kofta reaches 71°C (160°F) before serving."
+      ]
+    },
+    {
+      "title": "Serve",
+      "steps": [
+        "Arrange on a platter with grilled vegetables and sauces.",
+        "Serve with bread or rice and garnish with parsley, sumac, or pomegranate seeds."
       ]
     }
   ],

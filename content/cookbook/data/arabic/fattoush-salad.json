@@ -43,13 +43,45 @@
   ],
   "instruction": [
     {
-      "title": "Instructions",
+      "title": "Prepare the Pita Chips",
       "steps": [
-        "1. Prepare the Pita Chips:\n• Preheat oven to 180°C / 350°F.\n• Toss pita triangles with the listed olive oil and pinch of salt.\n• Spread on a baking sheet and bake for 8–12 minutes until golden and crispy.\n• Optional: sprinkle a little of the listed sumac over the pita before baking.",
-        "2. Prepare the Vegetables:\n• Wash and dry all greens thoroughly.\n• Dice cucumbers, tomatoes, and bell peppers uniformly.\n• Slice radishes and green onions thinly.\n• Chop parsley and mint finely.",
-        "3. Make the Dressing:\n• Whisk olive oil, most of the pomegranate molasses, lemon juice, vinegar, garlic, ground sumac, salt, pepper, and honey until emulsified; reserve a little pomegranate molasses for finishing.\n• Taste and adjust balance to ensure tangy-sweet flavor.",
-        "4. Assemble the Salad:\n• Combine all vegetables and herbs in a large bowl.\n• Add two-thirds of the dressing and toss gently.\n• Add crispy pita chips just before serving to keep them crunchy.\n• Sprinkle the remaining garnish sumac on top.",
-        "5. Plating:\n• Serve in a wide shallow bowl.\n• Top with pita chips for texture and height.\n• Garnish with the reserved mint and a light drizzle of the reserved pomegranate molasses."
+        "Preheat the oven to 180°C (350°F).",
+        "Toss the pita triangles with the listed olive oil and a pinch of salt.",
+        "Spread on a baking sheet and bake for 8–12 minutes until golden and crisp.",
+        "Optionally sprinkle a little of the listed sumac over the pita before baking."
+      ]
+    },
+    {
+      "title": "Prepare the Vegetables",
+      "steps": [
+        "Wash and dry all greens thoroughly.",
+        "Dice the cucumbers, tomatoes, and bell peppers uniformly.",
+        "Slice the radishes and green onions thinly.",
+        "Chop the parsley and mint finely."
+      ]
+    },
+    {
+      "title": "Make the Dressing",
+      "steps": [
+        "Whisk the olive oil, most of the pomegranate molasses, lemon juice, vinegar, garlic, ground sumac, salt, pepper, and honey until emulsified; reserve a little pomegranate molasses for finishing.",
+        "Taste and adjust the balance to keep the dressing tangy and lightly sweet."
+      ]
+    },
+    {
+      "title": "Assemble the Salad",
+      "steps": [
+        "Combine all vegetables and herbs in a large bowl.",
+        "Add two-thirds of the dressing and toss gently.",
+        "Add the crispy pita chips just before serving to keep them crunchy.",
+        "Sprinkle the remaining garnish sumac on top."
+      ]
+    },
+    {
+      "title": "Plate and Serve",
+      "steps": [
+        "Serve in a wide, shallow bowl.",
+        "Top with pita chips for texture and height.",
+        "Garnish with the reserved mint and a light drizzle of the reserved pomegranate molasses."
       ]
     }
   ],

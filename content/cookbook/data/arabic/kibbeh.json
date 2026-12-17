@@ -41,13 +41,40 @@
   ],
   "instruction": [
     {
-      "title": "Instructions",
+      "title": "Prepare the Bulgur Shell",
       "steps": [
-        "1. Prepare the Bulgur:\n• Rinse and soak bulgur in cold water for 30 minutes.\n• Drain and squeeze out excess moisture.\n• Mix with ground meat, grated onion, and spices.\n• Knead for 10 minutes until a smooth dough forms.",
-        "2. Prepare the Filling:\n• Heat oil in a pan.\n• Sauté onions until soft.\n• Add ground meat and cook until browned and it reaches 71°C (160°F) on an instant-read thermometer.\n• Stir in pine nuts, spices, salt, and pepper.\n• Cook until mixture is dry, then cool.",
-        "3. Shape the Kibbeh:\nFried version:\n• Form dough into balls and hollow out centers.\n• Fill with meat mixture and seal into oval shapes.\n\nBaked version:\n• Press half dough into tray.\n• Add filling layer.\n• Cover with remaining dough and score.",
-        "4. Cook:\nFrying:\n• Fry at 180°C (350°F) for 5–7 minutes until golden and the centre reaches 71°C (160°F); continue cooking if needed.\n\nBaking:\n• Bake at 180°C (350°F) for 30–35 minutes until crisp and golden and the centre reaches 71°C (160°F); continue baking if needed.",
-        "5. Serve:\n• Serve warm with yogurt, tahini, or Arabic salad.\n• Garnish with pine nuts and sumac."
+        "Rinse the bulgur and soak in cold water for 30 minutes.",
+        "Drain and squeeze out excess moisture.",
+        "Mix with the ground meat, grated onion, and spices. Knead for about 10 minutes until a smooth dough forms."
+      ]
+    },
+    {
+      "title": "Prepare the Filling",
+      "steps": [
+        "Heat the listed oil in a pan and sauté the onions until soft.",
+        "Add the ground meat and cook until browned and it reaches 71°C (160°F) on an instant-read thermometer.",
+        "Stir in the pine nuts, spices, salt, and pepper. Cook until the mixture is dry, then cool completely."
+      ]
+    },
+    {
+      "title": "Shape the Kibbeh",
+      "steps": [
+        "For the fried version, form the shell dough into balls, hollow out the centres, fill with the meat mixture, and seal into oval shapes.",
+        "For the baked version, press half the dough into a tray, add the filling in an even layer, cover with the remaining dough, and score the top."
+      ]
+    },
+    {
+      "title": "Fry or Bake",
+      "steps": [
+        "For frying, heat the oil to 180°C (350°F). Fry for 5–7 minutes until golden and the centre reaches 71°C (160°F); continue cooking if needed.",
+        "For baking, bake at 180°C (350°F) for 30–35 minutes until crisp and golden and the centre reaches 71°C (160°F); continue baking if needed."
+      ]
+    },
+    {
+      "title": "Serve",
+      "steps": [
+        "Serve warm with yogurt, tahini, or Arabic salad.",
+        "Garnish with pine nuts and sumac."
       ]
     }
   ],

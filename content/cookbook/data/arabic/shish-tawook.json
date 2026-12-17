@@ -44,14 +44,43 @@
   ],
   "instruction": [
     {
-      "title": "Instructions",
+      "title": "Prepare the Chicken",
       "steps": [
-        "1. Prepare the Chicken:\n• Cut chicken into uniform cubes.\n• Pat dry to help marinade adhere.",
-        "2. Make the Marinade:\n• Whisk yogurt, olive oil, lemon juice, garlic, spices, and optional paste until smooth.\n• Adjust seasoning to taste.",
-        "3. Marinate: Refrigerate for at least 4 hours or overnight; do not marinate at room temperature.",
-        "4. Prepare Skewers:\n• Thread chicken pieces onto skewers, leaving slight gaps for even cooking.",
-        "5. Cook the Chicken:\nGrill Method:\n• Grill over medium-high heat for 10–12 minutes, turning until lightly charred; check the thickest pieces reach 74°C (165°F).\n\nOven Method:\n• Bake at 220°C (425°F) for 15–20 minutes, turning halfway; check the thickest pieces reach 74°C (165°F).\n• Continue cooking if needed; time varies with cube size.",
-        "6. Serve:\n• Garnish with parsley and lemon wedges.\n• Serve hot with garlic sauce, pickles, pita bread, or rice."
+        "Cut the chicken into uniform cubes and pat dry so the marinade adheres well."
+      ]
+    },
+    {
+      "title": "Make the Marinade",
+      "steps": [
+        "Whisk the yogurt, olive oil, lemon juice, garlic, spices, and optional paste until smooth.",
+        "Taste and adjust the seasoning before adding the chicken."
+      ]
+    },
+    {
+      "title": "Marinate Safely",
+      "steps": [
+        "Coat the chicken evenly, cover, and refrigerate for at least 4 hours or overnight. Do not marinate at room temperature."
+      ]
+    },
+    {
+      "title": "Prepare the Skewers",
+      "steps": [
+        "Thread the chicken pieces onto skewers, leaving slight gaps for even cooking."
+      ]
+    },
+    {
+      "title": "Cook the Chicken",
+      "steps": [
+        "For grilling, cook over medium-high heat for 10–12 minutes, turning until lightly charred; check the thickest pieces reach 74°C (165°F).",
+        "For the oven method, bake at 220°C (425°F) for 15–20 minutes, turning halfway; check the thickest pieces reach 74°C (165°F).",
+        "Continue cooking if needed; time varies with cube size."
+      ]
+    },
+    {
+      "title": "Serve",
+      "steps": [
+        "Garnish with parsley and lemon wedges.",
+        "Serve hot with garlic sauce, pickles, pita bread, or rice."
       ]
     }
   ],
