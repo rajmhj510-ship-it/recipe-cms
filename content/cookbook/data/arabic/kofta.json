@@ -30,7 +30,9 @@
         "Warm Arabic bread or saffron rice",
         "Tahini sauce or garlic yogurt sauce",
         "Grilled vegetables (tomato, onion, pepper)",
-        "Fresh herbs (parsley, mint)"
+        "Fresh herbs (parsley, mint)",
+        "Sumac, optional garnish",
+        "Pomegranate seeds, optional garnish"
       ]
     }
   ],
@@ -61,7 +63,7 @@
       "title": "Serve",
       "steps": [
         "Arrange on a platter with grilled vegetables and sauces.",
-        "Serve with bread or rice and garnish with parsley, sumac, or pomegranate seeds."
+        "Serve with bread or rice and garnish with the listed parsley, optional sumac, or pomegranate seeds."
       ]
     }
   ],
