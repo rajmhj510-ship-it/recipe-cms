@@ -264,24 +264,24 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `peda` — reviewed
 - [x] `plain-rice` — reviewed
 - [ ] `poriyal-michelin-style`
-- [ ] `poriyal`
-- [ ] `pork-vindaloo`
+- [x] `poriyal` — reviewed
+- [x] `pork-vindaloo` — reviewed
 - [ ] `puri-bhaji`
 - [ ] `puri`
 - [ ] `ragi-mudde`
 - [ ] `raita`
-- [ ] `rajma-masala`
-- [ ] `rasam`
-- [ ] `rasmalai`
+- [x] `rajma-masala` — reviewed
+- [x] `rasam` — reviewed
+- [x] `rasmalai` — reviewed
 - [ ] `rava-coconut-laddu`
-- [ ] `rava-kesari`
+- [x] `rava-kesari` — reviewed
 - [ ] `red-gravy`
 - [ ] `reshmi-kabab`
-- [ ] `sambar`
+- [x] `sambar` — reviewed
 - [ ] `samosa`
 - [ ] `sandesh`
 - [ ] `seekh-kebab`
-- [ ] `shahi-tukda`
+- [x] `shahi-tukda` — reviewed
 - [ ] `signature-curry-formula`
 - [ ] `south-indian-coconut-based-gravy`
 - [ ] `special-fish-curry`
