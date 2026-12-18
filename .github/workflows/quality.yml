@@ -67,6 +67,9 @@ jobs:
       - name: Test password reset security
         run: npm run test:password-reset-security
 
+      - name: Test admin session secret strength and integrity
+        run: npm run test:admin-auth-security
+
       - name: Generate Prisma client
         run: npx prisma generate
 

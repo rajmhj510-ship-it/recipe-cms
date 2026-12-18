@@ -28,7 +28,7 @@ function fromBase64Url(value: string): Uint8Array {
 async function getSigningKey(): Promise<CryptoKey | null> {
   const secret = process.env.ADMIN_SESSION_SECRET;
 
-  if (!secret) {
+  if (!secret || new TextEncoder().encode(secret).length < 32) {
     return null;
   }
 

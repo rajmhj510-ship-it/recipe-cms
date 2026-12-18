@@ -4,9 +4,13 @@ import { access, readFile } from "node:fs/promises";
 const home = await readFile(new URL("../app/page.tsx", import.meta.url), "utf8");
 const header = await readFile(new URL("../app/components/PublicHeader.tsx", import.meta.url), "utf8");
 const admin = await readFile(new URL("../app/admin/page.tsx", import.meta.url), "utf8");
+const readme = await readFile(new URL("../README.md", import.meta.url), "utf8");
+const envExample = await readFile(new URL("../.env.example", import.meta.url), "utf8");
 
 assert.doesNotMatch(home, /NewsletterForm|Subscribe for new recipes|Get delicious recipes in your inbox/);
 assert.doesNotMatch(header, /Newsletter|#blog/);
+assert.doesNotMatch(readme, /Member accounts \(Neon Auth\)|NEON_AUTH_BASE_URL/);
+assert.doesNotMatch(envExample, /NEON_AUTH_/);
 assert.doesNotMatch(admin, /subscriberCount|prisma\.subscriber|\/admin\/subscribers|Subscribers/);
 
 await assert.rejects(access(new URL("../app/NewsletterForm.tsx", import.meta.url)));
