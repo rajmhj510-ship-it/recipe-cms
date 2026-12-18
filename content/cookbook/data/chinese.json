@@ -313,7 +313,7 @@
     "file": "data/chinese/hot-and-sour-soup.json",
     "image": "assets/images/chinese/hot-and-sour-soup.jpg",
     "time": "45 min",
-    "difficulty": "Professional"
+    "difficulty": "Medium"
   },
   {
     "id": 238,
@@ -322,7 +322,7 @@
     "file": "data/chinese/vegetarian-vegan-hot-and-sour-soup.json",
     "image": "assets/images/chinese/vegetarian-vegan-hot-and-sour-soup.jpg",
     "time": "45 min",
-    "difficulty": "Professional"
+    "difficulty": "Medium"
   },
   {
     "id": 239,
