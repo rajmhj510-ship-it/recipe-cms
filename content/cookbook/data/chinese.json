@@ -6,7 +6,8 @@
     "file": "data/chinese/szechuan-fish.json",
     "image": "assets/images/chinese/fish-szechuan-sauce.jpg",
     "time": "About 40 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Pan-fried white fish fillets are served with a bold Sichuan sauce of dried chilies, Sichuan peppercorns, garlic, ginger, doubanjiang and black vinegar. The sauce is savory, tangy and gently numbing, with fresh scallions and cilantro to finish."
   },
   {
     "id": 202,
@@ -15,7 +16,8 @@
     "file": "data/chinese/kung-pao-chicken.json",
     "image": "assets/images/chinese/kung-pao-chicken.jpg",
     "time": "35 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Kung Pao Chicken is a classic Sichuan dish featuring tender diced chicken tossed with dried red chilies, fragrant Sichuan peppercorns, roasted peanuts, and scallions in a glossy sweet, savory, and tangy sauce. High-heat wok cooking creates an aromatic, smoky finish characteristic of professional restaurant-style preparation."
   },
   {
     "id": 203,
@@ -24,7 +26,8 @@
     "file": "data/chinese/chili-oil.json",
     "image": "assets/images/chinese/chili-oil.jpg",
     "time": "35 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "A fragrant Chinese chili oil made by infusing neutral oil with Sichuan peppercorns, star anise, cinnamon, garlic, ginger and shallot, then pouring it over crushed chili flakes. Use a little at a time to add warmth and aroma to noodles, dumplings and stir-fries; refrigerate promptly."
   },
   {
     "id": 204,
@@ -33,7 +36,8 @@
     "file": "data/chinese/mala-chili-oil.json",
     "image": "assets/images/chinese/mala-chili-oil.jpg",
     "time": "30 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "A Sichuan-style mala chili oil infused with toasted Sichuan peppercorns, star anise, cinnamon, bay leaves, garlic, ginger and shallot. The combination of chili heat and numbing pepper aroma makes it a flavorful finishing oil for noodles, dumplings and hot dishes; refrigerate promptly."
   },
   {
     "id": 205,
@@ -42,7 +46,8 @@
     "file": "data/chinese/hot-chili-sauce.json",
     "image": "assets/images/chinese/hot-chili-sauce.jpg",
     "time": "30 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "A bold Chinese chili sauce built from dried and fresh red chilies, garlic, ginger, scallions, fermented black beans and Pixian doubanjiang. Shaoxing wine, soy, Sichuan pepper and a touch of sugar create a deep, savory heat; refrigerate promptly after cooling."
   },
   {
     "id": 206,
@@ -51,7 +56,8 @@
     "file": "data/chinese/hot-garlic-sauce.json",
     "image": "assets/images/chinese/hot-garlic-sauce.jpg",
     "time": "20 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "A quick, punchy garlic-chili sauce made by gently cooking fresh garlic and red chilies in oil, then simmering them with soy, vinegar and stock. A little cornstarch gives it a light coating consistency for stir-fries, noodles and dipping."
   },
   {
     "id": 207,
@@ -60,7 +66,8 @@
     "file": "data/chinese/sichuan-chicken-chili.json",
     "image": "assets/images/chinese/sichuan-chicken-chili.jpg",
     "time": "30–40 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Sichuan chicken chili features bite-sized chicken pieces fried until crisp, then tossed with dried red chilies, Sichuan peppercorns, garlic, ginger and scallion. The result is fragrant, spicy and gently numbing, with optional peanuts or sesame for garnish."
   },
   {
     "id": 209,
@@ -69,7 +76,8 @@
     "file": "data/chinese/mantou.json",
     "image": "assets/images/chinese/mantou.jpg",
     "time": "2 hr 30 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Mantou are soft, lightly sweet Chinese steamed wheat buns made from a simple yeast-raised dough. These plain, fluffy buns are steamed until tender and can be served warm on their own or alongside savory dishes."
   },
   {
     "id": 210,
@@ -78,7 +86,8 @@
     "file": "data/chinese/spring-rolls.json",
     "image": "assets/images/chinese/spring-rolls.jpg",
     "time": "About 1 hr 15 min (with homemade wrappers; less with store-bought)",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Crisp golden spring rolls are filled with a savory mixture of cabbage, carrot, bean sprouts, shiitake mushrooms and pork, chicken or a vegetarian alternative. Wrap the cooled filling in thin homemade or store-bought wrappers and fry until crunchy."
   },
   {
     "id": 211,
@@ -87,7 +96,8 @@
     "file": "data/chinese/bean-curd-soup.json",
     "image": "assets/images/chinese/bean-curd-soup.jpg",
     "time": "40 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "A light Chinese tofu soup with soft tofu, shiitake mushrooms, carrot and corn in a gently infused ginger-garlic broth. Finish with spring onion, coriander and a little sesame oil; cooked chicken, shrimp or pork can be added if desired."
   },
   {
     "id": 212,
@@ -96,7 +106,8 @@
     "file": "data/chinese/tomato-egg-drop-soup.json",
     "image": "assets/images/chinese/tomato-egg-drop-soup.jpg",
     "time": "25 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "A comforting Chinese soup of ripe tomatoes simmered with garlic, ginger and stock, finished with delicate ribbons of beaten egg. A little soy and sesame oil deepen the flavor, while spring onion and white pepper provide a fresh finish."
   },
   {
     "id": 213,
@@ -105,7 +116,8 @@
     "file": "data/chinese/hot-garlic-chicken.json",
     "image": "assets/images/chinese/hot-garlic-chicken.jpg",
     "time": "Prep: 20 min | Cooking: 15 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "A bold Chinese-style stir-fry of chicken pieces coated in a glossy garlic-chili sauce with ginger, onion and bell pepper. Soy, vinegar, ketchup and a little sugar balance the heat; serve hot with steamed rice or noodles."
   },
   {
     "id": 214,
@@ -114,7 +126,8 @@
     "file": "data/chinese/chicken-fried-rice.json",
     "image": "assets/images/chinese/chicken-fried-rice.jpg",
     "time": "30 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "A quick Chinese-style fried rice made with chilled jasmine rice, diced chicken, scrambled eggs, peas, carrots and spring onions. Light soy, oyster sauce and sesame oil season the grains while keeping the chicken tender."
   },
   {
     "id": 215,
@@ -123,7 +136,8 @@
     "file": "data/chinese/sweet-and-sour-chicken.json",
     "image": "assets/images/chinese/sweet-and-sour-chicken.jpg",
     "time": "About 40 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Crispy battered chicken pieces are coated in a glossy sweet-and-sour sauce made with ketchup, vinegar, sugar and soy. Bell peppers, onion and pineapple add color and freshness; serve immediately with steamed rice."
   },
   {
     "id": 216,
@@ -132,7 +146,8 @@
     "file": "data/chinese/braised-chicken-drumsticks.json",
     "image": "assets/images/chinese/braised-chicken-drumsticks.jpg",
     "time": "1 hr 15 min, plus 30 min marinating",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Chicken drumsticks are marinated, seared and slowly braised with ginger, garlic, green onion and light and dark soy sauces. The sauce is reduced to a glossy, gently sweet-savory glaze that pairs well with steamed rice."
   },
   {
     "id": 217,
@@ -141,7 +156,8 @@
     "file": "data/chinese/soft-fried-chicken-with-hot-bean-sauce.json",
     "image": "assets/images/chinese/soft-fried-chicken-with-hot-bean-sauce.jpg",
     "time": "About 45 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Tender marinated chicken pieces are coated in starch and fried until crisp, then tossed in a savory, spicy doubanjiang sauce with garlic, ginger and scallions. Serve immediately with steamed rice or noodles so the chicken retains its texture."
   },
   {
     "id": 218,
@@ -150,7 +166,8 @@
     "file": "data/chinese/shredded-chicken-with-black-bean-sauce.json",
     "image": "assets/images/chinese/shredded-chicken-with-black-bean-sauce.jpg",
     "time": "About 40 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Tender chicken breast is gently poached, shredded and coated in a savory fermented black bean sauce with garlic, ginger and scallions. The warm, umami-rich chicken is finished with sesame oil and makes a satisfying dish with steamed jasmine rice."
   },
   {
     "id": 219,
@@ -159,7 +176,8 @@
     "file": "data/chinese/chicken-bao.json",
     "image": "assets/images/chinese/chicken-bao.jpg",
     "time": "2 hr 15 min",
-    "difficulty": "Advanced"
+    "difficulty": "Advanced",
+    "description": "Soft, fluffy steamed bao buns are filled with seasoned chicken, napa cabbage, scallions, ginger and garlic. The dough is yeast-raised and pleated around the savory filling, then steamed until the buns are light and the chicken is fully cooked."
   },
   {
     "id": 220,
@@ -168,7 +186,8 @@
     "file": "data/chinese/fish-flavored-eggplant.json",
     "image": "assets/images/chinese/fish-flavored-eggplant.jpg",
     "time": "35 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Sichuan-style yúxiāng eggplant is a savory, tangy and gently sweet dish made with tender eggplant, garlic, ginger, scallion and pickled chili bean paste. Despite its name, the traditional fish-fragrant seasoning contains no fish; optional pork adds extra savoriness."
   },
   {
     "id": 221,
@@ -177,7 +196,8 @@
     "file": "data/chinese/potato-chili.json",
     "image": "assets/images/chinese/potato-chili.jpg",
     "time": "25 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "A quick Chinese-style stir-fry of finely julienned potato with fresh green chilies, garlic, ginger and scallion. A light soy-and-black-vinegar sauce seasons the crisp-tender potato strips, while Sichuan pepper adds optional fragrance."
   },
   {
     "id": 222,
@@ -186,7 +206,8 @@
     "file": "data/chinese/stir-fried-vegetables-oyster-noodles.json",
     "image": "assets/images/chinese/stir-fried-vegetables-oyster-noodles.jpg",
     "time": "30 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Fresh egg noodles are tossed in a hot wok with broccoli, carrot, bell pepper, snow peas, garlic and ginger. Oyster sauce, light and dark soy, and a touch of sesame oil create a savory glaze while the vegetables stay crisp-tender."
   },
   {
     "id": 223,
@@ -195,7 +216,8 @@
     "file": "data/chinese/bok-choy-black-mushrooms.json",
     "image": "assets/images/chinese/bok-choy-black-mushrooms.jpg",
     "time": "20 min active, plus 30–45 min mushroom soaking",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Tender-crisp baby bok choy and rehydrated shiitake mushrooms are stir-fried with garlic and ginger, then coated in a savory oyster-soy glaze. A simple vegetable side with deep mushroom flavor and a glossy finish."
   },
   {
     "id": 224,
@@ -204,7 +226,8 @@
     "file": "data/chinese/honey-chili-vegetable-balls.json",
     "image": "assets/images/chinese/honey-chili-vegetable-balls.jpg",
     "time": "40 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Crisp vegetable balls made with cabbage, carrot, capsicum and spring onion are tossed in a glossy honey-chili sauce with garlic, ginger, soy and vinegar. Serve hot as a sweet-spicy appetizer or alongside fried rice and noodles."
   },
   {
     "id": 225,
@@ -213,7 +236,8 @@
     "file": "data/chinese/glass-noodle-salad.json",
     "image": "assets/images/chinese/glass-noodle-salad.jpg",
     "time": "30 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "A refreshing Chinese glass noodle salad combining mung bean noodles with cucumber, carrot, bell pepper and spring onion. A sesame-soy dressing with rice vinegar, garlic and ginger brings the ingredients together; add fully cooked shrimp, chicken or tofu if desired."
   },
   {
     "id": 226,
@@ -222,7 +246,8 @@
     "file": "data/chinese/vegetable-manchurian.json",
     "image": "assets/images/chinese/vegetable-manchurian.jpg",
     "time": "35 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Vegetable Manchurian features crisp-fried balls made from cabbage, carrot, capsicum and spring onion, tossed in a savory Indo-Chinese sauce with soy, chili, garlic and ginger. Serve hot as an appetizer or with fried rice and noodles."
   },
   {
     "id": 227,
@@ -231,7 +256,8 @@
     "file": "data/chinese/five-spice-powder.json",
     "image": "assets/images/chinese/five-spice-powder.jpg",
     "time": "10 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "A fragrant and aromatic Chinese spice blend made from toasted Sichuan peppercorns, fennel seeds, star anise, cloves, and cassia cinnamon. This homemade five-spice powder adds a warm, savory, slightly sweet, and peppery flavor to meats, stir-fries, braises, vegetables, tofu, and marinades."
   },
   {
     "id": 228,
@@ -250,7 +276,8 @@
     "file": "data/chinese/hot-garlic-chinese-vegetables.json",
     "image": "assets/images/chinese/hot-garlic-with-chinese-vegetables.jpg",
     "time": "25 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Hot Garlic with Chinese Vegetables is a vibrant restaurant-style stir-fry combining crisp bok choy, Chinese broccoli, snow peas, shiitake mushrooms, and carrots with an aromatic hot garlic sauce. Fresh garlic, ginger, and chilies provide bold heat, while soy and oyster sauces create a rich savory glaze that coats the vegetables while keeping them tender-crisp."
   },
   {
     "id": 231,
@@ -259,7 +286,8 @@
     "file": "data/chinese/vegetable-fried-rice.json",
     "image": "assets/images/chinese/vegetable-fried-rice.jpg",
     "time": "30 min active, plus overnight rice chilling",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Vegetable Fried Rice is a classic Chinese-style wok dish made with fluffy, separate grains of jasmine or basmati rice tossed with colorful vegetables, aromatic garlic, ginger, onions, and savory soy sauce. High-heat cooking creates a lightly smoky wok hei character while sesame oil adds a fragrant finish."
   },
   {
     "id": 232,
@@ -268,7 +296,8 @@
     "file": "data/chinese/premium-vegetable-fried-rice.json",
     "image": "assets/images/chinese/premium-vegetable-fried-rice.jpg",
     "time": "30 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Premium Vegetable Fried Rice is an elevated restaurant-style fried rice featuring fragrant jasmine or basmati rice tossed with colorful crisp vegetables, earthy mushrooms, sweet baby corn, and roasted cashews. High-heat wok cooking develops a smoky wok hei character, while soy sauce, sesame oil, and aromatic garlic and ginger create a rich and balanced finish."
   },
   {
     "id": 233,
@@ -277,7 +306,8 @@
     "file": "data/chinese/julienne-carrot-salad.json",
     "image": "assets/images/chinese/julienne-carrot-salad.jpg",
     "time": "20 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Julienne Carrot Salad is a fresh, vibrant Chinese-style salad featuring finely cut carrots, crisp cucumber, red bell pepper, and scallions tossed in a fragrant sesame-soy dressing. Rice vinegar, ginger, garlic, and a touch of sugar create a balanced sweet, tangy, and savory profile, while toasted sesame seeds and peanuts add aroma and crunch."
   },
   {
     "id": 234,
@@ -286,7 +316,8 @@
     "file": "data/chinese/chinese-cucumber-salad.json",
     "image": "assets/images/chinese/chinese-cucumber-salad.jpg",
     "time": "30 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Chinese Cucumber Salad is a refreshing Sichuan-style cold dish made with smashed cucumbers tossed in a bright, aromatic dressing of fresh garlic, light soy sauce, Chinese black vinegar, sesame oil, sugar, and chili oil. The smashed cucumber technique creates a rustic texture with plenty of cracks for the savory, tangy, and spicy dressing to cling to."
   },
   {
     "id": 235,
@@ -295,7 +326,8 @@
     "file": "data/chinese/honey-glazed-mushrooms.json",
     "image": "assets/images/chinese/honey-glazed-mushrooms.jpg",
     "time": "20 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Honey Glazed Mushrooms are a glossy Chinese-style appetizer or side dish featuring golden-seared mushrooms coated in a sweet, savory, tangy glaze. Fragrant garlic and ginger combine with honey, soy sauce, oyster sauce, and rice vinegar, while sesame oil adds a rich aromatic finish."
   },
   {
     "id": 236,
@@ -304,7 +336,8 @@
     "file": "data/chinese/crispy-fried-lettuce.json",
     "image": "assets/images/chinese/crispy-fried-lettuce.jpg",
     "time": "20 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Crispy Fried Lettuce is a delicate Chinese-style appetizer featuring fresh romaine or iceberg lettuce lightly coated in seasoned cornstarch and quickly deep-fried until crisp on the outside while remaining tender inside. A fragrant garlic and chili finish, with optional soy, oyster sauce, and sesame oil, adds savory depth without overpowering the fresh character of the lettuce."
   },
   {
     "id": 237,
@@ -313,7 +346,8 @@
     "file": "data/chinese/hot-and-sour-soup.json",
     "image": "assets/images/chinese/hot-and-sour-soup.jpg",
     "time": "45 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Hot and Sour Soup is a classic Chinese soup known for its bold contrast of sourness, peppery heat, savory broth, tender mushrooms, bamboo shoots, tofu, and delicate egg ribbons. A rich clear stock combined with Chinkiang black vinegar and white pepper creates the characteristic balanced flavor, while cornstarch gives the soup a silky restaurant-style texture."
   },
   {
     "id": 238,
@@ -322,7 +356,8 @@
     "file": "data/chinese/vegetarian-vegan-hot-and-sour-soup.json",
     "image": "assets/images/chinese/vegetarian-vegan-hot-and-sour-soup.jpg",
     "time": "45 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Vegetarian and Vegan Hot and Sour Soup is a rich, aromatic plant-based interpretation of the classic Chinese soup. A deeply savory kombu and shiitake stock is combined with wood ear mushrooms, shiitake, bamboo shoots, and tofu, then balanced with black vinegar, white pepper, soy sauce, and optional chili oil. A soy milk and cornstarch mixture can create delicate vegan egg-style ribbons while maintaining a silky restaurant-quality texture."
   },
   {
     "id": 239,
@@ -331,7 +366,8 @@
     "file": "data/chinese/vegetable-noodle-soup.json",
     "image": "assets/images/chinese/vegetable-noodle-soup.jpg",
     "time": "45 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Vegetable Noodle Soup is a comforting Chinese-style bowl featuring springy noodles, crisp seasonal vegetables, and a fragrant vegetable broth infused with ginger, garlic, green onion, soy sauce, and sesame oil. Light yet deeply savory, the soup balances tender vegetables with fresh garnishes and optional chili oil for a warm, aromatic finish."
   },
   {
     "id": 243,
@@ -340,7 +376,8 @@
     "file": "data/chinese/wonton-soup.json",
     "image": "assets/images/chinese/wonton-soup.jpg",
     "time": "45 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Wonton Soup is a classic Chinese comfort dish featuring delicate handmade wontons filled with savory pork, sweet shrimp, ginger, and spring onions, served in a clear aromatic chicken broth. The combination of tender dumplings, fragrant broth, and fresh garnishes creates a refined restaurant-style soup that is light yet deeply satisfying."
   },
   {
     "id": 244,
@@ -349,7 +386,8 @@
     "file": "data/chinese/homemade-chinese-noodles-stir-fried-vegetables.json",
     "image": "assets/images/chinese/homemade-chinese-noodles-with-stir-fried-vegetables.jpg",
     "time": "1 hr 30 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Homemade Chinese Noodles with Stir-Fried Vegetables combines fresh hand-cut noodles with crisp colorful vegetables tossed in a savory soy and oyster sauce glaze. The noodles are kneaded, rested, rolled, and cut by hand before being quickly stir-fried over high heat for a glossy restaurant-style finish with authentic wok hei."
   },
   {
     "id": 245,
@@ -358,7 +396,8 @@
     "file": "data/chinese/dan-dan-noodles.json",
     "image": "assets/images/chinese/dan-dan-noodles.jpg",
     "time": "35 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Dan Dan Noodles are a classic Sichuan dish featuring springy Chinese wheat noodles coated in a rich, spicy, nutty sauce made with sesame paste, Sichuan chili oil, black vinegar, and fragrant Sichuan pepper. Topped with savory crispy ground pork, spring onions, peanuts, and sesame seeds, this restaurant-style preparation delivers a layered balance of heat, umami, acidity, and aromatic richness."
   },
   {
     "id": 246,
@@ -367,7 +406,8 @@
     "file": "data/chinese/cabbage-salad.json",
     "image": "assets/images/chinese/cabbage-salad.jpg",
     "time": "20 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Cabbage Salad is a fresh and colorful Chinese-inspired salad combining finely shredded green and purple cabbage, crisp carrots, bell peppers, and spring onions with a savory, tangy, lightly spicy sesame dressing. Toasted sesame seeds and roasted nuts add an elegant crunch, making it a refreshing restaurant-style side dish."
   },
   {
     "id": 247,
@@ -376,6 +416,7 @@
     "file": "data/chinese/chinese-chicken-salad-with-sesame-dressing.json",
     "image": "assets/images/chinese/chinese-chicken-salad-with-sesame-dressing.jpg",
     "time": "35 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Chinese Chicken Salad with Sesame Dressing is a fresh, colorful restaurant-style salad featuring tender poached chicken, crisp mixed greens, shredded cabbage, carrots, cucumber, and bell peppers. A fragrant sesame dressing brings together savory soy sauce, tangy rice vinegar, toasted sesame oil, ginger, garlic, and a touch of sweetness, while toasted nuts and sesame seeds add satisfying crunch."
   }
 ]
