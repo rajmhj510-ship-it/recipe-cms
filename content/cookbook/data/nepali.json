@@ -1,7 +1,7 @@
 [
   {
     "id": 701,
-    "title": "Jhol Mo:Mo",
+    "title": "Jhol Mo:Mo (Soup Mo:Mo)",
     "category": "Nepali",
     "file": "data/nepali/jhol-momo.json",
     "image": "assets/images/nepali/jhol-momo.jpg",
@@ -26,7 +26,7 @@
     "file": "data/nepali/chicken-kurkure.json",
     "image": "assets/images/nepali/chicken-kurkure.jpg",
     "description": "Crispy chicken strips marinated with Nepali-style spices, coated in crushed cornflakes and fried until golden; serve with a tangy dip.",
-    "time": "90 min",
+    "time": "About 90 min (plus optional overnight refrigerated marination)",
     "difficulty": "Medium"
   },
   {
