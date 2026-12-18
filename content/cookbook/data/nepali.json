@@ -1,13 +1,13 @@
 [
   {
     "id": 701,
-    "title": "Jhol Mo:Mo",
+    "title": "Jhol Mo:Mo (Soup Mo:Mo)",
     "category": "Nepali",
     "file": "data/nepali/jhol-momo.json",
     "image": "assets/images/nepali/jhol-momo.jpg",
-    "description": "",
-    "time": "1 hr 20 min",
-    "difficulty": "Medium"
+    "description": "Jhol Mo:Mo is a Nepali favorite of steamed dumplings served in a warm, tangy and gently spicy sesame-tomato broth. Roasted sesame, chilies, garlic, ginger and timur give the jhol its nutty depth and distinctive Himalayan aroma.",
+    "time": "30 min",
+    "difficulty": "Easy"
   },
   {
     "id": 702,
@@ -15,8 +15,8 @@
     "category": "Nepali",
     "file": "data/nepali/buff-steamed-momo.json",
     "image": "assets/images/nepali/buff-steamed-momo.jpg",
-    "description": "",
-    "time": "1 hr 20 min",
+    "description": "Buff Steamed Mo:Mo are classic Nepali dumplings filled with finely minced water buffalo, onion, spring onion, ginger, garlic and warming spices. The soft flour wrappers are pleated around the juicy filling and steamed until tender; serve hot with tomato-sesame achar or a spicy jhol.",
+    "time": "1 hr 15 min",
     "difficulty": "Medium"
   },
   {
@@ -25,19 +25,19 @@
     "category": "Nepali",
     "file": "data/nepali/chicken-kurkure.json",
     "image": "assets/images/nepali/chicken-kurkure.jpg",
-    "description": "",
-    "time": "",
-    "difficulty": ""
+    "description": "Chicken Kurkure is a crispy, restaurant-style chicken appetizer celebrated for its super crunchy cornflake coating, juicy flavorful chicken, and perfectly balanced seasoning. Golden and crunchy on the outside with tender chicken inside, it is served with dips, lemon, and fresh garnish for a stylish presentation.",
+    "time": "90 min",
+    "difficulty": "Medium"
   },
   {
     "id": 704,
-    "title": "Ultimate-Chicken Kurkure",
+    "title": "Chicken Kurkure (Breadcrumb-Coated)",
     "category": "Nepali",
     "file": "data/nepali/ultimate-restaurant-style-chicken-kurkure.json",
     "image": "assets/images/nepali/ultimate-restaurant-style-chicken-kurkure.jpg",
-    "description": "",
-    "time": "",
-    "difficulty": ""
+    "description": "A crisp, spiced chicken-finger appetizer with a light flour-and-breadcrumb coating. This version uses a simpler coating than the cornflake-crusted Chicken Kurkure recipe, and is best served immediately with mint chutney or a dip.",
+    "time": "90 min",
+    "difficulty": "Medium"
   },
   {
     "id": 705,
@@ -45,19 +45,19 @@
     "category": "Nepali",
     "file": "data/nepali/lal-mohan.json",
     "image": "assets/images/nepali/lal-mohan.jpg",
-    "description": "",
-    "time": "50 min",
+    "description": "Lal Mohan is a Nepali syrup-soaked dough sweet in the gulab-jamun family, made here with flour, semolina, yogurt and ghee. The small dough balls are gently fried until cooked through, then soaked in cardamom-scented sugar syrup. This home-style version includes optional milk powder and semolina for a slightly richer, more textured centre.",
+    "time": "1 hr",
     "difficulty": "Medium"
   },
   {
     "id": 706,
-    "title": "Malpua",
+    "title": "Malpuwa",
     "category": "Nepali",
     "file": "data/nepali/malpuwa.json",
     "image": "assets/images/nepali/malpuwa.jpg",
-    "description": "",
-    "time": "60 min",
-    "difficulty": "Easy"
+    "description": "Malpuwa are soft-centred, lightly crisp-edged fried pancakes popular across parts of South Asia, including Nepal. This home-style version uses flour, semolina, milk, fennel and cardamom, then briefly dips the pancakes in fragrant sugar syrup. Thickness and sweetness can be adjusted to taste; serve warm, with rabri or chopped nuts if desired.",
+    "time": "1 hr",
+    "difficulty": "Medium"
   },
   {
     "id": 707,
@@ -65,17 +65,17 @@
     "category": "Nepali",
     "file": "data/nepali/jeri.json",
     "image": "assets/images/nepali/jeri.jpg",
-    "description": "",
+    "description": "Authentic Nepali Jeri is a traditional deep-fried fermented sweet with a distinctive thick flower-shaped pattern, crisp exterior, light chewy interior, and delicate sugar glaze. Commonly enjoyed with fresh buffalo-milk dahi, this classic Nepali mithai is a popular breakfast and festive delicacy throughout Nepal.",
     "time": "16 hrs",
-    "difficulty": "Easy"
+    "difficulty": "Hard"
   },
   {
     "id": 708,
-    "title": "Mustang Aloo",
+    "title": "Authentic Nepali Mustang Aloo",
     "category": "Nepali",
     "file": "data/nepali/mustang-aloo.json",
     "image": "assets/images/nepali/mustang-aloo.jpg",
-    "description": "",
+    "description": "Mustang-style spiced potatoes inspired by the bold flavors associated with Nepal’s Mustang region. Boiled potatoes are tossed with mustard oil, garlic, ginger, dried chilies and timur, then pan-crisped and finished with lemon and fresh herbs. Use firm local potatoes when Mustang potatoes are unavailable.",
     "time": "40 min",
     "difficulty": "Easy"
   }
