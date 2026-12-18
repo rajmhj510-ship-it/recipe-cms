@@ -24,7 +24,7 @@
     "title": "İskender Kebab",
     "category": "Turkish",
     "file": "data/turkish/iskender-kebab.json",
-    "image": "assets/images/turkish/iskender-kebab.jpg",
+    "image": "/cookbook/images/turkish/iskender-kebab.webp",
     "time": "1 hr 30 min, plus at least 2 hr marinating",
     "difficulty": "Medium",
     "description": "A legendary Bursa specialty featuring thinly sliced seasoned lamb and beef over toasted pide, rich tomato sauce, silky garlic yogurt, and sizzling browned butter."
@@ -34,7 +34,7 @@
     "title": "Adana Kebab",
     "category": "Turkish",
     "file": "data/turkish/adana-kebab.json",
-    "image": "assets/images/turkish/adana-kebab.jpg",
+    "image": "/cookbook/images/turkish/adana-kebab.webp",
     "time": "1 hr 30 min",
     "difficulty": "Medium",
     "description": "A legendary charcoal-grilled kebab from southern Turkey made with finely minced lamb, traditional pepper, paprika, and tail fat for an intensely juicy and smoky finish."
@@ -54,7 +54,7 @@
     "title": "Künefe",
     "category": "Turkish",
     "file": "data/turkish/kunefe.json",
-    "image": "assets/images/turkish/kunefe.jpg",
+    "image": "/cookbook/images/turkish/kunefe.webp",
     "time": "45 min",
     "difficulty": "Medium",
     "description": "A spectacular Turkish dessert of crisp golden kadayıf pastry surrounding stretchy melted cheese, finished with fragrant syrup and premium pistachios."
