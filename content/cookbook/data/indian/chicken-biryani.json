@@ -3,7 +3,7 @@
   "title": "Chicken Biryani",
   "category": "Indian",
   "image": "assets/images/indian/chicken-biryani.jpg",
-  "servings": "4",
+  "servings": 4,
   "time": "Prep: 30 min | Marination: at least 2 hr (up to overnight) | Cooking: about 60 min",
   "ingredients": [
     {
