@@ -414,7 +414,7 @@
     "category": "Indian",
     "file": "data/indian/suji-halawa.json",
     "image": "assets/images/indian/suji-halawa.jpg",
-    "time": "30 min",
+    "time": "25 min",
     "difficulty": "Easy",
     "description": "A comforting Indian semolina halwa made by roasting suji in ghee, then simmering it with hot water and sugar until soft and glossy. Cardamom and toasted nuts add fragrance and crunch."
   },
@@ -443,7 +443,7 @@
     "category": "Indian",
     "file": "data/indian/churma-ladoo.json",
     "image": "assets/images/indian/churmaladoo.jpg",
-    "time": "60 min",
+    "time": "1 hr 30 min",
     "difficulty": "Medium"
   },
   {
@@ -788,7 +788,7 @@
     "category": "Indian",
     "file": "data/indian/chicken-curry.json",
     "image": "assets/images/indian/chicken-curry.jpg",
-    "time": "About 3 hr 30 min (including at least 2 hr marination)",
+    "time": "1 hr 30 min, plus at least 2 hr marinating",
     "difficulty": "Medium"
   },
   {
