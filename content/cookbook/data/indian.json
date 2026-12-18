@@ -6,7 +6,8 @@
     "file": "data/indian/chicken-chettinad.json",
     "image": "assets/images/indian/chicken-chettinad.jpg",
     "time": "1 hr",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Chicken Chettinad is a South Indian curry flavoured with freshly roasted coriander, cumin, fennel, pepper and dried chilies, often enriched with coconut. This home-style version simmers bone-in chicken in a freshly ground spice paste until tender. Adjust the chilies to suit your preferred heat."
   },
   {
     "id": 402,
@@ -15,7 +16,8 @@
     "file": "data/indian/ven-pongal.json",
     "image": "assets/images/indian/ven-pongal.jpg",
     "time": "40 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Ven pongal is a comforting South Indian savoury rice-and-moong-dal porridge seasoned with ginger, black pepper, cumin, curry leaves and cashews fried in ghee. Its texture should be soft and creamy, and it is traditionally served hot with coconut chutney and sambar."
   },
   {
     "id": 403,
@@ -24,7 +26,8 @@
     "file": "data/indian/puri.json",
     "image": "assets/images/indian/puri.jpg",
     "time": "40 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Puri is a classic Indian deep-fried bread made from a firm whole-wheat dough, rolled into small discs and fried until puffed and lightly golden. A little semolina can add crispness; serve hot with chole, bhaji or other curries."
   },
   {
     "id": 404,
@@ -43,7 +46,8 @@
     "file": "data/indian/red-gravy.json",
     "image": "assets/images/indian/red-gravy.jpg",
     "time": "90 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Red gravy is a versatile Indian tomato-and-onion curry base seasoned with ginger, garlic, chili, coriander and dried fenugreek leaves. It can be used for paneer, vegetables or meat curries, with the final water and seasoning adjusted to suit the dish."
   },
   {
     "id": 406,
@@ -52,7 +56,8 @@
     "file": "data/indian/makhani-gravy.json",
     "image": "assets/images/indian/makhani-gravy.jpg",
     "time": "1 hr 15 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Makhani gravy is a smooth, mildly sweet Indian tomato and cashew sauce enriched with butter, cream and dried fenugreek leaves. It works as a base for paneer, vegetables or chicken curries. Simmer the tomatoes until fully softened, then blend and strain for a silky finish."
   },
   {
     "id": 407,
@@ -61,7 +66,8 @@
     "file": "data/indian/white-gravy.json",
     "image": "assets/images/indian/white-gravy.jpg",
     "time": "About 60 min (includes 20 min soaking)",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "A neutral, mildly sweet, rich Mughlai gravy with a signature creamy white-beige color. This luxurious sauce forms the foundation of classic dishes such as Shahi Paneer, Navratan Korma, Chicken Korma, and Malai Kofta."
   },
   {
     "id": 408,
@@ -70,7 +76,8 @@
     "file": "data/indian/aloo-tikki.json",
     "image": "assets/images/indian/aloo-tikki.jpg",
     "time": "20 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Aloo tikki are shallow-fried Indian potato patties seasoned with green chili, ginger, coriander and tangy spices. This recipe includes an optional spiced-pea filling. Serve freshly fried with mint and tamarind chutneys, or turn the patties into chaat with yogurt and crisp toppings."
   },
   {
     "id": 409,
@@ -79,7 +86,8 @@
     "file": "data/indian/aloo-chaat.json",
     "image": "assets/images/indian/aloo-chaat.jpg",
     "time": "35 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Aloo chaat is a North Indian-style snack of crisp, spiced potato cubes tossed with onion, tomato, herbs and tangy chutneys. This version adds optional yogurt for a creamy Delhi-style variation and is finished with sev and pomegranate. Assemble just before serving to preserve the contrast between crisp potatoes and fresh toppings."
   },
   {
     "id": 410,
@@ -98,7 +106,8 @@
     "file": "data/indian/pakoda-onion-base.json",
     "image": "assets/images/indian/pakoda-onion-base.jpg",
     "time": "35 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Onion Pakoda is a crisp Indian fritter made by coating thinly sliced onions with besan, rice flour, green chili, coriander and warming spices. The mixture is lightly bound with water, dropped into hot oil in small clusters and fried until deeply golden."
   },
   {
     "id": 412,
@@ -117,7 +126,8 @@
     "file": "data/indian/vegetable-pakoda.json",
     "image": "assets/images/indian/vegetable-pakoda.jpg",
     "time": "35 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Restaurant-style vegetable pakoda are crisp Indian fritters made with chickpea flour, rice flour, onion, carrot, cabbage, cauliflower and warming spices. A thick, lightly seasoned batter clings to the vegetables before they are fried in small batches until golden and crisp."
   },
   {
     "id": 414,
@@ -126,7 +136,8 @@
     "file": "data/indian/bread-pakoda.json",
     "image": "assets/images/indian/bread-pakoda.jpg",
     "time": "30 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Bread pakoda is a popular Indian tea-time snack made by sandwiching spiced potato filling between bread slices, coating the sandwich in gram-flour batter and deep-frying until crisp. Let the filling cool fully before assembling, and fry at a steady moderate temperature so the coating cooks without burning."
   },
   {
     "id": 415,
@@ -135,7 +146,8 @@
     "file": "data/indian/vegetable-cutlets.json",
     "image": "assets/images/indian/vegetable-cutlets.jpg",
     "time": "50 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Vegetable cutlets are crisp Indian patties made with mashed potatoes, peas, carrots and other vegetables seasoned with ginger, chilies and warm spices. A light flour batter and breadcrumb coating create a crunchy crust when shallow-fried. Serve with mint or tamarind chutney."
   },
   {
     "id": 416,
@@ -144,7 +156,8 @@
     "file": "data/indian/hara-bhara-kebab.json",
     "image": "assets/images/indian/hara-bhara-kebab.jpg",
     "time": "45 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Hara bhara kebab are Indian green vegetable patties made with spinach, peas, potato, herbs and warm spices, often finished with cashews for crunch. Removing excess moisture from the greens helps the patties hold their shape. Shallow-fry until crisp and golden, then serve with coriander-mint chutney."
   },
   {
     "id": 417,
@@ -153,7 +166,8 @@
     "file": "data/indian/aloo-chop.json",
     "image": "assets/images/indian/aloo-chop.jpg",
     "time": "45 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Bengali aloo chop are spiced mashed-potato patties coated in seasoned chickpea-flour batter and deep-fried until crisp. Panch phoron gives the filling its characteristic Bengali aroma; cumin seeds can be used for a simpler variation. Allow the filling to cool before shaping and frying so the patties hold together."
   },
   {
     "id": 418,
@@ -162,7 +176,8 @@
     "file": "data/indian/paneer-tikka.json",
     "image": "assets/images/indian/paneer-tikka.jpg",
     "time": "1 hr 30 min (including at least 1 hr marination)",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Paneer Tikka consists of paneer cubes and optional onion, capsicum and tomatoes marinated in thick yogurt, gram flour, lemon, mustard oil and tandoori spices. The skewers are roasted, grilled or pan-cooked until the edges are lightly charred; serve with green chutney and lemon."
   },
   {
     "id": 419,
@@ -171,7 +186,8 @@
     "file": "data/indian/chicken-tikka.json",
     "image": "assets/images/indian/chicken-tikka.jpg",
     "time": "20 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Chicken tikka consists of boneless chicken pieces coated in a spiced yogurt marinade and roasted or grilled until tender with charred edges. Boneless thighs stay juicier than breast meat. Serve with mint chutney, lemon wedges and lightly pickled onions."
   },
   {
     "id": 420,
@@ -180,7 +196,8 @@
     "file": "data/indian/seekh-kebab.json",
     "image": "assets/images/indian/seekh-kebab.jpg",
     "time": "25 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Seekh kebab are spiced minced-meat skewers seasoned with onion, ginger, garlic, herbs and warm spices, then grilled or roasted until lightly charred and juicy. Squeezing excess moisture from the onion and chilling the mixture help the kebabs hold their shape."
   },
   {
     "id": 421,
@@ -189,7 +206,8 @@
     "file": "data/indian/chicken-seekh-kabab.json",
     "image": "assets/images/indian/chicken-seekh-kabab.jpg",
     "time": "1 hr 30 min (including chilling)",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Juicy Indian chicken seekh kababs are made from finely minced chicken mixed with grated onion, fresh herbs, ginger-garlic, toasted spices, egg, and roasted gram flour. The chilled mixture is shaped around skewers and grilled, oven-roasted, or pan-cooked until safely done."
   },
   {
     "id": 422,
@@ -198,7 +216,8 @@
     "file": "data/indian/reshmi-kabab.json",
     "image": "assets/images/indian/reshmi-kabab.jpg",
     "time": "20 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Reshmi kabab are tender, creamy chicken skewers marinated in yogurt, cream, cashew paste and mild spices. Boneless chicken thighs stay especially juicy, while high heat gives the outside a light char. Serve with mint chutney, onion rings and lemon."
   },
   {
     "id": 423,
@@ -207,7 +226,8 @@
     "file": "data/indian/chicken-boti-kabab.json",
     "image": "assets/images/indian/chicken-boti-kabab.jpg",
     "time": "5 hr (includes at least 4 hr marination)",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Chicken boti kabab features boneless chicken pieces marinated in yogurt, cream, aromatics and warm spices, then grilled or roasted until tender with lightly charred edges. Chicken thighs help keep the kebabs juicy. Serve hot with mint chutney, onion rings and lemon."
   },
   {
     "id": 424,
@@ -216,7 +236,8 @@
     "file": "data/indian/paneer-shami-kebab.json",
     "image": "assets/images/indian/paneer-shami-kebab.jpg",
     "time": "1 hr 15 min (including soaking and chilling)",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Paneer shami kebab is a vegetarian take on the classic shami-style patty, combining grated paneer with cooked chana dal, herbs and warm spices. The mixture is shaped into flat discs and shallow-fried until crisp outside and tender inside. Serve with mint chutney and pickled onions."
   },
   {
     "id": 425,
@@ -225,7 +246,8 @@
     "file": "data/indian/tomato-shorba.json",
     "image": "assets/images/indian/tomato-shorba.jpg",
     "time": "15 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Tomato shorba is a light Indian tomato soup seasoned with cumin, ginger, garlic and warming ground spices. It is thinner and more aromatic than a creamy tomato soup, making a simple starter or accompaniment to rice dishes."
   },
   {
     "id": 426,
@@ -234,7 +256,8 @@
     "file": "data/indian/mulligatawny-soup.json",
     "image": "assets/images/indian/mulligatawny-soup.jpg",
     "time": "40 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Mulligatawny is a richly spiced Anglo-Indian soup with roots in South Indian pepper-water traditions. This version combines red lentils, vegetables, apple and warm spices, then finishes with coconut milk or cream and lemon. It can be served smooth or lightly textured, with optional cooked chicken or tofu."
   },
   {
     "id": 427,
@@ -243,7 +266,8 @@
     "file": "data/indian/chicken-sorba.json",
     "image": "assets/images/indian/chicken-sorba.jpg",
     "time": "50 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Chicken sorba is a light, warming Indian chicken soup made by simmering bone-in chicken with onion, tomato, ginger, garlic and whole spices. The chicken is shredded back into the broth and finished with fresh coriander and lemon. Adjust the water for a lighter or more concentrated soup."
   },
   {
     "id": 428,
@@ -252,7 +276,8 @@
     "file": "data/indian/paya-sorba.json",
     "image": "assets/images/indian/paya-sorba.jpg",
     "time": "1 hr 30 min–4 hr (depending on pressure cooker or stovetop method)",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Paya sorba is a slow-cooked goat or lamb trotter broth simmered with onions, tomatoes, ginger, garlic and warming spices until the connective tissue softens and enriches the soup. It is traditionally served hot with fresh coriander, ginger and lemon."
   },
   {
     "id": 429,
@@ -261,7 +286,8 @@
     "file": "data/indian/rasam.json",
     "image": "assets/images/indian/rasam.jpg",
     "time": "25 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Rasam is a light, tangy South Indian soup made with tamarind, tomato, peppery rasam spices and a small amount of cooked toor dal. A fragrant tempering of mustard, cumin, curry leaves and optional garlic gives it its characteristic aroma. Serve with rice or sip it as a warming broth."
   },
   {
     "id": 430,
@@ -270,7 +296,8 @@
     "file": "data/indian/pani-puri-golgappa.json",
     "image": "assets/images/indian/pani-puri-golgappa.jpg",
     "time": "1 hr 30 mins",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Pani puri, also called golgappa, is a popular Indian street snack of crisp hollow puris filled with spiced potato or chickpeas and dipped in tangy, mint-coriander water. Prepare the fillings and chilled pani ahead, then assemble each puri just before eating so the shells stay crisp."
   },
   {
     "id": 431,
@@ -279,7 +306,8 @@
     "file": "data/indian/pani-puri-masala.json",
     "image": "assets/images/indian/pani-puri-masala.jpg",
     "time": "30 mins + 1 hr chilling",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "This pani puri masala is a tangy, aromatic Indian spice blend of roasted cumin, coriander, fennel, chilies, black salt, dry ginger and amchur. Mix it with fresh mint-coriander-tamarind paste and chilled water to make the spiced pani served with crisp puri shells."
   },
   {
     "id": 432,
@@ -298,7 +326,8 @@
     "file": "data/indian/sandesh.json",
     "image": "assets/images/indian/sandesh.jpg",
     "time": "45 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Sandesh is a delicate Bengali sweet made from fresh chhena (curdled milk), gently cooked with sugar and cardamom until soft and smooth. Shape it into small discs or traditional molds and finish with nuts or saffron."
   },
   {
     "id": 434,
@@ -307,7 +336,8 @@
     "file": "data/indian/bengali-chenna-rasgulla.json",
     "image": "assets/images/indian/bengali-chenna-rasgulla.jpg",
     "time": "70 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Bengali chenna rasgulla are soft, spongy cheese balls cooked in a light sugar syrup. Fresh chenna must retain some moisture, be kneaded until smooth and shaped without cracks before cooking in a steadily boiling syrup. This small-batch version makes about 10–12 small rasgullas; the exact yield depends on how the chenna is portioned."
   },
   {
     "id": 435,
@@ -316,7 +346,8 @@
     "file": "data/indian/peda.json",
     "image": "assets/images/indian/peda.jpg",
     "time": "35–40 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Peda is a soft Indian milk sweet made by cooking milk powder and condensed milk with ghee until the mixture forms a pliable dough. Cardamom and optional saffron add fragrance; shape into small discs and finish with chopped almonds or pistachios."
   },
   {
     "id": 436,
@@ -325,7 +356,8 @@
     "file": "data/indian/motichoor-ladoo.json",
     "image": "assets/images/indian/motichoor-ladoo.jpg",
     "time": "60 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Motichoor Ladoo is a festive Indian sweet made from tiny besan droplets fried into delicate boondi, coated in saffron-cardamom sugar syrup and shaped into soft round ladoos. Chopped pistachios and almonds add a finishing crunch."
   },
   {
     "id": 437,
@@ -334,7 +366,8 @@
     "file": "data/indian/jalebi.json",
     "image": "assets/images/indian/jalebi.jpg",
     "time": "About 5–13 hr (including 4–12 hr fermentation, depending on temperature)",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Jalebi is a crisp Indian sweet made by piping a fermented, lightly tangy flour batter into hot ghee or oil, frying it into spirals and dipping it briefly in warm saffron-cardamom sugar syrup. Serve fresh for the best contrast between the crisp exterior and syrupy center."
   },
   {
     "id": 438,
@@ -343,7 +376,8 @@
     "file": "data/indian/kulfi.json",
     "image": "assets/images/indian/kulfi.jpg",
     "time": "8 hr 45 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Kulfi is a traditional Indian frozen milk dessert made by reducing full-fat milk and enriching it with condensed milk, cream, cardamom and saffron. Chopped pistachios and almonds add texture; optional mango or rose creates a flavor variation."
   },
   {
     "id": 439,
@@ -352,7 +386,8 @@
     "file": "data/indian/badam-barfi.json",
     "image": "assets/images/indian/badam-barfi.jpg",
     "time": "60 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Badam Barfi is a rich Indian almond fudge made from finely ground blanched almonds cooked with sugar syrup, ghee, saffron and cardamom. The smooth mixture is set in a tray, cut into diamonds and optionally decorated with edible silver leaf and pistachios."
   },
   {
     "id": 440,
@@ -361,7 +396,8 @@
     "file": "data/indian/doodh-barfi.json",
     "image": "assets/images/indian/doodh-barfi.jpg",
     "time": "About 2–3 hr (milk reduction time varies)",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Doodh barfi is a milk-based Indian sweet made by reducing full-fat milk until it forms thick milk solids, then cooking them with sugar, ghee and cardamom before setting into soft squares. The slow reduction takes patience and frequent stirring to prevent scorching. Garnish with nuts or saffron if desired."
   },
   {
     "id": 441,
@@ -370,7 +406,8 @@
     "file": "data/indian/kaju-katli.json",
     "image": "assets/images/indian/kajukatli.jpg",
     "time": "45 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Kaju Katli is a smooth Indian cashew fudge made by cooking finely ground cashews with sugar syrup until the mixture forms a soft dough. It is rolled thin, cut into diamonds and optionally finished with rose or kewra water and edible silver leaf."
   },
   {
     "id": 442,
@@ -379,7 +416,8 @@
     "file": "data/indian/classic-bengali-sandesh.json",
     "image": "assets/images/indian/classic-bengali-sandesh.jpg",
     "time": "60 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Bengali sandesh is a delicate sweet made from fresh chenna gently cooked with sugar until it becomes smooth and mouldable. Cardamom and saffron add fragrance, while pistachios or almonds provide a simple garnish. The mixture should remain moist and tender rather than dry or crumbly."
   },
   {
     "id": 443,
@@ -388,7 +426,8 @@
     "file": "data/indian/kalakand.json",
     "image": "assets/images/indian/kalakand.jpg",
     "time": "90 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Kalakand is a soft, grainy Indian milk cake made by reducing full-fat milk and cooking it with paneer, condensed milk, sugar and ghee. Cardamom and saffron perfume the mixture, which is set in a tray and garnished with nuts and optional edible silver leaf; keep refrigerated."
   },
   {
     "id": 444,
@@ -397,7 +436,8 @@
     "file": "data/indian/besan-barfi.json",
     "image": "assets/images/indian/besan-barfi.jpg",
     "time": "50 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Besan barfi is an Indian gram-flour fudge made by slowly roasting besan in ghee, combining it with sugar syrup and allowing the mixture to set into sliceable pieces. Gentle roasting is essential for a nutty flavour and to remove the raw taste of the flour. Cardamom and nuts provide a simple aromatic finish."
   },
   {
     "id": 445,
@@ -406,7 +446,8 @@
     "file": "data/indian/kopra-paak.json",
     "image": "assets/images/indian/kopra-paak.jpg",
     "time": "2 hr",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Kopra Paak is a rich Indian coconut burfi made by cooking finely grated fresh coconut with khoya, sugar, milk and ghee until the mixture thickens and sets. Saffron and cardamom add fragrance, while chopped nuts and optional edible silver leaf finish the squares."
   },
   {
     "id": 446,
@@ -435,7 +476,8 @@
     "file": "data/indian/gulab-jamun.json",
     "image": "assets/images/indian/gulab-jamun.jpg",
     "time": "2 hr 30 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Gulab jamun are soft khoya-based milk dumplings, gently fried until deep golden and soaked in a warm cardamom-scented sugar syrup. The dough should be soft and handled lightly, and the oil must stay moderate so the centres cook before the outside darkens."
   },
   {
     "id": 449,
@@ -444,7 +486,8 @@
     "file": "data/indian/churma-ladoo.json",
     "image": "assets/images/indian/churmaladoo.jpg",
     "time": "1 hr 30 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Churma ladoo are traditional Rajasthani sweets made by frying or baking firm whole-wheat dough pieces, grinding them into a coarse crumb and binding the mixture with warm ghee and melted jaggery. Roasted nuts and cardamom add flavour. This version uses deep-fried dough and makes about 15 ladoos, depending on size."
   },
   {
     "id": 450,
@@ -453,7 +496,8 @@
     "file": "data/indian/rava-coconut-laddu.json",
     "image": "assets/images/indian/rava-coconut-laddu.jpg",
     "time": "40 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Soft, fragrant Indian laddus made with roasted semolina, fresh coconut, cardamom, cashews, and raisins, bound with warm milk and sugar. These tender sweets are shaped while warm and refrigerated because they contain fresh coconut and milk."
   },
   {
     "id": 451,
@@ -462,7 +506,8 @@
     "file": "data/indian/mysore-pak.json",
     "image": "assets/images/indian/mysore-pak.jpg",
     "time": "40 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Mysore Pak is a classic South Indian sweet made by cooking roasted gram flour with sugar syrup and generous ghee until the mixture turns porous and aromatic. It is set while warm and cut into pieces with a rich, crumbly, melt-in-the-mouth texture."
   },
   {
     "id": 452,
@@ -471,7 +516,8 @@
     "file": "data/indian/gajar-ka-halwa.json",
     "image": "assets/images/indian/gajar-ka-halwa.jpg",
     "time": "1 hr 40 min–2 hr",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Gajar ka halwa is a North Indian carrot dessert slowly cooked with milk, ghee, sugar and khoya, then scented with cardamom and saffron. Red winter carrots are traditional when available, but any sweet, tender carrots work. Serve warm with toasted nuts."
   },
   {
     "id": 453,
@@ -490,7 +536,8 @@
     "file": "data/indian/shahi-tukda.json",
     "image": "assets/images/indian/shahi-tukda.jpg",
     "time": "1 hr",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Shahi Tukda is a rich North Indian dessert of crisp ghee-fried bread soaked briefly in cardamom syrup and topped with creamy rabri made by reducing milk with khoya, saffron, and nuts. Serve warm or chilled."
   },
   {
     "id": 455,
@@ -499,7 +546,8 @@
     "file": "data/indian/medu-vada.json",
     "image": "assets/images/indian/medu-vada.jpg",
     "time": "5 hr",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Medu vada are crisp, doughnut-shaped South Indian fritters made from a fluffy ground urad-dal batter seasoned with ginger, chilies, curry leaves and pepper. The batter should be thick and aerated so the vadas stay light inside. Serve hot with coconut chutney and sambar."
   },
   {
     "id": 456,
@@ -508,7 +556,8 @@
     "file": "data/indian/mint-chutney.json",
     "image": "assets/images/indian/mint-chutney.jpg",
     "time": "10 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Pudina Chutney is a bright green Indian condiment blended from fresh mint and coriander with green chilies, ginger, lemon juice and roasted cumin. A little sugar balances the herbs and acidity; serve with samosas, pakoras, kebabs, sandwiches or grilled foods."
   },
   {
     "id": 457,
@@ -517,7 +566,8 @@
     "file": "data/indian/dhaniya-chutney.json",
     "image": "assets/images/indian/dhaniya-chutney.jpg",
     "time": "15 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Dhaniya Chutney is a fresh coriander condiment blended with green chilies, ginger, lemon juice and roasted cumin. Optional garlic and yogurt add depth or creaminess; serve it with samosas, pakoras, sandwiches, grilled foods and snacks."
   },
   {
     "id": 458,
@@ -536,7 +586,8 @@
     "file": "data/indian/kachumber-salad.json",
     "image": "assets/images/indian/kachumber-salad.jpg",
     "time": "10 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Kachumber is a fresh Indian chopped salad of cucumber, tomato, red onion, coriander and optional green chili. Lemon juice, roasted cumin, chili powder and black salt provide a bright, tangy seasoning; dress just before serving to keep the vegetables crisp."
   },
   {
     "id": 460,
@@ -545,7 +596,8 @@
     "file": "data/indian/mixed-vegetable-salad.json",
     "image": "assets/images/indian/mixed-vegetable-salad.jpg",
     "time": "15 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "A colorful Indian mixed vegetable salad combining cucumber, carrot, tomato, capsicum, peas and optional potato or raw mango. Lemon juice, green chili, roasted cumin, chaat masala and black salt provide a fresh, tangy seasoning; add the dressing just before serving."
   },
   {
     "id": 461,
@@ -564,7 +616,8 @@
     "file": "data/indian/boondi-raita.json",
     "image": "assets/images/indian/boondi-raita.jpg",
     "time": "20 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Boondi raita combines crisp gram-flour pearls with whisked yogurt, roasted cumin, chili and fresh herbs. Add the boondi shortly before serving for a little texture, or soak it briefly first for a softer raita. It is a cooling accompaniment to biryani, pulao and spicy meals."
   },
   {
     "id": 463,
@@ -573,7 +626,8 @@
     "file": "data/indian/fried-green-chili.json",
     "image": "assets/images/indian/fried-green-chili.jpg",
     "time": "40 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Stuffed fried green chilies are a crisp Indian snack made by filling mild long chilies with a savoury mixture, dipping them in gram-flour batter and frying until golden. Choose mild bajji chilies, remove the seeds if you prefer less heat, and let the filling cool before stuffing."
   },
   {
     "id": 464,
@@ -582,7 +636,8 @@
     "file": "data/indian/coconut-chutney.json",
     "image": "assets/images/indian/coconut-chutney.jpg",
     "time": "15 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Fresh coconut chutney is a South Indian accompaniment made by blending grated coconut with roasted chana dal, green chilies, ginger and coriander. A quick mustard-seed, curry-leaf and urad-dal tempering adds aroma; serve with dosa, idli or vada."
   },
   {
     "id": 465,
@@ -591,7 +646,8 @@
     "file": "data/indian/poriyal.json",
     "image": "assets/images/indian/poriyal.jpg",
     "time": "20 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Poriyal is a simple South Indian vegetable side in which blanched beans or other vegetables are tossed with a mustard-seed, urad-dal and curry-leaf tempering. Fresh grated coconut is folded through at the end for a light, fragrant finish."
   },
   {
     "id": 466,
@@ -600,7 +656,8 @@
     "file": "data/indian/poriyal-michelin-style.json",
     "image": "assets/images/indian/poriyal-michelin-style.jpg",
     "time": "25 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "This refined poriyal pairs tender-crisp green beans, baby carrots and bell peppers with a South Indian coconut-oil tempering of mustard, urad dal, chana dal, chilies and curry leaves. Fresh coconut, lime and toasted sesame finish the vegetable side with texture and brightness."
   },
   {
     "id": 467,
@@ -610,7 +667,8 @@
     "image": "assets/images/indian/aloo-matar-bhaji.jpg",
     "time": "40 min",
     "difficulty": "Easy",
-    "servings": 4
+    "servings": 4,
+    "description": "Aloo matar bhaji is a simple Indian potato and green-pea preparation cooked with onion, tomato and everyday spices. This version is relatively dry, with just enough water to soften the potatoes while keeping their shape. Serve with chapati, poori or rice."
   },
   {
     "id": 468,
@@ -620,7 +678,8 @@
     "image": "assets/images/indian/classic-chole.jpg",
     "time": "1 hr",
     "difficulty": "Medium",
-    "servings": 4
+    "servings": 4,
+    "description": "Classic Chole is a North Indian chickpea curry simmered in an aromatic onion-tomato masala with ginger, garlic, cumin, coriander, garam masala and tangy amchur. Serve hot with bhature, puri or steamed basmati rice."
   },
   {
     "id": 469,
@@ -641,7 +700,8 @@
     "image": "assets/images/indian/dal-tadka.jpg",
     "time": "55 min",
     "difficulty": "Easy",
-    "servings": 5
+    "servings": 5,
+    "description": "Dal Tadka combines soft-cooked toor dal, with optional masoor dal, and a spiced onion-tomato tempering of cumin, mustard, garlic, ginger and chilies. A final pour of hot ghee with sliced garlic and Kashmiri chili gives the lentils their fragrant finish."
   },
   {
     "id": 471,
@@ -651,7 +711,8 @@
     "image": "assets/images/indian/dal-makhani.jpg",
     "time": "3 hrs",
     "difficulty": "Medium",
-    "servings": 6
+    "servings": 6,
+    "description": "Dal Makhani is a slow-simmered North Indian preparation of whole black urad dal and kidney beans cooked with an onion-tomato masala, ginger, garlic and spices. Cream, butter and kasuri methi finish the dal with its characteristic rich, velvety texture."
   },
   {
     "id": 472,
@@ -661,7 +722,8 @@
     "image": "assets/images/indian/chana-masala.jpg",
     "time": "1 hr 20 min",
     "difficulty": "Medium",
-    "servings": 4
+    "servings": 4,
+    "description": "Chana masala is a North Indian chickpea curry simmered in an onion, tomato and spice base. Cooking the chickpeas until tender before combining them with the masala gives the gravy time to thicken and absorb flavour. Serve with bhature, roti, puri or rice."
   },
   {
     "id": 473,
@@ -671,7 +733,8 @@
     "image": "assets/images/indian/aloo-dum.jpg",
     "time": "45 min",
     "difficulty": "Medium",
-    "servings": 4
+    "servings": 4,
+    "description": "Aloo dum is a comforting Indian potato curry in which tender potatoes simmer in a spiced onion-and-tomato gravy. This home-style version uses whole spices, ginger, garlic and amchur for a gently tangy finish. Adjust the water to make the gravy thicker for roti or looser for serving with rice."
   },
   {
     "id": 474,
@@ -681,7 +744,8 @@
     "image": "assets/images/indian/dahi-aloo.jpg",
     "time": "40 min",
     "difficulty": "Medium",
-    "servings": 3
+    "servings": 3,
+    "description": "Dahi aloo is a North Indian-style potato curry simmered in a gently spiced yogurt gravy with cumin, ginger, chili and roasted fennel. A little gram-flour slurry helps stabilize the yogurt, while lightly fried potatoes add texture. Serve with roti, naan or rice."
   },
   {
     "id": 475,
@@ -691,7 +755,8 @@
     "image": "assets/images/indian/baingan-bharta.jpg",
     "time": "45 min",
     "difficulty": "Medium",
-    "servings": 4
+    "servings": 4,
+    "description": "Baingan Bharta is a smoky North Indian eggplant dish made by roasting whole eggplants until soft, then mashing the flesh into a spiced onion-tomato masala with green chilies, ginger, garlic and coriander. Serve warm with roti, naan or rice."
   },
   {
     "id": 476,
@@ -701,7 +766,8 @@
     "image": "assets/images/indian/gobi-masala.jpg",
     "time": "40 min",
     "difficulty": "Easy",
-    "servings": 4
+    "servings": 4,
+    "description": "Gobi masala is an Indian cauliflower curry in which lightly sautéed florets are simmered in an onion, tomato and spice gravy. Amchur adds a gentle tang, while garam masala and fresh coriander finish the dish. Serve with roti, naan or rice."
   },
   {
     "id": 477,
@@ -711,7 +777,8 @@
     "image": "assets/images/indian/aloo-gobi.jpg",
     "time": "40 min",
     "difficulty": "Medium",
-    "servings": 4
+    "servings": 4,
+    "description": "Aloo gobi is a classic Indian vegetable dish combining potatoes and cauliflower with turmeric, cumin, coriander and warming spices. This version uses a little water to help the vegetables cook through while keeping the finished dish mostly dry. The cauliflower should be tender but still hold its shape."
   },
   {
     "id": 478,
@@ -721,7 +788,8 @@
     "image": "assets/images/indian/matar-paneer.jpg",
     "time": "45 min",
     "difficulty": "Easy",
-    "servings": 4
+    "servings": 4,
+    "description": "Matar Paneer is a classic North Indian curry made with soft paneer cubes and green peas simmered in a rich, spiced tomato-onion gravy. It is comforting, flavorful, and pairs beautifully with naan, roti, or steamed basmati rice."
   },
   {
     "id": 479,
@@ -731,7 +799,8 @@
     "image": "assets/images/indian/palak-paneer.jpg",
     "time": "40 min",
     "difficulty": "Easy",
-    "servings": 4
+    "servings": 4,
+    "description": "Palak Paneer is an iconic North Indian dish featuring soft paneer cubes simmered in a creamy, vibrant spinach sauce. Fresh spinach, aromatic spices, and a touch of cream or yogurt create a comforting and flavorful curry."
   },
   {
     "id": 480,
@@ -741,7 +810,8 @@
     "image": "assets/images/indian/paneer-butter-masala.jpg",
     "time": "45 min",
     "difficulty": "Easy",
-    "servings": 4
+    "servings": 4,
+    "description": "Paneer Butter Masala is a classic North Indian dish that combines soft paneer cubes with a rich, creamy, mildly spiced tomato-cashew gravy. Butter, cream, and aromatic spices give this curry its signature luxurious flavor."
   },
   {
     "id": 481,
@@ -760,7 +830,8 @@
     "file": "data/indian/vegetable-jhalfrezi.json",
     "image": "assets/images/indian/vegetable-jhalfrezi.jpg",
     "time": "Prep: 20 min | Cooking: 25 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Vegetable jhalfrezi is a lively Indian stir-fry of crisp-tender vegetables tossed in a spiced onion and tomato masala. Bell peppers, carrots, beans and cauliflower provide colour and texture, while a squeeze of lemon brightens the finished dish."
   },
   {
     "id": 483,
@@ -789,7 +860,8 @@
     "file": "data/indian/chicken-curry.json",
     "image": "assets/images/indian/chicken-curry.jpg",
     "time": "1 hr 30 min, plus at least 2 hr marinating",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "This home-style Indian chicken curry combines yogurt-marinated chicken with a slow-cooked onion, tomato and spice base. Bone-in pieces add flavour to the gravy, while a little stock or water helps the chicken simmer until tender. Finish with garam masala and dried fenugreek leaves."
   },
   {
     "id": 486,
@@ -798,7 +870,8 @@
     "file": "data/indian/chicken-tikka-masala.json",
     "image": "assets/images/indian/chicken-tikka-masala.jpg",
     "time": "Prep: 25 min | Marination: 2–3 hr (or overnight) | Cooking: about 45 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Chicken Tikka Masala pairs yogurt-marinated chicken pieces roasted or grilled until lightly charred with a rich tomato-onion gravy finished with cream, butter, garam masala and kasuri methi. Serve hot with naan, roti or basmati rice."
   },
   {
     "id": 487,
@@ -807,7 +880,8 @@
     "file": "data/indian/kori-gassi.json",
     "image": "assets/images/indian/kori-gassi.jpg",
     "time": "Prep: 20 min | Cooking: about 50 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Kori Gassi is a Mangalorean chicken curry with a roasted spice-and-coconut paste made from dried chilies, coriander, cumin, pepper, garlic and ginger. Chicken simmers in the aromatic gravy with curry leaves and tamarind for a rich, tangy coastal-style curry."
   },
   {
     "id": 488,
@@ -816,7 +890,8 @@
     "file": "data/indian/hyderabadi-dum-biryani.json",
     "image": "assets/images/indian/hyderabadi-dum-biryani.jpg",
     "time": "Prep: 40 min | Marination: 2 hr or overnight | Cooking: about 60–75 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Hyderabadi Chicken Dum Biryani layers yogurt-marinated chicken with partially cooked basmati rice, fried onions, fresh mint, coriander and saffron milk. The tightly sealed pot finishes over very low heat so the chicken cooks through and the rice absorbs the aromatic spices."
   },
   {
     "id": 489,
@@ -825,7 +900,8 @@
     "file": "data/indian/chicken-biryani.json",
     "image": "assets/images/indian/chicken-biryani.jpg",
     "time": "Prep: 30 min | Marination: at least 2 hr (up to overnight) | Cooking: about 60 min",
-    "difficulty": "Hard"
+    "difficulty": "Hard",
+    "description": "This layered chicken biryani combines yogurt-marinated bone-in chicken with partially cooked aged basmati rice, whole spices, fried onions, mint, coriander and saffron milk. The layers finish together on dum over low stovetop heat or in a covered oven pot, producing fragrant rice and tender chicken."
   },
   {
     "id": 490,
@@ -834,7 +910,8 @@
     "file": "data/indian/chicken-vindaloo.json",
     "image": "assets/images/indian/chicken-vindaloo.jpg",
     "time": "1 hr 30 min (plus 2–3 hr marination)",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Goan-style chicken vindaloo is a tangy, warmly spiced curry in which vinegar, dried chilies, garlic and whole spices create its distinctive sharp, aromatic sauce. This home-style version uses a vinegar marinade and a freshly ground masala; adjust the vinegar and chili to balance the heat and acidity."
   },
   {
     "id": 491,
@@ -843,7 +920,8 @@
     "file": "data/indian/chicken-tandoori.json",
     "image": "assets/images/indian/chicken-tandoori.jpg",
     "time": "7 hr (includes at least 6 hr marination)",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Tandoori chicken is marinated in thick yogurt, lemon, ginger, garlic and warming spices, then roasted or grilled until tender with charred edges. This home-oven version uses bone-in chicken pieces and Kashmiri chili for colour. Marinate under refrigeration and cook until the thickest pieces are safely done."
   },
   {
     "id": 492,
@@ -852,7 +930,8 @@
     "file": "data/indian/tandoori-chicken.json",
     "image": "assets/images/indian/tandoori-chicken.jpg",
     "time": "8 hr 45 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Tandoori Chicken is a classic North Indian dish featuring chicken marinated in ginger-garlic, Kashmiri chili, hung yogurt, mustard oil, and aromatic spices, then cooked at high heat for a smoky, charred exterior and juicy, flavorful interior."
   },
   {
     "id": 493,
@@ -861,7 +940,8 @@
     "file": "data/indian/pork-vindaloo.json",
     "image": "assets/images/indian/pork-vindaloo.jpg",
     "time": "Prep: 20 min (plus at least 4 hr marination) | Cook: 1 hr 30 min–2 hr",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Pork Vindaloo is one of Goa's most iconic dishes, known for its bold flavors, tangy vinegar marinade, and aromatic spices. Slow-cooked until the pork is tender, this classic curry delivers a perfect balance of heat, acidity, and richness."
   },
   {
     "id": 494,
@@ -880,7 +960,8 @@
     "file": "data/indian/chicken-65.json",
     "image": "assets/images/indian/chicken-65.jpg",
     "time": "About 1 hr 15 min (plus optional 6–8 hr refrigerated marination)",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Chicken 65 is a popular South Indian fried chicken appetizer featuring juicy boneless chicken coated in a spiced yogurt marinade, cornflour, and rice flour for a crisp exterior. A quick tempering of garlic, green chilies, curry leaves, and Kashmiri chili gives it its signature restaurant-style aroma and flavor."
   },
   {
     "id": 496,
@@ -889,7 +970,8 @@
     "file": "data/indian/fish-curry.json",
     "image": "assets/images/indian/fish-curry.jpg",
     "time": "40 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Fish Curry is a comforting Indian-style curry featuring tender white fish simmered in a fragrant masala and creamy coconut milk base. Mustard oil, Kashmiri chili, coriander, cumin, and aromatic spices create a rich, balanced gravy that pairs beautifully with rice or Indian breads."
   },
   {
     "id": 497,
@@ -898,7 +980,8 @@
     "file": "data/indian/special-fish-curry.json",
     "image": "assets/images/indian/special-fish-curry.jpg",
     "time": "Prep: 30 min | Cook: 40 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Special Masala Fish Curry is a rich and flavorful Indian-style curry made with fried fish pieces simmered in a spiced masala gravy. It combines aromatic whole spices, a bold spice paste, and a perfectly balanced curry base for deep restaurant-style taste."
   },
   {
     "id": 498,
@@ -917,7 +1000,8 @@
     "file": "data/indian/nargisi-kofta.json",
     "image": "assets/images/indian/nargisi-kofta.jpg",
     "time": "1 hr 30 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Nargisi Kofta features hard-boiled eggs wrapped in a spiced minced lamb or beef mixture, gently browned and simmered in a rich onion-tomato gravy finished with cream or yogurt. Slice the koftas to reveal the egg center and serve with naan, roti or basmati rice."
   },
   {
     "id": 500,
@@ -926,7 +1010,8 @@
     "file": "data/indian/ragi-mudde.json",
     "image": "assets/images/indian/ragi-mudde.jpg",
     "time": "20 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Ragi mudde are soft, wholesome balls made by cooking finger-millet flour with boiling water until it forms a smooth, firm dough. A staple in Karnataka, they are traditionally eaten with sambar, rasam or a spicy curry. Serve hot while the texture is soft."
   },
   {
     "id": 501,
@@ -935,7 +1020,8 @@
     "file": "data/indian/idli.json",
     "image": "assets/images/indian/idli.jpg",
     "time": "14–18 hr (including soaking and fermentation; varies with room temperature)",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Soft, fluffy, steamed South Indian rice cakes prepared by fermenting rice and urad dal batter. A classic breakfast served with chutney and sambar."
   },
   {
     "id": 502,
@@ -944,7 +1030,8 @@
     "file": "data/indian/idiyappam.json",
     "image": "assets/images/indian/idiyappam.jpg",
     "time": "40 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Idiyappam, also known as string hoppers, are delicate steamed nests made by pressing a soft rice-flour dough into thin strands. They are common in Kerala and Tamil Nadu and are served with coconut milk, vegetable stew or curry. Use finely roasted idiyappam flour for the smoothest strands."
   },
   {
     "id": 503,
@@ -953,7 +1040,8 @@
     "file": "data/indian/goan-sannas.json",
     "image": "assets/images/indian/goan-sannas.jpg",
     "time": "16–20 hr (including rice soaking and fermentation; varies with temperature)",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "fluffy, mildly sweet steamed rice cakes that are a staple in Goan and Mangalorean cuisine."
   },
   {
     "id": 504,
@@ -962,7 +1050,8 @@
     "file": "data/indian/neer-dosa.json",
     "image": "assets/images/indian/neer-dosa.jpg",
     "time": "5–7 hr (including soaking and resting; no fermentation)",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "description": "Neer Dosa is a delicate, lacy South Indian rice crêpe originating from the Mangalorean and Udupi regions. Unlike traditional dosas, it requires no fermentation, making it a quick yet elegant dish that pairs beautifully with chutneys, curries, and coastal specialties."
   },
   {
     "id": 505,
@@ -971,7 +1060,8 @@
     "file": "data/indian/masala-dosa.json",
     "image": "assets/images/indian/masala-dosa.jpg",
     "time": "14–18 hr (including soaking and fermentation; varies with room temperature)",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Masala Dosa is one of South India's most iconic dishes, featuring a crispy fermented rice and lentil crêpe filled with a lightly spiced potato masala. Served with coconut chutney, tomato chutney, and sambar, it is a beloved breakfast and restaurant favorite."
   },
   {
     "id": 506,
@@ -980,7 +1070,8 @@
     "file": "data/indian/dosa.json",
     "image": "assets/images/indian/dosa.jpg",
     "time": "14–18 hr (including soaking and fermentation; varies with room temperature)",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Dosa is a classic South Indian fermented rice and lentil crêpe known for its crisp golden exterior and soft, airy center. Made from naturally fermented batter, it is a staple breakfast and dinner dish traditionally served with sambar and a variety of chutneys."
   },
   {
     "id": 507,
@@ -990,7 +1081,8 @@
     "image": "assets/images/indian/bhature.jpg",
     "time": "2 hr 30 min",
     "difficulty": "Medium",
-    "servings": 4
+    "servings": 4,
+    "description": "Bhature are fluffy, soft, and lightly crisp deep-fried Indian breads made from refined flour, semolina, yogurt, and a leavening mixture. Traditionally served hot with chole, they are a popular North Indian favorite."
   },
   {
     "id": 508,
@@ -1000,7 +1092,8 @@
     "image": "assets/images/indian/chole-bhature.jpg",
     "time": "About 11 hr (includes overnight chickpea soaking and 2 hr dough rest)",
     "difficulty": "Medium",
-    "servings": 4
+    "servings": 4,
+    "description": "Chole Bhature is a beloved North Indian combination of spicy, tangy chickpea curry served with hot, fluffy, deep-fried bhature. Slow-simmered chole is enriched with whole spices, chole masala, and a finishing touch of butter or ghee, while the bhature are made with yogurt-leavened dough for a soft, puffy texture."
   },
   {
     "id": 509,
@@ -1010,7 +1103,8 @@
     "image": "assets/images/indian/aloo-paratha.jpg",
     "time": "50 min",
     "difficulty": "Medium",
-    "servings": 4
+    "servings": 4,
+    "description": "Aloo Paratha is a classic North Indian flatbread stuffed with a flavorful spiced potato filling. Crispy on the outside and soft inside, it is traditionally served with yogurt, pickle, butter, or chai, making it a popular breakfast and comfort meal."
   },
   {
     "id": 510,
@@ -1020,7 +1114,8 @@
     "image": "assets/images/indian/puri-bhaji.jpg",
     "time": "45 min",
     "difficulty": "Easy",
-    "servings": 4
+    "servings": 4,
+    "description": "Puri Bhaji is a classic Indian breakfast featuring crispy, deep-fried whole wheat puris served with a lightly spiced potato curry. Simple, comforting, and satisfying, it is a favorite across many regions of India."
   },
   {
     "id": 511,
@@ -1030,7 +1125,8 @@
     "image": "assets/images/indian/sambar.jpg",
     "time": "50 min",
     "difficulty": "Medium",
-    "servings": 6
+    "servings": 6,
+    "description": "Sambar is a classic South Indian lentil and vegetable stew made with toor dal, tamarind, vegetables, and aromatic spices. It is a staple accompaniment for rice, idli, dosa, vada, and many other South Indian dishes."
   },
   {
     "id": 512,
@@ -1040,7 +1136,8 @@
     "image": "assets/images/indian/curd-rice.jpg",
     "time": "30 min",
     "difficulty": "Easy",
-    "servings": 4
+    "servings": 4,
+    "description": "Curd rice, or thayir sadam, is a comforting South Indian dish of soft cooked rice mixed with fresh yogurt and finished with a tempering of mustard seeds, lentils, chilies and curry leaves. Ginger and optional pomegranate or carrot add freshness and texture. Serve cool or at room temperature after safe chilling."
   },
   {
     "id": 513,
@@ -1050,7 +1147,8 @@
     "image": "assets/images/indian/tomato-rice.jpg",
     "time": "45 min",
     "difficulty": "Easy",
-    "servings": 4
+    "servings": 4,
+    "description": "A South Indian–inspired tomato rice prepared with fragrant basmati rice, aromatic whole spices, and a rich tomato masala. This restaurant-style recipe delivers vibrant flavor with perfectly separate grains."
   },
   {
     "id": 514,
@@ -1060,7 +1158,8 @@
     "image": "assets/images/indian/lemon-rice.jpg",
     "time": "25 min",
     "difficulty": "Easy",
-    "servings": 4
+    "servings": 4,
+    "description": "A classic South Indian rice dish flavored with fresh lemon juice, curry leaves, and a fragrant tempering of spices. Perfect as a light main or a side, often paired with yogurt, pickles, or papad."
   },
   {
     "id": 515,
@@ -1070,7 +1169,8 @@
     "image": "assets/images/indian/kashmiri-pulao.jpg",
     "time": "45 min",
     "difficulty": "Medium",
-    "servings": 4
+    "servings": 4,
+    "description": "A fragrant Kashmiri rice dish prepared with premium basmati rice, aromatic whole spices, saffron, and a royal garnish of fruits and nuts. Perfect for festive meals and special occasions."
   },
   {
     "id": 516,
@@ -1080,7 +1180,8 @@
     "image": "assets/images/indian/vegetable-pulao.jpg",
     "time": "45 min",
     "difficulty": "Easy",
-    "servings": 4
+    "servings": 4,
+    "description": "A fragrant one-pot rice dish made with basmati rice, aromatic whole spices, and colorful mixed vegetables. Light, flavorful, and perfect for everyday meals or festive occasions."
   },
   {
     "id": 517,
@@ -1090,7 +1191,8 @@
     "image": "assets/images/indian/jeera-rice.jpg",
     "time": "40–50 min (including 20–30 min soaking)",
     "difficulty": "Easy",
-    "servings": 4
+    "servings": 4,
+    "description": "A simple yet aromatic Indian rice dish prepared with fragrant basmati rice, cumin seeds, and whole spices. Perfect as an accompaniment to dals, curries, and kebabs."
   },
   {
     "id": 518,
@@ -1100,7 +1202,8 @@
     "image": "assets/images/indian/plain-rice.jpg",
     "time": "45–50 min, including soaking",
     "difficulty": "Easy",
-    "servings": 4
+    "servings": 4,
+    "description": "A simple and fluffy basmati rice recipe that pairs perfectly with curries, dals, and gravies. Lightly scented with optional whole spices for a subtle aroma."
   },
   {
     "id": 519,
@@ -1110,7 +1213,8 @@
     "image": "assets/images/indian/yellow-gravy.jpg",
     "time": "30 min",
     "difficulty": "Easy",
-    "servings": 4
+    "servings": 4,
+    "description": "Yellow Gravy is a classic Indian curry base that uses yogurt and gram flour (besan) to create a rich, tangy, and creamy gravy. This gravy is often used with vegetables or paneer."
   },
   {
     "id": 520,
@@ -1120,7 +1224,8 @@
     "image": "assets/images/indian/south-indian-cbg.jpg",
     "time": "35 min",
     "difficulty": "Easy",
-    "servings": 4
+    "servings": 4,
+    "description": "South Indian coconut-based gravy that works beautifully as a base or accompaniment for Fish Curry, Vegetable Stew, and Prawns. This gravy is creamy, aromatic, and balanced with traditional spices."
   },
   {
     "id": 521,
@@ -1130,7 +1235,8 @@
     "image": "assets/images/indian/white-gravy-for-paneer-or-chicken.jpg",
     "time": "55 min",
     "difficulty": "Medium",
-    "servings": 5
+    "servings": 5,
+    "description": "White Gravy is a rich, creamy curry base made with cashews, onions, cream, and milk. It is perfect for paneer, chicken, kofta, and other mildly spiced Indian dishes."
   },
   {
     "id": 523,
@@ -1140,7 +1246,8 @@
     "image": "assets/images/indian/advanced-kitchen-king-masala.jpg",
     "time": "75 min",
     "difficulty": "Medium",
-    "servings": ""
+    "servings": "",
+    "description": "A fragrant Indian all-purpose spice blend made from gently roasted whole spices and combined with onion, garlic and tomato powders. Use a small amount to season vegetable curries, paneer gravies and other dishes. This quick version assumes the powdered ingredients are already prepared or purchased; making them from fresh ingredients requires separate drying time."
   },
   {
     "id": 524,
@@ -1150,7 +1257,8 @@
     "image": "assets/images/indian/signature-curry-formula.jpg",
     "time": "45–60 min",
     "difficulty": "Medium",
-    "servings": ""
+    "servings": "",
+    "description": "This is a flexible Indian curry template using the prepared Kitchen King masala blend, an onion-tomato base and a choice of vegetables, paneer or chicken. The ingredient quantities provide a starting point; adjust liquid, spice and cooking time to the chosen main ingredient."
   },
   {
     "id": 525,
@@ -1160,7 +1268,8 @@
     "image": "assets/images/indian/balushahi.jpg",
     "time": "90 min",
     "difficulty": "Medium",
-    "servings": ""
+    "servings": "",
+    "description": "Balushahi is a North Indian fried sweet with a crisp, flaky exterior and a tender centre, finished with a light sugar coating. Its characteristic texture comes from a lightly mixed, short dough and slow frying at a controlled temperature. This version uses yogurt and a small amount of raising agents for a gently layered result."
   },
   {
     "id": 526,
