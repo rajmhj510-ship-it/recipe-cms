@@ -176,14 +176,14 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 
 - [ ] `advanced-kitchen-king-masala`
 - [ ] `aloo-chaat`
-- [ ] `aloo-chop`
-- [ ] `aloo-dum`
+- [x] `aloo-chop` — reviewed 2026-12-18
+- [x] `aloo-dum` — reviewed 2026-12-18
 - [ ] `aloo-gobi`
-- [ ] `aloo-matar-bhaji`
+- [x] `aloo-matar-bhaji` — reviewed 2026-12-18
 - [ ] `aloo-paratha`
 - [ ] `aloo-tikki`
 - [ ] `badam-barfi`
-- [ ] `baingan-bharta`
+- [x] `baingan-bharta` — reviewed 2026-12-18
 - [ ] `balushahi`
 - [ ] `bengali-chenna-rasgulla`
 - [ ] `besan-barfi`
@@ -192,12 +192,12 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [ ] `bread-pakoda`
 - [ ] `brown-gravy`
 - [ ] `chana-masala`
-- [ ] `chicken-65`
+- [x] `chicken-65` — reviewed 2026-12-18
 - [ ] `chicken-biryani`
-- [ ] `chicken-boti-kabab`
-- [ ] `chicken-chettinad`
+- [x] `chicken-boti-kabab` — reviewed 2026-12-18
+- [x] `chicken-chettinad` — reviewed 2026-12-18
 - [ ] `chicken-curry`
-- [ ] `chicken-seekh-kabab`
+- [x] `chicken-seekh-kabab` — reviewed 2026-12-18
 - [ ] `chicken-shahi-korma`
 - [ ] `chicken-sorba`
 - [ ] `chicken-tandoori`
@@ -207,20 +207,20 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [ ] `chole-bhature`
 - [ ] `churma-ladoo`
 - [ ] `classic-bengali-sandesh`
-- [ ] `classic-chole`
+- [x] `classic-chole` — reviewed 2026-12-18
 - [ ] `coconut-based-gravy`
-- [ ] `coconut-chutney`
-- [ ] `curd-rice`
-- [ ] `dahi-aloo`
+- [x] `coconut-chutney` — reviewed 2026-12-18
+- [x] `curd-rice` — reviewed 2026-12-18
+- [x] `dahi-aloo` — reviewed 2026-12-18
 - [ ] `dal-makhani`
 - [ ] `dal-tadka`
 - [ ] `dhaniya-chutney`
-- [ ] `doodh-barfi`
+- [x] `doodh-barfi` — reviewed 2026-12-18
 - [ ] `dosa`
 - [ ] `fish-amritsari`
-- [ ] `fish-curry`
-- [ ] `fried-green-chili`
-- [ ] `gajar-ka-halwa`
+- [x] `fish-curry` — reviewed 2026-12-18
+- [x] `fried-green-chili` — reviewed 2026-12-18
+- [x] `gajar-ka-halwa` — reviewed 2026-12-18
 - [ ] `goan-sannas`
 - [ ] `gobi-masala`
 - [ ] `gulab-jamun`
