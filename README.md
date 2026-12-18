@@ -74,7 +74,7 @@ npx tsx scripts/import-recipes.ts --apply
 
 The importer reads only local JSON files from `content/cookbook/data/`. Category index arrays are skipped; individual recipe records are imported. Existing records are skipped rather than overwritten. Each new recipe, its category upsert, ingredient sections/items, and instruction sections/steps are committed in one transaction. A failed recipe is rolled back, counted separately, and causes a non-zero process exit. Imported image URLs are local paths under `/cookbook/images/`.
 
-Always verify that `DATABASE_URL` points to the intended database before running either mode. Review the dry-run output before using `--apply`. The importer is not automatically run during deployment.
+Always verify that `DATABASE_URL` points to the intended database before running either mode. Review the dry-run output before using `--apply`. Production builds run the guarded migration-and-import script after migrations succeed. The local `--apply` command is for manual synchronization only.
 
 ## Deployment
 
