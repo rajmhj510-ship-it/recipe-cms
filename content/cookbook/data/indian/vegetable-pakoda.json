@@ -5,10 +5,10 @@
   "image": "assets/images/indian/vegetable-pakoda.jpg",
   "time": "35 min",
   "difficulty": "Easy",
-  "servings": "Ingredients (Serves ~4) (roughly 18–22 medium-size pakodas)",
+  "servings": "Makes about 18–22 medium pakodas (serves 4)",
   "ingredients": [
     {
-      "title": "For the batter:",
+      "title": "For the Batter",
       "items": [
         "1 cup sifted chickpea flour (besan)",
         "2 tbsp rice flour, for crispiness",
@@ -17,76 +17,84 @@
         "½–1 tsp red chili powder (to taste)",
         "½ tsp garam masala",
         "½ tsp coriander powder",
-        "About ¾ tsp salt, to taste.",
+        "¾ tsp salt, or to taste",
         "1 tsp ginger-garlic paste",
         "1–2 green chilies, finely chopped (optional)",
         "2 tbsp fresh coriander leaves, chopped",
-        "1–2 tbsp water (adjust to make a thick batter)"
+        "1–2 tbsp water, added gradually as needed to make a thick batter"
       ]
     },
     {
-      "title": "Vegetables:",
+      "title": "Vegetables",
       "items": [
         "1 small onion, thinly sliced",
-        "½ cup carrot — julienned or grated",
-        "½ cup cabbage — finely shredded",
-        "½ cup cauliflower florets — small bite-sized pieces",
-        "1 tbsp fresh spinach — optional, chopped for color variation"
+        "½ cup carrot, julienned or grated",
+        "½ cup cabbage, finely shredded",
+        "½ cup cauliflower florets, cut into small bite-sized pieces",
+        "1 tbsp fresh spinach, chopped (optional)"
       ]
     },
     {
-      "title": "For frying:",
+      "title": "For Frying",
       "items": [
         "Neutral oil (mustard oil for traditional flavor, or sunflower or peanut oil), enough for deep-frying"
+      ]
+    },
+    {
+      "title": "For Finishing",
+      "items": [
+        "½ tsp chaat masala, optional, for sprinkling after frying"
       ]
     }
   ],
   "instruction": [
     {
-      "title": "Prep the vegetables",
+      "title": "Prepare the Vegetables",
       "steps": [
-        "Slice onion thin, shred cabbage, julienne carrots, and break cauliflower into small florets. Pat dry if watery — helps crispness."
+        "Slice the onion thinly, shred the cabbage, julienne or grate the carrot, and cut the cauliflower into small florets. Pat the vegetables dry if watery; excess surface moisture makes the batter loose and reduces crispness."
       ]
     },
     {
-      "title": "Make the batter",
+      "title": "Make the Batter",
       "steps": [
-        "In a large mixing bowl, combine chickpea flour, rice flour, ajwain seeds, turmeric, chili powder, garam masala, coriander powder, and salt.",
-        "Add the ginger-garlic paste, chopped green chilies and fresh coriander leaves. Mix thoroughly to distribute them through the flour mixture."
+        "In a large mixing bowl, combine chickpea flour, rice flour, ajwain, turmeric, chili powder, garam masala, coriander powder, and salt.",
+        "Add the ginger-garlic paste, chopped green chilies, and fresh coriander. Mix thoroughly to distribute them through the flour mixture."
       ]
     },
     {
-      "title": "Combine vegetables with batter",
+      "title": "Combine the Vegetables with the Batter",
       "steps": [
-        "Add all vegetables to the dry mix. Toss so they’re coated in the spices before adding water — this makes seasoning even.",
-        "Sprinkle water a little at a time until you have a thick, clinging batter — not runny. The vegetables should be just bound together, not swimming in liquid."
+        "Add all the vegetables to the dry mixture. Toss so they are coated in the spices before adding water.",
+        "Sprinkle the measured water a little at a time until you have a thick, clinging batter. The vegetables should be lightly bound together, not swimming in liquid. If the vegetables release moisture, you may not need all the water."
       ]
     },
     {
-      "title": "Heat the oil",
+      "title": "Heat the Oil",
       "steps": [
         "Heat oil in a deep, heavy pan to about 170–175°C. Keep the pan no more than half full and monitor the temperature; never leave hot oil unattended."
       ]
     },
     {
-      "title": "Fry in small batches",
+      "title": "Fry in Small Batches",
       "steps": [
-        "Take small handfuls of the mixture and drop gently into the oil. Avoid perfect balls — irregular edges give more crunch.",
+        "Take small handfuls of the mixture and carefully drop them into the oil. Avoid forming perfect balls; irregular edges give more crunch.",
         "Fry in small batches, turning occasionally, until the vegetables are tender and the coating is crisp and golden, about 3–5 minutes depending on size. Avoid overcrowding."
       ]
     },
     {
-      "title": "Drain & serve",
+      "title": "Drain and Serve",
       "steps": [
-        "Remove pakodas with a slotted spoon, drain on paper towels. Sprinkle a pinch of chaat masala for extra zing.",
-        "Serve hot with green chutney or tamarind chutney.",
-        "Pair with hot masala chai for a street-food vibe."
+        "Remove the pakodas with a slotted spoon and drain on a rack or paper towels.",
+        "If using, sprinkle lightly with the listed chaat masala while hot.",
+        "Serve hot with green chutney or tamarind chutney."
       ]
     }
   ],
   "chefTips": [
-    "Serve hot with green chutney or tamarind chutney.",
-    "Pair with hot masala chai for a street-food vibe."
+    "Keep the batter thick and add water gradually; vegetables release moisture as they stand.",
+    "Fry in small batches so the oil temperature does not drop sharply.",
+    "Irregular, loosely dropped portions develop crisp edges.",
+    "Serve immediately for the best texture."
   ],
-  "description": "Restaurant-style vegetable pakoda are crisp Indian fritters made with chickpea flour, rice flour, onion, carrot, cabbage, cauliflower and warming spices. A thick, lightly seasoned batter clings to the vegetables before they are fried in small batches until golden and crisp."
+  "description": "Restaurant-style vegetable pakoda are crisp Indian fritters made with chickpea flour, rice flour, onion, carrot, cabbage, cauliflower and warming spices. A thick, lightly seasoned batter clings to the vegetables before they are fried in small batches until golden and crisp. An optional dusting of chaat masala adds a tangy finish."
 }
