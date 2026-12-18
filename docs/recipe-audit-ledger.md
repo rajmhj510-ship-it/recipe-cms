@@ -251,18 +251,18 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [ ] `mulligatawny-soup`
 - [ ] `mutton-rogan-josh`
 - [x] `mysore-pak` — reviewed
-- [ ] `nargisi-kofta`
-- [ ] `neer-dosa`
+- [x] `nargisi-kofta` — reviewed
+- [x] `neer-dosa` — reviewed
 - [ ] `pakoda-onion-base`
 - [ ] `palak-paneer`
 - [ ] `paneer-butter-masala`
-- [ ] `paneer-shami-kebab`
+- [x] `paneer-shami-kebab` — reviewed
 - [ ] `paneer-tikka`
-- [ ] `pani-puri-golgappa`
-- [ ] `pani-puri-masala`
-- [ ] `paya-sorba`
-- [ ] `peda`
-- [ ] `plain-rice`
+- [x] `pani-puri-golgappa` — reviewed
+- [x] `pani-puri-masala` — reviewed
+- [x] `paya-sorba` — reviewed
+- [x] `peda` — reviewed
+- [x] `plain-rice` — reviewed
 - [ ] `poriyal-michelin-style`
 - [ ] `poriyal`
 - [ ] `pork-vindaloo`
