@@ -53,7 +53,7 @@ try {
     ...baseRecipe,
     ingredients: [{ title: "Ingredients", items: ["Salt – 1 tbsp"] }],
   });
-  assert.equal(inconsistentIngredientOrder.status, 0, inconsistentIngredientOrder.stderr);
+  assert.equal(inconsistentIngredientOrder.status, 1, inconsistentIngredientOrder.stderr);
   assert.match(inconsistentIngredientOrder.stderr, /uses name-first formatting/);
   console.log("PASS: ingredient quantity-after-name formatting is flagged for editorial correction.");
 
@@ -61,7 +61,7 @@ try {
     ...baseRecipe,
     ingredients: [{ title: "Ingredients", items: ["Salt 1 tbsp", "Garlic 4–5 cloves"] }],
   });
-  assert.equal(quantityAfterNameWithoutDash.status, 0, quantityAfterNameWithoutDash.stderr);
+  assert.equal(quantityAfterNameWithoutDash.status, 1, quantityAfterNameWithoutDash.stderr);
   assert.match(quantityAfterNameWithoutDash.stderr, /uses name-first formatting/);
   console.log("PASS: name-first quantities without punctuation are flagged.");
 

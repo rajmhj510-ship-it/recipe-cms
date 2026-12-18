@@ -10,6 +10,7 @@ const imageRoot = path.resolve(
 const fix = process.argv.includes("--fix");
 const errors = [];
 const warnings = [];
+const ingredientFormatErrors = [];
 let recipeCount = 0;
 let indexCount = 0;
 let repairedCount = 0;
@@ -89,7 +90,7 @@ function validateIngredientFormatting(recipe, label) {
     if (!section || !Array.isArray(section.items)) return;
     section.items.forEach((item, itemIndex) => {
       if (typeof item === "string" && !quantityFirstLeadIn.test(item.trim()) && !/^water,\s*enough to cover\b/i.test(item.trim()) && !/\b\d+\s*:\s*\d+\b/.test(item.trim()) && (quantityAfterName.test(item.trim()) || amountPhraseAfterName.test(item.trim()))) {
-        warnings.push(
+        ingredientFormatErrors.push(
           `${label}: ingredient ${sectionIndex + 1}.${itemIndex + 1} uses name-first formatting ("${item}"); use quantity-first formatting (for example, "1 tbsp salt").`,
         );
       }
@@ -220,8 +221,14 @@ if (warnings.length) {
 if (fix) console.log(`Automatically repaired ${repairedCount} recipe file(s).`);
 else console.log("Run `npm run cookbook:fix` to save safe automatic repairs.");
 
-if (errors.length) {
-  console.error(`\nCookbook validation found ${errors.length} safety/structure error(s):`);
+if (ingredientFormatErrors.length) {
+  console.error(`\nIngredient formatting failed with ${ingredientFormatErrors.length} issue(s):`);
+  for (const issue of ingredientFormatErrors) console.error(`- ${issue}`);
+  process.exitCode = 1;
+}
+
+if (errors.length || ingredientFormatErrors.length) {
+  console.error(`\nCookbook validation found ${errors.length + ingredientFormatErrors.length} blocking issue(s):`);
   for (const error of errors) console.error(`- ${error}`);
   process.exitCode = 1;
 } else {
