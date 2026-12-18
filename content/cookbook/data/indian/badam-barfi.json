@@ -12,7 +12,7 @@
       "items": [
         "250 g blanched almonds (about 2 cups), peeled",
         "200 g sugar (about 1 cup)",
-        "120 ml water (½ cup)",
+        "120 ml water (½ cup), divided",
         "2 tbsp ghee (clarified butter), plus extra for greasing",
         "A few strands of saffron, soaked in 1 tbsp warm milk",
         "½ tsp ground green cardamom",
@@ -26,14 +26,14 @@
       "title": "Almond Paste",
       "steps": [
         "Soak almonds in hot water for 30 minutes, peel, and pat dry.",
-        "Grind into a smooth paste using as little water as possible (or milk for richness).",
+        "Grind into a smooth paste, adding only 1–2 tbsp from the measured 120 ml water if needed. Reserve the remaining water for the sugar syrup.",
         "Chef’s Tip: For a restaurant-smooth barfi, make sure the almond paste is silky and not grainy. Use a high-speed blender."
       ]
     },
     {
       "title": "Sugar Syrup (Chashni)",
       "steps": [
-        "In a heavy-bottom pan, add sugar and water.",
+        "In a heavy-bottom pan, add the sugar and the remaining measured water.",
         "Cook until the syrup reaches a one-string consistency, approximately 105–110°C. Use a thermometer if available; otherwise cool a tiny drop on a spoon before checking its texture. Never test hot syrup between your fingers."
       ]
     },
@@ -65,7 +65,6 @@
   "chefTips": [
     "Use premium Mamra almonds for best flavor and aroma.",
     "Always cook on medium-low heat to avoid crystallization.",
-    "Adding a hint of rose water at the end gives a royal Mughlai essence.",
     "For a vegan twist, substitute ghee with almond oil."
   ],
   "description": "Badam Barfi is a rich Indian almond fudge made from finely ground blanched almonds cooked with sugar syrup, ghee, saffron and cardamom. The smooth mixture is set in a tray, cut into diamonds and optionally decorated with edible silver leaf and pistachios."
