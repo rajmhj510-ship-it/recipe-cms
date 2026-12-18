@@ -5,7 +5,7 @@
   "image": "assets/images/indian/aloo-chaat.jpg",
   "time": "30 min",
   "difficulty": "Easy",
-  "servings": "Servings: 4",
+  "servings": 4,
   "ingredients": [
     {
       "title": "For the Potatoes",
