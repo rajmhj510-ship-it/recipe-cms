@@ -1,17 +1,110 @@
 {
-  "id":"815","title":"Khao Moo Daeng (Thai Red BBQ Pork with Rice)","description":"Thai red barbecue pork is marinated with five-spice, garlic, soy, honey, and red bean curd, roasted until glazed and tender, then sliced over jasmine rice with a savoury red gravy, cucumber, and hard-cooked egg.","category":"Thai","time":"1 hr 15 min, plus 6–12 hr marinating","difficulty":"Medium","image":"assets/images/thai/khao-moo-daeng.jpg",
-  "ingredients":[
-    {"title":"For the Red BBQ Pork","items":["900 g boneless pork shoulder or pork neck, cut into long strips about 3–4 cm thick","3 tbsp light soy sauce","2 tbsp oyster sauce","2 tbsp hoisin sauce","2 tbsp honey or maltose","1 tbsp red fermented bean curd and 1 tsp of its liquid","1 tbsp Shaoxing wine or dry sherry","2 garlic cloves, minced","1 tsp Chinese five-spice powder","½ tsp white pepper","½ tsp red food colouring, optional"]},
-    {"title":"For the Red Gravy","items":["250 ml unsalted chicken stock","2 tbsp light soy sauce","1 tbsp oyster sauce","1 tbsp hoisin sauce","1 tbsp honey or palm sugar","1 tsp sesame oil","1½ tsp cornstarch mixed with 2 tbsp cold water","A pinch of white pepper"]},
-    {"title":"For Serving","items":["Steamed jasmine rice","½ cucumber, sliced","2 hard-cooked eggs, halved","Chopped cilantro or spring onion","Fresh chilli in vinegar, optional"]}
+  "id": 815,
+  "title": "Khao Moo Daeng (Thai Red BBQ Pork with Rice)",
+  "description": "Thai red barbecue pork is marinated with five-spice, garlic, soy, honey, and red bean curd, roasted until glazed and tender, then sliced over jasmine rice with a savoury red gravy, cucumber, and hard-cooked egg.",
+  "category": "Thai",
+  "time": "1 hr 15 min, plus 6–12 hr marinating",
+  "difficulty": "Medium",
+  "image": "assets/images/thai/khao-moo-daeng.jpg",
+  "ingredients": [
+    {
+      "title": "For the Red BBQ Pork",
+      "items": [
+        "900 g boneless pork shoulder or pork neck, cut into long strips about 3–4 cm thick",
+        "3 tbsp light soy sauce",
+        "2 tbsp oyster sauce",
+        "2 tbsp hoisin sauce",
+        "2 tbsp honey or maltose",
+        "1 tbsp red fermented bean curd and 1 tsp of its liquid",
+        "1 tbsp Shaoxing wine or dry sherry",
+        "2 garlic cloves, minced",
+        "1 tsp Chinese five-spice powder",
+        "½ tsp white pepper",
+        "½ tsp red food colouring, optional"
+      ]
+    },
+    {
+      "title": "For the Red Gravy",
+      "items": [
+        "250 ml unsalted chicken stock",
+        "2 tbsp light soy sauce",
+        "1 tbsp oyster sauce",
+        "1 tbsp hoisin sauce",
+        "1 tbsp honey or palm sugar",
+        "1 tsp sesame oil",
+        "1½ tsp cornstarch mixed with 2 tbsp cold water",
+        "A pinch of white pepper"
+      ]
+    },
+    {
+      "title": "For Serving",
+      "items": [
+        "Steamed jasmine rice",
+        "½ cucumber, sliced",
+        "2 hard-cooked eggs, halved",
+        "Chopped cilantro or spring onion",
+        "Fresh chilli in vinegar, optional"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Marinate the Pork","steps":["Mix the soy sauce, oyster sauce, hoisin, honey, red fermented bean curd and its liquid, wine, garlic, five-spice, white pepper, and food colouring if using. Reserve 2 tablespoons of this clean marinade for basting before adding the pork.","Rub the marinade over the pork strips, cover, and refrigerate for 6–12 hours."]},
-    {"title":"Roast the Pork","steps":["Heat the oven to 180°C (350°F).","Place the pork on a rack over a foil-lined roasting tray. Discard the marinade that touched the raw pork.","Roast for about 25–35 minutes, turning and brushing with the reserved clean marinade. If no clean marinade was reserved, use a little honey mixed with water instead.","Check the thickest part of the pork with a food thermometer. Whole pork should reach 63°C (145°F), followed by a 3-minute rest. Continue roasting in 5-minute intervals if needed.","Rest the pork on a clean board for at least 3 minutes before slicing."]},
-    {"title":"Make the Red Gravy","steps":["Combine the chicken stock, soy sauce, oyster sauce, hoisin, honey, sesame oil, and white pepper in a saucepan.","Bring to a gentle simmer and cook for 2–3 minutes.","Whisk the cornstarch slurry again and add gradually, stirring until the gravy is glossy and lightly thickened.","Taste and adjust the seasoning."]},
-    {"title":"Prepare the Accompaniments","steps":["Cook the jasmine rice and keep it hot.","Hard-cook the eggs until the whites and yolks are set, then peel and halve.","Slice the cucumber and prepare the cilantro or spring onion."]},
-    {"title":"Plate and Serve","steps":["Slice the rested pork across the grain into thin pieces.","Spoon jasmine rice onto each plate and arrange the pork alongside or over the rice.","Ladle the red gravy over the pork and rice.","Add cucumber, egg halves, and fresh herbs. Serve immediately."]}
+  "instruction": [
+    {
+      "title": "Marinate the Pork",
+      "steps": [
+        "Mix the soy sauce, oyster sauce, hoisin, honey, red fermented bean curd and its liquid, wine, garlic, five-spice, white pepper, and food colouring if using. Reserve 2 tablespoons of this clean marinade for basting before adding the pork.",
+        "Rub the marinade over the pork strips, cover, and refrigerate for 6–12 hours."
+      ]
+    },
+    {
+      "title": "Roast the Pork",
+      "steps": [
+        "Heat the oven to 180°C (350°F).",
+        "Place the pork on a rack over a foil-lined roasting tray. Discard the marinade that touched the raw pork.",
+        "Roast for about 25–35 minutes, turning and brushing with the reserved clean marinade. If no clean marinade was reserved, use a little honey mixed with water instead.",
+        "Check the thickest part of the pork with a food thermometer. Whole pork should reach 63°C (145°F), followed by a 3-minute rest. Continue roasting in 5-minute intervals if needed.",
+        "Rest the pork on a clean board for at least 3 minutes before slicing."
+      ]
+    },
+    {
+      "title": "Make the Red Gravy",
+      "steps": [
+        "Combine the chicken stock, soy sauce, oyster sauce, hoisin, honey, sesame oil, and white pepper in a saucepan.",
+        "Bring to a gentle simmer and cook for 2–3 minutes.",
+        "Whisk the cornstarch slurry again and add gradually, stirring until the gravy is glossy and lightly thickened.",
+        "Taste and adjust the seasoning."
+      ]
+    },
+    {
+      "title": "Prepare the Accompaniments",
+      "steps": [
+        "Cook the jasmine rice and keep it hot.",
+        "Hard-cook the eggs until the whites and yolks are set, then peel and halve.",
+        "Slice the cucumber and prepare the cilantro or spring onion."
+      ]
+    },
+    {
+      "title": "Plate and Serve",
+      "steps": [
+        "Slice the rested pork across the grain into thin pieces.",
+        "Spoon jasmine rice onto each plate and arrange the pork alongside or over the rice.",
+        "Ladle the red gravy over the pork and rice.",
+        "Add cucumber, egg halves, and fresh herbs. Serve immediately."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve over steamed jasmine rice with red gravy.","Add cucumber slices and hard-cooked egg for a traditional-style plate.","Offer chilli vinegar or pickled vegetables on the side."]},
-  "chefTips":["Cut the pork into even strips so it cooks at a similar rate.","Keep the pork refrigerated during marinating and never brush it with marinade that has touched raw pork.","Use a thermometer to confirm 63°C (145°F), followed by a 3-minute rest, for whole pork cuts.","Allow the pork to rest before slicing so the juices settle.","Hard-cooked eggs are a safer option than runny eggs for a shared meal."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve over steamed jasmine rice with red gravy.",
+      "Add cucumber slices and hard-cooked egg for a traditional-style plate.",
+      "Offer chilli vinegar or pickled vegetables on the side."
+    ]
+  },
+  "chefTips": [
+    "Cut the pork into even strips so it cooks at a similar rate.",
+    "Keep the pork refrigerated during marinating and never brush it with marinade that has touched raw pork.",
+    "Use a thermometer to confirm 63°C (145°F), followed by a 3-minute rest, for whole pork cuts.",
+    "Allow the pork to rest before slicing so the juices settle.",
+    "Hard-cooked eggs are a safer option than runny eggs for a shared meal."
+  ]
 }

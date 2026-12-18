@@ -1,17 +1,95 @@
 {
-  "id":811,"title":"Tofu Larb (Thai Isan-Style Herb Salad)","description":"A plant-based take on northeastern Thai larb, made with golden crumbled tofu, toasted rice powder, lime, chilli, shallots, mint, and cilantro. Serve warm or at room temperature with crisp lettuce, cabbage, cucumber, and sticky rice.","category":"Thai","time":"25 min","difficulty":"Easy","image":"assets/images/thai/tofu-larb.jpg",
-  "ingredients":[
-    {"title":"For the Tofu and Dressing","items":["400 g firm tofu, drained and crumbled","1 tbsp neutral oil","1 tbsp toasted rice powder (khao khua)","1–2 tsp roasted chilli flakes, to taste","2 tbsp fresh lime juice","1½ tbsp fish sauce, or light soy sauce for a vegan version","1 tsp palm sugar, optional"]},
-    {"title":"For the Herbs and Aromatics","items":["2 small shallots, thinly sliced","2 spring onions, finely sliced","½ cup fresh mint leaves","¼ cup fresh cilantro, roughly chopped","A few Thai basil or culantro leaves, optional"]},
-    {"title":"For Serving","items":["Crisp lettuce or cabbage leaves","Cucumber slices","Long beans, cut into short lengths","Warm sticky rice"]}
+  "id": 811,
+  "title": "Tofu Larb (Thai Isan-Style Herb Salad)",
+  "description": "A plant-based take on northeastern Thai larb, made with golden crumbled tofu, toasted rice powder, lime, chilli, shallots, mint, and cilantro. Serve warm or at room temperature with crisp lettuce, cabbage, cucumber, and sticky rice.",
+  "category": "Thai",
+  "time": "25 min",
+  "difficulty": "Easy",
+  "image": "assets/images/thai/tofu-larb.jpg",
+  "ingredients": [
+    {
+      "title": "For the Tofu and Dressing",
+      "items": [
+        "400 g firm tofu, drained and crumbled",
+        "1 tbsp neutral oil",
+        "1 tbsp toasted rice powder (khao khua)",
+        "1–2 tsp roasted chilli flakes, to taste",
+        "2 tbsp fresh lime juice",
+        "1½ tbsp fish sauce, or light soy sauce for a vegan version",
+        "1 tsp palm sugar, optional"
+      ]
+    },
+    {
+      "title": "For the Herbs and Aromatics",
+      "items": [
+        "2 small shallots, thinly sliced",
+        "2 spring onions, finely sliced",
+        "½ cup fresh mint leaves",
+        "¼ cup fresh cilantro, roughly chopped",
+        "A few Thai basil or culantro leaves, optional"
+      ]
+    },
+    {
+      "title": "For Serving",
+      "items": [
+        "Crisp lettuce or cabbage leaves",
+        "Cucumber slices",
+        "Long beans, cut into short lengths",
+        "Warm sticky rice"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Prepare the Tofu","steps":["Drain the tofu and press gently between clean towels to remove excess moisture.","Crumble into small irregular pieces similar to minced meat."]},
-    {"title":"Brown the Tofu","steps":["Heat the oil in a wok or skillet over medium-high heat.","Add the tofu and cook for 6–8 minutes, stirring occasionally, until lightly golden and some edges are crisp.","Remove from the heat and allow to cool for a minute."]},
-    {"title":"Season the Larb","steps":["While the tofu is still warm, add the toasted rice powder, chilli flakes, lime juice, fish sauce or soy sauce, and palm sugar if using.","Toss gently until evenly coated. Taste and adjust the balance of sour, salty, and heat."]},
-    {"title":"Add Herbs and Aromatics","steps":["Fold in the shallots, spring onions, mint, cilantro, and Thai basil or culantro if using.","Toss lightly so the herbs remain fresh and fragrant."]},
-    {"title":"Serve","steps":["Transfer to a serving platter.","Arrange lettuce, cabbage, cucumber, and long beans around the larb.","Serve immediately with warm sticky rice."]}
+  "instruction": [
+    {
+      "title": "Prepare the Tofu",
+      "steps": [
+        "Drain the tofu and press gently between clean towels to remove excess moisture.",
+        "Crumble into small irregular pieces similar to minced meat."
+      ]
+    },
+    {
+      "title": "Brown the Tofu",
+      "steps": [
+        "Heat the oil in a wok or skillet over medium-high heat.",
+        "Add the tofu and cook for 6–8 minutes, stirring occasionally, until lightly golden and some edges are crisp.",
+        "Remove from the heat and allow to cool for a minute."
+      ]
+    },
+    {
+      "title": "Season the Larb",
+      "steps": [
+        "While the tofu is still warm, add the toasted rice powder, chilli flakes, lime juice, fish sauce or soy sauce, and palm sugar if using.",
+        "Toss gently until evenly coated. Taste and adjust the balance of sour, salty, and heat."
+      ]
+    },
+    {
+      "title": "Add Herbs and Aromatics",
+      "steps": [
+        "Fold in the shallots, spring onions, mint, cilantro, and Thai basil or culantro if using.",
+        "Toss lightly so the herbs remain fresh and fragrant."
+      ]
+    },
+    {
+      "title": "Serve",
+      "steps": [
+        "Transfer to a serving platter.",
+        "Arrange lettuce, cabbage, cucumber, and long beans around the larb.",
+        "Serve immediately with warm sticky rice."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve in lettuce or cabbage leaves as wraps.","Pair with warm sticky rice, cucumber, and long beans.","Garnish with extra toasted rice powder and fresh herbs."]},
-  "chefTips":["Toast uncooked sticky rice in a dry pan until golden, then grind coarsely for homemade khao khua.","Start with 1 teaspoon of chilli and add more to taste; 2 tablespoons would be excessively hot for most diners.","Add fresh herbs at the end to preserve their aroma.","For a vegan version, use light soy sauce instead of fish sauce and check that the other ingredients are plant-based."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve in lettuce or cabbage leaves as wraps.",
+      "Pair with warm sticky rice, cucumber, and long beans.",
+      "Garnish with extra toasted rice powder and fresh herbs."
+    ]
+  },
+  "chefTips": [
+    "Toast uncooked sticky rice in a dry pan until golden, then grind coarsely for homemade khao khua.",
+    "Start with 1 teaspoon of chilli and add more to taste; 2 tablespoons would be excessively hot for most diners.",
+    "Add fresh herbs at the end to preserve their aroma.",
+    "For a vegan version, use light soy sauce instead of fish sauce and check that the other ingredients are plant-based."
+  ]
 }

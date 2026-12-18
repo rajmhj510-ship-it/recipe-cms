@@ -1,18 +1,104 @@
 {
-  "id":"805","title":"Tom Yum Gai (Thai Spicy and Sour Chicken Soup)","description":"A bold Thai chicken soup infused with lemongrass, galangal, makrut lime leaves, shallots, and fresh chillies, then seasoned with fish sauce and lime. Add Thai chilli jam and a little evaporated milk for the creamy Nam Khon variation.","category":"Thai","time":"35 min","difficulty":"Medium","image":"assets/images/thai/tom-yam-kai.jpg",
-  "ingredients":[
-    {"title":"For the Aromatics","items":["3 lemongrass stalks, trimmed, bruised, and cut into short pieces","5 slices fresh galangal","5–6 makrut lime leaves, torn","3–5 Thai bird's-eye chillies, bruised, to taste","2 coriander roots or a small handful of coriander stems, optional","2–3 small shallots, peeled and halved"]},
-    {"title":"For the Soup Base","items":["500 ml low-sodium chicken stock","250 ml water","200–250 g boneless, skinless chicken thigh, cut into bite-size pieces","150 g straw or oyster mushrooms, halved"]},
-    {"title":"For Seasoning","items":["2 tbsp fish sauce, or to taste","2 tbsp fresh lime juice, to taste","1 tsp palm or brown sugar, optional","1 tbsp Thai chilli paste (nam prik pao), optional for Tom Yum Nam Khon","2–3 tbsp evaporated milk or coconut milk, optional for the creamy variation"]},
-    {"title":"For Garnish","items":["A handful of chopped fresh cilantro","Lime wedges","Thinly sliced red chilli, optional"]}
+  "id": 805,
+  "title": "Tom Yum Gai (Thai Spicy and Sour Chicken Soup)",
+  "description": "A bold Thai chicken soup infused with lemongrass, galangal, makrut lime leaves, shallots, and fresh chillies, then seasoned with fish sauce and lime. Add Thai chilli jam and a little evaporated milk for the creamy Nam Khon variation.",
+  "category": "Thai",
+  "time": "35 min",
+  "difficulty": "Medium",
+  "image": "assets/images/thai/tom-yam-kai.jpg",
+  "ingredients": [
+    {
+      "title": "For the Aromatics",
+      "items": [
+        "3 lemongrass stalks, trimmed, bruised, and cut into short pieces",
+        "5 slices fresh galangal",
+        "5–6 makrut lime leaves, torn",
+        "3–5 Thai bird's-eye chillies, bruised, to taste",
+        "2 coriander roots or a small handful of coriander stems, optional",
+        "2–3 small shallots, peeled and halved"
+      ]
+    },
+    {
+      "title": "For the Soup Base",
+      "items": [
+        "500 ml low-sodium chicken stock",
+        "250 ml water",
+        "200–250 g boneless, skinless chicken thigh, cut into bite-size pieces",
+        "150 g straw or oyster mushrooms, halved"
+      ]
+    },
+    {
+      "title": "For Seasoning",
+      "items": [
+        "2 tbsp fish sauce, or to taste",
+        "2 tbsp fresh lime juice, to taste",
+        "1 tsp palm or brown sugar, optional",
+        "1 tbsp Thai chilli paste (nam prik pao), optional for Tom Yum Nam Khon",
+        "2–3 tbsp evaporated milk or coconut milk, optional for the creamy variation"
+      ]
+    },
+    {
+      "title": "For Garnish",
+      "items": [
+        "A handful of chopped fresh cilantro",
+        "Lime wedges",
+        "Thinly sliced red chilli, optional"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Infuse the Broth","steps":["Combine the chicken stock and water in a saucepan.","Add the lemongrass, galangal, makrut lime leaves, coriander roots if using, and shallots.","Bring to a gentle boil, then simmer for 5–7 minutes to infuse the aromatics."]},
-    {"title":"Cook the Chicken","steps":["Add the chicken pieces and simmer gently for about 5–7 minutes, depending on their size.","Check the thickest pieces with a food thermometer; chicken must reach 74°C (165°F). Skim any foam from the surface if a clearer broth is desired."]},
-    {"title":"Add the Mushrooms and Chillies","steps":["Add the mushrooms and bruised bird's-eye chillies.","Simmer for another 3–4 minutes until the mushrooms are tender."]},
-    {"title":"Season the Soup","steps":["Remove the pot from the heat.","Stir in the fish sauce, lime juice, and palm sugar if using.","For Tom Yum Nam Khon, stir in the Thai chilli paste and evaporated milk or coconut milk.","Taste and adjust the sour, salty, spicy, and lightly sweet balance."]},
-    {"title":"Serve","steps":["Remove large lemongrass, galangal, and lime-leaf pieces if desired.","Ladle into bowls and garnish with cilantro and lime wedges.","Serve hot with jasmine rice or as a starter."]}
+  "instruction": [
+    {
+      "title": "Infuse the Broth",
+      "steps": [
+        "Combine the chicken stock and water in a saucepan.",
+        "Add the lemongrass, galangal, makrut lime leaves, coriander roots if using, and shallots.",
+        "Bring to a gentle boil, then simmer for 5–7 minutes to infuse the aromatics."
+      ]
+    },
+    {
+      "title": "Cook the Chicken",
+      "steps": [
+        "Add the chicken pieces and simmer gently for about 5–7 minutes, depending on their size.",
+        "Check the thickest pieces with a food thermometer; chicken must reach 74°C (165°F). Skim any foam from the surface if a clearer broth is desired."
+      ]
+    },
+    {
+      "title": "Add the Mushrooms and Chillies",
+      "steps": [
+        "Add the mushrooms and bruised bird's-eye chillies.",
+        "Simmer for another 3–4 minutes until the mushrooms are tender."
+      ]
+    },
+    {
+      "title": "Season the Soup",
+      "steps": [
+        "Remove the pot from the heat.",
+        "Stir in the fish sauce, lime juice, and palm sugar if using.",
+        "For Tom Yum Nam Khon, stir in the Thai chilli paste and evaporated milk or coconut milk.",
+        "Taste and adjust the sour, salty, spicy, and lightly sweet balance."
+      ]
+    },
+    {
+      "title": "Serve",
+      "steps": [
+        "Remove large lemongrass, galangal, and lime-leaf pieces if desired.",
+        "Ladle into bowls and garnish with cilantro and lime wedges.",
+        "Serve hot with jasmine rice or as a starter."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve hot with jasmine rice.","Enjoy as a starter before a Thai meal.","Offer extra lime wedges and chilli at the table."]},
-  "chefTips":["Tom Yum should balance sour, salty, spicy, and lightly sweet flavours; adjust gradually.","Add lime juice after removing the soup from the heat for a fresher flavour.","Cook chicken to 74°C (165°F) and avoid overcooking it.","Use fresh lemongrass, galangal, and makrut lime leaves for the most aromatic broth."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with jasmine rice.",
+      "Enjoy as a starter before a Thai meal.",
+      "Offer extra lime wedges and chilli at the table."
+    ]
+  },
+  "chefTips": [
+    "Tom Yum should balance sour, salty, spicy, and lightly sweet flavours; adjust gradually.",
+    "Add lime juice after removing the soup from the heat for a fresher flavour.",
+    "Cook chicken to 74°C (165°F) and avoid overcooking it.",
+    "Use fresh lemongrass, galangal, and makrut lime leaves for the most aromatic broth."
+  ]
 }

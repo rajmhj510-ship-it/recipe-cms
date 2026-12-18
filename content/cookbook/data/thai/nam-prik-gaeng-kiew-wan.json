@@ -1,17 +1,92 @@
 {
-  "id":"803","title":"Green Curry Paste (Nam Prik Gaeng Kiew Wan)","description":"A fragrant Thai green curry paste made with fresh green chillies, lemongrass, galangal, coriander root, shallots, garlic, toasted spices, and shrimp paste. Use it as the base for Thai green chicken, seafood, tofu, or vegetable curry.","category":"Thai","time":"35 min","difficulty":"Medium","image":"assets/images/thai/nam-prik-gaeng-kiew-wan.jpg",
-  "ingredients":[
-    {"title":"For the Toasted Spices","items":["1 tsp coriander seeds","1 tsp cumin seeds","½ tsp white peppercorns"]},
-    {"title":"For the Fresh Aromatics","items":["10–12 fresh green Thai chillies, adjusted to heat preference","3–4 mild green chillies, such as jalapeño, for colour and body","1 tbsp chopped coriander root or lower stems","1 stalk lemongrass, tender inner part only, finely sliced","1 tbsp chopped fresh galangal","2 garlic cloves","2–3 small shallots","1 tsp finely grated kaffir lime zest or finely minced makrut lime leaf","1 tbsp Thai sweet basil leaves, optional"]},
-    {"title":"For Seasoning","items":["½ tsp shrimp paste, or 1 tsp white miso for a vegetarian variation","½ tsp fine salt"]}
+  "id": 803,
+  "title": "Green Curry Paste (Nam Prik Gaeng Kiew Wan)",
+  "description": "A fragrant Thai green curry paste made with fresh green chillies, lemongrass, galangal, coriander root, shallots, garlic, toasted spices, and shrimp paste. Use it as the base for Thai green chicken, seafood, tofu, or vegetable curry.",
+  "category": "Thai",
+  "time": "35 min",
+  "difficulty": "Medium",
+  "image": "assets/images/thai/nam-prik-gaeng-kiew-wan.jpg",
+  "ingredients": [
+    {
+      "title": "For the Toasted Spices",
+      "items": [
+        "1 tsp coriander seeds",
+        "1 tsp cumin seeds",
+        "½ tsp white peppercorns"
+      ]
+    },
+    {
+      "title": "For the Fresh Aromatics",
+      "items": [
+        "10–12 fresh green Thai chillies, adjusted to heat preference",
+        "3–4 mild green chillies, such as jalapeño, for colour and body",
+        "1 tbsp chopped coriander root or lower stems",
+        "1 stalk lemongrass, tender inner part only, finely sliced",
+        "1 tbsp chopped fresh galangal",
+        "2 garlic cloves",
+        "2–3 small shallots",
+        "1 tsp finely grated kaffir lime zest or finely minced makrut lime leaf",
+        "1 tbsp Thai sweet basil leaves, optional"
+      ]
+    },
+    {
+      "title": "For Seasoning",
+      "items": [
+        "½ tsp shrimp paste, or 1 tsp white miso for a vegetarian variation",
+        "½ tsp fine salt"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Toast and Grind the Spices","steps":["Toast the coriander seeds, cumin seeds, and white peppercorns in a dry skillet over low heat for 1–2 minutes until fragrant.","Cool completely and grind to a fine powder."]},
-    {"title":"Prepare the Chillies","steps":["Remove the stems from the green chillies. Remove some seeds and membranes if you prefer a milder paste.","Chop the chillies into smaller pieces so they are easier to pound or blend."]},
-    {"title":"Pound the Fresh Aromatics","steps":["Pound the lemongrass, galangal, coriander root, garlic, shallots, lime zest or leaf, and salt in a mortar until finely broken down.","Add the chillies and continue pounding until a thick paste forms."]},
-    {"title":"Finish the Curry Paste","steps":["Add the ground spices, shrimp paste or miso, and Thai basil if using.","Pound until the paste is uniform and aromatic. If using a food processor, scrape down the sides and pulse in short bursts.","Avoid adding much water; if a small amount is needed for blending, use the paste promptly or freeze it."]},
-    {"title":"Store","steps":["Transfer to a clean, dry airtight container.","Refrigerate and use within 4–5 days, or freeze in tablespoon portions for up to 3 months."]}
+  "instruction": [
+    {
+      "title": "Toast and Grind the Spices",
+      "steps": [
+        "Toast the coriander seeds, cumin seeds, and white peppercorns in a dry skillet over low heat for 1–2 minutes until fragrant.",
+        "Cool completely and grind to a fine powder."
+      ]
+    },
+    {
+      "title": "Prepare the Chillies",
+      "steps": [
+        "Remove the stems from the green chillies. Remove some seeds and membranes if you prefer a milder paste.",
+        "Chop the chillies into smaller pieces so they are easier to pound or blend."
+      ]
+    },
+    {
+      "title": "Pound the Fresh Aromatics",
+      "steps": [
+        "Pound the lemongrass, galangal, coriander root, garlic, shallots, lime zest or leaf, and salt in a mortar until finely broken down.",
+        "Add the chillies and continue pounding until a thick paste forms."
+      ]
+    },
+    {
+      "title": "Finish the Curry Paste",
+      "steps": [
+        "Add the ground spices, shrimp paste or miso, and Thai basil if using.",
+        "Pound until the paste is uniform and aromatic. If using a food processor, scrape down the sides and pulse in short bursts.",
+        "Avoid adding much water; if a small amount is needed for blending, use the paste promptly or freeze it."
+      ]
+    },
+    {
+      "title": "Store",
+      "steps": [
+        "Transfer to a clean, dry airtight container.",
+        "Refrigerate and use within 4–5 days, or freeze in tablespoon portions for up to 3 months."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"How to Use the Paste","items":["Use 2–3 tablespoons as the base for Thai green curry.","Cook briefly in coconut cream before adding stock, protein, and vegetables.","Use with chicken, prawns, tofu, or seasonal vegetables."]},
-  "chefTips":["Fresh green chillies and herbs give the paste its colour and aroma.","Toast spices gently; burnt spices can make the paste bitter.","Pounding in stages helps create a smoother paste than adding everything at once.","Shrimp paste is salty, so season the finished curry after adding fish sauce or other salty ingredients."]
+  "servingSuggestions": {
+    "title": "How to Use the Paste",
+    "items": [
+      "Use 2–3 tablespoons as the base for Thai green curry.",
+      "Cook briefly in coconut cream before adding stock, protein, and vegetables.",
+      "Use with chicken, prawns, tofu, or seasonal vegetables."
+    ]
+  },
+  "chefTips": [
+    "Fresh green chillies and herbs give the paste its colour and aroma.",
+    "Toast spices gently; burnt spices can make the paste bitter.",
+    "Pounding in stages helps create a smoother paste than adding everything at once.",
+    "Shrimp paste is salty, so season the finished curry after adding fish sauce or other salty ingredients."
+  ]
 }

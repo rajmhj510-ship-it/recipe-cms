@@ -1,16 +1,89 @@
 {
-  "id":"802","title":"Thai Yellow Curry Paste (Nam Prik Gaeng Garee)","description":"A fragrant Thai yellow curry paste made with dried red chillies, lemongrass, galangal, shallots, garlic, warm spices, turmeric, and a little shrimp paste. Use it as the flavour base for Thai yellow chicken curry, seafood curry, or vegetable curry.","category":"Thai","time":"35 min","difficulty":"Medium","image":"assets/images/thai/gaeng-garee.jpg",
-  "ingredients":[
-    {"title":"For the Dried Chilli and Spice Base","items":["6–8 dried mild red chillies, stems and seeds removed","1 tsp coriander seeds","1 tsp cumin seeds","½ tsp white peppercorns","½ tsp ground turmeric","½ tsp ground cardamom","¼ tsp ground cinnamon","1 tsp mild curry powder, optional"]},
-    {"title":"For the Fresh Aromatics","items":["2 tbsp finely chopped lemongrass, tender inner part","1 tbsp finely chopped galangal","1 tbsp finely chopped shallots","1 tbsp finely chopped garlic","1 tsp finely grated kaffir lime zest or finely minced lime leaf","1 tsp shrimp paste","½ tsp fine salt"]}
+  "id": 802,
+  "title": "Thai Yellow Curry Paste (Nam Prik Gaeng Garee)",
+  "description": "A fragrant Thai yellow curry paste made with dried red chillies, lemongrass, galangal, shallots, garlic, warm spices, turmeric, and a little shrimp paste. Use it as the flavour base for Thai yellow chicken curry, seafood curry, or vegetable curry.",
+  "category": "Thai",
+  "time": "35 min",
+  "difficulty": "Medium",
+  "image": "assets/images/thai/gaeng-garee.jpg",
+  "ingredients": [
+    {
+      "title": "For the Dried Chilli and Spice Base",
+      "items": [
+        "6–8 dried mild red chillies, stems and seeds removed",
+        "1 tsp coriander seeds",
+        "1 tsp cumin seeds",
+        "½ tsp white peppercorns",
+        "½ tsp ground turmeric",
+        "½ tsp ground cardamom",
+        "¼ tsp ground cinnamon",
+        "1 tsp mild curry powder, optional"
+      ]
+    },
+    {
+      "title": "For the Fresh Aromatics",
+      "items": [
+        "2 tbsp finely chopped lemongrass, tender inner part",
+        "1 tbsp finely chopped galangal",
+        "1 tbsp finely chopped shallots",
+        "1 tbsp finely chopped garlic",
+        "1 tsp finely grated kaffir lime zest or finely minced lime leaf",
+        "1 tsp shrimp paste",
+        "½ tsp fine salt"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Soften the Dried Chillies","steps":["Place the dried chillies in a heatproof bowl and cover with hot water.","Soak for 15–20 minutes until softened, then drain well and pat dry."]},
-    {"title":"Toast the Whole Spices","steps":["Toast the coriander seeds, cumin seeds, and white peppercorns in a dry skillet over low heat for 1–2 minutes until fragrant.","Cool completely, then grind to a fine powder using a spice grinder or mortar and pestle."]},
-    {"title":"Pound the Aromatics","steps":["Pound the lemongrass, galangal, shallots, garlic, lime zest or leaf, and salt in a mortar until finely broken down.","Add the softened chillies and continue pounding until a thick paste forms."]},
-    {"title":"Finish the Curry Paste","steps":["Add the ground spices, turmeric, cardamom, cinnamon, and curry powder if using.","Pound until the mixture is uniform and aromatic.","Add the shrimp paste last and pound until fully incorporated.","Taste only a tiny cooked sample if needed; raw curry paste is not intended to be eaten uncooked."]},
-    {"title":"Store","steps":["Transfer the paste to a clean airtight jar.","Refrigerate and use within 5 days, or freeze in tablespoon portions for up to 3 months."]}
+  "instruction": [
+    {
+      "title": "Soften the Dried Chillies",
+      "steps": [
+        "Place the dried chillies in a heatproof bowl and cover with hot water.",
+        "Soak for 15–20 minutes until softened, then drain well and pat dry."
+      ]
+    },
+    {
+      "title": "Toast the Whole Spices",
+      "steps": [
+        "Toast the coriander seeds, cumin seeds, and white peppercorns in a dry skillet over low heat for 1–2 minutes until fragrant.",
+        "Cool completely, then grind to a fine powder using a spice grinder or mortar and pestle."
+      ]
+    },
+    {
+      "title": "Pound the Aromatics",
+      "steps": [
+        "Pound the lemongrass, galangal, shallots, garlic, lime zest or leaf, and salt in a mortar until finely broken down.",
+        "Add the softened chillies and continue pounding until a thick paste forms."
+      ]
+    },
+    {
+      "title": "Finish the Curry Paste",
+      "steps": [
+        "Add the ground spices, turmeric, cardamom, cinnamon, and curry powder if using.",
+        "Pound until the mixture is uniform and aromatic.",
+        "Add the shrimp paste last and pound until fully incorporated.",
+        "Taste only a tiny cooked sample if needed; raw curry paste is not intended to be eaten uncooked."
+      ]
+    },
+    {
+      "title": "Store",
+      "steps": [
+        "Transfer the paste to a clean airtight jar.",
+        "Refrigerate and use within 5 days, or freeze in tablespoon portions for up to 3 months."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"How to Use the Paste","items":["Use 2–3 tablespoons as the base for Thai yellow chicken curry.","Add to coconut milk with chicken, potatoes, and onion for Gaeng Garee.","Use with prawns, white fish, or vegetables for other yellow curry variations."]},
-  "chefTips":["Toast spices gently; burnt spices can make the paste bitter.","Pound or blend the ingredients until very fine so the paste cooks evenly.","Shrimp paste is salty and strongly flavoured; start with the measured amount and adjust only after cooking.","Use a clean, dry spoon when removing paste from the jar."]
+  "servingSuggestions": {
+    "title": "How to Use the Paste",
+    "items": [
+      "Use 2–3 tablespoons as the base for Thai yellow chicken curry.",
+      "Add to coconut milk with chicken, potatoes, and onion for Gaeng Garee.",
+      "Use with prawns, white fish, or vegetables for other yellow curry variations."
+    ]
+  },
+  "chefTips": [
+    "Toast spices gently; burnt spices can make the paste bitter.",
+    "Pound or blend the ingredients until very fine so the paste cooks evenly.",
+    "Shrimp paste is salty and strongly flavoured; start with the measured amount and adjust only after cooking.",
+    "Use a clean, dry spoon when removing paste from the jar."
+  ]
 }

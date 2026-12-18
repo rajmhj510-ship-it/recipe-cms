@@ -1,17 +1,99 @@
 {
-  "id":"807","title":"Tom Kha Gai (Thai Coconut Chicken Soup)","description":"A fragrant Thai soup of chicken, coconut milk, mushrooms, lemongrass, galangal, and makrut lime leaves, balanced with fish sauce and fresh lime. Its creamy, aromatic broth is gently simmered rather than boiled.","category":"Thai","time":"35 min","difficulty":"Medium","image":"assets/images/thai/tom-kha-gai.jpg",
-  "ingredients":[
-    {"title":"For the Aromatic Infusion","items":["3 lemongrass stalks, tender lower parts bruised and cut into pieces","6–8 thin slices fresh galangal","4–6 makrut lime leaves, torn","2–3 Thai bird's-eye chillies, bruised, to taste"]},
-    {"title":"For the Soup","items":["600 ml low-sodium chicken stock","400 ml full-fat coconut milk","300 g boneless, skinless chicken thigh, thinly sliced","200 g oyster or straw mushrooms, halved","1 small shallot, thinly sliced","1½ tbsp fish sauce, or to taste","1–2 tbsp fresh lime juice, to taste","1 tsp palm or brown sugar"]},
-    {"title":"For Garnish","items":["Fresh cilantro leaves","Extra lime wedges","Sliced red chilli or chilli oil, optional","Thai basil, optional"]}
+  "id": 807,
+  "title": "Tom Kha Gai (Thai Coconut Chicken Soup)",
+  "description": "A fragrant Thai soup of chicken, coconut milk, mushrooms, lemongrass, galangal, and makrut lime leaves, balanced with fish sauce and fresh lime. Its creamy, aromatic broth is gently simmered rather than boiled.",
+  "category": "Thai",
+  "time": "35 min",
+  "difficulty": "Medium",
+  "image": "assets/images/thai/tom-kha-gai.jpg",
+  "ingredients": [
+    {
+      "title": "For the Aromatic Infusion",
+      "items": [
+        "3 lemongrass stalks, tender lower parts bruised and cut into pieces",
+        "6–8 thin slices fresh galangal",
+        "4–6 makrut lime leaves, torn",
+        "2–3 Thai bird's-eye chillies, bruised, to taste"
+      ]
+    },
+    {
+      "title": "For the Soup",
+      "items": [
+        "600 ml low-sodium chicken stock",
+        "400 ml full-fat coconut milk",
+        "300 g boneless, skinless chicken thigh, thinly sliced",
+        "200 g oyster or straw mushrooms, halved",
+        "1 small shallot, thinly sliced",
+        "1½ tbsp fish sauce, or to taste",
+        "1–2 tbsp fresh lime juice, to taste",
+        "1 tsp palm or brown sugar"
+      ]
+    },
+    {
+      "title": "For Garnish",
+      "items": [
+        "Fresh cilantro leaves",
+        "Extra lime wedges",
+        "Sliced red chilli or chilli oil, optional",
+        "Thai basil, optional"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Infuse the Broth","steps":["Pour the chicken stock into a medium saucepan and bring to a gentle simmer.","Add the lemongrass, galangal, makrut lime leaves, and bruised chillies.","Simmer gently for 5–7 minutes to infuse the broth."]},
-    {"title":"Cook the Chicken and Mushrooms","steps":["Add the chicken, shallot, and mushrooms to the infused stock.","Simmer gently for about 5–7 minutes, depending on the thickness of the chicken pieces.","Check the thickest chicken pieces with a food thermometer; they must reach 74°C (165°F)."]},
-    {"title":"Add the Coconut Milk","steps":["Pour in the coconut milk and stir gently.","Add the fish sauce and palm sugar.","Warm over low heat for 3–5 minutes. Do not boil rapidly after adding the coconut milk."]},
-    {"title":"Balance the Flavours","steps":["Remove the pan from the heat.","Stir in the lime juice and taste.","Adjust with more fish sauce for saltiness, lime for acidity, or a little palm sugar if needed."]},
-    {"title":"Serve","steps":["Ladle into warm bowls, leaving the large lemongrass and galangal pieces in the pot or removing them before serving.","Garnish with cilantro, sliced chilli, and lime wedges.","Serve hot, with jasmine rice if desired."]}
+  "instruction": [
+    {
+      "title": "Infuse the Broth",
+      "steps": [
+        "Pour the chicken stock into a medium saucepan and bring to a gentle simmer.",
+        "Add the lemongrass, galangal, makrut lime leaves, and bruised chillies.",
+        "Simmer gently for 5–7 minutes to infuse the broth."
+      ]
+    },
+    {
+      "title": "Cook the Chicken and Mushrooms",
+      "steps": [
+        "Add the chicken, shallot, and mushrooms to the infused stock.",
+        "Simmer gently for about 5–7 minutes, depending on the thickness of the chicken pieces.",
+        "Check the thickest chicken pieces with a food thermometer; they must reach 74°C (165°F)."
+      ]
+    },
+    {
+      "title": "Add the Coconut Milk",
+      "steps": [
+        "Pour in the coconut milk and stir gently.",
+        "Add the fish sauce and palm sugar.",
+        "Warm over low heat for 3–5 minutes. Do not boil rapidly after adding the coconut milk."
+      ]
+    },
+    {
+      "title": "Balance the Flavours",
+      "steps": [
+        "Remove the pan from the heat.",
+        "Stir in the lime juice and taste.",
+        "Adjust with more fish sauce for saltiness, lime for acidity, or a little palm sugar if needed."
+      ]
+    },
+    {
+      "title": "Serve",
+      "steps": [
+        "Ladle into warm bowls, leaving the large lemongrass and galangal pieces in the pot or removing them before serving.",
+        "Garnish with cilantro, sliced chilli, and lime wedges.",
+        "Serve hot, with jasmine rice if desired."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve hot as a starter or light meal.","Pair with steamed jasmine rice for a more substantial meal.","Garnish with fresh cilantro, chilli, and lime wedges."]},
-  "chefTips":["Galangal is the defining aromatic in Tom Kha; ginger is not an exact substitute.","Keep the soup at a gentle simmer so the coconut milk stays smooth.","Add lime juice off the heat to preserve its fresh aroma.","Cook chicken to 74°C (165°F) before serving.","The lemongrass, galangal, and lime leaves are used for infusion and are usually not eaten."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot as a starter or light meal.",
+      "Pair with steamed jasmine rice for a more substantial meal.",
+      "Garnish with fresh cilantro, chilli, and lime wedges."
+    ]
+  },
+  "chefTips": [
+    "Galangal is the defining aromatic in Tom Kha; ginger is not an exact substitute.",
+    "Keep the soup at a gentle simmer so the coconut milk stays smooth.",
+    "Add lime juice off the heat to preserve its fresh aroma.",
+    "Cook chicken to 74°C (165°F) before serving.",
+    "The lemongrass, galangal, and lime leaves are used for infusion and are usually not eaten."
+  ]
 }
