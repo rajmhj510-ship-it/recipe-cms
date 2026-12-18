@@ -23,7 +23,7 @@
     "category": "Turkish",
     "file": "data/turkish/iskender-kebab.json",
     "image": "assets/images/turkish/iskender-kebab.jpg",
-    "time": "1 hr 30 min",
+    "time": "1 hr 30 min, plus at least 2 hr marinating",
     "difficulty": "Medium"
   },
   {
@@ -41,7 +41,7 @@
     "category": "Turkish",
     "file": "data/turkish/baklava.json",
     "image": "assets/images/turkish/baklava.jpg",
-    "time": "1 hr 45 min",
+    "time": "5 hr 45 min, including at least 4 hr resting",
     "difficulty": "Medium"
   },
   {

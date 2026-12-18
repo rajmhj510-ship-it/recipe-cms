@@ -1,5 +1,5 @@
 {
-  "id": "1403",
+  "id": 1403,
   "title": "Vietnamese Fresh Spring Rolls (Gỏi Cuốn)",
   "description": "Fresh Vietnamese rice-paper rolls are filled with cooked shrimp, rice vermicelli, crisp vegetables, and fragrant mint, Thai basil, and cilantro. Serve chilled or cool with a creamy hoisin-peanut dipping sauce or sweet chilli sauce.",
   "category": "Vietnamese",
@@ -106,5 +106,6 @@
     "Drain noodles, vegetables, and shrimp thoroughly so the wrappers do not become wet and tear.",
     "Do not overfill the rolls; a small amount of each filling makes them easier to wrap.",
     "Keep cooked shrimp and assembled rolls refrigerated if not serving promptly; do not leave seafood rolls at room temperature for more than 2 hours."
-  ]
+  ],
+  "servings": 8
 }
