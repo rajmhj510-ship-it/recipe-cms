@@ -282,14 +282,14 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [ ] `sandesh`
 - [ ] `seekh-kebab`
 - [x] `shahi-tukda` — reviewed
-- [ ] `signature-curry-formula`
-- [ ] `south-indian-coconut-based-gravy`
-- [ ] `special-fish-curry`
-- [ ] `suji-halawa`
-- [ ] `tandoori-chicken`
-- [ ] `tomato-chutney`
-- [ ] `tomato-rice`
-- [ ] `tomato-shorba`
+- [x] `signature-curry-formula` — reviewed
+- [x] `south-indian-coconut-based-gravy` — reviewed
+- [x] `special-fish-curry` — reviewed
+- [x] `suji-halawa` — reviewed
+- [x] `tandoori-chicken` — reviewed
+- [x] `tomato-chutney` — reviewed
+- [x] `tomato-rice` — reviewed
+- [x] `tomato-shorba` — reviewed
 - [ ] `vegetable-cutlets`
 - [ ] `vegetable-jhalfrezi`
 - [ ] `vegetable-korma`
