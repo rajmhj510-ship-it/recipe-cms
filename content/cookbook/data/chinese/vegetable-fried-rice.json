@@ -3,7 +3,7 @@
   "title": "Vegetable Fried Rice",
   "description": "Vegetable Fried Rice is a classic Chinese-style wok dish made with fluffy, separate grains of jasmine or basmati rice tossed with colorful vegetables, aromatic garlic, ginger, onions, and savory soy sauce. High-heat cooking creates a lightly smoky wok hei character while sesame oil adds a fragrant finish.",
   "category": "Chinese",
-  "time": "30 min",
+  "time": "30 min active, plus overnight rice chilling",
   "difficulty": "Medium",
   "image": "assets/images/chinese/vegetable-fried-rice.jpg",
   "ingredients": [
@@ -55,7 +55,7 @@
       "steps": [
         "Rinse the rice several times until the water runs mostly clear.",
         "Cook the rice with water, salt, and 1 tsp oil until tender.",
-        "Spread the cooked rice out and allow it to cool completely.",
+        "Spread the cooked rice in a shallow tray to cool quickly, then refrigerate within 2 hours (within 1 hour in very hot conditions). Keep it chilled until stir-frying; do not leave cooked rice at room temperature to cool for an extended period.",
         "For the best fried rice texture, refrigerate the cooked rice overnight before stir-frying."
       ]
     },

@@ -1,7 +1,7 @@
 [
   {
     "id": 201,
-    "title": "Szechuan Fish",
+    "title": "Fish Szechuan Sauce",
     "category": "Chinese",
     "file": "data/chinese/szechuan-fish.json",
     "image": "assets/images/chinese/fish-szechuan-sauce.jpg",
@@ -23,8 +23,8 @@
     "category": "Chinese",
     "file": "data/chinese/chili-oil.json",
     "image": "assets/images/chinese/chili-oil.jpg",
-    "time": "40 min",
-    "difficulty": "Medium"
+    "time": "35 min",
+    "difficulty": "Easy"
   },
   {
     "id": 204,
@@ -50,8 +50,8 @@
     "category": "Chinese",
     "file": "data/chinese/hot-garlic-sauce.json",
     "image": "assets/images/chinese/hot-garlic-sauce.jpg",
-    "time": "30 min",
-    "difficulty": "Medium"
+    "time": "20 min",
+    "difficulty": "Easy"
   },
   {
     "id": 207,
@@ -86,8 +86,8 @@
     "category": "Chinese",
     "file": "data/chinese/bean-curd-soup.json",
     "image": "assets/images/chinese/bean-curd-soup.jpg",
-    "time": "15 min + 25 min",
-    "difficulty": "Medium"
+    "time": "40 min",
+    "difficulty": "Easy"
   },
   {
     "id": 212,
@@ -96,7 +96,7 @@
     "file": "data/chinese/tomato-egg-drop-soup.json",
     "image": "assets/images/chinese/tomato-egg-drop-soup.jpg",
     "time": "25 min",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 213,
@@ -113,8 +113,8 @@
     "category": "Chinese",
     "file": "data/chinese/chicken-fried-rice.json",
     "image": "assets/images/chinese/chicken-fried-rice.jpg",
-    "time": "",
-    "difficulty": ""
+    "time": "30 min",
+    "difficulty": "Easy"
   },
   {
     "id": 215,
@@ -122,8 +122,8 @@
     "category": "Chinese",
     "file": "data/chinese/sweet-and-sour-chicken.json",
     "image": "assets/images/chinese/sweet-and-sour-chicken.jpg",
-    "time": "",
-    "difficulty": ""
+    "time": "About 40 min",
+    "difficulty": "Medium"
   },
   {
     "id": 216,
@@ -131,17 +131,17 @@
     "category": "Chinese",
     "file": "data/chinese/braised-chicken-drumsticks.json",
     "image": "assets/images/chinese/braised-chicken-drumsticks.jpg",
-    "time": "",
-    "difficulty": ""
+    "time": "1 hr 15 min, plus 30 min marinating",
+    "difficulty": "Medium"
   },
   {
     "id": 217,
-    "title": "Fried Chicken with Hot Bean Sauce",
+    "title": "Soft Fried Chicken with Hot Bean Sauce",
     "category": "Chinese",
     "file": "data/chinese/soft-fried-chicken-with-hot-bean-sauce.json",
     "image": "assets/images/chinese/soft-fried-chicken-with-hot-bean-sauce.jpg",
-    "time": "",
-    "difficulty": ""
+    "time": "About 45 min",
+    "difficulty": "Medium"
   },
   {
     "id": 218,
@@ -158,17 +158,17 @@
     "category": "Chinese",
     "file": "data/chinese/chicken-bao.json",
     "image": "assets/images/chinese/chicken-bao.jpg",
-    "time": "",
+    "time": "2 hr 15 min",
     "difficulty": "Advanced"
   },
   {
     "id": 220,
-    "title": "Fish-Flavored Eggplant",
+    "title": "Fish-Flavored Eggplant (Yúxiāng Qiézi)",
     "category": "Chinese",
     "file": "data/chinese/fish-flavored-eggplant.json",
     "image": "assets/images/chinese/fish-flavored-eggplant.jpg",
-    "time": "",
-    "difficulty": ""
+    "time": "35 min",
+    "difficulty": "Medium"
   },
   {
     "id": 221,
@@ -181,12 +181,12 @@
   },
   {
     "id": 222,
-    "title": "Vegetables with Oyster Sauce & Noodles",
+    "title": "Stir-Fried Vegetables with Oyster Sauce & Noodles",
     "category": "Chinese",
     "file": "data/chinese/stir-fried-vegetables-oyster-noodles.json",
     "image": "assets/images/chinese/stir-fried-vegetables-oyster-noodles.jpg",
-    "time": "",
-    "difficulty": ""
+    "time": "30 min",
+    "difficulty": "Easy"
   },
   {
     "id": 223,
@@ -194,8 +194,8 @@
     "category": "Chinese",
     "file": "data/chinese/bok-choy-black-mushrooms.json",
     "image": "assets/images/chinese/bok-choy-black-mushrooms.jpg",
-    "time": "",
-    "difficulty": ""
+    "time": "20 min active, plus 30–45 min mushroom soaking",
+    "difficulty": "Easy"
   },
   {
     "id": 224,
@@ -203,8 +203,8 @@
     "category": "Chinese",
     "file": "data/chinese/honey-chili-vegetable-balls.json",
     "image": "assets/images/chinese/honey-chili-vegetable-balls.jpg",
-    "time": "",
-    "difficulty": ""
+    "time": "40 min",
+    "difficulty": "Medium"
   },
   {
     "id": 225,
@@ -212,7 +212,7 @@
     "category": "Chinese",
     "file": "data/chinese/glass-noodle-salad.json",
     "image": "assets/images/chinese/glass-noodle-salad.jpg",
-    "time": "30",
+    "time": "30 min",
     "difficulty": "Easy"
   },
   {
@@ -221,7 +221,7 @@
     "category": "Chinese",
     "file": "data/chinese/vegetable-manchurian.json",
     "image": "assets/images/chinese/vegetable-manchurian.jpg",
-    "time": "35",
+    "time": "35 min",
     "difficulty": "Medium"
   },
   {
@@ -230,7 +230,7 @@
     "category": "Chinese",
     "file": "data/chinese/five-spice-powder.json",
     "image": "assets/images/chinese/five-spice-powder.jpg",
-    "time": "5",
+    "time": "10 min",
     "difficulty": "Easy"
   },
   {
@@ -250,7 +250,7 @@
     "file": "data/chinese/hot-garlic-chinese-vegetables.json",
     "image": "assets/images/chinese/hot-garlic-with-chinese-vegetables.jpg",
     "time": "25 min",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 231,
@@ -258,8 +258,8 @@
     "category": "Chinese",
     "file": "data/chinese/vegetable-fried-rice.json",
     "image": "assets/images/chinese/vegetable-fried-rice.jpg",
-    "time": "30 min",
-    "difficulty": "Easy"
+    "time": "30 min active, plus overnight rice chilling",
+    "difficulty": "Medium"
   },
   {
     "id": 232,
@@ -277,7 +277,7 @@
     "file": "data/chinese/julienne-carrot-salad.json",
     "image": "assets/images/chinese/julienne-carrot-salad.jpg",
     "time": "20 min",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 234,
@@ -303,7 +303,7 @@
     "category": "Chinese",
     "file": "data/chinese/crispy-fried-lettuce.json",
     "image": "assets/images/chinese/crispy-fried-lettuce.jpg",
-    "time": "25 min",
+    "time": "20 min",
     "difficulty": "Medium"
   },
   {
@@ -313,7 +313,7 @@
     "file": "data/chinese/hot-and-sour-soup.json",
     "image": "assets/images/chinese/hot-and-sour-soup.jpg",
     "time": "45 min",
-    "difficulty": "Medium"
+    "difficulty": "Professional"
   },
   {
     "id": 238,
@@ -322,7 +322,7 @@
     "file": "data/chinese/vegetarian-vegan-hot-and-sour-soup.json",
     "image": "assets/images/chinese/vegetarian-vegan-hot-and-sour-soup.jpg",
     "time": "45 min",
-    "difficulty": "Medium"
+    "difficulty": "Professional"
   },
   {
     "id": 239,
@@ -330,8 +330,8 @@
     "category": "Chinese",
     "file": "data/chinese/vegetable-noodle-soup.json",
     "image": "assets/images/chinese/vegetable-noodle-soup.jpg",
-    "time": "40 min",
-    "difficulty": "Easy"
+    "time": "45 min",
+    "difficulty": "Medium"
   },
   {
     "id": 243,
@@ -348,8 +348,8 @@
     "category": "Chinese",
     "file": "data/chinese/homemade-chinese-noodles-stir-fried-vegetables.json",
     "image": "assets/images/chinese/homemade-chinese-noodles-with-stir-fried-vegetables.jpg",
-    "time": "60 min",
-    "difficulty": "Professional"
+    "time": "1 hr 30 min",
+    "difficulty": "Medium"
   },
   {
     "id": 245,
@@ -358,7 +358,7 @@
     "file": "data/chinese/dan-dan-noodles.json",
     "image": "assets/images/chinese/dan-dan-noodles.jpg",
     "time": "35 min",
-    "difficulty": "Professional"
+    "difficulty": "Medium"
   },
   {
     "id": 246,

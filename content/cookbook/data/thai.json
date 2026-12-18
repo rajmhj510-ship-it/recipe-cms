@@ -21,7 +21,7 @@
   },
   {
     "id": 803,
-    "title": "Nam Prik Gaeng Kiew Wan",
+    "title": "Green Curry Paste (Nam Prik Gaeng Kiew Wan)",
     "category": "Thai",
     "file": "data/thai/nam-prik-gaeng-kiew-wan.json",
     "image": "assets/images/thai/nam-prik-gaeng-kiew-wan.jpg",
@@ -61,7 +61,7 @@
   },
   {
     "id": 807,
-    "title": "Tom Kha Gai",
+    "title": "Tom Kha Gai (Thai Coconut Chicken Soup)",
     "category": "Thai",
     "file": "data/thai/tom-kha-gai.json",
     "image": "assets/images/thai/tom-kha-gai.jpg",
@@ -71,7 +71,7 @@
   },
   {
     "id": 808,
-    "title": "Por Pia Tod",
+    "title": "Por Pia Tod (Thai Crispy Spring Rolls)",
     "category": "Thai",
     "file": "data/thai/por-pia-tod.json",
     "image": "assets/images/thai/por-pia-tod.jpg",
@@ -81,7 +81,7 @@
   },
   {
     "id": 811,
-    "title": "Tofu Larb",
+    "title": "Tofu Larb (Thai Isan-Style Herb Salad)",
     "category": "Thai",
     "file": "data/thai/tofu-larb.json",
     "image": "assets/images/thai/tofu-larb.jpg",
@@ -91,7 +91,7 @@
   },
   {
     "id": 812,
-    "title": "Khao Soi Kai",
+    "title": "Khao Soi Kai (Northern Thai Coconut Curry Noodle Soup)",
     "category": "Thai",
     "file": "data/thai/khao-soi-kai.json",
     "image": "assets/images/thai/khao-soi-kai.jpg",
