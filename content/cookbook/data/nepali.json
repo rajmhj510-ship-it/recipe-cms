@@ -5,9 +5,9 @@
     "category": "Nepali",
     "file": "data/nepali/jhol-momo.json",
     "image": "assets/images/nepali/jhol-momo.jpg",
-    "description": "",
-    "time": "1 hr 20 min",
-    "difficulty": "Medium"
+    "description": "Steamed Nepali dumplings served in a warm, tangy sesame-tomato broth with roasted sesame, chilies and timur.",
+    "time": "30 min",
+    "difficulty": "Easy"
   },
   {
     "id": 702,
@@ -15,8 +15,8 @@
     "category": "Nepali",
     "file": "data/nepali/buff-steamed-momo.json",
     "image": "assets/images/nepali/buff-steamed-momo.jpg",
-    "description": "",
-    "time": "1 hr 20 min",
+    "description": "Classic Nepali dumplings filled with finely minced water buffalo, onion, spring onion, ginger, garlic and warming spices, then steamed until tender.",
+    "time": "1 hr 15 min",
     "difficulty": "Medium"
   },
   {
@@ -25,19 +25,19 @@
     "category": "Nepali",
     "file": "data/nepali/chicken-kurkure.json",
     "image": "assets/images/nepali/chicken-kurkure.jpg",
-    "description": "",
-    "time": "",
-    "difficulty": ""
+    "description": "Crispy chicken strips marinated with Nepali-style spices, coated in crushed cornflakes and fried until golden; serve with a tangy dip.",
+    "time": "90 min",
+    "difficulty": "Medium"
   },
   {
     "id": 704,
-    "title": "Ultimate-Chicken Kurkure",
+    "title": "Chicken Kurkure (Breadcrumb-Coated)",
     "category": "Nepali",
     "file": "data/nepali/ultimate-restaurant-style-chicken-kurkure.json",
     "image": "assets/images/nepali/ultimate-restaurant-style-chicken-kurkure.jpg",
-    "description": "",
-    "time": "",
-    "difficulty": ""
+    "description": "A crisp, spiced chicken-finger appetizer with a light flour-and-breadcrumb coating, served hot with mint chutney or a dip.",
+    "time": "90 min",
+    "difficulty": "Medium"
   },
   {
     "id": 705,
@@ -45,19 +45,19 @@
     "category": "Nepali",
     "file": "data/nepali/lal-mohan.json",
     "image": "assets/images/nepali/lal-mohan.jpg",
-    "description": "",
-    "time": "50 min",
+    "description": "Nepali syrup-soaked dough sweets made with flour, semolina, yogurt and ghee, gently fried and soaked in cardamom-scented sugar syrup.",
+    "time": "1 hr",
     "difficulty": "Medium"
   },
   {
     "id": 706,
-    "title": "Malpua",
+    "title": "Malpuwa",
     "category": "Nepali",
     "file": "data/nepali/malpuwa.json",
     "image": "assets/images/nepali/malpuwa.jpg",
-    "description": "",
-    "time": "60 min",
-    "difficulty": "Easy"
+    "description": "Soft-centred, lightly crisp-edged fried pancakes made with flour, semolina, milk, fennel and cardamom, briefly dipped in fragrant sugar syrup.",
+    "time": "1 hr",
+    "difficulty": "Medium"
   },
   {
     "id": 707,
@@ -65,17 +65,17 @@
     "category": "Nepali",
     "file": "data/nepali/jeri.json",
     "image": "assets/images/nepali/jeri.jpg",
-    "description": "",
+    "description": "Traditional Nepali fermented, deep-fried sweet with a crisp exterior, light chewy centre and delicate sugar glaze.",
     "time": "16 hrs",
-    "difficulty": "Easy"
+    "difficulty": "Hard"
   },
   {
     "id": 708,
-    "title": "Mustang Aloo",
+    "title": "Authentic Nepali Mustang Aloo",
     "category": "Nepali",
     "file": "data/nepali/mustang-aloo.json",
     "image": "assets/images/nepali/mustang-aloo.jpg",
-    "description": "",
+    "description": "Mustang-style spiced potatoes tossed with mustard oil, garlic, ginger, dried chilies and timur, then pan-crisped and finished with lemon and herbs.",
     "time": "40 min",
     "difficulty": "Easy"
   }
