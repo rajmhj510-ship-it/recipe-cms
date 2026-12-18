@@ -176,8 +176,8 @@
     "category": "Chinese",
     "file": "data/chinese/potato-chili.json",
     "image": "assets/images/chinese/potato-chili.jpg",
-    "time": "25 min",
-    "difficulty": "Easy"
+    "time": "50 min",
+    "difficulty": "Medium"
   },
   {
     "id": 222,
