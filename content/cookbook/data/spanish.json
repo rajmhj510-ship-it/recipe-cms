@@ -1,11 +1,12 @@
 [
-    {
+  {
     "id": 2001,
     "title": "Churros",
     "category": "Spanish",
     "file": "data/spanish/churros.json",
     "image": "assets/images/spanish/churros.jpg",
     "time": "60 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "description": "Churros are a classic Spanish-style fried pastry known for their deeply crisp ridged exterior, tender and lightly airy center, delicate cinnamon-sugar coating, and rich chocolate dipping sauce. The professional texture comes from properly cooked choux-style dough, controlled egg incorporation, a large star nozzle, and frying at a precise temperature."
   }
 ]
