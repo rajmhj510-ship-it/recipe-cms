@@ -1,32 +1,32 @@
 [
   {
     "id": 601,
-    "title": "Chimichanga",
+    "title": "Chimichangas",
     "category": "Mexican",
     "file": "data/mexican/chimichanga.json",
     "image": "assets/images/mexican/chimichanga.jpg",
     "description": "A crispy, golden-fried Mexican tortilla filled with a savory mixture of seasoned meat, beans, cheese, and flavorful vegetables.",
-    "time": "1 hr 20 min",
+    "time": "45 min",
     "difficulty": "Medium"
   },
   {
     "id": 602,
-    "title": "Salsa Roja",
+    "title": "Salsa Roja (Roasted Red Salsa)",
     "category": "Mexican",
     "file": "data/mexican/salsa-roja.json",
     "image": "assets/images/mexican/salsa-roja.jpg",
     "description": "A vibrant Mexican red salsa made with ripe tomatoes, chilies, onion, garlic, and fresh herbs for a rich and spicy flavor.",
-    "time": "1 hr 20 min",
+    "time": "20 min",
     "difficulty": "Medium"
   },
   {
     "id": 603,
-    "title": "Salsa Verde",
+    "title": "Salsa Verde (Roasted Tomatillo Green Salsa)",
     "category": "Mexican",
     "file": "data/mexican/salsa-verde.json",
     "image": "assets/images/mexican/salsa-verde.jpg",
     "description": "A fresh and tangy green salsa made with tomatillos, chilies, onion, garlic, and cilantro.",
-    "time": "20 min",
+    "time": "25 min",
     "difficulty": "Easy"
   },
   {
@@ -41,13 +41,13 @@
   },
   {
     "id": 605,
-    "title": "Mexican Sour Cream",
+    "title": "Quick Mexican Crema (Sour-Cream Style)",
     "category": "Mexican",
     "file": "data/mexican/sour-cream.json",
     "image": "assets/images/mexican/sour-cream.jpg",
-    "description": "A smooth, creamy, and mildly tangy homemade sour cream that pairs perfectly with tacos, nachos, burritos, and other Mexican dishes.",
-    "time": "12–24 hrs",
-    "difficulty": "Medium"
+    "description": "A quick, tangy crema-style topping made by thinning sour cream with milk or cream and seasoning with lime and salt.",
+    "time": "25 min",
+    "difficulty": "Easy"
   },
   {
     "id": 606,
@@ -66,7 +66,7 @@
     "file": "data/mexican/corn-tortillas.json",
     "image": "assets/images/mexican/corn-tortillas.jpg",
     "description": "Authentic gluten-free corn tortillas made with masa harina, offering a soft, pliable texture and traditional corn flavor.",
-    "time": "50 min",
+    "time": "45 min",
     "difficulty": "Easy"
   },
   {
@@ -101,11 +101,11 @@
   },
   {
     "id": 611,
-    "title": "Fully Loaded Nachos",
+    "title": "Vegetarian Loaded Nachos",
     "category": "Mexican",
     "file": "data/mexican/fully-loaded-nachos.json",
     "image": "assets/images/mexican/loaded-nachos.jpg",
-    "description": "An indulgent plate of crispy nachos topped with seasoned meat, melted cheese, beans, fresh vegetables, and flavorful sauces.",
+    "description": "Tortilla chips layered with black beans, refried beans, corn, peppers, melted cheese, avocado, salsa, and crema for a hearty vegetarian appetizer.",
     "time": "35 min",
     "difficulty": "Easy"
   },
@@ -141,12 +141,12 @@
   },
   {
     "id": 615,
-    "title": "Spicy Beans with Tortilla Chips",
+    "title": "Spicy Black Beans with Tortilla Chips",
     "category": "Mexican",
     "file": "data/mexican/spicy-beans-with-tortilla-chips.json",
     "image": "assets/images/mexican/spicy-beans-with-tortilla-chips.jpg",
     "description": "Creamy and spicy seasoned black beans served with crispy homemade tortilla chips and fresh Mexican-inspired toppings.",
-    "time": "30 min",
+    "time": "35 min",
     "difficulty": "Easy"
   },
   {
@@ -196,7 +196,7 @@
     "file": "data/mexican/chicken-enchiladas.json",
     "image": "assets/images/mexican/chicken-enchiladas.jpg",
     "description": "Soft corn tortillas filled with tender shredded chicken, smothered in homemade red enchilada sauce, topped with cheese, and baked until bubbly.",
-    "time": "60 min",
+    "time": "75 min",
     "difficulty": "Medium"
   },
   {

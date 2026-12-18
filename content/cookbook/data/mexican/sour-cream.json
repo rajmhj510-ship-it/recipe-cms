@@ -1,12 +1,59 @@
 {
-  "id":"605","title":"Quick Mexican Crema (Sour-Cream Style)","description":"A quick, tangy crema-style topping made by thinning sour cream with a little milk or cream, then seasoning with lime and salt. It is an easy drizzle for tacos, enchiladas, nachos, tostadas, and grilled vegetables.","category":"Mexican","time":"10 min, plus 15 min chilling","difficulty":"Easy","image":"assets/images/mexican/sour-cream.jpg",
-  "ingredients":[{"title":"For the Crema (makes about 1 cup)","items":["200 g full-fat sour cream","2–3 tbsp whole milk or heavy cream, as needed","1 tbsp fresh lime juice","¼ tsp fine sea salt, or to taste","A pinch of white pepper, optional"]}
+  "id": 605,
+  "title": "Quick Mexican Crema (Sour-Cream Style)",
+  "description": "A quick, tangy crema-style topping made by thinning sour cream with a little milk or cream, then seasoning with lime and salt. It is an easy drizzle for tacos, enchiladas, nachos, tostadas, and grilled vegetables.",
+  "category": "Mexican",
+  "time": "10 min, plus 15 min chilling",
+  "difficulty": "Easy",
+  "image": "assets/images/mexican/sour-cream.jpg",
+  "ingredients": [
+    {
+      "title": "For the Crema (makes about 1 cup)",
+      "items": [
+        "200 g full-fat sour cream",
+        "2–3 tbsp whole milk or heavy cream, as needed",
+        "1 tbsp fresh lime juice",
+        "¼ tsp fine sea salt, or to taste",
+        "A pinch of white pepper, optional"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Mix the Crema","steps":["Place the sour cream in a clean bowl.","Whisk in the lime juice and salt until smooth.","Add the milk or cream a tablespoon at a time until the crema reaches a pourable but still creamy consistency."]},
-    {"title":"Chill and Adjust","steps":["Cover and refrigerate for about 15 minutes so the flavour settles.","Taste and adjust the lime and salt. Add a little more milk if you want a thinner drizzle."]},
-    {"title":"Serve or Store","steps":["Spoon or drizzle over tacos, enchiladas, tostadas, nachos, or grilled vegetables.","Keep covered and refrigerated at 4°C (40°F) or below. Use within the date on the sour cream container."]}
+  "instruction": [
+    {
+      "title": "Mix the Crema",
+      "steps": [
+        "Place the sour cream in a clean bowl.",
+        "Whisk in the lime juice and salt until smooth.",
+        "Add the milk or cream a tablespoon at a time until the crema reaches a pourable but still creamy consistency."
+      ]
+    },
+    {
+      "title": "Chill and Adjust",
+      "steps": [
+        "Cover and refrigerate for about 15 minutes so the flavour settles.",
+        "Taste and adjust the lime and salt. Add a little more milk if you want a thinner drizzle."
+      ]
+    },
+    {
+      "title": "Serve or Store",
+      "steps": [
+        "Spoon or drizzle over tacos, enchiladas, tostadas, nachos, or grilled vegetables.",
+        "Keep covered and refrigerated at 4°C (40°F) or below. Use within the date on the sour cream container."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Drizzle over tacos, enchiladas, nachos, and tostadas.","Serve alongside spicy beans, grilled corn, or quesadillas.","Use as a cool topping for roasted vegetables or grilled fish."]},
-  "chefTips":["This is a quick sour-cream-style crema, not a cultured-from-scratch Mexican crema.","Add milk gradually so the topping does not become too thin.","Use full-fat sour cream for a smooth, rich texture.","Keep refrigerated until serving and do not leave dairy toppings at room temperature for more than 2 hours."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Drizzle over tacos, enchiladas, nachos, and tostadas.",
+      "Serve alongside spicy beans, grilled corn, or quesadillas.",
+      "Use as a cool topping for roasted vegetables or grilled fish."
+    ]
+  },
+  "chefTips": [
+    "This is a quick sour-cream-style crema, not a cultured-from-scratch Mexican crema.",
+    "Add milk gradually so the topping does not become too thin.",
+    "Use full-fat sour cream for a smooth, rich texture.",
+    "Keep refrigerated until serving and do not leave dairy toppings at room temperature for more than 2 hours."
+  ]
 }
