@@ -17,7 +17,7 @@
     "image": "assets/images/mexican/salsa-roja.jpg",
     "description": "A vibrant Mexican red salsa made with ripe tomatoes, chilies, onion, garlic, and fresh herbs for a rich and spicy flavor.",
     "time": "20 min",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 603,
@@ -46,7 +46,7 @@
     "file": "data/mexican/sour-cream.json",
     "image": "assets/images/mexican/sour-cream.jpg",
     "description": "A quick, tangy crema-style topping made by thinning sour cream with milk or cream and seasoning with lime and salt.",
-    "time": "25 min",
+    "time": "10 min, plus 15 min chilling",
     "difficulty": "Easy"
   },
   {
@@ -57,7 +57,7 @@
     "image": "assets/images/mexican/flour-tortillas.jpg",
     "description": "Soft and chewy homemade flour tortillas with a tender texture, perfect for tacos, burritos, quesadillas, and wraps.",
     "time": "70 min",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 607,
@@ -81,12 +81,12 @@
   },
   {
     "id": 609,
-    "title": "Nachos with Fresh Tomato Salsa",
+    "title": "Nachos with Roasted Tomato Salsa Roja",
     "category": "Mexican",
     "file": "data/mexican/nachos-with-fresh-tomato-salsa.json",
     "image": "assets/images/mexican/nachos-with-Fresh-tomato-salsa.jpg",
     "description": "Crunchy tortilla chips layered with melted cheese and bright fresh tomato salsa for a simple and flavorful Mexican appetizer.",
-    "time": "35 min",
+    "time": "30 min",
     "difficulty": "Easy"
   },
   {
@@ -106,7 +106,7 @@
     "file": "data/mexican/fully-loaded-nachos.json",
     "image": "assets/images/mexican/loaded-nachos.jpg",
     "description": "Tortilla chips layered with black beans, refried beans, corn, peppers, melted cheese, avocado, salsa, and crema for a hearty vegetarian appetizer.",
-    "time": "35 min",
+    "time": "30 min",
     "difficulty": "Easy"
   },
   {
@@ -201,7 +201,7 @@
   },
   {
     "id": 621,
-    "title": "Paneer Enchiladas",
+    "title": "Paneer Enchiladas (Mexican-Indian Fusion)",
     "category": "Mexican",
     "file": "data/mexican/paneer-enchiladas.json",
     "image": "assets/images/mexican/paneer-enchiladas.jpg",

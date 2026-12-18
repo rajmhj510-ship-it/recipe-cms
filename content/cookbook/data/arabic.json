@@ -67,7 +67,7 @@
     "image": "assets/images/arabic/labneh.jpg",
     "description": "Thick and creamy strained yogurt traditionally served with olive oil, herbs, and warm bread.",
     "time": "24–48 hr",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 108,
@@ -91,7 +91,7 @@
   },
   {
     "id": 110,
-    "title": "Khubz",
+    "title": "Khubz (Arabic Flatbread)",
     "category": "Arabic",
     "file": "data/arabic/khubz.json",
     "image": "assets/images/arabic/khubz.jpg",
@@ -107,7 +107,7 @@
     "image": "assets/images/arabic/saj-bread.jpg",
     "description": "Thin and flexible flatbread cooked on a saj griddle, ideal for wraps and sandwiches.",
     "time": "1 hr",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 112,
@@ -141,7 +141,7 @@
   },
   {
     "id": 115,
-    "title": "Chicken Kabsa",
+    "title": "Chicken Kabsa (Spiced Rice with Chicken)",
     "category": "Arabic",
     "file": "data/arabic/chicken-kabsa.json",
     "image": "assets/images/arabic/chicken-kabsa.jpg",
@@ -151,7 +151,7 @@
   },
   {
     "id": 116,
-    "title": "Maklouba",
+    "title": "Maklouba (Upside-Down Rice with Meat & Vegetables)",
     "category": "Arabic",
     "file": "data/arabic/maklouba.json",
     "image": "assets/images/arabic/maklouba.jpg",
@@ -161,7 +161,7 @@
   },
   {
     "id": 117,
-    "title": "Mansaf",
+    "title": "Mansaf – Lamb with Jameed Yogurt Sauce",
     "category": "Arabic",
     "file": "data/arabic/mansaf.json",
     "image": "assets/images/arabic/mansaf.jpg",
@@ -171,7 +171,7 @@
   },
   {
     "id": 118,
-    "title": "Mandi",
+    "title": "Mandi – Spiced Rice with Meat",
     "category": "Arabic",
     "file": "data/arabic/mandi.json",
     "image": "assets/images/arabic/mandi.jpg",
@@ -211,7 +211,7 @@
   },
   {
     "id": 122,
-    "title": "Shish Tawook",
+    "title": "Shish Tawook (Grilled Chicken Skewers)",
     "category": "Arabic",
     "file": "data/arabic/shish-tawook.json",
     "image": "assets/images/arabic/shish-tawook.jpg",
