@@ -34,10 +34,40 @@ function runMigration() {
   });
 }
 
+function runCookbookImport() {
+  return new Promise((resolve, reject) => {
+    const importScript = process.env.NODE_ENV === "test" && process.env.COOKBOOK_IMPORT_SCRIPT_FOR_TESTS
+      ? process.env.COOKBOOK_IMPORT_SCRIPT_FOR_TESTS
+      : "scripts/import-recipes.ts";
+    const child = spawn(process.execPath, ["--experimental-strip-types", importScript, "--apply"], {
+      stdio: ["inherit", "pipe", "pipe"],
+      env: process.env,
+    });
+    let output = "";
+    child.stdout.on("data", (chunk) => {
+      const value = chunk.toString();
+      output += value;
+      process.stdout.write(value);
+    });
+    child.stderr.on("data", (chunk) => {
+      const value = chunk.toString();
+      output += value;
+      process.stderr.write(value);
+    });
+    child.once("error", reject);
+    child.once("close", (code) => resolve({ code: code ?? 1, output }));
+  });
+}
+
 for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
   const result = await runMigration();
 
-  if (result.code === 0) process.exit(0);
+  if (result.code === 0) {
+    const importResult = await runCookbookImport();
+    if (importResult.code === 0) process.exit(0);
+    console.error("Cookbook import failed after production migrations; aborting the deployment.");
+    process.exit(importResult.code);
+  }
 
   const isAdvisoryLockTimeout =
     result.output.includes("P1002") ||

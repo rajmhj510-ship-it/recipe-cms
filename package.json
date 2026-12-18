@@ -28,7 +28,9 @@
     "test:recipe-time-validator": "node scripts/test-validate-recipe-times.mjs",
     "cookbook:validate-times": "node scripts/validate-recipe-times.mjs",
     "test:auth-signup-gate": "node --experimental-strip-types scripts/test-auth-signup-gate.mjs",
-    "test:password-reset-security": "node scripts/test-password-reset-security.mjs"
+    "test:password-reset-security": "node scripts/test-password-reset-security.mjs",
+    "cookbook:import": "node --experimental-strip-types scripts/import-recipes.ts --apply",
+    "cookbook:import:dry-run": "node --experimental-strip-types scripts/import-recipes.ts"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",
