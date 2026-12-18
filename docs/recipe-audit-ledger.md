@@ -222,15 +222,15 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `fried-green-chili` — reviewed 2026-12-18
 - [x] `gajar-ka-halwa` — reviewed 2026-12-18
 - [ ] `goan-sannas`
-- [ ] `gobi-masala`
+- [x] `gobi-masala` — reviewed 2026-12-18
 - [ ] `gulab-jamun`
-- [ ] `hara-bhara-kebab`
-- [ ] `hyderabadi-dum-biryani`
-- [ ] `idiyappam`
-- [ ] `idli`
-- [ ] `jalebi`
-- [ ] `jeera-rice`
-- [ ] `kachumber-salad`
+- [x] `hara-bhara-kebab` — reviewed 2026-12-18
+- [x] `hyderabadi-dum-biryani` — reviewed 2026-12-18
+- [x] `idiyappam` — reviewed 2026-12-18
+- [x] `idli` — reviewed 2026-12-18
+- [x] `jalebi` — reviewed 2026-12-18
+- [x] `jeera-rice` — reviewed 2026-12-18
+- [x] `kachumber-salad` — reviewed 2026-12-18
 - [ ] `kadai-mushroom`
 - [ ] `kaju-katli`
 - [ ] `kalakand`
