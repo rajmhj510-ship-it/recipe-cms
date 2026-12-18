@@ -1,24 +1,114 @@
 {
-  "id":"361",
-  "title":"Spaghetti with Bolognese-Style Ragù",
-  "description":"Spaghetti is tossed with a slow-simmered meat ragù of beef, pork, onion, carrot, celery, tomato, wine, and milk. This home-style Bolognese-inspired sauce is finished with Parmigiano Reggiano and fresh parsley.",
-  "category":"Italian",
-  "time":"3 hr 30 min",
-  "difficulty":"Medium",
-  "image":"assets/images/continental/spaghetti-bolognese.jpg",
-  "ingredients":[
-    {"title":"For the Ragù","items":["3 tbsp olive oil","2 tbsp unsalted butter","1 large onion, finely chopped","1 medium carrot, finely diced","1 celery stalk, finely diced","2 garlic cloves, minced, optional","500 g ground beef (about 80% lean)","250 g ground pork","2 tbsp tomato paste","400 g canned crushed tomatoes","250 ml dry red or white wine","150 ml whole milk","250 ml unsalted beef stock, plus more as needed","2 sprigs fresh thyme","1 bay leaf","A pinch of freshly grated nutmeg","Salt and freshly ground black pepper, to taste"]},
-    {"title":"For the Pasta","items":["500 g spaghetti","Salt, for the pasta water"]},
-    {"title":"For Finishing","items":["Freshly grated Parmigiano Reggiano","Chopped flat-leaf parsley, optional","A drizzle of olive oil, optional"]}
+  "id": 361,
+  "title": "Spaghetti with Bolognese-Style Ragù",
+  "description": "Spaghetti is tossed with a slow-simmered meat ragù of beef, pork, onion, carrot, celery, tomato, wine, and milk. This home-style Bolognese-inspired sauce is finished with Parmigiano Reggiano and fresh parsley.",
+  "category": "Italian",
+  "time": "3 hr 30 min",
+  "difficulty": "Medium",
+  "image": "assets/images/continental/spaghetti-bolognese.jpg",
+  "ingredients": [
+    {
+      "title": "For the Ragù",
+      "items": [
+        "3 tbsp olive oil",
+        "2 tbsp unsalted butter",
+        "1 large onion, finely chopped",
+        "1 medium carrot, finely diced",
+        "1 celery stalk, finely diced",
+        "2 garlic cloves, minced, optional",
+        "500 g ground beef (about 80% lean)",
+        "250 g ground pork",
+        "2 tbsp tomato paste",
+        "400 g canned crushed tomatoes",
+        "250 ml dry red or white wine",
+        "150 ml whole milk",
+        "250 ml unsalted beef stock, plus more as needed",
+        "2 sprigs fresh thyme",
+        "1 bay leaf",
+        "A pinch of freshly grated nutmeg",
+        "Salt and freshly ground black pepper, to taste"
+      ]
+    },
+    {
+      "title": "For the Pasta",
+      "items": [
+        "500 g spaghetti",
+        "Salt, for the pasta water"
+      ]
+    },
+    {
+      "title": "For Finishing",
+      "items": [
+        "Freshly grated Parmigiano Reggiano",
+        "Chopped flat-leaf parsley, optional",
+        "A drizzle of olive oil, optional"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Prepare the Vegetable Base","steps":["Heat the olive oil and butter in a wide, heavy-based saucepan over medium-low heat.","Add the onion, carrot, and celery. Cook gently for 8–10 minutes until soft and translucent without browning.","Add the garlic if using and cook for 30 seconds."]},
-    {"title":"Brown the Meat","steps":["Increase the heat to medium-high. Add the beef and pork in batches if needed.","Cook until the meat is browned and most of the released liquid has evaporated, breaking it into small pieces with a spoon. Verify the ground beef and pork reach 71°C (160°F) before adding the liquids.","Season lightly with salt and pepper."]},
-    {"title":"Add Wine and Tomato","steps":["Stir in the tomato paste and cook for 1–2 minutes.","Pour in the wine and scrape up the browned bits from the base of the pan.","Simmer until the wine has reduced substantially.","Add the crushed tomatoes, milk, stock, thyme, bay leaf, and nutmeg."]},
-    {"title":"Slow-Simmer the Ragù","steps":["Bring the sauce to a gentle simmer, then reduce the heat to low.","Cook uncovered for 2½–3 hours, stirring occasionally, until the meat is tender and the sauce is rich.","Add a splash of stock or water if the sauce becomes too dry. Adjust the seasoning near the end and remove the bay leaf and thyme stems."]},
-    {"title":"Cook the Spaghetti","steps":["Bring a large pot of water to a boil and salt it generously.","Cook the spaghetti according to the packet instructions until al dente.","Reserve about ½ cup of pasta water, then drain."]},
-    {"title":"Combine and Serve","steps":["Add the spaghetti to the ragù with a splash of pasta water.","Toss over low heat until the pasta is coated and glossy.","Divide among warm bowls and finish with Parmigiano Reggiano, parsley if desired, and a light drizzle of the optional olive oil."]}
+  "instruction": [
+    {
+      "title": "Prepare the Vegetable Base",
+      "steps": [
+        "Heat the olive oil and butter in a wide, heavy-based saucepan over medium-low heat.",
+        "Add the onion, carrot, and celery. Cook gently for 8–10 minutes until soft and translucent without browning.",
+        "Add the garlic if using and cook for 30 seconds."
+      ]
+    },
+    {
+      "title": "Brown the Meat",
+      "steps": [
+        "Increase the heat to medium-high. Add the beef and pork in batches if needed.",
+        "Cook until the meat is browned and most of the released liquid has evaporated, breaking it into small pieces with a spoon. Verify the ground beef and pork reach 71°C (160°F) before adding the liquids.",
+        "Season lightly with salt and pepper."
+      ]
+    },
+    {
+      "title": "Add Wine and Tomato",
+      "steps": [
+        "Stir in the tomato paste and cook for 1–2 minutes.",
+        "Pour in the wine and scrape up the browned bits from the base of the pan.",
+        "Simmer until the wine has reduced substantially.",
+        "Add the crushed tomatoes, milk, stock, thyme, bay leaf, and nutmeg."
+      ]
+    },
+    {
+      "title": "Slow-Simmer the Ragù",
+      "steps": [
+        "Bring the sauce to a gentle simmer, then reduce the heat to low.",
+        "Cook uncovered for 2½–3 hours, stirring occasionally, until the meat is tender and the sauce is rich.",
+        "Add a splash of stock or water if the sauce becomes too dry. Adjust the seasoning near the end and remove the bay leaf and thyme stems."
+      ]
+    },
+    {
+      "title": "Cook the Spaghetti",
+      "steps": [
+        "Bring a large pot of water to a boil and salt it generously.",
+        "Cook the spaghetti according to the packet instructions until al dente.",
+        "Reserve about ½ cup of pasta water, then drain."
+      ]
+    },
+    {
+      "title": "Combine and Serve",
+      "steps": [
+        "Add the spaghetti to the ragù with a splash of pasta water.",
+        "Toss over low heat until the pasta is coated and glossy.",
+        "Divide among warm bowls and finish with Parmigiano Reggiano, parsley if desired, and a light drizzle of the optional olive oil."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve immediately with freshly grated Parmigiano Reggiano.","Pair with a simple green salad and crusty bread.","A medium-bodied red wine such as Sangiovese complements the rich ragù."]},
-  "chefTips":["Allow enough time for the ragù to simmer gently; the meat should become tender and the sauce should thicken naturally.","Brown the meat well before adding the liquid to build flavour.","Milk softens the acidity and gives the sauce a rounded texture.","Spaghetti is a popular serving choice, though tagliatelle is a traditional pairing for Bolognese-style ragù.","Cool leftovers promptly, refrigerate within 2 hours, and reheat until piping hot."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve immediately with freshly grated Parmigiano Reggiano.",
+      "Pair with a simple green salad and crusty bread.",
+      "A medium-bodied red wine such as Sangiovese complements the rich ragù."
+    ]
+  },
+  "chefTips": [
+    "Allow enough time for the ragù to simmer gently; the meat should become tender and the sauce should thicken naturally.",
+    "Brown the meat well before adding the liquid to build flavour.",
+    "Milk softens the acidity and gives the sauce a rounded texture.",
+    "Spaghetti is a popular serving choice, though tagliatelle is a traditional pairing for Bolognese-style ragù.",
+    "Cool leftovers promptly, refrigerate within 2 hours, and reheat until piping hot."
+  ]
 }
