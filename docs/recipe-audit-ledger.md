@@ -1,0 +1,416 @@
+# Recipe content audit ledger
+
+Source: `content/cookbook/data/<cuisine>/<recipe>.json` on `main`.
+
+Audit checks: ingredient quantity/order/unit formatting; ingredient-to-method alignment; yield/servings; timing and temperature; substitutions and optional items; food safety; metadata and serving notes. A file is marked complete only after its full ingredient list and instructions have been reviewed. Corrections are tracked through Git history.
+
+Inventory snapshot: 363 recipe JSON files. This is a live checklist; update statuses as each file is fully reviewed.
+
+## American (1)
+
+- [ ] `mac-and-cheese`
+
+## Arabic (22)
+
+- [ ] `baba-ghanoush`
+- [ ] `chicken-kabsa`
+- [ ] `chicken-shawarma`
+- [ ] `falafel`
+- [ ] `fattoush-salad`
+- [ ] `grilled-vegetable-pita`
+- [ ] `hummus`
+- [ ] `kabsa`
+- [ ] `khubz`
+- [ ] `kibbeh`
+- [ ] `kofta`
+- [ ] `labneh`
+- [ ] `maklouba`
+- [ ] `mandi`
+- [ ] `mansaf`
+- [ ] `pita-bread`
+- [ ] `saj-bread`
+- [ ] `shakshuka`
+- [ ] `shish-tawook`
+- [ ] `tabouleh`
+- [ ] `tahini-paste`
+- [ ] `tahini-sauce`
+
+## Chinese (42)
+
+- [ ] `bean-curd-soup`
+- [ ] `bok-choy-black-mushrooms`
+- [ ] `braised-chicken-drumsticks`
+- [ ] `cabbage-salad`
+- [ ] `chicken-bao`
+- [ ] `chicken-chili`
+- [ ] `chicken-fried-rice`
+- [ ] `chili-oil`
+- [ ] `chinese-chicken-salad-with-sesame-dressing`
+- [ ] `chinese-cucumber-salad`
+- [ ] `crispy-fried-lettuce`
+- [ ] `dan-dan-noodles`
+- [ ] `fish-flavored-eggplant`
+- [ ] `five-spice-powder`
+- [ ] `glass-noodle-salad`
+- [ ] `homemade-chinese-noodles-stir-fried-vegetables`
+- [ ] `honey-chili-vegetable-balls`
+- [ ] `honey-glazed-mushrooms`
+- [ ] `hot-and-sour-soup`
+- [ ] `hot-chili-sauce`
+- [ ] `hot-garlic-chicken`
+- [ ] `hot-garlic-chinese-vegetables`
+- [ ] `hot-garlic-sauce`
+- [ ] `julienne-carrot-salad`
+- [ ] `kung-pao-chicken`
+- [ ] `mala-chili-oil`
+- [ ] `mantou`
+- [ ] `potato-chili`
+- [ ] `premium-vegetable-fried-rice`
+- [ ] `shredded-chicken-with-black-bean-sauce`
+- [ ] `sichuan-chicken-chili`
+- [ ] `soft-fried-chicken-with-hot-bean-sauce`
+- [ ] `spring-rolls`
+- [ ] `stir-fried-vegetables-oyster-noodles`
+- [ ] `sweet-and-sour-chicken`
+- [ ] `szechuan-fish`
+- [ ] `tomato-egg-drop-soup`
+- [ ] `vegetable-fried-rice`
+- [ ] `vegetable-manchurian`
+- [ ] `vegetable-noodle-soup`
+- [ ] `vegetarian-vegan-hot-and-sour-soup`
+- [ ] `wonton-soup`
+
+## Continental (89)
+
+- [ ] `baked-fish-with-orange-ginger-gel`
+- [ ] `bechamel-sauce-white-sauce`
+- [ ] `boiled-eggs`
+- [ ] `bouquet-garni`
+- [ ] `buffalo-wings`
+- [ ] `cheese-and-potato-balls`
+- [ ] `chicken-a-la-kiev`
+- [ ] `chicken-a-la-king`
+- [ ] `chicken-broth`
+- [ ] `chicken-cordon-bleu`
+- [ ] `chicken-goulash`
+- [ ] `chicken-hawaii-salad`
+- [ ] `chicken-schnitzel`
+- [ ] `chicken-soup`
+- [ ] `chicken-supreme-with-supreme-sauce`
+- [ ] `chilled-watermelon-feta-soup`
+- [ ] `cilantro-yogurt-chicken`
+- [ ] `classic-caesar-salad`
+- [ ] `classic-chicken-ballotine`
+- [ ] `classic-french-style-omelet`
+- [ ] `classic-french-toast`
+- [ ] `classic-hamburger`
+- [ ] `club-sandwich`
+- [ ] `cornflakes-coated-chicken`
+- [ ] `court-bouillon-for-poaching-fish`
+- [ ] `cream-of-green-peas-soup`
+- [ ] `cream-of-mushroom-soup`
+- [ ] `cream-of-spinach-soup`
+- [ ] `cream-of-tomato-soup`
+- [ ] `creamy-cauliflower-soup`
+- [ ] `crispy-chicken-strips-with-garlic-herb-aioli`
+- [ ] `egg-mayonnaise`
+- [ ] `eggs-benedict`
+- [ ] `espagnole-sauce-brown-sauce`
+- [ ] `fish-fingers`
+- [ ] `fish-florentine`
+- [ ] `french-onion-soup`
+- [ ] `fried-eggs`
+- [ ] `fried-fish-with-tartar-sauce`
+- [ ] `fried-ravioli`
+- [ ] `greek-salad-horiatiki`
+- [ ] `grilled-chicken-avocado-club-sandwich`
+- [ ] `grilled-chicken-breast-hasselback-potato-glazed-carrot-beetroot-puree`
+- [ ] `grilled-chicken-sizzler`
+- [ ] `grilled-chicken-tuscan-potatoes-buttered-vegetables-chicken-jus`
+- [ ] `grilled-eggplant-salad`
+- [ ] `grilled-pork-chops-with-mustard-and-sage`
+- [ ] `grilled-steaks-with-hollandaise-sauce`
+- [ ] `hamburger`
+- [ ] `hash-brown-potato`
+- [ ] `hollandaise-sauce`
+- [ ] `kentucky-fried-chicken`
+- [ ] `lamb-stew-printaniere`
+- [ ] `mayonnaise`
+- [ ] `meat-balls-deep-fried-ketchup-glazed`
+- [ ] `meatballs-with-tomato-sauce`
+- [ ] `mini-chicken-sashlics`
+- [ ] `mirepoix`
+- [ ] `mixed-green-julienne-salad`
+- [ ] `mutton-broth`
+- [ ] `nicoise-salad`
+- [ ] `omelet`
+- [ ] `onion-rings`
+- [ ] `pan-seared-pork-chops-with-mustard-cream-sauce`
+- [ ] `pan-seared-seabass-with-lemon-butter-beurre-blanc`
+- [ ] `pan-seared-seabass-with-lemon-butter-sauce`
+- [ ] `pancakes`
+- [ ] `pasta-salad`
+- [ ] `pineapple-cheese-cherry-sticks`
+- [ ] `pineapple-gazpacho`
+- [ ] `poached-egg`
+- [ ] `poached-fish-florentine`
+- [ ] `pomme-puree-french-mashed-potatoes`
+- [ ] `potato-and-leek-soup-potage-parmentier`
+- [ ] `potato-croquettes`
+- [ ] `potato-egg-salad`
+- [ ] `potato-leek-soup`
+- [ ] `prawn-bisque`
+- [ ] `prawn-shrimp-cocktail`
+- [ ] `roasted-white-fish-with-orange-ginger-gel`
+- [ ] `russian-salad`
+- [ ] `scrambled-eggs`
+- [ ] `steam-fish-with-hollandaise-sauce`
+- [ ] `supreme-of-chicken-with-mushroom-veloute-and-truffle-mash`
+- [ ] `tomato-sauce`
+- [ ] `vegetable-rice-salad`
+- [ ] `veloute-sauce`
+- [ ] `waffle`
+- [ ] `waldorf-salad`
+
+## Indian (126)
+
+- [ ] `advanced-kitchen-king-masala`
+- [ ] `aloo-chaat`
+- [ ] `aloo-chop`
+- [ ] `aloo-dum`
+- [ ] `aloo-gobi`
+- [ ] `aloo-matar-bhaji`
+- [ ] `aloo-paratha`
+- [ ] `aloo-tikki`
+- [ ] `badam-barfi`
+- [ ] `baingan-bharta`
+- [ ] `balushahi`
+- [ ] `bengali-chenna-rasgulla`
+- [ ] `besan-barfi`
+- [ ] `bhature`
+- [ ] `boondi-raita`
+- [ ] `bread-pakoda`
+- [ ] `brown-gravy`
+- [ ] `chana-masala`
+- [ ] `chicken-65`
+- [ ] `chicken-biryani`
+- [ ] `chicken-boti-kabab`
+- [ ] `chicken-chettinad`
+- [ ] `chicken-curry`
+- [ ] `chicken-seekh-kabab`
+- [ ] `chicken-shahi-korma`
+- [ ] `chicken-sorba`
+- [ ] `chicken-tandoori`
+- [ ] `chicken-tikka-masala`
+- [ ] `chicken-tikka`
+- [ ] `chicken-vindaloo`
+- [ ] `chole-bhature`
+- [ ] `churma-ladoo`
+- [ ] `classic-bengali-sandesh`
+- [ ] `classic-chole`
+- [ ] `coconut-based-gravy`
+- [ ] `coconut-chutney`
+- [ ] `curd-rice`
+- [ ] `dahi-aloo`
+- [ ] `dal-makhani`
+- [ ] `dal-tadka`
+- [ ] `dhaniya-chutney`
+- [ ] `doodh-barfi`
+- [ ] `dosa`
+- [ ] `fish-amritsari`
+- [ ] `fish-curry`
+- [ ] `fried-green-chili`
+- [ ] `gajar-ka-halwa`
+- [ ] `goan-sannas`
+- [ ] `gobi-masala`
+- [ ] `gulab-jamun`
+- [ ] `hara-bhara-kebab`
+- [ ] `hyderabadi-dum-biryani`
+- [ ] `idiyappam`
+- [ ] `idli`
+- [ ] `jalebi`
+- [ ] `jeera-rice`
+- [ ] `kachumber-salad`
+- [ ] `kadai-mushroom`
+- [ ] `kaju-katli`
+- [ ] `kalakand`
+- [ ] `kashmiri-pulao`
+- [ ] `kheer`
+- [ ] `kopra-paak`
+- [ ] `kori-gassi`
+- [ ] `kulfi`
+- [ ] `lemon-rice`
+- [ ] `makhani-gravy`
+- [ ] `malai-kofta-curry`
+- [ ] `masala-dosa`
+- [ ] `matar-paneer`
+- [ ] `medu-vada`
+- [ ] `mint-chutney`
+- [ ] `mixed-vegetable-salad`
+- [ ] `motichoor-ladoo`
+- [ ] `mulligatawny-soup`
+- [ ] `mutton-rogan-josh`
+- [ ] `mysore-pak`
+- [ ] `nargisi-kofta`
+- [ ] `neer-dosa`
+- [ ] `pakoda-onion-base`
+- [ ] `palak-paneer`
+- [ ] `paneer-butter-masala`
+- [ ] `paneer-shami-kebab`
+- [ ] `paneer-tikka`
+- [ ] `pani-puri-golgappa`
+- [ ] `pani-puri-masala`
+- [ ] `paya-sorba`
+- [ ] `peda`
+- [ ] `plain-rice`
+- [ ] `poriyal-michelin-style`
+- [ ] `poriyal`
+- [ ] `pork-vindaloo`
+- [ ] `puri-bhaji`
+- [ ] `puri`
+- [ ] `ragi-mudde`
+- [ ] `raita`
+- [ ] `rajma-masala`
+- [ ] `rasam`
+- [ ] `rasmalai`
+- [ ] `rava-coconut-laddu`
+- [ ] `rava-kesari`
+- [ ] `red-gravy`
+- [ ] `reshmi-kabab`
+- [ ] `sambar`
+- [ ] `samosa`
+- [ ] `sandesh`
+- [ ] `seekh-kebab`
+- [ ] `shahi-tukda`
+- [ ] `signature-curry-formula`
+- [ ] `south-indian-coconut-based-gravy`
+- [ ] `special-fish-curry`
+- [ ] `suji-halawa`
+- [ ] `tandoori-chicken`
+- [ ] `tomato-chutney`
+- [ ] `tomato-rice`
+- [ ] `tomato-shorba`
+- [ ] `vegetable-cutlets`
+- [ ] `vegetable-jhalfrezi`
+- [ ] `vegetable-korma`
+- [ ] `vegetable-pakoda-fritters`
+- [ ] `vegetable-pakoda`
+- [ ] `vegetable-pulao`
+- [ ] `ven-pongal`
+- [ ] `white-gravy-cco`
+- [ ] `white-gravy`
+- [ ] `yellow-gravy`
+
+## Indo-chinese (5)
+
+- [ ] `butter-garlic-chicken`
+- [ ] `chicken-manchow-soup`
+- [ ] `manchow-soup`
+- [ ] `potato-chili`
+- [ ] `vegetable-manchow-soup`
+
+## Italian (21)
+
+- [ ] `caprese-salad`
+- [ ] `chicken-cacciatore`
+- [ ] `chicken-parmigiana`
+- [ ] `chicken-piccata`
+- [ ] `enriched-pizza-dough`
+- [ ] `fettuccine-alfredo-sauce`
+- [ ] `fettuccine-with-basil-pesto`
+- [ ] `fresh-pasta-dough`
+- [ ] `hawaiian-pizza`
+- [ ] `italian-seasoning`
+- [ ] `mushroom-ravioli-with-cream-sauce`
+- [ ] `neapolitan-pizza`
+- [ ] `pizza-alla-funghi`
+- [ ] `pizza-dough`
+- [ ] `pizza-margherita`
+- [ ] `pizza-sauce`
+- [ ] `poulet-a-la-pizza`
+- [ ] `spaghetti-aglio-e-olio`
+- [ ] `spaghetti-bolognese`
+- [ ] `spaghetti-carbonara`
+- [ ] `tomato-sauce`
+
+## Malaysian (1)
+
+- [ ] `hokkien-mee`
+
+## Mexican (25)
+
+- [ ] `chicken-enchiladas`
+- [ ] `chicken-fajitas`
+- [ ] `chicken-quesadillas`
+- [ ] `chicken-tacos`
+- [ ] `chimichanga`
+- [ ] `classic-loaded-nachos`
+- [ ] `corn-tortillas`
+- [ ] `entomatado-de-pollo`
+- [ ] `flour-tortillas`
+- [ ] `fully-loaded-nachos`
+- [ ] `guacamole`
+- [ ] `mexican-chicken-salad`
+- [ ] `mexican-chopped-salad`
+- [ ] `mexican-corn-salad`
+- [ ] `mexican-rice`
+- [ ] `mushroom-burrito`
+- [ ] `mushroom-tostadas`
+- [ ] `nachos-with-corn-salsa`
+- [ ] `nachos-with-fresh-tomato-salsa`
+- [ ] `paneer-enchiladas`
+- [ ] `salsa-roja`
+- [ ] `salsa-verde`
+- [ ] `sour-cream`
+- [ ] `spicy-beans-with-tortilla-chips`
+- [ ] `tortilla-chips`
+
+## Nepali (8)
+
+- [x] `buff-steamed-momo` — reviewed 2026-12-18
+- [x] `chicken-kurkure` — reviewed 2026-12-18
+- [x] `jeri` — reviewed 2026-12-18
+- [x] `jhol-momo` — reviewed 2026-12-18
+- [x] `lal-mohan` — reviewed 2026-12-18
+- [x] `malpuwa` — reviewed 2026-12-18
+- [x] `mustang-aloo` — reviewed 2026-12-18
+- [x] `ultimate-restaurant-style-chicken-kurkure` — reviewed 2026-12-18
+
+## Spanish (1)
+
+- [ ] `churros`
+
+## Thai (14)
+
+- [ ] `chicken-satay-with-peanut-sauce`
+- [ ] `gaeng-garee`
+- [ ] `gai-pad-khing`
+- [ ] `gai-thod`
+- [ ] `khao-moo-daeng`
+- [ ] `khao-soi-kai`
+- [ ] `nam-prik-gaeng-kiew-wan`
+- [ ] `pad-thai`
+- [ ] `por-pia-tod`
+- [ ] `red-curry-paste`
+- [ ] `sweet-eggplant-and-oyster-mushroom-stir-fry`
+- [ ] `tofu-larb`
+- [ ] `tom-kha-gai`
+- [ ] `tom-yam-kai`
+
+## Tibetan (1)
+
+- [ ] `thenthuk`
+
+## Turkish (6)
+
+- [ ] `adana-kebab`
+- [ ] `baklava`
+- [ ] `hunkar-begendi`
+- [ ] `iskender-kebab`
+- [ ] `kunefe`
+- [ ] `tulumba`
+
+## Vietnamese (1)
+
+- [ ] `fresh-spring-rolls`
+
