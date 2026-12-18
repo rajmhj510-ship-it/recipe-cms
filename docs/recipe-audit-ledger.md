@@ -231,15 +231,15 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `jalebi` — reviewed 2026-12-18
 - [x] `jeera-rice` — reviewed 2026-12-18
 - [x] `kachumber-salad` — reviewed 2026-12-18
-- [ ] `kadai-mushroom`
-- [ ] `kaju-katli`
-- [ ] `kalakand`
-- [ ] `kashmiri-pulao`
-- [ ] `kheer`
+- [x] `kadai-mushroom` — reviewed 2026-12-18
+- [x] `kaju-katli` — reviewed 2026-12-18
+- [x] `kalakand` — reviewed 2026-12-18
+- [x] `kashmiri-pulao` — reviewed 2026-12-18
+- [x] `kheer` — reviewed 2026-12-18
 - [ ] `kopra-paak`
-- [ ] `kori-gassi`
-- [ ] `kulfi`
-- [ ] `lemon-rice`
+- [x] `kori-gassi` — reviewed 2026-12-18
+- [x] `kulfi` — reviewed 2026-12-18
+- [x] `lemon-rice` — reviewed 2026-12-18
 - [ ] `makhani-gravy`
 - [ ] `malai-kofta-curry`
 - [ ] `masala-dosa`
