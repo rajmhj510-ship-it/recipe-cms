@@ -45,7 +45,7 @@ Recipe content is version-controlled, so new recipes can be proposed without usi
 
 A reusable JSON example is available at `docs/recipe-template.json`. When opening a recipe-content pull request, select the `recipe-content.md` template so reviewers can check the recipe text, image rights, and validation result.
 
-Keep recipe JSON compatible with the existing cookbook format: provide a clear `title`, category, ingredient sections with `items`, and instruction sections with `steps`. The validator does not reject a contribution solely because recipe content is incomplete. It reports missing ingredients/instructions and other editorial gaps as warnings so a draft can still be reviewed. It can safely normalize missing category metadata from the cuisine folder, blank section titles, and blank/invalid list entries; it never invents ingredient quantities or cooking steps.
+Keep recipe JSON compatible with the existing cookbook format: provide a clear `title`, category, ingredient sections with `items`, and instruction sections with `steps`. Ingredient quantities must be written quantity-first (for example, `1 tbsp salt`); name-first forms such as `salt 1 tbsp` fail cookbook validation. The validator does not reject a contribution solely because recipe content is incomplete. It reports missing ingredients/instructions and other editorial gaps as warnings so a draft can still be reviewed. It can safely normalize missing category metadata from the cuisine folder, blank section titles, and blank/invalid list entries; it never invents ingredient quantities or cooking steps.
 
 Before opening a pull request, run:
 

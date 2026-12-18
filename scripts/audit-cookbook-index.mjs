@@ -29,6 +29,19 @@ function walkJson(directory) {
     });
 }
 
+function normalizedImagePath(value) {
+  if (typeof value !== "string") return "";
+  let relative = value.replace(/\\/g, "/").replace(/^\/+/, "");
+  if (relative.startsWith("assets/images/")) {
+    relative = relative.slice("assets/images/".length);
+  } else if (relative.startsWith("cookbook/images/")) {
+    relative = relative.slice("cookbook/images/".length);
+  } else if (relative.startsWith("public/cookbook/images/")) {
+    relative = relative.slice("public/cookbook/images/".length);
+  }
+  return relative;
+}
+
 function normalizedId(value) {
   if (typeof value !== "string" && typeof value !== "number") return "";
   return String(value).trim();
@@ -116,6 +129,20 @@ for (const cuisine of master) {
         recipe.category.trim().toLowerCase() !== cuisine.category.trim().toLowerCase()) {
       errors.push(`${entry.file}: recipe category "${recipe.category ?? "(missing)"}" does not match cuisine index "${cuisine.category}".`);
     }
+    if (typeof entry.title !== "string" || entry.title.trim() !== recipe.title.trim()) {
+      errors.push(entry.file + ": recipe title does not match its cuisine index entry.");
+    }
+
+    for (const field of ["time", "difficulty"]) {
+      if (String(entry[field] ?? "").trim() !== String(recipe[field] ?? "").trim()) {
+        errors.push(entry.file + ": recipe " + field + " does not match its cuisine index entry.");
+      }
+    }
+
+    if (normalizedImagePath(entry.image) !== normalizedImagePath(recipe.image)) {
+      errors.push(entry.file + ": recipe image path does not match its cuisine index entry.");
+    }
+
   }
 }
 

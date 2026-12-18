@@ -219,7 +219,7 @@ if (warnings.length) {
   for (const warning of warnings) console.warn(`- ${warning}`);
 }
 if (fix) console.log(`Automatically repaired ${repairedCount} recipe file(s).`);
-else console.log("Run `npm run cookbook:fix` to save safe automatic repairs.");
+else console.log("Run `npm run cookbook:fix` for safe metadata/structure repairs; ingredient quantity order must be corrected manually.");
 
 if (ingredientFormatErrors.length) {
   console.error(`\nIngredient formatting failed with ${ingredientFormatErrors.length} issue(s):`);
