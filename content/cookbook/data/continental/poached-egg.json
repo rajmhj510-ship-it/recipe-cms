@@ -1,15 +1,75 @@
 {
-  "id":"303","title":"Poached Eggs","description":"Fresh eggs are gently cooked in barely simmering water until the whites are set and the yolks reach the desired consistency. Serve on toasted sourdough with spinach or asparagus, or use as the base for Eggs Benedict and Eggs Florentine.","category":"Continental","time":"10 min","difficulty":"Medium","image":"assets/images/continental/poached-egg.jpg",
-  "ingredients":[
-    {"title":"For the Eggs","items":["4 very fresh large eggs","2 litres water","1 tbsp white-wine vinegar, optional"]},
-    {"title":"For Serving","items":["Toasted sourdough bread","Wilted spinach or asparagus tips","Hollandaise sauce, optional","Fresh chives, tarragon, or parsley"]}
+  "id": "303",
+  "title": "Poached Eggs",
+  "description": "Fresh eggs are gently cooked in barely simmering water until the whites are set and the yolks reach the desired consistency. Serve on toasted sourdough with spinach or asparagus, or use as the base for Eggs Benedict and Eggs Florentine.",
+  "category": "Continental",
+  "time": "10 min",
+  "difficulty": "Medium",
+  "image": "assets/images/continental/poached-egg.jpg",
+  "ingredients": [
+    {
+      "title": "For the Eggs",
+      "items": [
+        "4 very fresh large eggs",
+        "2 litres water",
+        "1 tbsp white-wine vinegar, optional"
+      ]
+    },
+    {
+      "title": "For Serving",
+      "items": [
+        "Toasted sourdough bread",
+        "Wilted spinach or asparagus tips",
+        "Hollandaise sauce, optional",
+        "Fresh chives, tarragon, or parsley"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Prepare the Poaching Water","steps":["Fill a wide saucepan with the water and bring it to a gentle simmer, about 82–85°C (180–185°F). The water should not boil vigorously.","Add the vinegar if using. It can help the whites set neatly, but it is optional."]},
-    {"title":"Prepare the Eggs","steps":["Crack each egg into a separate small cup or ramekin, checking that the yolk is intact.","Use very fresh eggs because their whites hold together better during poaching."]},
-    {"title":"Poach the Eggs","steps":["Stir the water gently to create a mild movement; a strong whirlpool is not needed.","Slide one egg at a time carefully into the water, keeping the pan at a gentle simmer.","Poach for about 3–4 minutes for a set white and runny yolk, or longer for a firmer yolk.","Lift each egg out with a slotted spoon and drain on a clean paper towel. Trim any wispy edges if desired."]},
-    {"title":"Serve","steps":["Place the poached egg on buttered sourdough with spinach or asparagus.","Spoon over Hollandaise if desired and garnish with fresh herbs.","Serve immediately."]}
+  "instruction": [
+    {
+      "title": "Prepare the Poaching Water",
+      "steps": [
+        "Fill a wide saucepan with the water and bring it to a gentle simmer, about 82–85°C (180–185°F). The water should not boil vigorously.",
+        "Add the vinegar if using. It can help the whites set neatly, but it is optional."
+      ]
+    },
+    {
+      "title": "Prepare the Eggs",
+      "steps": [
+        "Crack each egg into a separate small cup or ramekin, checking that the yolk is intact.",
+        "Use very fresh eggs because their whites hold together better during poaching."
+      ]
+    },
+    {
+      "title": "Poach the Eggs",
+      "steps": [
+        "Stir the water gently to create a mild movement; a strong whirlpool is not needed.",
+        "Slide one egg at a time carefully into the water, keeping the pan at a gentle simmer.",
+        "Poach for about 3–4 minutes for a set white and runny yolk, or longer for a firmer yolk.",
+        "Poach for about 3–4 minutes for a set white and runny yolk, or longer for a firmer yolk. For runny yolks, use pasteurized shell eggs; otherwise cook until both the white and yolk are firm."
+      ]
+    },
+    {
+      "title": "Serve",
+      "steps": [
+        "Place the poached egg on buttered sourdough with spinach or asparagus.",
+        "Spoon over Hollandaise if desired and garnish with fresh herbs.",
+        "Serve immediately."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve on buttered sourdough with wilted spinach or asparagus.","Use for Eggs Benedict or Eggs Florentine.","Add to a grain bowl or seasonal vegetable plate."]},
-  "chefTips":["Very fresh eggs produce neater poached whites.","Keep the water at a gentle simmer; vigorous boiling can break the whites apart.","Poached eggs with runny yolks carry a food-safety risk. Use pasteurized eggs for runny preparations, especially for people at higher risk, or cook until both white and yolk are firm.","Poach one or two eggs at a time so the water temperature remains steady."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve on buttered sourdough with wilted spinach or asparagus.",
+      "Use for Eggs Benedict or Eggs Florentine.",
+      "Add to a grain bowl or seasonal vegetable plate."
+    ]
+  },
+  "chefTips": [
+    "Very fresh eggs produce neater poached whites.",
+    "Keep the water at a gentle simmer; vigorous boiling can break the whites apart.",
+    "Poached eggs with runny yolks carry a food-safety risk. Use pasteurized eggs for runny preparations, especially for people at higher risk, or cook until both white and yolk are firm.",
+    "Poach one or two eggs at a time so the water temperature remains steady."
+  ]
 }

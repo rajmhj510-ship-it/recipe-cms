@@ -32,7 +32,7 @@
       "steps": [
         "Gently slide the eggs into the pan, keeping the yolks intact and leaving space between them.",
         "Cook over low to medium-low heat until the whites are mostly set, about 2–3 minutes.",
-        "For sunny-side-up eggs with a more fully cooked top, cover the pan for 30–60 seconds to trap steam.",
+        "For sunny-side-up eggs with a more fully cooked top, cover the pan for 30–60 seconds to trap steam. For runny yolks, use pasteurized shell eggs; otherwise cook until both the white and yolk are firm.",
         "For over-easy eggs, slide a thin spatula underneath and turn carefully. Cook briefly on the second side."
       ]
     },
@@ -58,5 +58,6 @@
     "A lid helps cook the top of the white without needing to flip the egg.",
     "Runny yolks are a personal preference but carry a food-safety risk; use pasteurized eggs for runny preparations, especially for people at higher risk, or cook until both white and yolk are firm.",
     "Serve immediately for the best texture."
-  ]
+  ],
+  "servings": 1
 }

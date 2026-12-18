@@ -44,7 +44,7 @@
     {
       "title": "Fold and Serve",
       "steps": [
-        "Tilt the pan and use the spatula to roll the omelet into a neat oval or cylinder.",
+        "Tilt the pan and use the spatula to roll the omelet into a neat oval or cylinder. For a soft-set omelet, use pasteurized eggs if serving anyone at higher risk from foodborne illness.",
         "Slide onto a warm plate seam-side down. The surface should be smooth and pale, not browned.",
         "Finish with chopped herbs and serve immediately."
       ]
@@ -63,5 +63,6 @@
     "Keep the heat moderate; high heat makes the eggs tough and causes browning.",
     "A flexible spatula helps form small curds without scratching a nonstick pan.",
     "For people at higher risk from foodborne illness, cook eggs until fully set or use pasteurized eggs."
-  ]
+  ],
+  "servings": 1
 }

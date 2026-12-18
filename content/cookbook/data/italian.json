@@ -15,13 +15,13 @@
     "category": "Italian",
     "file": "data/italian/chicken-cacciatore.json",
     "image": "assets/images/italian/chicken-cacciatore.jpg",
-    "description": "",
+    "description": "Chicken braised in a rustic tomato and wine sauce with peppers, herbs, and optional olives and capers.",
     "time": "1 hr 20 min",
     "difficulty": "Medium"
   },
   {
     "id": 902,
-    "title": "Pizza Sauce",
+    "title": "Cooked Italian Pizza Sauce",
     "category": "Italian",
     "file": "data/italian/pizza-sauce.json",
     "image": "assets/images/italian/pizza-sauce.jpg",
@@ -31,7 +31,7 @@
   },
   {
     "id": 903,
-    "title": "Tomato Sauce",
+    "title": "Italian Tomato Sauce (Sugo al Pomodoro)",
     "category": "Italian",
     "file": "data/italian/tomato-sauce.json",
     "image": "assets/images/italian/tomato-sauce.jpg",
@@ -41,12 +41,12 @@
   },
   {
     "id": 904,
-    "title": "Pizza Dough",
+    "title": "Classic Pizza Dough",
     "category": "Italian",
     "file": "data/italian/pizza-dough.json",
     "image": "assets/images/italian/pizza-dough.jpg",
     "description": "Traditional Neapolitan pizza dough with long cold fermentation.",
-    "time": "48 hrs",
+    "time": "28–53 hr, including 24–48 hr cold fermentation, bulk rest, final proof and baking.",
     "difficulty": "Medium"
   },
   {
@@ -56,7 +56,7 @@
     "file": "data/italian/enriched-pizza-dough.json",
     "image": "assets/images/italian/enriched-pizza-dough.jpg",
     "description": "Rich, buttery pizza dough with milk and olive oil for a tender crust.",
-    "time": "48 hrs",
+    "time": "28–54 hr, including 24–48 hr cold fermentation, bulk rest, final proof and baking.",
     "difficulty": "Medium"
   },
   {
@@ -66,7 +66,7 @@
     "file": "data/italian/hawaiian-pizza.json",
     "image": "assets/images/italian/hawaiian-pizza.jpg",
     "description": "Classic pizza topped with mozzarella, ham, and grilled pineapple.",
-    "time": "32 min",
+    "time": "16–23 hr, including 12–18 hr cold fermentation, bulk rest, final proof and baking.",
     "difficulty": "Medium"
   },
   {
@@ -76,7 +76,7 @@
     "file": "data/italian/pizza-alla-funghi.json",
     "image": "assets/images/italian/pizza-alla-funghi.jpg",
     "description": "Restaurant-quality mushroom pizza with mozzarella and Parmigiano-Reggiano.",
-    "time": "35 min",
+    "time": "2 hr",
     "difficulty": "Medium"
   },
   {
@@ -86,32 +86,32 @@
     "file": "data/italian/pizza-margherita.json",
     "image": "assets/images/italian/pizza-margherita.jpg",
     "description": "Authentic Neapolitan pizza with tomato, mozzarella, basil, and olive oil.",
-    "time": "48 hrs",
+    "time": "28–52 hr, including 24–48 hr cold fermentation, bulk rest, final proof and baking.",
     "difficulty": "Medium"
   },
   {
     "id": 909,
-    "title": "Neapolitan Pizza",
+    "title": "Neapolitan Pizza (Pizza Napoletana)",
     "category": "Italian",
     "file": "data/italian/neapolitan-pizza.json",
     "image": "assets/images/italian/pizza-napoletana.jpg",
     "description": "Traditional Pizza Napoletana with an airy cornicione and simple toppings.",
-    "time": "14 hrs",
+    "time": "Fermentation: 9–14 hr at room temperature, or up to 24 hr refrigerated; add shaping, preheating and baking time.",
     "difficulty": "Medium"
   },
   {
     "id": 910,
-    "title": "Poulet à la Pizza (Chicken Pizza)",
+    "title": "Chicken Pizza (Pizza con Pollo)",
     "category": "Italian",
     "file": "data/italian/poulet-a-la-pizza.json",
     "image": "assets/images/italian/poulet-à-la-pizza.jpg",
     "description": "Wood-fired style chicken pizza with mozzarella and San Marzano tomato sauce.",
-    "time": "32 min",
+    "time": "24–28 hr, including 20–24 hr cold fermentation, bulk rest, final proof and baking.",
     "difficulty": "Medium"
   },
   {
     "id": 911,
-    "title": "Caprese Salad",
+    "title": "Caprese Salad (Insalata Caprese)",
     "category": "Italian",
     "file": "data/italian/caprese-salad.json",
     "image": "assets/images/italian/caprese-salad.jpg",
@@ -141,7 +141,7 @@
   },
   {
     "id": 915,
-    "title": "Fresh Pasta Dough",
+    "title": "Fresh Egg Pasta Dough",
     "category": "Italian",
     "file": "data/italian/fresh-pasta-dough.json",
     "image": "assets/images/italian/fresh-pasta-dough.jpg",
@@ -161,12 +161,12 @@
   },
   {
     "id": 917,
-    "title": "Fettuccine Alfredo Sauce",
+    "title": "Creamy Fettuccine Alfredo",
     "category": "Italian",
     "file": "data/italian/fettuccine-alfredo-sauce.json",
     "image": "assets/images/italian/fettuccine-afredo-sauce.jpg",
     "description": "Silky, restaurant-quality Alfredo sauce with butter, cream, and Parmigiano-Reggiano.",
-    "time": "15 min",
+    "time": "25 min",
     "difficulty": "Easy"
   },
   {
@@ -186,7 +186,7 @@
     "file": "data/italian/chicken-parmigiana.json",
     "image": "assets/images/italian/chicken-parmigiana.jpg",
     "description": "Breaded chicken baked with tomato sauce, mozzarella, and Parmesan cheese.",
-    "time": "55 min",
+    "time": "1 hr",
     "difficulty": "Medium"
   },
   {
@@ -201,12 +201,12 @@
   },
   {
     "id": 921,
-    "title": "Italian Seasoning",
+    "title": "Italian Herb Seasoning",
     "category": "Italian",
     "file": "data/italian/italian-seasoning.json",
     "image": "assets/images/italian/italian-seasoning.jpg",
     "description": "Restaurant-quality Italian herb blend for pasta, pizza, marinades, and roasted vegetables.",
-    "time": "10 min",
+    "time": "5 min",
     "difficulty": "Easy"
   }
 ]

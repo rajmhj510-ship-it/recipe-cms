@@ -1,18 +1,108 @@
 {
-  "id":"360","title":"Mediterranean Pasta Salad","description":"A colourful pasta salad with al dente farfalle or penne, tomatoes, cucumber, olives, roasted peppers, feta, and a simple red-wine vinaigrette. Serve chilled or at room temperature as a side dish or light lunch.","category":"Continental","time":"30 min","difficulty":"Easy","image":"assets/images/continental/pasta-salad.jpg",
-  "ingredients":[
-    {"title":"For the Pasta","items":["250 g farfalle or penne pasta","1 tbsp olive oil","Salt, for the cooking water"]},
-    {"title":"For the Salad","items":["1 cup cherry tomatoes, halved","1 medium cucumber, deseeded and diced","1 small red onion, thinly sliced","½ cup pitted Kalamata olives, halved","½ cup roasted bell peppers, sliced","100 g feta, crumbled or cubed","2 tbsp chopped fresh parsley","1 tbsp torn fresh basil leaves"]},
-    {"title":"For the Dressing","items":["60 ml extra-virgin olive oil","2 tbsp red-wine vinegar","1 tsp Dijon mustard","½ tsp honey, optional","1 garlic clove, finely grated or roasted and mashed","Salt and freshly ground black pepper, to taste"]},
-    {"title":"Optional Additions","items":["Toasted pine nuts or walnuts","Grilled chicken, cooked prawns, or chickpeas","Microgreens, for garnish"]}
+  "id": "360",
+  "title": "Mediterranean Pasta Salad",
+  "description": "A colourful pasta salad with al dente farfalle or penne, tomatoes, cucumber, olives, roasted peppers, feta, and a simple red-wine vinaigrette. Serve chilled or at room temperature as a side dish or light lunch.",
+  "category": "Continental",
+  "time": "30 min",
+  "difficulty": "Easy",
+  "image": "assets/images/continental/pasta-salad.jpg",
+  "ingredients": [
+    {
+      "title": "For the Pasta",
+      "items": [
+        "250 g farfalle or penne pasta",
+        "1 tbsp olive oil",
+        "Salt, for the cooking water"
+      ]
+    },
+    {
+      "title": "For the Salad",
+      "items": [
+        "1 cup cherry tomatoes, halved",
+        "1 medium cucumber, deseeded and diced",
+        "1 small red onion, thinly sliced",
+        "½ cup pitted Kalamata olives, halved",
+        "½ cup roasted bell peppers, sliced",
+        "100 g feta, crumbled or cubed",
+        "2 tbsp chopped fresh parsley",
+        "1 tbsp torn fresh basil leaves"
+      ]
+    },
+    {
+      "title": "For the Dressing",
+      "items": [
+        "60 ml extra-virgin olive oil",
+        "2 tbsp red-wine vinegar",
+        "1 tsp Dijon mustard",
+        "½ tsp honey, optional",
+        "1 garlic clove, finely grated or roasted and mashed",
+        "Salt and freshly ground black pepper, to taste"
+      ]
+    },
+    {
+      "title": "Optional Additions",
+      "items": [
+        "Toasted pine nuts or walnuts",
+        "Grilled chicken, cooked prawns, or chickpeas",
+        "Microgreens, for garnish"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Cook the Pasta","steps":["Bring a large pot of water to a boil and salt it generously.","Cook the pasta according to the packet instructions until just al dente.","Drain and rinse briefly with cool water if serving cold. Drain thoroughly and toss with a little olive oil to prevent sticking. Spread on a tray to cool."]},
-    {"title":"Prepare the Vegetables","steps":["Wash and dry the vegetables.","Thinly slice the red onion. If its flavour is too sharp, soak it in ice water for 5 minutes, then drain and pat dry.","Cut the tomatoes, cucumber, olives, and roasted peppers into bite-size pieces."]},
-    {"title":"Make the Dressing","steps":["Whisk together the vinegar, Dijon mustard, honey if using, garlic, salt, and pepper.","Slowly drizzle in the olive oil while whisking until lightly emulsified.","Taste and adjust the acidity and seasoning."]},
-    {"title":"Assemble the Salad","steps":["Combine the cooled pasta, tomatoes, cucumber, onion, olives, roasted peppers, parsley, and basil in a large bowl.","Add the dressing and toss until evenly coated.","Fold in the feta gently so it keeps some shape.","Cover and refrigerate for at least 15 minutes if serving chilled."]},
-    {"title":"Serve","steps":["Taste again before serving; cold pasta can need a little extra seasoning or vinegar.","Garnish with toasted nuts or microgreens if desired.","Serve chilled or at room temperature."]}
+  "instruction": [
+    {
+      "title": "Cook the Pasta",
+      "steps": [
+        "Bring a large pot of water to a boil and salt it generously.",
+        "Cook the pasta according to the packet instructions until just al dente.",
+        "Drain and rinse briefly with cool water if serving cold. Drain thoroughly, toss with a little olive oil to prevent sticking, spread in a shallow tray to cool quickly, and refrigerate within 2 hours. Keep chilled until assembling the salad."
+      ]
+    },
+    {
+      "title": "Prepare the Vegetables",
+      "steps": [
+        "Wash and dry the vegetables.",
+        "Thinly slice the red onion. If its flavour is too sharp, soak it in ice water for 5 minutes, then drain and pat dry.",
+        "Cut the tomatoes, cucumber, olives, and roasted peppers into bite-size pieces."
+      ]
+    },
+    {
+      "title": "Make the Dressing",
+      "steps": [
+        "Whisk together the vinegar, Dijon mustard, honey if using, garlic, salt, and pepper.",
+        "Slowly drizzle in the olive oil while whisking until lightly emulsified.",
+        "Taste and adjust the acidity and seasoning."
+      ]
+    },
+    {
+      "title": "Assemble the Salad",
+      "steps": [
+        "Combine the cooled pasta, tomatoes, cucumber, onion, olives, roasted peppers, parsley, and basil in a large bowl.",
+        "Add the dressing and toss until evenly coated.",
+        "Fold in the feta gently so it keeps some shape.",
+        "Cover and refrigerate for at least 15 minutes if serving chilled."
+      ]
+    },
+    {
+      "title": "Serve",
+      "steps": [
+        "Taste again before serving; cold pasta can need a little extra seasoning or vinegar.",
+        "Garnish with toasted nuts or microgreens if desired.",
+        "Serve chilled or at room temperature."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve as a side dish with grilled chicken, fish, or vegetables.","Add chickpeas or grilled chicken to make it a more substantial main course.","Pair with crusty bread and a simple green salad."]},
-  "chefTips":["Cook the pasta just until al dente; overcooked pasta becomes soft after dressing.","Drain the pasta and vegetables well so excess water does not dilute the vinaigrette.","Add feta after tossing the pasta so it does not break down completely.","Keep the salad refrigerated and do not leave it at room temperature for more than 2 hours."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve as a side dish with grilled chicken, fish, or vegetables.",
+      "Add chickpeas or grilled chicken to make it a more substantial main course.",
+      "Pair with crusty bread and a simple green salad."
+    ]
+  },
+  "chefTips": [
+    "Cook the pasta just until al dente; overcooked pasta becomes soft after dressing.",
+    "Drain the pasta and vegetables well so excess water does not dilute the vinaigrette.",
+    "Add feta after tossing the pasta so it does not break down completely.",
+    "Keep the salad refrigerated and do not leave it at room temperature for more than 2 hours."
+  ]
 }

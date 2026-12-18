@@ -6,18 +6,18 @@
     "file": "data/continental/fried-fish-with-tartar-sauce.json",
     "image": "assets/images/continental/fried-fish-with-tartar-sauce.jpg",
     "description": "Crispy golden fried fish served with a creamy homemade tartar sauce, delivering a classic continental seafood favorite with a light, flaky interior.",
-    "time": "40 min",
+    "time": "50 min",
     "difficulty": "Medium"
   },
   {
     "id": 302,
-    "title": "Pancakes",
+    "title": "Buttermilk Pancakes",
     "category": "Continental",
     "file": "data/continental/pancakes.json",
     "image": "assets/images/continental/pancakes.jpg",
     "description": "Light, fluffy pancakes with a tender crumb, perfect for breakfast and served with butter, maple syrup, fresh fruits, or whipped cream.",
-    "time": "40 min",
-    "difficulty": "Medium"
+    "time": "35 min",
+    "difficulty": "Easy"
   },
   {
     "id": 303,
@@ -27,7 +27,7 @@
     "image": "assets/images/continental/poached-egg.jpg",
     "description": "A perfectly poached egg with delicate, tender whites and a rich, silky runny yolk, prepared using classic continental culinary techniques.",
     "time": "10 min",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 304,
@@ -57,7 +57,7 @@
     "image": "assets/images/continental/classic-french-style-omelet.jpg",
     "description": "An authentic French-style omelet featuring a silky, pale-yellow exterior and a soft, creamy center prepared with classic culinary precision.",
     "time": "10 min",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 307,
@@ -77,7 +77,7 @@
     "image": "assets/images/continental/eggs-benedict.jpg",
     "description": "A luxurious Eggs Benedict featuring toasted English muffins, poached eggs, Canadian bacon, and silky homemade Hollandaise sauce.",
     "time": "35 min",
-    "difficulty": "Advanced"
+    "difficulty": "Medium"
   },
   {
     "id": 309,
@@ -96,18 +96,18 @@
     "file": "data/continental/classic-french-toast.json",
     "image": "assets/images/continental/classic-french-toast.jpg",
     "description": "Classic French Pain Perdu featuring buttery brioche soaked in rich vanilla custard and pan-fried until golden with a creamy interior.",
-    "time": "20 min",
+    "time": "25 min",
     "difficulty": "Easy"
   },
   {
     "id": 311,
-    "title": "Hash Brown Potato",
+    "title": "Hash Brown Potatoes",
     "category": "Continental",
     "file": "data/continental/hash-brown-potato.json",
     "image": "assets/images/continental/hash-brown-potato.jpg",
     "description": "Golden, crispy hash browns with a tender potato center, prepared using professional techniques for maximum crunch and flavor.",
     "time": "35 min",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 312,
@@ -116,7 +116,7 @@
     "file": "data/continental/grilled-chicken-avocado-club-sandwich.json",
     "image": "assets/images/continental/grilled-chicken-&-avocado-club-sandwich.jpg",
     "description": "A premium grilled chicken and avocado club sandwich layered with fresh vegetables, artisan bread, and creamy garlic aioli.",
-    "time": "30 min",
+    "time": "35 min",
     "difficulty": "Medium"
   },
   {
@@ -146,7 +146,7 @@
     "file": "data/continental/classic-hamburger.json",
     "image": "assets/images/continental/classic-hamburger.jpg",
     "description": "A classic beef hamburger served on toasted brioche with melted cheese, crispy bacon, caramelized onions, and homemade aioli.",
-    "time": "30 min",
+    "time": "35 min",
     "difficulty": "Medium"
   },
   {
@@ -156,8 +156,8 @@
     "file": "data/continental/pan-seared-seabass-with-lemon-butter-sauce.json",
     "image": "assets/images/continental/pan-seared-seabass-with-lemon-butter-sauce.jpg",
     "description": "Pan-seared seabass with crisp golden skin, served alongside a silky lemon butter sauce for an elegant restaurant-quality seafood dish.",
-    "time": "35 min",
-    "difficulty": "Medium"
+    "time": "30 min",
+    "difficulty": "Easy"
   },
   {
     "id": 317,
@@ -181,12 +181,12 @@
   },
   {
     "id": 319,
-    "title": "Roasted White Fish with Orange–Ginger Gel",
+    "title": "Roasted White Fish with Orange-Ginger Butter Sauce",
     "category": "Continental",
     "file": "data/continental/roasted-white-fish-with-orange-ginger-gel.json",
     "image": "assets/images/continental/roasted-white-fish-with-orange-ginger-gel.jpg",
     "description": "Roasted premium white fish served with a smooth orange–ginger gel, citrus accents, and elegant fine-dining presentation.",
-    "time": "50 min",
+    "time": "40 min",
     "difficulty": "Medium"
   },
   {
@@ -196,7 +196,7 @@
     "file": "data/continental/meatballs-with-tomato-sauce.json",
     "image": "assets/images/continental/meatballs-with-tomato-sauce.jpg",
     "description": "Tender homemade meatballs gently simmered in a rich tomato sauce, finished with Parmesan and fresh herbs for classic comfort.",
-    "time": "45 min",
+    "time": "50 min",
     "difficulty": "Medium"
   },
   {
@@ -226,17 +226,17 @@
     "file": "data/continental/supreme-of-chicken-with-mushroom-veloute-and-truffle-mash.json",
     "image": "assets/images/continental/supreme-of-chicken-with-mushroom-velouté-&-Truffle-mash.jpg",
     "description": "Pan-seared chicken supreme served with silky mushroom velouté, truffle mashed potatoes, and glazed seasonal vegetables.",
-    "time": "45 min",
+    "time": "60 min",
     "difficulty": "Medium"
   },
   {
     "id": 324,
-    "title": "Pomme Purée (Joël Robuchon Style)",
+    "title": "Pomme Purée (French Mashed Potatoes)",
     "category": "Continental",
     "file": "data/continental/pomme-puree-french-mashed-potatoes.json",
     "image": "assets/images/continental/pomme-puree-french-mashed-potatoes.jpg",
     "description": "Classic French mashed potatoes enriched with butter and warm milk for an ultra-silky texture.",
-    "time": "40 min",
+    "time": "45 min",
     "difficulty": "Medium"
   },
   {
@@ -266,7 +266,7 @@
     "file": "data/continental/cream-of-green-peas-soup.json",
     "image": "assets/images/continental/cream-of-green-peas-soup.jpg",
     "description": "Smooth and creamy green peas soup finished with fresh cream and herbs.",
-    "time": "35 min",
+    "time": "30 min",
     "difficulty": "Easy"
   },
   {
@@ -287,7 +287,7 @@
     "image": "assets/images/continental/grilled-pork-chops-with-mustard-&-sage.jpg",
     "description": "Herb-marinated grilled pork chops with Dijon mustard and fresh sage.",
     "time": "2 hr 30 min",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 330,
@@ -297,7 +297,7 @@
     "image": "assets/images/continental/cheese-&-potato balls.jpg",
     "description": "Golden crispy potato balls stuffed with melted cheese and coated in crunchy breadcrumbs.",
     "time": "45 min",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 331,
@@ -306,7 +306,7 @@
     "file": "data/continental/potato-egg-salad.json",
     "image": "assets/images/continental/potato-egg-salad.jpg",
     "description": "Creamy potato and egg salad with Dijon dressing and fresh herbs.",
-    "time": "30 min",
+    "time": "35 min, plus chilling",
     "difficulty": "Easy"
   },
   {
@@ -327,7 +327,7 @@
     "image": "assets/images/continental/cilantro-yogurt-chicken.jpg",
     "description": "Tender yogurt-marinated chicken infused with cilantro and herbs.",
     "time": "3 hr",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 334,
@@ -336,17 +336,17 @@
     "file": "data/continental/onion-rings.json",
     "image": "assets/images/continental/onion-rings.jpg",
     "description": "Classic crispy onion rings coated with a light batter and panko breadcrumbs.",
-    "time": "30 min",
+    "time": "35 min",
     "difficulty": "Easy"
   },
   {
     "id": 335,
-    "title": "Russian Salad",
+    "title": "Russian Salad (Olivier Salad)",
     "category": "Continental",
     "file": "data/continental/russian-salad.json",
     "image": "assets/images/continental/russian-salad.jpg",
     "description": "Traditional Russian salad with vegetables, creamy dressing, and optional chicken.",
-    "time": "40 min",
+    "time": "45 min, plus chilling",
     "difficulty": "Easy"
   },
   {
@@ -356,7 +356,7 @@
     "file": "data/continental/mutton-broth.json",
     "image": "assets/images/continental/mutton-broth.jpg",
     "description": "Clear and flavorful mutton broth simmered with aromatic vegetables and herbs.",
-    "time": "2 hr 30 min",
+    "time": "2 hr 45 min",
     "difficulty": "Medium"
   },
   {
@@ -376,7 +376,7 @@
     "file": "data/continental/fish-fingers.json",
     "image": "assets/images/continental/fish-fingers.jpg",
     "description": "Golden crispy fish fingers served with tartar sauce and lemon wedges.",
-    "time": "35 min",
+    "time": "40 min",
     "difficulty": "Easy"
   },
   {
@@ -406,7 +406,7 @@
     "file": "data/continental/potato-croquettes.json",
     "image": "assets/images/continental/potato-croquettes.jpg",
     "description": "Crispy golden potato croquettes with Parmesan and herb filling.",
-    "time": "50 min",
+    "time": "1 hr 20 min, including chilling",
     "difficulty": "Medium"
   },
   {
@@ -416,7 +416,7 @@
     "file": "data/continental/vegetable-rice-salad.json",
     "image": "assets/images/continental/vegetable-rice-salad.jpg",
     "description": "Colorful rice salad with fresh vegetables and a light Dijon vinaigrette.",
-    "time": "40 min",
+    "time": "45 min, plus chilling",
     "difficulty": "Easy"
   },
   {
@@ -427,7 +427,7 @@
     "image": "assets/images/continental/chicken-broth.jpg",
     "description": "Classic clear chicken broth slowly simmered with aromatic vegetables and herbs.",
     "time": "3 hr",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 345,
@@ -436,7 +436,7 @@
     "file": "data/continental/grilled-chicken-sizzler.json",
     "image": "assets/images/continental/grilled-chicken-sizzler.jpg",
     "description": "Grilled chicken served on a sizzling platter with vegetables, mashed potatoes, and demi-glace sauce.",
-    "time": "3 hr",
+    "time": "2 hr 45 min",
     "difficulty": "Medium"
   },
   {
@@ -446,37 +446,37 @@
     "file": "data/continental/mini-chicken-sashlics.json",
     "image": "assets/images/continental/mini-chicken-sashlics.jpg",
     "description": "Mini grilled chicken skewers with colorful vegetables and balsamic glaze.",
-    "time": "2 hr 30 min",
+    "time": "2 hr 45 min",
     "difficulty": "Medium"
   },
   {
     "id": 348,
-    "title": "Potato & Leek Soup",
+    "title": "Vichyssoise (Chilled Potato & Leek Soup)",
     "category": "Continental",
     "file": "data/continental/potato-leek-soup.json",
     "image": "assets/images/continental/potato-&-leek-soup.jpg",
     "description": "Classic creamy potato and leek soup finished with herbs and optional truffle oil.",
-    "time": "45 min",
+    "time": "3 hr, including chilling",
     "difficulty": "Easy"
   },
   {
     "id": 349,
-    "title": "Potato & Leek Soup",
+    "title": "Potato and Leek Soup (Potage Parmentier)",
     "category": "Continental",
     "file": "data/continental/potato-and-leek-soup-potage-parmentier.json",
     "image": "assets/images/continental/potato-and-leek-soup(potage-parmentier).jpg",
     "description": "Classic creamy potato and leek soup finished with herbs and optional truffle oil.",
-    "time": "45 min",
+    "time": "55 min",
     "difficulty": "Easy"
   },
   {
     "id": 350,
-    "title": "Kentucky Fried Chicken",
+    "title": "Southern-Style Buttermilk Fried Chicken",
     "category": "Continental",
     "file": "data/continental/kentucky-fried-chicken.json",
     "image": "assets/images/continental/kentucky-fried-chicken.jpg",
     "description": "Classic Continental-style crispy fried chicken marinated in buttermilk, coated in seasoned flour, and fried until golden brown.",
-    "time": "50 min (plus marination)",
+    "time": "50 min, plus 6 hr or overnight marinating",
     "difficulty": "Medium"
   },
   {
@@ -491,12 +491,12 @@
   },
   {
     "id": 352,
-    "title": "Steam Fish with Hollandaise Sauce",
+    "title": "Steamed Fish with Hollandaise Sauce",
     "category": "Continental",
     "file": "data/continental/steam-fish-with-hollandaise-sauce.json",
     "image": "assets/images/continental/steam-fish-with-hollandaise-sauce.jpg",
     "description": "Delicately steamed white fish served with silky Hollandaise sauce and seasonal vegetables for an elegant continental seafood dish.",
-    "time": "35 min",
+    "time": "40 min",
     "difficulty": "Medium"
   },
   {
@@ -506,7 +506,7 @@
     "file": "data/continental/grilled-eggplant-salad.json",
     "image": "assets/images/continental/grilled-eggplant-salad.jpg",
     "description": "Fresh grilled eggplant salad with vegetables, feta cheese, and chef's vinaigrette.",
-    "time": "35 min",
+    "time": "40 min",
     "difficulty": "Easy"
   },
   {
@@ -546,7 +546,7 @@
     "file": "data/continental/court-bouillon-for-poaching-fish.json",
     "image": "assets/images/continental/court-bouillon (for poaching fish).jpg",
     "description": "Classic aromatic poaching liquid for fish made with white wine, vegetables, herbs, and spices.",
-    "time": "25 min",
+    "time": "30 min",
     "difficulty": "Easy"
   },
   {
@@ -561,22 +561,22 @@
   },
   {
     "id": 360,
-    "title": "Pasta Salad",
+    "title": "Mediterranean Pasta Salad",
     "category": "Continental",
     "file": "data/continental/pasta-salad.json",
     "image": "assets/images/continental/pasta-salad.jpg",
     "description": "A refreshing Mediterranean-style pasta salad featuring al dente pasta, crisp vegetables, creamy feta cheese, and a light homemade vinaigrette. Perfect as a side dish or a satisfying main course with optional protein additions.",
-    "time": "25 min",
+    "time": "30 min",
     "difficulty": "Easy"
   },
   {
     "id": 362,
-    "title": "Prawn Cocktail",
+    "title": "Prawn (Shrimp) Cocktail",
     "category": "Continental",
     "file": "data/continental/prawn-shrimp-cocktail.json",
     "image": "assets/images/continental/prawn-shrimp-cocktail.jpg",
     "description": "Poached prawns served with a classic Marie Rose sauce over crisp lettuce, finished with fresh herbs and lemon for a timeless continental appetizer.",
-    "time": "25 min",
+    "time": "25 min, plus chilling",
     "difficulty": "Easy"
   },
   {
@@ -586,8 +586,8 @@
     "file": "data/continental/prawn-bisque.json",
     "image": "assets/images/continental/prawn-bisque.jpg",
     "description": "A rich and velvety French-style prawn bisque prepared from roasted prawn shells, aromatic vegetables, cream, and finished with buttery seared prawns.",
-    "time": "2 hr",
-    "difficulty": "Hard"
+    "time": "1 hr 45 min",
+    "difficulty": "Medium"
   },
   {
     "id": 364,
@@ -601,13 +601,13 @@
   },
   {
     "id": 365,
-    "title": "Pineapple Gazpacho",
+    "title": "Pineapple Gazpacho (Chilled Pineapple and Vegetable Soup)",
     "category": "Continental",
     "file": "data/continental/pineapple-gazpacho.json",
     "image": "assets/images/continental/pineapple-gazpacho.jpg",
     "description": "A refreshing chilled pineapple and vegetable gazpacho with bright tropical flavors, finished with elegant fine-dining garnishes.",
     "time": "2 hr 20 min",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 366,
@@ -627,7 +627,7 @@
     "image": "assets/images/continental/cassic-caesar-salad.jpg",
     "description": "Crisp romaine lettuce tossed with authentic Caesar dressing, homemade croutons, and freshly shaved Parmesan cheese.",
     "time": "30 min",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 368,
@@ -636,8 +636,8 @@
     "file": "data/continental/chilled-watermelon-feta-soup.json",
     "image": "assets/images/continental/chilled-watermelon-&-feta-soup.jpg",
     "description": "A refreshing chilled watermelon soup balanced with cucumber, feta cheese, herbs, and elegant fine-dining garnishes.",
-    "time": "3 hr",
-    "difficulty": "Medium"
+    "time": "2 hr 20 min",
+    "difficulty": "Easy"
   },
   {
     "id": 369,
@@ -676,7 +676,7 @@
     "file": "data/continental/chicken-goulash.json",
     "image": "assets/images/continental/chicken-goulash.jpg",
     "description": "Tender chicken simmered in a rich paprika-infused goulash sauce with peppers, onions, tomatoes, and sour cream.",
-    "time": "1 hr 45 min",
+    "time": "1 hr 20 min, plus optional marinating",
     "difficulty": "Medium"
   },
   {
@@ -686,7 +686,7 @@
     "file": "data/continental/grilled-chicken-tuscan-potatoes-buttered-vegetables-chicken-jus.json",
     "image": "assets/images/continental/grilled-chicken-with-tuscan-potatoes-buttered-vegetables-&-chicken-jus.jpg",
     "description": "Juicy grilled chicken breast served with crispy Tuscan potatoes, buttered seasonal vegetables, and a classic chicken jus.",
-    "time": "2 hr 30 min",
+    "time": "2 hr 45 min",
     "difficulty": "Medium"
   },
   {
@@ -716,7 +716,7 @@
     "file": "data/continental/buffalo-wings.json",
     "image": "assets/images/continental/buffalo-wings.jpg",
     "description": "Extra crispy fried chicken wings tossed in a classic buttery Buffalo sauce and served with blue cheese dressing and fresh vegetables.",
-    "time": "35 min",
+    "time": "45 min, plus optional 1–12 hr chilling",
     "difficulty": "Medium"
   },
   {
@@ -727,7 +727,7 @@
     "image": "assets/images/continental/cream-of-mushroom-soup.jpg",
     "description": "A smooth and creamy mushroom soup prepared with sautéed mushrooms, herbs, stock, and fresh cream.",
     "time": "35 min",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 378,
@@ -736,7 +736,7 @@
     "file": "data/continental/egg-mayonnaise.json",
     "image": "assets/images/continental/egg-mayonnaise.jpg",
     "description": "Perfectly cooked eggs served with silky homemade mayonnaise, capers, herbs, and elegant continental garnishes.",
-    "time": "25 min",
+    "time": "30 min",
     "difficulty": "Easy"
   },
   {
@@ -776,17 +776,17 @@
     "file": "data/continental/crispy-chicken-strips-with-garlic-herb-aioli.json",
     "image": "assets/images/continental/crispy-chicken-strips-with-garlic-herb-aioli.jpg",
     "description": "Golden crispy chicken strips served with a creamy roasted garlic and herb aioli for a restaurant-style appetizer or main.",
-    "time": "35 min",
+    "time": "2 hr 45 min, including 2 hr marinating",
     "difficulty": "Medium"
   },
   {
     "id": 383,
-    "title": "Waffle",
+    "title": "Classic Waffles",
     "category": "Continental",
     "file": "data/continental/waffle.json",
     "image": "assets/images/continental/waffle.jpg",
     "description": "Light, fluffy, and crisp homemade waffles served with classic toppings like maple syrup, berries, whipped cream, or chocolate sauce.",
-    "time": "25 min",
+    "time": "30 min",
     "difficulty": "Easy"
   },
   {
@@ -806,7 +806,7 @@
     "file": "data/continental/mirepoix.json",
     "image": "assets/images/continental/mirepoix.jpg",
     "description": "The traditional French aromatic vegetable base of onion, carrot, and celery, essential for building depth in stocks, soups, sauces, and braises.",
-    "time": "10 min",
+    "time": "15 min",
     "difficulty": "Easy"
   },
   {
@@ -841,7 +841,7 @@
   },
   {
     "id": 390,
-    "title": "Tomate Sauce",
+    "title": "Tomate Sauce (French Tomato Mother Sauce)",
     "category": "Continental",
     "file": "data/continental/tomato-sauce.json",
     "image": "assets/images/continental/tomate-sauce.jpg",

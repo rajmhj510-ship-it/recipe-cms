@@ -1,15 +1,79 @@
 {
-  "id":"305","title":"Omelet","description":"A soft, folded omelet made with gently cooked eggs, a little milk or cream, and a choice of cheese, cooked ham, spinach, and tomato. Pre-cooking the fillings keeps the omelet tender rather than watery.","category":"Continental","time":"15 min","difficulty":"Easy","image":"assets/images/continental/omelet.jpg",
-  "ingredients":[
-    {"title":"For One Omelet","items":["3 large eggs","1 tbsp milk or cream","1 tbsp unsalted butter","A pinch of salt","A pinch of black pepper"]},
-    {"title":"Optional Fillings","items":["30 g cooked ham or turkey, diced","30 g grated Gruyère or Swiss cheese","4 cherry tomatoes, quartered","A small handful of spinach leaves","1 tbsp chopped parsley or chives"]}
+  "id": "305",
+  "title": "Omelet",
+  "description": "A soft, folded omelet made with gently cooked eggs, a little milk or cream, and a choice of cheese, cooked ham, spinach, and tomato. Pre-cooking the fillings keeps the omelet tender rather than watery.",
+  "category": "Continental",
+  "time": "15 min",
+  "difficulty": "Easy",
+  "image": "assets/images/continental/omelet.jpg",
+  "ingredients": [
+    {
+      "title": "For One Omelet",
+      "items": [
+        "3 large eggs",
+        "1 tbsp milk or cream",
+        "1 tbsp unsalted butter",
+        "A pinch of salt",
+        "A pinch of black pepper"
+      ]
+    },
+    {
+      "title": "Optional Fillings",
+      "items": [
+        "30 g cooked ham or turkey, diced",
+        "30 g grated Gruyère or Swiss cheese",
+        "4 cherry tomatoes, quartered",
+        "A small handful of spinach leaves",
+        "1 tbsp chopped parsley or chives"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Prepare the Fillings","steps":["If using ham, turkey, or tomatoes, cook or warm them briefly in a separate pan. Wilt the spinach and squeeze out excess moisture.","Keep the prepared fillings warm and ready before starting the eggs."]},
-    {"title":"Beat the Eggs","steps":["Crack the eggs into a bowl, add the milk or cream, salt, and pepper.","Whisk just until the yolks and whites are combined."]},
-    {"title":"Cook the Omelet","steps":["Heat a 20 cm nonstick skillet over medium-low heat and add the butter.","When the butter has melted and foamed gently, pour in the eggs.","As the edges begin to set, draw them toward the centre with a flexible spatula while tilting the pan so uncooked egg flows underneath.","When the eggs are mostly set and no pool of raw liquid remains, add the prepared fillings and cheese to one half."]},
-    {"title":"Fold and Serve","steps":["Fold the omelet in half over the filling and cook briefly until the cheese melts and the centre is hot.","Slide onto a warm plate and garnish with chopped herbs.","Serve immediately."]}
+  "instruction": [
+    {
+      "title": "Prepare the Fillings",
+      "steps": [
+        "If using ham, turkey, or tomatoes, cook or warm them briefly in a separate pan. Wilt the spinach and squeeze out excess moisture.",
+        "Keep the prepared fillings warm and ready before starting the eggs."
+      ]
+    },
+    {
+      "title": "Beat the Eggs",
+      "steps": [
+        "Crack the eggs into a bowl, add the milk or cream, salt, and pepper.",
+        "Whisk just until the yolks and whites are combined."
+      ]
+    },
+    {
+      "title": "Cook the Omelet",
+      "steps": [
+        "Heat a 20 cm nonstick skillet over medium-low heat and add the butter.",
+        "When the butter has melted and foamed gently, pour in the eggs.",
+        "As the edges begin to set, draw them toward the centre with a flexible spatula while tilting the pan so uncooked egg flows underneath.",
+        "When the eggs are mostly set and no pool of raw liquid remains, add the prepared fillings and cheese to one half."
+      ]
+    },
+    {
+      "title": "Fold and Serve",
+      "steps": [
+        "Fold the omelet in half over the filling and cook briefly until the cheese melts and the centre is hot.",
+        "Slide onto a warm plate and garnish with chopped herbs.",
+        "Serve immediately."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve with toasted bread and roasted tomatoes.","Pair with a fresh green salad or sautéed mushrooms.","Add a small portion of hash browns for a complete breakfast."]},
-  "chefTips":["Cook watery vegetables such as mushrooms and tomatoes before adding them to the eggs.","Use medium-low heat so the eggs set gently without browning.","Do not overfill the omelet; a modest amount of filling makes it easier to fold.","For people at higher risk from foodborne illness, cook the eggs until fully set or use pasteurized eggs."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with toasted bread and roasted tomatoes.",
+      "Pair with a fresh green salad or sautéed mushrooms.",
+      "Add a small portion of hash browns for a complete breakfast."
+    ]
+  },
+  "chefTips": [
+    "Cook watery vegetables such as mushrooms and tomatoes before adding them to the eggs.",
+    "Use medium-low heat so the eggs set gently without browning.",
+    "Do not overfill the omelet; a modest amount of filling makes it easier to fold.",
+    "For people at higher risk from foodborne illness, cook the eggs until fully set or use pasteurized eggs."
+  ],
+  "servings": 1
 }
