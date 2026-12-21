@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "20 min",
   "difficulty": "Easy",
+  "servings": "4 servings",
   "image": "assets/images/continental/mixed-green-julienne-salad.jpg",
   "ingredients": [
     {
@@ -85,6 +86,5 @@
     "Cut the vegetables into similar-sized matchsticks for even texture and an attractive presentation.",
     "Dress just before serving to keep the leaves crisp.",
     "Toast nuts in a dry pan over medium-low heat, stirring often, until fragrant; cool before adding."
-  ],
-  "servings": "4 servings"
+  ]
 }
