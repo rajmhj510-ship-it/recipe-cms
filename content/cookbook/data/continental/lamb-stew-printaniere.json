@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "2 hr 30 min",
   "difficulty": "Medium",
+  "servings": "4–6 servings",
   "image": "assets/images/continental/lamb-stew-printanière.jpg",
   "ingredients": [
     {
@@ -107,6 +108,5 @@
     "Brown the lamb in batches to build flavour without overcrowding the pot.",
     "Cook delicate vegetables separately and fold them in at the end so they keep their colour and shape.",
     "Skim excess fat from the braising liquid before serving for a cleaner sauce."
-  ],
-  "servings": "4–6 servings"
+  ]
 }
