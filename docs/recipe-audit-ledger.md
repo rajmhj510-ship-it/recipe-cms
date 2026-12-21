@@ -15,6 +15,7 @@ Inventory snapshot: 365 recipe JSON files (reconciled against the current GitHub
 These are targeted content checks, not full publication approvals:
 
 - **Nepali (10/10):** [Nepali editorial audit](nepali-cookbook-editorial-audit-2026-12-21.md). Source-backed Yomari ingredient wording and Jeri fermentation-time corrections recorded; seven yields remain unconfirmed.
+- **Nepali second pass (10/10):** Rechecked all ten recipe JSON files for ingredient/method alignment, timing, food-safety wording, and optional components. The Mustang Aloo chef tip contradicted its method on the resting time; corrected the tip to match the specified 5-minute rest. Bara's flour-based dough/patty method was checked against the Nepal Tourism Board's *Experience Nepal: Globalizing Nepalese Heritage Cuisine* recipe for split black-lentil flour, gradual warm-water addition, one-hour rest, 60 g portions, and pan-cooking; no change was needed. Seven serving yields remain unconfirmed. This is a focused consistency/source comparison, not full authenticity or publication approval.
 - **Chinese (42/42):** [Chinese editorial audit](chinese-cookbook-editorial-audit-2026-12-21.md). Corrected the Potato Chili sauce step structure and moved the Mantou topping operation before steaming; one yield remains unconfirmed.
 - **Arabic (22/22):** [Arabic yield review](arabic-cookbook-yield-review-2026-12-21.md). Corrected the Mansaf jameed-water method and Labneh refrigeration terminology; 11 yields remain unconfirmed.
 
