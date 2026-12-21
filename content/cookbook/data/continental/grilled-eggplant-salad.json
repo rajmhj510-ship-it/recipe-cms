@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "40 min",
   "difficulty": "Easy",
+  "servings": "4 servings",
   "image": "assets/images/continental/grilled-eggplant-salad.jpg",
   "ingredients": [
     {
@@ -86,6 +87,5 @@
     "Use salt sparingly and taste before adding more because feta and olives are salty.",
     "Dress the salad shortly before serving so the greens do not wilt.",
     "A little lemon zest or fresh mint can add extra brightness."
-  ],
-  "servings": "4 servings"
+  ]
 }
