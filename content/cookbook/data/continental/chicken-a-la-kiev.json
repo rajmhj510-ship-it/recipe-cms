@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "65 min",
   "difficulty": "Medium",
+  "servings": "4 servings",
   "image": "assets/images/continental/chicken-a-la-kiev.jpg",
   "ingredients": [
     {
@@ -80,6 +81,5 @@
     "Pound the chicken to an even thickness so it cooks at a consistent rate.",
     "Use a thermometer rather than relying only on frying and oven times; thick parcels may need longer in the oven.",
     "Do not overcrowd the pan. Fry in batches if necessary and allow the oil to return to temperature."
-  ],
-  "servings": "4 servings"
+  ]
 }
