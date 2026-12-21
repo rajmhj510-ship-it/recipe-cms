@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "10 min",
   "difficulty": "Medium",
+  "servings": "2 servings (2 eggs each)",
   "image": "assets/images/continental/poached-egg.jpg",
   "ingredients": [
     {
@@ -70,6 +71,5 @@
     "Keep the water at a gentle simmer; vigorous boiling can break the whites apart.",
     "Poached eggs with runny yolks carry a food-safety risk. Use pasteurized eggs for runny preparations, especially for people at higher risk, or cook until both white and yolk are firm.",
     "Poach one or two eggs at a time so the water temperature remains steady."
-  ],
-  "servings": "2 servings (2 eggs each)"
+  ]
 }
