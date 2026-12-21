@@ -6,112 +6,21 @@
   "difficulty": "Medium",
   "image": "assets/images/indian/brown-gravy.jpg",
   "ingredients": [
-    {
-      "title": "Aromatics & Base",
-      "items": [
-        "650 g onions, thinly sliced",
-        "325 g tomatoes, roughly chopped",
-        "32 g ginger, peeled and chopped",
-        "32 g peeled garlic",
-        "2 small green chilies (optional)"
-      ]
-    },
-    {
-      "title": "Oils & Fats",
-      "items": [
-        "100 ml refined oil or ghee"
-      ]
-    },
-    {
-      "title": "Whole Spices",
-      "items": [
-        "2 small bay leaves",
-        "1 cinnamon stick (1½ inches)",
-        "4 green cardamom pods",
-        "4 cloves",
-        "1 black cardamom pod",
-        "¾ tsp cumin seeds",
-        "A small pinch of mace",
-        "6–7 black peppercorns"
-      ]
-    },
-    {
-      "title": "Ground Spices",
-      "items": [
-        "¾ tsp turmeric powder",
-        "1 tbsp plus 1 tsp coriander powder",
-        "1½ tsp Kashmiri red chili powder",
-        "¾ tsp garam masala"
-      ]
-    },
-    {
-      "title": "Liquids",
-      "items": [
-        "1 L hot water or stock"
-      ]
-    },
-    {
-      "title": "Seasoning",
-      "items": [
-        "About 2 tsp salt"
-      ]
-    }
+    {"title": "Aromatics & Base", "items": ["650 g onions, thinly sliced", "325 g tomatoes, roughly chopped", "32 g ginger, peeled and chopped", "32 g peeled garlic", "2 small green chilies (optional)"]},
+    {"title": "Oils & Fats", "items": ["100 ml refined oil or ghee"]},
+    {"title": "Whole Spices", "items": ["2 small bay leaves", "1 cinnamon stick (1½ inches)", "4 green cardamom pods", "4 cloves", "1 black cardamom pod", "¾ tsp cumin seeds", "A small pinch of mace", "6–7 black peppercorns"]},
+    {"title": "Ground Spices", "items": ["¾ tsp turmeric powder", "1 tbsp plus 1 tsp coriander powder", "1½ tsp Kashmiri red chili powder", "¾ tsp garam masala"]},
+    {"title": "Liquids", "items": ["1 L hot water or stock"]},
+    {"title": "Seasoning", "items": ["About 2 tsp salt"]}
   ],
   "instruction": [
-    {
-      "title": "1. Caramelize the Onions",
-      "steps": [
-        "Heat oil in a heavy-bottom pan.",
-        "Add bay leaves, cinnamon, cardamom, cloves, cumin, mace, and peppercorns.",
-        "Sauté for 30 seconds until aromatic.",
-        "Cook the onions over medium to medium-low heat for about 25–35 minutes, stirring regularly, until evenly deep golden brown. Reduce the heat if the edges darken too quickly; burnt onions make the gravy bitter."
-      ]
-    },
-    {
-      "title": "2. Add Aromatics",
-      "steps": [
-        "Add ginger, garlic, and green chilies.",
-        "Cook for 2–3 minutes until the raw aroma disappears."
-      ]
-    },
-    {
-      "title": "3. Cook the Tomatoes",
-      "steps": [
-        "Add tomatoes, salt, turmeric, coriander powder, and chili powder.",
-        "Cook until tomatoes soften completely.",
-        "Continue until oil begins separating from the masala."
-      ]
-    },
-    {
-      "title": "4. Simmer",
-      "steps": [
-        "Pour in hot water or stock.",
-        "Reduce heat and simmer gently for 30 minutes."
-      ]
-    },
-    {
-      "title": "5. Blend Smooth",
-      "steps": [
-        "Remove whole spices if desired.",
-        "If using a countertop blender, allow the mixture to cool until no longer steaming heavily. Blend in small batches, never filling the jar more than halfway with hot liquid; vent the lid according to the blender manufacturer's instructions and cover with a folded towel."
-      ]
-    },
-    {
-      "title": "6. Final Seasoning",
-      "steps": [
-        "Return gravy to the pan.",
-        "Add garam masala.",
-        "Adjust salt to taste.",
-        "Simmer for another 5 minutes."
-      ]
-    }
+    {"title": "1. Caramelize the Onions", "steps": ["Heat the oil or ghee in a heavy-bottom pan.", "Add bay leaves, cinnamon, cardamom, cloves, cumin, mace, and peppercorns.", "Sauté for 30 seconds until aromatic.", "Cook the onions over medium to medium-low heat for about 25–35 minutes, stirring regularly, until evenly deep golden brown. Reduce the heat if the edges darken too quickly; burnt onions make the gravy bitter."]},
+    {"title": "2. Add Aromatics", "steps": ["Add ginger, garlic, and green chilies.", "Cook for 2–3 minutes until the raw aroma disappears."]},
+    {"title": "3. Cook the Tomatoes", "steps": ["Add tomatoes, salt, turmeric, coriander powder, and chili powder.", "Cook until tomatoes soften completely.", "Continue until oil begins separating from the masala."]},
+    {"title": "4. Simmer", "steps": ["Pour in hot water or stock.", "Reduce heat and simmer gently for 30 minutes."]},
+    {"title": "5. Blend Smooth", "steps": ["Remove whole spices if desired.", "If using a countertop blender, allow the mixture to cool until no longer steaming heavily. Blend in small batches, never filling the jar more than halfway with hot liquid; vent the lid according to the blender manufacturer's instructions and cover with a folded towel."]},
+    {"title": "6. Final Seasoning", "steps": ["Return gravy to the pan.", "Add garam masala.", "Adjust salt to taste.", "Simmer for another 5 minutes."]}
   ],
-  "chefTips": [
-    "Cool the gravy promptly in shallow containers. Refrigerate and use within 3–4 days, or freeze in portions for longer storage. Reheat until steaming hot throughout.",
-    "The gravy can be portioned and frozen. Thaw in the refrigerator and reheat thoroughly; avoid repeatedly cooling and reheating the same batch.",
-    "For korma, add cream and nuts.",
-    "For rogan josh, add yogurt and extra red chili.",
-    "For bhuna, cook meat directly in the gravy until thick."
-  ],
+  "chefTips": ["Cool the gravy promptly in shallow containers. Refrigerate and use within 3–4 days, or freeze in portions for longer storage. Reheat until steaming hot throughout.", "The gravy can be portioned and frozen. Thaw in the refrigerator and reheat thoroughly; avoid repeatedly cooling and reheating the same batch.", "For korma, add cream and nuts.", "For rogan josh, add yogurt and extra red chili.", "For bhuna, cook meat directly in the gravy until thick."],
   "description": "This Indian brown onion-tomato gravy is a versatile base for restaurant-style curries. Slowly browned onions provide colour and depth, while ginger, garlic, tomatoes and whole spices build the sauce. Blend until smooth and use as a starting point for a curry, adjusting the final seasoning and consistency for the dish."
 }
