@@ -23,6 +23,8 @@ These are targeted content checks, not full publication approvals:
 
 The remaining cuisines still require comparable recipe-by-recipe method, quantity, yield, timing, authenticity, and safety review.
 
+- **Indian focused second pass (6 additional records):** Rechecked Aloo Dum, Aloo Gobi, Chana Masala, Chicken 65, Chicken Biryani, and Chicken Boti Kabab for ingredient/method alignment, timing, yields, optional ingredients, and food safety. Clarified that Chicken 65's optional lemon wedges and sliced green-chili garnish are not mandatory. No other clear defect justified a change in this batch. This is a focused consistency check, not source-backed authenticity or publication approval.
+
 - **Other small-cuisine focused second pass (5/5):** Rechecked American Baked Macaroni and Cheese, Malaysian Hokkien Mee, Spanish Churros, Tibetan Thenthuk, and Vietnamese Fresh Spring Rolls. Ingredient/method alignment, optional components, timing, yields, handling, and the existing image-path mappings were reviewed. No new recipe-content correction was justified in this batch. This is a focused consistency check, not source-backed authenticity or publication approval.
 
 - **Turkish focused second pass completed (6/6):** Rechecked Adana Kebab, Pistachio Baklava, Hünkar Beğendi, İskender Kebab, Künefe, and Tulumba. Removed an unused, unreferenced sugar quantity from the baklava pastry ingredients, clarified reserving butter to grease the Künefe pan, and made Tulumba's optional lemon peel conditional. The other three records needed no additional change in this pass. This is a focused consistency check, not source-backed authenticity or publication approval.
