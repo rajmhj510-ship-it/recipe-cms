@@ -5,6 +5,7 @@
   "category": "Mexican",
   "time": "30 min",
   "difficulty": "Easy",
+  "servings": "4–6 side servings",
   "image": "assets/images/mexican/mexican-chopped-salad.jpg",
   "ingredients": [
     {
@@ -99,6 +100,5 @@
     "Drain beans and cool roasted corn before mixing to avoid warming and wilting the greens.",
     "Add tortilla strips just before serving so they remain crisp.",
     "Dress lightly; the salad should be coated, not drenched."
-  ],
-  "servings": "4–6 side servings"
+  ]
 }
