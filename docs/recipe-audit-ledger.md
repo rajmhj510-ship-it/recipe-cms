@@ -29,14 +29,14 @@ The remaining cuisines still require comparable recipe-by-recipe method, quantit
 
 ## Yield follow-up records
 
-The automated editorial audit identified 43 recipes without supplied serving/yield metadata. These values are intentionally not guessed. Focused review records document the currently reviewed groups:
+The automated editorial audit originally identified 43 recipes without supplied serving/yield metadata. A subsequent recheck found that three Indian records (`idli`, `idiyappam`, and `malai-kofta-curry`) already carry explicit yield labels, so the current unresolved total is 40. These values are intentionally not guessed. Focused review records document the currently reviewed groups:
 
 - [Arabic yield review](arabic-cookbook-yield-review-2026-12-21.md): 11 records.
 - [Chinese editorial audit](chinese-cookbook-editorial-audit-2026-12-21.md): 1 record.
 - [Indian yield review](indian-cookbook-yield-review-2026-12-21.md): 24 records.
 - [Nepali editorial audit](nepali-cookbook-editorial-audit-2026-12-21.md): 7 records.
 
-Total: 43 records. No servings were added without an explicit recipe yield or reliable supporting source.
+Total currently unresolved: 40 records. No servings were added without an explicit recipe yield or reliable supporting source.
  This is a live checklist; update statuses as each file is fully reviewed.
 
 ## American (1)
