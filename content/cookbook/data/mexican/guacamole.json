@@ -5,6 +5,7 @@
   "category": "Mexican",
   "time": "15 min",
   "difficulty": "Easy",
+  "servings": "About 2 cups",
   "image": "assets/images/mexican/guacamole.jpg",
   "ingredients": [
     {
@@ -66,6 +67,5 @@
     "Add lime gradually; too much can overpower the fresh avocado flavour.",
     "Keep some texture rather than over-mashing.",
     "Prepare close to serving time because avocado oxidizes and darkens when exposed to air."
-  ],
-  "servings": "About 2 cups"
+  ]
 }
