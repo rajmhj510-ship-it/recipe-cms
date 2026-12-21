@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "20 min, plus chilling",
   "difficulty": "Easy",
+  "servings": "4 servings",
   "image": "assets/images/continental/waldorf-salad.jpg",
   "ingredients": [
     {
@@ -78,6 +79,5 @@
     "Toast walnuts lightly and allow them to cool before adding.",
     "Add dressing gradually; the salad should be lightly coated, not swimming in mayonnaise.",
     "Keep refrigerated until serving and do not leave the salad at room temperature for more than 2 hours."
-  ],
-  "servings": "4 servings"
+  ]
 }
