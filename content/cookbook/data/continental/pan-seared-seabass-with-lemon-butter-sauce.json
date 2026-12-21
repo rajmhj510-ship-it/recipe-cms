@@ -1,16 +1,93 @@
 {
-  "id":"316","title":"Pan-Seared Seabass with Lemon Butter Sauce","description":"Pan-seared seabass with crisp skin is finished with a quick lemon, garlic, and caper butter pan sauce. This simpler sauce is lighter and faster than a classic beurre blanc, making it an easy weeknight seafood dish.","category":"Continental","time":"30 min","difficulty":"Easy","image":"assets/images/continental/pan-seared-seabass-with-lemon-butter-sauce.jpg",
-  "ingredients":[
-    {"title":"For the Seabass","items":["2 seabass fillets, skin on (about 180–200 g each), pin bones removed","1 tbsp olive oil","Salt and freshly ground black pepper, to taste"]},
-    {"title":"For the Lemon Butter Pan Sauce","items":["30 g unsalted butter","1 garlic clove, finely minced","60 ml light chicken or fish stock","Juice of ½ lemon","1 tsp finely grated lemon zest","1 tbsp capers, rinsed and drained","1 tbsp chopped fresh parsley","Black pepper, to taste"]},
-    {"title":"For Serving","items":["Lemon wedges","Steamed asparagus, green beans, or seasonal vegetables","Boiled new potatoes or rice, optional"]}
+  "id": "316",
+  "title": "Pan-Seared Seabass with Lemon Butter Sauce",
+  "description": "Pan-seared seabass with crisp skin is finished with a quick lemon, garlic, and caper butter pan sauce. This simpler sauce is lighter and faster than a classic beurre blanc, making it an easy weeknight seafood dish.",
+  "category": "Continental",
+  "time": "30 min",
+  "difficulty": "Easy",
+  "image": "assets/images/continental/pan-seared-seabass-with-lemon-butter-sauce.jpg",
+  "ingredients": [
+    {
+      "title": "For the Seabass",
+      "items": [
+        "2 seabass fillets, skin on (about 180–200 g each), pin bones removed",
+        "1 tbsp olive oil",
+        "Salt and freshly ground black pepper, to taste"
+      ]
+    },
+    {
+      "title": "For the Lemon Butter Pan Sauce",
+      "items": [
+        "30 g unsalted butter",
+        "1 garlic clove, finely minced",
+        "60 ml light chicken or fish stock",
+        "Juice of ½ lemon",
+        "1 tsp finely grated lemon zest",
+        "1 tbsp capers, rinsed and drained",
+        "1 tbsp chopped fresh parsley",
+        "Black pepper, to taste"
+      ]
+    },
+    {
+      "title": "For Serving",
+      "items": [
+        "Lemon wedges",
+        "Steamed asparagus, green beans, or seasonal vegetables",
+        "Boiled new potatoes or rice, optional"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Prepare the Fish","steps":["Check the fillets for pin bones and remove any found.","Pat the seabass very dry, especially the skin. Season both sides lightly with salt and pepper."]},
-    {"title":"Pan-Sear the Seabass","steps":["Heat the olive oil in a heavy skillet over medium-high heat.","Place the fillets skin-side down and press gently with a fish spatula for about 10 seconds to prevent curling.","Cook without moving for about 4–5 minutes until the skin is crisp and the flesh is mostly opaque.","Turn carefully and cook the flesh side for another 1–2 minutes, adjusting for thickness.","Check the thickest part; fish should reach 63°C (145°F). Transfer to a warm plate and rest briefly."]},
-    {"title":"Make the Lemon Butter Sauce","steps":["Reduce the heat to medium-low. Add the butter to the same pan.","Add the garlic and cook for about 20–30 seconds until fragrant without browning.","Pour in the stock and simmer for 1–2 minutes, scraping up the browned fish flavour from the pan.","Stir in the lemon juice, zest, and capers. Remove from the heat and swirl in the parsley.","Taste and adjust the black pepper and lemon. Add salt only if needed."]},
-    {"title":"Plate and Serve","steps":["Place the seabass skin-side up on warm plates.","Spoon the lemon-caper butter sauce around the fish rather than over the crisp skin.","Serve with steamed vegetables and new potatoes or rice if desired.","Finish with lemon wedges and fresh parsley."]}
+  "instruction": [
+    {
+      "title": "Prepare the Fish",
+      "steps": [
+        "Check the fillets for pin bones and remove any found.",
+        "Pat the seabass very dry, especially the skin. Season both sides lightly with salt and pepper."
+      ]
+    },
+    {
+      "title": "Pan-Sear the Seabass",
+      "steps": [
+        "Heat the olive oil in a heavy skillet over medium-high heat.",
+        "Place the fillets skin-side down and press gently with a fish spatula for about 10 seconds to prevent curling.",
+        "Cook without moving for about 4–5 minutes until the skin is crisp and the flesh is mostly opaque.",
+        "Turn carefully and cook the flesh side for another 1–2 minutes, adjusting for thickness.",
+        "Check the thickest part; fish should reach 63°C (145°F). Transfer to a warm plate and rest briefly."
+      ]
+    },
+    {
+      "title": "Make the Lemon Butter Sauce",
+      "steps": [
+        "Reduce the heat to medium-low. Add the butter to the same pan.",
+        "Add the garlic and cook for about 20–30 seconds until fragrant without browning.",
+        "Pour in the stock and simmer for 1–2 minutes, scraping up the browned fish flavour from the pan.",
+        "Stir in the lemon juice, zest, and capers. Remove from the heat and swirl in the parsley.",
+        "Taste and adjust the black pepper and lemon. Add salt only if needed."
+      ]
+    },
+    {
+      "title": "Plate and Serve",
+      "steps": [
+        "Place the seabass skin-side up on warm plates.",
+        "Spoon the lemon-caper butter sauce around the fish rather than over the crisp skin.",
+        "Serve with steamed vegetables and new potatoes or rice if desired.",
+        "Finish with lemon wedges and fresh parsley."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve with steamed asparagus, green beans, or sautéed spinach.","Pair with boiled new potatoes or rice.","Add a fresh green salad for a light meal."]},
-  "chefTips":["Dry the fish skin thoroughly before searing for a crisp finish.","Avoid moving the fish while the skin is searing; it will release more easily when browned.","This is a quick pan sauce, not a beurre blanc: swirl in the butter off the heat and avoid boiling it.","Use a thermometer to confirm the fish reaches 63°C (145°F) at its thickest point."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with steamed asparagus, green beans, or sautéed spinach.",
+      "Pair with boiled new potatoes or rice.",
+      "Add a fresh green salad for a light meal."
+    ]
+  },
+  "chefTips": [
+    "Dry the fish skin thoroughly before searing for a crisp finish.",
+    "Avoid moving the fish while the skin is searing; it will release more easily when browned.",
+    "This is a quick pan sauce, not a beurre blanc: swirl in the butter off the heat and avoid boiling it.",
+    "Use a thermometer to confirm the fish reaches 63°C (145°F) at its thickest point."
+  ],
+  "yield": "2 servings"
 }
