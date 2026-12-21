@@ -198,15 +198,15 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `chicken-chettinad` — reviewed 2026-12-18
 - [x] `chicken-curry` — reviewed 2026-12-21
 - [x] `chicken-seekh-kabab` — reviewed 2026-12-18
-- [ ] `chicken-shahi-korma`
+- [x] `chicken-shahi-korma` — reviewed 2026-12-21
 - [x] `chicken-sorba` — reviewed 2026-12-21
-- [ ] `chicken-tandoori`
-- [ ] `chicken-tikka-masala`
-- [ ] `chicken-tikka`
-- [ ] `chicken-vindaloo`
-- [ ] `chole-bhature`
-- [ ] `churma-ladoo`
-- [ ] `classic-bengali-sandesh`
+- [x] `chicken-tandoori` — reviewed 2026-12-21
+- [x] `chicken-tikka-masala` — reviewed 2026-12-21
+- [x] `chicken-tikka` — reviewed 2026-12-21
+- [x] `chicken-vindaloo` — reviewed 2026-12-21
+- [x] `chole-bhature` — reviewed 2026-12-21
+- [x] `churma-ladoo` — reviewed 2026-12-21
+- [x] `classic-bengali-sandesh` — reviewed 2026-12-21
 - [x] `classic-chole` — reviewed 2026-12-18
 - [ ] `coconut-based-gravy`
 - [x] `coconut-chutney` — reviewed 2026-12-18
