@@ -154,6 +154,20 @@ async function main() {
         });
       }
 
+      // A source ID is only safe to trust while its title still identifies the
+      // same recipe. Reused or stale IDs can otherwise refresh another recipe's
+      // image and serving metadata. Stop for manual review instead of guessing.
+      if (
+        existing &&
+        existing.title.trim().toLowerCase() !== title.toLowerCase()
+      ) {
+        skipped++;
+        console.warn(
+          `Source ID/title conflict; manual review required: source ID ${sourceId} is linked to database title "${existing.title}" but the source title is "${title}".`,
+        );
+        continue;
+      }
+
       if (!existing) {
         existing = await prisma.recipe.findUnique({
           where: { slug: baseSlug },
