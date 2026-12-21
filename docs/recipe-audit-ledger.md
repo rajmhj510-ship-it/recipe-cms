@@ -2,7 +2,7 @@
 
 Source: `content/cookbook/data/<cuisine>/<recipe>.json` on `main`.
 
-Audit checks: ingredient quantity/order/unit formatting; ingredient-to-method alignment; yield/servings; timing and temperature; substitutions and optional items; food safety; metadata and serving notes. A file is marked complete only after its full ingredient list and instructions have been reviewed. Corrections are tracked through Git history.
+Audit dimensions for final editorial approval: ingredient quantity/order/unit formatting; ingredient-to-method alignment; yield/servings; timing and temperature; substitutions and optional items; food safety; metadata and serving notes; authenticity and image rights. **Important status clarification:** the historical `[x]` entries below record the initial file-level formatting/structure inspection and do not mean that every recipe has passed the full editorial standard. No recipe should be treated as publication-ready solely because it is checked here. Full editorial review remains open unless a separate evidence-backed review record explicitly states PASS or PASS WITH NOTES. Corrections are tracked through Git history.
 
 Inventory snapshot: 365 recipe JSON files (reconciled against the current GitHub tree on 2026-12-21).
 
