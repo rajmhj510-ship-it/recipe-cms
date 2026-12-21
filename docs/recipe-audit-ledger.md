@@ -4,7 +4,7 @@ Source: `content/cookbook/data/<cuisine>/<recipe>.json` on `main`.
 
 Audit checks: ingredient quantity/order/unit formatting; ingredient-to-method alignment; yield/servings; timing and temperature; substitutions and optional items; food safety; metadata and serving notes. A file is marked complete only after its full ingredient list and instructions have been reviewed. Corrections are tracked through Git history.
 
-Inventory snapshot: 363 recipe JSON files. This is a live checklist; update statuses as each file is fully reviewed.
+Inventory snapshot: 365 recipe JSON files (reconciled against the current GitHub tree on 2026-12-21). This is a live checklist; update statuses as each file is fully reviewed.
 
 ## American (1)
 
@@ -365,8 +365,9 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `spicy-beans-with-tortilla-chips` — reviewed 2026-12-21
 - [x] `tortilla-chips` — reviewed 2026-12-21
 
-## Nepali (8)
+## Nepali (10)
 
+- [x] `bara` — reviewed 2026-12-21; serving yield remains unconfirmed
 - [x] `buff-steamed-momo` — reviewed 2026-12-18
 - [x] `chicken-kurkure` — reviewed 2026-12-18
 - [x] `jeri` — reviewed 2026-12-18
@@ -375,6 +376,7 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `malpuwa` — reviewed 2026-12-18
 - [x] `mustang-aloo` — reviewed 2026-12-18
 - [x] `ultimate-restaurant-style-chicken-kurkure` — reviewed 2026-12-18
+- [x] `yomari` — reviewed 2026-12-21; serving yield remains unconfirmed
 
 ## Spanish (1)
 
