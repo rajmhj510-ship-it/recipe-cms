@@ -27,17 +27,17 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `maklouba` — reviewed 2026-12-21
 - [x] `mandi` — reviewed 2026-12-21
 - [x] `mansaf` — reviewed 2026-12-21
-- [ ] `pita-bread`
-- [ ] `saj-bread`
-- [ ] `shakshuka`
-- [ ] `shish-tawook`
-- [ ] `tabouleh`
-- [ ] `tahini-paste`
-- [ ] `tahini-sauce`
+- [x] `pita-bread` — reviewed 2026-12-21
+- [x] `saj-bread` — reviewed 2026-12-21
+- [x] `shakshuka` — reviewed 2026-12-21
+- [x] `shish-tawook` — reviewed 2026-12-21
+- [x] `tabouleh` — reviewed 2026-12-21
+- [x] `tahini-paste` — reviewed 2026-12-21
+- [x] `tahini-sauce` — reviewed 2026-12-21
 
 ## Chinese (42)
 
-- [ ] `bean-curd-soup`
+- [x] `bean-curd-soup` — reviewed 2026-12-21
 - [ ] `bok-choy-black-mushrooms`
 - [ ] `braised-chicken-drumsticks`
 - [ ] `cabbage-salad`
