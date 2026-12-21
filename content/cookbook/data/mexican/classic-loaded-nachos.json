@@ -1,16 +1,98 @@
 {
-  "id":"610","title":"Classic Loaded Nachos","description":"Crisp tortilla chips are layered with seasoned ground beef, black beans, and melting cheddar and Monterey Jack, then finished with fresh tomato, jalapeño, avocado, cilantro, and crema. Build the nachos in layers so every chip gets toppings.","category":"Mexican","time":"35 min","difficulty":"Easy","image":"assets/images/mexican/classic-loaded-nachos.jpg",
-  "ingredients":[
-    {"title":"For the Nachos","items":["1 large bag thick-cut tortilla chips","1 cup shredded sharp cheddar","1 cup shredded Monterey Jack","½ cup crumbled queso fresco, for garnish"]},
-    {"title":"For the Beef and Beans","items":["450 g ground beef","1 small onion, finely diced","2 garlic cloves, minced","1 cup black beans, rinsed and drained","2 tsp chilli powder","1 tsp smoked paprika","1 tsp ground cumin","½ tsp ground coriander","½ tsp dried oregano","Salt and black pepper, to taste","1 tbsp neutral oil, if needed"]},
-    {"title":"For the Fresh Toppings","items":["2 fresh jalapeños, thinly sliced","1 large tomato, seeded and diced","1 ripe avocado, diced or mashed as guacamole","2 scallions, thinly sliced","A handful of chopped fresh cilantro","120 ml sour cream or Mexican crema"]}
+  "id": "610",
+  "title": "Classic Loaded Nachos",
+  "description": "Crisp tortilla chips are layered with seasoned ground beef, black beans, and melting cheddar and Monterey Jack, then finished with fresh tomato, jalapeño, avocado, cilantro, and crema. Build the nachos in layers so every chip gets toppings.",
+  "category": "Mexican",
+  "time": "35 min",
+  "difficulty": "Easy",
+  "image": "assets/images/mexican/classic-loaded-nachos.jpg",
+  "ingredients": [
+    {
+      "title": "For the Nachos",
+      "items": [
+        "1 large bag thick-cut tortilla chips",
+        "1 cup shredded sharp cheddar",
+        "1 cup shredded Monterey Jack",
+        "½ cup crumbled queso fresco, for garnish"
+      ]
+    },
+    {
+      "title": "For the Beef and Beans",
+      "items": [
+        "450 g ground beef",
+        "1 small onion, finely diced",
+        "2 garlic cloves, minced",
+        "1 cup black beans, rinsed and drained",
+        "2 tsp chilli powder",
+        "1 tsp smoked paprika",
+        "1 tsp ground cumin",
+        "½ tsp ground coriander",
+        "½ tsp dried oregano",
+        "Salt and black pepper, to taste",
+        "1 tbsp neutral oil, if needed"
+      ]
+    },
+    {
+      "title": "For the Fresh Toppings",
+      "items": [
+        "2 fresh jalapeños, thinly sliced",
+        "1 large tomato, seeded and diced",
+        "1 ripe avocado, diced or mashed as guacamole",
+        "2 scallions, thinly sliced",
+        "A handful of chopped fresh cilantro",
+        "120 ml sour cream or Mexican crema"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Cook the Beef and Beans","steps":["Heat a skillet over medium-high heat. Add the oil if the beef is lean.","Add the onion and cook for 3–4 minutes until softened. Add the garlic and cook for 30 seconds.","Add the ground beef and cook, breaking it into small crumbles, until browned.","Stir in the chilli powder, paprika, cumin, coriander, oregano, salt, and pepper.","Check that the ground beef reaches 71°C (160°F). Stir in the black beans and heat through. Drain excess fat if needed."]},
-    {"title":"Layer the Nachos","steps":["Heat the oven to 200°C (400°F).","Spread half the tortilla chips over a large oven-safe tray.","Scatter over half the beef-and-bean mixture and half the cheddar and Monterey Jack.","Repeat with the remaining chips, beef, beans, and cheese."]},
-    {"title":"Bake","steps":["Bake for 7–10 minutes until the cheese is melted and bubbling.","Remove from the oven and allow to stand for 1 minute."]},
-    {"title":"Finish and Serve","steps":["Scatter over the jalapeños, tomato, avocado, scallions, and cilantro.","Drizzle with crema or serve sour cream on the side.","Finish with crumbled queso fresco and serve immediately."]}
+  "instruction": [
+    {
+      "title": "Cook the Beef and Beans",
+      "steps": [
+        "Heat a skillet over medium-high heat. Add the oil if the beef is lean.",
+        "Add the onion and cook for 3–4 minutes until softened. Add the garlic and cook for 30 seconds.",
+        "Add the ground beef and cook, breaking it into small crumbles, until browned.",
+        "Stir in the chilli powder, paprika, cumin, coriander, oregano, salt, and pepper.",
+        "Check that the ground beef reaches 71°C (160°F). Stir in the black beans and heat through. Drain excess fat if needed."
+      ]
+    },
+    {
+      "title": "Layer the Nachos",
+      "steps": [
+        "Heat the oven to 200°C (400°F).",
+        "Spread half the tortilla chips over a large oven-safe tray.",
+        "Scatter over half the beef-and-bean mixture and half the cheddar and Monterey Jack.",
+        "Repeat with the remaining chips, beef, beans, and cheese."
+      ]
+    },
+    {
+      "title": "Bake",
+      "steps": [
+        "Bake for 7–10 minutes until the cheese is melted and bubbling.",
+        "Remove from the oven and allow to stand for 1 minute."
+      ]
+    },
+    {
+      "title": "Finish and Serve",
+      "steps": [
+        "Scatter over the jalapeños, tomato, avocado, scallions, and cilantro.",
+        "Drizzle with crema or serve sour cream on the side.",
+        "Finish with crumbled queso fresco and serve immediately."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve immediately while the cheese is hot and melted.","Pair with salsa, guacamole, or pico de gallo.","Serve as an appetizer for 4–6 people or a main course for 2–3."]},
-  "chefTips":["Build nachos in two layers so the toppings reach more than just the top chips.","Use thick-cut tortilla chips that can support the filling.","Add fresh toppings after baking so they stay crisp and cool.","Cook ground beef to 71°C (160°F) before assembling."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve immediately while the cheese is hot and melted.",
+      "Pair with salsa, guacamole, or pico de gallo.",
+      "Serve as an appetizer for 4–6 people or a main course for 2–3."
+    ]
+  },
+  "chefTips": [
+    "Build nachos in two layers so the toppings reach more than just the top chips.",
+    "Use thick-cut tortilla chips that can support the filling.",
+    "Add fresh toppings after baking so they stay crisp and cool.",
+    "Cook ground beef to 71°C (160°F) before assembling."
+  ],
+  "yield": "4–6 appetizer servings or 2–3 main-course servings"
 }
