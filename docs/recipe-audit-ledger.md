@@ -10,6 +10,16 @@ Inventory snapshot: 365 recipe JSON files (reconciled against the current GitHub
 
 - [Recipe JSON content-formatting audit](recipe-formatting-audit-2026-12-21.md): all 365 recipe files inspected; formatting corrections and successful CI validation recorded.
 
+### Focused method-consistency passes
+
+These are targeted content checks, not full publication approvals:
+
+- **Nepali (10/10):** [Nepali editorial audit](nepali-cookbook-editorial-audit-2026-12-21.md). Source-backed Yomari ingredient wording and Jeri fermentation-time corrections recorded; seven yields remain unconfirmed.
+- **Chinese (42/42):** [Chinese editorial audit](chinese-cookbook-editorial-audit-2026-12-21.md). Corrected the Potato Chili sauce step structure and moved the Mantou topping operation before steaming; one yield remains unconfirmed.
+- **Arabic (22/22):** [Arabic yield review](arabic-cookbook-yield-review-2026-12-21.md). Corrected the Mansaf jameed-water method and Labneh refrigeration terminology; 11 yields remain unconfirmed.
+
+The remaining cuisines still require comparable recipe-by-recipe method, quantity, yield, timing, authenticity, and safety review.
+
 ## Yield follow-up records
 
 The automated editorial audit identified 43 recipes without supplied serving/yield metadata. These values are intentionally not guessed. Focused review records document the currently reviewed groups:
