@@ -1,11 +1,12 @@
 {
   "id": 439,
   "title": "Badam Barfi (Almond Fudge)",
+  "description": "Badam Barfi is a rich Indian almond fudge made from finely ground blanched almonds cooked with sugar syrup, ghee, saffron and cardamom. The smooth mixture is set in a tray, cut into diamonds and optionally decorated with edible silver leaf and pistachios.",
   "category": "Indian",
-  "image": "assets/images/indian/badam-barfi.jpg",
   "time": "1 hr 30 min (including setting)",
   "difficulty": "Medium",
   "servings": 20,
+  "image": "assets/images/indian/badam-barfi.jpg",
   "ingredients": [
     {
       "title": "Ingredients",
@@ -66,6 +67,5 @@
     "Use premium Mamra almonds for best flavor and aroma.",
     "Always cook on medium-low heat to avoid crystallization.",
     "For a vegan version, use a plant-based fat in place of ghee and replace the saffron milk with a plant-based milk."
-  ],
-  "description": "Badam Barfi is a rich Indian almond fudge made from finely ground blanched almonds cooked with sugar syrup, ghee, saffron and cardamom. The smooth mixture is set in a tray, cut into diamonds and optionally decorated with edible silver leaf and pistachios."
+  ]
 }
