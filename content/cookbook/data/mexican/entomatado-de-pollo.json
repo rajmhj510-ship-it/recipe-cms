@@ -1,17 +1,101 @@
 {
-  "id":"623","title":"Entomatado de Pollo (Mexican Chicken in Tomato Sauce)","description":"Bone-in chicken thighs and drumsticks are browned and simmered in a smooth roasted tomato sauce with garlic, onion, poblano, oregano, and cumin. Finish with cilantro and optional Mexican crema, and serve with rice or warm tortillas.","category":"Mexican","time":"1 hr","difficulty":"Medium","image":"assets/images/mexican/entomatado-de-pollo.jpg",
-  "ingredients":[
-    {"title":"For the Chicken","items":["4 bone-in chicken thighs, skin removed","4 chicken drumsticks, skin removed","Salt and black pepper, to taste","1 tbsp vegetable oil"]},
-    {"title":"For the Tomato Sauce","items":["6 ripe Roma tomatoes, or about 400 g canned crushed tomatoes","1 medium white onion, quartered","2 garlic cloves","1 medium poblano pepper, stem and seeds removed","1 tbsp vegetable oil","250 ml chicken stock","½ tsp dried Mexican oregano","½ tsp ground cumin","1 bay leaf","Salt and black pepper, to taste"]},
-    {"title":"For Finishing","items":["2 tbsp chopped fresh cilantro","120 ml Mexican crema or sour cream, optional","¼ small white onion, thinly sliced, for garnish"]}
+  "id": "623",
+  "title": "Entomatado de Pollo (Mexican Chicken in Tomato Sauce)",
+  "description": "Bone-in chicken thighs and drumsticks are browned and simmered in a smooth roasted tomato sauce with garlic, onion, poblano, oregano, and cumin. Finish with cilantro and optional Mexican crema, and serve with rice or warm tortillas.",
+  "category": "Mexican",
+  "time": "1 hr",
+  "difficulty": "Medium",
+  "image": "assets/images/mexican/entomatado-de-pollo.jpg",
+  "ingredients": [
+    {
+      "title": "For the Chicken",
+      "items": [
+        "4 bone-in chicken thighs, skin removed",
+        "4 chicken drumsticks, skin removed",
+        "Salt and black pepper, to taste",
+        "1 tbsp vegetable oil"
+      ]
+    },
+    {
+      "title": "For the Tomato Sauce",
+      "items": [
+        "6 ripe Roma tomatoes, or about 400 g canned crushed tomatoes",
+        "1 medium white onion, quartered",
+        "2 garlic cloves",
+        "1 medium poblano pepper, stem and seeds removed",
+        "1 tbsp vegetable oil",
+        "250 ml chicken stock",
+        "½ tsp dried Mexican oregano",
+        "½ tsp ground cumin",
+        "1 bay leaf",
+        "Salt and black pepper, to taste"
+      ]
+    },
+    {
+      "title": "For Finishing",
+      "items": [
+        "2 tbsp chopped fresh cilantro",
+        "120 ml Mexican crema or sour cream, optional",
+        "¼ small white onion, thinly sliced, for garnish"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Brown the Chicken","steps":["Pat the chicken dry and season with salt and black pepper.","Heat 1 tablespoon of oil in a large heavy skillet or Dutch oven over medium-high heat.","Brown the chicken in batches for about 3–4 minutes per side. Transfer to a clean plate; the chicken will finish cooking in the sauce."]},
-    {"title":"Roast the Vegetables for the Sauce","steps":["Heat a dry skillet or grill pan over medium-high heat.","Char the tomatoes, onion, garlic, and poblano, turning until softened and blistered in spots.","Transfer to a blender and blend until smooth. Add a splash of stock if needed to help the mixture blend."]},
-    {"title":"Cook the Sauce","steps":["Heat the remaining tablespoon of oil in the same pot over medium heat.","Carefully pour in the blended tomato mixture and cook for 5–7 minutes, stirring frequently, until it darkens slightly and loses its raw aroma.","Add the chicken stock, oregano, cumin, bay leaf, salt, and pepper. Bring to a gentle simmer."]},
-    {"title":"Braise the Chicken","steps":["Return the browned chicken and any accumulated juices to the sauce.","Cover partially and simmer gently over low heat for about 25–35 minutes, turning the pieces once, until tender.","Check the thickest part of each piece without touching the bone; chicken must reach 74°C (165°F).","If the sauce is thin, uncover for the final few minutes to reduce slightly."]},
-    {"title":"Finish and Serve","steps":["Remove the bay leaf. Stir in the crema if using, or drizzle it over the finished dish.","Sprinkle with chopped cilantro and thinly sliced onion.","Serve with Mexican rice or warm corn tortillas."]}
+  "instruction": [
+    {
+      "title": "Brown the Chicken",
+      "steps": [
+        "Pat the chicken dry and season with salt and black pepper.",
+        "Heat 1 tablespoon of oil in a large heavy skillet or Dutch oven over medium-high heat.",
+        "Brown the chicken in batches for about 3–4 minutes per side. Transfer to a clean plate; the chicken will finish cooking in the sauce."
+      ]
+    },
+    {
+      "title": "Roast the Vegetables for the Sauce",
+      "steps": [
+        "Heat a dry skillet or grill pan over medium-high heat.",
+        "Char the tomatoes, onion, garlic, and poblano, turning until softened and blistered in spots.",
+        "Transfer to a blender and blend until smooth. Add a splash of stock if needed to help the mixture blend."
+      ]
+    },
+    {
+      "title": "Cook the Sauce",
+      "steps": [
+        "Heat the remaining tablespoon of oil in the same pot over medium heat.",
+        "Carefully pour in the blended tomato mixture and cook for 5–7 minutes, stirring frequently, until it darkens slightly and loses its raw aroma.",
+        "Add the chicken stock, oregano, cumin, bay leaf, salt, and pepper. Bring to a gentle simmer."
+      ]
+    },
+    {
+      "title": "Braise the Chicken",
+      "steps": [
+        "Return the browned chicken and any accumulated juices to the sauce.",
+        "Cover partially and simmer gently over low heat for about 25–35 minutes, turning the pieces once, until tender.",
+        "Check the thickest part of each piece without touching the bone; chicken must reach 74°C (165°F).",
+        "If the sauce is thin, uncover for the final few minutes to reduce slightly."
+      ]
+    },
+    {
+      "title": "Finish and Serve",
+      "steps": [
+        "Remove the bay leaf. Stir in the crema if using, or drizzle it over the finished dish.",
+        "Sprinkle with chopped cilantro and thinly sliced onion.",
+        "Serve with Mexican rice or warm corn tortillas."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve with Mexican rice or warm corn tortillas.","Pair with refried beans and a fresh green salad.","Garnish with extra cilantro and a little crema."]},
-  "chefTips":["Bone-in chicken adds flavour to the sauce and stays moist during braising.","Char the tomatoes and poblano for a deeper flavour.","Simmer gently rather than boiling rapidly so the chicken stays tender.","Use a thermometer to confirm 74°C (165°F) in the thickest part of each chicken piece."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with Mexican rice or warm corn tortillas.",
+      "Pair with refried beans and a fresh green salad.",
+      "Garnish with extra cilantro and a little crema."
+    ]
+  },
+  "chefTips": [
+    "Bone-in chicken adds flavour to the sauce and stays moist during braising.",
+    "Char the tomatoes and poblano for a deeper flavour.",
+    "Simmer gently rather than boiling rapidly so the chicken stays tender.",
+    "Use a thermometer to confirm 74°C (165°F) in the thickest part of each chicken piece."
+  ],
+  "yield": "4 servings (2 chicken pieces per serving)"
 }
