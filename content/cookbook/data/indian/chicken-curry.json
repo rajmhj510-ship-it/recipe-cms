@@ -1,7 +1,10 @@
 {
   "id": 485,
   "title": "Chicken Curry",
+  "description": "This home-style Indian chicken curry combines yogurt-marinated chicken with a slow-cooked onion, tomato and spice base. Bone-in pieces add flavour to the gravy, while a little stock or water helps the chicken simmer until tender. Finish with garam masala and dried fenugreek leaves.",
   "category": "Indian",
+  "time": "1 hr 30 min, plus at least 2 hr marinating",
+  "difficulty": "Medium",
   "image": "assets/images/indian/chicken-curry.jpg",
   "ingredients": [
     {
@@ -83,17 +86,14 @@
       ]
     }
   ],
-  "serving_suggestion": [
-    "Serve hot with basmati rice, naan, or roti.",
-    "Pair with a side of raita or pickles for a restaurant-style experience."
-  ],
   "chefTips": [
     "Onion Caramelization: Don’t rush it; golden brown onions create the curry’s backbone.",
     "Spice Blooming: Roast spices in oil to release full aroma before adding liquids.",
     "Chicken Quality: Bone-in chicken yields richer taste; remove bones later if desired.",
     "Resting: Let the curry rest for 10–15 minutes before serving—it allows flavors to meld beautifully."
   ],
-  "description": "This home-style Indian chicken curry combines yogurt-marinated chicken with a slow-cooked onion, tomato and spice base. Bone-in pieces add flavour to the gravy, while a little stock or water helps the chicken simmer until tender. Finish with garam masala and dried fenugreek leaves.",
-  "time": "1 hr 30 min, plus at least 2 hr marinating",
-  "difficulty": "Medium"
+  "serving_suggestion": [
+    "Serve hot with basmati rice, naan, or roti.",
+    "Pair with a side of raita or pickles for a restaurant-style experience."
+  ]
 }
