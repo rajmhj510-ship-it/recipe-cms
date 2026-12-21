@@ -5,6 +5,7 @@
   "category": "Mexican",
   "time": "40 min",
   "difficulty": "Easy",
+  "servings": "2–4 servings (4 quesadillas)",
   "image": "assets/images/mexican/chicken-quesadillas.jpg",
   "ingredients": [
     {
@@ -96,6 +97,5 @@
     "Do not overload the tortillas, or the filling may fall out before the cheese melts.",
     "Cook the chicken fully before assembling and verify 74°C (165°F).",
     "Keep the heat at medium so the tortilla browns before the cheese burns."
-  ],
-  "servings": "2–4 servings (4 quesadillas)"
+  ]
 }
