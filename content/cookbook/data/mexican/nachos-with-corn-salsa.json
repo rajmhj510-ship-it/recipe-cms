@@ -5,6 +5,7 @@
   "category": "Mexican",
   "time": "30 min",
   "difficulty": "Easy",
+  "servings": "4–6 appetizer servings",
   "image": "assets/images/mexican/nachos-with-corn-salsa.jpg",
   "ingredients": [
     {
@@ -89,6 +90,5 @@
     "Drain and dry frozen corn before charring to reduce splattering.",
     "Add the salsa after baking so the tortilla chips remain crisp.",
     "Use a good melting cheese and keep the layer even."
-  ],
-  "servings": "4–6 appetizer servings"
+  ]
 }
