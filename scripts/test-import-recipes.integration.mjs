@@ -398,14 +398,26 @@ try {
   assert.equal(afterSourceIdLink.rows[0].githubId, fixture.id);
   console.log("PASS: existing slug-matched recipes are linked to source IDs without changing editor content.");
 
-  // A stable source ID must win over a changed title/slug; do not create a duplicate.
+  // A source ID linked to a different title is a conflict, not permission
+  // to refresh another recipe's image or serving metadata.
   writeFileSync(
     path.join(fixtureDir, "atomic-import-rollback-fixture.json"),
     JSON.stringify({ ...fixture, image: "assets/images/test/final-image.webp", title: "Atomic Import Fixture — Renamed" }, null, 2),
   );
   const renamedImport = runImporter(["--apply"]);
   assert.equal(renamedImport.status, 0, renamedImport.output);
+  assert.match(
+    renamedImport.output,
+    /Source ID\/title conflict; manual review required: source ID 900001 is linked to database title "Atomic Import Rollback Fixture" but the source title is "Atomic Import Fixture — Renamed"/,
+  );
   assert.match(renamedImport.output, /Skipped: 3/);
+  const identityRecord = await client.query(
+    'SELECT title, "imagePath" FROM "Recipe" WHERE "githubId" = $1',
+    [fixture.id],
+  );
+  assert.deepEqual(identityRecord.rows, [
+    { title: fixture.title, imagePath: fixture.image },
+  ]);
   const identityCounts = await client.query(
     'SELECT COUNT(*)::int AS total FROM "Recipe" WHERE "githubId" = $1',
     [fixture.id],
@@ -416,7 +428,7 @@ try {
     ["atomic-import-fixture-renamed"],
   );
   assert.equal(renamedSlug.rows[0].total, 0);
-  console.log("PASS: changed source title with the same GitHub ID does not create a duplicate.");
+  console.log("PASS: source ID/title conflicts are skipped without changing recipe metadata or creating duplicates.");
 
   // Older database rows can have a legacy slug that differs from the
   // importer's current Unicode-normalized slug. A unique exact title is a
