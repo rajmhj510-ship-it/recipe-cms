@@ -1,7 +1,7 @@
 # Indian cookbook yield review
 
 Review date: 2026-12-21  
-Scope: the 24 Indian recipe records flagged by the automated editorial audit because their `servings` field is absent.
+Scope: a recheck of the 24 Indian recipe records originally flagged by the automated editorial audit. Three now have explicit yield labels in the current JSON (`idli`, `idiyappam`, and `malai-kofta-curry`); the 21 records below still have no supplied serving/yield metadata as of 2026-12-21.
 
 ## Findings
 
@@ -17,13 +17,10 @@ The listed ingredient sections and instruction steps were checked for an explici
 | `chicken-vindaloo.json` | No explicit finished portions in the method | Keep yield blank |
 | `curd-rice.json` | Rice and curd quantities supplied; no portion count stated | Keep yield blank |
 | `fish-curry.json` | No explicit finished portions in the method | Keep yield blank |
-| `idiyappam.json` | No finished string-hopper count stated | Keep yield blank |
-| `idli.json` | No finished idli count stated | Keep yield blank |
 | `jeera-rice.json` | Rice ratio and cooking method supplied; no finished portions stated | Keep yield blank |
 | `kashmiri-pulao.json` | Rice and garnish quantities supplied; no portion count stated | Keep yield blank |
 | `lemon-rice.json` | No explicit finished portions in the method | Keep yield blank |
 | `makhani-gravy.json` | Sauce batch quantities supplied; no finished volume or portions stated | Keep yield blank |
-| `malai-kofta-curry.json` | Kofta ingredients supplied; no finished kofta count stated | Keep yield blank |
 | `masala-dosa.json` | Batter and potato filling quantities supplied; no dosa count stated | Keep yield blank |
 | `neer-dosa.json` | Batter quantities supplied; no dosa count stated | Keep yield blank |
 | `plain-rice.json` | Rice-to-water ratio supplied; no portion count stated | Keep yield blank |
@@ -38,7 +35,7 @@ The listed ingredient sections and instruction steps were checked for an explici
 
 Do not derive servings from raw rice volume, meat weight, egg count, or generic serving suggestions. Several of these records are sauces, gravies, or flexible formulas, for which a portion count would be especially misleading without a stated finished yield.
 
-No recipe JSON values were changed during this yield-only review. Add serving metadata only after a tested batch yield or a credible recipe source confirms it.
+No recipe JSON values were changed during this recheck. The three yield labels noted above were already present in the current recipe records; this document only reconciles the earlier list. Add serving metadata only after a tested batch yield or a credible recipe source confirms it.
 
 ## Limits
 
