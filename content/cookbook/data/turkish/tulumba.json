@@ -5,6 +5,7 @@
   "category": "Turkish",
   "time": "90 min",
   "difficulty": "Professional",
+  "servings": "About 30–35 small pastries",
   "image": "assets/images/turkish/tulumba.jpg",
   "ingredients": [
     {
@@ -143,6 +144,5 @@
     "Do not leave the fried tulumba submerged in syrup for too long; approximately 1–2 minutes is sufficient.",
     "Always drain syruped tulumba on a wire rack rather than paper towels to preserve their crisp exterior.",
     "For extra refinement, garnish with a very small amount of finely ground pistachio immediately before service."
-  ],
-  "servings": "About 30–35 small pastries"
+  ]
 }
