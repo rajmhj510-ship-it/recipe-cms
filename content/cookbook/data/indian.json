@@ -621,7 +621,8 @@
     "image": "assets/images/indian/dhaniya-chutney.jpg",
     "time": "15 min",
     "difficulty": "Easy",
-    "description": "Dhaniya Chutney is a fresh coriander condiment blended with green chilies, ginger, lemon juice and roasted cumin. Optional garlic and yogurt add depth or creaminess; serve it with samosas, pakoras, sandwiches, grilled foods and snacks."
+    "description": "Dhaniya Chutney is a fresh coriander condiment blended with green chilies, ginger, lemon juice and roasted cumin. Optional garlic and yogurt add depth or creaminess; serve it with samosas, pakoras, sandwiches, grilled foods and snacks.",
+    "servings": "Yield: about 1 cup"
   },
   {
     "id": 458,
@@ -631,7 +632,8 @@
     "image": "assets/images/indian/tomato-chutney.jpg",
     "time": "30 min",
     "difficulty": "Easy",
-    "description": "A tangy-sweet Indian tomato chutney simmered with aromatics and spices until thick and spoonable. Serve as a condiment with snacks, dosas, idli, or rice dishes."
+    "description": "A tangy-sweet Indian tomato chutney simmered with aromatics and spices until thick and spoonable. Serve as a condiment with snacks, dosas, idli, or rice dishes.",
+    "servings": "Yield: about 500 g chutney"
   },
   {
     "id": 459,
@@ -641,7 +643,8 @@
     "image": "assets/images/indian/kachumber-salad.jpg",
     "time": "10 min",
     "difficulty": "Easy",
-    "description": "Kachumber is a fresh Indian chopped salad of cucumber, tomato, red onion, coriander and optional green chili. Lemon juice, roasted cumin, chili powder and black salt provide a bright, tangy seasoning; dress just before serving to keep the vegetables crisp."
+    "description": "Kachumber is a fresh Indian chopped salad of cucumber, tomato, red onion, coriander and optional green chili. Lemon juice, roasted cumin, chili powder and black salt provide a bright, tangy seasoning; dress just before serving to keep the vegetables crisp.",
+    "servings": "Serves: 4"
   },
   {
     "id": 460,
@@ -651,7 +654,8 @@
     "image": "assets/images/indian/mixed-vegetable-salad.jpg",
     "time": "15 min",
     "difficulty": "Easy",
-    "description": "A colorful Indian mixed vegetable salad combining cucumber, carrot, tomato, capsicum, peas and optional potato or raw mango. Lemon juice, green chili, roasted cumin, chaat masala and black salt provide a fresh, tangy seasoning; add the dressing just before serving."
+    "description": "A colorful Indian mixed vegetable salad combining cucumber, carrot, tomato, capsicum, peas and optional potato or raw mango. Lemon juice, green chili, roasted cumin, chaat masala and black salt provide a fresh, tangy seasoning; add the dressing just before serving.",
+    "servings": "Serves: 4"
   },
   {
     "id": 461,
@@ -661,7 +665,8 @@
     "image": "assets/images/indian/raita.jpg",
     "time": "10 min",
     "difficulty": "Easy",
-    "description": "A cooling yogurt side dish mixed with fresh cucumber and herbs, lightly seasoned with roasted cumin and salt. Serve chilled alongside spicy curries, biryani, or flatbreads."
+    "description": "A cooling yogurt side dish mixed with fresh cucumber and herbs, lightly seasoned with roasted cumin and salt. Serve chilled alongside spicy curries, biryani, or flatbreads.",
+    "servings": "Serves: 4–6"
   },
   {
     "id": 462,
@@ -671,7 +676,8 @@
     "image": "assets/images/indian/boondi-raita.jpg",
     "time": "20 min",
     "difficulty": "Easy",
-    "description": "Boondi raita combines crisp gram-flour pearls with whisked yogurt, roasted cumin, chili and fresh herbs. Add the boondi shortly before serving for a little texture, or soak it briefly first for a softer raita. It is a cooling accompaniment to biryani, pulao and spicy meals."
+    "description": "Boondi raita combines crisp gram-flour pearls with whisked yogurt, roasted cumin, chili and fresh herbs. Add the boondi shortly before serving for a little texture, or soak it briefly first for a softer raita. It is a cooling accompaniment to biryani, pulao and spicy meals.",
+    "servings": 4
   },
   {
     "id": 463,
@@ -681,7 +687,8 @@
     "image": "assets/images/indian/fried-green-chili.jpg",
     "time": "40 min",
     "difficulty": "Medium",
-    "description": "Stuffed fried green chilies are a crisp Indian snack made by filling mild long chilies with a savoury mixture, dipping them in gram-flour batter and frying until golden. Choose mild bajji chilies, remove the seeds if you prefer less heat, and let the filling cool before stuffing."
+    "description": "Stuffed fried green chilies are a crisp Indian snack made by filling mild long chilies with a savoury mixture, dipping them in gram-flour batter and frying until golden. Choose mild bajji chilies, remove the seeds if you prefer less heat, and let the filling cool before stuffing.",
+    "servings": 4
   },
   {
     "id": 464,
@@ -691,7 +698,8 @@
     "image": "assets/images/indian/coconut-chutney.jpg",
     "time": "15 min",
     "difficulty": "Easy",
-    "description": "Fresh coconut chutney is a South Indian accompaniment made by blending grated coconut with roasted chana dal, green chilies, ginger and coriander. A quick mustard-seed, curry-leaf and urad-dal tempering adds aroma; serve with dosa, idli or vada."
+    "description": "Fresh coconut chutney is a South Indian accompaniment made by blending grated coconut with roasted chana dal, green chilies, ginger and coriander. A quick mustard-seed, curry-leaf and urad-dal tempering adds aroma; serve with dosa, idli or vada.",
+    "servings": 4
   },
   {
     "id": 465,
