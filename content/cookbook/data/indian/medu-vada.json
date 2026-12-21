@@ -74,13 +74,6 @@
         "Fry in small batches, turning as needed, until deep golden and cooked through, about 4–5 minutes depending on size. If the outside browns too quickly, lower the heat.",
         "Remove and drain on absorbent paper."
       ]
-    },
-    {
-      "title": "Serving Suggestions (Restaurant-Style)",
-      "steps": [
-        "Serve hot with coconut chutney, tomato chutney, and sambar.",
-        "For a luxurious restaurant touch, plate with a mini sambar bowl, a trio of chutneys, and a small garnish of fried curry leaves on the vadas."
-      ]
     }
   ],
   "chefTips": [
@@ -88,5 +81,12 @@
     "No Excess Water: Adding too much water makes the batter heavy and vadas oily.",
     "Uniform Oil Temperature: If oil is too hot, vadas will brown outside but stay raw inside. Too cold, they’ll soak up oil.",
     "Banana Leaf Shaping: Traditional South Indian chefs often shape vadas on banana leaves for perfect roundness."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with coconut chutney, tomato chutney, and sambar.",
+      "For a luxurious restaurant touch, plate with a mini sambar bowl, a trio of chutneys, and a small garnish of fried curry leaves on the vadas."
+    ]
+  }
 }
