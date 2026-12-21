@@ -1,11 +1,12 @@
 {
   "id": 454,
   "title": "Shahi Tukda",
+  "description": "Shahi Tukda is a rich North Indian dessert of crisp ghee-fried bread soaked briefly in cardamom syrup and topped with creamy rabri made by reducing milk with khoya, saffron, and nuts. Serve warm or chilled.",
   "category": "Indian",
-  "image": "assets/images/indian/shahi-tukda.jpg",
   "time": "1 hr",
   "difficulty": "Medium",
   "servings": 8,
+  "image": "assets/images/indian/shahi-tukda.jpg",
   "ingredients": [
     {
       "title": "For Fried Bread",
@@ -97,6 +98,5 @@
     "Simmer the rabri gently and stir regularly to prevent scorching.",
     "Assemble shortly before serving for the best contrast between crisp bread and creamy rabri.",
     "Refrigerate leftovers promptly in a covered container and use within 2–3 days; the bread will soften during storage."
-  ],
-  "description": "Shahi Tukda is a rich North Indian dessert of crisp ghee-fried bread soaked briefly in cardamom syrup and topped with creamy rabri made by reducing milk with khoya, saffron, and nuts. Serve warm or chilled."
+  ]
 }
