@@ -386,14 +386,14 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `gaeng-garee` — reviewed 2026-12-21
 - [x] `gai-pad-khing` — reviewed 2026-12-21
 - [x] `gai-thod` — reviewed 2026-12-21
-- [ ] `khao-moo-daeng`
-- [ ] `khao-soi-kai`
-- [ ] `nam-prik-gaeng-kiew-wan`
-- [ ] `pad-thai`
-- [ ] `por-pia-tod`
-- [ ] `red-curry-paste`
-- [ ] `sweet-eggplant-and-oyster-mushroom-stir-fry`
-- [ ] `tofu-larb`
+- [x] `khao-moo-daeng` — reviewed 2026-12-21
+- [x] `khao-soi-kai` — reviewed 2026-12-21
+- [x] `nam-prik-gaeng-kiew-wan` — reviewed 2026-12-21
+- [x] `pad-thai` — reviewed 2026-12-21
+- [x] `por-pia-tod` — reviewed 2026-12-21
+- [x] `red-curry-paste` — reviewed 2026-12-21
+- [x] `sweet-eggplant-and-oyster-mushroom-stir-fry` — reviewed 2026-12-21
+- [x] `tofu-larb` — reviewed 2026-12-21
 - [ ] `tom-kha-gai`
 - [ ] `tom-yam-kai`
 
