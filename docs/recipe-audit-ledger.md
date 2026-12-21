@@ -54,14 +54,14 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `glass-noodle-salad` — reviewed 2026-12-21
 - [x] `homemade-chinese-noodles-stir-fried-vegetables` — reviewed 2026-12-21
 - [x] `honey-chili-vegetable-balls` — reviewed 2026-12-21
-- [ ] `honey-glazed-mushrooms`
-- [ ] `hot-and-sour-soup`
-- [ ] `hot-chili-sauce`
-- [ ] `hot-garlic-chicken`
-- [ ] `hot-garlic-chinese-vegetables`
-- [ ] `hot-garlic-sauce`
-- [ ] `julienne-carrot-salad`
-- [ ] `kung-pao-chicken`
+- [x] `honey-glazed-mushrooms` — reviewed 2026-12-21
+- [x] `hot-and-sour-soup` — reviewed 2026-12-21
+- [x] `hot-chili-sauce` — reviewed 2026-12-21
+- [x] `hot-garlic-chicken` — reviewed 2026-12-21
+- [x] `hot-garlic-chinese-vegetables` — reviewed 2026-12-21
+- [x] `hot-garlic-sauce` — reviewed 2026-12-21
+- [x] `julienne-carrot-salad` — reviewed 2026-12-21
+- [x] `kung-pao-chicken` — reviewed 2026-12-21
 - [ ] `mala-chili-oil`
 - [ ] `mantou`
 - [ ] `potato-chili`
