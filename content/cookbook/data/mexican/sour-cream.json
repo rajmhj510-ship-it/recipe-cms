@@ -5,6 +5,7 @@
   "category": "Mexican",
   "time": "10 min, plus 15 min chilling",
   "difficulty": "Easy",
+  "servings": "About 1 cup",
   "image": "assets/images/mexican/sour-cream.jpg",
   "ingredients": [
     {
@@ -55,6 +56,5 @@
     "Add milk gradually so the topping does not become too thin.",
     "Use full-fat sour cream for a smooth, rich texture.",
     "Keep refrigerated until serving and do not leave dairy toppings at room temperature for more than 2 hours."
-  ],
-  "servings": "About 1 cup"
+  ]
 }
