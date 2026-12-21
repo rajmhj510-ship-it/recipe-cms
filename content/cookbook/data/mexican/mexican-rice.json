@@ -5,6 +5,7 @@
   "category": "Mexican",
   "time": "40 min",
   "difficulty": "Easy",
+  "servings": "4 servings",
   "image": "assets/images/mexican/mexican-rice.jpg",
   "ingredients": [
     {
@@ -81,6 +82,5 @@
     "The tomato purée counts toward the cooking liquid, so adjust the stock to keep the total liquid close to 2 cups for 1 cup of rice.",
     "Keep the lid on while the rice cooks and rests so steam is not lost.",
     "Cool leftover rice quickly and refrigerate within 1 hour; reheat until steaming hot."
-  ],
-  "servings": "4 servings"
+  ]
 }
