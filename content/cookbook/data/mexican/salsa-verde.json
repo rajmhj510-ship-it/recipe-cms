@@ -5,6 +5,7 @@
   "category": "Mexican",
   "time": "25 min",
   "difficulty": "Easy",
+  "servings": "6–8 servings",
   "image": "assets/images/mexican/salsa-verde.jpg",
   "ingredients": [
     {
@@ -66,6 +67,5 @@
     "Roasting adds smoky depth; simmering gives a cleaner, tangier flavour.",
     "Serrano chiles are hotter than most jalapeños; start with fewer and adjust after blending.",
     "Add cilantro near the end of blending to keep its flavour fresh."
-  ],
-  "servings": "6–8 servings"
+  ]
 }
