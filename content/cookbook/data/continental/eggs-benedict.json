@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Medium",
+  "servings": "2 servings (4 muffin halves)",
   "image": "assets/images/continental/eggs-benedict.jpg",
   "ingredients": [
     {
@@ -93,6 +94,5 @@
     "Use pasteurized egg yolks for Hollandaise because the yolks are only gently heated.",
     "Keep the Hollandaise warm, not hot, and make it close to serving time.",
     "If the sauce becomes too thick, whisk in warm water a teaspoon at a time."
-  ],
-  "servings": "2 servings (4 muffin halves)"
+  ]
 }
