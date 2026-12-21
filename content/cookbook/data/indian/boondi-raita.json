@@ -7,16 +7,80 @@
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    {"title": "For the Raita Base", "items": ["2 cups thick, fresh curd (yogurt)", "2 tbsp milk (optional, for a creamier texture)", "Salt, to taste", "½ tsp sugar (optional, to balance the tanginess)"]},
-    {"title": "For the Boondi", "items": ["½ cup gram flour (besan)", "About ¼ cup water (to make a flowing batter)", "A pinch of salt", "A tiny pinch of baking soda (optional)", "Oil or ghee, for deep-frying"]},
-    {"title": "For Tempering / Garnish", "items": ["1 tsp ghee, for tempering", "½ tsp cumin seeds", "1 green chili, finely chopped (optional)", "1 tbsp fresh coriander leaves, finely chopped", "¼ tsp red chili powder", "½ tsp chaat masala", "¼ tsp black salt (kala namak) (optional)", "5–6 mint leaves, finely chopped (optional)"]}
+    {
+      "title": "For the Raita Base",
+      "items": [
+        "2 cups thick, fresh curd (yogurt)",
+        "2 tbsp milk (optional, for a creamier texture)",
+        "Salt, to taste",
+        "½ tsp sugar (optional, to balance the tanginess)"
+      ]
+    },
+    {
+      "title": "For the Boondi",
+      "items": [
+        "½ cup gram flour (besan)",
+        "About ¼ cup water (to make a flowing batter)",
+        "A pinch of salt",
+        "A tiny pinch of baking soda (optional)",
+        "Oil or ghee, for deep-frying"
+      ]
+    },
+    {
+      "title": "For Tempering / Garnish",
+      "items": [
+        "1 tsp ghee, for tempering",
+        "½ tsp cumin seeds",
+        "1 green chili, finely chopped (optional)",
+        "1 tbsp fresh coriander leaves, finely chopped",
+        "¼ tsp red chili powder",
+        "½ tsp chaat masala",
+        "¼ tsp black salt (kala namak) (optional)",
+        "5–6 mint leaves, finely chopped (optional)"
+      ]
+    }
   ],
   "instruction": [
-    {"title": "Step 1: Prepare Boondi", "steps": ["Mix gram flour, salt, optional baking soda if using, and water to form a smooth, flowing batter (like cream consistency).", "Heat enough oil in a deep, heavy pan to fry the boondi. Test with a small drop of batter: it should rise and bubble promptly without browning immediately.", "Hold a perforated spoon or boondi maker over the hot oil. Pour a little batter and tap gently so small droplets fall into the oil.", "Fry briefly until the boondi is set and pale golden, stirring carefully for even cooking. Remove with a slotted spoon and drain. Avoid dark browning, which can make the pearls hard or bitter.", "Allow to cool completely."]},
-    {"title": "Step 2: Prepare Yogurt Base", "steps": ["Whisk yogurt until smooth and creamy. Add milk if you want extra richness.", "Season with salt and sugar."]},
-    {"title": "Step 3: Tempering (Optional but Recommended)", "steps": ["Heat 1 tsp ghee in a small pan.", "Add cumin seeds and let them crackle.", "Add finely chopped green chili and mint leaves. Sauté briefly and pour over the prepared raita."]},
-    {"title": "Step 4: Assemble", "steps": ["For softer boondi, soak it in warm water for 5–10 minutes, then drain and gently squeeze out excess water before folding into the yogurt. For a crisp-tender texture, add dry boondi just before serving.", "Sprinkle red chili powder, chaat masala, black salt, and fresh coriander on top.", "Chill for 15–20 minutes before serving for best flavor."]}
+    {
+      "title": "Prepare Boondi",
+      "steps": [
+        "Mix gram flour, salt, optional baking soda if using, and water to form a smooth, flowing batter (like cream consistency).",
+        "Heat enough oil in a deep, heavy pan to fry the boondi. Test with a small drop of batter: it should rise and bubble promptly without browning immediately.",
+        "Hold a perforated spoon or boondi maker over the hot oil. Pour a little batter and tap gently so small droplets fall into the oil.",
+        "Fry briefly until the boondi is set and pale golden, stirring carefully for even cooking. Remove with a slotted spoon and drain. Avoid dark browning, which can make the pearls hard or bitter.",
+        "Allow to cool completely."
+      ]
+    },
+    {
+      "title": "Prepare Yogurt Base",
+      "steps": [
+        "Whisk yogurt until smooth and creamy. Add milk if you want extra richness.",
+        "Season with salt and sugar."
+      ]
+    },
+    {
+      "title": "Tempering (Optional but Recommended)",
+      "steps": [
+        "Heat 1 tsp ghee in a small pan.",
+        "Add cumin seeds and let them crackle.",
+        "Add finely chopped green chili and mint leaves. Sauté briefly and pour over the prepared raita."
+      ]
+    },
+    {
+      "title": "Assemble",
+      "steps": [
+        "For softer boondi, soak it in warm water for 5–10 minutes, then drain and gently squeeze out excess water before folding into the yogurt. For a crisp-tender texture, add dry boondi just before serving.",
+        "Sprinkle red chili powder, chaat masala, black salt, and fresh coriander on top.",
+        "Chill for 15–20 minutes before serving for best flavor."
+      ]
+    }
   ],
-  "chefTips": ["Use fresh, thick yogurt: Avoid watery curd; Greek yogurt works beautifully.", "Fry boondi till just golden: Over-frying makes it hard; under-frying makes it soggy when mixed with yogurt.", "Layer flavors: A light tempering of cumin and fresh herbs elevates the dish from simple to gourmet.", "For make-ahead preparation, keep the yogurt base and boondi separate in the refrigerator. Combine shortly before serving and keep the finished raita chilled.", "This raita pairs perfectly with Biryani, Pulao, or Tandoori dishes, giving a creamy, spiced contrast."],
+  "chefTips": [
+    "Use fresh, thick yogurt: Avoid watery curd; Greek yogurt works beautifully.",
+    "Fry boondi till just golden: Over-frying makes it hard; under-frying makes it soggy when mixed with yogurt.",
+    "Layer flavors: A light tempering of cumin and fresh herbs elevates the dish from simple to gourmet.",
+    "For make-ahead preparation, keep the yogurt base and boondi separate in the refrigerator. Combine shortly before serving and keep the finished raita chilled.",
+    "This raita pairs perfectly with Biryani, Pulao, or Tandoori dishes, giving a creamy, spiced contrast."
+  ],
   "description": "Boondi raita combines crisp gram-flour pearls with whisked yogurt, roasted cumin, chili and fresh herbs. Add the boondi shortly before serving for a little texture, or soak it briefly first for a softer raita. It is a cooling accompaniment to biryani, pulao and spicy meals."
 }

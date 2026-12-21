@@ -47,14 +47,14 @@
   ],
   "instruction": [
     {
-      "title": "1. Marinate the Chicken",
+      "title": "Marinate the Chicken",
       "steps": [
         "Mix the chicken with vinegar, turmeric, red chili powder, and salt.",
         "Cover and refrigerate for 2–3 hours. For longer marination, keep refrigerated overnight; do not leave raw chicken at room temperature."
       ]
     },
     {
-      "title": "2. Caramelize Onions",
+      "title": "Caramelize Onions",
       "steps": [
         "Heat the listed oil or oil-and-ghee mixture in a heavy pan.",
         "Add sliced onions and cook on medium-low heat until deep golden brown (about 15–20 minutes).",
@@ -62,14 +62,14 @@
       ]
     },
     {
-      "title": "3. Prepare the Masala Paste",
+      "title": "Prepare the Masala Paste",
       "steps": [
         "Dry-roast the dried red chilies, cumin, coriander, black pepper, fennel seeds, cloves, cardamom, and cinnamon until aromatic. Work in a well-ventilated kitchen and stop before the chilies smoke or burn.",
         "Grind the roasted spices with chopped tomatoes, optional grated coconut, and a little of the measured water to form a smooth paste."
       ]
     },
     {
-      "title": "4. Cook the Chicken",
+      "title": "Cook the Chicken",
       "steps": [
         "Add ginger-garlic paste to the caramelized onions and sauté for 1–2 minutes.",
         "Stir in the masala paste and cook for 5–7 minutes until the oil separates from the paste.",
@@ -77,7 +77,7 @@
       ]
     },
     {
-      "title": "5. Finish",
+      "title": "Finish",
       "steps": [
         "Taste and adjust salt, spice, and vinegar. Add the optional sugar if needed to balance the tang.",
         "Garnish with chopped coriander leaves.",

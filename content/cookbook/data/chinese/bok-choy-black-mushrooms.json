@@ -31,14 +31,14 @@
   ],
   "instruction": [
     {
-      "title": "1. Rehydrate Mushrooms",
+      "title": "Rehydrate Mushrooms",
       "steps": [
         "Soak dried shiitake mushrooms in hot water for 30–45 minutes until fully softened. Keep the bowl covered while soaking.",
         "Remove stems and slice if large. Reserve soaking liquid, strain and keep for sauce."
       ]
     },
     {
-      "title": "2. Blanch Bok Choy",
+      "title": "Blanch Bok Choy",
       "steps": [
         "Bring a pot of water to boil, add a pinch of salt.",
         "Blanch bok choy for 30–45 seconds until bright green and tender-crisp.",
@@ -46,13 +46,13 @@
       ]
     },
     {
-      "title": "3. Prepare Sauce",
+      "title": "Prepare Sauce",
       "steps": [
         "In a small bowl, mix oyster sauce, soy sauces, sugar, and 3 tbsp of the strained mushroom soaking liquid or vegetable stock. Set aside."
       ]
     },
     {
-      "title": "4. Stir-Fry Aromatics",
+      "title": "Stir-Fry Aromatics",
       "steps": [
         "Heat oil in a wok over medium-high heat.",
         "Add garlic and ginger, stir-fry for 20–30 seconds until fragrant.",
@@ -60,7 +60,7 @@
       ]
     },
     {
-      "title": "5. Combine & Finish",
+      "title": "Combine & Finish",
       "steps": [
         "Add the blanched bok choy to the wok.",
         "Pour in the sauce and toss gently to coat evenly.",
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "title": "6. Plating",
+      "title": "Plating",
       "steps": [
         "Arrange bok choy neatly on a serving plate with mushrooms on top.",
         "Spoon extra glossy sauce over vegetables for a restaurant-style finish."

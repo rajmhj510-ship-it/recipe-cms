@@ -39,7 +39,7 @@
   ],
   "instruction": [
     {
-      "title": "1. Prepare the Cauliflower",
+      "title": "Prepare the Cauliflower",
       "steps": [
         "Wash and cut the cauliflower into bite-sized florets.",
         "In a bowl, toss florets with turmeric, red chili powder, and a pinch of salt.",
@@ -47,7 +47,7 @@
       ]
     },
     {
-      "title": "2. Make the Masala (Gravy)",
+      "title": "Make the Masala (Gravy)",
       "steps": [
         "In a heavy-bottomed pan, heat the listed 3 tbsp oil or ghee.",
         "Add cumin seeds; when they splutter, add onions and sauté until golden brown.",
@@ -57,7 +57,7 @@
       ]
     },
     {
-      "title": "3. Cook the Gobi (Cauliflower) in the Masala",
+      "title": "Cook the Gobi (Cauliflower) in the Masala",
       "steps": [
         "Add sautéed cauliflower to the masala. Mix gently.",
         "Cover and cook over low to medium-low heat for about 8–12 minutes, stirring gently once or twice, until the cauliflower is tender when pierced but still holds its shape. Add a splash of water if the gravy catches.",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "title": "4. Garnish and Serve",
+      "title": "Garnish and Serve",
       "steps": [
         "Garnish with chopped coriander leaves.",
         "Serve hot with naan, roti, or steamed basmati rice."

@@ -36,7 +36,7 @@
   ],
   "instruction": [
     {
-      "title": "Step 1: Dough Preparation",
+      "title": "Dough Preparation",
       "steps": [
         "In a large bowl, mix wheat flour, semolina, and salt.",
         "Add oil and rub it into the flour until crumbly.",
@@ -45,14 +45,14 @@
       ]
     },
     {
-      "title": "Step 2: Rolling",
+      "title": "Rolling",
       "steps": [
         "Divide dough into small lemon-sized balls.",
         "Roll each ball into a smooth, slightly thick disc (not too thin; ~3–4 mm)."
       ]
     },
     {
-      "title": "Step 3: Frying the Puri",
+      "title": "Frying the Puri",
       "steps": [
         "Heat enough oil in a deep, heavy pan to about 175–180°C. Keep the pan no more than half full and monitor the temperature; never leave hot oil unattended.",
         "Test with a small piece of dough; it should rise steadily and bubble. If it browns immediately, the oil is too hot.",
@@ -61,7 +61,7 @@
       ]
     },
     {
-      "title": "Step 4: Making the Aloo Bhaji",
+      "title": "Making the Aloo Bhaji",
       "steps": [
         "Boil potatoes until soft but firm. Drain.",
         "Heat the listed oil or ghee in a pan. Add cumin seeds and the optional mustard seeds; let them splutter.",

@@ -60,7 +60,7 @@
   ],
   "instruction": [
     {
-      "title": "Step 1: Cook the Lentils",
+      "title": "Cook the Lentils",
       "steps": [
         "Wash Toor dal thoroughly.",
         "Pressure-cook the dal with the water and turmeric until completely soft, following the cooker manufacturer's instructions. Whistle count varies by cooker; allow pressure to release safely before opening.",
@@ -68,27 +68,27 @@
       ]
     },
     {
-      "title": "Step 2: Prepare Tamarind Extract",
+      "title": "Prepare Tamarind Extract",
       "steps": [
         "Soak tamarind in warm water for 15 minutes.",
         "Squeeze and strain to get smooth tamarind water."
       ]
     },
     {
-      "title": "Step 3: Make Sambar Masala",
+      "title": "Make Sambar Masala",
       "steps": [
         "Dry roast coriander seeds, cumin seeds, black peppercorns, fenugreek, and dried red chilies until aromatic.",
         "Cool and grind to a fine powder."
       ]
     },
     {
-      "title": "Step 4: Cook Vegetables",
+      "title": "Cook Vegetables",
       "steps": [
         "In a saucepan, add the diced vegetables, tomato, green chilies, turmeric, salt, and enough water to just cover the vegetables. Simmer until just tender; add quicker-cooking vegetables later so they do not become mushy."
       ]
     },
     {
-      "title": "Step 5: Combine",
+      "title": "Combine",
       "steps": [
         "Add the cooked dal and tamarind extract to the vegetables.",
         "Mix in about 1 tbsp of freshly ground sambar masala, then taste and add more if you prefer a stronger spice flavor.",
@@ -96,7 +96,7 @@
       ]
     },
     {
-      "title": "Step 6: Tempering (Tadka)",
+      "title": "Tempering (Tadka)",
       "steps": [
         "Heat ghee or oil in a small pan.",
         "Add mustard seeds; let them splutter.",
@@ -105,7 +105,7 @@
       ]
     },
     {
-      "title": "Step 7: Finishing",
+      "title": "Finishing",
       "steps": [
         "Garnish with fresh coriander leaves.",
         "Serve hot with steamed rice, dosa, or idli."

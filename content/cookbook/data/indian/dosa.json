@@ -30,7 +30,7 @@
   ],
   "instruction": [
     {
-      "title": "1. Soak the Ingredients",
+      "title": "Soak the Ingredients",
       "steps": [
         "Wash and soak the urad dal with fenugreek seeds in plenty of water.",
         "Wash and soak the parboiled rice, raw rice, chana dal, and poha separately.",
@@ -38,7 +38,7 @@
       ]
     },
     {
-      "title": "2. Grind the Batter",
+      "title": "Grind the Batter",
       "steps": [
         "Grind the soaked urad dal and fenugreek into a smooth, fluffy batter, adding water gradually.",
         "Grind the soaked rice mixture into a smooth batter with a slightly coarse texture.",
@@ -47,13 +47,13 @@
       ]
     },
     {
-      "title": "3. Ferment the Batter",
+      "title": "Ferment the Batter",
       "steps": [
         "Cover the bowl and ferment for about 8–12 hours in a warm place; cooler rooms may require longer. The batter should become aerated, rise noticeably and smell pleasantly fermented. Do not use batter that develops mould or an unpleasant rotten smell."
       ]
     },
     {
-      "title": "4. Prepare the Tawa",
+      "title": "Prepare the Tawa",
       "steps": [
         "Heat a well-seasoned cast iron or non-stick tawa over medium heat.",
         "Sprinkle a little water; it should sizzle immediately.",
@@ -61,7 +61,7 @@
       ]
     },
     {
-      "title": "5. Cook the Dosa",
+      "title": "Cook the Dosa",
       "steps": [
         "Pour a ladle of batter into the center of the tawa.",
         "Spread it outward in a circular spiral to form a thin dosa.",
@@ -71,7 +71,7 @@
       ]
     },
     {
-      "title": "6. Serve",
+      "title": "Serve",
       "steps": [
         "Fold into a triangle or roll into a cylinder.",
         "Serve immediately while hot."
