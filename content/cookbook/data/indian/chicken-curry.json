@@ -92,8 +92,11 @@
     "Chicken Quality: Bone-in chicken yields richer taste; remove bones later if desired.",
     "Resting: Let the curry rest for 10–15 minutes before serving—it allows flavors to meld beautifully."
   ],
-  "serving_suggestion": [
-    "Serve hot with basmati rice, naan, or roti.",
-    "Pair with a side of raita or pickles for a restaurant-style experience."
-  ]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with basmati rice, naan, or roti.",
+      "Pair with a side of raita or pickles for a restaurant-style experience."
+    ]
+  }
 }
