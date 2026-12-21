@@ -5,7 +5,7 @@
   "category": "American",
   "time": "50 min",
   "difficulty": "Easy",
-  "image": "assets/images/italian/mac-and-cheese.jpg",
+  "image": "assets/images/american/mac-and-cheese.jpg",
   "ingredients": [
     {
       "title": "For the Pasta",
@@ -95,5 +95,6 @@
     "Remove the sauce from the heat before adding cheese to reduce the chance of a grainy texture.",
     "A mix of sharp cheddar and a good melting cheese gives both flavour and a creamy finish.",
     "For a vegetarian version, check that the cheeses use vegetarian rennet."
-  ]
+  ],
+  "servings": "4–6"
 }
