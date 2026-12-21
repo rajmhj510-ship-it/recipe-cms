@@ -1,9 +1,11 @@
 {
   "id": 210,
   "title": "Spring Rolls",
+  "description": "Crisp golden spring rolls are filled with a savory mixture of cabbage, carrot, bean sprouts, shiitake mushrooms and pork, chicken or a vegetarian alternative. Wrap the cooled filling in thin homemade or store-bought wrappers and fry until crunchy.",
   "category": "Chinese",
   "time": "About 1 hr 15 min (with homemade wrappers; less with store-bought)",
   "difficulty": "Medium",
+  "servings": "12–14 rolls",
   "image": "assets/images/chinese/spring-rolls.jpg",
   "ingredients": [
     {
@@ -83,7 +85,5 @@
     "Double-fry for extra crispiness: fry once lightly, cool, then fry again until golden.",
     "Don’t overfill wrappers to ensure tight rolling and even cooking.",
     "Serve immediately with sweet chili sauce, plum sauce, or soy-vinegar dip."
-  ],
-  "description": "Crisp golden spring rolls are filled with a savory mixture of cabbage, carrot, bean sprouts, shiitake mushrooms and pork, chicken or a vegetarian alternative. Wrap the cooled filling in thin homemade or store-bought wrappers and fry until crunchy.",
-  "servings": "12–14 rolls"
+  ]
 }
