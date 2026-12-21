@@ -5,6 +5,7 @@
   "category": "Indian",
   "time": "50 min",
   "difficulty": "Medium",
+  "servings": "About 700–800 ml",
   "image": "assets/images/indian/white-gravy-cc.jpg",
   "ingredients": [
     {
@@ -92,6 +93,5 @@
     "Blanch cashews in hot water for 10 minutes before blending to make a smooth paste.",
     "Strain the gravy if you want an ultra-smooth restaurant finish.",
     "Slow cooking enhances flavor; avoid high heat."
-  ],
-  "servings": "About 700–800 ml"
+  ]
 }
