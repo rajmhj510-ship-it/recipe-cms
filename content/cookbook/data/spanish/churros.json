@@ -87,7 +87,7 @@
     {
       "title": "Step 4 – Frying the Churros",
       "steps": [
-        "Heat the frying oil to approximately 175–180°C in a deep, heavy-bottomed pan or commercial fryer.",
+        "Heat the frying oil to approximately 175–180°C in a deep, heavy-bottomed pan or commercial fryer. Do not fill the pan more than halfway, and leave ample headroom for bubbling.",
         "Carefully place the churros into the hot oil without overcrowding the frying vessel.",
         "Fry in small batches so the oil temperature remains stable.",
         "Fry for approximately 3–4 minutes, turning the churros occasionally for even browning.",
@@ -158,5 +158,6 @@
     "For commercial or restaurant production, standardize the piped length and dough weight so frying time and portion size remain consistent.",
     "Churros are at their peak immediately after frying; avoid holding them for long periods before service.",
     "For a premium restaurant version, finish with warm chocolate crémeux, salted caramel, vanilla ice cream, and a small amount of flaky sea salt."
-  ]
+  ],
+  "yield": "20–24 medium churros (about 5–6 servings)"
 }
