@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "25 min",
   "difficulty": "Easy",
+  "servings": "4 servings",
   "image": "assets/images/continental/classic-french-toast.jpg",
   "ingredients": [
     {
@@ -83,6 +84,5 @@
     "Cook over moderate heat so the centre has time to set before the outside becomes too dark.",
     "Use a thermometer for thick slices; the egg custard should reach 71°C (160°F).",
     "If cooking in batches, keep finished slices warm in a low oven and serve promptly."
-  ],
-  "servings": "4 servings"
+  ]
 }
