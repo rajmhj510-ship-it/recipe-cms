@@ -51,6 +51,11 @@ Evidence:
 - Department of Food Technology and Quality Control, *Food Research Bulletin 2017/18*, “Study on the Cracking Properties of Yomari”: describes rice-flour dough filled with brown cane sugar (chaku) and sesame: https://nepalindata.com/media/resources/items/10/bFood_Research_Bulletin_2017_18.pdf
 - Lalitpur Metropolitan City, *Intangible Heritages of Lalitpur*: documents chaku and khuwa as recognized Yomari fillings: https://www.lmc.gov.np/sites/lalitpurmun.gov.np/files/documents/Report%20On%20Intangible%20Heritage%20of%20Lalitpur.pdf
 
+## Additional source and timing findings
+
+- **Bara/Wo:** The flour-based preparation in this record matches the distinct method published in the Nepal Tourism Board's *Experience Nepal: Globalizing Nepalese Heritage Cuisine* recipe book (500 g split black-lentil flour, ginger, asafoetida, water, one-hour rest, approximately 60 g portions, pan-cooked). The source also notes that soaked-lentil paste is another variant. The current recipe is therefore retained as the flour-based Wo/Bara variation, rather than being rewritten into a different soaked-lentil recipe: https://trade.ntb.gov.np/wp-content/uploads/2018/05/Experience_Nepal_Globalizing_Nepalese_Heritage_Cuisine_Recipe_Book.pdf
+- **Jeri:** The time field was clarified from the ambiguous "16 hr" to "12–16 hr fermentation, plus preparation and cooking", matching the stated fermentation window and avoiding the implication that total elapsed time is exactly 16 hours.
+
 ## Review status
 
-This is an editorial tracking record for the 10 Nepali recipe files. The Yomari ingredient wording correction is committed to the source JSON. The seven missing serving counts remain intentionally blank. This focused review does not certify every culinary, provenance, food-safety, or image-rights dimension for every Nepali recipe.
+This is an editorial tracking record for the 10 Nepali recipe files. Source-backed Yomari wording and Jeri timing corrections are committed to the source JSON. The seven missing serving counts remain intentionally blank. This focused review does not certify every culinary, provenance, food-safety, or image-rights dimension for every Nepali recipe.
