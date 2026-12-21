@@ -8,17 +8,17 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 
 ## American (1)
 
-- [ ] `mac-and-cheese`
+- [x] `mac-and-cheese` — reviewed 2026-12-21
 
 ## Arabic (22)
 
-- [ ] `baba-ghanoush`
-- [ ] `chicken-kabsa`
-- [ ] `chicken-shawarma`
-- [ ] `falafel`
-- [ ] `fattoush-salad`
-- [ ] `grilled-vegetable-pita`
-- [ ] `hummus`
+- [x] `baba-ghanoush` — reviewed 2026-12-21
+- [x] `chicken-kabsa` — reviewed 2026-12-21
+- [x] `chicken-shawarma` — reviewed 2026-12-21
+- [x] `falafel` — reviewed 2026-12-21
+- [x] `fattoush-salad` — reviewed 2026-12-21
+- [x] `grilled-vegetable-pita` — reviewed 2026-12-21
+- [x] `hummus` — reviewed 2026-12-21
 - [ ] `kabsa`
 - [ ] `khubz`
 - [ ] `kibbeh`
