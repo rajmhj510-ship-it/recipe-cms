@@ -1,6 +1,7 @@
 {
   "id": 404,
   "title": "Brown Gravy",
+  "description": "This Indian brown onion-tomato gravy is a versatile base for restaurant-style curries. Slowly browned onions provide colour and depth, while ginger, garlic, tomatoes and whole spices build the sauce. Blend until smooth and use as a starting point for a curry, adjusting the final seasoning and consistency for the dish.",
   "category": "Indian",
   "time": "90 min",
   "difficulty": "Medium",
@@ -112,6 +113,5 @@
     "For korma, add cream and nuts.",
     "For rogan josh, add yogurt and extra red chili.",
     "For bhuna, cook meat directly in the gravy until thick."
-  ],
-  "description": "This Indian brown onion-tomato gravy is a versatile base for restaurant-style curries. Slowly browned onions provide colour and depth, while ginger, garlic, tomatoes and whole spices build the sauce. Blend until smooth and use as a starting point for a curry, adjusting the final seasoning and consistency for the dish."
+  ]
 }
