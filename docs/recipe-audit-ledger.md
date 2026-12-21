@@ -78,17 +78,17 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `vegetable-manchurian` — reviewed 2026-12-21
 - [x] `vegetable-noodle-soup` — reviewed 2026-12-21
 - [x] `vegetarian-vegan-hot-and-sour-soup` — reviewed 2026-12-21
-- [ ] `wonton-soup`
+- [x] `wonton-soup` — reviewed 2026-12-21
 
 ## Continental (89)
 
-- [ ] `baked-fish-with-orange-ginger-gel`
-- [ ] `bechamel-sauce-white-sauce`
-- [ ] `boiled-eggs`
-- [ ] `bouquet-garni`
-- [ ] `buffalo-wings`
-- [ ] `cheese-and-potato-balls`
-- [ ] `chicken-a-la-kiev`
+- [x] `baked-fish-with-orange-ginger-gel` — reviewed 2026-12-21
+- [x] `bechamel-sauce-white-sauce` — reviewed 2026-12-21
+- [x] `boiled-eggs` — reviewed 2026-12-21
+- [x] `bouquet-garni` — reviewed 2026-12-21
+- [x] `buffalo-wings` — reviewed 2026-12-21
+- [x] `cheese-and-potato-balls` — reviewed 2026-12-21
+- [x] `chicken-a-la-kiev` — reviewed 2026-12-21
 - [ ] `chicken-a-la-king`
 - [ ] `chicken-broth`
 - [ ] `chicken-cordon-bleu`
