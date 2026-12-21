@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "1 hr 20 min, including chilling",
   "difficulty": "Medium",
+  "servings": "About 16–20 croquettes",
   "image": "assets/images/continental/potato-croquettes.jpg",
   "ingredients": [
     {
@@ -99,6 +100,5 @@
     "Chill the shaped croquettes before breading and frying to help them hold together.",
     "Fry in small batches at 175–180°C (350–355°F) and avoid overcrowding the pot.",
     "Use pasteurized egg yolks because they are mixed into the potato base and are not separately cooked."
-  ],
-  "servings": "About 16–20 croquettes"
+  ]
 }
