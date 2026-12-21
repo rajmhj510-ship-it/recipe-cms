@@ -360,10 +360,10 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `nachos-with-fresh-tomato-salsa` — reviewed 2026-12-21
 - [x] `paneer-enchiladas` — reviewed 2026-12-21
 - [x] `salsa-roja` — reviewed 2026-12-21
-- [ ] `salsa-verde`
-- [ ] `sour-cream`
-- [ ] `spicy-beans-with-tortilla-chips`
-- [ ] `tortilla-chips`
+- [x] `salsa-verde` — reviewed 2026-12-21
+- [x] `sour-cream` — reviewed 2026-12-21
+- [x] `spicy-beans-with-tortilla-chips` — reviewed 2026-12-21
+- [x] `tortilla-chips` — reviewed 2026-12-21
 
 ## Nepali (8)
 
@@ -382,10 +382,10 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 
 ## Thai (14)
 
-- [ ] `chicken-satay-with-peanut-sauce`
-- [ ] `gaeng-garee`
-- [ ] `gai-pad-khing`
-- [ ] `gai-thod`
+- [x] `chicken-satay-with-peanut-sauce` — reviewed 2026-12-21
+- [x] `gaeng-garee` — reviewed 2026-12-21
+- [x] `gai-pad-khing` — reviewed 2026-12-21
+- [x] `gai-thod` — reviewed 2026-12-21
 - [ ] `khao-moo-daeng`
 - [ ] `khao-soi-kai`
 - [ ] `nam-prik-gaeng-kiew-wan`
