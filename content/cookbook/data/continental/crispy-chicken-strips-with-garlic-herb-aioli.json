@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "2 hr 45 min, including 2 hr marinating",
   "difficulty": "Medium",
+  "servings": "4 servings",
   "image": "assets/images/continental/crispy-chicken-strips-with-garlic-herb-aioli.jpg",
   "ingredients": [
     {
@@ -112,6 +113,5 @@
     "Keep the chicken refrigerated during marinating and confirm 74°C (165°F) at the thickest point.",
     "Fry in small batches so the oil temperature stays near 175°C (350°F).",
     "Use pasteurized egg yolks for homemade aioli because the yolks are not cooked. Keep it refrigerated and discard leftovers that have been left at room temperature for more than 2 hours."
-  ],
-  "servings": "4 servings"
+  ]
 }
