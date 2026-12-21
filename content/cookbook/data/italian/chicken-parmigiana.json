@@ -5,6 +5,7 @@
   "category": "Italian",
   "time": "1 hr",
   "difficulty": "Medium",
+  "servings": "4 servings",
   "image": "assets/images/italian/chicken-parmigiana.jpg",
   "ingredients": [
     {
@@ -103,6 +104,5 @@
     "Use panko for a lighter crunch or fine Italian breadcrumbs for a more compact crust.",
     "Drain fresh mozzarella well so it does not release excess water during baking.",
     "Use a thermometer to confirm the chicken reaches 74°C (165°F) before serving."
-  ],
-  "servings": "4 servings"
+  ]
 }
