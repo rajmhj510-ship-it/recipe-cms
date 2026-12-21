@@ -23,6 +23,8 @@ These are targeted content checks, not full publication approvals:
 
 The remaining cuisines still require comparable recipe-by-recipe method, quantity, yield, timing, authenticity, and safety review.
 
+- **Indian focused second pass (6 additional records):** Rechecked Chicken Chettinad, Chicken Curry, Chicken Seekh Kebab, Chicken Shahi Korma, Chicken Shorba, and Chicken Tandoori for ingredient/method alignment, timing, optional components, and food safety. Corrected Chicken Shorba so its optional green chili is conditional, and clarified that Chicken Shahi Korma's cashew paste is used whether or not optional melon seeds are selected. No other clear defect justified a change in this batch. This is a focused consistency check, not source-backed authenticity or publication approval.
+
 - **Indian focused second pass (6 additional records):** Rechecked Aloo Dum, Aloo Gobi, Chana Masala, Chicken 65, Chicken Biryani, and Chicken Boti Kabab for ingredient/method alignment, timing, yields, optional ingredients, and food safety. Clarified that Chicken 65's optional lemon wedges and sliced green-chili garnish are not mandatory. No other clear defect justified a change in this batch. This is a focused consistency check, not source-backed authenticity or publication approval.
 
 - **Other small-cuisine focused second pass (5/5):** Rechecked American Baked Macaroni and Cheese, Malaysian Hokkien Mee, Spanish Churros, Tibetan Thenthuk, and Vietnamese Fresh Spring Rolls. Ingredient/method alignment, optional components, timing, yields, handling, and the existing image-path mappings were reviewed. No new recipe-content correction was justified in this batch. This is a focused consistency check, not source-backed authenticity or publication approval.
