@@ -51,14 +51,6 @@
         "Sprinkle the optional freshly grated coconut on top if using.",
         "For restaurant presentation, drizzle with a little ghee if desired."
       ]
-    },
-    {
-      "title": "Suggested Pairings",
-      "steps": [
-        "Classic: Coconut milk with jaggery (sweet)",
-        "Savory: Vegetable stew, Kerala egg curry, or chicken curry",
-        "Luxury Touch: Infused coconut milk with cardamom & saffron drizzle"
-      ]
     }
   ],
   "chefTips": [
@@ -67,5 +59,14 @@
     "Keep the dough warm and covered while working in batches. If it cools and becomes stiff, knead in a few drops of hot water.",
     "For an elegant plating, twist idiyappam strands into neat bird’s nest–style spirals.",
     "Serve immediately; idiyappam tends to dry out if left uncovered."
-  ]
+  ],
+  "servings": "4 servings",
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Classic: Coconut milk with jaggery (sweet)",
+      "Savory: Vegetable stew, Kerala egg curry, or chicken curry",
+      "Luxury Touch: Infused coconut milk with cardamom & saffron drizzle"
+    ]
+  }
 }
