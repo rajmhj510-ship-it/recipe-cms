@@ -378,7 +378,7 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 
 ## Spanish (1)
 
-- [ ] `churros`
+- [x] `churros` — reviewed 2026-12-21
 
 ## Thai (14)
 
@@ -408,9 +408,9 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `hunkar-begendi` — reviewed 2026-12-21
 - [x] `iskender-kebab` — reviewed 2026-12-21
 - [x] `kunefe` — reviewed 2026-12-21
-- [ ] `tulumba`
+- [x] `tulumba` — reviewed 2026-12-21
 
 ## Vietnamese (1)
 
-- [ ] `fresh-spring-rolls`
+- [x] `fresh-spring-rolls` — reviewed 2026-12-21
 
