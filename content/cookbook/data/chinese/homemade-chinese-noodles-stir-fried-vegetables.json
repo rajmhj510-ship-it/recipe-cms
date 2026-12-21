@@ -5,6 +5,7 @@
   "category": "Chinese",
   "time": "1 hr 30 min",
   "difficulty": "Medium",
+  "servings": "3–4 servings",
   "image": "assets/images/chinese/homemade-chinese-noodles-with-stir-fried-vegetables.jpg",
   "ingredients": [
     {
@@ -137,6 +138,5 @@
     "Do not overcrowd the wok, as excess moisture can cause the vegetables and noodles to steam instead of searing.",
     "Maintain a balance between crisp vegetables and chewy noodles by avoiding prolonged stir-frying.",
     "Serve on a warm plate and garnish immediately for the best restaurant-style presentation."
-  ],
-  "servings": "3–4 servings"
+  ]
 }
