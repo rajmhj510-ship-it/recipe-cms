@@ -1,11 +1,12 @@
 {
   "id": 467,
   "title": "Aloo Matar Bhaji",
+  "description": "Aloo matar bhaji is a simple Indian potato and green-pea preparation cooked with onion, tomato and everyday spices. This version is relatively dry, with just enough water to soften the potatoes while keeping their shape. Serve with chapati, poori or rice.",
   "category": "Indian",
-  "image": "assets/images/indian/aloo-matar-bhaji.jpg",
   "time": "40 min",
   "difficulty": "Easy",
   "servings": "4 servings",
+  "image": "assets/images/indian/aloo-matar-bhaji.jpg",
   "ingredients": [
     {
       "title": "For the Curry",
@@ -106,6 +107,5 @@
     "Texture: Avoid excessive stirring once the potatoes are tender so they remain intact instead of breaking down.",
     "Water: Keep this preparation relatively dry; add only enough water to cook the potatoes without making a gravy.",
     "Peas: Fresh peas provide excellent texture, while frozen peas are convenient and work well when properly thawed."
-  ],
-  "description": "Aloo matar bhaji is a simple Indian potato and green-pea preparation cooked with onion, tomato and everyday spices. This version is relatively dry, with just enough water to soften the potatoes while keeping their shape. Serve with chapati, poori or rice."
+  ]
 }
