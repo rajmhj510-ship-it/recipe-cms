@@ -5,6 +5,7 @@
   "category": "Malaysian",
   "time": "30 min",
   "difficulty": "Medium",
+  "servings": "2 servings",
   "image": "assets/images/malaysian/hokkien-mee.jpg",
   "ingredients": [
     {
@@ -106,6 +107,5 @@
     "Dark soy sauce gives colour; do not add too much or it can dominate the dish.",
     "Cook seafood just until done so prawns remain juicy and squid stays tender.",
     "This recipe is Malaysian-style Hokkien mee, not a Thai noodle dish."
-  ],
-  "servings": "2 servings"
+  ]
 }
