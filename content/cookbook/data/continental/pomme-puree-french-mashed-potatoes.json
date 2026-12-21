@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "45 min",
   "difficulty": "Medium",
+  "servings": "4–6 servings",
   "image": "assets/images/continental/pomme-puree-french-mashed-potatoes.jpg",
   "ingredients": [
     {
@@ -71,6 +72,5 @@
     "Use a ricer or food mill rather than a blender or food processor.",
     "Add warm milk gradually and adjust the amount to the potato variety and desired consistency.",
     "The butter quantity is a rich home-style proportion; increase it only if you intentionally want a much richer restaurant-style purée."
-  ],
-  "servings": "4–6 servings"
+  ]
 }
