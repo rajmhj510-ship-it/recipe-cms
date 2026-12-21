@@ -7,7 +7,8 @@
     "image": "assets/images/arabic/falafel.jpg",
     "description": "Golden and crispy chickpea fritters seasoned with fresh herbs and aromatic Middle Eastern spices.",
     "time": "About 45 min, plus 12–18 hr soaking",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "about 20 falafel balls"
   },
   {
     "id": 102,
@@ -17,7 +18,8 @@
     "image": "assets/images/arabic/hummus.jpg",
     "description": "Creamy chickpea dip blended with tahini, garlic, lemon juice, and extra virgin olive oil.",
     "time": "About 1 hr 45 min, plus 12 hr soaking",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": 6
   },
   {
     "id": 103,
@@ -27,7 +29,8 @@
     "image": "assets/images/arabic/chicken-shawarma.jpg",
     "description": "Juicy marinated chicken roasted with bold spices and served with classic shawarma accompaniments.",
     "time": "About 4 hr 30 min (includes at least 4 hr marination)",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4–6"
   },
   {
     "id": 104,
@@ -37,7 +40,8 @@
     "image": "assets/images/arabic/tahini-paste.jpg",
     "description": "Smooth sesame seed paste that adds rich, nutty flavor to countless Middle Eastern recipes.",
     "time": "20 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "about 1 cup (240 ml)"
   },
   {
     "id": 105,
@@ -47,7 +51,8 @@
     "image": "assets/images/arabic/tahini-sauce.jpg",
     "description": "Creamy sesame sauce blended with lemon, garlic, and seasonings for dipping and drizzling.",
     "time": "10 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "about 1 cup (240 ml)"
   },
   {
     "id": 106,
@@ -57,7 +62,8 @@
     "image": "assets/images/arabic/baba-ghanoush.jpg",
     "description": "Smoky roasted eggplant dip mixed with tahini, garlic, lemon, and olive oil.",
     "time": "50 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4–6"
   },
   {
     "id": 107,
@@ -67,7 +73,8 @@
     "image": "assets/images/arabic/labneh.jpg",
     "description": "Thick and creamy strained yogurt traditionally served with olive oil, herbs, and warm bread.",
     "time": "24–48 hr",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "about 500 g"
   },
   {
     "id": 108,
@@ -77,7 +84,8 @@
     "image": "assets/images/arabic/pita-bread.jpg",
     "description": "Soft, fluffy pocket bread perfect for wraps, sandwiches, and dipping into flavorful spreads.",
     "time": "2 hr 30 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "8–10 pitas"
   },
   {
     "id": 109,
