@@ -22,6 +22,21 @@ The importer now fills a missing `githubId` when:
 
 The operation is idempotent and does not overwrite recipe content, editor-maintained timings, serving values, yield labels, or custom images. A dry run reports the number of source-ID links planned before any write.
 
+## Live database identity snapshot
+
+Read-only snapshot of the production `public."Recipe"` table on 2026-12-21:
+
+- Database rows: 428.
+- Rows with a GitHub source ID: 220.
+- Rows without a GitHub source ID: 208.
+- Distinct case-insensitive trimmed titles: 408.
+
+A comparison of the 208 unlinked database titles against current source recipe filenames using the importer's Unicode-normalized slug convention found 134 filename/title candidates. This is a candidate count, not a verified mapping: the source JSON title and numeric ID still need to be checked before any link is applied. The remaining 82 rows did not match a source filename through that comparison.
+
+The importer now tries an exact case-insensitive title match after source-ID and normalized-slug lookup. It links a legacy row only when that title match is unique. Multiple title matches, or a match already linked to a different source ID, are reported for manual review and skipped. Integration tests cover both the unique legacy-title match and ambiguous-title safety cases.
+
+This snapshot was read-only. No production recipe rows, categories, or source IDs were changed during the comparison.
+
 ## Sitemap consistency
 
 The public recipe collection and sitemap now share the same canonical selector. It normalizes recipe titles and prefers a GitHub-linked record when duplicate titles exist. This removes sitemap URLs for duplicate records hidden from the public collection.
