@@ -970,7 +970,8 @@
     "image": "assets/images/indian/chicken-biryani.jpg",
     "time": "Prep: 30 min | Marination: at least 2 hr (up to overnight) | Cooking: about 60 min",
     "difficulty": "Hard",
-    "description": "This layered chicken biryani combines yogurt-marinated bone-in chicken with partially cooked aged basmati rice, whole spices, fried onions, mint, coriander and saffron milk. The layers finish together on dum over low stovetop heat or in a covered oven pot, producing fragrant rice and tender chicken."
+    "description": "This layered chicken biryani combines yogurt-marinated bone-in chicken with partially cooked aged basmati rice, whole spices, fried onions, mint, coriander and saffron milk. The layers finish together on dum over low stovetop heat or in a covered oven pot, producing fragrant rice and tender chicken.",
+    "servings": 4
   },
   {
     "id": 490,
@@ -1020,7 +1021,8 @@
     "image": "assets/images/indian/fish-amritsari.jpg",
     "time": "40 min",
     "difficulty": "Easy",
-    "description": "Fish Amritsari is a classic Punjabi delicacy from Amritsar, featuring tender white fish coated in a crisp, spiced gram flour batter. Aromatic ajwain, coriander, garam masala, and mustard oil give the dish its signature Punjabi flavor and irresistible crunch."
+    "description": "Fish Amritsari is a classic Punjabi delicacy from Amritsar, featuring tender white fish coated in a crisp, spiced gram flour batter. Aromatic ajwain, coriander, garam masala, and mustard oil give the dish its signature Punjabi flavor and irresistible crunch.",
+    "servings": "4 servings"
   },
   {
     "id": 495,
