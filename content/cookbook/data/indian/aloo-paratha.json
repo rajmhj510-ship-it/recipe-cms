@@ -7,97 +7,19 @@
   "difficulty": "Medium",
   "image": "assets/images/indian/aloo-paratha.jpg",
   "ingredients": [
-    {
-      "title": "For the Dough",
-      "items": [
-        "2 cups whole wheat flour (atta)",
-        "½ tsp salt",
-        "¾ cup water (adjust as needed)",
-        "1 tsp oil (optional, for softer dough)"
-      ]
-    },
-    {
-      "title": "For the Filling",
-      "items": [
-        "3 medium potatoes, boiled and mashed",
-        "1–2 green chilies, finely chopped",
-        "1 tsp grated ginger",
-        "2 tbsp finely chopped coriander leaves",
-        "½ tsp cumin seeds",
-        "½ tsp garam masala",
-        "¼ tsp red chili powder (adjust to taste)",
-        "¼ tsp turmeric powder",
-        "Salt, to taste",
-        "1 small onion, finely chopped (optional)"
-      ]
-    },
-    {
-      "title": "For Cooking",
-      "items": [
-        "Ghee or oil, as required"
-      ]
-    },
-    {
-      "title": "For Serving",
-      "items": [
-        "Butter, for serving (optional)"
-      ]
-    }
+    {"title": "For the Dough", "items": ["2 cups whole wheat flour (atta)", "½ tsp salt", "¾ cup water (adjust as needed)", "1 tsp oil (optional, for softer dough)"]},
+    {"title": "For the Filling", "items": ["3 medium potatoes, boiled and mashed", "1–2 green chilies, finely chopped", "1 tsp grated ginger", "2 tbsp finely chopped coriander leaves", "½ tsp cumin seeds", "½ tsp garam masala", "¼ tsp red chili powder (adjust to taste)", "¼ tsp turmeric powder", "Salt, to taste", "1 small onion, finely chopped (optional)"]},
+    {"title": "For Cooking", "items": ["Ghee or oil, as required"]},
+    {"title": "For Serving", "items": ["Butter, for serving (optional)"]}
   ],
   "instruction": [
-    {
-      "title": "Step 1: Prepare the Dough",
-      "steps": [
-        "In a mixing bowl, combine wheat flour and salt.",
-        "Gradually add the water and optional oil, if using, and knead into a soft, pliable dough.",
-        "Cover with a damp cloth and rest for 20–30 minutes."
-      ]
-    },
-    {
-      "title": "Step 2: Make the Filling",
-      "steps": [
-        "Mash the boiled potatoes until smooth.",
-        "Add green chilies, ginger, coriander, cumin seeds, garam masala, chili powder, turmeric, salt, and onion (if using).",
-        "Mix well to form a uniform filling."
-      ]
-    },
-    {
-      "title": "Step 3: Shape the Parathas",
-      "steps": [
-        "Divide dough into equal-sized balls (about golf ball size).",
-        "Roll each ball into a small disc.",
-        "Place 1–2 tbsp of potato filling in the center.",
-        "Bring the edges together to seal the filling completely.",
-        "Gently flatten and roll into a 6–7 inch round paratha, being careful not to let the filling spill out."
-      ]
-    },
-    {
-      "title": "Step 4: Cook the Parathas",
-      "steps": [
-        "Heat a tawa or heavy skillet over medium heat. Place one paratha on the dry tawa and cook until small bubbles appear and the underside has pale golden spots, about 1–2 minutes.",
-        "Apply ghee or oil on the cooked side and flip again.",
-        "Cook, turning as needed, until both sides have golden-brown spots and the dough is cooked through. Adjust the heat so the outside does not scorch before the centre cooks."
-      ]
-    },
-    {
-      "title": "Step 5: Serve Hot",
-      "steps": [
-        "Serve immediately with yogurt, pickle, or a dollop of butter."
-      ]
-    }
+    {"title": "Step 1: Prepare the Dough", "steps": ["In a mixing bowl, combine wheat flour and salt.", "Gradually add the water and optional oil, if using, and knead into a soft, pliable dough.", "Cover with a damp cloth and rest for 20–30 minutes."]},
+    {"title": "Step 2: Make the Filling", "steps": ["Mash the boiled potatoes until smooth.", "Add green chilies, ginger, coriander, cumin seeds, garam masala, chili powder, turmeric, salt, and onion (if using).", "Mix well to form a uniform filling."]},
+    {"title": "Step 3: Shape the Parathas", "steps": ["Divide dough into equal-sized balls (about golf ball size).", "Roll each ball into a small disc.", "Place 1–2 tbsp of potato filling in the center.", "Bring the edges together to seal the filling completely.", "Gently flatten and roll into a 6–7 inch round paratha, being careful not to let the filling spill out."]},
+    {"title": "Step 4: Cook the Parathas", "steps": ["Heat a tawa or heavy skillet over medium heat. Place one paratha on the dry tawa and cook until small bubbles appear and the underside has pale golden spots, about 1–2 minutes.", "Flip the paratha and spread a little of the listed ghee or oil over the cooked surface. Flip again and apply a little fat to the second side.", "Continue cooking, turning as needed, until both sides have golden-brown spots and the dough is cooked through. Adjust the heat so the outside does not scorch before the centre cooks."]},
+    {"title": "Step 5: Serve Hot", "steps": ["Serve immediately with yogurt, pickle, or a dollop of butter."]}
   ],
-  "servingSuggestions": {
-    "title": "Serving Suggestions",
-    "items": [
-      "Serve with yogurt, pickle, or a dollop of butter.",
-      "Pair with masala chai for a traditional North Indian breakfast."
-    ]
-  },
-  "chefTips": [
-    "Use slightly dry mashed potatoes; too much moisture makes rolling difficult.",
-    "Resting the dough ensures softer parathas.",
-    "Adjust spices in the filling according to your taste preference.",
-    "Use medium to medium-high heat and adjust as needed; excessively high heat can brown the outside before the stuffed centre is fully heated."
-  ],
+  "servingSuggestions": {"title": "Serving Suggestions", "items": ["Serve with yogurt, pickle, or a dollop of butter.", "Pair with masala chai for a traditional North Indian breakfast."]},
+  "chefTips": ["Use slightly dry mashed potatoes; too much moisture makes rolling difficult.", "Resting the dough ensures softer parathas.", "Adjust spices in the filling according to your taste preference.", "Use medium to medium-high heat and adjust as needed; excessively high heat can brown the outside before the stuffed centre is fully heated."],
   "servings": "Makes 6 medium parathas"
 }
