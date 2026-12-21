@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "15 min",
   "difficulty": "Easy",
+  "servings": 1,
   "image": "assets/images/continental/omelet.jpg",
   "ingredients": [
     {
@@ -74,6 +75,5 @@
     "Use medium-low heat so the eggs set gently without browning.",
     "Do not overfill the omelet; a modest amount of filling makes it easier to fold.",
     "For people at higher risk from foodborne illness, cook the eggs until fully set or use pasteurized eggs."
-  ],
-  "servings": 1
+  ]
 }
