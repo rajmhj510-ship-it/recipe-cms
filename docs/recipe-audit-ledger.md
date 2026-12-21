@@ -23,6 +23,8 @@ These are targeted content checks, not full publication approvals:
 
 The remaining cuisines still require comparable recipe-by-recipe method, quantity, yield, timing, authenticity, and safety review.
 
+- **Indian focused pass (6 additional records):** Rechecked Jeera Rice, Kachumber Salad, Kadai Mushroom, Kaju Katli, Kalakand, and Kashmiri Pulao for ingredient/method alignment, quantities, timing, yields, optional ingredients, and handling. Corrected optional spice, chili, garnish, and silver-leaf instructions in Jeera Rice, Kachumber Salad, Kaju Katli, and Kalakand; clarified use of optional white pepper in Kashmiri Pulao. No change was needed in Kadai Mushroom. This is a focused consistency check, not full culinary/authenticity or publication approval.
+
 - **Indian focused pass (6 additional records):** Rechecked Gulab Jamun, Hara Bhara Kebab, Hyderabadi Dum Biryani, Idiyappam, Idli, and Jalebi for ingredient/method alignment, quantities, timing, yields, optional ingredients, and food safety. Corrected Jalebi so its optional turmeric is not presented as mandatory. No other clear defect justified a change in this batch. This is a focused consistency check, not full culinary/authenticity or publication approval.
 
 - **Indian focused pass (6 additional records):** Rechecked Fish Amritsari, Fish Curry, Fried Green Chili, Gajar Ka Halwa, Goan Sannas, and Gobi Masala for ingredient/method alignment, quantities, timing, yields, optional ingredients, and handling. Corrected Goan Sannas so the optional coconut-milk finish and optional garnish are not presented as required steps. Fish Curry's missing yield remains unfilled rather than guessed. This is a focused consistency check, not full culinary/authenticity or publication approval.
