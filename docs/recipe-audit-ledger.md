@@ -38,14 +38,14 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 ## Chinese (42)
 
 - [x] `bean-curd-soup` — reviewed 2026-12-21
-- [ ] `bok-choy-black-mushrooms`
-- [ ] `braised-chicken-drumsticks`
-- [ ] `cabbage-salad`
-- [ ] `chicken-bao`
-- [ ] `chicken-chili`
-- [ ] `chicken-fried-rice`
-- [ ] `chili-oil`
-- [ ] `chinese-chicken-salad-with-sesame-dressing`
+- [x] `bok-choy-black-mushrooms` — reviewed 2026-12-21
+- [x] `braised-chicken-drumsticks` — reviewed 2026-12-21
+- [x] `cabbage-salad` — reviewed 2026-12-21
+- [x] `chicken-bao` — reviewed 2026-12-21
+- [x] `chicken-chili` — reviewed 2026-12-21
+- [x] `chicken-fried-rice` — reviewed 2026-12-21
+- [x] `chili-oil` — reviewed 2026-12-21
+- [x] `chinese-chicken-salad-with-sesame-dressing` — reviewed 2026-12-21
 - [ ] `chinese-cucumber-salad`
 - [ ] `crispy-fried-lettuce`
 - [ ] `dan-dan-noodles`
