@@ -1,11 +1,12 @@
 {
   "id": 408,
   "title": "Aloo Tikki",
+  "description": "Aloo tikki are shallow-fried Indian potato patties seasoned with green chili, ginger, coriander and tangy spices. This recipe includes an optional spiced-pea filling. Serve freshly fried with mint and tamarind chutneys, or turn the patties into chaat with yogurt and crisp toppings.",
   "category": "Indian",
-  "image": "assets/images/indian/aloo-tikki.jpg",
   "time": "50 min (plus cooling and optional chilling time)",
   "difficulty": "Easy",
   "servings": "Makes 10 medium tikkis",
+  "image": "assets/images/indian/aloo-tikki.jpg",
   "ingredients": [
     {
       "title": "For the Tikki",
@@ -80,6 +81,5 @@
     "Binding: Adjust cornflour depending on moisture level of potatoes. If too wet, add breadcrumbs.",
     "If the mixture is too soft to shape, first chill it briefly; add a little more cornflour or fine breadcrumbs only if needed, as too much binder can make the tikkis dense.",
     "Chilling shaped tikkis for 15–20 minutes can help them hold their shape, especially when the potato mixture is soft."
-  ],
-  "description": "Aloo tikki are shallow-fried Indian potato patties seasoned with green chili, ginger, coriander and tangy spices. This recipe includes an optional spiced-pea filling. Serve freshly fried with mint and tamarind chutneys, or turn the patties into chaat with yogurt and crisp toppings."
+  ]
 }
