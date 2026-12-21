@@ -15,7 +15,7 @@
         "1 tsp cornstarch",
         "1 egg white",
         "2 tbsp potato starch or cornstarch, for coating",
-        "Oil, for deep-frying"
+        "About 4 cups neutral oil, or enough to safely deep-fry the chicken in the chosen pan"
       ]
     },
     {
@@ -91,5 +91,6 @@
     "Soft chicken texture: Marinate with egg white and cornstarch to get silky, tender restaurant-style mouthfeel.",
     "Control spice: Doubanjiang is very salty and spicy — adjust according to taste."
   ],
-  "description": "Tender marinated chicken pieces are coated in starch and fried until crisp, then tossed in a savory, spicy doubanjiang sauce with garlic, ginger and scallions. Serve immediately with steamed rice or noodles so the chicken retains its texture."
+  "description": "Tender marinated chicken pieces are coated in starch and fried until crisp, then tossed in a savory, spicy doubanjiang sauce with garlic, ginger and scallions. Serve immediately with steamed rice or noodles so the chicken retains its texture.",
+  "servings": "4 servings"
 }
