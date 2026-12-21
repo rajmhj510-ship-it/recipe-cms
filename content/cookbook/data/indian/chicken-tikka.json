@@ -1,11 +1,12 @@
 {
   "id": 419,
   "title": "Chicken Tikka",
+  "description": "Chicken tikka consists of boneless chicken pieces coated in a spiced yogurt marinade and roasted or grilled until tender with charred edges. Boneless thighs stay juicier than breast meat. Serve with mint chutney, lemon wedges and lightly pickled onions.",
   "category": "Indian",
-  "image": "assets/images/indian/chicken-tikka.jpg",
   "time": "7 hr (includes at least 6 hr marination)",
   "difficulty": "Medium",
   "servings": "4–6 servings",
+  "image": "assets/images/indian/chicken-tikka.jpg",
   "ingredients": [
     {
       "title": "For Marinade",
@@ -67,6 +68,5 @@
     "Boneless thighs are juicier than breast meat.",
     "Using mustard oil in marinade gives authentic North Indian flavor.",
     "For a smoky aroma, use a brief charcoal-smoke infusion only in a well-ventilated area; never use burning charcoal in an enclosed kitchen."
-  ],
-  "description": "Chicken tikka consists of boneless chicken pieces coated in a spiced yogurt marinade and roasted or grilled until tender with charred edges. Boneless thighs stay juicier than breast meat. Serve with mint chutney, lemon wedges and lightly pickled onions."
+  ]
 }
