@@ -1,11 +1,12 @@
 {
   "id": 429,
   "title": "Rasam",
+  "description": "Rasam is a light, tangy South Indian soup made with tamarind, tomato, peppery rasam spices and a small amount of cooked toor dal. A fragrant tempering of mustard, cumin, curry leaves and optional garlic gives it its characteristic aroma. Serve with rice or sip it as a warming broth.",
   "category": "Indian",
-  "image": "assets/images/indian/rasam.jpg",
   "time": "40 min",
   "difficulty": "Easy",
   "servings": "3–4 servings",
+  "image": "assets/images/indian/rasam.jpg",
   "ingredients": [
     {
       "title": "For the Rasam",
@@ -120,6 +121,5 @@
     "Dal: Use well-cooked and mashed toor dal for a smooth, lightly creamy body.",
     "Boiling: Avoid vigorously boiling the rasam for too long after adding the dal and spices; gentle simmering preserves the aroma.",
     "Serving: Rasam is best served piping hot with steamed rice or enjoyed as a light, spicy soup."
-  ],
-  "description": "Rasam is a light, tangy South Indian soup made with tamarind, tomato, peppery rasam spices and a small amount of cooked toor dal. A fragrant tempering of mustard, cumin, curry leaves and optional garlic gives it its characteristic aroma. Serve with rice or sip it as a warming broth."
+  ]
 }
