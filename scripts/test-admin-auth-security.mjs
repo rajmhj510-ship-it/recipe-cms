@@ -1,5 +1,14 @@
 import assert from "node:assert/strict";
-import { createAdminSession, verifyAdminSession } from "../lib/admin-auth.ts";
+import { readFile } from "node:fs/promises";
+import ts from "typescript";
+
+const source = await readFile(new URL("../lib/admin-auth.ts", import.meta.url), "utf8");
+const { outputText } = ts.transpileModule(source, {
+  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 },
+});
+const { createAdminSession, verifyAdminSession } = await import(
+  `data:text/javascript;base64,${Buffer.from(outputText).toString("base64")}`
+);
 
 const originalSecret = process.env.ADMIN_SESSION_SECRET;
 
@@ -13,7 +22,7 @@ try {
   assert.ok(session, "a session should be created with a 32-byte secret");
   assert.equal(await verifyAdminSession(session), true, "a newly created session should verify");
 
-  const [expiresAt, nonce, signature] = session.split(".");
+  const [expiresAt, nonce] = session.split(".");
   assert.equal(await verifyAdminSession(`${expiresAt}.${nonce}.invalid`), false, "tampered signatures must be rejected");
   assert.equal(await verifyAdminSession("1.nonce.signature"), false, "expired sessions must be rejected");
 
