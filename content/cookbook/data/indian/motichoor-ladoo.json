@@ -1,11 +1,12 @@
 {
   "id": 436,
   "title": "Motichoor Ladoo",
+  "description": "Motichoor Ladoo is a festive Indian sweet made from tiny besan droplets fried into delicate boondi, coated in saffron-cardamom sugar syrup and shaped into soft round ladoos. Chopped pistachios and almonds add a finishing crunch.",
   "category": "Indian",
-  "image": "assets/images/indian/motichoor-ladoo.jpg",
   "time": "1 hr 30 min",
   "difficulty": "Medium",
   "servings": 25,
+  "image": "assets/images/indian/motichoor-ladoo.jpg",
   "ingredients": [
     {
       "title": "For the Boondi",
@@ -87,6 +88,5 @@
     "Sugar syrup: One-string consistency is crucial; too thick = hard ladoos, too thin = soggy.",
     "Syrup absorption: Add boondi to warm syrup, not hot, for even soaking.",
     "Because the recipe includes milk, cool the ladoos promptly and refrigerate them in a covered container. Avoid claiming a fixed room-temperature shelf life."
-  ],
-  "description": "Motichoor Ladoo is a festive Indian sweet made from tiny besan droplets fried into delicate boondi, coated in saffron-cardamom sugar syrup and shaped into soft round ladoos. Chopped pistachios and almonds add a finishing crunch."
+  ]
 }
