@@ -4,7 +4,7 @@ Snapshot date: 2026-12-21
 
 ## Observed counts
 
-- GitHub source index: 363 recipe records.
+- GitHub source index: 363 recipe records (15 cuisine indexes).
 - Public production recipe collection: 408 unique visible recipes.
 - Production sitemap before the canonical-selection fix: 428 recipe URLs.
 - The 20-URL sitemap difference is caused by duplicate-title records that the public collection already hides.
@@ -80,7 +80,7 @@ After cancellation, production still reported 428 rows, 220 non-null `githubId` 
 
 The importer now stops and reports a manual-review conflict when an existing source-ID match has a different title and the source JSON filename does not match the database recipe slug. This allows legitimate editorial title variants when the stable filename still identifies the same recipe, while rejecting cross-recipe ID collisions. It also skips slug/title matches whose existing `githubId` belongs to a different source record. Integration tests cover both the unsafe collision and a legitimate title suffix. Production cookbook imports are disabled by default during deployment; they require the explicit Vercel environment setting `ENABLE_PRODUCTION_COOKBOOK_IMPORT=true` after identity review.
 
-A broader read-only comparison of the 220 linked production rows against the 378 GitHub category-index records still finds 77 display-title differences (some are legitimate editorial suffixes) and 9 raw image-path differences (three are URL-prefix/format variants). The 10 corrected rows above are now matched to their exact source IDs and canonical images. Other linked IDs are not being bulk-remapped: several candidate IDs are occupied by other legacy rows, so each chain needs a verified source-file/slug mapping before any further production write. Future production builds therefore run migrations without automatically applying recipe imports unless that opt-in is deliberately enabled. The deployment attempt was canceled; the previous ready production deployment remains the active release.
+The updated read-only identity audit compared all 428 production rows against the 363 current source records across all 15 cuisine indexes, using the normalized source JSON filename as the primary identity key. It found 271 exact database-slug/source-filename matches: 103 already have the matching source ID, 42 linked rows have a different source ID, and 126 matching rows are unlinked. All 42 mismatched linked rows point to source IDs currently occupied by other production rows, so they form a collision/reassignment problem rather than 42 independent safe updates. The 126 unlinked filename matches point to currently unoccupied source IDs. Six other linked production IDs do not exist in the current source index and need separate legacy review. These counts are exact filename-key matches, not fuzzy title guesses. The 42 linked mismatches also have image paths that do not match the canonical source image for their own filename; they must be reconciled as a complete mapping set, not fixed by changing IDs one at a time. No production writes were made during this expanded audit. The 10 previously corrected rows remain verified and are excluded from the 42 mismatches. Future production builds therefore run migrations without automatically applying recipe imports unless that opt-in is deliberately enabled. The previous ready production deployment remains the active release.
 
 ## Sitemap consistency
 
