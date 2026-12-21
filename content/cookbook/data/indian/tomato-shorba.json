@@ -1,11 +1,12 @@
 {
   "id": 425,
   "title": "Tomato Shorba",
+  "description": "Tomato shorba is a light Indian tomato soup seasoned with cumin, ginger, garlic and warming ground spices. It is thinner and more aromatic than a creamy tomato soup, making a simple starter or accompaniment to rice dishes.",
   "category": "Indian",
-  "image": "assets/images/indian/tomato-shorba.jpg",
   "time": "25 min",
   "difficulty": "Easy",
   "servings": "2–3 servings",
+  "image": "assets/images/indian/tomato-shorba.jpg",
   "ingredients": [
     {
       "title": "For the Shorba",
@@ -79,6 +80,5 @@
   "chefTips": [
     "Tomatoes: Use ripe, flavorful tomatoes for natural sweetness and depth; avoid underripe or excessively sour tomatoes.",
     "Classic style: Traditional tomato shorba does not require cream, keeping the soup light and aromatic."
-  ],
-  "description": "Tomato shorba is a light Indian tomato soup seasoned with cumin, ginger, garlic and warming ground spices. It is thinner and more aromatic than a creamy tomato soup, making a simple starter or accompaniment to rice dishes."
+  ]
 }
