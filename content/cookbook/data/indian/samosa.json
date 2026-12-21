@@ -1,11 +1,12 @@
 {
   "id": 410,
   "title": "Samosa",
+  "description": "Crisp, golden Indian pastries filled with a warmly spiced potato and pea mixture. The pastry is folded into triangles and fried until flaky, then served hot with chutney.",
   "category": "Indian",
-  "image": "assets/images/indian/samosa.jpg",
   "time": "1 hr 30 min",
   "difficulty": "Medium",
   "servings": "8–10 medium samosas",
+  "image": "assets/images/indian/samosa.jpg",
   "ingredients": [
     {
       "title": "For the Dough",
@@ -86,6 +87,5 @@
     "Frying temperature: Low-and-slow ensures blistered, crisp shells.",
     "Spice bloom: Always roast whole spices for depth of flavor.",
     "For make-ahead preparation, cool par-fried samosas completely before freezing in a sealed container. Fry from frozen at a moderate temperature until hot throughout and crisp; do not thaw at room temperature."
-  ],
-  "description": "Crisp, golden Indian pastries filled with a warmly spiced potato and pea mixture. The pastry is folded into triangles and fried until flaky, then served hot with chutney."
+  ]
 }
