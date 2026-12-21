@@ -5,6 +5,7 @@
   "category": "Thai",
   "time": "35 min",
   "difficulty": "Medium",
+  "servings": "4 servings",
   "image": "assets/images/thai/tom-yam-kai.jpg",
   "ingredients": [
     {
@@ -100,6 +101,5 @@
     "Add lime juice after removing the soup from the heat for a fresher flavour.",
     "Cook chicken to 74°C (165°F) and avoid overcooking it.",
     "Use fresh lemongrass, galangal, and makrut lime leaves for the most aromatic broth."
-  ],
-  "servings": "4 servings"
+  ]
 }
