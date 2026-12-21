@@ -1,9 +1,11 @@
 {
   "id": 402,
   "title": "Ven Pongal (Savory South Indian Rice & Lentil Porridge)",
+  "description": "Ven pongal is a comforting South Indian savoury rice-and-moong-dal porridge seasoned with ginger, black pepper, cumin, curry leaves and cashews fried in ghee. Its texture should be soft and creamy, and it is traditionally served hot with coconut chutney and sambar.",
   "category": "Indian",
   "time": "35 min",
   "difficulty": "Easy",
+  "servings": "4 servings",
   "image": "assets/images/indian/ven-pongal.jpg",
   "ingredients": [
     {
@@ -69,7 +71,5 @@
     "Freshly cracked black pepper and ginger give the dish its characteristic warmth; add them to taste.",
     "Ghee is the secret for richness—don’t skimp.",
     "Cashews should be golden and crisp, not burnt."
-  ],
-  "description": "Ven pongal is a comforting South Indian savoury rice-and-moong-dal porridge seasoned with ginger, black pepper, cumin, curry leaves and cashews fried in ghee. Its texture should be soft and creamy, and it is traditionally served hot with coconut chutney and sambar.",
-  "servings": "4 servings"
+  ]
 }
