@@ -430,6 +430,50 @@ try {
   assert.equal(renamedSlug.rows[0].total, 0);
   console.log("PASS: source ID/title conflicts are skipped without changing recipe metadata or creating duplicates.");
 
+  // A slug match must not overwrite a row that already carries a
+  // different GitHub source ID.
+  await client.query(
+    'INSERT INTO "Recipe" (title, slug, "githubId", image, "imagePath", "updatedAt") VALUES ($1, $2, $3, $4, $5, CURRENT_TIMESTAMP)',
+    [
+      "Slug Identity Conflict",
+      "slug-identity-conflict",
+      900007,
+      "/cookbook/images/test/original.jpg",
+      "assets/images/test/original.jpg",
+    ],
+  );
+  const slugConflictFixture = {
+    id: 900008,
+    title: "Slug Identity Conflict",
+    category: "Test",
+    image: "assets/images/test/replacement.jpg",
+    ingredients: [{ title: "Ingredients", items: ["1 test ingredient"] }],
+    instruction: [{ title: "Instructions", steps: ["Cook the test recipe."] }],
+  };
+  writeFileSync(
+    path.join(fixtureDir, "slug-identity-conflict.json"),
+    JSON.stringify(slugConflictFixture, null, 2),
+  );
+  const slugConflictApply = runImporter(["--apply"]);
+  assert.equal(slugConflictApply.status, 0, slugConflictApply.output);
+  assert.match(
+    slugConflictApply.output,
+    /Database source ID conflict; manual review required: Slug Identity Conflict \(database source ID 900007, file source ID 900008\)/,
+  );
+  const slugConflictRecord = await client.query(
+    'SELECT "githubId", "imagePath" FROM "Recipe" WHERE slug = $1',
+    ["slug-identity-conflict"],
+  );
+  assert.deepEqual(slugConflictRecord.rows, [
+    { githubId: 900007, imagePath: "assets/images/test/original.jpg" },
+  ]);
+  const conflictingSourceRows = await client.query(
+    'SELECT COUNT(*)::int AS total FROM "Recipe" WHERE "githubId" = $1',
+    [slugConflictFixture.id],
+  );
+  assert.equal(conflictingSourceRows.rows[0].total, 0);
+  console.log("PASS: slug matches with conflicting source IDs are skipped without changing recipe metadata.");
+
   // Older database rows can have a legacy slug that differs from the
   // importer's current Unicode-normalized slug. A unique exact title is a
   // safe identity fallback; the existing slug and editor content stay intact.
