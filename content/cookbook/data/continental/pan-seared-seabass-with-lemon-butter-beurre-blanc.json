@@ -1,16 +1,95 @@
 {
-  "id":"317","title":"Pan-Seared Seabass with Lemon Butter Beurre Blanc","description":"Crisp-skinned seabass is served with a silky French beurre blanc made by reducing white wine, vinegar, shallot, and lemon before whisking in cold butter. Seasonal vegetables and potato purée complete this elegant seafood main course.","category":"Continental","time":"35 min","difficulty":"Medium","image":"assets/images/continental/pan-seared-seabass-with-lemon-butter-beurre-blanc.jpg",
-  "ingredients":[
-    {"title":"For the Seabass","items":["2 seabass fillets, skin on (about 170–200 g each), pin bones removed","Salt and white pepper, to taste","1 tbsp clarified butter or light olive oil"]},
-    {"title":"For the Lemon Butter Beurre Blanc","items":["1 small shallot, finely minced","120 ml dry white wine","2 tbsp white-wine vinegar","Juice of ½ lemon","100 g cold unsalted butter, diced","1 tbsp heavy cream, optional for stability","1 tsp chopped fresh parsley","1 tsp chopped fresh chives","Salt and white pepper, to taste"]},
-    {"title":"For Garnish and Accompaniments","items":["Microgreens or pea shoots","Lemon zest curls","Seasonal vegetables, such as asparagus or baby carrots","Potato purée or cauliflower purée"]}
+  "id": "317",
+  "title": "Pan-Seared Seabass with Lemon Butter Beurre Blanc",
+  "description": "Crisp-skinned seabass is served with a silky French beurre blanc made by reducing white wine, vinegar, shallot, and lemon before whisking in cold butter. Seasonal vegetables and potato purée complete this elegant seafood main course.",
+  "category": "Continental",
+  "time": "35 min",
+  "difficulty": "Medium",
+  "image": "assets/images/continental/pan-seared-seabass-with-lemon-butter-beurre-blanc.jpg",
+  "ingredients": [
+    {
+      "title": "For the Seabass",
+      "items": [
+        "2 seabass fillets, skin on (about 170–200 g each), pin bones removed",
+        "Salt and white pepper, to taste",
+        "1 tbsp clarified butter or light olive oil"
+      ]
+    },
+    {
+      "title": "For the Lemon Butter Beurre Blanc",
+      "items": [
+        "1 small shallot, finely minced",
+        "120 ml dry white wine",
+        "2 tbsp white-wine vinegar",
+        "Juice of ½ lemon",
+        "100 g cold unsalted butter, diced",
+        "1 tbsp heavy cream, optional for stability",
+        "1 tsp chopped fresh parsley",
+        "1 tsp chopped fresh chives",
+        "Salt and white pepper, to taste"
+      ]
+    },
+    {
+      "title": "For Garnish and Accompaniments",
+      "items": [
+        "Microgreens or pea shoots",
+        "Lemon zest curls",
+        "Seasonal vegetables, such as asparagus or baby carrots",
+        "Potato purée or cauliflower purée"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Prepare the Seabass","steps":["Check the fillets for pin bones and remove any found.","Pat the fish very dry, especially the skin. Season both sides lightly with salt and white pepper."]},
-    {"title":"Make the Beurre Blanc","steps":["Place the shallot, white wine, and vinegar in a small saucepan.","Simmer until reduced to about 2–3 tablespoons of liquid. Do not allow the reduction to burn.","Add the lemon juice. Lower the heat and whisk in the cold butter a few cubes at a time, allowing each addition to emulsify before adding more.","Stir in the cream if using, then season with salt and white pepper. Strain if a very smooth sauce is desired and finish with parsley and chives.","Keep warm over very low heat and do not allow the sauce to boil."]},
-    {"title":"Pan-Sear the Seabass","steps":["Heat the clarified butter or oil in a heavy skillet over medium-high heat.","Place the fillets skin-side down and press gently with a fish spatula for about 10–15 seconds to prevent curling.","Cook without moving for about 4–5 minutes, until the skin is crisp and the flesh is mostly opaque.","Turn carefully and cook the flesh side for another 1–2 minutes, depending on thickness.","Check the thickest part; fish should reach 63°C (145°F). Transfer to a warm plate and rest briefly."]},
-    {"title":"Plate and Serve","steps":["Spoon the beurre blanc onto warm plates.","Place the seabass skin-side up so the crisp skin remains exposed.","Arrange glazed vegetables and a small portion of potato or cauliflower purée alongside.","Garnish with microgreens and lemon zest. Serve immediately."]}
+  "instruction": [
+    {
+      "title": "Prepare the Seabass",
+      "steps": [
+        "Check the fillets for pin bones and remove any found.",
+        "Pat the fish very dry, especially the skin. Season both sides lightly with salt and white pepper."
+      ]
+    },
+    {
+      "title": "Make the Beurre Blanc",
+      "steps": [
+        "Place the shallot, white wine, and vinegar in a small saucepan.",
+        "Simmer until reduced to about 2–3 tablespoons of liquid. Do not allow the reduction to burn.",
+        "Add the lemon juice. Lower the heat and whisk in the cold butter a few cubes at a time, allowing each addition to emulsify before adding more.",
+        "Stir in the cream if using, then season with salt and white pepper. Strain if a very smooth sauce is desired and finish with parsley and chives.",
+        "Keep warm over very low heat and do not allow the sauce to boil."
+      ]
+    },
+    {
+      "title": "Pan-Sear the Seabass",
+      "steps": [
+        "Heat the clarified butter or oil in a heavy skillet over medium-high heat.",
+        "Place the fillets skin-side down and press gently with a fish spatula for about 10–15 seconds to prevent curling.",
+        "Cook without moving for about 4–5 minutes, until the skin is crisp and the flesh is mostly opaque.",
+        "Turn carefully and cook the flesh side for another 1–2 minutes, depending on thickness.",
+        "Check the thickest part; fish should reach 63°C (145°F). Transfer to a warm plate and rest briefly."
+      ]
+    },
+    {
+      "title": "Plate and Serve",
+      "steps": [
+        "Spoon the beurre blanc onto warm plates.",
+        "Place the seabass skin-side up so the crisp skin remains exposed.",
+        "Arrange glazed vegetables and a small portion of potato or cauliflower purée alongside.",
+        "Garnish with microgreens and lemon zest. Serve immediately."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve with butter-glazed asparagus or baby carrots.","Pair with potato purée or cauliflower purée.","A crisp dry white wine such as Sauvignon Blanc or lightly oaked Chardonnay complements the lemon butter sauce."]},
-  "chefTips":["Dry the fish skin thoroughly before searing for the best crispness.","Use cold butter and whisk it in gradually to form a stable beurre blanc.","Beurre blanc can split if overheated; keep it warm but never boiling.","Use a thermometer to confirm the fish reaches 63°C (145°F) at its thickest point."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with butter-glazed asparagus or baby carrots.",
+      "Pair with potato purée or cauliflower purée.",
+      "A crisp dry white wine such as Sauvignon Blanc or lightly oaked Chardonnay complements the lemon butter sauce."
+    ]
+  },
+  "chefTips": [
+    "Dry the fish skin thoroughly before searing for the best crispness.",
+    "Use cold butter and whisk it in gradually to form a stable beurre blanc.",
+    "Beurre blanc can split if overheated; keep it warm but never boiling.",
+    "Use a thermometer to confirm the fish reaches 63°C (145°F) at its thickest point."
+  ],
+  "yield": "2 servings"
 }
