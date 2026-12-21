@@ -1041,7 +1041,7 @@
     "image": "assets/images/indian/goan-sannas.jpg",
     "time": "16–20 hr (including rice soaking and fermentation; varies with temperature)",
     "difficulty": "Medium",
-    "description": "fluffy, mildly sweet steamed rice cakes that are a staple in Goan and Mangalorean cuisine."
+    "description": "Goan sannas are fluffy, mildly sweet steamed rice cakes that are a staple in Goan and Mangalorean cuisine. Made from fermented rice-and-coconut batter and traditionally leavened with toddy, they are served alongside richly spiced curries."
   },
   {
     "id": 504,
@@ -1289,6 +1289,7 @@
     "image": "assets/images/indian/kadai-mushroom.jpg",
     "description": "Button mushrooms and bell pepper simmered in a spiced onion-tomato masala.",
     "time": "40 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "3–4 servings"
   }
 ]
