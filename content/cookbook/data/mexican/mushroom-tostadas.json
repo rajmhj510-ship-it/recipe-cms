@@ -5,6 +5,7 @@
   "category": "Mexican",
   "time": "35 min",
   "difficulty": "Easy",
+  "servings": "4 tostadas",
   "image": "assets/images/mexican/mushroom-tostadas.jpg",
   "ingredients": [
     {
@@ -98,6 +99,5 @@
     "Do not overcrowd the pan; mushrooms should brown rather than steam.",
     "Allow fried or baked tortillas to cool before topping so they stay crisp.",
     "Assemble just before serving because the crema and mushrooms soften the tostadas over time."
-  ],
-  "servings": "4 tostadas"
+  ]
 }
