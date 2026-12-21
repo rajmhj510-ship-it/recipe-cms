@@ -5,6 +5,7 @@
   "category": "Italian",
   "time": "3 hr 30 min",
   "difficulty": "Medium",
+  "servings": "6 servings",
   "image": "assets/images/continental/spaghetti-bolognese.jpg",
   "ingredients": [
     {
@@ -110,6 +111,5 @@
     "Milk softens the acidity and gives the sauce a rounded texture.",
     "Spaghetti is a popular serving choice, though tagliatelle is a traditional pairing for Bolognese-style ragù.",
     "Cool leftovers promptly, refrigerate within 2 hours, and reheat until piping hot."
-  ],
-  "servings": "6 servings"
+  ]
 }
