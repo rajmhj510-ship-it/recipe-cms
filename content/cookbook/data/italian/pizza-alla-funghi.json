@@ -1,17 +1,97 @@
 {
-  "id":"907","title":"Pizza alla Funghi (Mushroom Pizza)","description":"A savoury Italian mushroom pizza topped with mozzarella, garlic-sautéed mushrooms, thyme, and Parmesan. Pre-cooking the mushrooms removes excess moisture and helps keep the crust crisp.","category":"Italian","time":"2 hr","difficulty":"Medium","image":"assets/images/italian/pizza-alla-funghi.jpg",
-  "ingredients":[
-    {"title":"For the Dough","items":["250 g 00 or strong bread flour","160 ml water","5 g fine sea salt","1 g instant dry yeast","1 tsp extra-virgin olive oil"]},
-    {"title":"For the Mushroom Topping","items":["150 g fresh mozzarella (fior di latte), drained and torn","200 g mixed mushrooms, thinly sliced","1 tbsp extra-virgin olive oil","1 garlic clove, finely minced","2 sprigs fresh thyme or a little fresh oregano","30 g freshly grated Parmigiano-Reggiano","Salt and freshly ground black pepper, to taste"]},
-    {"title":"Optional Finish","items":["A few drops of truffle oil","Chopped fresh parsley"]}
+  "id": "907",
+  "title": "Pizza alla Funghi (Mushroom Pizza)",
+  "description": "A savoury Italian mushroom pizza topped with mozzarella, garlic-sautéed mushrooms, thyme, and Parmesan. Pre-cooking the mushrooms removes excess moisture and helps keep the crust crisp.",
+  "category": "Italian",
+  "time": "2 hr",
+  "difficulty": "Medium",
+  "image": "assets/images/italian/pizza-alla-funghi.jpg",
+  "ingredients": [
+    {
+      "title": "For the Dough",
+      "items": [
+        "250 g 00 or strong bread flour",
+        "160 ml water",
+        "5 g fine sea salt",
+        "1 g instant dry yeast",
+        "1 tsp extra-virgin olive oil"
+      ]
+    },
+    {
+      "title": "For the Mushroom Topping",
+      "items": [
+        "150 g fresh mozzarella (fior di latte), drained and torn",
+        "200 g mixed mushrooms, thinly sliced",
+        "1 tbsp extra-virgin olive oil",
+        "1 garlic clove, finely minced",
+        "2 sprigs fresh thyme or a little fresh oregano",
+        "30 g freshly grated Parmigiano-Reggiano",
+        "Salt and freshly ground black pepper, to taste"
+      ]
+    },
+    {
+      "title": "Optional Finish",
+      "items": [
+        "A few drops of truffle oil",
+        "Chopped fresh parsley"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Make and Proof the Dough","steps":["Dissolve the yeast in the water.","Add the flour and salt and mix until a rough dough forms.","Knead for about 8–10 minutes until smooth and elastic, then knead in the olive oil.","Cover and leave at room temperature for about 1–2 hours, until roughly doubled in size."]},
-    {"title":"Cook the Mushrooms","steps":["Heat the olive oil in a skillet over medium-high heat.","Add the mushrooms in a single layer, working in batches if needed.","Cook until their released moisture has evaporated and the mushrooms are lightly browned, about 6–8 minutes.","Add the garlic and the listed thyme or fresh oregano for the final 30 seconds. Season lightly and cool before topping the pizza."]},
-    {"title":"Shape and Assemble","steps":["Heat the oven to its maximum temperature, ideally 250–300°C (480–570°F), with a pizza stone or steel preheating for at least 45 minutes.","Stretch the dough gently into a 30 cm (12 inch) round, leaving a raised rim.","Scatter the mozzarella over the base, followed by the cooled mushrooms.","Finish with grated Parmesan and a little black pepper."]},
-    {"title":"Bake","steps":["Transfer the pizza to the hot stone or steel and bake for about 6–8 minutes, adjusting for oven temperature, until the crust is golden and the cheese is bubbling.","In a dedicated pizza oven at 400–450°C (750–840°F), bake for about 90–120 seconds, turning as needed."]},
-    {"title":"Finish and Serve","steps":["Add a few drops of truffle oil and chopped parsley if desired.","Slice and serve immediately while hot."]}
+  "instruction": [
+    {
+      "title": "Make and Proof the Dough",
+      "steps": [
+        "Dissolve the yeast in the water.",
+        "Add the flour and salt and mix until a rough dough forms.",
+        "Knead for about 8–10 minutes until smooth and elastic, then knead in the olive oil.",
+        "Cover and leave at room temperature for about 1–2 hours, until roughly doubled in size."
+      ]
+    },
+    {
+      "title": "Cook the Mushrooms",
+      "steps": [
+        "Heat the olive oil in a skillet over medium-high heat.",
+        "Add the mushrooms in a single layer, working in batches if needed.",
+        "Cook until their released moisture has evaporated and the mushrooms are lightly browned, about 6–8 minutes.",
+        "Add the garlic and the listed thyme or fresh oregano for the final 30 seconds. Season lightly and cool before topping the pizza."
+      ]
+    },
+    {
+      "title": "Shape and Assemble",
+      "steps": [
+        "Heat the oven to its maximum temperature, ideally 250–300°C (480–570°F), with a pizza stone or steel preheating for at least 45 minutes.",
+        "Stretch the dough gently into a 30 cm (12 inch) round, leaving a raised rim.",
+        "Scatter the mozzarella over the base, followed by the cooled mushrooms.",
+        "Finish with grated Parmesan and a little black pepper."
+      ]
+    },
+    {
+      "title": "Bake",
+      "steps": [
+        "Transfer the pizza to the hot stone or steel and bake for about 6–8 minutes, adjusting for oven temperature, until the crust is golden and the cheese is bubbling.",
+        "In a dedicated pizza oven at 400–450°C (750–840°F), bake for about 90–120 seconds, turning as needed."
+      ]
+    },
+    {
+      "title": "Finish and Serve",
+      "steps": [
+        "Add a few drops of truffle oil and chopped parsley if desired.",
+        "Slice and serve immediately while hot."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Yield","items":["Makes 2 smaller pizzas of about 10 inches each, or one large, thicker-crust pizza.","Pair with a crisp green salad."]},
-  "chefTips":["Cook mushrooms until their moisture has evaporated before adding them to the pizza.","Drain mozzarella well and avoid overloading the topping.","A hot stone or steel helps the base cook quickly and stay crisp.","Truffle oil is optional; use only a few drops so it does not overpower the mushrooms."]
+  "servingSuggestions": {
+    "title": "Yield",
+    "items": [
+      "Makes 2 smaller pizzas of about 10 inches each, or one large, thicker-crust pizza.",
+      "Pair with a crisp green salad."
+    ]
+  },
+  "chefTips": [
+    "Cook mushrooms until their moisture has evaporated before adding them to the pizza.",
+    "Drain mozzarella well and avoid overloading the topping.",
+    "A hot stone or steel helps the base cook quickly and stay crisp.",
+    "Truffle oil is optional; use only a few drops so it does not overpower the mushrooms."
+  ],
+  "yield": "2 small pizzas or 1 large thicker-crust pizza"
 }
