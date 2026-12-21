@@ -49,6 +49,11 @@ try {
   assert.match(valid.stdout, /Cookbook validation passed/);
   console.log("PASS: complete recipes are accepted.");
 
+  const unsupportedYield = validate({ ...baseRecipe, yield: "4 servings" });
+  assert.equal(unsupportedYield.status, 1, unsupportedYield.stderr);
+  assert.match(unsupportedYield.stderr, /unsupported "yield" field/);
+  console.log("PASS: unsupported yield property is rejected in favour of the importer-supported servings field.");
+
   const inconsistentIngredientOrder = validate({
     ...baseRecipe,
     ingredients: [{ title: "Ingredients", items: ["Salt – 1 tbsp"] }],
