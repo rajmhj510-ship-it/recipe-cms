@@ -1,16 +1,92 @@
 {
-  "id":"349","title":"Potato and Leek Soup (Potage Parmentier)","description":"A classic French hot soup of gently sweated leeks, floury potatoes, and stock, blended until smooth and finished with cream. Its mild, savoury flavour makes it a comforting starter served with chives and crusty bread.","category":"Continental","time":"55 min","difficulty":"Easy","image":"assets/images/continental/potato-and-leek-soup(potage-parmentier).jpg",
-  "ingredients":[
-    {"title":"For the Soup","items":["500 g leeks, white and light-green parts only, cleaned and thinly sliced","600 g floury or all-purpose potatoes, peeled and diced","60 g unsalted butter","1 tbsp olive oil","1 small onion, finely chopped, optional","1 garlic clove, crushed, optional","1.2 litres chicken or vegetable stock","1 bouquet garni (thyme, parsley stems, and bay leaf)","150 ml heavy cream","Salt and white pepper, to taste"]},
-    {"title":"For Garnish","items":["Finely snipped chives","Crème fraîche, optional","A few drops of olive oil","Crispy leek julienne, optional"]}
+  "id": "349",
+  "title": "Potato and Leek Soup (Potage Parmentier)",
+  "description": "A classic French hot soup of gently sweated leeks, floury potatoes, and stock, blended until smooth and finished with cream. Its mild, savoury flavour makes it a comforting starter served with chives and crusty bread.",
+  "category": "Continental",
+  "time": "55 min",
+  "difficulty": "Easy",
+  "image": "assets/images/continental/potato-and-leek-soup(potage-parmentier).jpg",
+  "ingredients": [
+    {
+      "title": "For the Soup",
+      "items": [
+        "500 g leeks, white and light-green parts only, cleaned and thinly sliced",
+        "600 g floury or all-purpose potatoes, peeled and diced",
+        "60 g unsalted butter",
+        "1 tbsp olive oil",
+        "1 small onion, finely chopped, optional",
+        "1 garlic clove, crushed, optional",
+        "1.2 litres chicken or vegetable stock",
+        "1 bouquet garni (thyme, parsley stems, and bay leaf)",
+        "150 ml heavy cream",
+        "Salt and white pepper, to taste"
+      ]
+    },
+    {
+      "title": "For Garnish",
+      "items": [
+        "Finely snipped chives",
+        "Crème fraîche, optional",
+        "A few drops of olive oil",
+        "Crispy leek julienne, optional"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Prepare the Leeks","steps":["Trim off the dark green tops and root ends. Slice the leeks lengthwise and wash thoroughly between the layers to remove grit.","Cut into thin half-moons and drain well."]},
-    {"title":"Sweat the Vegetables","steps":["Heat the butter and olive oil in a heavy saucepan over medium-low heat.","Add the leeks and onion with a pinch of salt.","Cook gently for 8–10 minutes until soft and translucent without browning. Add the garlic if using and cook for 30 seconds."]},
-    {"title":"Simmer the Soup","steps":["Add the diced potatoes and bouquet garni. Stir to coat in the butter.","Pour in the stock and bring to a gentle simmer.","Cook for 20–25 minutes until the potatoes are completely tender."]},
-    {"title":"Blend and Finish","steps":["Remove the bouquet garni.","Blend the soup briefly with an immersion blender until smooth. Avoid prolonged high-speed blending, which can make potato soup gluey.","Stir in the cream and warm gently without boiling.","Season with salt and white pepper. Add a little warm stock if the soup is too thick."]},
-    {"title":"Serve Hot","steps":["Ladle into warm bowls.","Garnish with chives, a small spoonful of crème fraîche, or crispy leek julienne.","Serve hot with crusty bread."]}
+  "instruction": [
+    {
+      "title": "Prepare the Leeks",
+      "steps": [
+        "Trim off the dark green tops and root ends. Slice the leeks lengthwise and wash thoroughly between the layers to remove grit.",
+        "Cut into thin half-moons and drain well."
+      ]
+    },
+    {
+      "title": "Sweat the Vegetables",
+      "steps": [
+        "Heat the butter and olive oil in a heavy saucepan over medium-low heat.",
+        "Add the leeks and onion with a pinch of salt.",
+        "Cook gently for 8–10 minutes until soft and translucent without browning. Add the garlic if using and cook for 30 seconds."
+      ]
+    },
+    {
+      "title": "Simmer the Soup",
+      "steps": [
+        "Add the diced potatoes and bouquet garni. Stir to coat in the butter.",
+        "Pour in the stock and bring to a gentle simmer.",
+        "Cook for 20–25 minutes until the potatoes are completely tender."
+      ]
+    },
+    {
+      "title": "Blend and Finish",
+      "steps": [
+        "Remove the bouquet garni.",
+        "Blend the soup briefly with an immersion blender until smooth. Avoid prolonged high-speed blending, which can make potato soup gluey.",
+        "Stir in the cream and warm gently without boiling.",
+        "Season with salt and white pepper. Add a little warm stock if the soup is too thick."
+      ]
+    },
+    {
+      "title": "Serve Hot",
+      "steps": [
+        "Ladle into warm bowls.",
+        "Garnish with chives, a small spoonful of crème fraîche, or crispy leek julienne.",
+        "Serve hot with crusty bread."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve hot with warm crusty sourdough or artisan bread.","Pair with Gruyère gougères or Parmesan crisps.","Finish with chives and a little crème fraîche."]},
-  "chefTips":["Wash leeks thoroughly because grit often remains between the layers.","Sweat the leeks gently without browning to preserve their mild sweetness.","Blend only until smooth; overworking potatoes can create a gluey texture.","Do not boil after adding the cream."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with warm crusty sourdough or artisan bread.",
+      "Pair with Gruyère gougères or Parmesan crisps.",
+      "Finish with chives and a little crème fraîche."
+    ]
+  },
+  "chefTips": [
+    "Wash leeks thoroughly because grit often remains between the layers.",
+    "Sweat the leeks gently without browning to preserve their mild sweetness.",
+    "Blend only until smooth; overworking potatoes can create a gluey texture.",
+    "Do not boil after adding the cream."
+  ],
+  "yield": "4–6 servings"
 }
