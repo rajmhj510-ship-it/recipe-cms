@@ -49,14 +49,12 @@
       "steps": [
         "Boil the baby potatoes until just tender when pierced with a knife; avoid cooking them until they fall apart. Drain and allow the steam to escape before peeling.",
         "Peel and lightly prick each potato with a fork.",
-        "Heat 1 tbsp of the listed ghee or neutral oil in a pan and shallow-fry until golden & crisp.",
-        "This step gives restaurant-style texture."
+        "Heat 1 tbsp of the listed ghee or neutral oil in a pan and shallow-fry the potatoes until golden and crisp. Remove and set aside."
       ]
     },
     {
       "title": "Flavor Base",
       "steps": [
-        "Heat 1 tbsp of the listed ghee or neutral oil in a pan and shallow-fry the boiled potatoes until golden and crisp. Remove and set aside.",
         "Heat the remaining 1 tbsp of the listed ghee or neutral oil in a heavy pan. If using the oil alternative, add the listed 1 tsp butter.",
         "Add the cumin seeds and let them crackle.",
         "Add the asafoetida and ginger paste, then sauté until aromatic.",
@@ -100,11 +98,9 @@
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Butter naan / Garlic naan",
-      "Tandoori roti",
-      "Jeera rice / Steamed basmati",
-      "Laccha paratha",
-      "Pair with jeera rice, steamed basmati rice, or plain paratha."
+      "Serve with butter naan or garlic naan.",
+      "Pair with tandoori roti or laccha paratha.",
+      "Serve with jeera rice or steamed basmati rice."
     ]
   }
 }
