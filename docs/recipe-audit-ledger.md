@@ -344,14 +344,14 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `chicken-quesadillas` — reviewed 2026-12-21
 - [x] `chicken-tacos` — reviewed 2026-12-21
 - [x] `chimichanga` — reviewed 2026-12-21
-- [ ] `classic-loaded-nachos`
-- [ ] `corn-tortillas`
-- [ ] `entomatado-de-pollo`
-- [ ] `flour-tortillas`
-- [ ] `fully-loaded-nachos`
-- [ ] `guacamole`
-- [ ] `mexican-chicken-salad`
-- [ ] `mexican-chopped-salad`
+- [x] `classic-loaded-nachos` — reviewed 2026-12-21
+- [x] `corn-tortillas` — reviewed 2026-12-21
+- [x] `entomatado-de-pollo` — reviewed 2026-12-21
+- [x] `flour-tortillas` — reviewed 2026-12-21
+- [x] `fully-loaded-nachos` — reviewed 2026-12-21
+- [x] `guacamole` — reviewed 2026-12-21
+- [x] `mexican-chicken-salad` — reviewed 2026-12-21
+- [x] `mexican-chopped-salad` — reviewed 2026-12-21
 - [ ] `mexican-corn-salad`
 - [ ] `mexican-rice`
 - [ ] `mushroom-burrito`
