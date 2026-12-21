@@ -89,14 +89,14 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `buffalo-wings` — reviewed 2026-12-21
 - [x] `cheese-and-potato-balls` — reviewed 2026-12-21
 - [x] `chicken-a-la-kiev` — reviewed 2026-12-21
-- [ ] `chicken-a-la-king`
-- [ ] `chicken-broth`
-- [ ] `chicken-cordon-bleu`
-- [ ] `chicken-goulash`
-- [ ] `chicken-hawaii-salad`
-- [ ] `chicken-schnitzel`
-- [ ] `chicken-soup`
-- [ ] `chicken-supreme-with-supreme-sauce`
+- [x] `chicken-a-la-king` — reviewed 2026-12-21
+- [x] `chicken-broth` — reviewed 2026-12-21
+- [x] `chicken-cordon-bleu` — reviewed 2026-12-21
+- [x] `chicken-goulash` — reviewed 2026-12-21
+- [x] `chicken-hawaii-salad` — reviewed 2026-12-21
+- [x] `chicken-schnitzel` — reviewed 2026-12-21
+- [x] `chicken-soup` — reviewed 2026-12-21
+- [x] `chicken-supreme-with-supreme-sauce` — reviewed 2026-12-21
 - [ ] `chilled-watermelon-feta-soup`
 - [ ] `cilantro-yogurt-chicken`
 - [ ] `classic-caesar-salad`
