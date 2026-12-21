@@ -137,14 +137,14 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `lamb-stew-printaniere` — reviewed 2026-12-21
 - [x] `mayonnaise` — reviewed 2026-12-21
 - [x] `meat-balls-deep-fried-ketchup-glazed` — reviewed 2026-12-21
-- [ ] `meatballs-with-tomato-sauce`
-- [ ] `mini-chicken-sashlics`
-- [ ] `mirepoix`
-- [ ] `mixed-green-julienne-salad`
-- [ ] `mutton-broth`
-- [ ] `nicoise-salad`
-- [ ] `omelet`
-- [ ] `onion-rings`
+- [x] `meatballs-with-tomato-sauce` — reviewed 2026-12-21
+- [x] `mini-chicken-sashlics` — reviewed 2026-12-21
+- [x] `mirepoix` — reviewed 2026-12-21
+- [x] `mixed-green-julienne-salad` — reviewed 2026-12-21
+- [x] `mutton-broth` — reviewed 2026-12-21
+- [x] `nicoise-salad` — reviewed 2026-12-21
+- [x] `omelet` — reviewed 2026-12-21
+- [x] `onion-rings` — reviewed 2026-12-21
 - [ ] `pan-seared-pork-chops-with-mustard-cream-sauce`
 - [ ] `pan-seared-seabass-with-lemon-butter-beurre-blanc`
 - [ ] `pan-seared-seabass-with-lemon-butter-sauce`
