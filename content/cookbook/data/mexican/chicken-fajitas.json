@@ -5,6 +5,7 @@
   "category": "Mexican",
   "time": "About 50 min (includes 30 min marinating; up to 2 hr for more flavour)",
   "difficulty": "Easy",
+  "servings": "4 servings",
   "image": "assets/images/mexican/chicken-fajitas.jpg",
   "ingredients": [
     {
@@ -95,6 +96,5 @@
     "Do not overcrowd the pan; cook in batches if necessary.",
     "Marinate in the refrigerator and cook chicken to 74°C (165°F).",
     "Finish with fresh lime just before serving."
-  ],
-  "servings": "4 servings"
+  ]
 }
