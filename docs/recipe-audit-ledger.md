@@ -23,6 +23,8 @@ These are targeted content checks, not full publication approvals:
 
 The remaining cuisines still require comparable recipe-by-recipe method, quantity, yield, timing, authenticity, and safety review.
 
+- **Indian focused pass (6 additional records):** Rechecked Bread Pakoda, Brown Gravy, Classic Bengali Sandesh, Coconut-Based Gravy, Coconut Chutney, and Curd Rice for ingredient/method alignment, quantities, timing, yields, optional ingredients, and handling. Corrected Coconut-Based Gravy so optional fennel seeds are not treated as mandatory, and clarified the listed vinegar alternative and optional silver-leaf garnish in Classic Bengali Sandesh. Brown Gravy's missing yield remains unfilled rather than guessed. This is a focused consistency check, not full culinary/authenticity or publication approval.
+
 - **Indian focused pass (6 additional records):** Rechecked Aloo Chaat, Aloo Chop, Aloo Matar Bhaji, Aloo Paratha, Aloo Tikki, and Badam Barfi for ingredient/method alignment, quantities, timing, yields, optional ingredients, and handling. No clear defect justified a recipe change in this batch. This is a focused consistency check, not full culinary/authenticity or publication approval.
 
 - **Indo-Chinese (5/5):** A recipe-by-recipe consistency pass checked Butter Garlic Chicken, Chicken Manchow Soup, Manchow Soup, Potato Chili, and Vegetable Manchow Soup for ingredient-to-method alignment, measured oil/stock/slurry use, optional components, protein doneness, and serving instructions. The earlier Potato Chili method correction is retained; no additional unsupported quantity or method changes were justified in this pass. This is a focused consistency check, not a source-backed authenticity or image-rights approval.
