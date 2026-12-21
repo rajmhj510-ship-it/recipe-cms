@@ -1,15 +1,85 @@
 {
-  "id":"381","title":"Niçoise Salad (Salade Niçoise)","description":"A classic French composed salad of tuna, tender potatoes, green beans, tomatoes, olives, and hard-cooked eggs, dressed with a simple Dijon vinaigrette. It can be made with cooked fresh tuna or good-quality canned tuna.","category":"Continental","time":"35 min","difficulty":"Medium","image":"assets/images/continental/niçoise-salad.jpg",
-  "ingredients":[
-    {"title":"For the Salad","items":["200 g cooked fresh tuna, flaked, or 1 can (about 150 g drained) good-quality tuna","6–8 baby potatoes","100 g green beans, trimmed","8 cherry tomatoes, halved","8–10 Niçoise or Kalamata olives","2 large eggs","1 small head baby gem lettuce or frisée","2–3 anchovy fillets, optional","1 tbsp capers, rinsed","A few fresh basil leaves or chopped parsley"]},
-    {"title":"For the Vinaigrette","items":["60 ml extra-virgin olive oil","1 tsp Dijon mustard","20 ml red-wine vinegar","1 small shallot, finely minced","Salt and black pepper, to taste"]}
+  "id": "381",
+  "title": "Niçoise Salad (Salade Niçoise)",
+  "description": "A classic French composed salad of tuna, tender potatoes, green beans, tomatoes, olives, and hard-cooked eggs, dressed with a simple Dijon vinaigrette. It can be made with cooked fresh tuna or good-quality canned tuna.",
+  "category": "Continental",
+  "time": "35 min",
+  "difficulty": "Medium",
+  "image": "assets/images/continental/niçoise-salad.jpg",
+  "ingredients": [
+    {
+      "title": "For the Salad",
+      "items": [
+        "200 g cooked fresh tuna, flaked, or 1 can (about 150 g drained) good-quality tuna",
+        "6–8 baby potatoes",
+        "100 g green beans, trimmed",
+        "8 cherry tomatoes, halved",
+        "8–10 Niçoise or Kalamata olives",
+        "2 large eggs",
+        "1 small head baby gem lettuce or frisée",
+        "2–3 anchovy fillets, optional",
+        "1 tbsp capers, rinsed",
+        "A few fresh basil leaves or chopped parsley"
+      ]
+    },
+    {
+      "title": "For the Vinaigrette",
+      "items": [
+        "60 ml extra-virgin olive oil",
+        "1 tsp Dijon mustard",
+        "20 ml red-wine vinegar",
+        "1 small shallot, finely minced",
+        "Salt and black pepper, to taste"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Cook the Potatoes and Eggs","steps":["Place the potatoes in a saucepan, cover with cold salted water, and simmer until tender, about 12–15 minutes depending on size.","Drain and allow to cool slightly. Halve larger potatoes and toss with a little vinaigrette while still warm.","Place the eggs in a saucepan, cover with cold water, and bring to a boil. Simmer gently for 9–10 minutes for firm yolks.","Transfer the eggs to an ice bath, cool, peel, and cut into halves or quarters."]},
-    {"title":"Cook the Green Beans","steps":["Blanch the green beans in boiling salted water for 3–4 minutes until tender-crisp.","Transfer to ice water, drain thoroughly, and set aside."]},
-    {"title":"Prepare the Vinaigrette","steps":["Whisk together the Dijon mustard, red-wine vinegar, shallot, salt, and black pepper.","Slowly whisk in the olive oil until combined. Taste and adjust the seasoning."]},
-    {"title":"Assemble the Salad","steps":["Arrange the washed and dried lettuce on a serving platter.","Place the potatoes, green beans, tomatoes, tuna, eggs, olives, and capers in separate sections over the lettuce.","Add anchovy fillets if using and drizzle the vinaigrette over the salad.","Finish with basil or parsley and serve promptly."]}
+  "instruction": [
+    {
+      "title": "Cook the Potatoes and Eggs",
+      "steps": [
+        "Place the potatoes in a saucepan, cover with cold salted water, and simmer until tender, about 12–15 minutes depending on size.",
+        "Drain and allow to cool slightly. Halve larger potatoes and toss with a little vinaigrette while still warm.",
+        "Place the eggs in a saucepan, cover with cold water, and bring to a boil. Simmer gently for 9–10 minutes for firm yolks.",
+        "Transfer the eggs to an ice bath, cool, peel, and cut into halves or quarters."
+      ]
+    },
+    {
+      "title": "Cook the Green Beans",
+      "steps": [
+        "Blanch the green beans in boiling salted water for 3–4 minutes until tender-crisp.",
+        "Transfer to ice water, drain thoroughly, and set aside."
+      ]
+    },
+    {
+      "title": "Prepare the Vinaigrette",
+      "steps": [
+        "Whisk together the Dijon mustard, red-wine vinegar, shallot, salt, and black pepper.",
+        "Slowly whisk in the olive oil until combined. Taste and adjust the seasoning."
+      ]
+    },
+    {
+      "title": "Assemble the Salad",
+      "steps": [
+        "Arrange the washed and dried lettuce on a serving platter.",
+        "Place the potatoes, green beans, tomatoes, tuna, eggs, olives, and capers in separate sections over the lettuce.",
+        "Add anchovy fillets if using and drizzle the vinaigrette over the salad.",
+        "Finish with basil or parsley and serve promptly."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve as a complete lunch with crusty French bread.","Use canned tuna for convenience or cooked fresh tuna for a more substantial salad.","Keep the vinaigrette separate until just before serving if preparing ahead."]},
-  "chefTips":["Traditional Niçoise salads often use canned tuna or anchovies; cooked fresh tuna is a useful variation.","Cook the potatoes until tender but still holding their shape.","Cool the eggs promptly in an ice bath before peeling.","Use cooked tuna rather than raw or rare fish for a lower-risk preparation, especially when serving children, pregnant people, older adults, or anyone with a weakened immune system."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve as a complete lunch with crusty French bread.",
+      "Use canned tuna for convenience or cooked fresh tuna for a more substantial salad.",
+      "Keep the vinaigrette separate until just before serving if preparing ahead."
+    ]
+  },
+  "chefTips": [
+    "Traditional Niçoise salads often use canned tuna or anchovies; cooked fresh tuna is a useful variation.",
+    "Cook the potatoes until tender but still holding their shape.",
+    "Cool the eggs promptly in an ice bath before peeling.",
+    "Use cooked tuna rather than raw or rare fish for a lower-risk preparation, especially when serving children, pregnant people, older adults, or anyone with a weakened immune system."
+  ],
+  "yield": "2 servings"
 }
