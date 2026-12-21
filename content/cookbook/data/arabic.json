@@ -95,7 +95,8 @@
     "image": "assets/images/arabic/grilled-vegetable-pita.jpg",
     "description": "Warm pita stuffed with smoky grilled vegetables and fresh Mediterranean-inspired flavors.",
     "time": "40 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": 4
   },
   {
     "id": 110,
@@ -105,7 +106,8 @@
     "image": "assets/images/arabic/khubz.jpg",
     "description": "Traditional Arabic flatbread with a soft interior and lightly crisp golden crust.",
     "time": "1 hr 30 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": 8
   },
   {
     "id": 111,
@@ -115,7 +117,8 @@
     "image": "assets/images/arabic/saj-bread.jpg",
     "description": "Thin and flexible flatbread cooked on a saj griddle, ideal for wraps and sandwiches.",
     "time": "1 hr",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "8 large rounds"
   },
   {
     "id": 112,
