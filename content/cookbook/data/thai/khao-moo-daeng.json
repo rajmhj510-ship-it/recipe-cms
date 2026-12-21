@@ -5,6 +5,7 @@
   "category": "Thai",
   "time": "1 hr 15 min, plus 6–12 hr marinating",
   "difficulty": "Medium",
+  "servings": "4–6 servings",
   "image": "assets/images/thai/khao-moo-daeng.jpg",
   "ingredients": [
     {
@@ -106,6 +107,5 @@
     "Use a thermometer to confirm 63°C (145°F), followed by a 3-minute rest, for whole pork cuts.",
     "Allow the pork to rest before slicing so the juices settle.",
     "Hard-cooked eggs are a safer option than runny eggs for a shared meal."
-  ],
-  "servings": "4–6 servings"
+  ]
 }
