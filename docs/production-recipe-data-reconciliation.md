@@ -89,7 +89,9 @@ The public recipe collection and sitemap now share the same canonical selector. 
 ## Deployment and safety
 
 - The source-index count is not a live database count.
-- The production snapshot was collected from publicly rendered pages; no production database rows were modified during this review.
-- No recipe or category records were deleted.
-- The next production import will apply the safe source-ID backfill.
-- The legacy title variants and the 45-record count difference still require a read-only database-to-source reconciliation before any cleanup or deletion is considered.
+- The pre-import point-in-time branch preserves the production values before the interrupted import; it was not used as the final source of truth for the 10 image corrections.
+- Ten production recipe rows were explicitly corrected to their canonical GitHub source IDs and image paths, with guarded updates and follow-up verification. No other recipe rows were changed by that correction.
+- No recipe or category records were deleted, and no broad source-ID remapping or duplicate cleanup was performed.
+- Production cookbook imports remain disabled by default. Do not enable `ENABLE_PRODUCTION_COOKBOOK_IMPORT=true` until the remaining source-identity conflicts have been reconciled and the importer dry run has been reviewed.
+- The 77 linked-row display-title differences and nine raw image-path differences are audit leads, not confirmed defects. The 52 candidate source-ID remaps are not approved mappings; occupied targets and ambiguous matches must be resolved as a complete one-to-one mapping before any write.
+- The previous ready production deployment remains active. Commits after its deployed SHA have not been confirmed as deployed; do not describe GitHub `main` as live until a production deployment reports `READY`.
