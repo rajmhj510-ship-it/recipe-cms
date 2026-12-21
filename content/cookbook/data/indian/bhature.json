@@ -5,8 +5,8 @@
   "category": "Indian",
   "time": "2 hr 30 min",
   "difficulty": "Medium",
-  "image": "assets/images/indian/bhature.jpg",
   "servings": "Makes 8–10 bhature",
+  "image": "assets/images/indian/bhature.jpg",
   "ingredients": [
     {
       "title": "For the Bhatura Dough",
