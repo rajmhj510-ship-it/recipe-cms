@@ -1,17 +1,108 @@
 {
-  "id":"919","title":"Chicken Parmigiana","description":"An Italian-American favourite of thin breaded chicken cutlets, fried until golden, topped with tomato sauce, mozzarella, and Parmesan, then baked until bubbling. Serve with spaghetti or a crisp green salad.","category":"Italian","time":"1 hr","difficulty":"Medium","image":"assets/images/italian/chicken-parmigiana.jpg",
-  "ingredients":[
-    {"title":"For the Chicken","items":["4 boneless, skinless chicken breasts (about 150–170 g each)","Salt and freshly ground black pepper","1 tsp garlic powder","1 tsp onion powder","1 cup all-purpose flour","2 large eggs, beaten","1 cup panko or Italian-style breadcrumbs","½ cup finely grated Parmesan","½ tsp dried oregano","Olive oil, for shallow-frying"]},
-    {"title":"For the Tomato Sauce","items":["2 tbsp extra-virgin olive oil","2 garlic cloves, finely minced","1 small onion, finely diced","1 can (about 800 g) whole peeled tomatoes, crushed by hand","1 tbsp tomato paste, optional","½ tsp red pepper flakes, optional","Salt and freshly ground black pepper, to taste","½ cup chopped fresh basil"]},
-    {"title":"For the Topping","items":["225 g fresh mozzarella, sliced and drained","¼ cup grated Parmesan","2 tbsp chopped fresh parsley, for garnish"]}
+  "id": "919",
+  "title": "Chicken Parmigiana",
+  "description": "An Italian-American favourite of thin breaded chicken cutlets, fried until golden, topped with tomato sauce, mozzarella, and Parmesan, then baked until bubbling. Serve with spaghetti or a crisp green salad.",
+  "category": "Italian",
+  "time": "1 hr",
+  "difficulty": "Medium",
+  "image": "assets/images/italian/chicken-parmigiana.jpg",
+  "ingredients": [
+    {
+      "title": "For the Chicken",
+      "items": [
+        "4 boneless, skinless chicken breasts (about 150–170 g each)",
+        "Salt and freshly ground black pepper",
+        "1 tsp garlic powder",
+        "1 tsp onion powder",
+        "1 cup all-purpose flour",
+        "2 large eggs, beaten",
+        "1 cup panko or Italian-style breadcrumbs",
+        "½ cup finely grated Parmesan",
+        "½ tsp dried oregano",
+        "Olive oil, for shallow-frying"
+      ]
+    },
+    {
+      "title": "For the Tomato Sauce",
+      "items": [
+        "2 tbsp extra-virgin olive oil",
+        "2 garlic cloves, finely minced",
+        "1 small onion, finely diced",
+        "1 can (about 800 g) whole peeled tomatoes, crushed by hand",
+        "1 tbsp tomato paste, optional",
+        "½ tsp red pepper flakes, optional",
+        "Salt and freshly ground black pepper, to taste",
+        "½ cup chopped fresh basil"
+      ]
+    },
+    {
+      "title": "For the Topping",
+      "items": [
+        "225 g fresh mozzarella, sliced and drained",
+        "¼ cup grated Parmesan",
+        "2 tbsp chopped fresh parsley, for garnish"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Prepare and Bread the Chicken","steps":["Butterfly thicker chicken breasts and place between sheets of food-safe wrap.","Pound gently to an even thickness of about 1–1.5 cm. Season both sides with salt, pepper, garlic powder, and onion powder.","Set up three shallow dishes: flour; beaten eggs; and breadcrumbs mixed with Parmesan and oregano.","Dredge each cutlet in flour, dip in egg, then coat evenly in the breadcrumb mixture. Press lightly so the crumbs adhere."]},
-    {"title":"Shallow-Fry the Chicken","steps":["Heat a shallow layer of olive oil in a large skillet over medium heat.","Fry the cutlets in batches for about 2–3 minutes per side until golden. They will finish cooking in the oven.","Transfer to a wire rack to drain; do not stack the cutlets."]},
-    {"title":"Make the Tomato Sauce","steps":["Heat the olive oil in a saucepan over medium heat.","Add the onion and cook for 3–4 minutes until translucent. Add the garlic and cook for 30 seconds.","Stir in the crushed tomatoes, tomato paste if using, red pepper flakes, salt, and pepper.","Simmer gently for 15–20 minutes until thickened. Remove from the heat and stir in the basil."]},
-    {"title":"Assemble and Bake","steps":["Heat the oven to 200°C (400°F).","Spoon a thin layer of tomato sauce into a baking dish and arrange the chicken cutlets on top.","Spoon a little more sauce over each cutlet, leaving some breadcrumb edges exposed.","Top with mozzarella and Parmesan.","Bake for about 12–18 minutes until the cheese is melted and bubbling and the thickest part of each chicken cutlet reaches 74°C (165°F).","If desired, briefly use the oven grill to brown the cheese, watching closely."]},
-    {"title":"Serve","steps":["Rest for 3 minutes, then garnish with chopped parsley.","Serve hot with spaghetti, garlic bread, or a simple arugula salad."]}
+  "instruction": [
+    {
+      "title": "Prepare and Bread the Chicken",
+      "steps": [
+        "Butterfly thicker chicken breasts and place between sheets of food-safe wrap.",
+        "Pound gently to an even thickness of about 1–1.5 cm. Season both sides with salt, pepper, garlic powder, and onion powder.",
+        "Set up three shallow dishes: flour; beaten eggs; and breadcrumbs mixed with Parmesan and oregano.",
+        "Dredge each cutlet in flour, dip in egg, then coat evenly in the breadcrumb mixture. Press lightly so the crumbs adhere."
+      ]
+    },
+    {
+      "title": "Shallow-Fry the Chicken",
+      "steps": [
+        "Heat a shallow layer of olive oil in a large skillet over medium heat.",
+        "Fry the cutlets in batches for about 2–3 minutes per side until golden. They will finish cooking in the oven.",
+        "Transfer to a wire rack to drain; do not stack the cutlets."
+      ]
+    },
+    {
+      "title": "Make the Tomato Sauce",
+      "steps": [
+        "Heat the olive oil in a saucepan over medium heat.",
+        "Add the onion and cook for 3–4 minutes until translucent. Add the garlic and cook for 30 seconds.",
+        "Stir in the crushed tomatoes, tomato paste if using, red pepper flakes, salt, and pepper.",
+        "Simmer gently for 15–20 minutes until thickened. Remove from the heat and stir in the basil."
+      ]
+    },
+    {
+      "title": "Assemble and Bake",
+      "steps": [
+        "Heat the oven to 200°C (400°F).",
+        "Spoon a thin layer of tomato sauce into a baking dish and arrange the chicken cutlets on top.",
+        "Spoon a little more sauce over each cutlet, leaving some breadcrumb edges exposed.",
+        "Top with mozzarella and Parmesan.",
+        "Bake for about 12–18 minutes until the cheese is melted and bubbling and the thickest part of each chicken cutlet reaches 74°C (165°F).",
+        "If desired, briefly use the oven grill to brown the cheese, watching closely."
+      ]
+    },
+    {
+      "title": "Serve",
+      "steps": [
+        "Rest for 3 minutes, then garnish with chopped parsley.",
+        "Serve hot with spaghetti, garlic bread, or a simple arugula salad."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve with spaghetti tossed in tomato sauce.","Pair with garlic bread and a fresh arugula salad.","Finish with extra grated Parmesan and fresh basil."]},
-  "chefTips":["Pound the chicken to an even thickness so it cooks consistently.","Use panko for a lighter crunch or fine Italian breadcrumbs for a more compact crust.","Drain fresh mozzarella well so it does not release excess water during baking.","Use a thermometer to confirm the chicken reaches 74°C (165°F) before serving."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with spaghetti tossed in tomato sauce.",
+      "Pair with garlic bread and a fresh arugula salad.",
+      "Finish with extra grated Parmesan and fresh basil."
+    ]
+  },
+  "chefTips": [
+    "Pound the chicken to an even thickness so it cooks consistently.",
+    "Use panko for a lighter crunch or fine Italian breadcrumbs for a more compact crust.",
+    "Drain fresh mozzarella well so it does not release excess water during baking.",
+    "Use a thermometer to confirm the chicken reaches 74°C (165°F) before serving."
+  ],
+  "yield": "4 servings"
 }
