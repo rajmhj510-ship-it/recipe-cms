@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "20 min",
   "difficulty": "Easy",
+  "servings": "4 servings",
   "image": "assets/images/continental/greek-salad.jpg",
   "ingredients": [
     {
@@ -67,6 +68,5 @@
     "Traditional Horiatiki is served without lettuce and uses a slab of feta rather than crumbled cheese.",
     "A simple drizzle of olive oil and red-wine vinegar is enough; avoid overpowering the fresh vegetables with a heavy dressing.",
     "Add salt only after tasting because feta and olives contribute plenty of salt."
-  ],
-  "servings": "4 servings"
+  ]
 }
