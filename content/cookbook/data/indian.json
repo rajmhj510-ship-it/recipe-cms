@@ -885,7 +885,8 @@
     "image": "assets/images/indian/vegetable-korma.jpg",
     "time": "35 min",
     "difficulty": "Medium",
-    "description": "A gently spiced Indian vegetable korma with a creamy sauce built from the listed aromatics, nuts, dairy, and coconut ingredients. Mixed vegetables simmer until tender and absorb the fragrant sauce."
+    "description": "A gently spiced Indian vegetable korma with a creamy sauce built from the listed aromatics, nuts, dairy, and coconut ingredients. Mixed vegetables simmer until tender and absorb the fragrant sauce.",
+    "servings": "4–6"
   },
   {
     "id": 482,
@@ -895,7 +896,8 @@
     "image": "assets/images/indian/vegetable-jhalfrezi.jpg",
     "time": "Prep: 20 min | Cooking: 25 min",
     "difficulty": "Easy",
-    "description": "Vegetable jhalfrezi is a lively Indian stir-fry of crisp-tender vegetables tossed in a spiced onion and tomato masala. Bell peppers, carrots, beans and cauliflower provide colour and texture, while a squeeze of lemon brightens the finished dish."
+    "description": "Vegetable jhalfrezi is a lively Indian stir-fry of crisp-tender vegetables tossed in a spiced onion and tomato masala. Bell peppers, carrots, beans and cauliflower provide colour and texture, while a squeeze of lemon brightens the finished dish.",
+    "servings": "4"
   },
   {
     "id": 483,
@@ -935,7 +937,8 @@
     "image": "assets/images/indian/chicken-tikka-masala.jpg",
     "time": "Prep: 25 min | Marination: 2–3 hr (or overnight) | Cooking: about 45 min",
     "difficulty": "Medium",
-    "description": "Chicken Tikka Masala pairs yogurt-marinated chicken pieces roasted or grilled until lightly charred with a rich tomato-onion gravy finished with cream, butter, garam masala and kasuri methi. Serve hot with naan, roti or basmati rice."
+    "description": "Chicken Tikka Masala pairs yogurt-marinated chicken pieces roasted or grilled until lightly charred with a rich tomato-onion gravy finished with cream, butter, garam masala and kasuri methi. Serve hot with naan, roti or basmati rice.",
+    "servings": "4–5"
   },
   {
     "id": 487,
@@ -945,7 +948,8 @@
     "image": "assets/images/indian/kori-gassi.jpg",
     "time": "Prep: 20 min | Cooking: about 50 min",
     "difficulty": "Medium",
-    "description": "Kori Gassi is a Mangalorean chicken curry with a roasted spice-and-coconut paste made from dried chilies, coriander, cumin, pepper, garlic and ginger. Chicken simmers in the aromatic gravy with curry leaves and tamarind for a rich, tangy coastal-style curry."
+    "description": "Kori Gassi is a Mangalorean chicken curry with a roasted spice-and-coconut paste made from dried chilies, coriander, cumin, pepper, garlic and ginger. Chicken simmers in the aromatic gravy with curry leaves and tamarind for a rich, tangy coastal-style curry.",
+    "servings": "4"
   },
   {
     "id": 488,
@@ -955,7 +959,8 @@
     "image": "assets/images/indian/hyderabadi-dum-biryani.jpg",
     "time": "Prep: 40 min | Marination: 2 hr or overnight | Cooking: about 60–75 min",
     "difficulty": "Medium",
-    "description": "Hyderabadi Chicken Dum Biryani layers yogurt-marinated chicken with partially cooked basmati rice, fried onions, fresh mint, coriander and saffron milk. The tightly sealed pot finishes over very low heat so the chicken cooks through and the rice absorbs the aromatic spices."
+    "description": "Hyderabadi Chicken Dum Biryani layers yogurt-marinated chicken with partially cooked basmati rice, fried onions, fresh mint, coriander and saffron milk. The tightly sealed pot finishes over very low heat so the chicken cooks through and the rice absorbs the aromatic spices.",
+    "servings": "4–5"
   },
   {
     "id": 489,
