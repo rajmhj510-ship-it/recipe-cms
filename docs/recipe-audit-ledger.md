@@ -23,6 +23,8 @@ These are targeted content checks, not full publication approvals:
 
 The remaining cuisines still require comparable recipe-by-recipe method, quantity, yield, timing, authenticity, and safety review.
 
+- **Indo-Chinese focused second pass completed (5/5):** Rechecked Butter Garlic Chicken, Chicken Manchow Soup, Manchow Soup, Potato Chili, and Vegetable Manchow Soup against the five-file inventory. Corrected the optional mushroom instructions in both Manchow soups and made the optional Sichuan peppercorns and doubanjiang conditional in Potato Chili. The other two records needed no additional change. This is a focused consistency check, not source-backed authenticity or publication approval.
+
 - **Mexican focused second pass completed (25/25):** The final 7 records—Nachos with Roasted Tomato Salsa Roja, Paneer Enchiladas, Salsa Roja, Salsa Verde, Quick Mexican Crema, Spicy Black Beans with Tortilla Chips, and Homemade Tortilla Chips—were rechecked for ingredient/method alignment, optional ingredients, timing, and storage. Clarified optional sour cream/yogurt and white pepper in the relevant records. Together with the preceding Mexican batches, all 25 Mexican recipe JSONs now have a second focused consistency pass; this is not source-backed authenticity or publication approval.
 
 - **Mexican focused second pass (6 additional records):** Rechecked Mexican Chopped Salad, Mexican Street Corn Salad, Mexican Rice, Mushroom Burrito, Mushroom Tostadas, and Nachos with Roasted Corn Salsa. Corrected the optional extra chilli powder in Mexican Street Corn Salad. No other clear defect justified a change in this batch. Optional ingredients and method alignment were checked across all six.
