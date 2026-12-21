@@ -5,6 +5,7 @@
   "category": "Italian",
   "time": "24–28 hr, including 20–24 hr cold fermentation, bulk rest, final proof and baking.",
   "difficulty": "Medium",
+  "servings": "2 individual pizzas, about 10–12 inches each",
   "image": "assets/images/italian/poulet-à-la-pizza.jpg",
   "ingredients": [
     {
@@ -105,6 +106,5 @@
     "Cool the cooked chicken before assembling so it does not warm the dough or create excess moisture.",
     "Drain mozzarella well and keep toppings light.",
     "Use a thoroughly preheated stone or steel for a crisp base."
-  ],
-  "servings": "2 individual pizzas, about 10–12 inches each"
+  ]
 }
