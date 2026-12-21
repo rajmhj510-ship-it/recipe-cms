@@ -5,6 +5,7 @@
   "category": "Thai",
   "time": "30 min",
   "difficulty": "Easy",
+  "servings": "3 servings",
   "image": "assets/images/thai/thai-sweet-eggplant-and-oyster-mushroom-stir-fry.jpg",
   "ingredients": [
     {
@@ -92,6 +93,5 @@
     "Cook eggplant until tender before adding the sauce so it does not remain spongy.",
     "Use both tablespoons of oil as listed: one for eggplant and one for the aromatics and mushrooms.",
     "Adjust palm sugar and tamarind to balance sweet, salty, and sour flavours."
-  ],
-  "servings": "3 servings"
+  ]
 }
