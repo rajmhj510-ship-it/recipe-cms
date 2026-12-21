@@ -98,13 +98,6 @@
       ]
     },
     {
-      "title": "Serve",
-      "steps": [
-        "Serve the rasam hot with steamed rice.",
-        "Alternatively, serve it on its own as a spicy, tangy South Indian-style soup."
-      ]
-    },
-    {
       "title": "Make Homemade Rasam Powder",
       "steps": [
         "Dry-roast the coriander seeds, cumin seeds, peppercorns, dried chilies and toor dal separately over low heat until aromatic; avoid scorching.",
@@ -121,5 +114,12 @@
     "Dal: Use well-cooked and mashed toor dal for a smooth, lightly creamy body.",
     "Boiling: Avoid vigorously boiling the rasam for too long after adding the dal and spices; gentle simmering preserves the aroma.",
     "Serving: Rasam is best served piping hot with steamed rice or enjoyed as a light, spicy soup."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve the rasam hot with steamed rice.",
+      "Alternatively, serve it on its own as a spicy, tangy South Indian-style soup."
+    ]
+  }
 }
