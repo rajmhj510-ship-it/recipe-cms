@@ -1,10 +1,11 @@
 {
   "id": 3006,
   "title": "Künefe",
-  "category": "Turkish",
   "description": "A spectacular Turkish dessert of crisp golden kadayıf pastry surrounding stretchy melted cheese, finished with fragrant syrup and premium pistachios.",
+  "category": "Turkish",
   "time": "Cooking time not specified",
   "difficulty": "Medium",
+  "servings": "6 servings",
   "image": "/cookbook/images/turkish/kunefe.webp",
   "ingredients": [
     {
@@ -93,6 +94,5 @@
     "The key contrast is a deeply crisp exterior with molten cheese inside.",
     "Pour cool syrup over hot künefe for maximum crispness.",
     "Serve immediately; künefe loses its signature texture as it cools."
-  ],
-  "servings": "6 servings"
+  ]
 }
