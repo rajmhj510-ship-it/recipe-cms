@@ -5,6 +5,7 @@
   "category": "Arabic",
   "time": "40 min",
   "difficulty": "Easy",
+  "servings": 4,
   "image": "assets/images/arabic/grilled-vegetable-pita.jpg",
   "ingredients": [
     {
@@ -65,6 +66,5 @@
     "Cut the vegetables to a similar thickness so they cook at a similar rate.",
     "Grill in batches without overcrowding the pan to encourage charring rather than steaming.",
     "Warm the pita just before assembling so it stays soft and flexible."
-  ],
-  "servings": 4
+  ]
 }
