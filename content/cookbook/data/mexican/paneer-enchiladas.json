@@ -5,6 +5,7 @@
   "category": "Mexican",
   "time": "50 min",
   "difficulty": "Medium",
+  "servings": "3 servings (2 enchiladas per serving)",
   "image": "assets/images/mexican/paneer-enchiladas.jpg",
   "ingredients": [
     {
@@ -100,6 +101,5 @@
     "Use firm paneer and cook it gently so it does not crumble excessively.",
     "Warm tortillas before rolling to prevent cracking.",
     "Keep the sauce lightly thickened so the enchiladas do not become watery."
-  ],
-  "servings": "3 servings (2 enchiladas per serving)"
+  ]
 }
