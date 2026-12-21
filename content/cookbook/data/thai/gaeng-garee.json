@@ -5,6 +5,7 @@
   "category": "Thai",
   "time": "35 min",
   "difficulty": "Medium",
+  "servings": "About ½ cup curry paste",
   "image": "assets/images/thai/gaeng-garee.jpg",
   "ingredients": [
     {
@@ -85,6 +86,5 @@
     "Pound or blend the ingredients until very fine so the paste cooks evenly.",
     "Shrimp paste is salty and strongly flavoured; start with the measured amount and adjust only after cooking.",
     "Use a clean, dry spoon when removing paste from the jar."
-  ],
-  "servings": "About ½ cup curry paste"
+  ]
 }
