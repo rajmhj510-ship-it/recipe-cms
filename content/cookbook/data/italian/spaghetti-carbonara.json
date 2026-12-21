@@ -5,6 +5,7 @@
   "category": "Italian",
   "time": "25 min",
   "difficulty": "Medium",
+  "servings": "2 servings",
   "image": "assets/images/italian/spaghetti-carbonara.jpg",
   "ingredients": [
     {
@@ -75,6 +76,5 @@
     "Remove the pan from the heat before adding the egg mixture to prevent scrambling.",
     "Add pasta water gradually; too much at once can make the sauce thin.",
     "Traditional Roman carbonara contains no cream."
-  ],
-  "servings": "2 servings"
+  ]
 }
