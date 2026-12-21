@@ -1,7 +1,7 @@
 [
   {
     "id": 201,
-    "title": "Fish Szechuan Sauce",
+    "title": "Pan-Fried Fish with Sichuan Chili Sauce",
     "category": "Chinese",
     "file": "data/chinese/szechuan-fish.json",
     "image": "assets/images/chinese/fish-szechuan-sauce.jpg",
@@ -115,7 +115,7 @@
     "category": "Chinese",
     "file": "data/chinese/hot-garlic-chicken.json",
     "image": "assets/images/chinese/hot-garlic-chicken.jpg",
-    "time": "Prep: 20 min | Cooking: 15 min",
+    "time": "35 min (includes 15 min marinating)",
     "difficulty": "Medium",
     "description": "A bold Chinese-style stir-fry of chicken pieces coated in a glossy garlic-chili sauce with ginger, onion and bell pepper. Soy, vinegar, ketchup and a little sugar balance the heat; serve hot with steamed rice or noodles."
   },
