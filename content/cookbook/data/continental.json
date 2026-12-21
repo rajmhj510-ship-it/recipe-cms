@@ -183,7 +183,8 @@
     "image": "assets/images/continental/pan-seared-seabass-with-lemon-butter-beurre-blanc.jpg",
     "description": "Perfectly pan-seared seabass paired with a rich, velvety lemon butter beurre blanc, finished with refined continental presentation.",
     "time": "35 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "2 servings"
   },
   {
     "id": 318,
@@ -193,7 +194,8 @@
     "image": "assets/images/continental/baked-fish-with-orange-ginger-gel.jpg",
     "description": "Oven-baked white fish complemented by a vibrant orange-ginger gel and delicate beurre blanc, creating a refined modern seafood plate.",
     "time": "45 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 servings"
   },
   {
     "id": 319,
@@ -203,7 +205,8 @@
     "image": "assets/images/continental/roasted-white-fish-with-orange-ginger-gel.jpg",
     "description": "Roasted premium white fish served with a smooth orange–ginger gel, citrus accents, and elegant fine-dining presentation.",
     "time": "40 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "2 servings"
   },
   {
     "id": 320,
@@ -213,7 +216,8 @@
     "image": "assets/images/continental/meatballs-with-tomato-sauce.jpg",
     "description": "Tender homemade meatballs gently simmered in a rich tomato sauce, finished with Parmesan and fresh herbs for classic comfort.",
     "time": "50 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4–6 servings"
   },
   {
     "id": 321,
@@ -223,7 +227,8 @@
     "image": "assets/images/continental/meat-balls (deep-fried- ketchup-glazed).jpg",
     "description": "Golden deep-fried meatballs glazed with warm tomato ketchup, featuring a crisp exterior and juicy, flavorful center.",
     "time": "40 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "About 16–20 meatballs"
   },
   {
     "id": 322,
@@ -233,7 +238,8 @@
     "image": "assets/images/continental/waldorf-salad.jpg",
     "description": "A timeless Waldorf salad combining crisp apples, celery, grapes, toasted walnuts, and creamy mayonnaise over fresh lettuce.",
     "time": "20 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 323,
@@ -243,7 +249,8 @@
     "image": "assets/images/continental/supreme-of-chicken-with-mushroom-velouté-&-Truffle-mash.jpg",
     "description": "Pan-seared chicken supreme served with silky mushroom velouté, truffle mashed potatoes, and glazed seasonal vegetables.",
     "time": "60 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "2 servings"
   },
   {
     "id": 324,
@@ -253,7 +260,8 @@
     "image": "assets/images/continental/pomme-puree-french-mashed-potatoes.jpg",
     "description": "Classic French mashed potatoes enriched with butter and warm milk for an ultra-silky texture.",
     "time": "45 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4–6 servings"
   },
   {
     "id": 325,
