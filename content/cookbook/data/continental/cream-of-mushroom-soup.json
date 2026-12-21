@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Easy",
+  "servings": "4 servings",
   "image": "assets/images/continental/cream-of-mushroom-soup.jpg",
   "ingredients": [
     {
@@ -80,6 +81,5 @@
     "Add stock gradually while stirring to keep the soup smooth.",
     "For a lighter texture, replace part of the cream with milk.",
     "Use vegetable stock for a vegetarian version and check that the stock contains no meat ingredients."
-  ],
-  "servings": "4 servings"
+  ]
 }
