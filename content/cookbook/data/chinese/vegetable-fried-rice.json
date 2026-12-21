@@ -5,6 +5,7 @@
   "category": "Chinese",
   "time": "30 min active, plus overnight rice chilling",
   "difficulty": "Medium",
+  "servings": "4–6 servings",
   "image": "assets/images/chinese/vegetable-fried-rice.jpg",
   "ingredients": [
     {
@@ -118,6 +119,5 @@
     "Keep the vegetables crisp-tender rather than soft for better texture and color.",
     "Add soy sauce gradually to prevent the rice from becoming overly salty or wet.",
     "Build flavor in layers with garlic, ginger, onion, soy sauce, and sesame oil for a balanced restaurant-style finish."
-  ],
-  "servings": "4–6 servings"
+  ]
 }
