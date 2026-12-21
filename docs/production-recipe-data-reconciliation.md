@@ -56,7 +56,7 @@ During the 2026-12-21 production deployment attempt for commit `fc3059c`, the bu
 
 After cancellation, the database still reported 428 rows, 220 non-null `githubId` values, and 208 null `githubId` values. The importer may have changed image, serving, yield, or estimated timing fields on the 14 touched rows; the prior field values were not captured in this session, so no restoration has been attempted. Treat these 14 rows as requiring recovery/review from a reliable pre-deployment snapshot before further production imports.
 
-The importer now stops and reports a manual-review conflict when an existing source-ID match has a different case-insensitive title. This guard is covered by the importer integration test. Future production builds should not refresh metadata for those conflicting IDs. The deployment attempt was canceled; the previous ready production deployment remains the active release.
+The importer now stops and reports a manual-review conflict when an existing source-ID match has a different case-insensitive title. This guard is covered by the importer integration test. Production cookbook imports are also disabled by default during deployment; they require the explicit Vercel environment setting `ENABLE_PRODUCTION_COOKBOOK_IMPORT=true` after identity review. Future production builds therefore run migrations without automatically applying recipe imports unless that opt-in is deliberately enabled. The deployment attempt was canceled; the previous ready production deployment remains the active release.
 
 ## Sitemap consistency
 
