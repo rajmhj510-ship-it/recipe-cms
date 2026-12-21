@@ -447,7 +447,8 @@
     "image": "assets/images/continental/potato-croquettes.jpg",
     "description": "Crispy golden potato croquettes with Parmesan and herb filling.",
     "time": "1 hr 20 min, including chilling",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "About 16–20 croquettes"
   },
   {
     "id": 343,
@@ -457,7 +458,8 @@
     "image": "assets/images/continental/vegetable-rice-salad.jpg",
     "description": "Colorful rice salad with fresh vegetables and a light Dijon vinaigrette.",
     "time": "45 min, plus chilling",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 344,
@@ -467,7 +469,8 @@
     "image": "assets/images/continental/chicken-broth.jpg",
     "description": "Classic clear chicken broth slowly simmered with aromatic vegetables and herbs.",
     "time": "3 hr",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "About 1.5–2 litres, depending on simmering and straining"
   },
   {
     "id": 345,
@@ -477,7 +480,8 @@
     "image": "assets/images/continental/grilled-chicken-sizzler.jpg",
     "description": "Grilled chicken served on a sizzling platter with vegetables, mashed potatoes, and demi-glace sauce.",
     "time": "2 hr 45 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "2 servings"
   },
   {
     "id": 346,
@@ -487,7 +491,8 @@
     "image": "assets/images/continental/mini-chicken-sashlics.jpg",
     "description": "Mini grilled chicken skewers with colorful vegetables and balsamic glaze.",
     "time": "2 hr 45 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 servings"
   },
   {
     "id": 348,
@@ -497,7 +502,8 @@
     "image": "assets/images/continental/potato-&-leek-soup.jpg",
     "description": "Classic creamy potato and leek soup finished with herbs and optional truffle oil.",
     "time": "3 hr, including chilling",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4–6 servings"
   },
   {
     "id": 349,
@@ -507,7 +513,8 @@
     "image": "assets/images/continental/potato-and-leek-soup(potage-parmentier).jpg",
     "description": "Classic creamy potato and leek soup finished with herbs and optional truffle oil.",
     "time": "55 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4–6 servings"
   },
   {
     "id": 350,
@@ -517,7 +524,8 @@
     "image": "assets/images/continental/kentucky-fried-chicken.jpg",
     "description": "Classic Continental-style crispy fried chicken marinated in buttermilk, coated in seasoned flour, and fried until golden brown.",
     "time": "50 min, plus 6 hr or overnight marinating",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4–6 servings"
   },
   {
     "id": 351,
