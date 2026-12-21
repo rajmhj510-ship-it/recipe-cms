@@ -1,11 +1,12 @@
 {
   "id": 476,
   "title": "Gobi Masala",
+  "description": "Gobi masala is an Indian cauliflower curry in which lightly sautéed florets are simmered in an onion, tomato and spice gravy. Amchur adds a gentle tang, while garam masala and fresh coriander finish the dish. Serve with roti, naan or rice.",
   "category": "Indian",
-  "image": "assets/images/indian/gobi-masala.jpg",
   "time": "40 min",
   "difficulty": "Easy",
   "servings": 4,
+  "image": "assets/images/indian/gobi-masala.jpg",
   "ingredients": [
     {
       "title": "For the Cauliflower",
@@ -74,6 +75,5 @@
   ],
   "chefTips": [
     "Golden Color: Blanch cauliflower in hot water with a pinch of turmeric before frying for brighter color."
-  ],
-  "description": "Gobi masala is an Indian cauliflower curry in which lightly sautéed florets are simmered in an onion, tomato and spice gravy. Amchur adds a gentle tang, while garam masala and fresh coriander finish the dish. Serve with roti, naan or rice."
+  ]
 }
