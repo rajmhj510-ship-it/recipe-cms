@@ -23,6 +23,8 @@ These are targeted content checks, not full publication approvals:
 
 The remaining cuisines still require comparable recipe-by-recipe method, quantity, yield, timing, authenticity, and safety review.
 
+- **Continental focused pass (6 additional records):** Rechecked Chicken à la Kiev, Chicken à la King, Chicken Broth, Chicken Cordon Bleu, Chicken Goulash, and Chicken Hawaii Salad for ingredient/method alignment, quantities, timing, yields, optional ingredients, and food safety. Corrected optional lemon juice in Chicken Cordon Bleu and Chicken Goulash, and optional nuts in Chicken Hawaii Salad. No other clear defect justified a change in this batch. This is a focused consistency check, not full culinary/authenticity or publication approval.
+
 - **Continental focused pass (6 records):** Rechecked Baked Fish with Orange-Ginger Gel, Béchamel Sauce, Boiled Eggs, Bouquet Garni, Buffalo Wings, and Cheese & Potato Balls for ingredient/method alignment, quantities, timing, yields, optional ingredients, and food safety. Corrected Buffalo Wings so optional smoked paprika is not treated as mandatory. No other clear defect justified a change in this batch. This is a focused consistency check, not full culinary/authenticity or publication approval.
 
 - **Indian focused pass (3 additional records):** Rechecked Homemade Kitchen King Masala, Classic Indian Chole, and Mysore Pak for ingredient/method alignment, quantities, timing, yields, optional ingredients, and storage. Corrected Classic Chole so optional green chilies are conditional, and added the listed optional cardamom to the Mysore Pak method. No further change was needed in Homemade Kitchen King Masala. This is a focused consistency check, not full culinary/authenticity or publication approval.
