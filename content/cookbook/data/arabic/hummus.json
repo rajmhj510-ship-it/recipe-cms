@@ -5,6 +5,7 @@
   "category": "Arabic",
   "time": "About 1 hr 45 min, plus 12 hr soaking",
   "difficulty": "Easy",
+  "servings": 6,
   "image": "assets/images/arabic/hummus.jpg",
   "ingredients": [
     {
@@ -100,6 +101,5 @@
     "Warm chickpeas blend more smoothly.",
     "Quality tahini makes or breaks the recipe – choose a Lebanese, Palestinian, or Israeli brand.",
     "Allow hummus to temper briefly at room temperature before serving; refrigerate leftovers promptly and do not leave it out for more than 2 hours."
-  ],
-  "servings": 6
+  ]
 }
