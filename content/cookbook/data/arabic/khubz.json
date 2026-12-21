@@ -5,6 +5,7 @@
   "category": "Arabic",
   "time": "1 hr 30 min",
   "difficulty": "Medium",
+  "servings": 8,
   "image": "assets/images/arabic/khubz.jpg",
   "ingredients": [
     {
@@ -70,6 +71,5 @@
     "Keep dough thickness uniform for consistent pocket formation.",
     "Do not over-flour while rolling to maintain proper puffing.",
     "Best served fresh; reheat in a hot oven for 1–2 minutes if needed."
-  ],
-  "servings": 8
+  ]
 }
