@@ -1,11 +1,12 @@
 {
   "id": 412,
   "title": "Vegetable Pakoda (Onion, Potato & Spinach)",
+  "description": "Crisp Indian vegetable pakodas made by coating onion, potato, carrot, and spinach in a seasoned chickpea-flour batter with rice flour for extra crunch. Fry in small batches and serve hot with chutney; an optional dusting of chaat masala adds a tangy finish.",
   "category": "Indian",
-  "image": "assets/images/indian/vegetable-pakoda-fritters.jpg",
   "time": "35 min",
   "difficulty": "Easy",
   "servings": "About 18–22 medium pakodas (4 servings)",
+  "image": "assets/images/indian/vegetable-pakoda-fritters.jpg",
   "ingredients": [
     {
       "title": "Vegetables",
@@ -101,6 +102,5 @@
     "Maintain a consistent oil temperature. Oil that is too cool makes pakodas greasy, while oil that is too hot can brown them before the vegetables cook through.",
     "For extra flavor, add finely chopped coriander leaves and a pinch of garam masala to the batter.",
     "These are best enjoyed fresh because they lose crispness during storage."
-  ],
-  "description": "Crisp Indian vegetable pakodas made by coating onion, potato, carrot, and spinach in a seasoned chickpea-flour batter with rice flour for extra crunch. Fry in small batches and serve hot with chutney; an optional dusting of chaat masala adds a tangy finish."
+  ]
 }
