@@ -48,7 +48,7 @@
   ],
   "instruction": [
     {
-      "title": "1. Prepare the base masala",
+      "title": "Prepare the base masala",
       "steps": [
         "Heat oil in a heavy-bottomed pan or kadhai over medium heat.",
         "Add cumin seeds and let them crackle.",
@@ -59,14 +59,14 @@
       ]
     },
     {
-      "title": "2. Add spices",
+      "title": "Add spices",
       "steps": [
         "Add ground coriander, ground cumin, turmeric, Kashmiri chilli powder, and salt.",
         "Cook the masala until oil begins to separate at the edges — a key step for rich flavor."
       ]
     },
     {
-      "title": "3. Cook the vegetables",
+      "title": "Cook the vegetables",
       "steps": [
         "Add the blanched cauliflower, carrot and beans. Stir-fry for 2–3 minutes, allowing the vegetables to heat through without losing their bite.",
         "Add courgette and bell peppers. Toss to coat in the masala.",
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "title": "4. Finish & balance flavors",
+      "title": "Finish & balance flavors",
       "steps": [
         "Add garam masala and crushed fenugreek leaves. Stir gently.",
         "If using paneer, add now and toss lightly.",
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "title": "5. Serve",
+      "title": "Serve",
       "steps": [
         "Garnish with chopped coriander and serve hot with naan, roti, or jeera rice.",
         "A squeeze of fresh lemon right before serving lifts the tangy notes."
@@ -94,6 +94,6 @@
     "Layer spices: Bloom whole spices in oil first, then ground spices in cooked onion–tomato masala for complexity.",
     "Paneer option: For a richer dish, lightly fry paneer cubes until golden before adding at the end."
   ],
-  "description": "Vegetable jhalfrezi is a lively Indian stir-fry of crisp-tender vegetables tossed in a spiced onion and tomato masala. Bell peppers, carrots, beans and cauliflower provide colour and texture, while a squeeze of lemon brightens the finished dish.",
+  "description": "Vegetable jalfrezi is a lively Indian stir-fry of crisp-tender vegetables tossed in a spiced onion and tomato masala. Bell peppers, carrots, beans and cauliflower provide colour and texture, while a squeeze of lemon brightens the finished dish.",
   "difficulty": "Easy"
 }
