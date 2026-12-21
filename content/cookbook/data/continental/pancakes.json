@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Easy",
+  "servings": "4 servings",
   "image": "assets/images/continental/pancakes.jpg",
   "ingredients": [
     {
@@ -86,6 +87,5 @@
     "A few small lumps are normal and help keep the pancakes tender.",
     "Cook over medium heat so the centre cooks before the outside becomes too dark.",
     "For extra-light pancakes, separate the eggs, fold beaten egg whites to soft peaks into the finished batter, and cook gently."
-  ],
-  "servings": "4 servings"
+  ]
 }
