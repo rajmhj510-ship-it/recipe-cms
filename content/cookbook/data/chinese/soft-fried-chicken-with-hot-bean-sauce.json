@@ -1,9 +1,11 @@
 {
   "id": 217,
   "title": "Soft Fried Chicken with Hot Bean Sauce",
+  "description": "Tender marinated chicken pieces are coated in starch and fried until crisp, then tossed in a savory, spicy doubanjiang sauce with garlic, ginger and scallions. Serve immediately with steamed rice or noodles so the chicken retains its texture.",
   "category": "Chinese",
   "time": "About 45 min",
   "difficulty": "Medium",
+  "servings": "4 servings",
   "image": "assets/images/chinese/soft-fried-chicken-with-hot-bean-sauce.jpg",
   "ingredients": [
     {
@@ -90,7 +92,5 @@
   "chefTips": [
     "Soft chicken texture: Marinate with egg white and cornstarch to get silky, tender restaurant-style mouthfeel.",
     "Control spice: Doubanjiang is very salty and spicy — adjust according to taste."
-  ],
-  "description": "Tender marinated chicken pieces are coated in starch and fried until crisp, then tossed in a savory, spicy doubanjiang sauce with garlic, ginger and scallions. Serve immediately with steamed rice or noodles so the chicken retains its texture.",
-  "servings": "4 servings"
+  ]
 }
