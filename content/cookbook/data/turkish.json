@@ -25,7 +25,7 @@
     "category": "Turkish",
     "file": "data/turkish/iskender-kebab.json",
     "image": "/cookbook/images/turkish/iskender-kebab.webp",
-    "time": "1 hr 30 min, plus at least 2 hr marinating",
+    "time": "Marination: at least 2 hr (up to overnight); cooking time not specified",
     "difficulty": "Medium",
     "description": "A legendary Bursa specialty featuring thinly sliced seasoned lamb and beef over toasted pide, rich tomato sauce, silky garlic yogurt, and sizzling browned butter."
   },
@@ -55,7 +55,7 @@
     "category": "Turkish",
     "file": "data/turkish/kunefe.json",
     "image": "/cookbook/images/turkish/kunefe.webp",
-    "time": "45 min",
+    "time": "Cooking time not specified",
     "difficulty": "Medium",
     "description": "A spectacular Turkish dessert of crisp golden kadayıf pastry surrounding stretchy melted cheese, finished with fragrant syrup and premium pistachios."
   }
