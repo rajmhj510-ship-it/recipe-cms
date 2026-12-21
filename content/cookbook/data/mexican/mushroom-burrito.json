@@ -1,16 +1,98 @@
 {
-  "id":"622","title":"Mushroom Burrito","description":"A hearty vegetarian burrito filled with browned mixed mushrooms, sautéed peppers and zucchini, black beans, corn, warm spices, and fresh cilantro. Wrap in a soft flour tortilla and toast lightly for a crisp exterior.","category":"Mexican","time":"35 min","difficulty":"Easy","image":"assets/images/mexican/mushroom-burrito.jpg",
-  "ingredients":[
-    {"title":"For the Mushroom Filling","items":["500 g mixed mushrooms (cremini, shiitake, or oyster), sliced","1 medium onion, finely diced","2 garlic cloves, minced","1 red bell pepper, diced","1 small zucchini, diced","1 tbsp olive oil","1 tsp smoked paprika","1 tsp ground cumin","½ tsp chilli powder, or to taste","Salt and freshly ground black pepper, to taste","2 tbsp chopped fresh cilantro","1 tbsp fresh lime juice"]},
-    {"title":"Optional Add-ins","items":["1 cup cooked black beans, rinsed and drained","½ cup corn kernels","½ cup shredded Oaxaca, Monterey Jack, or queso fresco"]},
-    {"title":"For the Burritos","items":["4 large flour tortillas (25–30 cm / 10–12 inches)","Sour cream or Mexican crema, for serving","Salsa verde or salsa roja, for serving","1 ripe avocado, sliced or mashed"]}
+  "id": "622",
+  "title": "Mushroom Burrito",
+  "description": "A hearty vegetarian burrito filled with browned mixed mushrooms, sautéed peppers and zucchini, black beans, corn, warm spices, and fresh cilantro. Wrap in a soft flour tortilla and toast lightly for a crisp exterior.",
+  "category": "Mexican",
+  "time": "35 min",
+  "difficulty": "Easy",
+  "image": "assets/images/mexican/mushroom-burrito.jpg",
+  "ingredients": [
+    {
+      "title": "For the Mushroom Filling",
+      "items": [
+        "500 g mixed mushrooms (cremini, shiitake, or oyster), sliced",
+        "1 medium onion, finely diced",
+        "2 garlic cloves, minced",
+        "1 red bell pepper, diced",
+        "1 small zucchini, diced",
+        "1 tbsp olive oil",
+        "1 tsp smoked paprika",
+        "1 tsp ground cumin",
+        "½ tsp chilli powder, or to taste",
+        "Salt and freshly ground black pepper, to taste",
+        "2 tbsp chopped fresh cilantro",
+        "1 tbsp fresh lime juice"
+      ]
+    },
+    {
+      "title": "Optional Add-ins",
+      "items": [
+        "1 cup cooked black beans, rinsed and drained",
+        "½ cup corn kernels",
+        "½ cup shredded Oaxaca, Monterey Jack, or queso fresco"
+      ]
+    },
+    {
+      "title": "For the Burritos",
+      "items": [
+        "4 large flour tortillas (25–30 cm / 10–12 inches)",
+        "Sour cream or Mexican crema, for serving",
+        "Salsa verde or salsa roja, for serving",
+        "1 ripe avocado, sliced or mashed"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Brown the Mushrooms","steps":["Heat the olive oil in a large wide skillet over medium-high heat.","Add the mushrooms in batches if needed so they brown rather than steam.","Cook until their released moisture has evaporated and the mushrooms are golden, about 7–8 minutes."]},
-    {"title":"Cook the Vegetables and Season","steps":["Add the onion and bell pepper and cook for 3–4 minutes until softened.","Add the zucchini and cook for another 2–3 minutes.","Stir in the garlic, paprika, cumin, chilli powder, salt, and pepper. Cook for 30 seconds until fragrant.","Fold in the black beans and corn if using and heat through.","Remove from the heat and stir in the lime juice and cilantro."]},
-    {"title":"Assemble the Burritos","steps":["Warm the tortillas briefly in a dry skillet so they become pliable.","Place a portion of mushroom filling just below the centre of each tortilla.","Add cheese if using, avocado, and a little crema.","Fold the sides inward, then roll tightly from the bottom to form a burrito."]},
-    {"title":"Toast and Serve","steps":["Heat a clean dry skillet over medium heat.","Place each burrito seam-side down and toast for 1–2 minutes per side until lightly golden and sealed.","Cut in half if desired and serve with salsa, crema, and lime wedges."]}
+  "instruction": [
+    {
+      "title": "Brown the Mushrooms",
+      "steps": [
+        "Heat the olive oil in a large wide skillet over medium-high heat.",
+        "Add the mushrooms in batches if needed so they brown rather than steam.",
+        "Cook until their released moisture has evaporated and the mushrooms are golden, about 7–8 minutes."
+      ]
+    },
+    {
+      "title": "Cook the Vegetables and Season",
+      "steps": [
+        "Add the onion and bell pepper and cook for 3–4 minutes until softened.",
+        "Add the zucchini and cook for another 2–3 minutes.",
+        "Stir in the garlic, paprika, cumin, chilli powder, salt, and pepper. Cook for 30 seconds until fragrant.",
+        "Fold in the black beans and corn if using and heat through.",
+        "Remove from the heat and stir in the lime juice and cilantro."
+      ]
+    },
+    {
+      "title": "Assemble the Burritos",
+      "steps": [
+        "Warm the tortillas briefly in a dry skillet so they become pliable.",
+        "Place a portion of mushroom filling just below the centre of each tortilla.",
+        "Add cheese if using, avocado, and a little crema.",
+        "Fold the sides inward, then roll tightly from the bottom to form a burrito."
+      ]
+    },
+    {
+      "title": "Toast and Serve",
+      "steps": [
+        "Heat a clean dry skillet over medium heat.",
+        "Place each burrito seam-side down and toast for 1–2 minutes per side until lightly golden and sealed.",
+        "Cut in half if desired and serve with salsa, crema, and lime wedges."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve with salsa verde or roja, guacamole, and crema.","Pair with Mexican rice, black beans, or a fresh salad.","Garnish with extra cilantro and lime wedges."]},
-  "chefTips":["Use a mix of mushrooms for depth of flavour.","Brown mushrooms in batches and allow their moisture to evaporate before adding other vegetables.","Add lime juice and cilantro at the end to keep their flavours fresh.","Do not overfill the tortillas; a modest filling makes a tighter burrito.","Toast seam-side down first to help seal the wrap."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with salsa verde or roja, guacamole, and crema.",
+      "Pair with Mexican rice, black beans, or a fresh salad.",
+      "Garnish with extra cilantro and lime wedges."
+    ]
+  },
+  "chefTips": [
+    "Use a mix of mushrooms for depth of flavour.",
+    "Brown mushrooms in batches and allow their moisture to evaporate before adding other vegetables.",
+    "Add lime juice and cilantro at the end to keep their flavours fresh.",
+    "Do not overfill the tortillas; a modest filling makes a tighter burrito.",
+    "Toast seam-side down first to help seal the wrap."
+  ],
+  "yield": "4 burritos"
 }
