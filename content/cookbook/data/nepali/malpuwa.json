@@ -2,10 +2,11 @@
   "id": 706,
   "title": "Malpuwa",
   "category": "Nepali",
-  "image": "nepali/malpuwa.jpg",
+  "description": "Malpuwa are soft-centred, lightly crisp-edged fried pancakes popular across parts of South Asia, including Nepal. This home-style version uses flour, semolina, milk, fennel and cardamom, then briefly dips the pancakes in fragrant sugar syrup. Thickness and sweetness can be adjusted to taste; serve warm, with rabri or chopped nuts if desired.",
   "time": "1 hr",
   "difficulty": "Medium",
   "servings": 6,
+  "image": "nepali/malpuwa.jpg",
   "ingredients": [
     {
       "title": "For the Batter",
@@ -93,6 +94,5 @@
     "Fry over moderate heat. If the pancakes brown before the centres set, reduce the heat.",
     "For crispier edges, use a slightly thinner batter and pour smaller portions; for softer malpuwa, keep the batter thicker.",
     "Dip briefly in warm syrup so the pancakes are coated without becoming waterlogged."
-  ],
-  "description": "Malpuwa are soft-centred, lightly crisp-edged fried pancakes popular across parts of South Asia, including Nepal. This home-style version uses flour, semolina, milk, fennel and cardamom, then briefly dips the pancakes in fragrant sugar syrup. Thickness and sweetness can be adjusted to taste; serve warm, with rabri or chopped nuts if desired."
+  ]
 }
