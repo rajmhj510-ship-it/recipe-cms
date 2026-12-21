@@ -30,3 +30,13 @@ No recipe JSON values were changed during this yield-only review. Add serving me
 ## Limits
 
 This is a focused yield review, not a claim that every culinary, provenance, food-safety, or image-rights dimension has been independently verified for these 11 recipes.
+
+
+## Additional method and terminology review
+
+A subsequent file-by-file pass covered all 22 Arabic recipe records and found two clear internal consistency issues, both corrected in the source JSON:
+
+- `mansaf.json`: the ingredient list included warm water to dissolve dried jameed, but the method did not tell the cook to use it. The method now specifies soaking/dissolving dried jameed in that measured water and omitting it when using Greek yogurt.
+- `labneh.json`: a chef tip described refrigeration during straining as necessary for "safe fermentation". Labneh is strained yogurt, not a fermentation step in this recipe; the wording now correctly says refrigeration is for food safety and texture.
+
+The 11 missing yields remain blank. This additional pass is a consistency review, not a complete independent verification of regional authenticity, every quantity, image rights, or all food-safety dimensions.
