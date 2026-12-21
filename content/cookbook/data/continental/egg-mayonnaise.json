@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "30 min",
   "difficulty": "Easy",
+  "servings": "4 servings",
   "image": "assets/images/continental/egg-mayonnaise.jpg",
   "ingredients": [
     {
@@ -85,6 +86,5 @@
     "Use pasteurized egg yolks for homemade mayonnaise because the yolks are not cooked.",
     "Add oil slowly at the beginning to help the mayonnaise emulsify without splitting.",
     "Keep the finished mayonnaise and assembled eggs refrigerated until serving."
-  ],
-  "servings": "4 servings"
+  ]
 }
