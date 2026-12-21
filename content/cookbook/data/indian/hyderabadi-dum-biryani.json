@@ -1,10 +1,12 @@
 {
   "id": 488,
   "title": "Hyderabadi Dum Biryani (Chicken)",
+  "description": "Hyderabadi Chicken Dum Biryani layers yogurt-marinated chicken with partially cooked basmati rice, fried onions, fresh mint, coriander and saffron milk. The tightly sealed pot finishes over very low heat so the chicken cooks through and the rice absorbs the aromatic spices.",
   "category": "Indian",
-  "image": "assets/images/indian/hyderabadi-dum-biryani.jpg",
-  "servings": "4–5 servings",
   "time": "Prep: 40 min | Marination: 2 hr or overnight | Cooking: about 60–75 min",
+  "difficulty": "Medium",
+  "servings": "4–5 servings",
+  "image": "assets/images/indian/hyderabadi-dum-biryani.jpg",
   "ingredients": [
     {
       "title": "For the Chicken Marinade",
@@ -114,7 +116,5 @@
     "Slow-cook (dum) gently; avoid lifting the lid too early.",
     "Saffron soaked in warm milk gives authentic aroma and color.",
     "Dum time is an estimate, not a doneness guarantee. Verify the thickest chicken pieces reach 74°C and the rice is fully cooked before serving."
-  ],
-  "difficulty": "Medium",
-  "description": "Hyderabadi Chicken Dum Biryani layers yogurt-marinated chicken with partially cooked basmati rice, fried onions, fresh mint, coriander and saffron milk. The tightly sealed pot finishes over very low heat so the chicken cooks through and the rice absorbs the aromatic spices."
+  ]
 }
