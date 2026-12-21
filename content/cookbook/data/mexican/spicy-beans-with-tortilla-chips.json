@@ -5,6 +5,7 @@
   "category": "Mexican",
   "time": "35 min",
   "difficulty": "Easy",
+  "servings": "4 appetizer servings",
   "image": "assets/images/mexican/spicy-beans-with-tortilla-chips.jpg",
   "ingredients": [
     {
@@ -89,6 +90,5 @@
     "Mash only some of the beans to keep a mix of creamy and whole textures.",
     "Adjust jalapeño and chipotle to your preferred heat level.",
     "Keep the chips separate from the beans until serving so they do not become soggy."
-  ],
-  "servings": "4 appetizer servings"
+  ]
 }
