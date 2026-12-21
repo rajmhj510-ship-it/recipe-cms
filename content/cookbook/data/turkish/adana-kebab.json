@@ -1,10 +1,11 @@
 {
   "id": 3004,
   "title": "Adana Kebab",
-  "category": "Turkish",
   "description": "A legendary charcoal-grilled kebab from southern Turkey made with finely minced lamb, traditional pepper, paprika, and tail fat for an intensely juicy and smoky finish.",
+  "category": "Turkish",
   "time": "1 hr 30 min",
   "difficulty": "Medium",
+  "servings": "4 kebabs (4 servings)",
   "image": "/cookbook/images/turkish/adana-kebab.webp",
   "ingredients": [
     {
@@ -100,6 +101,5 @@
     "Shape the kebabs evenly so they cook at the same rate.",
     "Use an instant-read thermometer to verify the centre of the thickest kebab reaches 71°C (160°F).",
     "Serve immediately while the kebab is smoky and juicy."
-  ],
-  "servings": "4 kebabs (4 servings)"
+  ]
 }
