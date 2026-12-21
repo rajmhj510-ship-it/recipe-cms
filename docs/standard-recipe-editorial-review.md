@@ -32,6 +32,22 @@ A recipe is not a PASS merely because it parses, has an image, or has non-empty 
 | Image and rights | Does the image depict this dish? Is it a local asset? Are provenance and usage rights known? | Unrelated image, placeholder, or unlicensed asset |
 | Editorial quality | Is language clear, concise, consistent and free of unexplained jargon? | Ambiguous instructions that prevent safe/reliable execution |
 
+## Content and JSON formatting conventions
+
+Apply these conventions consistently to every recipe record:
+
+- Serialize JSON as UTF-8, two-space indentation, and exactly one trailing newline. Preserve Unicode characters; do not escape them unnecessarily.
+- Keep the established top-level recipe fields and the `ingredients` and `instruction` arrays. Each section must have a descriptive `title` and an array of non-empty strings in `items` or `steps`, respectively.
+- Use descriptive section titles without leading step numbers (such as `Step 1 –` or `1.`) and without a trailing colon. Array order already defines the sequence.
+- Use one instruction step per `steps` entry. Do not place multiple numbered steps, bullet lists, or newline-separated substeps inside one string. Keep each step as a clear, complete instruction.
+- Use quantity-first ingredient formatting whenever a measurable amount is supplied (for example, `½ lime, juiced` or `1 tbsp ginger, grated`). Put optionality and preparation notes after the ingredient amount/name, not before the quantity.
+- For unmeasured ingredients, use clear descriptions such as `Salt, to taste`, `Water as needed`, or `Fresh coriander, for garnish`.
+- Use consistent spelling, unit symbols, spacing, temperature notation, and punctuation within each recipe. Do not change a quantity or method merely to make formatting uniform.
+- Ingredient section headings should be descriptive and should not end with a colon. Do not use duplicate generic section headings when a descriptive heading is available.
+- Keep non-ingredient information (for example, frying temperatures, equipment, and serving notes) in the appropriate instruction or metadata field rather than disguising it as an ingredient.
+
+These are presentation rules, not permission to infer missing quantities, yields, timings, or techniques.
+
 ## Evidence rules
 
 1. Prefer authoritative culinary references, established cookbooks, recognized culinary institutions, and well-documented regional sources.
