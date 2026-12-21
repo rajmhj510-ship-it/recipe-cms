@@ -1,10 +1,11 @@
 {
   "id": 3005,
   "title": "Pistachio Baklava",
-  "category": "Turkish",
   "description": "An exquisite Turkish pastry made with delicate layers of filo, premium pistachios, clarified butter, and fragrant syrup, baked until deeply golden and irresistibly crisp.",
+  "category": "Turkish",
   "time": "5 hr 45 min (includes at least 4 hr resting)",
   "difficulty": "Medium",
+  "servings": "About 24 pieces",
   "image": "assets/images/turkish/baklava.jpg",
   "ingredients": [
     {
@@ -92,6 +93,5 @@
     "Allow several hours of resting time for the syrup to distribute properly.",
     "Premium pistachios make a major difference in flavor and appearance.",
     "Bake until deeply golden; pale baklava will lack the desired caramelized flavor."
-  ],
-  "servings": "About 24 pieces"
+  ]
 }
