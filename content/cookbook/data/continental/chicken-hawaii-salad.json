@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Easy",
+  "servings": "2–3 servings",
   "image": "assets/images/continental/chicken-hawaii-salad.jpg",
   "ingredients": [
     {
@@ -88,6 +89,5 @@
     "Dry lettuce and vegetables well; excess water dilutes the dressing.",
     "Cook chicken to 74°C (165°F), then cool it promptly before adding it to a cold salad.",
     "Keep the prepared salad refrigerated and do not leave it at room temperature for more than 2 hours."
-  ],
-  "servings": "2–3 servings"
+  ]
 }
