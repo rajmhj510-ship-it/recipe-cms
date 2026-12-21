@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "2 hr 45 min, including 2 hr marinating",
   "difficulty": "Medium",
+  "servings": "4 servings",
   "image": "assets/images/continental/grilled-chicken-with-tuscan-potatoes-buttered-vegetables-&-chicken-jus.jpg",
   "ingredients": [
     {
@@ -121,6 +122,5 @@
     "Marinate chicken in the refrigerator and discard any marinade that has touched raw chicken.",
     "Reduce the jus gently and whisk in cold butter off the heat for a glossy finish.",
     "Use a thermometer to confirm 74°C (165°F) in the thickest part of each chicken breast."
-  ],
-  "servings": "4 servings"
+  ]
 }
