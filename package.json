@@ -32,7 +32,9 @@
     "cookbook:import": "node --experimental-strip-types scripts/import-recipes.ts --apply",
     "cookbook:import:dry-run": "node --experimental-strip-types scripts/import-recipes.ts",
     "test:admin-auth-security": "node --experimental-strip-types scripts/test-admin-auth-security.mjs",
-    "test:canonical-recipes": "node --experimental-strip-types scripts/test-canonical-recipes.mjs"
+    "test:canonical-recipes": "node --experimental-strip-types scripts/test-canonical-recipes.mjs",
+    "cookbook:audit-source-identities": "node scripts/audit-production-recipe-identities.mjs",
+    "test:recipe-source-identity-audit": "node scripts/test-recipe-source-identity-audit.mjs"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",
