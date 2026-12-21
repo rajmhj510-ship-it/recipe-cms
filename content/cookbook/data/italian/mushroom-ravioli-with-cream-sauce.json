@@ -5,6 +5,7 @@
   "category": "Italian",
   "time": "1 hr 30 min",
   "difficulty": "Hard",
+  "servings": "3–4 servings",
   "image": "assets/images/italian/mushroom-ravioli-with-cream-sauce.jpg",
   "ingredients": [
     {
@@ -113,6 +114,5 @@
     "Roll the pasta thinly and press out trapped air to help prevent ravioli from opening during cooking.",
     "Do not overfill the ravioli; a small teaspoon of filling is usually enough.",
     "Cook in batches and avoid a vigorous boil that can break the seams."
-  ],
-  "servings": "3–4 servings"
+  ]
 }
