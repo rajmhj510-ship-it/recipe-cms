@@ -1,11 +1,12 @@
 {
   "id": 432,
   "title": "Rava Kesari",
+  "description": "A South Indian semolina dessert cooked with ghee and sugar, then scented with cardamom and saffron. Cashews and raisins add texture to this soft, glossy sweet.",
   "category": "Indian",
-  "image": "assets/images/indian/rava-kesari.jpg",
   "time": "30 min",
   "difficulty": "Easy",
   "servings": 5,
+  "image": "assets/images/indian/rava-kesari.jpg",
   "ingredients": [
     {
       "title": "Ingredients",
@@ -67,6 +68,5 @@
     "Texture: Ensure the rava is roasted perfectly—no shortcuts. This prevents stickiness and ensures a melt-in-mouth feel.",
     "Aromatic Layering: Saffron + cardamom create a luxurious aroma. A drop of rose water can be added for a subtle floral note.",
     "Serving Style: Mold the kesari into small domes using a katori (bowl), garnish with 2 cashews on top, and brush lightly with melted ghee for shine."
-  ],
-  "description": "A South Indian semolina dessert cooked with ghee and sugar, then scented with cardamom and saffron. Cashews and raisins add texture to this soft, glossy sweet."
+  ]
 }
