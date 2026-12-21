@@ -417,6 +417,76 @@ try {
   );
   assert.equal(renamedSlug.rows[0].total, 0);
   console.log("PASS: changed source title with the same GitHub ID does not create a duplicate.");
+
+  // Older database rows can have a legacy slug that differs from the
+  // importer's current Unicode-normalized slug. A unique exact title is a
+  // safe identity fallback; the existing slug and editor content stay intact.
+  await client.query(
+    'INSERT INTO "Recipe" (title, slug, "updatedAt") VALUES ($1, $2, CURRENT_TIMESTAMP)',
+    ["Béchamel Sauce (White Sauce)", "legacy-bechamel-slug"],
+  );
+  const legacyTitleFixture = {
+    id: 900005,
+    title: "Béchamel Sauce (White Sauce)",
+    category: "Continental",
+    ingredients: [{ title: "Ingredients", items: ["1 test ingredient"] }],
+    instruction: [{ title: "Instructions", steps: ["Cook the test recipe."] }],
+  };
+  writeFileSync(
+    path.join(fixtureDir, "legacy-bechamel-match.json"),
+    JSON.stringify(legacyTitleFixture, null, 2),
+  );
+  const legacyTitleDryRun = runImporter();
+  assert.equal(legacyTitleDryRun.status, 0, legacyTitleDryRun.output);
+  assert.match(legacyTitleDryRun.output, /Source ID links planned: 1/);
+  const beforeLegacyLink = await client.query(
+    'SELECT "githubId", slug FROM "Recipe" WHERE title = $1',
+    [legacyTitleFixture.title],
+  );
+  assert.deepEqual(beforeLegacyLink.rows, [
+    { githubId: null, slug: "legacy-bechamel-slug" },
+  ]);
+  const legacyTitleApply = runImporter(["--apply"]);
+  assert.equal(legacyTitleApply.status, 0, legacyTitleApply.output);
+  assert.match(legacyTitleApply.output, /Existing source IDs linked: 1/);
+  const afterLegacyLink = await client.query(
+    'SELECT "githubId", slug FROM "Recipe" WHERE title = $1',
+    [legacyTitleFixture.title],
+  );
+  assert.deepEqual(afterLegacyLink.rows, [
+    { githubId: legacyTitleFixture.id, slug: "legacy-bechamel-slug" },
+  ]);
+  console.log("PASS: unique exact-title fallback links legacy Unicode slugs without creating a duplicate or changing the slug.");
+
+  // Duplicate legacy titles are deliberately not guessed or merged.
+  await client.query(
+    'INSERT INTO "Recipe" (title, slug, "updatedAt") VALUES ($1, $2, CURRENT_TIMESTAMP), ($1, $3, CURRENT_TIMESTAMP)',
+    ["Ambiguous Import Match", "ambiguous-import-match-a", "ambiguous-import-match-b"],
+  );
+  const ambiguousFixture = {
+    id: 900006,
+    title: "Ambiguous Import Match",
+    category: "Test",
+    ingredients: [{ title: "Ingredients", items: ["1 test ingredient"] }],
+    instruction: [{ title: "Instructions", steps: ["Cook the test recipe."] }],
+  };
+  writeFileSync(
+    path.join(fixtureDir, "ambiguous-import-match.json"),
+    JSON.stringify(ambiguousFixture, null, 2),
+  );
+  const ambiguousDryRun = runImporter();
+  assert.equal(ambiguousDryRun.status, 0, ambiguousDryRun.output);
+  assert.match(ambiguousDryRun.output, /Ambiguous legacy title match; manual review required: Ambiguous Import Match/);
+  const ambiguousApply = runImporter(["--apply"]);
+  assert.equal(ambiguousApply.status, 0, ambiguousApply.output);
+  assert.match(ambiguousApply.output, /Ambiguous legacy title match; manual review required: Ambiguous Import Match/);
+  const ambiguousRows = await client.query(
+    'SELECT COUNT(*)::int AS total, COUNT("githubId")::int AS linked FROM "Recipe" WHERE title = $1',
+    [ambiguousFixture.title],
+  );
+  assert.deepEqual(ambiguousRows.rows[0], { total: 2, linked: 0 });
+  console.log("PASS: ambiguous legacy title matches are skipped without adding or linking records.");
+
   console.log("All cookbook importer integration tests passed.");
 } finally {
   await client.end().catch(() => {});
