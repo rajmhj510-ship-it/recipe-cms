@@ -4,7 +4,19 @@ Source: `content/cookbook/data/<cuisine>/<recipe>.json` on `main`.
 
 Audit checks: ingredient quantity/order/unit formatting; ingredient-to-method alignment; yield/servings; timing and temperature; substitutions and optional items; food safety; metadata and serving notes. A file is marked complete only after its full ingredient list and instructions have been reviewed. Corrections are tracked through Git history.
 
-Inventory snapshot: 365 recipe JSON files (reconciled against the current GitHub tree on 2026-12-21). This is a live checklist; update statuses as each file is fully reviewed.
+Inventory snapshot: 365 recipe JSON files (reconciled against the current GitHub tree on 2026-12-21).
+
+## Yield follow-up records
+
+The automated editorial audit identified 43 recipes without supplied serving/yield metadata. These values are intentionally not guessed. Focused review records document the currently reviewed groups:
+
+- [Arabic yield review](arabic-cookbook-yield-review-2026-12-21.md): 11 records.
+- [Chinese editorial audit](chinese-cookbook-editorial-audit-2026-12-21.md): 1 record.
+- [Indian yield review](indian-cookbook-yield-review-2026-12-21.md): 24 records.
+- [Nepali editorial audit](nepali-cookbook-editorial-audit-2026-12-21.md): 7 records.
+
+Total: 43 records. No servings were added without an explicit recipe yield or reliable supporting source.
+ This is a live checklist; update statuses as each file is fully reviewed.
 
 ## American (1)
 
