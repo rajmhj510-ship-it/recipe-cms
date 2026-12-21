@@ -1,0 +1,68 @@
+{
+  "id": 709,
+  "title": "Traditional Newari Yomari",
+  "category": "Nepali",
+  "description": "A traditional Newari steamed rice-flour dumpling shaped by hand and filled with a sweet mixture of chaku-style molasses, roasted sesame, coconut and khuwa.",
+  "time": "15–20 min steaming (preparation time not specified)",
+  "difficulty": "Medium",
+  "image": "images/nepali/yomari.png",
+  "ingredients": [
+    {
+      "title": "For the Dough",
+      "items": [
+        "600 g rice flour",
+        "1 cup boiled water (add gradually as needed)",
+        "1 tsp oil"
+      ]
+    },
+    {
+      "title": "For the Filling",
+      "items": [
+        "100 g blackstrap molasses",
+        "2 tbsp roasted sesame seeds, crushed",
+        "1 tbsp grated coconut",
+        "100 g khuwa",
+        "A little water, as needed to melt the molasses"
+      ]
+    }
+  ],
+  "instruction": [
+    {
+      "title": "Prepare the Filling",
+      "steps": [
+        "Put the molasses in a pan with a little water and heat until melted.",
+        "Stir in the crushed roasted sesame seeds and grated coconut.",
+        "Remove from the heat and mix in the khuwa until combined. Set the filling aside to cool."
+      ]
+    },
+    {
+      "title": "Make the Dough",
+      "steps": [
+        "Place the rice flour in a bowl and mix in the oil.",
+        "Gradually add the boiled water, mixing carefully, until a workable dough forms.",
+        "Cover the dough and let it rest for 5 minutes."
+      ]
+    },
+    {
+      "title": "Shape the Yomari",
+      "steps": [
+        "Take a portion of dough and shape it into a smooth ball.",
+        "Form it into a cone-like shell, keeping the walls even and leaving an opening for the filling.",
+        "Spoon the filling into the centre and carefully pinch and seal the top, shaping the dumpling into the traditional pointed, conch-like form."
+      ]
+    },
+    {
+      "title": "Steam",
+      "steps": [
+        "Arrange the shaped yomari in a steamer, leaving space between them.",
+        "Steam for 15–20 minutes, or until the rice-flour dough is cooked through.",
+        "Serve warm."
+      ]
+    }
+  ],
+  "chefTips": [
+    "Add the boiled water gradually; the dough should be pliable enough to shape without cracking.",
+    "Let the filling cool before shaping so it is easier to handle.",
+    "Seal the top carefully so the filling stays inside during steaming."
+  ]
+}

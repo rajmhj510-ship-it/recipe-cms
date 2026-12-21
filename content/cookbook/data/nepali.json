@@ -78,5 +78,25 @@
     "description": "Mustang-style spiced potatoes tossed with mustard oil, garlic, ginger, dried chilies and timur, then pan-crisped and finished with lemon and herbs.",
     "time": "40 min",
     "difficulty": "Easy"
+  },
+  {
+    "id": 709,
+    "title": "Traditional Newari Yomari",
+    "category": "Nepali",
+    "file": "data/nepali/yomari.json",
+    "image": "images/nepali/yomari.png",
+    "description": "A traditional Newari steamed rice-flour dumpling filled with sweet molasses, sesame, coconut and khuwa.",
+    "time": "15–20 min steaming (preparation time not specified)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 710,
+    "title": "Newari Bara (Wo)",
+    "category": "Nepali",
+    "file": "data/nepali/bara.json",
+    "image": "images/nepali/bara.png",
+    "description": "A savoury Newari pancake made from split black-lentil flour, ginger and asafoetida, cooked on an oiled pan.",
+    "time": "1 hr resting, plus preparation and cooking",
+    "difficulty": "Medium"
   }
 ]

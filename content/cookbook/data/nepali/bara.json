@@ -1,0 +1,59 @@
+{
+  "id": 710,
+  "title": "Newari Bara (Wo)",
+  "category": "Nepali",
+  "description": "A traditional Newari savoury pancake made from split black-lentil flour, ginger and asafoetida, shaped into thick rounds and cooked on a hot, oiled iron pan.",
+  "time": "1 hr resting, plus preparation and cooking",
+  "difficulty": "Medium",
+  "image": "images/nepali/bara.png",
+  "ingredients": [
+    {
+      "title": "For the Bara Batter",
+      "items": [
+        "500 g split black lentil flour",
+        "1 tbsp ginger juice or ginger paste",
+        "½ tsp asafoetida",
+        "Salt, to taste",
+        "Warm water, as needed to make a dough"
+      ]
+    },
+    {
+      "title": "For Cooking",
+      "items": [
+        "Mustard oil, for greasing the pan"
+      ]
+    }
+  ],
+  "instruction": [
+    {
+      "title": "Mix and Rest",
+      "steps": [
+        "Combine the split black lentil flour, ginger juice or paste, salt and asafoetida in a bowl.",
+        "Gradually add warm water and knead until a smooth, workable dough forms.",
+        "Cover with a wet cloth and leave to rest for 1 hour."
+      ]
+    },
+    {
+      "title": "Shape the Bara",
+      "steps": [
+        "Heat an iron pan or griddle and lightly grease it with mustard oil.",
+        "Take a portion of dough weighing approximately 60 g.",
+        "Shape it into a round patty about 3 inches wide and 1 cm thick."
+      ]
+    },
+    {
+      "title": "Cook",
+      "steps": [
+        "Place the patty on the hot, oiled pan.",
+        "Cook until the underside is golden, then turn and cook the other side until golden and cooked through.",
+        "Repeat with the remaining dough, lightly oiling the pan as needed.",
+        "Serve warm."
+      ]
+    }
+  ],
+  "chefTips": [
+    "Add warm water gradually so the mixture remains firm enough to shape into patties.",
+    "Keep the patties close to the stated 1 cm thickness so they cook through evenly.",
+    "The traditional recipe suggests serving Bara with Timmure Golbhenda."
+  ]
+}
