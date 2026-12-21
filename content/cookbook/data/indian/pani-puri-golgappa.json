@@ -1,11 +1,12 @@
 {
   "id": 430,
   "title": "Pani Puri (Golgappa)",
+  "description": "Pani puri, also called golgappa, is a popular Indian street snack of crisp hollow puris filled with spiced potato or chickpeas and dipped in tangy, mint-coriander water. Prepare the fillings and chilled pani ahead, then assemble each puri just before eating so the shells stay crisp.",
   "category": "Indian",
-  "image": "assets/images/indian/pani-puri-golgappa.jpg",
   "time": "1 hr 30 min",
   "difficulty": "Medium",
   "servings": 4,
+  "image": "assets/images/indian/pani-puri-golgappa.jpg",
   "ingredients": [
     {
       "title": "Puri (Crispy Shells)",
@@ -113,6 +114,5 @@
     "Cool puris completely before storing airtight. Fill only at the moment of serving.",
     "Balance tang, spice, and sweetness for restaurant-level finesse.",
     "Cook sprouts thoroughly for a safer home preparation, and keep all cooked fillings refrigerated until service."
-  ],
-  "description": "Pani puri, also called golgappa, is a popular Indian street snack of crisp hollow puris filled with spiced potato or chickpeas and dipped in tangy, mint-coriander water. Prepare the fillings and chilled pani ahead, then assemble each puri just before eating so the shells stay crisp."
+  ]
 }
