@@ -1,13 +1,77 @@
 {
-  "id":"606","title":"Flour Tortillas (Soft & Chewy)","description":"Soft, pliable flour tortillas made with flour, lard or shortening, warm water, and a little salt. Resting the dough relaxes the gluten so each tortilla rolls thinly and cooks tender with light golden spots on a hot comal.","category":"Mexican","time":"70 min","difficulty":"Easy","image":"assets/images/mexican/flour-tortillas.jpg",
-  "ingredients":[{"title":"For the Tortilla Dough","items":["500 g all-purpose flour","10 g fine sea salt (about 2 tsp)","7 g baking powder (about 2 tsp), optional","75 g lard or vegetable shortening","300 ml warm water, about 40–45°C (104–113°F)"]}],
-  "instruction":[
-    {"title":"Mix the Dough","steps":["Whisk together the flour, salt, and baking powder if using.","Add the lard and rub it into the flour with your fingertips until evenly distributed and the mixture resembles coarse crumbs.","Gradually add the warm water, mixing until a soft dough forms."]},
-    {"title":"Knead and Rest","steps":["Turn the dough onto a clean surface and knead for about 4–6 minutes until smooth and elastic. Avoid over-kneading.","Cover with a clean damp towel or wrap and rest for 30 minutes at room temperature."]},
-    {"title":"Divide and Rest Again","steps":["Divide the dough into 12 equal portions, about 70–75 g each.","Shape into smooth balls, cover, and rest for another 15–20 minutes so they roll without shrinking."]},
-    {"title":"Roll the Tortillas","steps":["On a lightly floured surface, roll each ball into a thin circle about 20–23 cm (8–9 inches) wide and 1–2 mm thick.","Rotate the dough as you roll to keep the shape even. Keep unused balls covered."]},
-    {"title":"Cook on a Comal","steps":["Heat a dry cast-iron skillet or comal over medium-high heat until hot.","Cook one tortilla for about 30–45 seconds until bubbles form and light brown spots appear.","Flip and cook for another 20–30 seconds. Avoid overcooking, which makes tortillas dry and brittle.","Stack cooked tortillas in a clean towel to keep them warm and pliable."]}
+  "id": "606",
+  "title": "Flour Tortillas (Soft & Chewy)",
+  "description": "Soft, pliable flour tortillas made with flour, lard or shortening, warm water, and a little salt. Resting the dough relaxes the gluten so each tortilla rolls thinly and cooks tender with light golden spots on a hot comal.",
+  "category": "Mexican",
+  "time": "70 min",
+  "difficulty": "Easy",
+  "image": "assets/images/mexican/flour-tortillas.jpg",
+  "ingredients": [
+    {
+      "title": "For the Tortilla Dough",
+      "items": [
+        "500 g all-purpose flour",
+        "10 g fine sea salt (about 2 tsp)",
+        "7 g baking powder (about 2 tsp), optional",
+        "75 g lard or vegetable shortening",
+        "300 ml warm water, about 40–45°C (104–113°F)"
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve warm with tacos, burritos, fajitas, quesadillas, or wraps.","Pair with grilled meats, beans, rice, or Mexican stews.","Brush lightly with butter if serving as a simple side."]},
-  "chefTips":["Lard gives a traditional flavour and tender texture; vegetable shortening is a neutral substitute.","Baking powder is optional; omit it for a simpler, more traditional flour tortilla.","A slightly soft dough makes more pliable tortillas, but it should not stick heavily to your hands.","Resting the dough twice makes it easier to roll thinly without springing back.","Reheat briefly on a hot skillet; keep covered in a towel so the tortillas do not dry out."]
+  "instruction": [
+    {
+      "title": "Mix the Dough",
+      "steps": [
+        "Whisk together the flour, salt, and baking powder if using.",
+        "Add the lard and rub it into the flour with your fingertips until evenly distributed and the mixture resembles coarse crumbs.",
+        "Gradually add the warm water, mixing until a soft dough forms."
+      ]
+    },
+    {
+      "title": "Knead and Rest",
+      "steps": [
+        "Turn the dough onto a clean surface and knead for about 4–6 minutes until smooth and elastic. Avoid over-kneading.",
+        "Cover with a clean damp towel or wrap and rest for 30 minutes at room temperature."
+      ]
+    },
+    {
+      "title": "Divide and Rest Again",
+      "steps": [
+        "Divide the dough into 12 equal portions, about 70–75 g each.",
+        "Shape into smooth balls, cover, and rest for another 15–20 minutes so they roll without shrinking."
+      ]
+    },
+    {
+      "title": "Roll the Tortillas",
+      "steps": [
+        "On a lightly floured surface, roll each ball into a thin circle about 20–23 cm (8–9 inches) wide and 1–2 mm thick.",
+        "Rotate the dough as you roll to keep the shape even. Keep unused balls covered."
+      ]
+    },
+    {
+      "title": "Cook on a Comal",
+      "steps": [
+        "Heat a dry cast-iron skillet or comal over medium-high heat until hot.",
+        "Cook one tortilla for about 30–45 seconds until bubbles form and light brown spots appear.",
+        "Flip and cook for another 20–30 seconds. Avoid overcooking, which makes tortillas dry and brittle.",
+        "Stack cooked tortillas in a clean towel to keep them warm and pliable."
+      ]
+    }
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve warm with tacos, burritos, fajitas, quesadillas, or wraps.",
+      "Pair with grilled meats, beans, rice, or Mexican stews.",
+      "Brush lightly with butter if serving as a simple side."
+    ]
+  },
+  "chefTips": [
+    "Lard gives a traditional flavour and tender texture; vegetable shortening is a neutral substitute.",
+    "Baking powder is optional; omit it for a simpler, more traditional flour tortilla.",
+    "A slightly soft dough makes more pliable tortillas, but it should not stick heavily to your hands.",
+    "Resting the dough twice makes it easier to roll thinly without springing back.",
+    "Reheat briefly on a hot skillet; keep covered in a towel so the tortillas do not dry out."
+  ],
+  "yield": "12 tortillas, about 20–23 cm each"
 }
