@@ -86,12 +86,12 @@
       "Fresh coconut chutney",
       "Tomato chutney"
     ],
-    "Side Dish": [
-      "Hot South Indian vegetable sambar"
-    ],
     "Restaurant Style": [
       "Serve immediately while crisp with chutneys and sambar.",
       "Brush the dosa lightly with butter or ghee before serving for extra richness."
+    ],
+    "Side Dish": [
+      "Hot South Indian vegetable sambar"
     ]
   },
   "chefTips": [
