@@ -535,7 +535,8 @@
     "image": "assets/images/continental/cornflakes-coated-chicken.jpg",
     "description": "Crispy chicken breast coated with crunchy cornflakes and served with garlic aioli and fresh greens.",
     "time": "55 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 352,
@@ -545,7 +546,8 @@
     "image": "assets/images/continental/steam-fish-with-hollandaise-sauce.jpg",
     "description": "Delicately steamed white fish served with silky Hollandaise sauce and seasonal vegetables for an elegant continental seafood dish.",
     "time": "40 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "2 servings"
   },
   {
     "id": 353,
@@ -555,7 +557,8 @@
     "image": "assets/images/continental/grilled-eggplant-salad.jpg",
     "description": "Fresh grilled eggplant salad with vegetables, feta cheese, and chef's vinaigrette.",
     "time": "40 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 354,
@@ -565,7 +568,8 @@
     "image": "assets/images/continental/french-onion-soup.jpg",
     "description": "Classic French onion soup topped with toasted baguette and melted Gruyère cheese.",
     "time": "1 hr 30 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 servings"
   },
   {
     "id": 355,
@@ -575,7 +579,8 @@
     "image": "assets/images/continental/fish-florentine.jpg",
     "description": "Pan-seared white fish served over creamy Florentine spinach and baked with Mornay sauce.",
     "time": "45 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 servings"
   },
   {
     "id": 356,
@@ -585,7 +590,8 @@
     "image": "assets/images/continental/poached-fish-florentine.jpg",
     "description": "Delicately poached white fish served on Florentine spinach with rich Mornay sauce.",
     "time": "55 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 servings"
   },
   {
     "id": 357,
@@ -595,7 +601,8 @@
     "image": "assets/images/continental/court-bouillon (for poaching fish).jpg",
     "description": "Classic aromatic poaching liquid for fish made with white wine, vegetables, herbs, and spices.",
     "time": "30 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "About 1 litre before poaching"
   },
   {
     "id": 358,
@@ -605,7 +612,8 @@
     "image": "assets/images/continental/fried-ravioli.jpg",
     "description": "Breaded and deep-fried ravioli served with roasted tomato coulis or truffle aioli.",
     "time": "1 hr 10 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 servings"
   },
   {
     "id": 360,
