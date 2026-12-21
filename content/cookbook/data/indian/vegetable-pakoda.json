@@ -1,11 +1,12 @@
 {
   "id": 413,
   "title": "Vegetable Pakoda (Cabbage, Cauliflower & Carrot)",
+  "description": "Restaurant-style vegetable pakoda are crisp Indian fritters made with chickpea flour, rice flour, onion, carrot, cabbage, cauliflower and warming spices. A thick, lightly seasoned batter clings to the vegetables before they are fried in small batches until golden and crisp. An optional dusting of chaat masala adds a tangy finish.",
   "category": "Indian",
-  "image": "assets/images/indian/vegetable-pakoda.jpg",
   "time": "35 min",
   "difficulty": "Easy",
   "servings": "About 18–22 medium pakodas (4 servings)",
+  "image": "assets/images/indian/vegetable-pakoda.jpg",
   "ingredients": [
     {
       "title": "For the Batter",
@@ -95,6 +96,5 @@
     "Fry in small batches so the oil temperature does not drop sharply.",
     "Irregular, loosely dropped portions develop crisp edges.",
     "Serve immediately for the best texture."
-  ],
-  "description": "Restaurant-style vegetable pakoda are crisp Indian fritters made with chickpea flour, rice flour, onion, carrot, cabbage, cauliflower and warming spices. A thick, lightly seasoned batter clings to the vegetables before they are fried in small batches until golden and crisp. An optional dusting of chaat masala adds a tangy finish."
+  ]
 }
