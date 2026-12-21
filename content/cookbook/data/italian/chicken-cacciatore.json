@@ -1,17 +1,109 @@
 {
-  "id":901,"title":"Chicken Cacciatore (Hunter-Style Chicken)","description":"Bone-in chicken pieces are browned and slowly braised in a rustic tomato and white-wine sauce with onion, carrot, celery, peppers, herbs, olives, and capers. Serve with polenta, pasta, or crusty bread to enjoy the rich sauce.","category":"Italian","time":"1 hr 20 min","difficulty":"Medium","image":"assets/images/italian/chicken-cacciatore.jpg",
-  "ingredients":[
-    {"title":"For the Chicken","items":["4 bone-in, skin-on chicken thighs","2 bone-in, skin-on chicken drumsticks","Salt and freshly ground black pepper","2 tbsp olive oil"]},
-    {"title":"For the Sauce","items":["1 medium onion, finely chopped","2 medium carrots, diced","2 celery stalks, diced","4 garlic cloves, thinly sliced","1 red bell pepper, sliced","1 yellow bell pepper, sliced","250 ml dry white wine","1 can (about 800 g) whole peeled tomatoes, crushed by hand","1 tbsp tomato paste","1 tsp dried oregano","1 tsp dried thyme","2 bay leaves","½ tsp crushed red pepper flakes, optional","250 ml chicken stock, as needed","2 tbsp capers, optional","¼ cup pitted Kalamata olives, optional","2 tbsp chopped fresh parsley","Fresh basil leaves, for garnish"]},
-    {"title":"For Serving","items":["Cooked polenta, risotto, or pappardelle pasta"]}
+  "id": 901,
+  "title": "Chicken Cacciatore (Hunter-Style Chicken)",
+  "description": "Bone-in chicken pieces are browned and slowly braised in a rustic tomato and white-wine sauce with onion, carrot, celery, peppers, herbs, olives, and capers. Serve with polenta, pasta, or crusty bread to enjoy the rich sauce.",
+  "category": "Italian",
+  "time": "1 hr 20 min",
+  "difficulty": "Medium",
+  "image": "assets/images/italian/chicken-cacciatore.jpg",
+  "ingredients": [
+    {
+      "title": "For the Chicken",
+      "items": [
+        "4 bone-in, skin-on chicken thighs",
+        "2 bone-in, skin-on chicken drumsticks",
+        "Salt and freshly ground black pepper",
+        "2 tbsp olive oil"
+      ]
+    },
+    {
+      "title": "For the Sauce",
+      "items": [
+        "1 medium onion, finely chopped",
+        "2 medium carrots, diced",
+        "2 celery stalks, diced",
+        "4 garlic cloves, thinly sliced",
+        "1 red bell pepper, sliced",
+        "1 yellow bell pepper, sliced",
+        "250 ml dry white wine",
+        "1 can (about 800 g) whole peeled tomatoes, crushed by hand",
+        "1 tbsp tomato paste",
+        "1 tsp dried oregano",
+        "1 tsp dried thyme",
+        "2 bay leaves",
+        "½ tsp crushed red pepper flakes, optional",
+        "250 ml chicken stock, as needed",
+        "2 tbsp capers, optional",
+        "¼ cup pitted Kalamata olives, optional",
+        "2 tbsp chopped fresh parsley",
+        "Fresh basil leaves, for garnish"
+      ]
+    },
+    {
+      "title": "For Serving",
+      "items": [
+        "Cooked polenta, risotto, or pappardelle pasta"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Brown the Chicken","steps":["Pat the chicken pieces dry and season all over with salt and black pepper.","Heat the olive oil in a large heavy skillet or Dutch oven over medium-high heat.","Place the chicken skin-side down and sear for 6–8 minutes until the skin is golden. Turn and cook for another 2–3 minutes.","Transfer the chicken to a clean plate. It will finish cooking in the sauce."]},
-    {"title":"Sauté the Vegetables","steps":["Reduce the heat to medium. Add the onion, carrot, and celery to the same pan.","Cook for 5–6 minutes until softened, scraping up browned bits from the base.","Add the garlic and bell peppers and cook for another 1–2 minutes until fragrant."]},
-    {"title":"Build the Sauce","steps":["Pour in the white wine and scrape the base of the pan.","Simmer until the wine has reduced by about half, 3–4 minutes.","Stir in the crushed tomatoes, tomato paste, oregano, thyme, bay leaves, and red pepper flakes if using."]},
-    {"title":"Braise the Chicken","steps":["Return the chicken and any accumulated juices to the pan, arranging the pieces skin-side up.","Add enough chicken stock for the sauce to come about halfway up the chicken.","Bring to a gentle simmer, cover partially, and cook for 35–45 minutes until the chicken is tender and the thickest pieces reach 74°C (165°F).","If the sauce is too thin, uncover for the final 5–10 minutes to reduce."]},
-    {"title":"Finish and Serve","steps":["Remove the bay leaves.","Stir in the capers, olives, and fresh parsley if using.","Taste and adjust the seasoning.","Serve over polenta, risotto, or pasta and garnish with fresh basil."]}
+  "instruction": [
+    {
+      "title": "Brown the Chicken",
+      "steps": [
+        "Pat the chicken pieces dry and season all over with salt and black pepper.",
+        "Heat the olive oil in a large heavy skillet or Dutch oven over medium-high heat.",
+        "Place the chicken skin-side down and sear for 6–8 minutes until the skin is golden. Turn and cook for another 2–3 minutes.",
+        "Transfer the chicken to a clean plate. It will finish cooking in the sauce."
+      ]
+    },
+    {
+      "title": "Sauté the Vegetables",
+      "steps": [
+        "Reduce the heat to medium. Add the onion, carrot, and celery to the same pan.",
+        "Cook for 5–6 minutes until softened, scraping up browned bits from the base.",
+        "Add the garlic and bell peppers and cook for another 1–2 minutes until fragrant."
+      ]
+    },
+    {
+      "title": "Build the Sauce",
+      "steps": [
+        "Pour in the white wine and scrape the base of the pan.",
+        "Simmer until the wine has reduced by about half, 3–4 minutes.",
+        "Stir in the crushed tomatoes, tomato paste, oregano, thyme, bay leaves, and red pepper flakes if using."
+      ]
+    },
+    {
+      "title": "Braise the Chicken",
+      "steps": [
+        "Return the chicken and any accumulated juices to the pan, arranging the pieces skin-side up.",
+        "Add enough chicken stock for the sauce to come about halfway up the chicken.",
+        "Bring to a gentle simmer, cover partially, and cook for 35–45 minutes until the chicken is tender and the thickest pieces reach 74°C (165°F).",
+        "If the sauce is too thin, uncover for the final 5–10 minutes to reduce."
+      ]
+    },
+    {
+      "title": "Finish and Serve",
+      "steps": [
+        "Remove the bay leaves.",
+        "Stir in the capers, olives, and fresh parsley if using.",
+        "Taste and adjust the seasoning.",
+        "Serve over polenta, risotto, or pasta and garnish with fresh basil."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve over creamy polenta or pappardelle.","Pair with crusty bread to enjoy the tomato sauce.","Add a simple green salad on the side."]},
-  "chefTips":["Dry the chicken well before browning; this helps the skin colour evenly.","Sear skin-side down first and avoid crowding the pan.","Braise gently and verify 74°C (165°F) in the thickest part of the chicken.","If the sauce tastes too acidic, simmer a little longer before considering a small pinch of sugar."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve over creamy polenta or pappardelle.",
+      "Pair with crusty bread to enjoy the tomato sauce.",
+      "Add a simple green salad on the side."
+    ]
+  },
+  "chefTips": [
+    "Dry the chicken well before browning; this helps the skin colour evenly.",
+    "Sear skin-side down first and avoid crowding the pan.",
+    "Braise gently and verify 74°C (165°F) in the thickest part of the chicken.",
+    "If the sauce tastes too acidic, simmer a little longer before considering a small pinch of sugar."
+  ],
+  "yield": "4 servings"
 }
