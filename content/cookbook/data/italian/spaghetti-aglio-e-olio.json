@@ -5,6 +5,7 @@
   "category": "Italian",
   "time": "20 min",
   "difficulty": "Easy",
+  "servings": "4 servings",
   "image": "assets/images/italian/spaghetti-aglio-e-olio.jpg",
   "ingredients": [
     {
@@ -73,6 +74,5 @@
     "Slice the garlic evenly so the pieces cook at the same rate.",
     "Starchy pasta water is essential for emulsifying the oil into a light sauce.",
     "Traditional Aglio e Olio is usually served without cheese, but it can be offered separately."
-  ],
-  "servings": "4 servings"
+  ]
 }
