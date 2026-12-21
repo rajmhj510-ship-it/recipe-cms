@@ -1,11 +1,12 @@
 {
   "id": 459,
   "title": "Kachumber Salad",
+  "description": "Kachumber is a fresh Indian chopped salad of cucumber, tomato, red onion, coriander and optional green chili. Lemon juice, roasted cumin, chili powder and black salt provide a bright, tangy seasoning; dress just before serving to keep the vegetables crisp.",
   "category": "Indian",
-  "image": "assets/images/indian/kachumber-salad.jpg",
   "time": "15 min",
   "difficulty": "Easy",
   "servings": "4 servings",
+  "image": "assets/images/indian/kachumber-salad.jpg",
   "ingredients": [
     {
       "title": "For the Salad",
@@ -77,6 +78,5 @@
     "Presentation: Uniform 5 mm dice creates a clean, refined restaurant-style appearance.",
     "Variations: Add grated carrot, diced radish, or pomegranate seeds for extra texture, color, and freshness.",
     "If preparing ahead, keep the chopped vegetables covered and refrigerated, and add salt and dressing immediately before serving."
-  ],
-  "description": "Kachumber is a fresh Indian chopped salad of cucumber, tomato, red onion, coriander and optional green chili. Lemon juice, roasted cumin, chili powder and black salt provide a bright, tangy seasoning; dress just before serving to keep the vegetables crisp."
+  ]
 }
