@@ -75,6 +75,16 @@ Of the 42 uniquely matched rows with a different non-null `githubId`, 27 candida
 | 130 | Vegetable Jhalfrezi | 491 | Chicken Tandoori | 482 | `data/indian/vegetable-jhalfrezi.json` | occupied by row 55 |
 | 131 | Vegetable Korma | 490 | Chicken Vindaloo | 481 | `data/indian/vegetable-korma.json` | unoccupied |
 
+## Candidate metadata cross-check
+
+A second read-only comparison checked each of the 42 candidate records' cuisine-index metadata against the production row. This does not replace review of the full source JSON, but it provides another safety signal:
+
+- 35 of 42 production titles normalize to the candidate source title; 7 have a title difference (often an added or removed descriptive parenthetical).
+- Only 9 of 42 production image paths match the candidate source image path; 33 differ.
+- A title match alone is not proof that ingredients, method, or provenance match. An image-path mismatch is a reason to inspect the canonical source asset and production rendering before any repair.
+
+This comparison used the 15 current cuisine index files and a read-only SELECT of the production rows. It did not fetch or modify the full production recipe content, and it did not change production data.
+
 ## Eight additional legacy occupants in collision chains
 
 The following eight production rows occupy candidate IDs for the 42 filename-matched mismatches but are not themselves part of that mismatch set. Their database slugs do not uniquely match a current source filename, so their own identity cannot be inferred from the occupied ID. The current source title below describes what that ID points to today; it does not establish the legacy row's true recipe identity.
