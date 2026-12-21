@@ -5,6 +5,7 @@
   "category": "Indian",
   "time": "20 min",
   "difficulty": "Medium",
+  "servings": "3–4 servings",
   "image": "assets/images/indian/ragi-mudde.jpg",
   "ingredients": [
     {
@@ -74,6 +75,5 @@
     "Continuous stirring: Prevents lumps and ensures even cooking.",
     "Serving style: Traditionally, Mudde is served on a banana leaf with sides like sambar, rasam, or spiced chutney.",
     "Temperature: Serve hot – Ragi Mudde hardens as it cools."
-  ],
-  "servings": "3–4 servings"
+  ]
 }
