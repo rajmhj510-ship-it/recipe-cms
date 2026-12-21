@@ -97,14 +97,14 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `chicken-schnitzel` — reviewed 2026-12-21
 - [x] `chicken-soup` — reviewed 2026-12-21
 - [x] `chicken-supreme-with-supreme-sauce` — reviewed 2026-12-21
-- [ ] `chilled-watermelon-feta-soup`
-- [ ] `cilantro-yogurt-chicken`
-- [ ] `classic-caesar-salad`
-- [ ] `classic-chicken-ballotine`
-- [ ] `classic-french-style-omelet`
-- [ ] `classic-french-toast`
-- [ ] `classic-hamburger`
-- [ ] `club-sandwich`
+- [x] `chilled-watermelon-feta-soup` — reviewed 2026-12-21
+- [x] `cilantro-yogurt-chicken` — reviewed 2026-12-21
+- [x] `classic-caesar-salad` — reviewed 2026-12-21
+- [x] `classic-chicken-ballotine` — reviewed 2026-12-21
+- [x] `classic-french-style-omelet` — reviewed 2026-12-21
+- [x] `classic-french-toast` — reviewed 2026-12-21
+- [x] `classic-hamburger` — reviewed 2026-12-21
+- [x] `club-sandwich` — reviewed 2026-12-21
 - [ ] `cornflakes-coated-chicken`
 - [ ] `court-bouillon-for-poaching-fish`
 - [ ] `cream-of-green-peas-soup`
