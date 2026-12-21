@@ -359,7 +359,8 @@
     "image": "assets/images/continental/cilantro-yogurt-chicken.jpg",
     "description": "Tender yogurt-marinated chicken infused with cilantro and herbs.",
     "time": "3 hr",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 334,
@@ -369,7 +370,8 @@
     "image": "assets/images/continental/onion-rings.jpg",
     "description": "Classic crispy onion rings coated with a light batter and panko breadcrumbs.",
     "time": "35 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 335,
@@ -379,7 +381,8 @@
     "image": "assets/images/continental/russian-salad.jpg",
     "description": "Traditional Russian salad with vegetables, creamy dressing, and optional chicken.",
     "time": "45 min, plus chilling",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 336,
@@ -389,7 +392,8 @@
     "image": "assets/images/continental/mutton-broth.jpg",
     "description": "Clear and flavorful mutton broth simmered with aromatic vegetables and herbs.",
     "time": "2 hr 45 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "About 1.5 litres, depending on simmering and straining"
   },
   {
     "id": 337,
@@ -399,7 +403,8 @@
     "image": "assets/images/continental/lamb-stew-printanière.jpg",
     "description": "Slow-braised lamb stew with spring vegetables in a rich aromatic sauce.",
     "time": "2 hr 30 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4–6 servings"
   },
   {
     "id": 338,
@@ -409,7 +414,8 @@
     "image": "assets/images/continental/fish-fingers.jpg",
     "description": "Golden crispy fish fingers served with tartar sauce and lemon wedges.",
     "time": "40 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 339,
@@ -419,7 +425,8 @@
     "image": "assets/images/continental/mixed-green-julienne-salad.jpg",
     "description": "Elegant mixed greens and julienned vegetables with classic continental vinaigrette.",
     "time": "20 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 340,
@@ -429,7 +436,8 @@
     "image": "assets/images/continental/cream-of-spinach-soup.jpg",
     "description": "Smooth spinach soup finished with cream, nutmeg, and fresh herbs.",
     "time": "35 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 342,
