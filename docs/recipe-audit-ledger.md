@@ -6,6 +6,10 @@ Audit checks: ingredient quantity/order/unit formatting; ingredient-to-method al
 
 Inventory snapshot: 365 recipe JSON files (reconciled against the current GitHub tree on 2026-12-21).
 
+## Content-formatting audit
+
+- [Recipe JSON content-formatting audit](recipe-formatting-audit-2026-12-21.md): all 365 recipe files inspected; formatting corrections and successful CI validation recorded.
+
 ## Yield follow-up records
 
 The automated editorial audit identified 43 recipes without supplied serving/yield metadata. These values are intentionally not guessed. Focused review records document the currently reviewed groups:
