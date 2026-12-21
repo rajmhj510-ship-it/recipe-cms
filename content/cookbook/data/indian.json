@@ -12,23 +12,23 @@
   },
   {
     "id": 402,
-    "title": "Ven Pongal",
+    "title": "Ven Pongal (Savory South Indian Rice & Lentil Porridge)",
     "category": "Indian",
     "file": "data/indian/ven-pongal.json",
     "image": "assets/images/indian/ven-pongal.jpg",
     "time": "35 min",
-    "difficulty": "Medium",
+    "difficulty": "Easy",
     "description": "Ven pongal is a comforting South Indian savoury rice-and-moong-dal porridge seasoned with ginger, black pepper, cumin, curry leaves and cashews fried in ghee. Its texture should be soft and creamy, and it is traditionally served hot with coconut chutney and sambar.",
     "servings": "4 servings"
   },
   {
     "id": 403,
-    "title": "Puri",
+    "title": "Puri (Deep-Fried Bread)",
     "category": "Indian",
     "file": "data/indian/puri.json",
     "image": "assets/images/indian/puri.jpg",
     "time": "40 min",
-    "difficulty": "Medium",
+    "difficulty": "Easy",
     "description": "Puri is a classic Indian deep-fried bread made from a firm whole-wheat dough, rolled into small discs and fried until puffed and lightly golden. A little semolina can add crispness; serve hot with chole, bhaji or other curries.",
     "servings": "About 20 puris"
   },
@@ -102,7 +102,7 @@
     "category": "Indian",
     "file": "data/indian/samosa.json",
     "image": "assets/images/indian/samosa.jpg",
-    "time": "45 min",
+    "time": "1 hr 30 min",
     "difficulty": "Medium",
     "description": "Crisp, golden Indian pastries filled with a warmly spiced potato and pea mixture. The pastry is folded into triangles and fried until flaky, then served hot with chutney.",
     "servings": "8–10 medium samosas"
@@ -126,7 +126,7 @@
     "image": "assets/images/indian/vegetable-pakoda-fritters.jpg",
     "time": "35 min",
     "difficulty": "Easy",
-    "description": "Crisp Indian vegetable pakodas made by coating onion, potato, carrot, and spinach in a seasoned chickpea-flour batter with rice flour for extra crunch. Fry in small batches and serve hot with chutney.",
+    "description": "Crisp Indian vegetable pakodas made by coating onion, potato, carrot, and spinach in a seasoned chickpea-flour batter with rice flour for extra crunch. Fry in small batches and serve hot with chutney; an optional dusting of chaat masala adds a tangy finish.",
     "servings": "About 18–22 medium pakodas (4 servings)"
   },
   {
@@ -137,7 +137,7 @@
     "image": "assets/images/indian/vegetable-pakoda.jpg",
     "time": "35 min",
     "difficulty": "Easy",
-    "description": "Restaurant-style vegetable pakoda are crisp Indian fritters made with chickpea flour, rice flour, onion, carrot, cabbage, cauliflower and warming spices. A thick, lightly seasoned batter clings to the vegetables before they are fried in small batches until golden and crisp.",
+    "description": "Restaurant-style vegetable pakoda are crisp Indian fritters made with chickpea flour, rice flour, onion, carrot, cabbage, cauliflower and warming spices. A thick, lightly seasoned batter clings to the vegetables before they are fried in small batches until golden and crisp. An optional dusting of chaat masala adds a tangy finish.",
     "servings": "About 18–22 medium pakodas (4 servings)"
   },
   {
@@ -164,7 +164,7 @@
   },
   {
     "id": 416,
-    "title": "Hara Bhara Kebab",
+    "title": "Hara Bhara Kebab (Green Veggie Patties)",
     "category": "Indian",
     "file": "data/indian/hara-bhara-kebab.json",
     "image": "assets/images/indian/hara-bhara-kebab.jpg",
@@ -179,7 +179,7 @@
     "category": "Indian",
     "file": "data/indian/aloo-chop.json",
     "image": "assets/images/indian/aloo-chop.jpg",
-    "time": "45 min",
+    "time": "1 hr (including potato preparation and cooling)",
     "difficulty": "Medium",
     "description": "Bengali aloo chop are spiced mashed-potato patties coated in seasoned chickpea-flour batter and deep-fried until crisp. Panch phoron gives the filling its characteristic Bengali aroma; cumin seeds can be used for a simpler variation. Allow the filling to cool before shaping and frying so the patties hold together.",
     "servings": "12–15 chops"
@@ -201,7 +201,7 @@
     "category": "Indian",
     "file": "data/indian/chicken-tikka.json",
     "image": "assets/images/indian/chicken-tikka.jpg",
-    "time": "20 min",
+    "time": "7 hr (includes at least 6 hr marination)",
     "difficulty": "Medium",
     "description": "Chicken tikka consists of boneless chicken pieces coated in a spiced yogurt marinade and roasted or grilled until tender with charred edges. Boneless thighs stay juicier than breast meat. Serve with mint chutney, lemon wedges and lightly pickled onions.",
     "servings": "4–6 servings"
@@ -212,7 +212,7 @@
     "category": "Indian",
     "file": "data/indian/seekh-kebab.json",
     "image": "assets/images/indian/seekh-kebab.jpg",
-    "time": "25 min",
+    "time": "1 hr 45 min (including at least 1 hr chilling)",
     "difficulty": "Medium",
     "description": "Seekh kebab are spiced minced-meat skewers seasoned with onion, ginger, garlic, herbs and warm spices, then grilled or roasted until lightly charred and juicy. Squeezing excess moisture from the onion and chilling the mixture help the kebabs hold their shape.",
     "servings": "6–8 servings"
@@ -234,7 +234,7 @@
     "category": "Indian",
     "file": "data/indian/reshmi-kabab.json",
     "image": "assets/images/indian/reshmi-kabab.jpg",
-    "time": "20 min",
+    "time": "6–8 hr (including at least 4–6 hr marination)",
     "difficulty": "Medium",
     "description": "Reshmi kabab are tender, creamy chicken skewers marinated in yogurt, cream, cashew paste and mild spices. Boneless chicken thighs stay especially juicy, while high heat gives the outside a light char. Serve with mint chutney, onion rings and lemon.",
     "servings": "4–5 servings"
@@ -311,14 +311,14 @@
     "category": "Indian",
     "file": "data/indian/rasam.json",
     "image": "assets/images/indian/rasam.jpg",
-    "time": "25 min",
+    "time": "40 min",
     "difficulty": "Easy",
     "description": "Rasam is a light, tangy South Indian soup made with tamarind, tomato, peppery rasam spices and a small amount of cooked toor dal. A fragrant tempering of mustard, cumin, curry leaves and optional garlic gives it its characteristic aroma. Serve with rice or sip it as a warming broth.",
     "servings": "3–4 servings"
   },
   {
     "id": 430,
-    "title": "Pani Puri",
+    "title": "Pani Puri (Golgappa)",
     "category": "Indian",
     "file": "data/indian/pani-puri-golgappa.json",
     "image": "assets/images/indian/pani-puri-golgappa.jpg",
@@ -432,7 +432,7 @@
     "category": "Indian",
     "file": "data/indian/doodh-barfi.json",
     "image": "assets/images/indian/doodh-barfi.jpg",
-    "time": "About 2–3 hr (milk reduction time varies)",
+    "time": "About 2–3 hr (milk reduction time varies with pan size and heat)",
     "difficulty": "Medium",
     "description": "Doodh barfi is a milk-based Indian sweet made by reducing full-fat milk until it forms thick milk solids, then cooking them with sugar, ghee and cardamom before setting into soft squares. The slow reduction takes patience and frequent stirring to prevent scorching. Garnish with nuts or saffron if desired.",
     "servings": 20
@@ -472,7 +472,7 @@
   },
   {
     "id": 444,
-    "title": "Besan Barfi",
+    "title": "Besan Barfi (Gram Flour Fudge)",
     "category": "Indian",
     "file": "data/indian/besan-barfi.json",
     "image": "assets/images/indian/besan-barfi.jpg",
@@ -494,7 +494,7 @@
   },
   {
     "id": 446,
-    "title": "Suji Halwa",
+    "title": "Suji Halawa (Semolina Dessert)",
     "category": "Indian",
     "file": "data/indian/suji-halawa.json",
     "image": "assets/images/indian/suji-halawa.jpg",
@@ -593,7 +593,7 @@
   },
   {
     "id": 455,
-    "title": "Medu Vada",
+    "title": "Medu Vada (Savory Donuts)",
     "category": "Indian",
     "file": "data/indian/medu-vada.json",
     "image": "assets/images/indian/medu-vada.jpg",
@@ -604,7 +604,7 @@
   },
   {
     "id": 456,
-    "title": "Mint Chutney",
+    "title": "Mint Chutney (Pudina Chutney)",
     "category": "Indian",
     "file": "data/indian/mint-chutney.json",
     "image": "assets/images/indian/mint-chutney.jpg",
@@ -615,7 +615,7 @@
   },
   {
     "id": 457,
-    "title": "Dhaniya Chutney",
+    "title": "Dhaniya Chutney (Coriander Chutney)",
     "category": "Indian",
     "file": "data/indian/dhaniya-chutney.json",
     "image": "assets/images/indian/dhaniya-chutney.jpg",
@@ -630,7 +630,7 @@
     "category": "Indian",
     "file": "data/indian/tomato-chutney.json",
     "image": "assets/images/indian/tomato-chutney.jpg",
-    "time": "30 min",
+    "time": "45 min",
     "difficulty": "Easy",
     "description": "A tangy-sweet Indian tomato chutney simmered with aromatics and spices until thick and spoonable. Serve as a condiment with snacks, dosas, idli, or rice dishes.",
     "servings": "About 500 g chutney"
@@ -641,7 +641,7 @@
     "category": "Indian",
     "file": "data/indian/kachumber-salad.json",
     "image": "assets/images/indian/kachumber-salad.jpg",
-    "time": "10 min",
+    "time": "15 min",
     "difficulty": "Easy",
     "description": "Kachumber is a fresh Indian chopped salad of cucumber, tomato, red onion, coriander and optional green chili. Lemon juice, roasted cumin, chili powder and black salt provide a bright, tangy seasoning; dress just before serving to keep the vegetables crisp.",
     "servings": "4 servings"
@@ -652,7 +652,7 @@
     "category": "Indian",
     "file": "data/indian/mixed-vegetable-salad.json",
     "image": "assets/images/indian/mixed-vegetable-salad.jpg",
-    "time": "15 min",
+    "time": "25 min",
     "difficulty": "Easy",
     "description": "A colorful Indian mixed vegetable salad combining cucumber, carrot, tomato, capsicum, peas and optional potato or raw mango. Lemon juice, green chili, roasted cumin, chaat masala and black salt provide a fresh, tangy seasoning; add the dressing just before serving.",
     "servings": "4 servings"
@@ -663,7 +663,7 @@
     "category": "Indian",
     "file": "data/indian/raita.json",
     "image": "assets/images/indian/raita.jpg",
-    "time": "10 min",
+    "time": "40 min (including chilling)",
     "difficulty": "Easy",
     "description": "A cooling yogurt side dish mixed with fresh cucumber and herbs, lightly seasoned with roasted cumin and salt. Serve chilled alongside spicy curries, biryani, or flatbreads.",
     "servings": "4–6 servings"
@@ -725,7 +725,7 @@
   },
   {
     "id": 467,
-    "title": "Aloo Matar Bhaji (Dry Potato & Peas Curry)",
+    "title": "Aloo Matar Bhaji",
     "category": "Indian",
     "file": "data/indian/aloo-matar-bhaji.json",
     "image": "assets/images/indian/aloo-matar-bhaji.jpg",
@@ -736,12 +736,12 @@
   },
   {
     "id": 468,
-    "title": "Classic Chole (Chickpea Curry)",
+    "title": "Classic Indian Chole",
     "category": "Indian",
     "file": "data/indian/classic-chole.json",
     "image": "assets/images/indian/classic-chole.jpg",
-    "time": "1 hr",
-    "difficulty": "Medium",
+    "time": "1 hr 30 min (plus overnight soaking if using dried chickpeas)",
+    "difficulty": "Easy",
     "servings": "4 servings",
     "description": "Classic Chole is a North Indian chickpea curry simmered in an aromatic onion-tomato masala with ginger, garlic, cumin, coriander, garam masala and tangy amchur. Serve hot with bhature, puri or steamed basmati rice."
   },
@@ -751,7 +751,7 @@
     "category": "Indian",
     "file": "data/indian/rajma-masala.json",
     "image": "assets/images/indian/rajma-masala.jpg",
-    "time": "1 hr",
+    "time": "1 hr 30 min (plus 8–10 hr soaking)",
     "difficulty": "Medium",
     "servings": "4 servings",
     "description": "North Indian kidney beans simmered in an onion-tomato masala with ginger, garlic, and warming spices until thick and deeply flavored. Serve with steamed rice."
@@ -762,7 +762,7 @@
     "category": "Indian",
     "file": "data/indian/dal-tadka.json",
     "image": "assets/images/indian/dal-tadka.jpg",
-    "time": "55 min",
+    "time": "50–60 min",
     "difficulty": "Easy",
     "servings": "4–5 servings",
     "description": "Dal Tadka combines soft-cooked toor dal, with optional masoor dal, and a spiced onion-tomato tempering of cumin, mustard, garlic, ginger and chilies. A final pour of hot ghee with sliced garlic and Kashmiri chili gives the lentils their fragrant finish."
@@ -773,7 +773,7 @@
     "category": "Indian",
     "file": "data/indian/dal-makhani.json",
     "image": "assets/images/indian/dal-makhani.jpg",
-    "time": "3 hrs",
+    "time": "3 hr (plus 8–12 hr soaking)",
     "difficulty": "Medium",
     "servings": "4–6 servings",
     "description": "Dal Makhani is a slow-simmered North Indian preparation of whole black urad dal and kidney beans cooked with an onion-tomato masala, ginger, garlic and spices. Cream, butter and kasuri methi finish the dal with its characteristic rich, velvety texture."
@@ -1068,7 +1068,7 @@
   },
   {
     "id": 499,
-    "title": "Nargisi Kofta (Egg-Stuffed Meatballs)",
+    "title": "Nargisi Kofta",
     "category": "Indian",
     "file": "data/indian/nargisi-kofta.json",
     "image": "assets/images/indian/nargisi-kofta.jpg",
@@ -1170,7 +1170,7 @@
     "time": "About 11 hr (includes overnight chickpea soaking and 2 hr dough rest)",
     "difficulty": "Medium",
     "servings": "4 servings",
-    "description": "Chole Bhature is a beloved North Indian combination of spicy, tangy chickpea curry served with hot, fluffy, deep-fried bhature. Slow-simmered chole is enriched with whole spices, chole masala, and a finishing touch of butter or ghee, while the bhature are made with yogurt-leavened dough for a soft, puffy texture."
+    "description": "Chole bhature is a North Indian meal of spiced chickpeas served with soft, deep-fried yogurt-leavened breads. The chickpeas are simmered in an onion-tomato masala, while the bhature dough rests before being rolled and fried until puffed and golden."
   },
   {
     "id": 509,
