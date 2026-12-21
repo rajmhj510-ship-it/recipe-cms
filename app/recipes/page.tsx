@@ -3,6 +3,7 @@ import RecipeListSearch from "../RecipeListSearch";
 import { prisma } from "../../lib/prisma";
 import PublicHeader from "../components/PublicHeader";
 import PublicFooter from "../components/PublicFooter";
+import { selectCanonicalRecipes } from "@/lib/canonical-recipes";
 
 type RecipesPageProps = {
   searchParams: Promise<{
@@ -10,17 +11,6 @@ type RecipesPageProps = {
     search?: string;
   }>;
 };
-
-function normalizeRecipeTitle(title: string) {
-  return title
-    .normalize("NFKD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .trim()
-    .replace(/['’]/g, "")
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-+|-+$/g, "");
-}
 
 export default async function RecipesPage({ searchParams }: RecipesPageProps) {
   const params = await searchParams;
@@ -64,17 +54,7 @@ export default async function RecipesPage({ searchParams }: RecipesPageProps) {
     orderBy: { createdAt: "desc" },
   });
 
-  // Duplicate legacy imports can have different slugs but identical titles.
-  // Prefer the source-linked record so the public collection shows one recipe.
-  const uniqueRecipes = new Map<string, (typeof recipes)[number]>();
-  for (const recipe of recipes) {
-    const key = normalizeRecipeTitle(recipe.title);
-    const existing = uniqueRecipes.get(key);
-    if (!existing || (existing.githubId === null && recipe.githubId !== null)) {
-      uniqueRecipes.set(key, recipe);
-    }
-  }
-  const visibleRecipes = [...uniqueRecipes.values()];
+  const visibleRecipes = selectCanonicalRecipes(recipes);
 
   const activeCategory = categories.find(
     (category) => category.slug === selectedCategory
