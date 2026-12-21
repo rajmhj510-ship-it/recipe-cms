@@ -129,14 +129,14 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `grilled-chicken-tuscan-potatoes-buttered-vegetables-chicken-jus` — reviewed 2026-12-21
 - [x] `grilled-eggplant-salad` — reviewed 2026-12-21
 - [x] `grilled-pork-chops-with-mustard-and-sage` — reviewed 2026-12-21
-- [ ] `grilled-steaks-with-hollandaise-sauce`
-- [ ] `hamburger`
-- [ ] `hash-brown-potato`
-- [ ] `hollandaise-sauce`
-- [ ] `kentucky-fried-chicken`
-- [ ] `lamb-stew-printaniere`
-- [ ] `mayonnaise`
-- [ ] `meat-balls-deep-fried-ketchup-glazed`
+- [x] `grilled-steaks-with-hollandaise-sauce` — reviewed 2026-12-21
+- [x] `hamburger` — reviewed 2026-12-21
+- [x] `hash-brown-potato` — reviewed 2026-12-21
+- [x] `hollandaise-sauce` — reviewed 2026-12-21
+- [x] `kentucky-fried-chicken` — reviewed 2026-12-21
+- [x] `lamb-stew-printaniere` — reviewed 2026-12-21
+- [x] `mayonnaise` — reviewed 2026-12-21
+- [x] `meat-balls-deep-fried-ketchup-glazed` — reviewed 2026-12-21
 - [ ] `meatballs-with-tomato-sauce`
 - [ ] `mini-chicken-sashlics`
 - [ ] `mirepoix`
