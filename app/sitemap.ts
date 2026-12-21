@@ -26,7 +26,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   ]);
 
   const canonicalRecipes = selectCanonicalRecipes(recipes);
-  const baseUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://rcms26.vercel.app").replace(/\\/$/, "");
+  const baseUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://rcms26.vercel.app").replace(/\/$/, "");
 
   return [
     {
@@ -36,19 +36,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 1,
     },
     {
-      url: `${baseUrl}/recipes`,
+      url: baseUrl + "/recipes",
       lastModified: new Date(),
       changeFrequency: "daily",
       priority: 0.9,
     },
     ...categories.map((category) => ({
-      url: `${baseUrl}/recipes?category=${encodeURIComponent(category.slug)}`,
+      url: baseUrl + "/recipes?category=" + encodeURIComponent(category.slug),
       lastModified: category.updatedAt,
       changeFrequency: "weekly" as const,
       priority: 0.7,
     })),
     ...canonicalRecipes.map((recipe) => ({
-      url: `${baseUrl}/recipes/${recipe.slug}`,
+      url: baseUrl + "/recipes/" + recipe.slug,
       lastModified: recipe.updatedAt,
       changeFrequency: "weekly" as const,
       priority: 0.8,
