@@ -75,6 +75,23 @@ Of the 42 uniquely matched rows with a different non-null `githubId`, 27 candida
 | 130 | Vegetable Jhalfrezi | 491 | Chicken Tandoori | 482 | `data/indian/vegetable-jhalfrezi.json` | occupied by row 55 |
 | 131 | Vegetable Korma | 490 | Chicken Vindaloo | 481 | `data/indian/vegetable-korma.json` | unoccupied |
 
+## Eight additional legacy occupants in collision chains
+
+The following eight production rows occupy candidate IDs for the 42 filename-matched mismatches but are not themselves part of that mismatch set. Their database slugs do not uniquely match a current source filename, so their own identity cannot be inferred from the occupied ID. The current source title below describes what that ID points to today; it does not establish the legacy row's true recipe identity.
+
+| DB row | Legacy production title | DB slug | Current ID | Current source record | Current source file |
+| ---: | --- | --- | ---: | --- | --- |
+| 94 | Kaju Katli (Cashew Fudge) | `kaju-katli-cashew-fudge` | 442 | Classic Bengali Sandesh | `data/indian/classic-bengali-sandesh.json` |
+| 77 | Classic Indian Chole | `classic-indian-chole` | 476 | Gobi Masala (Cauliflower Masala) | `data/indian/gobi-masala.json` |
+| 102 | Mint Chutney (Pudina Chutney) | `mint-chutney-pudina-chutney` | 459 | Kachumber Salad | `data/indian/kachumber-salad.json` |
+| 81 | Dhaniya Chutney (Coriander Chutney) | `dhaniya-chutney-coriander-chutney` | 460 | Mixed Vegetable Salad | `data/indian/mixed-vegetable-salad.json` |
+| 74 | Chicken Vindaloo (Goan-Style) | `chicken-vindaloo-goan-style` | 499 | Nargisi Kofta (Egg-Stuffed Meatballs) | `data/indian/nargisi-kofta.json` |
+| 56 | Bengali Chenna Rasgulla (Angoor) | `bengali-chenna-rasgulla-angoor` | 435 | Peda | `data/indian/peda.json` |
+| 127 | Suji Halawa (Semolina Dessert) | `suji-halawa-semolina-dessert` | 447 | Rasmalai | `data/indian/rasmalai.json` |
+| 101 | Medu Vada (Savory Donuts) | `medu-vada-savory-donuts` | 458 | Tomato Chutney | `data/indian/tomato-chutney.json` |
+
+The read-only audit command now emits these rows separately as "additional legacy rows occupying candidate IDs." They must be reviewed as part of the full collision-chain plan; they must not be automatically reassigned simply because their current source IDs conflict with another row's filename-derived candidate.
+
 ## Safety decision
 
 No production data was changed during this audit. Do not bulk-update the 42 rows or run the production cookbook importer based on this table alone. Before any write:
