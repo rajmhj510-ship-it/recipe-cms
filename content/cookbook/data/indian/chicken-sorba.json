@@ -1,11 +1,12 @@
 {
   "id": 427,
   "title": "Chicken Shorba",
+  "description": "Chicken shorba is a light, warming Indian chicken soup made by simmering bone-in chicken with onion, tomato, ginger, garlic and whole spices. The chicken is shredded back into the broth and finished with fresh coriander and lemon. Adjust the water for a lighter or more concentrated soup.",
   "category": "Indian",
-  "image": "assets/images/indian/chicken-sorba.jpg",
   "time": "1 hr",
   "difficulty": "Easy",
   "servings": "4–6 servings",
+  "image": "assets/images/indian/chicken-sorba.jpg",
   "ingredients": [
     {
       "title": "For the Soup",
@@ -89,6 +90,5 @@
     "Broth: Skim the surface during simmering to keep the sorba cleaner and more refined.",
     "Balance: Add lemon juice at the end so its fresh acidity remains bright.",
     "Serving: Chicken sorba is best served piping hot with fresh coriander and lemon wedges."
-  ],
-  "description": "Chicken shorba is a light, warming Indian chicken soup made by simmering bone-in chicken with onion, tomato, ginger, garlic and whole spices. The chicken is shredded back into the broth and finished with fresh coriander and lemon. Adjust the water for a lighter or more concentrated soup."
+  ]
 }
