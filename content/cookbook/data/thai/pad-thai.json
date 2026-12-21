@@ -5,6 +5,7 @@
   "category": "Thai",
   "time": "35 min",
   "difficulty": "Medium",
+  "servings": "2 servings",
   "image": "assets/images/thai/pad-thai.jpg",
   "ingredients": [
     {
@@ -115,6 +116,5 @@
     "Adjust the sauce before adding it to the wok; brands of tamarind paste vary in strength.",
     "Cook shrimp until opaque and firm, or chicken to 74°C (165°F).",
     "Use a wide hot wok and cook in batches if needed to avoid steaming the noodles."
-  ],
-  "servings": "2 servings"
+  ]
 }
