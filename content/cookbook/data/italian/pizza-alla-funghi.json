@@ -5,6 +5,7 @@
   "category": "Italian",
   "time": "2 hr",
   "difficulty": "Medium",
+  "servings": "2 small pizzas or 1 large thicker-crust pizza",
   "image": "assets/images/italian/pizza-alla-funghi.jpg",
   "ingredients": [
     {
@@ -92,6 +93,5 @@
     "Drain mozzarella well and avoid overloading the topping.",
     "A hot stone or steel helps the base cook quickly and stay crisp.",
     "Truffle oil is optional; use only a few drops so it does not overpower the mushrooms."
-  ],
-  "servings": "2 small pizzas or 1 large thicker-crust pizza"
+  ]
 }
