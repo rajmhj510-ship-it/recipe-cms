@@ -887,7 +887,8 @@
     "image": "assets/images/continental/mirepoix.jpg",
     "description": "The traditional French aromatic vegetable base of onion, carrot, and celery, essential for building depth in stocks, soups, sauces, and braises.",
     "time": "15 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "Variable; use the stated 2:1:1 vegetable ratio"
   },
   {
     "id": 387,
@@ -897,7 +898,8 @@
     "image": "assets/images/continental/béchamel-sauce.jpg",
     "description": "Classic French white mother sauce made with butter, flour, and milk.",
     "time": "20 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "about 500 ml"
   },
   {
     "id": 388,
@@ -907,7 +909,8 @@
     "image": "assets/images/continental/velouté-sauce.jpg",
     "description": "Classic French mother sauce prepared with a blond roux and white stock.",
     "time": "35 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "About 500 ml"
   },
   {
     "id": 389,
@@ -917,7 +920,8 @@
     "image": "assets/images/continental/espagnole-sauce.jpg",
     "description": "Rich French brown mother sauce made with brown roux, mirepoix, and stock.",
     "time": "1 hr 15 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "About 500 ml"
   },
   {
     "id": 390,
@@ -927,7 +931,8 @@
     "image": "assets/images/continental/tomate-sauce.jpg",
     "description": "Classic French tomato mother sauce with herbs, mirepoix, and stock.",
     "time": "1 hr 15 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "About 500–600 ml"
   },
   {
     "id": 391,
@@ -937,7 +942,8 @@
     "image": "assets/images/continental/hollandaise-sauce.jpg",
     "description": "Rich emulsified French mother sauce made with egg yolks, butter, and lemon.",
     "time": "20 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "About 200 ml"
   },
   {
     "id": 392,
@@ -947,7 +953,8 @@
     "image": "assets/images/continental/mayonnaise.jpg",
     "description": "Classic cold emulsified French mother sauce made with egg yolk and oil.",
     "time": "10 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "About 150 ml"
   },
   {
     "id": 393,
@@ -957,7 +964,8 @@
     "image": "assets/images/continental/chicken-supreme.jpg",
     "description": "Pan-seared chicken supreme with a cream-enriched velouté, sautéed potatoes, and seasonal vegetables.",
     "time": "90 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 servings"
   },
   {
     "id": 394,
@@ -967,6 +975,7 @@
     "image": "assets/images/continental/cream-of-tomato-soup.jpg",
     "description": "A smooth tomato soup with aromatic vegetables, stock, milk, and cream.",
     "time": "50 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4–6 servings"
   }
 ]
