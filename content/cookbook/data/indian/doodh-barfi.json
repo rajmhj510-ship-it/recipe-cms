@@ -1,11 +1,12 @@
 {
   "id": 440,
   "title": "Doodh Barfi (Milk Fudge)",
+  "description": "Doodh barfi is a milk-based Indian sweet made by reducing full-fat milk until it forms thick milk solids, then cooking them with sugar, ghee and cardamom before setting into soft squares. The slow reduction takes patience and frequent stirring to prevent scorching. Garnish with nuts or saffron if desired.",
   "category": "Indian",
-  "image": "assets/images/indian/doodh-barfi.jpg",
   "time": "About 2–3 hr (milk reduction time varies with pan size and heat)",
   "difficulty": "Medium",
   "servings": 20,
+  "image": "assets/images/indian/doodh-barfi.jpg",
   "ingredients": [
     {
       "title": "Ingredients",
@@ -58,6 +59,5 @@
     "Full-Fat Milk Only – Ensures creamy, rich taste.",
     "Flavor Balance – Cardamom and saffron should be subtle, not overpowering.",
     "Keep the finished barfi refrigerated because it contains fresh milk solids; discard if it has been left out for an extended period or shows signs of spoilage."
-  ],
-  "description": "Doodh barfi is a milk-based Indian sweet made by reducing full-fat milk until it forms thick milk solids, then cooking them with sugar, ghee and cardamom before setting into soft squares. The slow reduction takes patience and frequent stirring to prevent scorching. Garnish with nuts or saffron if desired."
+  ]
 }
