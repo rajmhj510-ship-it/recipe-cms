@@ -63,6 +63,13 @@ for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
   const result = await runMigration();
 
   if (result.code === 0) {
+    if (process.env.ENABLE_PRODUCTION_COOKBOOK_IMPORT !== "true") {
+      console.log(
+        "Skipping production cookbook import; set ENABLE_PRODUCTION_COOKBOOK_IMPORT=true to opt in after identity review.",
+      );
+      process.exit(0);
+    }
+
     const importResult = await runCookbookImport();
     if (importResult.code === 0) process.exit(0);
     console.error("Cookbook import failed after production migrations; aborting the deployment.");
