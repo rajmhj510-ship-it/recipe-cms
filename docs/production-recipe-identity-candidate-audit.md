@@ -75,6 +75,21 @@ Of the 42 uniquely matched rows with a different non-null `githubId`, 27 candida
 | 130 | Vegetable Jhalfrezi | 491 | Chicken Tandoori | 482 | `data/indian/vegetable-jhalfrezi.json` | occupied by row 55 |
 | 131 | Vegetable Korma | 490 | Chicken Vindaloo | 481 | `data/indian/vegetable-korma.json` | unoccupied |
 
+## Six linked IDs absent from the current source index
+
+A separate read-only check identified these six production rows whose current non-null `githubId` does not exist in any of the 363 current source records:
+
+| DB row | Production title | Current ID | Slug-based source candidate | Candidate ID | Candidate image matches current path |
+| ---: | --- | ---: | --- | ---: | --- |
+| 59 | Boondi Raita | 69 | `data/indian/boondi-raita.json` | 462 | Yes |
+| 78 | Coconut Chutney | 71 | `data/indian/coconut-chutney.json` | 464 | Yes |
+| 85 | Fried Green Chili | 70 | `data/indian/fried-green-chili.json` | 463 | Yes |
+| 113 | Poriyal (Michelin-Style) | 73 | `data/indian/poriyal-michelin-style.json` | 466 | Yes |
+| 114 | Poriyal | 72 | `data/indian/poriyal.json` | 465 | Yes |
+| 151 | Hokkien Mee (Hokkien Noodles) | 809 | No unique filename match found | — | Not assessed |
+
+The first five rows also appear in the 42-row mismatch table because their database slugs uniquely match current source filenames. Their existing IDs are legacy values absent from the current index; the candidate IDs are not production-approved changes. Four candidate IDs are unoccupied and one is occupied by another mismatched row, so the same full collision-chain safeguards apply. Row 151 needs a source-history or legacy-content investigation; do not guess a replacement ID from its title or image path.
+
 ## Candidate metadata cross-check
 
 A second read-only comparison checked each of the 42 candidate records' cuisine-index metadata against the production row. This does not replace review of the full source JSON, but it provides another safety signal:
