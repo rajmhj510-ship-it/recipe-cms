@@ -322,14 +322,14 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `hawaiian-pizza` — reviewed 2026-12-21
 - [x] `italian-seasoning` — reviewed 2026-12-21
 - [x] `mushroom-ravioli-with-cream-sauce` — reviewed 2026-12-21
-- [ ] `neapolitan-pizza`
-- [ ] `pizza-alla-funghi`
-- [ ] `pizza-dough`
-- [ ] `pizza-margherita`
-- [ ] `pizza-sauce`
-- [ ] `poulet-a-la-pizza`
-- [ ] `spaghetti-aglio-e-olio`
-- [ ] `spaghetti-bolognese`
+- [x] `neapolitan-pizza` — reviewed 2026-12-21
+- [x] `pizza-alla-funghi` — reviewed 2026-12-21
+- [x] `pizza-dough` — reviewed 2026-12-21
+- [x] `pizza-margherita` — reviewed 2026-12-21
+- [x] `pizza-sauce` — reviewed 2026-12-21
+- [x] `poulet-a-la-pizza` — reviewed 2026-12-21
+- [x] `spaghetti-aglio-e-olio` — reviewed 2026-12-21
+- [x] `spaghetti-bolognese` — reviewed 2026-12-21
 - [ ] `spaghetti-carbonara`
 - [ ] `tomato-sauce`
 
