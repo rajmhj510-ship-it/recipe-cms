@@ -1,10 +1,12 @@
 {
   "id": 486,
   "title": "Chicken Tikka Masala",
+  "description": "Chicken Tikka Masala pairs yogurt-marinated chicken pieces roasted or grilled until lightly charred with a rich tomato-onion gravy finished with cream, butter, garam masala and kasuri methi. Serve hot with naan, roti or basmati rice.",
   "category": "Indian",
-  "image": "assets/images/indian/chicken-tikka-masala.jpg",
-  "servings": "4–5 servings",
   "time": "Prep: 25 min | Marination: 2–3 hr (or overnight) | Cooking: about 45 min",
+  "difficulty": "Medium",
+  "servings": "4–5 servings",
+  "image": "assets/images/indian/chicken-tikka-masala.jpg",
   "ingredients": [
     {
       "title": "For the Chicken Tikka Marinade",
@@ -80,7 +82,5 @@
   "chefTips": [
     "Balanced Heat: Use Kashmiri chili for vibrant red color without overwhelming spice.",
     "Consistency: The sauce should coat the back of a spoon — neither watery nor too thick."
-  ],
-  "description": "Chicken Tikka Masala pairs yogurt-marinated chicken pieces roasted or grilled until lightly charred with a rich tomato-onion gravy finished with cream, butter, garam masala and kasuri methi. Serve hot with naan, roti or basmati rice.",
-  "difficulty": "Medium"
+  ]
 }
