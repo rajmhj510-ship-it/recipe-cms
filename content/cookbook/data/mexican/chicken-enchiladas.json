@@ -1,17 +1,108 @@
 {
-  "id":"620","title":"Chicken Enchiladas (Enchiladas de Pollo)","description":"Tender shredded chicken is wrapped in softened corn tortillas, coated in a homemade red chile sauce made with guajillo and ancho chiles, topped with melting cheese, and baked until bubbling. Serve with Mexican rice, beans, crema, and fresh cilantro.","category":"Mexican","time":"75 min","difficulty":"Medium","image":"assets/images/mexican/chicken-enchiladas.jpg",
-  "ingredients":[
-    {"title":"For the Chicken","items":["900 g boneless, skinless chicken breasts or thighs","1 small onion, quartered","2 garlic cloves","1 tsp salt","½ tsp black pepper","480 ml chicken broth or water"]},
-    {"title":"For the Red Chile Sauce","items":["4 dried guajillo chiles, stems and seeds removed","2 dried ancho chiles, stems and seeds removed","2 garlic cloves","½ small onion","1 tsp ground cumin","1 tsp dried Mexican oregano","480 ml chicken broth, as needed","1 tbsp vegetable oil","Salt and black pepper, to taste"]},
-    {"title":"For the Enchiladas","items":["12 corn tortillas","170 g shredded Oaxaca, Chihuahua, or other good melting cheese","120 ml Mexican crema or sour cream","Chopped fresh cilantro, for garnish","Diced onion, sliced avocado, or pickled jalapeños, optional","2 tbsp neutral oil, for softening tortillas"]}
+  "id": "620",
+  "title": "Chicken Enchiladas (Enchiladas de Pollo)",
+  "description": "Tender shredded chicken is wrapped in softened corn tortillas, coated in a homemade red chile sauce made with guajillo and ancho chiles, topped with melting cheese, and baked until bubbling. Serve with Mexican rice, beans, crema, and fresh cilantro.",
+  "category": "Mexican",
+  "time": "75 min",
+  "difficulty": "Medium",
+  "image": "assets/images/mexican/chicken-enchiladas.jpg",
+  "ingredients": [
+    {
+      "title": "For the Chicken",
+      "items": [
+        "900 g boneless, skinless chicken breasts or thighs",
+        "1 small onion, quartered",
+        "2 garlic cloves",
+        "1 tsp salt",
+        "½ tsp black pepper",
+        "480 ml chicken broth or water"
+      ]
+    },
+    {
+      "title": "For the Red Chile Sauce",
+      "items": [
+        "4 dried guajillo chiles, stems and seeds removed",
+        "2 dried ancho chiles, stems and seeds removed",
+        "2 garlic cloves",
+        "½ small onion",
+        "1 tsp ground cumin",
+        "1 tsp dried Mexican oregano",
+        "480 ml chicken broth, as needed",
+        "1 tbsp vegetable oil",
+        "Salt and black pepper, to taste"
+      ]
+    },
+    {
+      "title": "For the Enchiladas",
+      "items": [
+        "12 corn tortillas",
+        "170 g shredded Oaxaca, Chihuahua, or other good melting cheese",
+        "120 ml Mexican crema or sour cream",
+        "Chopped fresh cilantro, for garnish",
+        "Diced onion, sliced avocado, or pickled jalapeños, optional",
+        "2 tbsp neutral oil, for softening tortillas"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Cook and Shred the Chicken","steps":["Place the chicken, onion, garlic, salt, pepper, and broth in a saucepan. Add a little water if needed to nearly cover the chicken.","Bring to a gentle simmer, cover, and cook for about 15–20 minutes depending on thickness.","Check the thickest part of the chicken; it must reach 74°C (165°F). Transfer to a clean plate and rest briefly.","Shred the chicken with two forks. Reserve about 250 ml of the cooking broth for the sauce."]},
-    {"title":"Prepare the Red Chile Sauce","steps":["Toast the dried chiles briefly in a dry skillet over medium heat, turning once. Do not let them blacken or burn.","Place the toasted chiles in a heatproof bowl, cover with hot water, and soak for 15–20 minutes until soft. Drain.","Blend the softened chiles with the garlic, onion, cumin, oregano, and about 250 ml of chicken broth until smooth.","Heat the oil in a saucepan over medium heat. Carefully add the blended sauce and simmer for 10–12 minutes, stirring occasionally.","Season with salt and pepper. Add more reserved broth if needed to make a sauce that coats a spoon but is still easy to dip tortillas into."]},
-    {"title":"Soften the Tortillas","steps":["Heat the oven to 190°C (375°F) and lightly oil a baking dish.","Warm the 2 tbsp neutral oil listed for the tortillas in a skillet and briefly soften each tortilla for a few seconds per side; do not crisp them. Alternatively, wrap the tortillas in a damp towel and steam until pliable.","Keep the softened tortillas covered so they do not dry out or crack."]},
-    {"title":"Fill and Roll","steps":["Spread a thin layer of red chile sauce in the bottom of the baking dish.","Dip each warm tortilla briefly in the sauce, fill with shredded chicken and a little cheese, then roll tightly.","Place seam-side down in the baking dish. Repeat with the remaining tortillas.","Pour the remaining sauce over the rolled enchiladas and sprinkle with the remaining cheese."]},
-    {"title":"Bake and Serve","steps":["Bake uncovered for 15–20 minutes until the cheese is melted and the sauce is bubbling.","Rest for 5 minutes, then garnish with cilantro, a drizzle of crema, and the optional diced onion if desired.","Serve with Mexican rice, refried beans, avocado, or pickled jalapeños."]}
+  "instruction": [
+    {
+      "title": "Cook and Shred the Chicken",
+      "steps": [
+        "Place the chicken, onion, garlic, salt, pepper, and broth in a saucepan. Add a little water if needed to nearly cover the chicken.",
+        "Bring to a gentle simmer, cover, and cook for about 15–20 minutes depending on thickness.",
+        "Check the thickest part of the chicken; it must reach 74°C (165°F). Transfer to a clean plate and rest briefly.",
+        "Shred the chicken with two forks. Reserve about 250 ml of the chicken-cooking broth for the sauce; discard or save the remaining broth for another use."
+      ]
+    },
+    {
+      "title": "Prepare the Red Chile Sauce",
+      "steps": [
+        "Toast the dried chiles briefly in a dry skillet over medium heat, turning once. Do not let them blacken or burn.",
+        "Place the toasted chiles in a heatproof bowl, cover with hot water, and soak for 15–20 minutes until soft. Drain.",
+        "Blend the softened chiles with the garlic, onion, cumin, oregano, and about 250 ml of chicken broth until smooth.",
+        "Heat the oil in a saucepan over medium heat. Carefully add the blended sauce and simmer for 10–12 minutes, stirring occasionally.",
+        "Season with salt and pepper. Add more reserved broth if needed to make a sauce that coats a spoon but is still easy to dip tortillas into."
+      ]
+    },
+    {
+      "title": "Soften the Tortillas",
+      "steps": [
+        "Heat the oven to 190°C (375°F) and lightly oil a baking dish.",
+        "Warm the 2 tbsp neutral oil listed for the tortillas in a skillet and briefly soften each tortilla for a few seconds per side; do not crisp them. Alternatively, wrap the tortillas in a damp towel and steam until pliable.",
+        "Keep the softened tortillas covered so they do not dry out or crack."
+      ]
+    },
+    {
+      "title": "Fill and Roll",
+      "steps": [
+        "Spread a thin layer of red chile sauce in the bottom of the baking dish.",
+        "Dip each warm tortilla briefly in the sauce, fill with shredded chicken and a little cheese, then roll tightly.",
+        "Place seam-side down in the baking dish. Repeat with the remaining tortillas.",
+        "Pour the remaining sauce over the rolled enchiladas and sprinkle with the remaining cheese."
+      ]
+    },
+    {
+      "title": "Bake and Serve",
+      "steps": [
+        "Bake uncovered for 15–20 minutes until the cheese is melted and the sauce is bubbling.",
+        "Rest for 5 minutes, then garnish with cilantro, a drizzle of crema, and the optional diced onion if desired.",
+        "Serve with Mexican rice, refried beans, avocado, or pickled jalapeños."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve with Mexican rice or refried beans.","Pair with guacamole, fresh salsa, and tortilla chips.","Garnish with cilantro, crema, and lime wedges."]},
-  "chefTips":["Toast dried chiles briefly to develop flavour, but avoid burning them because they can become bitter.","Soften corn tortillas before filling so they roll without cracking.","Use Oaxaca or Chihuahua cheese for a good melt.","Cook chicken to 74°C (165°F) and keep raw chicken utensils separate from ready-to-eat toppings."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with Mexican rice or refried beans.",
+      "Pair with guacamole, fresh salsa, and tortilla chips.",
+      "Garnish with cilantro, crema, and lime wedges."
+    ]
+  },
+  "chefTips": [
+    "Toast dried chiles briefly to develop flavour, but avoid burning them because they can become bitter.",
+    "Soften corn tortillas before filling so they roll without cracking.",
+    "Use Oaxaca or Chihuahua cheese for a good melt.",
+    "Cook chicken to 74°C (165°F) and keep raw chicken utensils separate from ready-to-eat toppings."
+  ],
+  "yield": "4 servings (3 enchiladas per serving)"
 }
