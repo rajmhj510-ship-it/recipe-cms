@@ -1,11 +1,12 @@
 {
   "id": 420,
   "title": "Seekh Kebab",
+  "description": "Seekh kebab are spiced minced-meat skewers seasoned with onion, ginger, garlic, herbs and warm spices, then grilled or roasted until lightly charred and juicy. Squeezing excess moisture from the onion and chilling the mixture help the kebabs hold their shape.",
   "category": "Indian",
-  "image": "assets/images/indian/seekh-kebab.jpg",
   "time": "1 hr 45 min (including at least 1 hr chilling)",
   "difficulty": "Medium",
   "servings": "6–8 servings",
+  "image": "assets/images/indian/seekh-kebab.jpg",
   "ingredients": [
     {
       "title": "For the Kebabs",
@@ -92,6 +93,5 @@
     "Temperature: Keep the meat mixture cold while shaping; warm meat is more likely to break apart on the skewers.",
     "Use a food thermometer to confirm the centre reaches 71°C for lamb or beef, or 74°C for chicken mince.",
     "For a smoky flavor, use the optional smoked paprika; never burn charcoal in an enclosed kitchen."
-  ],
-  "description": "Seekh kebab are spiced minced-meat skewers seasoned with onion, ginger, garlic, herbs and warm spices, then grilled or roasted until lightly charred and juicy. Squeezing excess moisture from the onion and chilling the mixture help the kebabs hold their shape."
+  ]
 }
