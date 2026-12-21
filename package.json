@@ -31,7 +31,8 @@
     "test:password-reset-security": "node scripts/test-password-reset-security.mjs",
     "cookbook:import": "node --experimental-strip-types scripts/import-recipes.ts --apply",
     "cookbook:import:dry-run": "node --experimental-strip-types scripts/import-recipes.ts",
-    "test:admin-auth-security": "node --experimental-strip-types scripts/test-admin-auth-security.mjs"
+    "test:admin-auth-security": "node --experimental-strip-types scripts/test-admin-auth-security.mjs",
+    "test:canonical-recipes": "node --experimental-strip-types scripts/test-canonical-recipes.mjs"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",
