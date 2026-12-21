@@ -100,6 +100,8 @@ async function main() {
   let plannedServingUpdates = 0;
   let updatedYieldLabels = 0;
   let plannedYieldLabelUpdates = 0;
+  let linkedSourceIds = 0;
+  let plannedSourceIdLinks = 0;
 
   for (const file of files) {
     try {
@@ -171,6 +173,21 @@ async function main() {
         : undefined;
 
       if (existing) {
+        // Older imports matched by slug but never backfilled the stable source
+        // ID. Link those rows now so later imports and duplicate selection can
+        // reliably identify the canonical GitHub-backed recipe.
+        if (sourceId !== undefined && existing.githubId === null) {
+          if (applyChanges) {
+            await prisma.recipe.update({
+              where: { id: existing.id },
+              data: { githubId: sourceId },
+            });
+            linkedSourceIds++;
+          } else {
+            plannedSourceIdLinks++;
+          }
+        }
+
         const sourceImage =
           typeof recipe.image === "string" ? recipe.image : undefined;
         const isRemoteImage = /^https?:\/\//i.test(sourceImage ?? "");
@@ -441,6 +458,8 @@ async function main() {
   console.log(`Serving updates planned: ${plannedServingUpdates}`);
   console.log(`Existing yield labels updated: ${updatedYieldLabels}`);
   console.log(`Yield label updates planned: ${plannedYieldLabelUpdates}`);
+  console.log(`Existing source IDs linked: ${linkedSourceIds}`);
+  console.log(`Source ID links planned: ${plannedSourceIdLinks}`);
   if (!applyChanges) console.log("No database changes were made.");
   if (failed > 0) process.exitCode = 1;
 }
