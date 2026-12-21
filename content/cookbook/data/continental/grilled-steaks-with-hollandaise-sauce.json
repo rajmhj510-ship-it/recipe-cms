@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "45 min",
   "difficulty": "Hard",
+  "servings": "2 servings",
   "image": "assets/images/continental/grilled-steaks-with-hollandaise-sauce.jpg",
   "ingredients": [
     {
@@ -90,6 +91,5 @@
     "Use a thermometer rather than relying only on time or grill marks.",
     "Use pasteurized egg yolks for Hollandaise and serve the sauce promptly.",
     "If the Hollandaise splits, whisk a teaspoon of warm water in a clean bowl and slowly whisk the split sauce into it."
-  ],
-  "servings": "2 servings"
+  ]
 }
