@@ -1,11 +1,12 @@
 {
   "id": 446,
   "title": "Suji Halawa (Semolina Dessert)",
+  "description": "A comforting Indian semolina halwa made by roasting suji in ghee, then simmering it with hot water and sugar until soft and glossy. Cardamom and toasted nuts add fragrance and crunch.",
   "category": "Indian",
-  "image": "assets/images/indian/suji-halawa.jpg",
   "time": "25 min",
   "difficulty": "Easy",
   "servings": 4,
+  "image": "assets/images/indian/suji-halawa.jpg",
   "ingredients": [
     {
       "title": "Ingredients",
@@ -64,6 +65,5 @@
     "Plating: Use a ring mold to shape halawa into a neat cylinder or dome.",
     "Garnish: Top with gold/silver leaf (vark), slivered pistachios, and a saffron strand.",
     "Pairing: Serve warm with masala chai or as a side to puris (for traditional service)."
-  ],
-  "description": "A comforting Indian semolina halwa made by roasting suji in ghee, then simmering it with hot water and sugar until soft and glossy. Cardamom and toasted nuts add fragrance and crunch."
+  ]
 }
