@@ -1,10 +1,12 @@
 {
   "id": 482,
   "title": "Vegetable Jalfrezi",
+  "description": "Vegetable jalfrezi is a lively Indian stir-fry of crisp-tender vegetables tossed in a spiced onion and tomato masala. Bell peppers, carrots, beans and cauliflower provide colour and texture, while a squeeze of lemon brightens the finished dish.",
   "category": "Indian",
-  "image": "assets/images/indian/vegetable-jhalfrezi.jpg",
-  "servings": "4 servings",
   "time": "Prep: 20 min | Cooking: 25 min",
+  "difficulty": "Easy",
+  "servings": "4 servings",
+  "image": "assets/images/indian/vegetable-jhalfrezi.jpg",
   "ingredients": [
     {
       "title": "For the base sauce",
@@ -93,7 +95,5 @@
     "Tomato balance: Fresh tomatoes give acidity, while tomato purée deepens umami.",
     "Layer spices: Bloom whole spices in oil first, then ground spices in cooked onion–tomato masala for complexity.",
     "Paneer option: For a richer dish, lightly fry paneer cubes until golden before adding at the end."
-  ],
-  "description": "Vegetable jalfrezi is a lively Indian stir-fry of crisp-tender vegetables tossed in a spiced onion and tomato masala. Bell peppers, carrots, beans and cauliflower provide colour and texture, while a squeeze of lemon brightens the finished dish.",
-  "difficulty": "Easy"
+  ]
 }
