@@ -1,13 +1,81 @@
 {
-  "id":"917","title":"Creamy Fettuccine Alfredo","description":"An Italian-American style fettuccine dish coated in a rich sauce of butter, cream, and freshly grated Parmigiano-Reggiano. Pasta water helps emulsify the sauce so it clings smoothly to each ribbon of pasta.","category":"Italian","time":"25 min","difficulty":"Easy","image":"assets/images/italian/fettuccine-afredo-sauce.jpg",
-  "ingredients":[{"title":"For the Pasta and Sauce","items":["340 g dried fettuccine","180 ml heavy cream","60 g unsalted butter, cut into pieces","120 g freshly grated Parmigiano-Reggiano","¼ tsp freshly grated nutmeg, optional","Salt, to taste","Freshly ground black pepper, to taste","Chopped fresh parsley, for garnish"]}],
-  "instruction":[
-    {"title":"Cook the Pasta","steps":["Bring a large pot of water to a boil and salt it generously.","Cook the fettuccine according to the packet instructions until al dente.","Reserve at least 250 ml of pasta water before draining."]},
-    {"title":"Warm the Cream and Butter","steps":["While the pasta cooks, place the cream and butter in a wide skillet over medium-low heat.","Warm gently until the butter melts and the mixture is steaming lightly. Do not boil rapidly.","Stir in the nutmeg if using."]},
-    {"title":"Emulsify with Cheese","steps":["Reduce the heat to low or remove the skillet from the heat.","Add the grated Parmigiano-Reggiano in a few additions, stirring until melted and smooth.","Add a splash of hot pasta water to loosen the sauce if needed."]},
-    {"title":"Toss the Pasta","steps":["Add the drained fettuccine to the skillet.","Toss gently over very low heat, adding reserved pasta water a tablespoon at a time until the sauce coats the pasta in a silky layer.","Avoid boiling the sauce after adding the cheese, as high heat can make it grainy or cause it to separate."]},
-    {"title":"Season and Serve","steps":["Taste and adjust with salt and freshly ground black pepper.","Divide among warm plates, garnish with parsley, and finish with extra Parmigiano if desired.","Serve immediately."]}
+  "id": "917",
+  "title": "Creamy Fettuccine Alfredo",
+  "description": "An Italian-American style fettuccine dish coated in a rich sauce of butter, cream, and freshly grated Parmigiano-Reggiano. Pasta water helps emulsify the sauce so it clings smoothly to each ribbon of pasta.",
+  "category": "Italian",
+  "time": "25 min",
+  "difficulty": "Easy",
+  "image": "assets/images/italian/fettuccine-afredo-sauce.jpg",
+  "ingredients": [
+    {
+      "title": "For the Pasta and Sauce",
+      "items": [
+        "340 g dried fettuccine",
+        "180 ml heavy cream",
+        "60 g unsalted butter, cut into pieces",
+        "120 g freshly grated Parmigiano-Reggiano",
+        "¼ tsp freshly grated nutmeg, optional",
+        "Salt, to taste",
+        "Freshly ground black pepper, to taste",
+        "Chopped fresh parsley, for garnish"
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve immediately while the sauce is silky.","Pair with garlic bread or a simple green salad.","Finish with extra Parmigiano-Reggiano and freshly cracked black pepper."]},
-  "chefTips":["This cream-enriched version is an Italian-American style Alfredo; traditional Roman fettuccine al burro is made without cream.","Use freshly grated Parmigiano-Reggiano because pre-grated cheese may not melt smoothly.","Pasta water contains starch and helps emulsify the sauce; add it gradually.","Keep the heat low when adding cheese and serve immediately because the sauce thickens as it cools."]
+  "instruction": [
+    {
+      "title": "Cook the Pasta",
+      "steps": [
+        "Bring a large pot of water to a boil and salt it generously.",
+        "Cook the fettuccine according to the packet instructions until al dente.",
+        "Reserve at least 250 ml of pasta water before draining."
+      ]
+    },
+    {
+      "title": "Warm the Cream and Butter",
+      "steps": [
+        "While the pasta cooks, place the cream and butter in a wide skillet over medium-low heat.",
+        "Warm gently until the butter melts and the mixture is steaming lightly. Do not boil rapidly.",
+        "Stir in the nutmeg if using."
+      ]
+    },
+    {
+      "title": "Emulsify with Cheese",
+      "steps": [
+        "Reduce the heat to low or remove the skillet from the heat.",
+        "Add the grated Parmigiano-Reggiano in a few additions, stirring until melted and smooth.",
+        "Add a splash of hot pasta water to loosen the sauce if needed."
+      ]
+    },
+    {
+      "title": "Toss the Pasta",
+      "steps": [
+        "Add the drained fettuccine to the skillet.",
+        "Toss gently over very low heat, adding reserved pasta water a tablespoon at a time until the sauce coats the pasta in a silky layer.",
+        "Avoid boiling the sauce after adding the cheese, as high heat can make it grainy or cause it to separate."
+      ]
+    },
+    {
+      "title": "Season and Serve",
+      "steps": [
+        "Taste and adjust with salt and freshly ground black pepper.",
+        "Divide among warm plates, garnish with parsley, and finish with extra Parmigiano if desired.",
+        "Serve immediately."
+      ]
+    }
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve immediately while the sauce is silky.",
+      "Pair with garlic bread or a simple green salad.",
+      "Finish with extra Parmigiano-Reggiano and freshly cracked black pepper."
+    ]
+  },
+  "chefTips": [
+    "This cream-enriched version is an Italian-American style Alfredo; traditional Roman fettuccine al burro is made without cream.",
+    "Use freshly grated Parmigiano-Reggiano because pre-grated cheese may not melt smoothly.",
+    "Pasta water contains starch and helps emulsify the sauce; add it gradually.",
+    "Keep the heat low when adding cheese and serve immediately because the sauce thickens as it cools."
+  ],
+  "yield": "4 servings"
 }
