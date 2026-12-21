@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "2 hr 45 min",
   "difficulty": "Medium",
+  "servings": "About 1.5 litres, depending on simmering and straining",
   "image": "assets/images/continental/mutton-broth.jpg",
   "ingredients": [
     {
@@ -90,6 +91,5 @@
     "Start with cold water and keep the liquid at a gentle simmer.",
     "Season after straining because the broth may concentrate as it cooks.",
     "Cool leftovers promptly and refrigerate in shallow containers."
-  ],
-  "servings": "About 1.5 litres, depending on simmering and straining"
+  ]
 }
