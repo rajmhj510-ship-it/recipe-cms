@@ -105,14 +105,14 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `classic-french-toast` — reviewed 2026-12-21
 - [x] `classic-hamburger` — reviewed 2026-12-21
 - [x] `club-sandwich` — reviewed 2026-12-21
-- [ ] `cornflakes-coated-chicken`
-- [ ] `court-bouillon-for-poaching-fish`
-- [ ] `cream-of-green-peas-soup`
-- [ ] `cream-of-mushroom-soup`
-- [ ] `cream-of-spinach-soup`
-- [ ] `cream-of-tomato-soup`
-- [ ] `creamy-cauliflower-soup`
-- [ ] `crispy-chicken-strips-with-garlic-herb-aioli`
+- [x] `cornflakes-coated-chicken` — reviewed 2026-12-21
+- [x] `court-bouillon-for-poaching-fish` — reviewed 2026-12-21
+- [x] `cream-of-green-peas-soup` — reviewed 2026-12-21
+- [x] `cream-of-mushroom-soup` — reviewed 2026-12-21
+- [x] `cream-of-spinach-soup` — reviewed 2026-12-21
+- [x] `cream-of-tomato-soup` — reviewed 2026-12-21
+- [x] `creamy-cauliflower-soup` — reviewed 2026-12-21
+- [x] `crispy-chicken-strips-with-garlic-herb-aioli` — reviewed 2026-12-21
 - [ ] `egg-mayonnaise`
 - [ ] `eggs-benedict`
 - [ ] `espagnole-sauce-brown-sauce`
