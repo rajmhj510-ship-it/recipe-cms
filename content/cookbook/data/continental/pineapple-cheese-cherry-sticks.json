@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "15 min",
   "difficulty": "Easy",
+  "servings": "12–15 canapé sticks",
   "image": "assets/images/continental/pineapple-cheese-&-cherry-sticks.jpg",
   "ingredients": [
     {
@@ -63,6 +64,5 @@
     "Use a firm cheese that holds its shape when cubed.",
     "Assemble shortly before serving and keep refrigerated; do not leave dairy-based canapés at room temperature for more than 2 hours.",
     "Avoid torching the cheese on the skewers; it can melt unevenly and make the fruit difficult to handle."
-  ],
-  "servings": "12–15 canapé sticks"
+  ]
 }
