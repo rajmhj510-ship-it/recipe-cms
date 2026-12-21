@@ -1,11 +1,12 @@
 {
   "id": 455,
   "title": "Medu Vada (Savory Donuts)",
+  "description": "Medu vada are crisp, doughnut-shaped South Indian fritters made from a fluffy ground urad-dal batter seasoned with ginger, chilies, curry leaves and pepper. The batter should be thick and aerated so the vadas stay light inside. Serve hot with coconut chutney and sambar.",
   "category": "Indian",
-  "image": "assets/images/indian/medu-vada.jpg",
   "time": "5 hr",
   "difficulty": "Medium",
   "servings": 8,
+  "image": "assets/images/indian/medu-vada.jpg",
   "ingredients": [
     {
       "title": "For the Batter",
@@ -87,6 +88,5 @@
     "No Excess Water: Adding too much water makes the batter heavy and vadas oily.",
     "Uniform Oil Temperature: If oil is too hot, vadas will brown outside but stay raw inside. Too cold, they’ll soak up oil.",
     "Banana Leaf Shaping: Traditional South Indian chefs often shape vadas on banana leaves for perfect roundness."
-  ],
-  "description": "Medu vada are crisp, doughnut-shaped South Indian fritters made from a fluffy ground urad-dal batter seasoned with ginger, chilies, curry leaves and pepper. The batter should be thick and aerated so the vadas stay light inside. Serve hot with coconut chutney and sambar."
+  ]
 }
