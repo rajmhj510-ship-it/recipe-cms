@@ -1,11 +1,12 @@
 {
   "id": 477,
   "title": "Aloo Gobi",
+  "description": "Aloo gobi is a classic Indian vegetable dish combining potatoes and cauliflower with turmeric, cumin, coriander and warming spices. This version uses a little water to help the vegetables cook through while keeping the finished dish mostly dry. The cauliflower should be tender but still hold its shape.",
   "category": "Indian",
-  "image": "assets/images/indian/aloo-gobi.jpg",
   "time": "35 min",
   "difficulty": "Medium",
   "servings": 4,
+  "image": "assets/images/indian/aloo-gobi.jpg",
   "ingredients": [
     {
       "title": "Vegetables & Base",
@@ -96,6 +97,5 @@
     "Parboiling is optional; if you skip it, add the potatoes first and give them a head start before adding cauliflower.",
     "Avoid adding too much water: aloo gobi is usually served as a relatively dry sabzi, not a soup-like curry.",
     "Stir gently to keep the cauliflower florets intact."
-  ],
-  "description": "Aloo gobi is a classic Indian vegetable dish combining potatoes and cauliflower with turmeric, cumin, coriander and warming spices. This version uses a little water to help the vegetables cook through while keeping the finished dish mostly dry. The cauliflower should be tender but still hold its shape."
+  ]
 }
