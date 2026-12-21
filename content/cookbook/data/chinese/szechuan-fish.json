@@ -7,7 +7,7 @@
   "image": "assets/images/chinese/fish-szechuan-sauce.jpg",
   "ingredients": [
     {
-      "title": "For the Fish:",
+      "title": "For the Fish",
       "items": [
         "500 g skinless white fish fillets (cod, seabass, or tilapia)",
         "1 tsp salt",
@@ -18,7 +18,7 @@
       ]
     },
     {
-      "title": "For the Szechuan Sauce:",
+      "title": "For the Szechuan Sauce",
       "items": [
         "2 tbsp vegetable oil",
         "5–6 dried red chilies, halved (adjust to taste)",
@@ -36,7 +36,7 @@
       ]
     },
     {
-      "title": "Garnish:",
+      "title": "Garnish",
       "items": [
         "Fresh cilantro or sliced scallions",
         "Toasted sesame seeds (optional)"
