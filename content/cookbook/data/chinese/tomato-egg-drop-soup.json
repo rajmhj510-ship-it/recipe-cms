@@ -1,9 +1,11 @@
 {
   "id": 212,
   "title": "Tomato Egg Drop Soup",
+  "description": "A comforting Chinese soup of ripe tomatoes simmered with garlic, ginger and stock, finished with delicate ribbons of beaten egg. A little soy and sesame oil deepen the flavor, while spring onion and white pepper provide a fresh finish.",
   "category": "Chinese",
   "time": "25 min",
   "difficulty": "Easy",
+  "servings": "4 servings",
   "image": "assets/images/chinese/tomato-egg-drop-soup.jpg",
   "ingredients": [
     {
@@ -77,7 +79,5 @@
     "Pour eggs slowly while stirring to create silky ribbons.",
     "Adjust acidity with a pinch of sugar if tomatoes are too sour.",
     "Homemade chicken stock significantly improves flavor."
-  ],
-  "description": "A comforting Chinese soup of ripe tomatoes simmered with garlic, ginger and stock, finished with delicate ribbons of beaten egg. A little soy and sesame oil deepen the flavor, while spring onion and white pepper provide a fresh finish.",
-  "servings": "4 servings"
+  ]
 }
