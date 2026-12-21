@@ -1,11 +1,12 @@
 {
   "id": 456,
   "title": "Mint Chutney (Pudina Chutney)",
+  "description": "Pudina Chutney is a bright green Indian condiment blended from fresh mint and coriander with green chilies, ginger, lemon juice and roasted cumin. A little sugar balances the herbs and acidity; serve with samosas, pakoras, kebabs, sandwiches or grilled foods.",
   "category": "Indian",
-  "image": "assets/images/indian/mint-chutney.jpg",
   "time": "10 min",
   "difficulty": "Easy",
   "servings": "1 cup",
+  "image": "assets/images/indian/mint-chutney.jpg",
   "ingredients": [
     {
       "title": "For the Chutney",
@@ -77,6 +78,5 @@
     "Balance: Lemon provides acidity, sugar balances mint bitterness, and roasted cumin adds earthy depth.",
     "Creamy variation: For chaat or street-food applications, mix the chutney with an equal amount of yogurt for a milder, creamier dip.",
     "Keep fresh chutney chilled and use a clean spoon each time. If mixed with yogurt, refrigerate promptly and use within 1–2 days."
-  ],
-  "description": "Pudina Chutney is a bright green Indian condiment blended from fresh mint and coriander with green chilies, ginger, lemon juice and roasted cumin. A little sugar balances the herbs and acidity; serve with samosas, pakoras, kebabs, sandwiches or grilled foods."
+  ]
 }
