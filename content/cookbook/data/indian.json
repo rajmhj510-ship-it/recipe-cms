@@ -146,8 +146,8 @@
     "category": "Indian",
     "file": "data/indian/bread-pakoda.json",
     "image": "assets/images/indian/bread-pakoda.jpg",
-    "time": "30 min",
-    "difficulty": "Easy",
+    "time": "60 min",
+    "difficulty": "Medium",
     "description": "Bread pakoda is a popular Indian tea-time snack made by sandwiching spiced potato filling between bread slices, coating the sandwich in gram-flour batter and deep-frying until crisp. Let the filling cool fully before assembling, and fry at a steady moderate temperature so the coating cooks without burning.",
     "servings": "8–10 bread pakodas"
   },
@@ -267,7 +267,7 @@
     "category": "Indian",
     "file": "data/indian/tomato-shorba.json",
     "image": "assets/images/indian/tomato-shorba.jpg",
-    "time": "15 min",
+    "time": "25 min",
     "difficulty": "Easy",
     "description": "Tomato shorba is a light Indian tomato soup seasoned with cumin, ginger, garlic and warming ground spices. It is thinner and more aromatic than a creamy tomato soup, making a simple starter or accompaniment to rice dishes.",
     "servings": "2–3 servings"
@@ -278,8 +278,8 @@
     "category": "Indian",
     "file": "data/indian/mulligatawny-soup.json",
     "image": "assets/images/indian/mulligatawny-soup.jpg",
-    "time": "40 min",
-    "difficulty": "Medium",
+    "time": "1 hr",
+    "difficulty": "Easy",
     "description": "Mulligatawny is a richly spiced Anglo-Indian soup with roots in South Indian pepper-water traditions. This version combines red lentils, vegetables, apple and warm spices, then finishes with coconut milk or cream and lemon. It can be served smooth or lightly textured, with optional cooked chicken or tofu.",
     "servings": "6 starter servings or 4 main-course servings"
   },
@@ -289,8 +289,8 @@
     "category": "Indian",
     "file": "data/indian/chicken-sorba.json",
     "image": "assets/images/indian/chicken-sorba.jpg",
-    "time": "50 min",
-    "difficulty": "Medium",
+    "time": "1 hr",
+    "difficulty": "Easy",
     "description": "Chicken sorba is a light, warming Indian chicken soup made by simmering bone-in chicken with onion, tomato, ginger, garlic and whole spices. The chicken is shredded back into the broth and finished with fresh coriander and lemon. Adjust the water for a lighter or more concentrated soup.",
     "servings": "4–6 servings"
   },
