@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "15 min",
   "difficulty": "Easy",
+  "servings": "Variable; use the stated 2:1:1 vegetable ratio",
   "image": "assets/images/continental/mirepoix.jpg",
   "ingredients": [
     {
@@ -47,6 +48,5 @@
     "Uniform cuts help the vegetables cook evenly.",
     "Sweating draws out sweetness without browning; use moderate heat and stir occasionally.",
     "For a brown stock, roast or brown the vegetables instead of gently sweating them."
-  ],
-  "servings": "Variable; use the stated 2:1:1 vegetable ratio"
+  ]
 }
