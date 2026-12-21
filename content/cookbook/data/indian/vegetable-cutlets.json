@@ -1,11 +1,12 @@
 {
   "id": 415,
   "title": "Vegetable Cutlets",
+  "description": "Vegetable cutlets are crisp Indian patties made with mashed potatoes, peas, carrots and other vegetables seasoned with ginger, chilies and warm spices. A light flour batter and breadcrumb coating create a crunchy crust when shallow-fried. Serve with mint or tamarind chutney.",
   "category": "Indian",
-  "image": "assets/images/indian/vegetable-cutlets.jpg",
   "time": "50 min",
   "difficulty": "Easy",
   "servings": "12–15 medium cutlets",
+  "image": "assets/images/indian/vegetable-cutlets.jpg",
   "ingredients": [
     {
       "title": "For the Vegetable Mixture",
@@ -97,6 +98,5 @@
     "Coating: Coat the cutlets evenly with bread crumbs for a crisp exterior.",
     "Frying: Maintain medium heat so the cutlets become golden and crisp without browning too quickly.",
     "Make-ahead: Shape and coat the cutlets in advance, refrigerate, and fry just before serving."
-  ],
-  "description": "Vegetable cutlets are crisp Indian patties made with mashed potatoes, peas, carrots and other vegetables seasoned with ginger, chilies and warm spices. A light flour batter and breadcrumb coating create a crunchy crust when shallow-fried. Serve with mint or tamarind chutney."
+  ]
 }
