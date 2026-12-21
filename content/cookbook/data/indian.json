@@ -357,7 +357,8 @@
     "image": "assets/images/indian/sandesh.jpg",
     "time": "45 min",
     "difficulty": "Medium",
-    "description": "Sandesh is a delicate Bengali sweet made from fresh chhena (curdled milk), gently cooked with sugar and cardamom until soft and smooth. Shape it into small discs or traditional molds and finish with nuts or saffron."
+    "description": "Sandesh is a delicate Bengali sweet made from fresh chhena (curdled milk), gently cooked with sugar and cardamom until soft and smooth. Shape it into small discs or traditional molds and finish with nuts or saffron.",
+    "servings": 12
   },
   {
     "id": 434,
@@ -367,7 +368,8 @@
     "image": "assets/images/indian/bengali-chenna-rasgulla.jpg",
     "time": "70 min",
     "difficulty": "Medium",
-    "description": "Bengali chenna rasgulla are soft, spongy cheese balls cooked in a light sugar syrup. Fresh chenna must retain some moisture, be kneaded until smooth and shaped without cracks before cooking in a steadily boiling syrup. This small-batch version makes about 10–12 small rasgullas; the exact yield depends on how the chenna is portioned."
+    "description": "Bengali chenna rasgulla are soft, spongy cheese balls cooked in a light sugar syrup. Fresh chenna must retain some moisture, be kneaded until smooth and shaped without cracks before cooking in a steadily boiling syrup. This small-batch version makes about 10–12 small rasgullas; the exact yield depends on how the chenna is portioned.",
+    "servings": "Makes about 10–12 small rasgullas"
   },
   {
     "id": 435,
@@ -377,7 +379,8 @@
     "image": "assets/images/indian/peda.jpg",
     "time": "35–40 min",
     "difficulty": "Easy",
-    "description": "Peda is a soft Indian milk sweet made by cooking milk powder and condensed milk with ghee until the mixture forms a pliable dough. Cardamom and optional saffron add fragrance; shape into small discs and finish with chopped almonds or pistachios."
+    "description": "Peda is a soft Indian milk sweet made by cooking milk powder and condensed milk with ghee until the mixture forms a pliable dough. Cardamom and optional saffron add fragrance; shape into small discs and finish with chopped almonds or pistachios.",
+    "servings": "12–15 medium pedas"
   },
   {
     "id": 436,
@@ -387,7 +390,8 @@
     "image": "assets/images/indian/motichoor-ladoo.jpg",
     "time": "60 min",
     "difficulty": "Medium",
-    "description": "Motichoor Ladoo is a festive Indian sweet made from tiny besan droplets fried into delicate boondi, coated in saffron-cardamom sugar syrup and shaped into soft round ladoos. Chopped pistachios and almonds add a finishing crunch."
+    "description": "Motichoor Ladoo is a festive Indian sweet made from tiny besan droplets fried into delicate boondi, coated in saffron-cardamom sugar syrup and shaped into soft round ladoos. Chopped pistachios and almonds add a finishing crunch.",
+    "servings": 25
   },
   {
     "id": 437,
@@ -397,7 +401,8 @@
     "image": "assets/images/indian/jalebi.jpg",
     "time": "About 5–13 hr (including 4–12 hr fermentation, depending on temperature)",
     "difficulty": "Medium",
-    "description": "Jalebi is a crisp Indian sweet made by piping a fermented, lightly tangy flour batter into hot ghee or oil, frying it into spirals and dipping it briefly in warm saffron-cardamom sugar syrup. Serve fresh for the best contrast between the crisp exterior and syrupy center."
+    "description": "Jalebi is a crisp Indian sweet made by piping a fermented, lightly tangy flour batter into hot ghee or oil, frying it into spirals and dipping it briefly in warm saffron-cardamom sugar syrup. Serve fresh for the best contrast between the crisp exterior and syrupy center.",
+    "servings": 4
   },
   {
     "id": 438,
@@ -407,7 +412,8 @@
     "image": "assets/images/indian/kulfi.jpg",
     "time": "8 hr 45 min",
     "difficulty": "Medium",
-    "description": "Kulfi is a traditional Indian frozen milk dessert made by reducing full-fat milk and enriching it with condensed milk, cream, cardamom and saffron. Chopped pistachios and almonds add texture; optional mango or rose creates a flavor variation."
+    "description": "Kulfi is a traditional Indian frozen milk dessert made by reducing full-fat milk and enriching it with condensed milk, cream, cardamom and saffron. Chopped pistachios and almonds add texture; optional mango or rose creates a flavor variation.",
+    "servings": 8
   },
   {
     "id": 439,
@@ -417,7 +423,8 @@
     "image": "assets/images/indian/badam-barfi.jpg",
     "time": "60 min",
     "difficulty": "Medium",
-    "description": "Badam Barfi is a rich Indian almond fudge made from finely ground blanched almonds cooked with sugar syrup, ghee, saffron and cardamom. The smooth mixture is set in a tray, cut into diamonds and optionally decorated with edible silver leaf and pistachios."
+    "description": "Badam Barfi is a rich Indian almond fudge made from finely ground blanched almonds cooked with sugar syrup, ghee, saffron and cardamom. The smooth mixture is set in a tray, cut into diamonds and optionally decorated with edible silver leaf and pistachios.",
+    "servings": 20
   },
   {
     "id": 440,
@@ -427,7 +434,8 @@
     "image": "assets/images/indian/doodh-barfi.jpg",
     "time": "About 2–3 hr (milk reduction time varies)",
     "difficulty": "Medium",
-    "description": "Doodh barfi is a milk-based Indian sweet made by reducing full-fat milk until it forms thick milk solids, then cooking them with sugar, ghee and cardamom before setting into soft squares. The slow reduction takes patience and frequent stirring to prevent scorching. Garnish with nuts or saffron if desired."
+    "description": "Doodh barfi is a milk-based Indian sweet made by reducing full-fat milk until it forms thick milk solids, then cooking them with sugar, ghee and cardamom before setting into soft squares. The slow reduction takes patience and frequent stirring to prevent scorching. Garnish with nuts or saffron if desired.",
+    "servings": 20
   },
   {
     "id": 441,
