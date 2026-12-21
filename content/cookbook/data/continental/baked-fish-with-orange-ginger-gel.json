@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "45 min",
   "difficulty": "Medium",
+  "servings": "4 servings",
   "image": "assets/images/continental/baked-fish-with-orange-ginger-gel.jpg",
   "ingredients": [
     {
@@ -96,6 +97,5 @@
     "Agar-agar must reach a full boil to set reliably; blending the chilled gel produces the smooth, pipeable texture.",
     "Prepare the gel and beurre blanc reduction ahead, but cook the fish just before serving.",
     "Beurre blanc can split if it becomes too hot. Keep it warm over very low heat and whisk in a teaspoon of cold water if it begins to separate."
-  ],
-  "servings": "4 servings"
+  ]
 }
