@@ -1,12 +1,71 @@
 {
-  "id":"902","title":"Cooked Italian Pizza Sauce","description":"A simple cooked tomato sauce for homemade pizza, made with crushed plum tomatoes, olive oil, garlic, oregano, and fresh basil. Simmering briefly concentrates the flavour while keeping the sauce spreadable rather than thick like a pasta sauce.","category":"Italian","time":"30 min","difficulty":"Easy","image":"assets/images/italian/pizza-sauce.jpg",
-  "ingredients":[{"title":"For the Sauce","items":["1 can (about 800 g) whole peeled plum tomatoes","2 tbsp extra-virgin olive oil","2 garlic cloves, thinly sliced","1 tsp dried oregano","½ tsp fine sea salt, or to taste","Freshly ground black pepper, to taste","6–8 fresh basil leaves, torn","½ tsp sugar, optional and only if the tomatoes are unusually acidic"]}],
-  "instruction":[
-    {"title":"Crush the Tomatoes","steps":["Drain a little excess liquid from the tomatoes if they are very watery, reserving it in case the sauce needs loosening.","Crush the tomatoes by hand or pass them through a food mill. Keep some texture rather than blending to a completely smooth purée."]},
-    {"title":"Infuse the Oil","steps":["Warm the olive oil in a saucepan over low to medium-low heat.","Add the sliced garlic and cook gently until fragrant and just beginning to turn pale gold. Do not brown or burn it."]},
-    {"title":"Simmer the Sauce","steps":["Add the crushed tomatoes, oregano, salt, and black pepper.","Bring to a gentle simmer and cook uncovered for 20–25 minutes, stirring occasionally, until slightly thickened but still easy to spread.","Add a splash of the reserved tomato liquid if the sauce becomes too thick."]},
-    {"title":"Finish and Cool","steps":["Remove the pan from the heat and stir in the fresh basil.","Taste and adjust the seasoning; add sugar only if the tomatoes are particularly acidic.","Cool before spreading on pizza dough."]}
+  "id": "902",
+  "title": "Cooked Italian Pizza Sauce",
+  "description": "A simple cooked tomato sauce for homemade pizza, made with crushed plum tomatoes, olive oil, garlic, oregano, and fresh basil. Simmering briefly concentrates the flavour while keeping the sauce spreadable rather than thick like a pasta sauce.",
+  "category": "Italian",
+  "time": "30 min",
+  "difficulty": "Easy",
+  "image": "assets/images/italian/pizza-sauce.jpg",
+  "ingredients": [
+    {
+      "title": "For the Sauce",
+      "items": [
+        "1 can (about 800 g) whole peeled plum tomatoes",
+        "2 tbsp extra-virgin olive oil",
+        "2 garlic cloves, thinly sliced",
+        "1 tsp dried oregano",
+        "½ tsp fine sea salt, or to taste",
+        "Freshly ground black pepper, to taste",
+        "6–8 fresh basil leaves, torn",
+        "½ tsp sugar, optional and only if the tomatoes are unusually acidic"
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Yield and Storage","items":["Makes about 600–700 g sauce, enough for several pizzas depending on the amount used per base.","Refrigerate in a covered container for up to 4 days.","Freeze in small portions for up to 2–3 months."]},
-  "chefTips":["This is a gently cooked pizza sauce; for a traditional Neapolitan-style raw sauce, simply crush good tomatoes and season lightly without cooking.","Keep the sauce spreadable, not paste-thick; it will reduce further in the hot oven.","Avoid browning the garlic because burnt garlic makes the sauce bitter.","Cool promptly and refrigerate within 2 hours."]
+  "instruction": [
+    {
+      "title": "Crush the Tomatoes",
+      "steps": [
+        "Drain a little excess liquid from the tomatoes if they are very watery, reserving it in case the sauce needs loosening.",
+        "Crush the tomatoes by hand or pass them through a food mill. Keep some texture rather than blending to a completely smooth purée."
+      ]
+    },
+    {
+      "title": "Infuse the Oil",
+      "steps": [
+        "Warm the olive oil in a saucepan over low to medium-low heat.",
+        "Add the sliced garlic and cook gently until fragrant and just beginning to turn pale gold. Do not brown or burn it."
+      ]
+    },
+    {
+      "title": "Simmer the Sauce",
+      "steps": [
+        "Add the crushed tomatoes, oregano, salt, and black pepper.",
+        "Bring to a gentle simmer and cook uncovered for 20–25 minutes, stirring occasionally, until slightly thickened but still easy to spread.",
+        "Add a splash of the reserved tomato liquid if the sauce becomes too thick."
+      ]
+    },
+    {
+      "title": "Finish and Cool",
+      "steps": [
+        "Remove the pan from the heat and stir in the fresh basil.",
+        "Taste and adjust the seasoning; add sugar only if the tomatoes are particularly acidic.",
+        "Cool before spreading on pizza dough."
+      ]
+    }
+  ],
+  "servingSuggestions": {
+    "title": "Yield and Storage",
+    "items": [
+      "Makes about 600–700 g sauce, enough for several pizzas depending on the amount used per base.",
+      "Refrigerate in a covered container for up to 4 days.",
+      "Freeze in small portions for up to 2–3 months."
+    ]
+  },
+  "chefTips": [
+    "This is a gently cooked pizza sauce; for a traditional Neapolitan-style raw sauce, simply crush good tomatoes and season lightly without cooking.",
+    "Keep the sauce spreadable, not paste-thick; it will reduce further in the hot oven.",
+    "Avoid browning the garlic because burnt garlic makes the sauce bitter.",
+    "Cool promptly and refrigerate within 2 hours."
+  ],
+  "yield": "About 600–700 g"
 }
