@@ -394,20 +394,20 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `red-curry-paste` — reviewed 2026-12-21
 - [x] `sweet-eggplant-and-oyster-mushroom-stir-fry` — reviewed 2026-12-21
 - [x] `tofu-larb` — reviewed 2026-12-21
-- [ ] `tom-kha-gai`
-- [ ] `tom-yam-kai`
+- [x] `tom-kha-gai` — reviewed 2026-12-21
+- [x] `tom-yam-kai` — reviewed 2026-12-21
 
 ## Tibetan (1)
 
-- [ ] `thenthuk`
+- [x] `thenthuk` — reviewed 2026-12-21
 
 ## Turkish (6)
 
-- [ ] `adana-kebab`
-- [ ] `baklava`
-- [ ] `hunkar-begendi`
-- [ ] `iskender-kebab`
-- [ ] `kunefe`
+- [x] `adana-kebab` — reviewed 2026-12-21
+- [x] `baklava` — reviewed 2026-12-21
+- [x] `hunkar-begendi` — reviewed 2026-12-21
+- [x] `iskender-kebab` — reviewed 2026-12-21
+- [x] `kunefe` — reviewed 2026-12-21
 - [ ] `tulumba`
 
 ## Vietnamese (1)
