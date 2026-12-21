@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "60 min",
   "difficulty": "Medium",
+  "servings": "2 servings",
   "image": "assets/images/continental/supreme-of-chicken-with-mushroom-velouté-&-Truffle-mash.jpg",
   "ingredients": [
     {
@@ -114,6 +115,5 @@
     "Cook mushrooms until their moisture has evaporated before adding flour.",
     "Use truffle oil sparingly; a little is enough to flavour the mash.",
     "Rest the chicken for 5 minutes before slicing to retain its juices."
-  ],
-  "servings": "2 servings"
+  ]
 }
