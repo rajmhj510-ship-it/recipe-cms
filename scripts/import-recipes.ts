@@ -208,6 +208,21 @@ async function main() {
         }
       }
 
+      // A slug/title match is not safe when the legacy row already carries a
+      // different source ID. Do not let a recipe with a reused ID refresh it.
+      if (
+        existing &&
+        sourceId !== undefined &&
+        existing.githubId !== null &&
+        existing.githubId !== sourceId
+      ) {
+        skipped++;
+        console.warn(
+          `Database source ID conflict; manual review required: ${title} (database source ID ${existing.githubId}, file source ID ${sourceId}).`,
+        );
+        continue;
+      }
+
       const rawYield = typeof recipe.servings === "string" && recipe.servings.trim()
         ? recipe.servings.trim()
         : undefined;
