@@ -5,6 +5,7 @@
   "category": "Mexican",
   "time": "1 hr",
   "difficulty": "Medium",
+  "servings": "4 servings (2 chicken pieces per serving)",
   "image": "assets/images/mexican/entomatado-de-pollo.jpg",
   "ingredients": [
     {
@@ -96,6 +97,5 @@
     "Char the tomatoes and poblano for a deeper flavour.",
     "Simmer gently rather than boiling rapidly so the chicken stays tender.",
     "Use a thermometer to confirm 74°C (165°F) in the thickest part of each chicken piece."
-  ],
-  "servings": "4 servings (2 chicken pieces per serving)"
+  ]
 }
