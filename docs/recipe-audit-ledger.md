@@ -292,14 +292,14 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `tomato-shorba` — reviewed
 - [x] `vegetable-cutlets` — reviewed 2026-12-21
 - [x] `vegetable-jhalfrezi` — reviewed 2026-12-21
-- [ ] `vegetable-korma`
-- [ ] `vegetable-pakoda-fritters`
-- [ ] `vegetable-pakoda`
-- [ ] `vegetable-pulao`
-- [ ] `ven-pongal`
-- [ ] `white-gravy-cco`
-- [ ] `white-gravy`
-- [ ] `yellow-gravy`
+- [x] `vegetable-korma` — reviewed 2026-12-21
+- [x] `vegetable-pakoda-fritters` — reviewed 2026-12-21
+- [x] `vegetable-pakoda` — reviewed 2026-12-21
+- [x] `vegetable-pulao` — reviewed 2026-12-21
+- [x] `ven-pongal` — reviewed 2026-12-21
+- [x] `white-gravy-cco` — reviewed 2026-12-21
+- [x] `white-gravy` — reviewed 2026-12-21
+- [x] `yellow-gravy` — reviewed 2026-12-21
 
 ## Indo-chinese (5)
 
