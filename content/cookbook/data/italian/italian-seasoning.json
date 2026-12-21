@@ -5,6 +5,7 @@
   "category": "Italian",
   "time": "5 min",
   "difficulty": "Easy",
+  "servings": "About ½ cup",
   "image": "assets/images/italian/italian-seasoning.jpg",
   "ingredients": [
     {
@@ -62,6 +63,5 @@
     "Add a small amount first and adjust to taste; dried herbs can become dominant if overused.",
     "For tomato sauces and seafood, add earlier in cooking so the dried herbs have time to soften.",
     "For a brighter finish, add fresh basil or parsley just before serving."
-  ],
-  "servings": "About ½ cup"
+  ]
 }
