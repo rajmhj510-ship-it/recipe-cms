@@ -623,7 +623,8 @@
     "image": "assets/images/continental/pasta-salad.jpg",
     "description": "A refreshing Mediterranean-style pasta salad featuring al dente pasta, crisp vegetables, creamy feta cheese, and a light homemade vinaigrette. Perfect as a side dish or a satisfying main course with optional protein additions.",
     "time": "30 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 362,
@@ -633,7 +634,8 @@
     "image": "assets/images/continental/prawn-shrimp-cocktail.jpg",
     "description": "Poached prawns served with a classic Marie Rose sauce over crisp lettuce, finished with fresh herbs and lemon for a timeless continental appetizer.",
     "time": "25 min, plus chilling",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 363,
@@ -643,7 +645,8 @@
     "image": "assets/images/continental/prawn-bisque.jpg",
     "description": "A rich and velvety French-style prawn bisque prepared from roasted prawn shells, aromatic vegetables, cream, and finished with buttery seared prawns.",
     "time": "1 hr 45 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4–6 starter servings"
   },
   {
     "id": 364,
@@ -653,7 +656,8 @@
     "image": "assets/images/continental/grilled-steaks-with-hollandaise-sauce.jpg",
     "description": "Perfectly grilled premium beef steaks paired with silky homemade Hollandaise sauce and classic continental accompaniments.",
     "time": "45 min",
-    "difficulty": "Hard"
+    "difficulty": "Hard",
+    "servings": "2 servings"
   },
   {
     "id": 365,
@@ -663,7 +667,8 @@
     "image": "assets/images/continental/pineapple-gazpacho.jpg",
     "description": "A refreshing chilled pineapple and vegetable gazpacho with bright tropical flavors, finished with elegant fine-dining garnishes.",
     "time": "2 hr 20 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 starter servings"
   },
   {
     "id": 366,
@@ -673,7 +678,8 @@
     "image": "assets/images/continental/classic-chicken-ballotine.jpg",
     "description": "Tender chicken thighs stuffed with a delicate chicken mousse, gently poached, pan-seared, and served with a rich velouté or jus.",
     "time": "1 hr 30 min",
-    "difficulty": "Hard"
+    "difficulty": "Hard",
+    "servings": "4 servings"
   },
   {
     "id": 367,
@@ -683,7 +689,8 @@
     "image": "assets/images/continental/cassic-caesar-salad.jpg",
     "description": "Crisp romaine lettuce tossed with authentic Caesar dressing, homemade croutons, and freshly shaved Parmesan cheese.",
     "time": "30 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 starter servings"
   },
   {
     "id": 368,
@@ -693,7 +700,8 @@
     "image": "assets/images/continental/chilled-watermelon-&-feta-soup.jpg",
     "description": "A refreshing chilled watermelon soup balanced with cucumber, feta cheese, herbs, and elegant fine-dining garnishes.",
     "time": "2 hr 20 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 starter servings"
   },
   {
     "id": 369,
