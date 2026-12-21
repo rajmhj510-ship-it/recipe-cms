@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "95 min",
   "difficulty": "Medium",
+  "servings": "4 servings",
   "image": "assets/images/continental/chicken-soup.jpg",
   "ingredients": [
     {
@@ -91,6 +92,5 @@
     "Remove the chicken once it reaches 74°C (165°F); simmering the meat for the full stock time can make it dry.",
     "Check carefully for small bones when removing meat from the cooked chicken pieces.",
     "Cool leftover soup promptly in shallow containers and refrigerate within 2 hours."
-  ],
-  "servings": "4 servings"
+  ]
 }
