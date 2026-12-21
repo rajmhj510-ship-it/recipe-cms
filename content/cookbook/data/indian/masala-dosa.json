@@ -82,15 +82,12 @@
     }
   ],
   "servingSuggestions": {
-    "Chutneys": [
+    "title": "Serving Suggestions",
+    "items": [
       "Fresh coconut chutney",
-      "Tomato chutney"
-    ],
-    "Restaurant Style": [
+      "Tomato chutney",
       "Serve immediately while crisp with chutneys and sambar.",
-      "Brush the dosa lightly with butter or ghee before serving for extra richness."
-    ],
-    "Side Dish": [
+      "Brush the dosa lightly with butter or ghee before serving for extra richness.",
       "Hot South Indian vegetable sambar"
     ]
   },
