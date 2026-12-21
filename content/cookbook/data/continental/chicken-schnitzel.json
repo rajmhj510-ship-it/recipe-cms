@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Medium",
+  "servings": "4 servings",
   "image": "assets/images/continental/chicken-schnitzel.jpg",
   "ingredients": [
     {
@@ -84,6 +85,5 @@
     "Do not press the breadcrumbs too firmly onto the cutlet; a light coating fries up crisp.",
     "Use a thermometer to verify 74°C (165°F) because browning does not confirm the chicken is cooked through.",
     "Drain on a wire rack rather than stacking the schnitzels, which traps steam and softens the crust."
-  ],
-  "servings": "4 servings"
+  ]
 }
