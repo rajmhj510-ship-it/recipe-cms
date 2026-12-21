@@ -1,11 +1,12 @@
 {
   "id": 426,
   "title": "Mulligatawny Soup",
+  "description": "Mulligatawny is a richly spiced Anglo-Indian soup with roots in South Indian pepper-water traditions. This version combines red lentils, vegetables, apple and warm spices, then finishes with coconut milk or cream and lemon. It can be served smooth or lightly textured, with optional cooked chicken or tofu.",
   "category": "Indian",
-  "image": "assets/images/indian/mulligatawny-soup.jpg",
   "time": "1 hr",
   "difficulty": "Easy",
   "servings": "6 starter servings or 4 main-course servings",
+  "image": "assets/images/indian/mulligatawny-soup.jpg",
   "ingredients": [
     {
       "title": "For the Soup Base",
@@ -110,6 +111,5 @@
     "Protein: Cooked chicken works well for a non-vegetarian version, while cubed tofu makes a suitable vegetarian option.",
     "Serving: Warm naan or crusty bread pairs especially well with the rich, aromatic soup.",
     "Cool leftovers promptly in shallow containers, refrigerate covered and use within 3–4 days. Reheat until steaming hot throughout."
-  ],
-  "description": "Mulligatawny is a richly spiced Anglo-Indian soup with roots in South Indian pepper-water traditions. This version combines red lentils, vegetables, apple and warm spices, then finishes with coconut milk or cream and lemon. It can be served smooth or lightly textured, with optional cooked chicken or tofu."
+  ]
 }
