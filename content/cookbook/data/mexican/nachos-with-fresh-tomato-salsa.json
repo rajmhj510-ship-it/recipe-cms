@@ -5,6 +5,7 @@
   "category": "Mexican",
   "time": "30 min",
   "difficulty": "Easy",
+  "servings": "4–6 appetizer servings",
   "image": "assets/images/mexican/nachos-with-Fresh-tomato-salsa.jpg",
   "ingredients": [
     {
@@ -92,6 +93,5 @@
     "Keep the salsa slightly chunky so it does not soak the chips as quickly.",
     "Add salsa after baking rather than before.",
     "Use thick tortilla chips that can support the toppings."
-  ],
-  "servings": "4–6 appetizer servings"
+  ]
 }
