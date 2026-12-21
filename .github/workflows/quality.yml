@@ -90,6 +90,9 @@ jobs:
       - name: Test recipe duplicate audit
         run: npm run test:recipe-duplicate-audit
 
+      - name: Test canonical recipe selection
+        run: npm run test:canonical-recipes
+
       - name: Test cookbook image audit
         run: npm run test:cookbook-image-audit
 
