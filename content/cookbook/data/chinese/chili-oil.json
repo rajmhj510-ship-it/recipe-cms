@@ -1,9 +1,11 @@
 {
   "id": 203,
   "title": "Chili Oil",
+  "description": "A fragrant Chinese chili oil made by infusing neutral oil with Sichuan peppercorns, star anise, cinnamon, garlic, ginger and shallot, then pouring it over crushed chili flakes. Use a little at a time to add warmth and aroma to noodles, dumplings and stir-fries; refrigerate promptly.",
   "category": "Chinese",
   "time": "35 min",
   "difficulty": "Easy",
+  "servings": "about 1 cup",
   "image": "assets/images/chinese/chili-oil.jpg",
   "ingredients": [
     {
@@ -55,7 +57,5 @@
     "Balance heat and aroma: Use half toasted chili flakes and half raw for layered flavor.",
     "Use high-quality oil: A neutral oil with a clean taste lets the spices shine.",
     "Infuse slowly: Low and slow heating prevents bitterness from burned spices."
-  ],
-  "description": "A fragrant Chinese chili oil made by infusing neutral oil with Sichuan peppercorns, star anise, cinnamon, garlic, ginger and shallot, then pouring it over crushed chili flakes. Use a little at a time to add warmth and aroma to noodles, dumplings and stir-fries; refrigerate promptly.",
-  "servings": "about 1 cup"
+  ]
 }
