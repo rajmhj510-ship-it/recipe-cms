@@ -5,6 +5,7 @@
   "category": "Italian",
   "time": "30 min",
   "difficulty": "Easy",
+  "servings": "About 600–700 g",
   "image": "assets/images/italian/pizza-sauce.jpg",
   "ingredients": [
     {
@@ -66,6 +67,5 @@
     "Keep the sauce spreadable, not paste-thick; it will reduce further in the hot oven.",
     "Avoid browning the garlic because burnt garlic makes the sauce bitter.",
     "Cool promptly and refrigerate within 2 hours."
-  ],
-  "servings": "About 600–700 g"
+  ]
 }
