@@ -711,7 +711,8 @@
     "image": "assets/images/continental/chicken-cordon-bleu.jpg",
     "description": "Golden breaded chicken breast stuffed with premium ham and Swiss cheese, served with a creamy Dijon or Mornay sauce.",
     "time": "1 hr",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 servings"
   },
   {
     "id": 370,
@@ -721,7 +722,8 @@
     "image": "assets/images/continental/greek-salad.jpg",
     "description": "A traditional Mediterranean salad featuring ripe tomatoes, cucumber, olives, crisp vegetables, and a slab of authentic feta cheese.",
     "time": "20 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 371,
@@ -731,7 +733,8 @@
     "image": "assets/images/continental/chicken-schnitzel.jpg",
     "description": "Crispy golden chicken schnitzel coated in seasoned breadcrumbs and served with classic continental side dishes.",
     "time": "35 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 servings"
   },
   {
     "id": 372,
@@ -741,7 +744,8 @@
     "image": "assets/images/continental/chicken-goulash.jpg",
     "description": "Tender chicken simmered in a rich paprika-infused goulash sauce with peppers, onions, tomatoes, and sour cream.",
     "time": "1 hr 20 min, plus optional marinating",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 servings"
   },
   {
     "id": 373,
@@ -751,7 +755,8 @@
     "image": "assets/images/continental/grilled-chicken-with-tuscan-potatoes-buttered-vegetables-&-chicken-jus.jpg",
     "description": "Juicy grilled chicken breast served with crispy Tuscan potatoes, buttered seasonal vegetables, and a classic chicken jus.",
     "time": "2 hr 45 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 servings"
   },
   {
     "id": 374,
@@ -761,7 +766,8 @@
     "image": "assets/images/continental/grilled-chicken-breast-with-hasselback-potato-glazed-carrot-&-savoury-beetroot-purée.jpg",
     "description": "Grilled chicken breast plated with crispy Hasselback potato, honey-glazed carrots, and smooth savoury beetroot purée.",
     "time": "1 hr 15 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "2 servings"
   },
   {
     "id": 375,
@@ -771,7 +777,8 @@
     "image": "assets/images/continental/chicken-à-la-king.jpg",
     "description": "Tender chicken in a creamy velouté sauce with mushrooms, peppers, and herbs, served in a classic continental style.",
     "time": "50 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 servings"
   },
   {
     "id": 376,
@@ -781,7 +788,8 @@
     "image": "assets/images/continental/buffalo-wings.jpg",
     "description": "Extra crispy fried chicken wings tossed in a classic buttery Buffalo sauce and served with blue cheese dressing and fresh vegetables.",
     "time": "45 min, plus optional 1–12 hr chilling",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 servings"
   },
   {
     "id": 377,
