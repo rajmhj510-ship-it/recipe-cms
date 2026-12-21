@@ -1,16 +1,96 @@
 {
-  "id":"352","title":"Steamed Fish with Hollandaise Sauce","description":"White fish is gently steamed with lemon and fresh herbs, then served with a silky Hollandaise sauce and seasonal vegetables. The mild steaming method keeps the fish moist while the lemon butter sauce adds richness.","category":"Continental","time":"40 min","difficulty":"Medium","image":"assets/images/continental/steam-fish-with-hollandaise-sauce.jpg",
-  "ingredients":[
-    {"title":"For the Fish","items":["2 white-fish fillets, such as seabass, cod, or snapper (about 160–180 g each)","Salt and white pepper, to taste","1 tbsp olive oil","2 lemon slices","2 sprigs fresh dill or tarragon"]},
-    {"title":"For the Hollandaise Sauce","items":["3 pasteurized egg yolks","125 g unsalted butter, melted and warm","1 tbsp white-wine vinegar","1 tbsp fresh lemon juice","A pinch of salt","A pinch of cayenne or white pepper","1–2 tsp warm water, as needed"]},
-    {"title":"For the Garnish","items":["Steamed asparagus or French beans","Baby carrots, blanched and lightly buttered","Chopped chives, chervil, or dill","Lemon wedges"]}
+  "id": "352",
+  "title": "Steamed Fish with Hollandaise Sauce",
+  "description": "White fish is gently steamed with lemon and fresh herbs, then served with a silky Hollandaise sauce and seasonal vegetables. The mild steaming method keeps the fish moist while the lemon butter sauce adds richness.",
+  "category": "Continental",
+  "time": "40 min",
+  "difficulty": "Medium",
+  "image": "assets/images/continental/steam-fish-with-hollandaise-sauce.jpg",
+  "ingredients": [
+    {
+      "title": "For the Fish",
+      "items": [
+        "2 white-fish fillets, such as seabass, cod, or snapper (about 160–180 g each)",
+        "Salt and white pepper, to taste",
+        "1 tbsp olive oil",
+        "2 lemon slices",
+        "2 sprigs fresh dill or tarragon"
+      ]
+    },
+    {
+      "title": "For the Hollandaise Sauce",
+      "items": [
+        "3 pasteurized egg yolks",
+        "125 g unsalted butter, melted and warm",
+        "1 tbsp white-wine vinegar",
+        "1 tbsp fresh lemon juice",
+        "A pinch of salt",
+        "A pinch of cayenne or white pepper",
+        "1–2 tsp warm water, as needed"
+      ]
+    },
+    {
+      "title": "For the Garnish",
+      "items": [
+        "Steamed asparagus or French beans",
+        "Baby carrots, blanched and lightly buttered",
+        "Chopped chives, chervil, or dill",
+        "Lemon wedges"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Prepare the Fish","steps":["Season the fish lightly with salt and white pepper and brush with olive oil.","Place each fillet on a small piece of parchment or banana leaf. Add a lemon slice and a sprig of dill or tarragon.","Set the fish in a steamer basket over gently simmering water. Keep the water below the basket and cover with a tight-fitting lid.","Steam for about 6–10 minutes depending on thickness. Check the thickest part; fish should reach 63°C (145°F), turn opaque, and flake easily.","Lift out carefully and serve promptly."]},
-    {"title":"Make the Hollandaise","steps":["Place the pasteurized egg yolks and vinegar in a heatproof bowl over a saucepan of barely simmering water. The bowl should not touch the water.","Whisk continuously until the yolks become pale and thick.","Remove the bowl from the heat. Slowly drizzle in the warm melted butter while whisking constantly, starting with a few drops at a time.","Whisk in the lemon juice, salt, and cayenne or white pepper.","If the sauce becomes too thick, whisk in warm water a teaspoon at a time. Use promptly; do not hold it at room temperature for an extended period."]},
-    {"title":"Prepare the Vegetables","steps":["Steam the asparagus or beans until tender-crisp.","Blanch the carrots until just tender and toss with a little butter.","Keep the vegetables warm while plating."]},
-    {"title":"Plate and Serve","steps":["Place the steamed fish on warm plates.","Spoon Hollandaise over or alongside the fish.","Arrange the vegetables neatly and garnish with chives, chervil, or dill.","Serve immediately while the fish and sauce are warm."]}
+  "instruction": [
+    {
+      "title": "Prepare the Fish",
+      "steps": [
+        "Season the fish lightly with salt and white pepper and brush with olive oil.",
+        "Place each fillet on a small piece of parchment or banana leaf. Add a lemon slice and a sprig of dill or tarragon.",
+        "Set the fish in a steamer basket over gently simmering water. Keep the water below the basket and cover with a tight-fitting lid.",
+        "Steam for about 6–10 minutes depending on thickness. Check the thickest part; fish should reach 63°C (145°F), turn opaque, and flake easily.",
+        "Lift out carefully and serve promptly."
+      ]
+    },
+    {
+      "title": "Make the Hollandaise",
+      "steps": [
+        "Place the pasteurized egg yolks and vinegar in a heatproof bowl over a saucepan of barely simmering water. The bowl should not touch the water.",
+        "Whisk continuously until the yolks become pale and thick.",
+        "Remove the bowl from the heat. Slowly drizzle in the warm melted butter while whisking constantly, starting with a few drops at a time.",
+        "Whisk in the lemon juice, salt, and cayenne or white pepper.",
+        "If the sauce becomes too thick, whisk in warm water a teaspoon at a time. Use promptly; do not hold it at room temperature for an extended period."
+      ]
+    },
+    {
+      "title": "Prepare the Vegetables",
+      "steps": [
+        "Steam the asparagus or beans until tender-crisp.",
+        "Blanch the carrots until just tender and toss with a little butter.",
+        "Keep the vegetables warm while plating."
+      ]
+    },
+    {
+      "title": "Plate and Serve",
+      "steps": [
+        "Place the steamed fish on warm plates.",
+        "Spoon Hollandaise over or alongside the fish.",
+        "Arrange the vegetables neatly and garnish with chives, chervil, or dill.",
+        "Serve immediately while the fish and sauce are warm."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve with steamed asparagus, French beans, or buttered baby carrots.","Pair with boiled new potatoes or a small portion of rice.","A dry white wine such as Chablis or Sancerre complements the dish."]},
-  "chefTips":["Use a steamer basket above simmering water; the fish should steam, not boil in liquid.","Cooking time depends on fillet thickness; verify 63°C (145°F) in the thickest part.","Use pasteurized egg yolks for Hollandaise because the yolks are only gently heated.","Make Hollandaise close to serving time and do not hold it at room temperature or at a high temperature for long."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with steamed asparagus, French beans, or buttered baby carrots.",
+      "Pair with boiled new potatoes or a small portion of rice.",
+      "A dry white wine such as Chablis or Sancerre complements the dish."
+    ]
+  },
+  "chefTips": [
+    "Use a steamer basket above simmering water; the fish should steam, not boil in liquid.",
+    "Cooking time depends on fillet thickness; verify 63°C (145°F) in the thickest part.",
+    "Use pasteurized egg yolks for Hollandaise because the yolks are only gently heated.",
+    "Make Hollandaise close to serving time and do not hold it at room temperature or at a high temperature for long."
+  ],
+  "yield": "2 servings"
 }
