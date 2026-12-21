@@ -709,7 +709,8 @@
     "image": "assets/images/indian/poriyal.jpg",
     "time": "20 min",
     "difficulty": "Medium",
-    "description": "Poriyal is a simple South Indian vegetable side in which blanched beans or other vegetables are tossed with a mustard-seed, urad-dal and curry-leaf tempering. Fresh grated coconut is folded through at the end for a light, fragrant finish."
+    "description": "Poriyal is a simple South Indian vegetable side in which blanched beans or other vegetables are tossed with a mustard-seed, urad-dal and curry-leaf tempering. Fresh grated coconut is folded through at the end for a light, fragrant finish.",
+    "servings": 4
   },
   {
     "id": 466,
@@ -719,7 +720,8 @@
     "image": "assets/images/indian/poriyal-michelin-style.jpg",
     "time": "25 min",
     "difficulty": "Medium",
-    "description": "This refined poriyal pairs tender-crisp green beans, baby carrots and bell peppers with a South Indian coconut-oil tempering of mustard, urad dal, chana dal, chilies and curry leaves. Fresh coconut, lime and toasted sesame finish the vegetable side with texture and brightness."
+    "description": "This refined poriyal pairs tender-crisp green beans, baby carrots and bell peppers with a South Indian coconut-oil tempering of mustard, urad dal, chana dal, chilies and curry leaves. Fresh coconut, lime and toasted sesame finish the vegetable side with texture and brightness.",
+    "servings": 4
   },
   {
     "id": 467,
