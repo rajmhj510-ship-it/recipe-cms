@@ -33,7 +33,7 @@
     {
       "title": "For Cooking and Serving",
       "items": [
-        "Neutral oil, for frying, or oil spray for baking",
+        "Neutral oil, enough for shallow- or deep-frying in a suitable heavy pan, or oil spray for baking",
         "Lemon wedges",
         "Garlic mayonnaise or honey-mustard dip",
         "Fresh parsley or salad leaves"
@@ -94,5 +94,6 @@
     "Use a thermometer to check that every fillet reaches 74°C (165°F); coating colour alone does not confirm doneness.",
     "Do not overcrowd the fryer or tray, as this can lead to uneven cooking.",
     "Keep raw chicken and its utensils separate from cooked food and ready-to-eat ingredients."
-  ]
+  ],
+  "yield": "4 servings"
 }
