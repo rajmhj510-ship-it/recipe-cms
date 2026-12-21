@@ -23,6 +23,8 @@ These are targeted content checks, not full publication approvals:
 
 The remaining cuisines still require comparable recipe-by-recipe method, quantity, yield, timing, authenticity, and safety review.
 
+- **Indian focused pass (6 additional records):** Rechecked Gulab Jamun, Hara Bhara Kebab, Hyderabadi Dum Biryani, Idiyappam, Idli, and Jalebi for ingredient/method alignment, quantities, timing, yields, optional ingredients, and food safety. Corrected Jalebi so its optional turmeric is not presented as mandatory. No other clear defect justified a change in this batch. This is a focused consistency check, not full culinary/authenticity or publication approval.
+
 - **Indian focused pass (6 additional records):** Rechecked Fish Amritsari, Fish Curry, Fried Green Chili, Gajar Ka Halwa, Goan Sannas, and Gobi Masala for ingredient/method alignment, quantities, timing, yields, optional ingredients, and handling. Corrected Goan Sannas so the optional coconut-milk finish and optional garnish are not presented as required steps. Fish Curry's missing yield remains unfilled rather than guessed. This is a focused consistency check, not full culinary/authenticity or publication approval.
 
 - **Indian focused pass (6 additional records):** Rechecked Dahi Aloo, Dal Makhani, Dal Tadka, Dhaniya Chutney, Doodh Barfi, and Dosa for ingredient/method alignment, quantities, timing, yields, optional ingredients, and handling. Corrected Dhaniya Chutney so optional sugar is not treated as mandatory. Dal Tadka's optional masoor dal was confirmed to be identified as optional in its method and needed no change. No other clear defect justified a change in this batch. This is a focused consistency check, not full culinary/authenticity or publication approval.
