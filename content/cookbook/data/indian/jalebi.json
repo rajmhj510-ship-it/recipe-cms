@@ -1,11 +1,12 @@
 {
   "id": 437,
   "title": "Jalebi",
+  "description": "Jalebi is a crisp Indian sweet made by piping a fermented, lightly tangy flour batter into hot ghee or oil, frying it into spirals and dipping it briefly in warm saffron-cardamom sugar syrup. Serve fresh for the best contrast between the crisp exterior and syrupy center.",
   "category": "Indian",
-  "image": "assets/images/indian/jalebi.jpg",
   "time": "About 5–13 hr (including 4–12 hr fermentation, depending on temperature)",
   "difficulty": "Medium",
   "servings": 4,
+  "image": "assets/images/indian/jalebi.jpg",
   "ingredients": [
     {
       "title": "For the batter",
@@ -76,6 +77,5 @@
     "Oil temperature: Medium heat ensures crispy outside and cooked inside. Too hot = brown outside, raw inside.",
     "Sugar syrup: Must be warm, not hot, when adding jalebis; this allows proper absorption.",
     "Serving: Serve hot for the perfect texture and shine."
-  ],
-  "description": "Jalebi is a crisp Indian sweet made by piping a fermented, lightly tangy flour batter into hot ghee or oil, frying it into spirals and dipping it briefly in warm saffron-cardamom sugar syrup. Serve fresh for the best contrast between the crisp exterior and syrupy center."
+  ]
 }
