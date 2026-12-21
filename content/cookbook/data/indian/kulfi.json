@@ -1,11 +1,12 @@
 {
   "id": 438,
   "title": "Kulfi",
+  "description": "Kulfi is a traditional Indian frozen milk dessert made by reducing full-fat milk and enriching it with condensed milk, cream, cardamom and saffron. Chopped pistachios and almonds add texture; optional mango or rose creates a flavor variation.",
   "category": "Indian",
-  "image": "assets/images/indian/kulfi.jpg",
   "time": "8 hr 45 min",
   "difficulty": "Medium",
   "servings": 8,
+  "image": "assets/images/indian/kulfi.jpg",
   "ingredients": [
     {
       "title": "For the Kulfi Base",
@@ -82,6 +83,5 @@
     "Straining ensures there are no cardamom husks or lumps, giving a smooth, luxurious finish.",
     "Metal molds help kulfi freeze evenly and develop the classic dense texture, unlike ice cream which is lighter and airier.",
     "Keep the milk mixture chilled during cooling and storage; do not refreeze kulfi that has fully thawed."
-  ],
-  "description": "Kulfi is a traditional Indian frozen milk dessert made by reducing full-fat milk and enriching it with condensed milk, cream, cardamom and saffron. Chopped pistachios and almonds add texture; optional mango or rose creates a flavor variation."
+  ]
 }
