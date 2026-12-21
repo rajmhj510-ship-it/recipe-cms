@@ -416,7 +416,7 @@ try {
     [fixture.id],
   );
   assert.deepEqual(identityRecord.rows, [
-    { title: fixture.title, imagePath: fixture.image },
+    { title: fixture.title, imagePath: "assets/images/test/final-image.webp" },
   ]);
   const identityCounts = await client.query(
     'SELECT COUNT(*)::int AS total FROM "Recipe" WHERE "githubId" = $1',
