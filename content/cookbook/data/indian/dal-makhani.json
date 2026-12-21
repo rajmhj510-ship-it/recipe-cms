@@ -1,11 +1,12 @@
 {
   "id": 471,
   "title": "Dal Makhani",
+  "description": "Dal Makhani is a slow-simmered North Indian preparation of whole black urad dal and kidney beans cooked with an onion-tomato masala, ginger, garlic and spices. Cream, butter and kasuri methi finish the dal with its characteristic rich, velvety texture.",
   "category": "Indian",
-  "image": "assets/images/indian/dal-makhani.jpg",
   "time": "3 hr (plus 8–12 hr soaking)",
   "difficulty": "Medium",
   "servings": "4–6 servings",
+  "image": "assets/images/indian/dal-makhani.jpg",
   "ingredients": [
     {
       "title": "For the Dal",
@@ -92,6 +93,5 @@
     "Kasuri methi: Crush the dried fenugreek leaves between your palms before adding to release their aroma.",
     "For a smoky variation, add the optional smoked paprika with the ground spices. Do not burn charcoal in an enclosed kitchen.",
     "Resting: Let the finished dal rest for a few minutes before serving; the flavors deepen and the consistency becomes richer."
-  ],
-  "description": "Dal Makhani is a slow-simmered North Indian preparation of whole black urad dal and kidney beans cooked with an onion-tomato masala, ginger, garlic and spices. Cream, butter and kasuri methi finish the dal with its characteristic rich, velvety texture."
+  ]
 }
