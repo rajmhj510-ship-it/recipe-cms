@@ -1,9 +1,11 @@
 {
   "id": 224,
   "title": "Honey Chili Vegetable Balls",
+  "description": "Crisp vegetable balls made with cabbage, carrot, capsicum and spring onion are tossed in a glossy honey-chili sauce with garlic, ginger, soy and vinegar. Serve hot as a sweet-spicy appetizer or alongside fried rice and noodles.",
   "category": "Chinese",
   "time": "40 min",
   "difficulty": "Medium",
+  "servings": "3–4 servings",
   "image": "assets/images/chinese/honey-chili-vegetable-balls.jpg",
   "ingredients": [
     {
@@ -93,7 +95,5 @@
     "Even Frying: Keep oil at medium heat to ensure balls cook through without burning.",
     "Sauce Consistency: Use a cornstarch slurry to get that glossy, clingy sauce just like in restaurants.",
     "Flavor Balance: Honey for sweetness, soy sauce for umami, vinegar for tang, and chili for heat – adjust to taste."
-  ],
-  "description": "Crisp vegetable balls made with cabbage, carrot, capsicum and spring onion are tossed in a glossy honey-chili sauce with garlic, ginger, soy and vinegar. Serve hot as a sweet-spicy appetizer or alongside fried rice and noodles.",
-  "servings": "3–4 servings"
+  ]
 }
