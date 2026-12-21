@@ -1,11 +1,12 @@
 {
   "id": 423,
   "title": "Chicken Boti Kabab",
+  "description": "Chicken boti kabab features boneless chicken pieces marinated in yogurt, cream, aromatics and warm spices, then grilled or roasted until tender with lightly charred edges. Chicken thighs help keep the kebabs juicy. Serve hot with mint chutney, onion rings and lemon.",
   "category": "Indian",
-  "image": "assets/images/indian/chicken-boti-kabab.jpg",
   "time": "5 hr (includes at least 4 hr marination)",
   "difficulty": "Medium",
   "servings": "4 servings",
+  "image": "assets/images/indian/chicken-boti-kabab.jpg",
   "ingredients": [
     {
       "title": "For the Marinade",
@@ -126,6 +127,5 @@
     "Smoky flavor: The dhungar method adds tandoori-style smokiness when cooking without charcoal.",
     "Avoid overcooking, but always verify the thickest chicken pieces reach 74°C. Serve promptly while hot.",
     "Char: Finish over high heat briefly to develop flavorful charred edges without drying the center."
-  ],
-  "description": "Chicken boti kabab features boneless chicken pieces marinated in yogurt, cream, aromatics and warm spices, then grilled or roasted until tender with lightly charred edges. Chicken thighs help keep the kebabs juicy. Serve hot with mint chutney, onion rings and lemon."
+  ]
 }
