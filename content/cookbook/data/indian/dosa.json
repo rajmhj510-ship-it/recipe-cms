@@ -5,6 +5,7 @@
   "category": "Indian",
   "time": "14–18 hr (including soaking and fermentation; varies with room temperature)",
   "difficulty": "Medium",
+  "servings": "About 10–12 dosas",
   "image": "assets/images/indian/dosa.jpg",
   "ingredients": [
     {
@@ -79,14 +80,14 @@
     }
   ],
   "servingSuggestions": {
+    "Restaurant Style": [
+      "Serve immediately while hot and crispy.",
+      "Brush with a little ghee before serving for a richer aroma."
+    ],
     "Traditional Accompaniments": [
       "South Indian vegetable sambar",
       "Fresh coconut chutney",
       "Tomato chutney"
-    ],
-    "Restaurant Style": [
-      "Serve immediately while hot and crispy.",
-      "Brush with a little ghee before serving for a richer aroma."
     ]
   },
   "chefTips": [
@@ -97,6 +98,5 @@
     "For authentic flavor, use gingelly (sesame) oil or a mixture of sesame oil and ghee.",
     "For a cast-iron tawa, season it well and regulate the heat between dosas. A lightly oiled surface helps release; a non-stick pan should be used according to its care instructions.",
     "Heat control: Use medium heat while spreading the batter, then adjust to medium-high as the dosa sets and crisps; reduce the heat if it browns before releasing cleanly."
-  ],
-  "servings": "About 10–12 dosas"
+  ]
 }
