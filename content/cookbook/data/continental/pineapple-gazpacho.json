@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "2 hr 20 min, including chilling",
   "difficulty": "Easy",
+  "servings": "4 starter servings",
   "image": "assets/images/continental/pineapple-gazpacho.jpg",
   "ingredients": [
     {
@@ -83,6 +84,5 @@
     "Balance the pineapple with enough lime or vinegar so the soup does not taste like a smoothie.",
     "Chill the ingredients before blending instead of adding ice, which can dilute the flavour.",
     "Keep the soup covered and refrigerated; use within 2 days."
-  ],
-  "servings": "4 starter servings"
+  ]
 }
