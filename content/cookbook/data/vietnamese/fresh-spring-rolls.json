@@ -5,6 +5,7 @@
   "category": "Vietnamese",
   "time": "40 min",
   "difficulty": "Medium",
+  "servings": 8,
   "image": "assets/images/thai/fresh-thai-spring-rolls.jpg",
   "ingredients": [
     {
@@ -106,6 +107,5 @@
     "Drain noodles, vegetables, and shrimp thoroughly so the wrappers do not become wet and tear.",
     "Do not overfill the rolls; a small amount of each filling makes them easier to wrap.",
     "Keep cooked shrimp and assembled rolls refrigerated if not serving promptly; do not leave seafood rolls at room temperature for more than 2 hours."
-  ],
-  "servings": 8
+  ]
 }
