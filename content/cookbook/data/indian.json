@@ -445,7 +445,8 @@
     "image": "assets/images/indian/kajukatli.jpg",
     "time": "45 min",
     "difficulty": "Medium",
-    "description": "Kaju Katli is a smooth Indian cashew fudge made by cooking finely ground cashews with sugar syrup until the mixture forms a soft dough. It is rolled thin, cut into diamonds and optionally finished with rose or kewra water and edible silver leaf."
+    "description": "Kaju Katli is a smooth Indian cashew fudge made by cooking finely ground cashews with sugar syrup until the mixture forms a soft dough. It is rolled thin, cut into diamonds and optionally finished with rose or kewra water and edible silver leaf.",
+    "servings": 24
   },
   {
     "id": 442,
@@ -455,7 +456,8 @@
     "image": "assets/images/indian/classic-bengali-sandesh.jpg",
     "time": "60 min",
     "difficulty": "Medium",
-    "description": "Bengali sandesh is a delicate sweet made from fresh chenna gently cooked with sugar until it becomes smooth and mouldable. Cardamom and saffron add fragrance, while pistachios or almonds provide a simple garnish. The mixture should remain moist and tender rather than dry or crumbly."
+    "description": "Bengali sandesh is a delicate sweet made from fresh chenna gently cooked with sugar until it becomes smooth and mouldable. Cardamom and saffron add fragrance, while pistachios or almonds provide a simple garnish. The mixture should remain moist and tender rather than dry or crumbly.",
+    "servings": 14
   },
   {
     "id": 443,
@@ -465,7 +467,8 @@
     "image": "assets/images/indian/kalakand.jpg",
     "time": "90 min",
     "difficulty": "Medium",
-    "description": "Kalakand is a soft, grainy Indian milk cake made by reducing full-fat milk and cooking it with paneer, condensed milk, sugar and ghee. Cardamom and saffron perfume the mixture, which is set in a tray and garnished with nuts and optional edible silver leaf; keep refrigerated."
+    "description": "Kalakand is a soft, grainy Indian milk cake made by reducing full-fat milk and cooking it with paneer, condensed milk, sugar and ghee. Cardamom and saffron perfume the mixture, which is set in a tray and garnished with nuts and optional edible silver leaf; keep refrigerated.",
+    "servings": 15
   },
   {
     "id": 444,
@@ -475,7 +478,8 @@
     "image": "assets/images/indian/besan-barfi.jpg",
     "time": "50 min",
     "difficulty": "Medium",
-    "description": "Besan barfi is an Indian gram-flour fudge made by slowly roasting besan in ghee, combining it with sugar syrup and allowing the mixture to set into sliceable pieces. Gentle roasting is essential for a nutty flavour and to remove the raw taste of the flour. Cardamom and nuts provide a simple aromatic finish."
+    "description": "Besan barfi is an Indian gram-flour fudge made by slowly roasting besan in ghee, combining it with sugar syrup and allowing the mixture to set into sliceable pieces. Gentle roasting is essential for a nutty flavour and to remove the raw taste of the flour. Cardamom and nuts provide a simple aromatic finish.",
+    "servings": 20
   },
   {
     "id": 445,
@@ -485,7 +489,8 @@
     "image": "assets/images/indian/kopra-paak.jpg",
     "time": "2 hr",
     "difficulty": "Medium",
-    "description": "Kopra Paak is a rich Indian coconut burfi made by cooking finely grated fresh coconut with khoya, sugar, milk and ghee until the mixture thickens and sets. Saffron and cardamom add fragrance, while chopped nuts and optional edible silver leaf finish the squares."
+    "description": "Kopra Paak is a rich Indian coconut burfi made by cooking finely grated fresh coconut with khoya, sugar, milk and ghee until the mixture thickens and sets. Saffron and cardamom add fragrance, while chopped nuts and optional edible silver leaf finish the squares.",
+    "servings": 20
   },
   {
     "id": 446,
@@ -495,7 +500,8 @@
     "image": "assets/images/indian/suji-halawa.jpg",
     "time": "25 min",
     "difficulty": "Easy",
-    "description": "A comforting Indian semolina halwa made by roasting suji in ghee, then simmering it with hot water and sugar until soft and glossy. Cardamom and toasted nuts add fragrance and crunch."
+    "description": "A comforting Indian semolina halwa made by roasting suji in ghee, then simmering it with hot water and sugar until soft and glossy. Cardamom and toasted nuts add fragrance and crunch.",
+    "servings": 4
   },
   {
     "id": 447,
@@ -505,7 +511,8 @@
     "image": "assets/images/indian/rasmalai.jpg",
     "time": "90 min",
     "difficulty": "Medium",
-    "description": "Soft chhena patties soaked in sugar syrup and served chilled in a creamy, cardamom-scented milk rabri. Finish with the listed nuts and saffron for a celebratory Indian dessert."
+    "description": "Soft chhena patties soaked in sugar syrup and served chilled in a creamy, cardamom-scented milk rabri. Finish with the listed nuts and saffron for a celebratory Indian dessert.",
+    "servings": 6
   },
   {
     "id": 448,
@@ -515,7 +522,8 @@
     "image": "assets/images/indian/gulab-jamun.jpg",
     "time": "2 hr 30 min",
     "difficulty": "Medium",
-    "description": "Gulab jamun are soft khoya-based milk dumplings, gently fried until deep golden and soaked in a warm cardamom-scented sugar syrup. The dough should be soft and handled lightly, and the oil must stay moderate so the centres cook before the outside darkens."
+    "description": "Gulab jamun are soft khoya-based milk dumplings, gently fried until deep golden and soaked in a warm cardamom-scented sugar syrup. The dough should be soft and handled lightly, and the oil must stay moderate so the centres cook before the outside darkens.",
+    "servings": 6
   },
   {
     "id": 449,
