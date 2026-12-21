@@ -5,6 +5,7 @@ const dataRoot = path.resolve(
   process.env.COOKBOOK_DATA_DIR ?? "content/cookbook/data",
 );
 const warnings = [];
+const missingServingsFiles = [];
 let recipeCount = 0;
 let metadataComplete = 0;
 let numericServingsComplete = 0;
@@ -59,6 +60,7 @@ for (const file of walk(dataRoot)) {
     yieldLabelsComplete++;
   } else if (recipe.servings == null) {
     missingServings++;
+    missingServingsFiles.push(label);
   } else {
     warnings.push(`${label}: servings must be a positive integer or a non-empty yield label when supplied.`);
   }
@@ -99,6 +101,10 @@ console.log(`Complete core metadata (description, time, difficulty): ${metadataC
 console.log(`Numeric serving counts: ${numericServingsComplete}/${recipeCount}.`);
 console.log(`Text yield labels: ${yieldLabelsComplete}/${recipeCount}.`);
 console.log(`Serving counts not supplied: ${missingServings} (not inferred from ingredient quantities).`);
+if (missingServingsFiles.length) {
+  console.warn("Recipes without a supplied serving count (review manually; do not infer from ingredient quantities):");
+  for (const file of missingServingsFiles) console.warn(`- ${file}`);
+}
 console.log(`Exact repeated steps: ${duplicateStepCount}; exact repeated ingredient entries: ${duplicateIngredientCount}.`);
 
 if (warnings.length) {
