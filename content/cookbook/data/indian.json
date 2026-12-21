@@ -1052,7 +1052,8 @@
     "image": "assets/images/indian/special-fish-curry.jpg",
     "time": "Prep: 30 min | Cook: 40 min",
     "difficulty": "Medium",
-    "description": "Special Masala Fish Curry is a rich and flavorful Indian-style curry made with fried fish pieces simmered in a spiced masala gravy. It combines aromatic whole spices, a bold spice paste, and a perfectly balanced curry base for deep restaurant-style taste."
+    "description": "Special Masala Fish Curry is a rich and flavorful Indian-style curry made with fried fish pieces simmered in a spiced masala gravy. It combines aromatic whole spices, a bold spice paste, and a perfectly balanced curry base for deep restaurant-style taste.",
+    "servings": "Serves: 4"
   },
   {
     "id": 498,
@@ -1062,7 +1063,8 @@
     "image": "assets/images/indian/mutton-rogan-josh.jpg",
     "time": "1.5 hr",
     "difficulty": "Medium",
-    "description": "Rogan Josh is a signature dish of Kashmiri cuisine, celebrated for its deep red hue, aromatic spices, and rich flavor. Traditionally slow-cooked, it balances tender mutton with layers of spices and yogurt for a velvety, luxurious curry."
+    "description": "Rogan Josh is a signature dish of Kashmiri cuisine, celebrated for its deep red hue, aromatic spices, and rich flavor. Traditionally slow-cooked, it balances tender mutton with layers of spices and yogurt for a velvety, luxurious curry.",
+    "servings": "4–6 servings"
   },
   {
     "id": 499,
@@ -1072,7 +1074,8 @@
     "image": "assets/images/indian/nargisi-kofta.jpg",
     "time": "1 hr 30 min",
     "difficulty": "Medium",
-    "description": "Nargisi Kofta features hard-boiled eggs wrapped in a spiced minced lamb or beef mixture, gently browned and simmered in a rich onion-tomato gravy finished with cream or yogurt. Slice the koftas to reveal the egg center and serve with naan, roti or basmati rice."
+    "description": "Nargisi Kofta features hard-boiled eggs wrapped in a spiced minced lamb or beef mixture, gently browned and simmered in a rich onion-tomato gravy finished with cream or yogurt. Slice the koftas to reveal the egg center and serve with naan, roti or basmati rice.",
+    "servings": "Serves: 4"
   },
   {
     "id": 500,
@@ -1082,7 +1085,8 @@
     "image": "assets/images/indian/ragi-mudde.jpg",
     "time": "20 min",
     "difficulty": "Medium",
-    "description": "Ragi mudde are soft, wholesome balls made by cooking finger-millet flour with boiling water until it forms a smooth, firm dough. A staple in Karnataka, they are traditionally eaten with sambar, rasam or a spicy curry. Serve hot while the texture is soft."
+    "description": "Ragi mudde are soft, wholesome balls made by cooking finger-millet flour with boiling water until it forms a smooth, firm dough. A staple in Karnataka, they are traditionally eaten with sambar, rasam or a spicy curry. Serve hot while the texture is soft.",
+    "servings": "3–4 servings"
   },
   {
     "id": 501,
@@ -1112,7 +1116,8 @@
     "image": "assets/images/indian/goan-sannas.jpg",
     "time": "16–20 hr (including rice soaking and fermentation; varies with temperature)",
     "difficulty": "Medium",
-    "description": "Goan sannas are fluffy, mildly sweet steamed rice cakes that are a staple in Goan and Mangalorean cuisine. Made from fermented rice-and-coconut batter and traditionally leavened with toddy, they are served alongside richly spiced curries."
+    "description": "Goan sannas are fluffy, mildly sweet steamed rice cakes that are a staple in Goan and Mangalorean cuisine. Made from fermented rice-and-coconut batter and traditionally leavened with toddy, they are served alongside richly spiced curries.",
+    "servings": "About 10–12 sannas, depending on mould size"
   },
   {
     "id": 504,
