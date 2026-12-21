@@ -5,6 +5,7 @@
   "category": "Chinese",
   "time": "45 min",
   "difficulty": "Medium",
+  "servings": "4–6 servings",
   "image": "assets/images/chinese/wonton-soup.jpg",
   "ingredients": [
     {
@@ -106,6 +107,5 @@
     "Cook wontons separately from the broth to keep the soup clear and prevent excess starch from clouding it.",
     "The pork and shrimp combination provides a balanced blend of savory richness, sweetness, and tenderness.",
     "Serve immediately after assembly because freshly cooked wontons have the best texture."
-  ],
-  "servings": "4–6 servings"
+  ]
 }
