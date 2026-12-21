@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "40 min",
   "difficulty": "Medium",
+  "servings": "About 16–20 meatballs",
   "image": "assets/images/continental/meat-balls (deep-fried- ketchup-glazed).jpg",
   "ingredients": [
     {
@@ -92,6 +93,5 @@
     "Keep the shaped meatballs refrigerated until frying.",
     "Use a thermometer to confirm 71°C (160°F) in the centre of the meatballs.",
     "Fry in small batches to maintain the oil temperature and prevent overcrowding."
-  ],
-  "servings": "About 16–20 meatballs"
+  ]
 }
