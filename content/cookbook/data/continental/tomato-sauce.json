@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "1 hr 15 min",
   "difficulty": "Easy",
+  "servings": "About 500–600 ml",
   "image": "assets/images/continental/tomate-sauce.jpg",
   "ingredients": [
     {
@@ -80,6 +81,5 @@
     "Blend or strain for a smooth French-style finish.",
     "Pork rind adds savoury depth but should be omitted for a vegetarian sauce; use vegetable stock if needed.",
     "This French Tomate sauce is distinct from a simple Italian marinara or passata."
-  ],
-  "servings": "About 500–600 ml"
+  ]
 }
