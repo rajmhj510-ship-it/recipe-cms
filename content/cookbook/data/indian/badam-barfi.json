@@ -7,65 +7,15 @@
   "difficulty": "Medium",
   "servings": 20,
   "ingredients": [
-    {
-      "title": "Ingredients",
-      "items": [
-        "250 g blanched almonds (about 2 cups), peeled",
-        "200 g sugar (about 1 cup)",
-        "120 ml water (½ cup), divided",
-        "2 tbsp ghee (clarified butter), plus extra for greasing",
-        "A few strands of saffron, soaked in 1 tbsp warm milk",
-        "½ tsp ground green cardamom",
-        "Edible silver leaf (varq), optional, for garnish",
-        "1 tbsp finely sliced pistachios, for garnish"
-      ]
-    }
+    {"title": "Ingredients", "items": ["250 g blanched, peeled almonds (about 2 cups)", "200 g sugar (about 1 cup)", "120 ml water (½ cup), divided", "2 tbsp ghee (clarified butter), plus extra for greasing", "A few strands of saffron, soaked in 1 tbsp warm milk", "½ tsp ground green cardamom", "Edible silver leaf (varq), optional, for garnish", "1 tbsp finely sliced pistachios, for garnish"]}
   ],
   "instruction": [
-    {
-      "title": "Almond Paste",
-      "steps": [
-        "Soak almonds in hot water for 30 minutes, peel, and pat dry.",
-        "Grind into a smooth paste, adding only 1–2 tbsp from the measured 120 ml water if needed. Reserve the remaining water for the sugar syrup.",
-        "Chef’s Tip: For a restaurant-smooth barfi, make sure the almond paste is silky and not grainy. Use a high-speed blender."
-      ]
-    },
-    {
-      "title": "Sugar Syrup (Chashni)",
-      "steps": [
-        "In a heavy-bottom pan, add the sugar and the remaining measured water.",
-        "Cook until the syrup reaches a one-string consistency, approximately 105–110°C. Use a thermometer if available; otherwise cool a tiny drop on a spoon before checking its texture. Never test hot syrup between your fingers."
-      ]
-    },
-    {
-      "title": "Cooking the Barfi",
-      "steps": [
-        "Lower the flame, add the almond paste to the syrup.",
-        "Stir continuously over low to medium-low heat until the mixture thickens and begins to pull away from the sides of the pan. Avoid splashing the hot mixture.",
-        "Add saffron milk, ghee, and cardamom powder.",
-        "Cook until it leaves the sides of the pan and forms a soft dough-like mass."
-      ]
-    },
-    {
-      "title": "Setting",
-      "steps": [
-        "Grease a shallow tray or line it with parchment and lightly grease the surface. Spread the hot mixture evenly to about 1–1.5 cm thick and smooth with a greased spatula.",
-        "Apply edible silver leaf (if using) and scatter the finely sliced pistachios over the surface while it is still warm so they adhere.",
-        "Let the barfi cool and firm at room temperature for about 1 hour, then cut into diamond-shaped pieces with a lightly greased knife."
-      ]
-    },
-    {
-      "title": "Serve and Store",
-      "steps": [
-        "Serve the barfi at room temperature.",
-        "Store covered in the refrigerator because the recipe contains a moist almond paste; bring to room temperature before serving."
-      ]
-    }
+    {"title": "Almond Paste", "steps": ["Pat the blanched almonds thoroughly dry. If starting with whole unblanched almonds, blanch and peel them first, then allow them to dry before grinding.", "Grind the almonds into a smooth paste, adding only 1–2 tbsp from the measured 120 ml water if needed. Reserve the remaining measured water for the sugar syrup.", "Chef’s Tip: For a restaurant-smooth barfi, make sure the almond paste is silky and not grainy. Use a high-speed blender."]},
+    {"title": "Sugar Syrup (Chashni)", "steps": ["In a heavy-bottom pan, add the sugar and the remaining measured water.", "Cook until the syrup reaches a one-string consistency, approximately 105–110°C. Use a thermometer if available; otherwise cool a tiny drop on a spoon before checking its texture. Never test hot syrup between your fingers."]},
+    {"title": "Cooking the Barfi", "steps": ["Lower the flame, add the almond paste to the syrup.", "Stir continuously over low to medium-low heat until the mixture thickens and begins to pull away from the sides of the pan. Avoid splashing the hot mixture.", "Add saffron milk, ghee, and cardamom powder.", "Cook until it leaves the sides of the pan and forms a soft dough-like mass."]},
+    {"title": "Setting", "steps": ["Grease a shallow tray or line it with parchment and lightly grease the surface. Spread the hot mixture evenly to about 1–1.5 cm thick and smooth with a greased spatula.", "Apply edible silver leaf (if using) and scatter the finely sliced pistachios over the surface while it is still warm so they adhere.", "Let the barfi cool and firm at room temperature for about 1 hour, then cut into diamond-shaped pieces with a lightly greased knife."]},
+    {"title": "Serve and Store", "steps": ["Serve the barfi at room temperature.", "Store covered in the refrigerator because the recipe contains a moist almond paste; bring to room temperature before serving."]}
   ],
-  "chefTips": [
-    "Use premium Mamra almonds for best flavor and aroma.",
-    "Always cook on medium-low heat to avoid crystallization.",
-    "For a vegan twist, substitute ghee with almond oil."
-  ],
+  "chefTips": ["Use premium Mamra almonds for best flavor and aroma.", "Always cook on medium-low heat to avoid crystallization.", "For a vegan version, use a plant-based fat in place of ghee and replace the saffron milk with a plant-based milk."],
   "description": "Badam Barfi is a rich Indian almond fudge made from finely ground blanched almonds cooked with sugar syrup, ghee, saffron and cardamom. The smooth mixture is set in a tray, cut into diamonds and optionally decorated with edible silver leaf and pistachios."
 }
