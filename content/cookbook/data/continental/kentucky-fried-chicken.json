@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "50 min, plus 6 hr or overnight marinating",
   "difficulty": "Medium",
+  "servings": "4–6 servings",
   "image": "assets/images/continental/kentucky-fried-chicken.jpg",
   "ingredients": [
     {
@@ -98,6 +99,5 @@
     "Use a thermometer to check every piece, especially larger bone-in portions; the centre must reach 74°C (165°F).",
     "Fry in batches and keep the oil between 165–170°C so the crust browns without burning before the chicken cooks through.",
     "Drain on a wire rack rather than stacking the pieces, which traps steam and softens the crust."
-  ],
-  "servings": "4–6 servings"
+  ]
 }
