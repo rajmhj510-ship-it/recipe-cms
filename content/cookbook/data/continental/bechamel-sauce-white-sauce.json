@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "20 min",
   "difficulty": "Easy",
+  "servings": "about 500 ml",
   "image": "assets/images/continental/béchamel-sauce.jpg",
   "ingredients": [
     {
@@ -68,6 +69,5 @@
     "Keep the roux pale for a white sauce. A browned roux produces a different flavor and color.",
     "If the sauce becomes too thick, whisk in a little warm milk. If it is too thin, simmer gently for a few more minutes.",
     "Refrigerate leftovers promptly in a covered container and reheat gently, whisking in a splash of milk to restore the texture."
-  ],
-  "servings": "about 500 ml"
+  ]
 }
