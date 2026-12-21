@@ -1,17 +1,103 @@
 {
-  "id":"624","title":"Mushroom Tostadas","description":"Crisp corn tortillas are topped with golden sautéed mixed mushrooms, a tangy lime-crema, queso fresco, radish, and fresh herbs. These vegetarian tostadas make a quick Mexican-inspired lunch or starter.","category":"Mexican","time":"35 min","difficulty":"Easy","image":"assets/images/mexican/mushroom-tostadas.jpg",
-  "ingredients":[
-    {"title":"For the Tostadas","items":["4 small corn tortillas","2 tbsp neutral oil, for shallow-frying, or a little oil for baking"]},
-    {"title":"For the Mushroom Filling","items":["400 g mixed mushrooms (cremini, shiitake, or oyster), sliced","2 tbsp unsalted butter","1 tbsp olive oil","1 small shallot, finely diced","2 garlic cloves, minced","1 tsp smoked paprika","½ tsp ground cumin","Salt and freshly ground black pepper, to taste","1 tbsp soy sauce, optional","1 tbsp fresh lime juice"]},
-    {"title":"For the Lime Crema","items":["100 g Mexican crema or sour cream","1 tsp lime zest","1 tsp lime juice","½ tsp smoked chilli powder or chipotle powder"]},
-    {"title":"For Garnish","items":["½ cup crumbled queso fresco or Cotija","2 radishes, thinly sliced","¼ cup cilantro leaves or microgreens","Pickled red onion, optional","Lime wedges"]}
+  "id": "624",
+  "title": "Mushroom Tostadas",
+  "description": "Crisp corn tortillas are topped with golden sautéed mixed mushrooms, a tangy lime-crema, queso fresco, radish, and fresh herbs. These vegetarian tostadas make a quick Mexican-inspired lunch or starter.",
+  "category": "Mexican",
+  "time": "35 min",
+  "difficulty": "Easy",
+  "image": "assets/images/mexican/mushroom-tostadas.jpg",
+  "ingredients": [
+    {
+      "title": "For the Tostadas",
+      "items": [
+        "4 small corn tortillas",
+        "2 tbsp neutral oil, for shallow-frying, or a little oil for baking"
+      ]
+    },
+    {
+      "title": "For the Mushroom Filling",
+      "items": [
+        "400 g mixed mushrooms (cremini, shiitake, or oyster), sliced",
+        "2 tbsp unsalted butter",
+        "1 tbsp olive oil",
+        "1 small shallot, finely diced",
+        "2 garlic cloves, minced",
+        "1 tsp smoked paprika",
+        "½ tsp ground cumin",
+        "Salt and freshly ground black pepper, to taste",
+        "1 tbsp soy sauce, optional",
+        "1 tbsp fresh lime juice"
+      ]
+    },
+    {
+      "title": "For the Lime Crema",
+      "items": [
+        "100 g Mexican crema or sour cream",
+        "1 tsp lime zest",
+        "1 tsp lime juice",
+        "½ tsp smoked chilli powder or chipotle powder"
+      ]
+    },
+    {
+      "title": "For Garnish",
+      "items": [
+        "½ cup crumbled queso fresco or Cotija",
+        "2 radishes, thinly sliced",
+        "¼ cup cilantro leaves or microgreens",
+        "Pickled red onion, optional",
+        "Lime wedges"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Prepare the Tostadas","steps":["For frying, heat the oil in a skillet over medium heat and fry each tortilla for about 1–2 minutes per side until crisp. Drain on a wire rack.","For baking, heat the oven to 190°C (375°F), brush the tortillas lightly with oil, and bake for 8–10 minutes, turning once, until crisp.","Allow the tostadas to cool completely before topping."]},
-    {"title":"Sauté the Mushrooms","steps":["Heat the butter and olive oil in a large skillet over medium-high heat.","Add the shallot and cook for 2–3 minutes until softened. Add the garlic and cook for 30 seconds.","Add the mushrooms in batches if needed. Season with paprika, cumin, salt, and pepper.","Cook until the mushrooms release their moisture and become golden, about 6–8 minutes.","Stir in the soy sauce if using and the lime juice. Remove from the heat."]},
-    {"title":"Make the Lime Crema","steps":["Mix the crema or sour cream with lime zest, lime juice, and smoked chilli powder.","Taste and adjust the seasoning."]},
-    {"title":"Assemble the Tostadas","steps":["Spread a thin layer of lime crema on each crisp tortilla.","Add the warm mushrooms.","Finish with crumbled queso fresco, radishes, cilantro or microgreens, and pickled red onion if using.","Serve immediately so the tortillas remain crisp."]}
+  "instruction": [
+    {
+      "title": "Prepare the Tostadas",
+      "steps": [
+        "For frying, heat the oil in a skillet over medium heat and fry each tortilla for about 1–2 minutes per side until crisp. Drain on a wire rack.",
+        "For baking, heat the oven to 190°C (375°F), brush the tortillas lightly with oil, and bake for 8–10 minutes, turning once, until crisp.",
+        "Allow the tostadas to cool completely before topping."
+      ]
+    },
+    {
+      "title": "Sauté the Mushrooms",
+      "steps": [
+        "Heat the butter and olive oil in a large skillet over medium-high heat.",
+        "Add the shallot and cook for 2–3 minutes until softened. Add the garlic and cook for 30 seconds.",
+        "Add the mushrooms in batches if needed. Season with paprika, cumin, salt, and pepper.",
+        "Cook until the mushrooms release their moisture and become golden, about 6–8 minutes.",
+        "Stir in the soy sauce if using and the lime juice. Remove from the heat."
+      ]
+    },
+    {
+      "title": "Make the Lime Crema",
+      "steps": [
+        "Mix the crema or sour cream with lime zest, lime juice, and smoked chilli powder.",
+        "Taste and adjust the seasoning."
+      ]
+    },
+    {
+      "title": "Assemble the Tostadas",
+      "steps": [
+        "Spread a thin layer of lime crema on each crisp tortilla.",
+        "Add the warm mushrooms.",
+        "Finish with crumbled queso fresco, radishes, cilantro or microgreens, and pickled red onion if using.",
+        "Serve immediately so the tortillas remain crisp."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve immediately as a starter or light lunch.","Pair with Mexican rice, black beans, or a fresh salad.","Offer salsa verde, guacamole, and lime wedges on the side."]},
-  "chefTips":["Use a mix of mushrooms for earthy depth and varied texture.","Do not overcrowd the pan; mushrooms should brown rather than steam.","Allow fried or baked tortillas to cool before topping so they stay crisp.","Assemble just before serving because the crema and mushrooms soften the tostadas over time."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve immediately as a starter or light lunch.",
+      "Pair with Mexican rice, black beans, or a fresh salad.",
+      "Offer salsa verde, guacamole, and lime wedges on the side."
+    ]
+  },
+  "chefTips": [
+    "Use a mix of mushrooms for earthy depth and varied texture.",
+    "Do not overcrowd the pan; mushrooms should brown rather than steam.",
+    "Allow fried or baked tortillas to cool before topping so they stay crisp.",
+    "Assemble just before serving because the crema and mushrooms soften the tostadas over time."
+  ],
+  "yield": "4 tostadas"
 }
