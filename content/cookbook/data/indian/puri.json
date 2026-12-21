@@ -1,9 +1,11 @@
 {
   "id": 403,
   "title": "Puri (Deep-Fried Bread)",
+  "description": "Puri is a classic Indian deep-fried bread made from a firm whole-wheat dough, rolled into small discs and fried until puffed and lightly golden. A little semolina can add crispness; serve hot with chole, bhaji or other curries.",
   "category": "Indian",
   "time": "40 min",
   "difficulty": "Easy",
+  "servings": "About 20 puris",
   "image": "assets/images/indian/puri.jpg",
   "ingredients": [
     {
@@ -56,7 +58,5 @@
     "Oil may be too cold.",
     "Dough might be too soft or rolled unevenly.",
     "Best served hot with potato curry (aloo bhaji), chana masala, or halwa."
-  ],
-  "description": "Puri is a classic Indian deep-fried bread made from a firm whole-wheat dough, rolled into small discs and fried until puffed and lightly golden. A little semolina can add crispness; serve hot with chole, bhaji or other curries.",
-  "servings": "About 20 puris"
+  ]
 }
