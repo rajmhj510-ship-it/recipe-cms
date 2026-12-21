@@ -70,14 +70,14 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `sichuan-chicken-chili` — reviewed 2026-12-21
 - [x] `soft-fried-chicken-with-hot-bean-sauce` — reviewed 2026-12-21
 - [x] `spring-rolls` — reviewed 2026-12-21
-- [ ] `stir-fried-vegetables-oyster-noodles`
-- [ ] `sweet-and-sour-chicken`
-- [ ] `szechuan-fish`
-- [ ] `tomato-egg-drop-soup`
-- [ ] `vegetable-fried-rice`
-- [ ] `vegetable-manchurian`
-- [ ] `vegetable-noodle-soup`
-- [ ] `vegetarian-vegan-hot-and-sour-soup`
+- [x] `stir-fried-vegetables-oyster-noodles` — reviewed 2026-12-21
+- [x] `sweet-and-sour-chicken` — reviewed 2026-12-21
+- [x] `szechuan-fish` — reviewed 2026-12-21
+- [x] `tomato-egg-drop-soup` — reviewed 2026-12-21
+- [x] `vegetable-fried-rice` — reviewed 2026-12-21
+- [x] `vegetable-manchurian` — reviewed 2026-12-21
+- [x] `vegetable-noodle-soup` — reviewed 2026-12-21
+- [x] `vegetarian-vegan-hot-and-sour-soup` — reviewed 2026-12-21
 - [ ] `wonton-soup`
 
 ## Continental (89)
