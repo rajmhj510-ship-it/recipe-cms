@@ -1,11 +1,12 @@
 {
   "id": 422,
   "title": "Reshmi Kabab",
+  "description": "Reshmi kabab are tender, creamy chicken skewers marinated in yogurt, cream, cashew paste and mild spices. Boneless chicken thighs stay especially juicy, while high heat gives the outside a light char. Serve with mint chutney, onion rings and lemon.",
   "category": "Indian",
-  "image": "assets/images/indian/reshmi-kabab.jpg",
   "time": "6–8 hr (including at least 4–6 hr marination)",
   "difficulty": "Medium",
   "servings": "4–5 servings",
+  "image": "assets/images/indian/reshmi-kabab.jpg",
   "ingredients": [
     {
       "title": "For Marinade 1 – Tenderization",
@@ -118,6 +119,5 @@
     "Basting: Brush with the butter-cream mixture during cooking to prevent the chicken from drying out.",
     "Cooking: Use high heat for a lightly charred exterior while avoiding overcooking the chicken.",
     "Always verify the thickest chicken pieces reach 74°C with a food thermometer; surface colour alone is not a reliable doneness test."
-  ],
-  "description": "Reshmi kabab are tender, creamy chicken skewers marinated in yogurt, cream, cashew paste and mild spices. Boneless chicken thighs stay especially juicy, while high heat gives the outside a light char. Serve with mint chutney, onion rings and lemon."
+  ]
 }
