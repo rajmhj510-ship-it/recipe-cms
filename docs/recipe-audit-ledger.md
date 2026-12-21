@@ -113,14 +113,14 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `cream-of-tomato-soup` — reviewed 2026-12-21
 - [x] `creamy-cauliflower-soup` — reviewed 2026-12-21
 - [x] `crispy-chicken-strips-with-garlic-herb-aioli` — reviewed 2026-12-21
-- [ ] `egg-mayonnaise`
-- [ ] `eggs-benedict`
-- [ ] `espagnole-sauce-brown-sauce`
-- [ ] `fish-fingers`
-- [ ] `fish-florentine`
-- [ ] `french-onion-soup`
-- [ ] `fried-eggs`
-- [ ] `fried-fish-with-tartar-sauce`
+- [x] `egg-mayonnaise` — reviewed 2026-12-21
+- [x] `eggs-benedict` — reviewed 2026-12-21
+- [x] `espagnole-sauce-brown-sauce` — reviewed 2026-12-21
+- [x] `fish-fingers` — reviewed 2026-12-21
+- [x] `fish-florentine` — reviewed 2026-12-21
+- [x] `french-onion-soup` — reviewed 2026-12-21
+- [x] `fried-eggs` — reviewed 2026-12-21
+- [x] `fried-fish-with-tartar-sauce` — reviewed 2026-12-21
 - [ ] `fried-ravioli`
 - [ ] `greek-salad-horiatiki`
 - [ ] `grilled-chicken-avocado-club-sandwich`
