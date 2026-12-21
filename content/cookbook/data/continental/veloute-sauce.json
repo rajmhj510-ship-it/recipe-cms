@@ -1,12 +1,70 @@
 {
-  "id":"388","title":"Velouté Sauce","description":"A classic French mother sauce made by whisking white stock into a pale butter-and-flour roux. Smooth and delicately savoury, it is the base for sauces served with poultry, fish, and veal.","category":"Continental","time":"35 min","difficulty":"Easy","image":"assets/images/continental/velouté-sauce.jpg",
-  "ingredients":[{"title":"For the Velouté","items":["30 g unsalted butter","30 g all-purpose flour","500 ml hot white stock (chicken, veal, or fish)","Salt, to taste","White pepper, to taste"]}],
-  "instruction":[
-    {"title":"Make the Blond Roux","steps":["Melt the butter in a heavy saucepan over medium-low heat.","Add the flour and whisk continuously for about 2–3 minutes until a pale blond roux forms. Do not allow it to brown deeply."]},
-    {"title":"Add the Stock","steps":["Remove the pan briefly from the heat if needed.","Gradually whisk in the hot stock, a little at a time, making sure each addition is smooth before adding more.","Return the pan to low heat and whisk until all the stock is incorporated."]},
-    {"title":"Simmer the Sauce","steps":["Bring the sauce to a gentle simmer, stirring regularly.","Cook for 20–25 minutes until the flour taste has cooked out and the sauce is smooth and lightly thickened.","Skim any foam from the surface."]},
-    {"title":"Strain and Season","steps":["Pass the sauce through a fine sieve for a smooth finish.","Season lightly with salt and white pepper. Adjust the thickness with a little warm stock if necessary."]}
+  "id": "388",
+  "title": "Velouté Sauce",
+  "description": "A classic French mother sauce made by whisking white stock into a pale butter-and-flour roux. Smooth and delicately savoury, it is the base for sauces served with poultry, fish, and veal.",
+  "category": "Continental",
+  "time": "35 min",
+  "difficulty": "Easy",
+  "image": "assets/images/continental/velouté-sauce.jpg",
+  "ingredients": [
+    {
+      "title": "For the Velouté",
+      "items": [
+        "30 g unsalted butter",
+        "30 g all-purpose flour",
+        "500 ml hot white stock (chicken, veal, or fish)",
+        "Salt, to taste",
+        "White pepper, to taste"
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve with poached or roasted chicken.","Pair with fish or other delicate seafood.","Use as the base for Suprême, Allemande, or Normande sauce variations.","Spoon over veal or other delicate white meats."]},
-  "chefTips":["Use a good-quality unsalted white stock so you can control the seasoning.","Use equal weights of butter and flour for a balanced roux.","Add the stock gradually while whisking to prevent lumps.","Simmer long enough to cook out the raw flour taste, then strain for a smooth sauce.","Velouté is one of the five classic French mother sauces."]
+  "instruction": [
+    {
+      "title": "Make the Blond Roux",
+      "steps": [
+        "Melt the butter in a heavy saucepan over medium-low heat.",
+        "Add the flour and whisk continuously for about 2–3 minutes until a pale blond roux forms. Do not allow it to brown deeply."
+      ]
+    },
+    {
+      "title": "Add the Stock",
+      "steps": [
+        "Remove the pan briefly from the heat if needed.",
+        "Gradually whisk in the hot stock, a little at a time, making sure each addition is smooth before adding more.",
+        "Return the pan to low heat and whisk until all the stock is incorporated."
+      ]
+    },
+    {
+      "title": "Simmer the Sauce",
+      "steps": [
+        "Bring the sauce to a gentle simmer, stirring regularly.",
+        "Cook for 20–25 minutes until the flour taste has cooked out and the sauce is smooth and lightly thickened.",
+        "Skim any foam from the surface."
+      ]
+    },
+    {
+      "title": "Strain and Season",
+      "steps": [
+        "Pass the sauce through a fine sieve for a smooth finish.",
+        "Season lightly with salt and white pepper. Adjust the thickness with a little warm stock if necessary."
+      ]
+    }
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with poached or roasted chicken.",
+      "Pair with fish or other delicate seafood.",
+      "Use as the base for Suprême, Allemande, or Normande sauce variations.",
+      "Spoon over veal or other delicate white meats."
+    ]
+  },
+  "chefTips": [
+    "Use a good-quality unsalted white stock so you can control the seasoning.",
+    "Use equal weights of butter and flour for a balanced roux.",
+    "Add the stock gradually while whisking to prevent lumps.",
+    "Simmer long enough to cook out the raw flour taste, then strain for a smooth sauce.",
+    "Velouté is one of the five classic French mother sauces."
+  ],
+  "yield": "About 500 ml"
 }
