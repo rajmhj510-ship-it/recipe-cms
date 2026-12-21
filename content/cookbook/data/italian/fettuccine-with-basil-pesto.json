@@ -1,16 +1,92 @@
 {
-  "id":"918","title":"Fettuccine with Basil Pesto","description":"Fettuccine is tossed with a fresh basil pesto made from pine nuts, garlic, Parmigiano-Reggiano, Pecorino Romano, and extra-virgin olive oil. The pesto is mixed with hot pasta off the heat to preserve its bright herbal flavour.","category":"Italian","time":"25 min","difficulty":"Easy","image":"assets/images/italian/fettuccine-with-basil-pesto.jpg",
-  "ingredients":[
-    {"title":"For the Basil Pesto","items":["50 g fresh basil leaves, washed and thoroughly dried","30 g pine nuts, lightly toasted and cooled","1 small garlic clove, peeled","60 g freshly grated Parmigiano-Reggiano","25 g freshly grated Pecorino Romano","100 ml extra-virgin olive oil, plus more as needed","A pinch of fine salt","Freshly ground black pepper, to taste","1 tsp lemon juice, optional"]},
-    {"title":"For the Pasta","items":["400 g fresh or dried fettuccine","Salt, for the cooking water"]},
-    {"title":"To Finish","items":["Extra grated Parmigiano-Reggiano","A drizzle of extra-virgin olive oil","Fresh basil leaves, for garnish"]}
+  "id": "918",
+  "title": "Fettuccine with Basil Pesto",
+  "description": "Fettuccine is tossed with a fresh basil pesto made from pine nuts, garlic, Parmigiano-Reggiano, Pecorino Romano, and extra-virgin olive oil. The pesto is mixed with hot pasta off the heat to preserve its bright herbal flavour.",
+  "category": "Italian",
+  "time": "25 min",
+  "difficulty": "Easy",
+  "image": "assets/images/italian/fettuccine-with-basil-pesto.jpg",
+  "ingredients": [
+    {
+      "title": "For the Basil Pesto",
+      "items": [
+        "50 g fresh basil leaves, washed and thoroughly dried",
+        "30 g pine nuts, lightly toasted and cooled",
+        "1 small garlic clove, peeled",
+        "60 g freshly grated Parmigiano-Reggiano",
+        "25 g freshly grated Pecorino Romano",
+        "100 ml extra-virgin olive oil, plus more as needed",
+        "A pinch of fine salt",
+        "Freshly ground black pepper, to taste",
+        "1 tsp lemon juice, optional"
+      ]
+    },
+    {
+      "title": "For the Pasta",
+      "items": [
+        "400 g fresh or dried fettuccine",
+        "Salt, for the cooking water"
+      ]
+    },
+    {
+      "title": "To Finish",
+      "items": [
+        "Extra grated Parmigiano-Reggiano",
+        "A drizzle of extra-virgin olive oil",
+        "Fresh basil leaves, for garnish"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Prepare the Pesto","steps":["Toast the pine nuts in a dry skillet over medium-low heat until lightly golden and fragrant. Transfer to a plate and cool completely.","Place the basil, cooled pine nuts, garlic, and a pinch of salt in a food processor or mortar.","Pulse briefly until finely chopped. With the processor running in short pulses, add the olive oil gradually until the pesto is thick and spoonable.","Fold in the Parmigiano-Reggiano and Pecorino Romano. Season with black pepper and lemon juice if using.","Cover the surface with a thin film of olive oil and refrigerate if not using immediately."]},
-    {"title":"Cook the Fettuccine","steps":["Bring a large pot of salted water to a boil.","Cook the fettuccine according to the package instructions until al dente.","Reserve ½ cup of pasta water before draining."]},
-    {"title":"Combine Pasta and Pesto","steps":["Return the drained pasta to the warm pot with the heat turned off.","Add the pesto and 2–3 tablespoons of pasta water.","Toss gently until the pasta is evenly coated. Add more pasta water a little at a time if needed to make a silky sauce."]},
-    {"title":"Plate and Serve","steps":["Divide the pasta among warm plates, twirling into nests if desired.","Finish with extra Parmigiano-Reggiano, a drizzle of olive oil, and fresh basil leaves.","Serve immediately."]}
+  "instruction": [
+    {
+      "title": "Prepare the Pesto",
+      "steps": [
+        "Toast the pine nuts in a dry skillet over medium-low heat until lightly golden and fragrant. Transfer to a plate and cool completely.",
+        "Place the basil, cooled pine nuts, garlic, and a pinch of salt in a food processor or mortar.",
+        "Pulse briefly until finely chopped. With the processor running in short pulses, add the olive oil gradually until the pesto is thick and spoonable.",
+        "Fold in the Parmigiano-Reggiano and Pecorino Romano. Season with black pepper and lemon juice if using.",
+        "Cover the surface with a thin film of olive oil and refrigerate if not using immediately."
+      ]
+    },
+    {
+      "title": "Cook the Fettuccine",
+      "steps": [
+        "Bring a large pot of salted water to a boil.",
+        "Cook the fettuccine according to the package instructions until al dente.",
+        "Reserve ½ cup of pasta water before draining."
+      ]
+    },
+    {
+      "title": "Combine Pasta and Pesto",
+      "steps": [
+        "Return the drained pasta to the warm pot with the heat turned off.",
+        "Add the pesto and 2–3 tablespoons of pasta water.",
+        "Toss gently until the pasta is evenly coated. Add more pasta water a little at a time if needed to make a silky sauce."
+      ]
+    },
+    {
+      "title": "Plate and Serve",
+      "steps": [
+        "Divide the pasta among warm plates, twirling into nests if desired.",
+        "Finish with extra Parmigiano-Reggiano, a drizzle of olive oil, and fresh basil leaves.",
+        "Serve immediately."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve immediately while the pesto is fresh and aromatic.","Pair with garlic bread or a simple green salad.","A chilled Vermentino or Pinot Grigio complements the basil and cheese."]},
-  "chefTips":["Dry the basil thoroughly after washing; water can dilute the pesto and shorten its keeping quality.","Toast pine nuts lightly and cool them before blending.","Use short pulses rather than running the processor continuously to limit heat and oxidation.","Never boil pesto in the pan; toss it with hot pasta off the heat.","Use pasta water to adjust consistency and help the pesto cling to the pasta."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve immediately while the pesto is fresh and aromatic.",
+      "Pair with garlic bread or a simple green salad.",
+      "A chilled Vermentino or Pinot Grigio complements the basil and cheese."
+    ]
+  },
+  "chefTips": [
+    "Dry the basil thoroughly after washing; water can dilute the pesto and shorten its keeping quality.",
+    "Toast pine nuts lightly and cool them before blending.",
+    "Use short pulses rather than running the processor continuously to limit heat and oxidation.",
+    "Never boil pesto in the pan; toss it with hot pasta off the heat.",
+    "Use pasta water to adjust consistency and help the pesto cling to the pasta."
+  ],
+  "yield": "4 servings"
 }
