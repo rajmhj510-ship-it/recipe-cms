@@ -5,6 +5,7 @@
   "category": "Indian",
   "time": "45 min",
   "difficulty": "Easy",
+  "servings": "4 servings",
   "image": "assets/images/indian/vegetable-pulao.jpg",
   "ingredients": [
     {
@@ -96,6 +97,5 @@
     "Vegetable choice: Seasonal vegetables enhance aroma and color.",
     "Ghee vs Oil: Ghee adds richness; for vegan pulao, use vegetable oil or coconut oil.",
     "Use a tight-fitting lid and low heat for dum cooking. Do not place a loose towel near a gas flame; a heavy lid or heat diffuser is safer."
-  ],
-  "servings": "4 servings"
+  ]
 }
