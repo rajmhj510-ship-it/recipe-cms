@@ -187,19 +187,19 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `balushahi` — reviewed 2026-12-21
 - [x] `bengali-chenna-rasgulla` — reviewed 2026-12-21
 - [x] `besan-barfi` — reviewed 2026-12-21
-- [ ] `bhature`
-- [ ] `boondi-raita`
-- [ ] `bread-pakoda`
-- [ ] `brown-gravy`
-- [ ] `chana-masala`
+- [x] `bhature` — reviewed 2026-12-21
+- [x] `boondi-raita` — reviewed 2026-12-21
+- [x] `bread-pakoda` — reviewed 2026-12-21
+- [x] `brown-gravy` — reviewed 2026-12-21
+- [x] `chana-masala` — reviewed 2026-12-21
 - [x] `chicken-65` — reviewed 2026-12-18
-- [ ] `chicken-biryani`
+- [x] `chicken-biryani` — reviewed 2026-12-21
 - [x] `chicken-boti-kabab` — reviewed 2026-12-18
 - [x] `chicken-chettinad` — reviewed 2026-12-18
-- [ ] `chicken-curry`
+- [x] `chicken-curry` — reviewed 2026-12-21
 - [x] `chicken-seekh-kabab` — reviewed 2026-12-18
 - [ ] `chicken-shahi-korma`
-- [ ] `chicken-sorba`
+- [x] `chicken-sorba` — reviewed 2026-12-21
 - [ ] `chicken-tandoori`
 - [ ] `chicken-tikka-masala`
 - [ ] `chicken-tikka`
