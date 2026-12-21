@@ -4,7 +4,7 @@
     "title": "Jhol Mo:Mo (Soup Mo:Mo)",
     "category": "Nepali",
     "file": "data/nepali/jhol-momo.json",
-    "image": "images/nepali/jhol-momo.jpg",
+    "image": "nepali/jhol-momo.jpg",
     "description": "Steamed Nepali dumplings served in a warm, tangy sesame-tomato broth with roasted sesame, chilies and timur.",
     "time": "30 min",
     "difficulty": "Easy"
@@ -14,7 +14,7 @@
     "title": "Buff Steamed Mo:Mo",
     "category": "Nepali",
     "file": "data/nepali/buff-steamed-momo.json",
-    "image": "images/nepali/buff-steamed-momo.jpg",
+    "image": "nepali/buff-steamed-momo.jpg",
     "description": "Classic Nepali dumplings filled with finely minced water buffalo, onion, spring onion, ginger, garlic and warming spices, then steamed until tender.",
     "time": "1 hr 15 min",
     "difficulty": "Medium"
@@ -24,7 +24,7 @@
     "title": "Chicken Kurkure",
     "category": "Nepali",
     "file": "data/nepali/chicken-kurkure.json",
-    "image": "images/nepali/chicken-kurkure.jpg",
+    "image": "nepali/chicken-kurkure.jpg",
     "description": "Crispy chicken strips marinated with Nepali-style spices, coated in crushed cornflakes and fried until golden; serve with a tangy dip.",
     "time": "About 90 min (plus optional overnight refrigerated marination)",
     "difficulty": "Medium"
@@ -34,7 +34,7 @@
     "title": "Chicken Kurkure (Breadcrumb-Coated)",
     "category": "Nepali",
     "file": "data/nepali/ultimate-restaurant-style-chicken-kurkure.json",
-    "image": "images/nepali/ultimate-restaurant-style-chicken-kurkure.jpg",
+    "image": "nepali/ultimate-restaurant-style-chicken-kurkure.jpg",
     "description": "A crisp, spiced chicken-finger appetizer with a light flour-and-breadcrumb coating, served hot with mint chutney or a dip.",
     "time": "90 min",
     "difficulty": "Medium"
@@ -44,7 +44,7 @@
     "title": "Lal Mohan",
     "category": "Nepali",
     "file": "data/nepali/lal-mohan.json",
-    "image": "images/nepali/lal-mohan.jpg",
+    "image": "nepali/lal-mohan.jpg",
     "description": "Nepali syrup-soaked dough sweets made with flour, semolina, yogurt and ghee, gently fried and soaked in cardamom-scented sugar syrup.",
     "time": "1 hr",
     "difficulty": "Medium"
@@ -54,7 +54,7 @@
     "title": "Malpuwa",
     "category": "Nepali",
     "file": "data/nepali/malpuwa.json",
-    "image": "images/nepali/malpuwa.jpg",
+    "image": "nepali/malpuwa.jpg",
     "description": "Soft-centred, lightly crisp-edged fried pancakes made with flour, semolina, milk, fennel and cardamom, briefly dipped in fragrant sugar syrup.",
     "time": "1 hr",
     "difficulty": "Medium"
@@ -64,7 +64,7 @@
     "title": "Jeri",
     "category": "Nepali",
     "file": "data/nepali/jeri.json",
-    "image": "images/nepali/jeri.jpg",
+    "image": "nepali/jeri.jpg",
     "description": "Traditional Nepali fermented, deep-fried sweet with a crisp exterior, light chewy centre and delicate sugar glaze.",
     "time": "16 hrs",
     "difficulty": "Hard"
@@ -74,7 +74,7 @@
     "title": "Authentic Nepali Mustang Aloo",
     "category": "Nepali",
     "file": "data/nepali/mustang-aloo.json",
-    "image": "images/nepali/mustang-aloo.jpg",
+    "image": "nepali/mustang-aloo.jpg",
     "description": "Mustang-style spiced potatoes tossed with mustard oil, garlic, ginger, dried chilies and timur, then pan-crisped and finished with lemon and herbs.",
     "time": "40 min",
     "difficulty": "Easy"
@@ -84,7 +84,7 @@
     "title": "Traditional Newari Yomari",
     "category": "Nepali",
     "file": "data/nepali/yomari.json",
-    "image": "images/nepali/yomari.png",
+    "image": "nepali/yomari.png",
     "description": "A traditional Newari steamed rice-flour dumpling filled with sweet molasses, sesame, coconut and khuwa.",
     "time": "15–20 min steaming (preparation time not specified)",
     "difficulty": "Medium"
@@ -94,7 +94,7 @@
     "title": "Newari Bara (Wo)",
     "category": "Nepali",
     "file": "data/nepali/bara.json",
-    "image": "images/nepali/bara.png",
+    "image": "nepali/bara.png",
     "description": "A savoury Newari pancake made from split black-lentil flour, ginger and asafoetida, cooked on an oiled pan.",
     "time": "1 hr resting, plus preparation and cooking",
     "difficulty": "Medium"
