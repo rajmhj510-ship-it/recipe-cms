@@ -1,11 +1,12 @@
 {
   "id": 447,
   "title": "Rasmalai",
+  "description": "Soft chhena patties soaked in sugar syrup and served chilled in a creamy, cardamom-scented milk rabri. Finish with the listed nuts and saffron for a celebratory Indian dessert.",
   "category": "Indian",
-  "image": "assets/images/indian/rasmalai.jpg",
   "time": "4 hr 30 min (including chilling)",
   "difficulty": "Hard",
   "servings": 6,
+  "image": "assets/images/indian/rasmalai.jpg",
   "ingredients": [
     {
       "title": "For the Chenna (Cheese Balls)",
@@ -81,6 +82,5 @@
     "Saffron soaked in warm milk enhances both flavor and color.",
     "Chill well; Rasmalai tastes best cold.",
     "Cool and refrigerate the finished rasmalai promptly. Keep it covered and use within 2–3 days for best quality."
-  ],
-  "description": "Soft chhena patties soaked in sugar syrup and served chilled in a creamy, cardamom-scented milk rabri. Finish with the listed nuts and saffron for a celebratory Indian dessert."
+  ]
 }
