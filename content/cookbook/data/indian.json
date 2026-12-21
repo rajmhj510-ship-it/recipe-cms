@@ -269,7 +269,8 @@
     "image": "assets/images/indian/tomato-shorba.jpg",
     "time": "15 min",
     "difficulty": "Easy",
-    "description": "Tomato shorba is a light Indian tomato soup seasoned with cumin, ginger, garlic and warming ground spices. It is thinner and more aromatic than a creamy tomato soup, making a simple starter or accompaniment to rice dishes."
+    "description": "Tomato shorba is a light Indian tomato soup seasoned with cumin, ginger, garlic and warming ground spices. It is thinner and more aromatic than a creamy tomato soup, making a simple starter or accompaniment to rice dishes.",
+    "servings": "Serves: 2–3"
   },
   {
     "id": 426,
@@ -279,7 +280,8 @@
     "image": "assets/images/indian/mulligatawny-soup.jpg",
     "time": "40 min",
     "difficulty": "Medium",
-    "description": "Mulligatawny is a richly spiced Anglo-Indian soup with roots in South Indian pepper-water traditions. This version combines red lentils, vegetables, apple and warm spices, then finishes with coconut milk or cream and lemon. It can be served smooth or lightly textured, with optional cooked chicken or tofu."
+    "description": "Mulligatawny is a richly spiced Anglo-Indian soup with roots in South Indian pepper-water traditions. This version combines red lentils, vegetables, apple and warm spices, then finishes with coconut milk or cream and lemon. It can be served smooth or lightly textured, with optional cooked chicken or tofu.",
+    "servings": "Serves: 6 as a starter or 4 as a main course"
   },
   {
     "id": 427,
@@ -289,7 +291,8 @@
     "image": "assets/images/indian/chicken-sorba.jpg",
     "time": "50 min",
     "difficulty": "Medium",
-    "description": "Chicken sorba is a light, warming Indian chicken soup made by simmering bone-in chicken with onion, tomato, ginger, garlic and whole spices. The chicken is shredded back into the broth and finished with fresh coriander and lemon. Adjust the water for a lighter or more concentrated soup."
+    "description": "Chicken sorba is a light, warming Indian chicken soup made by simmering bone-in chicken with onion, tomato, ginger, garlic and whole spices. The chicken is shredded back into the broth and finished with fresh coriander and lemon. Adjust the water for a lighter or more concentrated soup.",
+    "servings": "Serves: 4–6"
   },
   {
     "id": 428,
@@ -299,7 +302,8 @@
     "image": "assets/images/indian/paya-sorba.jpg",
     "time": "1 hr 30 min–4 hr (depending on pressure cooker or stovetop method)",
     "difficulty": "Medium",
-    "description": "Paya sorba is a slow-cooked goat or lamb trotter broth simmered with onions, tomatoes, ginger, garlic and warming spices until the connective tissue softens and enriches the soup. It is traditionally served hot with fresh coriander, ginger and lemon."
+    "description": "Paya sorba is a slow-cooked goat or lamb trotter broth simmered with onions, tomatoes, ginger, garlic and warming spices until the connective tissue softens and enriches the soup. It is traditionally served hot with fresh coriander, ginger and lemon.",
+    "servings": "Serves: 4"
   },
   {
     "id": 429,
@@ -309,7 +313,8 @@
     "image": "assets/images/indian/rasam.jpg",
     "time": "25 min",
     "difficulty": "Easy",
-    "description": "Rasam is a light, tangy South Indian soup made with tamarind, tomato, peppery rasam spices and a small amount of cooked toor dal. A fragrant tempering of mustard, cumin, curry leaves and optional garlic gives it its characteristic aroma. Serve with rice or sip it as a warming broth."
+    "description": "Rasam is a light, tangy South Indian soup made with tamarind, tomato, peppery rasam spices and a small amount of cooked toor dal. A fragrant tempering of mustard, cumin, curry leaves and optional garlic gives it its characteristic aroma. Serve with rice or sip it as a warming broth.",
+    "servings": "Serves: 3–4"
   },
   {
     "id": 430,
@@ -319,7 +324,8 @@
     "image": "assets/images/indian/pani-puri-golgappa.jpg",
     "time": "1 hr 30 mins",
     "difficulty": "Medium",
-    "description": "Pani puri, also called golgappa, is a popular Indian street snack of crisp hollow puris filled with spiced potato or chickpeas and dipped in tangy, mint-coriander water. Prepare the fillings and chilled pani ahead, then assemble each puri just before eating so the shells stay crisp."
+    "description": "Pani puri, also called golgappa, is a popular Indian street snack of crisp hollow puris filled with spiced potato or chickpeas and dipped in tangy, mint-coriander water. Prepare the fillings and chilled pani ahead, then assemble each puri just before eating so the shells stay crisp.",
+    "servings": 4
   },
   {
     "id": 431,
@@ -329,7 +335,8 @@
     "image": "assets/images/indian/pani-puri-masala.jpg",
     "time": "30 mins + 1 hr chilling",
     "difficulty": "Easy",
-    "description": "This pani puri masala is a tangy, aromatic Indian spice blend of roasted cumin, coriander, fennel, chilies, black salt, dry ginger and amchur. Mix it with fresh mint-coriander-tamarind paste and chilled water to make the spiced pani served with crisp puri shells."
+    "description": "This pani puri masala is a tangy, aromatic Indian spice blend of roasted cumin, coriander, fennel, chilies, black salt, dry ginger and amchur. Mix it with fresh mint-coriander-tamarind paste and chilled water to make the spiced pani served with crisp puri shells.",
+    "servings": 10
   },
   {
     "id": 432,
@@ -339,7 +346,8 @@
     "image": "assets/images/indian/rava-kesari.jpg",
     "time": "35 min",
     "difficulty": "Easy",
-    "description": "A South Indian semolina dessert cooked with ghee and sugar, then scented with cardamom and saffron. Cashews and raisins add texture to this soft, glossy sweet."
+    "description": "A South Indian semolina dessert cooked with ghee and sugar, then scented with cardamom and saffron. Cashews and raisins add texture to this soft, glossy sweet.",
+    "servings": 5
   },
   {
     "id": 433,
