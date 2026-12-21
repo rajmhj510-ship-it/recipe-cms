@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "30 min",
   "difficulty": "Easy",
+  "servings": "2 servings",
   "image": "assets/images/continental/pan-seared-seabass-with-lemon-butter-sauce.jpg",
   "ingredients": [
     {
@@ -88,6 +89,5 @@
     "Avoid moving the fish while the skin is searing; it will release more easily when browned.",
     "This is a quick pan sauce, not a beurre blanc: swirl in the butter off the heat and avoid boiling it.",
     "Use a thermometer to confirm the fish reaches 63°C (145°F) at its thickest point."
-  ],
-  "servings": "2 servings"
+  ]
 }
