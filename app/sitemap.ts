@@ -1,16 +1,18 @@
 import type { MetadataRoute } from "next";
 import { prisma } from "@/lib/prisma";
+import { selectCanonicalRecipes } from "@/lib/canonical-recipes";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const [recipes, categories] = await Promise.all([
     prisma.recipe.findMany({
       select: {
+        title: true,
         slug: true,
+        githubId: true,
         updatedAt: true,
       },
-      orderBy: {
-        updatedAt: "desc",
-      },
+      // Match the public listing's canonical selection order.
+      orderBy: { createdAt: "desc" },
     }),
     prisma.category.findMany({
       select: {
@@ -23,7 +25,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }),
   ]);
 
-  const baseUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://rcms26.vercel.app").replace(/\/$/, "");
+  const canonicalRecipes = selectCanonicalRecipes(recipes);
+  const baseUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://rcms26.vercel.app").replace(/\\/$/, "");
 
   return [
     {
@@ -44,7 +47,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "weekly" as const,
       priority: 0.7,
     })),
-    ...recipes.map((recipe) => ({
+    ...canonicalRecipes.map((recipe) => ({
       url: `${baseUrl}/recipes/${recipe.slug}`,
       lastModified: recipe.updatedAt,
       changeFrequency: "weekly" as const,
