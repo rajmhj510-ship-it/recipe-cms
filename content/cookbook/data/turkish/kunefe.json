@@ -6,7 +6,6 @@
   "time": "45 min",
   "difficulty": "Medium",
   "image": "/cookbook/images/turkish/kunefe.webp",
-
   "ingredients": [
     {
       "title": "Künefe",
@@ -14,7 +13,6 @@
         "400 g fresh kadayıf pastry",
         "250 g unsalted mozzarella or künefe cheese",
         "150 g clarified butter",
-        "2 tablespoons sugar",
         "50 g pistachios, finely ground"
       ]
     },
@@ -28,7 +26,6 @@
       ]
     }
   ],
-
   "instruction": [
     {
       "title": "Prepare the Syrup",
@@ -77,7 +74,6 @@
       ]
     }
   ],
-
   "servingSuggestions": {
     "title": "Restaurant-Style Presentation",
     "items": [
@@ -88,7 +84,6 @@
       "Pair with Turkish tea or strong Turkish coffee."
     ]
   },
-
   "chefTips": [
     "Use fresh kadayıf whenever possible for the best texture.",
     "Butter the pastry thoroughly so every strand becomes crisp.",
@@ -98,5 +93,6 @@
     "The key contrast is a deeply crisp exterior with molten cheese inside.",
     "Pour cool syrup over hot künefe for maximum crispness.",
     "Serve immediately; künefe loses its signature texture as it cools."
-  ]
+  ],
+  "yield": "6 servings"
 }
