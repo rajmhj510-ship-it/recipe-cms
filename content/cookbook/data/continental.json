@@ -271,7 +271,8 @@
     "image": "assets/images/continental/pineapple-cheese-&-cherry-sticks.jpg",
     "description": "Simple continental canapé made with pineapple, cheese cubes, and maraschino cherries.",
     "time": "15 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "12–15 canapé sticks"
   },
   {
     "id": 326,
@@ -281,7 +282,8 @@
     "image": "assets/images/continental/chicken-hawaii-salad.jpg",
     "description": "Fresh salad with grilled chicken, pineapple, crisp vegetables, and creamy Hawaiian dressing.",
     "time": "35 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "2–3 servings"
   },
   {
     "id": 327,
@@ -291,7 +293,8 @@
     "image": "assets/images/continental/cream-of-green-peas-soup.jpg",
     "description": "Smooth and creamy green peas soup finished with fresh cream and herbs.",
     "time": "30 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 328,
@@ -301,7 +304,8 @@
     "image": "assets/images/continental/pan-seared-pork-chops-with-mustard-cream-sauce.jpg",
     "description": "Juicy pork chops served with a rich Dijon mustard cream sauce.",
     "time": "35 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 servings"
   },
   {
     "id": 329,
@@ -311,7 +315,8 @@
     "image": "assets/images/continental/grilled-pork-chops-with-mustard-&-sage.jpg",
     "description": "Herb-marinated grilled pork chops with Dijon mustard and fresh sage.",
     "time": "2 hr 30 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 330,
@@ -321,7 +326,8 @@
     "image": "assets/images/continental/cheese-&-potato balls.jpg",
     "description": "Golden crispy potato balls stuffed with melted cheese and coated in crunchy breadcrumbs.",
     "time": "45 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "about 20–24 balls"
   },
   {
     "id": 331,
@@ -331,7 +337,8 @@
     "image": "assets/images/continental/potato-egg-salad.jpg",
     "description": "Creamy potato and egg salad with Dijon dressing and fresh herbs.",
     "time": "35 min, plus chilling",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 332,
@@ -341,7 +348,8 @@
     "image": "assets/images/continental/creamy-cauliflower-soup.jpg",
     "description": "Velvety cauliflower soup enriched with cream and aromatic vegetables.",
     "time": "40 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4–6 servings"
   },
   {
     "id": 333,
