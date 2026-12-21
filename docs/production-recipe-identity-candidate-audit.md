@@ -10,6 +10,8 @@ The primary candidate key is the normalized database `slug` matched to the basen
 
 This method does not infer identity from a similar title or image basename. It is a candidate audit, not permission to update production.
 
+The repeatable local command is `npm run cookbook:audit-source-identities`. It reads `DATABASE_URL_UNPOOLED` (preferred) or `DATABASE_URL`, starts a PostgreSQL read-only transaction, and prints the candidate/collision report. It never writes to the database. The pure matching logic is covered by `npm run test:recipe-source-identity-audit` and the project quality workflow.
+
 ## Results
 
 - Production recipe rows: 428.
