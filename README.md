@@ -59,17 +59,17 @@ Recipes that still lack usable ingredients or instructions remain flagged for ed
 
 ## Importing cookbook recipes
 
-After setting `DATABASE_URL`, generating the Prisma client, and ensuring the `tsx` runner is available, run:
+After setting `DATABASE_URL`, generate the Prisma client and use the repository's importer scripts:
 
 ```bash
 npx prisma generate
-npx tsx scripts/import-recipes.ts
+npm run cookbook:import:dry-run
 ```
 
 The importer is **read-only by default**: it checks the source files against the configured database and reports how many recipes and legacy image URLs it would change, without writing anything. Review this dry-run output first. To explicitly apply the import and image URL migrations, run:
 
 ```bash
-npx tsx scripts/import-recipes.ts --apply
+npm run cookbook:import
 ```
 
 The importer reads only local JSON files from `content/cookbook/data/`. Category index arrays are skipped; individual recipe records are imported. Existing records are skipped rather than overwritten. Each new recipe, its category upsert, ingredient sections/items, and instruction sections/steps are committed in one transaction. A failed recipe is rolled back, counted separately, and causes a non-zero process exit. Imported image URLs are local paths under `/cookbook/images/`.
