@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "40 min",
   "difficulty": "Medium",
+  "servings": "2 servings",
   "image": "assets/images/continental/roasted-white-fish-with-orange-ginger-gel.jpg",
   "ingredients": [
     {
@@ -82,6 +83,5 @@
     "Use a thermometer to confirm 63°C (145°F) in the thickest part of the fish.",
     "Reduce the orange juice before adding butter so the sauce is flavourful rather than watery.",
     "Whisk in cold butter off the heat and do not boil the finished sauce."
-  ],
-  "servings": "2 servings"
+  ]
 }
