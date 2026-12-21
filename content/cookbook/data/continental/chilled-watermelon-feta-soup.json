@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "2 hr 20 min, including chilling",
   "difficulty": "Easy",
+  "servings": "4 starter servings",
   "image": "assets/images/continental/chilled-watermelon-&-feta-soup.jpg",
   "ingredients": [
     {
@@ -71,6 +72,5 @@
     "Taste before adding salt; feta can provide enough seasoning on its own.",
     "Keep the blended soup covered and refrigerated until serving. Do not leave it at room temperature for more than 2 hours.",
     "For a gentle heat, add a small pinch of chilli or freshly cracked pink peppercorn."
-  ],
-  "servings": "4 starter servings"
+  ]
 }
