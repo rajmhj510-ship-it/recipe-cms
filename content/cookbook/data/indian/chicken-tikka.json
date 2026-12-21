@@ -7,15 +7,66 @@
   "difficulty": "Medium",
   "servings": "Serves: 4–6",
   "ingredients": [
-    {"title": "For Marinade", "items": ["800 g boneless chicken thighs, cut into 2-inch cubes", "250 g thick yogurt (hung curd)", "2 tbsp ginger-garlic paste, divided", "2 tsp Kashmiri red chili powder (for color and mild heat)", "1 tsp hot red chili powder (adjust to taste)", "½ tsp turmeric powder", "1 tsp coriander powder", "1 tsp roasted cumin powder", "1 tsp garam masala", "1 tsp kasuri methi (dried fenugreek leaves), lightly crushed", "2 tbsp lemon juice, divided", "3 tbsp mustard oil or vegetable oil", "Salt, to taste (use 1 tsp for the first marinade, then adjust the yogurt marinade)"]},
-    {"title": "For Garnish", "items": ["Fresh coriander leaves", "Lemon wedges", "Onion rings, lightly pickled in vinegar & salt"]}
+    {
+      "title": "For Marinade",
+      "items": [
+        "800 g boneless chicken thighs, cut into 2-inch cubes",
+        "250 g thick yogurt (hung curd)",
+        "2 tbsp ginger-garlic paste, divided",
+        "2 tsp Kashmiri red chili powder (for color and mild heat)",
+        "1 tsp hot red chili powder (adjust to taste)",
+        "½ tsp turmeric powder",
+        "1 tsp coriander powder",
+        "1 tsp roasted cumin powder",
+        "1 tsp garam masala",
+        "1 tsp kasuri methi (dried fenugreek leaves), lightly crushed",
+        "2 tbsp lemon juice, divided",
+        "3 tbsp mustard oil or vegetable oil",
+        "1 tsp salt for the first marinade, then more to taste for the yogurt marinade"
+      ]
+    },
+    {
+      "title": "For Garnish",
+      "items": [
+        "Fresh coriander leaves",
+        "Lemon wedges",
+        "Onion rings, lightly pickled in vinegar & salt"
+      ]
+    }
   ],
   "instruction": [
-    {"title": "Step 1: First Marinade (Tenderizing)", "steps": ["In a bowl, combine 1 tablespoon lemon juice, 1 teaspoon salt and 1 teaspoon of the listed ginger-garlic paste.", "Add the chicken pieces and mix until coated. Cover and refrigerate for 20 minutes while preparing the main marinade."]},
-    {"title": "Step 2: Main Marinade", "steps": ["Whisk the yogurt until smooth.", "Add the chili powders, turmeric, coriander, cumin, garam masala, kasuri methi, mustard oil and remaining ginger-garlic paste.", "Mix in the remaining 1 tablespoon lemon juice. Taste the marinade and adjust salt if needed, remembering the chicken has already been salted.", "Add the chicken and coat each piece thoroughly.", "Cover and refrigerate for at least 6 hours, or overnight. Do not leave raw chicken marinating at room temperature."]},
-    {"title": "Step 3: Cooking", "steps": ["Preheat the oven to 220°C (425°F) or prepare a medium-hot tandoor or grill.", "Thread the chicken onto skewers, leaving a little space between pieces for heat circulation. Arrange on a rack over a lined tray if using an oven.", "Roast or grill, turning once or twice, until lightly charred and the thickest pieces reach 74°C. Depending on piece size and equipment, this may take about 12–18 minutes.", "Rest for 2–3 minutes, then garnish with lemon wedges, onion rings and fresh coriander.", "Serve with green mint chutney if desired."]}
+    {
+      "title": "Step 1: First Marinade (Tenderizing)",
+      "steps": [
+        "In a bowl, combine 1 tablespoon lemon juice, 1 teaspoon salt and 1 teaspoon of the listed ginger-garlic paste.",
+        "Add the chicken pieces and mix until coated. Cover and refrigerate for 20 minutes while preparing the main marinade."
+      ]
+    },
+    {
+      "title": "Step 2: Main Marinade",
+      "steps": [
+        "Whisk the yogurt until smooth.",
+        "Add the chili powders, turmeric, coriander, cumin, garam masala, kasuri methi, mustard oil and remaining ginger-garlic paste.",
+        "Mix in the remaining 1 tablespoon lemon juice. Taste the marinade and adjust salt if needed, remembering the chicken has already been salted.",
+        "Add the chicken and coat each piece thoroughly.",
+        "Cover and refrigerate for at least 6 hours, or overnight. Do not leave raw chicken marinating at room temperature."
+      ]
+    },
+    {
+      "title": "Step 3: Cooking",
+      "steps": [
+        "Preheat the oven to 220°C (425°F) or prepare a medium-hot tandoor or grill.",
+        "Thread the chicken onto skewers, leaving a little space between pieces for heat circulation. Arrange on a rack over a lined tray if using an oven.",
+        "Roast or grill, turning once or twice, until lightly charred and the thickest pieces reach 74°C. Depending on piece size and equipment, this may take about 12–18 minutes.",
+        "Rest for 2–3 minutes, then garnish with lemon wedges, onion rings and fresh coriander.",
+        "Serve with green mint chutney if desired."
+      ]
+    }
   ],
-  "chefTips": ["Boneless thighs are juicier than breast meat.", "Using mustard oil in marinade gives authentic North Indian flavor.", "For a smoky aroma, use a brief charcoal-smoke infusion only in a well-ventilated area; never use burning charcoal in an enclosed kitchen."]
-  ,
+  "chefTips": [
+    "Boneless thighs are juicier than breast meat.",
+    "Using mustard oil in marinade gives authentic North Indian flavor.",
+    "For a smoky aroma, use a brief charcoal-smoke infusion only in a well-ventilated area; never use burning charcoal in an enclosed kitchen."
+  ],
   "description": "Chicken tikka consists of boneless chicken pieces coated in a spiced yogurt marinade and roasted or grilled until tender with charred edges. Boneless thighs stay juicier than breast meat. Serve with mint chutney, lemon wedges and lightly pickled onions."
 }
