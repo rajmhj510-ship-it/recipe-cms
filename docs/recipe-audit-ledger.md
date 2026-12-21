@@ -121,14 +121,14 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `french-onion-soup` — reviewed 2026-12-21
 - [x] `fried-eggs` — reviewed 2026-12-21
 - [x] `fried-fish-with-tartar-sauce` — reviewed 2026-12-21
-- [ ] `fried-ravioli`
-- [ ] `greek-salad-horiatiki`
-- [ ] `grilled-chicken-avocado-club-sandwich`
-- [ ] `grilled-chicken-breast-hasselback-potato-glazed-carrot-beetroot-puree`
-- [ ] `grilled-chicken-sizzler`
-- [ ] `grilled-chicken-tuscan-potatoes-buttered-vegetables-chicken-jus`
-- [ ] `grilled-eggplant-salad`
-- [ ] `grilled-pork-chops-with-mustard-and-sage`
+- [x] `fried-ravioli` — reviewed 2026-12-21
+- [x] `greek-salad-horiatiki` — reviewed 2026-12-21
+- [x] `grilled-chicken-avocado-club-sandwich` — reviewed 2026-12-21
+- [x] `grilled-chicken-breast-hasselback-potato-glazed-carrot-beetroot-puree` — reviewed 2026-12-21
+- [x] `grilled-chicken-sizzler` — reviewed 2026-12-21
+- [x] `grilled-chicken-tuscan-potatoes-buttered-vegetables-chicken-jus` — reviewed 2026-12-21
+- [x] `grilled-eggplant-salad` — reviewed 2026-12-21
+- [x] `grilled-pork-chops-with-mustard-and-sage` — reviewed 2026-12-21
 - [ ] `grilled-steaks-with-hollandaise-sauce`
 - [ ] `hamburger`
 - [ ] `hash-brown-potato`
