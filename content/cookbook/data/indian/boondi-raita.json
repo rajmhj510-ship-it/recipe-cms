@@ -1,11 +1,12 @@
 {
   "id": 462,
   "title": "Boondi Raita",
+  "description": "Boondi raita combines crisp gram-flour pearls with whisked yogurt, roasted cumin, chili and fresh herbs. Add the boondi shortly before serving for a little texture, or soak it briefly first for a softer raita. It is a cooling accompaniment to biryani, pulao and spicy meals.",
   "category": "Indian",
-  "image": "assets/images/indian/boondi-raita.jpg",
   "time": "20 min (plus optional chilling)",
   "difficulty": "Easy",
   "servings": 4,
+  "image": "assets/images/indian/boondi-raita.jpg",
   "ingredients": [
     {
       "title": "For the Raita Base",
@@ -81,6 +82,5 @@
     "Layer flavors: A light tempering of cumin and fresh herbs elevates the dish from simple to gourmet.",
     "For make-ahead preparation, keep the yogurt base and boondi separate in the refrigerator. Combine shortly before serving and keep the finished raita chilled.",
     "This raita pairs perfectly with Biryani, Pulao, or Tandoori dishes, giving a creamy, spiced contrast."
-  ],
-  "description": "Boondi raita combines crisp gram-flour pearls with whisked yogurt, roasted cumin, chili and fresh herbs. Add the boondi shortly before serving for a little texture, or soak it briefly first for a softer raita. It is a cooling accompaniment to biryani, pulao and spicy meals."
+  ]
 }
