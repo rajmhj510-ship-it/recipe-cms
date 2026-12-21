@@ -1,18 +1,118 @@
 {
-  "id":"916","title":"Mushroom Ravioli with Cream Sauce","description":"Delicate handmade egg pasta parcels are filled with sautéed mixed mushrooms, shallot, Parmesan, and thyme, then served with a light white-wine cream sauce. Allow the filling to cool completely before shaping so the ravioli seal neatly.","category":"Italian","time":"1 hr 30 min","difficulty":"Hard","image":"assets/images/italian/mushroom-ravioli-with-cream-sauce.jpg",
-  "ingredients":[
-    {"title":"For the Pasta Dough","items":["200 g all-purpose or 00 flour, plus extra for dusting","2 large eggs","1 tsp olive oil","A pinch of salt"]},
-    {"title":"For the Mushroom Filling","items":["300 g mixed mushrooms, finely chopped","1 small shallot, finely diced","2 garlic cloves, minced","2 tbsp unsalted butter","1 tbsp olive oil","1 tsp fresh thyme leaves","2 tbsp finely grated Parmesan","1 tbsp heavy cream, optional","Salt and freshly ground black pepper, to taste"]},
-    {"title":"For the Cream Sauce","items":["1 tbsp unsalted butter","1 small shallot, finely chopped","50 ml dry white wine","200 ml heavy cream","2 tbsp finely grated Parmesan","Salt and white pepper, to taste","Fresh parsley, finely chopped"]}
+  "id": "916",
+  "title": "Mushroom Ravioli with Cream Sauce",
+  "description": "Delicate handmade egg pasta parcels are filled with sautéed mixed mushrooms, shallot, Parmesan, and thyme, then served with a light white-wine cream sauce. Allow the filling to cool completely before shaping so the ravioli seal neatly.",
+  "category": "Italian",
+  "time": "1 hr 30 min",
+  "difficulty": "Hard",
+  "image": "assets/images/italian/mushroom-ravioli-with-cream-sauce.jpg",
+  "ingredients": [
+    {
+      "title": "For the Pasta Dough",
+      "items": [
+        "200 g all-purpose or 00 flour, plus extra for dusting",
+        "2 large eggs",
+        "1 tsp olive oil",
+        "A pinch of salt"
+      ]
+    },
+    {
+      "title": "For the Mushroom Filling",
+      "items": [
+        "300 g mixed mushrooms, finely chopped",
+        "1 small shallot, finely diced",
+        "2 garlic cloves, minced",
+        "2 tbsp unsalted butter",
+        "1 tbsp olive oil",
+        "1 tsp fresh thyme leaves",
+        "2 tbsp finely grated Parmesan",
+        "1 tbsp heavy cream, optional",
+        "Salt and freshly ground black pepper, to taste"
+      ]
+    },
+    {
+      "title": "For the Cream Sauce",
+      "items": [
+        "1 tbsp unsalted butter",
+        "1 small shallot, finely chopped",
+        "50 ml dry white wine",
+        "200 ml heavy cream",
+        "2 tbsp finely grated Parmesan",
+        "Salt and white pepper, to taste",
+        "Fresh parsley, finely chopped"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Make and Rest the Pasta Dough","steps":["Place the flour on a clean surface and make a well in the centre.","Add the eggs, olive oil, and salt. Beat with a fork, gradually drawing in the flour.","Knead for 8–10 minutes until smooth and elastic. Wrap tightly and rest for 30 minutes at room temperature."]},
-    {"title":"Prepare the Mushroom Filling","steps":["Heat the butter and olive oil in a skillet over medium heat.","Add the shallot and garlic and cook briefly until softened and fragrant.","Add the mushrooms and thyme. Cook for 8–10 minutes, stirring, until the mushrooms have released their liquid and the pan is nearly dry.","Remove from the heat. Stir in the Parmesan and cream if using. Season with salt and pepper.","Spread the filling on a shallow plate and cool completely before assembling the ravioli."]},
-    {"title":"Roll and Fill the Ravioli","steps":["Divide the rested dough into portions and keep unused pieces covered.","Roll each portion into thin sheets, about 1 mm thick, using a pasta machine or rolling pin.","Place small teaspoons of cooled filling at regular intervals on one sheet, leaving enough space around each mound.","Brush lightly with water around the filling, place a second sheet over the top, and press out trapped air as you seal.","Cut into squares or rounds and press the edges firmly closed. Dust lightly with flour or semolina."]},
-    {"title":"Cook the Ravioli","steps":["Bring a large pot of salted water to a gentle boil.","Cook the ravioli in batches for about 3–4 minutes, or until the pasta is tender and the ravioli float.","Lift out carefully with a slotted spoon and reserve a little pasta water."]},
-    {"title":"Make the Cream Sauce","steps":["Melt the butter in a skillet over medium-low heat.","Add the shallot and cook until soft.","Pour in the white wine and simmer until reduced by about half.","Add the cream and simmer gently for 2–3 minutes until lightly thickened.","Stir in the Parmesan and season with salt and white pepper. Add a splash of pasta water if the sauce is too thick."]},
-    {"title":"Plate and Serve","steps":["Add the cooked ravioli to the sauce and toss gently to coat.","Divide among warm plates and finish with chopped parsley and extra Parmesan.","Serve immediately."]}
+  "instruction": [
+    {
+      "title": "Make and Rest the Pasta Dough",
+      "steps": [
+        "Place the flour on a clean surface and make a well in the centre.",
+        "Add the eggs, olive oil, and salt. Beat with a fork, gradually drawing in the flour.",
+        "Knead for 8–10 minutes until smooth and elastic. Wrap tightly and rest for 30 minutes at room temperature."
+      ]
+    },
+    {
+      "title": "Prepare the Mushroom Filling",
+      "steps": [
+        "Heat the butter and olive oil in a skillet over medium heat.",
+        "Add the shallot and garlic and cook briefly until softened and fragrant.",
+        "Add the mushrooms and thyme. Cook for 8–10 minutes, stirring, until the mushrooms have released their liquid and the pan is nearly dry.",
+        "Remove from the heat. Stir in the Parmesan and cream if using. Season with salt and pepper.",
+        "Spread the filling on a shallow plate and cool completely before assembling the ravioli."
+      ]
+    },
+    {
+      "title": "Roll and Fill the Ravioli",
+      "steps": [
+        "Divide the rested dough into portions and keep unused pieces covered.",
+        "Roll each portion into thin sheets, about 1 mm thick, using a pasta machine or rolling pin.",
+        "Place small teaspoons of cooled filling at regular intervals on one sheet, leaving enough space around each mound.",
+        "Brush lightly with water around the filling, place a second sheet over the top, and press out trapped air as you seal.",
+        "Cut into squares or rounds and press the edges firmly closed. Dust lightly with flour or semolina."
+      ]
+    },
+    {
+      "title": "Cook the Ravioli",
+      "steps": [
+        "Bring a large pot of salted water to a gentle boil.",
+        "Cook the ravioli in batches for about 3–4 minutes, or until the pasta is tender and the ravioli float.",
+        "Lift out carefully with a slotted spoon and reserve a little pasta water."
+      ]
+    },
+    {
+      "title": "Make the Cream Sauce",
+      "steps": [
+        "Melt the butter in a skillet over medium-low heat.",
+        "Add the shallot and cook until soft.",
+        "Pour in the white wine and simmer until reduced by about half.",
+        "Add the cream and simmer gently for 2–3 minutes until lightly thickened.",
+        "Stir in the Parmesan and season with salt and white pepper. Add a splash of pasta water if the sauce is too thick."
+      ]
+    },
+    {
+      "title": "Plate and Serve",
+      "steps": [
+        "Add the cooked ravioli to the sauce and toss gently to coat.",
+        "Divide among warm plates and finish with chopped parsley and extra Parmesan.",
+        "Serve immediately."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve immediately while the ravioli and cream sauce are hot.","Pair with a crisp green salad and crusty bread.","A dry white wine such as Pinot Grigio or Soave complements the mushrooms."]},
-  "chefTips":["Cook mushrooms until their released moisture has evaporated; a wet filling can split the pasta.","Cool the filling completely before assembling.","Roll the pasta thinly and press out trapped air to help prevent ravioli from opening during cooking.","Do not overfill the ravioli; a small teaspoon of filling is usually enough.","Cook in batches and avoid a vigorous boil that can break the seams."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve immediately while the ravioli and cream sauce are hot.",
+      "Pair with a crisp green salad and crusty bread.",
+      "A dry white wine such as Pinot Grigio or Soave complements the mushrooms."
+    ]
+  },
+  "chefTips": [
+    "Cook mushrooms until their released moisture has evaporated; a wet filling can split the pasta.",
+    "Cool the filling completely before assembling.",
+    "Roll the pasta thinly and press out trapped air to help prevent ravioli from opening during cooking.",
+    "Do not overfill the ravioli; a small teaspoon of filling is usually enough.",
+    "Cook in batches and avoid a vigorous boil that can break the seams."
+  ],
+  "yield": "3–4 servings"
 }
