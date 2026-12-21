@@ -19,14 +19,14 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `fattoush-salad` — reviewed 2026-12-21
 - [x] `grilled-vegetable-pita` — reviewed 2026-12-21
 - [x] `hummus` — reviewed 2026-12-21
-- [ ] `kabsa`
-- [ ] `khubz`
-- [ ] `kibbeh`
-- [ ] `kofta`
-- [ ] `labneh`
-- [ ] `maklouba`
-- [ ] `mandi`
-- [ ] `mansaf`
+- [x] `kabsa` — reviewed 2026-12-21
+- [x] `khubz` — reviewed 2026-12-21
+- [x] `kibbeh` — reviewed 2026-12-21
+- [x] `kofta` — reviewed 2026-12-21
+- [x] `labneh` — reviewed 2026-12-21
+- [x] `maklouba` — reviewed 2026-12-21
+- [x] `mandi` — reviewed 2026-12-21
+- [x] `mansaf` — reviewed 2026-12-21
 - [ ] `pita-bread`
 - [ ] `saj-bread`
 - [ ] `shakshuka`
