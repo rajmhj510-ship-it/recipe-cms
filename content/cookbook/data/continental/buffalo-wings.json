@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "45 min, plus optional 1–12 hr chilling",
   "difficulty": "Medium",
+  "servings": "4 servings",
   "image": "assets/images/continental/buffalo-wings.jpg",
   "ingredients": [
     {
@@ -92,6 +93,5 @@
     "The second fry is only for crisping. Do not use it as a substitute for cooking the chicken through.",
     "Toss the wings in sauce just before serving to preserve the crisp coating.",
     "Never add wet or frozen wings to hot oil. Lower them gently and keep children and water away from the fryer."
-  ],
-  "servings": "4 servings"
+  ]
 }
