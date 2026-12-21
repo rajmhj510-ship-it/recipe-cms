@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "55 min",
   "difficulty": "Easy",
+  "servings": "4–6 servings",
   "image": "assets/images/continental/potato-and-leek-soup(potage-parmentier).jpg",
   "ingredients": [
     {
@@ -87,6 +88,5 @@
     "Sweat the leeks gently without browning to preserve their mild sweetness.",
     "Blend only until smooth; overworking potatoes can create a gluey texture.",
     "Do not boil after adding the cream."
-  ],
-  "servings": "4–6 servings"
+  ]
 }
