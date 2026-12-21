@@ -121,8 +121,11 @@ async function main() {
 
       const title = recipe.title.trim();
       const baseSlug = makeSlug(title);
+      // The JSON filename is the stable recipe identity even when the
+      // editorial display title includes a parenthetical description.
+      const sourceFileSlug = makeSlug(path.basename(file, ".json"));
 
-      if (!baseSlug) {
+      if (!baseSlug || !sourceFileSlug) {
         skipped++;
         continue;
       }
@@ -159,7 +162,9 @@ async function main() {
       // image and serving metadata. Stop for manual review instead of guessing.
       if (
         existing &&
-        existing.title.trim().toLowerCase() !== title.toLowerCase()
+        existing.title.trim().toLowerCase() !== title.toLowerCase() &&
+        existing.slug !== sourceFileSlug &&
+        !existing.slug.startsWith(`${sourceFileSlug}-`)
       ) {
         skipped++;
         console.warn(
@@ -169,6 +174,12 @@ async function main() {
       }
 
       if (!existing) {
+        existing = await prisma.recipe.findUnique({
+          where: { slug: sourceFileSlug },
+        });
+      }
+
+      if (!existing && sourceFileSlug !== baseSlug) {
         existing = await prisma.recipe.findUnique({
           where: { slug: baseSlug },
         });
