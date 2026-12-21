@@ -74,9 +74,10 @@ console.log(`  Candidate target unoccupied: ${report.counts.mismatchedTargetFree
 console.log(`Unlinked unique slug/file matches: ${report.counts.unlinked}`);
 console.log(`Ambiguous slug/file matches: ${report.counts.ambiguous}`);
 console.log(`Linked IDs absent from source index: ${report.counts.unmatchedLinked}`);
+console.log(`Additional legacy rows occupying candidate IDs: ${report.counts.externalTargetOccupants}`);
 
 if (report.mismatched.length) {
-  console.log("\nLinked mismatches:");
+  console.log("\\nLinked mismatches:");
   for (const row of report.mismatched) {
     const target = row.targetOccupied
       ? `occupied by ${row.targetOccupants.map((item) => `#${item.databaseId} ${item.title}`).join("; ")}`
@@ -88,17 +89,26 @@ if (report.mismatched.length) {
 }
 
 if (report.ambiguous.length) {
-  console.log("\nAmbiguous slug matches:");
+  console.log("\\nAmbiguous slug matches:");
   for (const row of report.ambiguous) {
     console.log(`- DB #${row.databaseId} ${row.title} (${row.slug}): ${row.candidates.map((item) => `${item.id} ${item.file}`).join("; ")}`);
   }
 }
 
 if (report.unmatchedLinked.length) {
-  console.log("\nLinked IDs absent from current source index:");
+  console.log("\\nLinked IDs absent from current source index:");
   for (const row of report.unmatchedLinked) {
     console.log(`- DB #${row.databaseId} ${row.title}: githubId ${row.githubId}`);
   }
 }
 
-console.log("\nNo database writes were performed.");
+if (report.externalTargetOccupants.length) {
+  console.log("\\nAdditional legacy rows occupying candidate IDs (not filename-matched mismatches):");
+  for (const row of report.externalTargetOccupants) {
+    console.log(
+      `- DB #${row.databaseId} ${row.title} (slug ${row.slug}): githubId ${row.githubId}; current source ${row.currentSourceTitle ?? "not in current index"}`,
+    );
+  }
+}
+
+console.log("\\nNo database writes were performed.");
