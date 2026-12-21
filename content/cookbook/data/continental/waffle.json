@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "30 min",
   "difficulty": "Easy",
+  "servings": "6–8 waffles",
   "image": "assets/images/continental/waffle.jpg",
   "ingredients": [
     {
@@ -83,6 +84,5 @@
     "Folding in whipped egg whites gives a lighter interior, but fold gently so the batter does not deflate.",
     "Grease the waffle iron lightly between batches if needed.",
     "Cool leftover waffles on a rack, then refrigerate promptly or freeze. Reheat in a toaster or oven to restore crispness."
-  ],
-  "servings": "6–8 waffles"
+  ]
 }
