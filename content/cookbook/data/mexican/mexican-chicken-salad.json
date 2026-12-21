@@ -5,6 +5,7 @@
   "category": "Mexican",
   "time": "35 min",
   "difficulty": "Easy",
+  "servings": "4 servings",
   "image": "assets/images/mexican/mexican-chicken-salad.jpg",
   "ingredients": [
     {
@@ -101,6 +102,5 @@
     "Cook chicken to 74°C (165°F) and rest before slicing.",
     "Keep dressing separate until serving if preparing the salad ahead.",
     "Add avocado and tortilla strips at the last moment to preserve their texture."
-  ],
-  "servings": "4 servings"
+  ]
 }
