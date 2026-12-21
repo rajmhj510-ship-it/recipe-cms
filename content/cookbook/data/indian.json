@@ -7,7 +7,8 @@
     "image": "assets/images/indian/chicken-chettinad.jpg",
     "time": "1 hr",
     "difficulty": "Medium",
-    "description": "Chicken Chettinad is a South Indian curry flavoured with freshly roasted coriander, cumin, fennel, pepper and dried chilies, often enriched with coconut. This home-style version simmers bone-in chicken in a freshly ground spice paste until tender. Adjust the chilies to suit your preferred heat."
+    "description": "Chicken Chettinad is a South Indian curry flavoured with freshly roasted coriander, cumin, fennel, pepper and dried chilies, often enriched with coconut. This home-style version simmers bone-in chicken in a freshly ground spice paste until tender. Adjust the chilies to suit your preferred heat.",
+    "servings": 4
   },
   {
     "id": 402,
@@ -17,7 +18,8 @@
     "image": "assets/images/indian/ven-pongal.jpg",
     "time": "40 min",
     "difficulty": "Medium",
-    "description": "Ven pongal is a comforting South Indian savoury rice-and-moong-dal porridge seasoned with ginger, black pepper, cumin, curry leaves and cashews fried in ghee. Its texture should be soft and creamy, and it is traditionally served hot with coconut chutney and sambar."
+    "description": "Ven pongal is a comforting South Indian savoury rice-and-moong-dal porridge seasoned with ginger, black pepper, cumin, curry leaves and cashews fried in ghee. Its texture should be soft and creamy, and it is traditionally served hot with coconut chutney and sambar.",
+    "servings": "4 servings"
   },
   {
     "id": 403,
@@ -27,7 +29,8 @@
     "image": "assets/images/indian/puri.jpg",
     "time": "40 min",
     "difficulty": "Medium",
-    "description": "Puri is a classic Indian deep-fried bread made from a firm whole-wheat dough, rolled into small discs and fried until puffed and lightly golden. A little semolina can add crispness; serve hot with chole, bhaji or other curries."
+    "description": "Puri is a classic Indian deep-fried bread made from a firm whole-wheat dough, rolled into small discs and fried until puffed and lightly golden. A little semolina can add crispness; serve hot with chole, bhaji or other curries.",
+    "servings": "About 20 puris"
   },
   {
     "id": 404,
@@ -47,7 +50,8 @@
     "image": "assets/images/indian/red-gravy.jpg",
     "time": "90 min",
     "difficulty": "Medium",
-    "description": "Red gravy is a versatile Indian tomato-and-onion curry base seasoned with ginger, garlic, chili, coriander and dried fenugreek leaves. It can be used for paneer, vegetables or meat curries, with the final water and seasoning adjusted to suit the dish."
+    "description": "Red gravy is a versatile Indian tomato-and-onion curry base seasoned with ginger, garlic, chili, coriander and dried fenugreek leaves. It can be used for paneer, vegetables or meat curries, with the final water and seasoning adjusted to suit the dish.",
+    "servings": "About 1 litre, depending on reduction"
   },
   {
     "id": 406,
@@ -67,7 +71,8 @@
     "image": "assets/images/indian/white-gravy.jpg",
     "time": "About 60 min (includes 20 min soaking)",
     "difficulty": "Medium",
-    "description": "A neutral, mildly sweet, rich Mughlai gravy with a signature creamy white-beige color. This luxurious sauce forms the foundation of classic dishes such as Shahi Paneer, Navratan Korma, Chicken Korma, and Malai Kofta."
+    "description": "A neutral, mildly sweet, rich Mughlai gravy with a signature creamy white-beige color. This luxurious sauce forms the foundation of classic dishes such as Shahi Paneer, Navratan Korma, Chicken Korma, and Malai Kofta.",
+    "servings": "About 750 ml"
   },
   {
     "id": 408,
@@ -77,7 +82,8 @@
     "image": "assets/images/indian/aloo-tikki.jpg",
     "time": "20 min",
     "difficulty": "Easy",
-    "description": "Aloo tikki are shallow-fried Indian potato patties seasoned with green chili, ginger, coriander and tangy spices. This recipe includes an optional spiced-pea filling. Serve freshly fried with mint and tamarind chutneys, or turn the patties into chaat with yogurt and crisp toppings."
+    "description": "Aloo tikki are shallow-fried Indian potato patties seasoned with green chili, ginger, coriander and tangy spices. This recipe includes an optional spiced-pea filling. Serve freshly fried with mint and tamarind chutneys, or turn the patties into chaat with yogurt and crisp toppings.",
+    "servings": "Makes 10 medium tikkis"
   },
   {
     "id": 409,
@@ -87,7 +93,8 @@
     "image": "assets/images/indian/aloo-chaat.jpg",
     "time": "35 min",
     "difficulty": "Easy",
-    "description": "Aloo chaat is a North Indian-style snack of crisp, spiced potato cubes tossed with onion, tomato, herbs and tangy chutneys. This version adds optional yogurt for a creamy Delhi-style variation and is finished with sev and pomegranate. Assemble just before serving to preserve the contrast between crisp potatoes and fresh toppings."
+    "description": "Aloo chaat is a North Indian-style snack of crisp, spiced potato cubes tossed with onion, tomato, herbs and tangy chutneys. This version adds optional yogurt for a creamy Delhi-style variation and is finished with sev and pomegranate. Assemble just before serving to preserve the contrast between crisp potatoes and fresh toppings.",
+    "servings": 4
   },
   {
     "id": 410,
@@ -97,7 +104,8 @@
     "image": "assets/images/indian/samosa.jpg",
     "time": "45 min",
     "difficulty": "Medium",
-    "description": "Crisp, golden Indian pastries filled with a warmly spiced potato and pea mixture. The pastry is folded into triangles and fried until flaky, then served hot with chutney."
+    "description": "Crisp, golden Indian pastries filled with a warmly spiced potato and pea mixture. The pastry is folded into triangles and fried until flaky, then served hot with chutney.",
+    "servings": "Yield: 8–10 medium samosas"
   },
   {
     "id": 411,
@@ -107,7 +115,8 @@
     "image": "assets/images/indian/pakoda-onion-base.jpg",
     "time": "35 min",
     "difficulty": "Easy",
-    "description": "Onion Pakoda is a crisp Indian fritter made by coating thinly sliced onions with besan, rice flour, green chili, coriander and warming spices. The mixture is lightly bound with water, dropped into hot oil in small clusters and fried until deeply golden."
+    "description": "Onion Pakoda is a crisp Indian fritter made by coating thinly sliced onions with besan, rice flour, green chili, coriander and warming spices. The mixture is lightly bound with water, dropped into hot oil in small clusters and fried until deeply golden.",
+    "servings": "4–5"
   },
   {
     "id": 412,
@@ -117,7 +126,8 @@
     "image": "assets/images/indian/vegetable-pakoda-fritters.jpg",
     "time": "35 min",
     "difficulty": "Easy",
-    "description": "Crisp Indian vegetable pakodas made by coating onion, potato, carrot, and spinach in a seasoned chickpea-flour batter with rice flour for extra crunch. Fry in small batches and serve hot with chutney."
+    "description": "Crisp Indian vegetable pakodas made by coating onion, potato, carrot, and spinach in a seasoned chickpea-flour batter with rice flour for extra crunch. Fry in small batches and serve hot with chutney.",
+    "servings": "Makes about 18–22 medium pakodas (serves 4)"
   },
   {
     "id": 413,
@@ -127,7 +137,8 @@
     "image": "assets/images/indian/vegetable-pakoda.jpg",
     "time": "35 min",
     "difficulty": "Easy",
-    "description": "Restaurant-style vegetable pakoda are crisp Indian fritters made with chickpea flour, rice flour, onion, carrot, cabbage, cauliflower and warming spices. A thick, lightly seasoned batter clings to the vegetables before they are fried in small batches until golden and crisp."
+    "description": "Restaurant-style vegetable pakoda are crisp Indian fritters made with chickpea flour, rice flour, onion, carrot, cabbage, cauliflower and warming spices. A thick, lightly seasoned batter clings to the vegetables before they are fried in small batches until golden and crisp.",
+    "servings": "Makes about 18–22 medium pakodas (serves 4)"
   },
   {
     "id": 414,
@@ -137,7 +148,8 @@
     "image": "assets/images/indian/bread-pakoda.jpg",
     "time": "30 min",
     "difficulty": "Easy",
-    "description": "Bread pakoda is a popular Indian tea-time snack made by sandwiching spiced potato filling between bread slices, coating the sandwich in gram-flour batter and deep-frying until crisp. Let the filling cool fully before assembling, and fry at a steady moderate temperature so the coating cooks without burning."
+    "description": "Bread pakoda is a popular Indian tea-time snack made by sandwiching spiced potato filling between bread slices, coating the sandwich in gram-flour batter and deep-frying until crisp. Let the filling cool fully before assembling, and fry at a steady moderate temperature so the coating cooks without burning.",
+    "servings": "Yield: 8–10 bread pakodas"
   },
   {
     "id": 415,
@@ -147,7 +159,8 @@
     "image": "assets/images/indian/vegetable-cutlets.jpg",
     "time": "50 min",
     "difficulty": "Easy",
-    "description": "Vegetable cutlets are crisp Indian patties made with mashed potatoes, peas, carrots and other vegetables seasoned with ginger, chilies and warm spices. A light flour batter and breadcrumb coating create a crunchy crust when shallow-fried. Serve with mint or tamarind chutney."
+    "description": "Vegetable cutlets are crisp Indian patties made with mashed potatoes, peas, carrots and other vegetables seasoned with ginger, chilies and warm spices. A light flour batter and breadcrumb coating create a crunchy crust when shallow-fried. Serve with mint or tamarind chutney.",
+    "servings": "Yield: 12–15 medium cutlets"
   },
   {
     "id": 416,
@@ -157,7 +170,8 @@
     "image": "assets/images/indian/hara-bhara-kebab.jpg",
     "time": "45 min",
     "difficulty": "Easy",
-    "description": "Hara bhara kebab are Indian green vegetable patties made with spinach, peas, potato, herbs and warm spices, often finished with cashews for crunch. Removing excess moisture from the greens helps the patties hold their shape. Shallow-fry until crisp and golden, then serve with coriander-mint chutney."
+    "description": "Hara bhara kebab are Indian green vegetable patties made with spinach, peas, potato, herbs and warm spices, often finished with cashews for crunch. Removing excess moisture from the greens helps the patties hold their shape. Shallow-fry until crisp and golden, then serve with coriander-mint chutney.",
+    "servings": "makes about 12-15 medium-sized kebabs, which typically serves 4 people as an appetizer"
   },
   {
     "id": 417,
