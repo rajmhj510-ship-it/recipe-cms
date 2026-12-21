@@ -145,14 +145,14 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `nicoise-salad` — reviewed 2026-12-21
 - [x] `omelet` — reviewed 2026-12-21
 - [x] `onion-rings` — reviewed 2026-12-21
-- [ ] `pan-seared-pork-chops-with-mustard-cream-sauce`
-- [ ] `pan-seared-seabass-with-lemon-butter-beurre-blanc`
-- [ ] `pan-seared-seabass-with-lemon-butter-sauce`
-- [ ] `pancakes`
-- [ ] `pasta-salad`
-- [ ] `pineapple-cheese-cherry-sticks`
-- [ ] `pineapple-gazpacho`
-- [ ] `poached-egg`
+- [x] `pan-seared-pork-chops-with-mustard-cream-sauce` — reviewed 2026-12-21
+- [x] `pan-seared-seabass-with-lemon-butter-beurre-blanc` — reviewed 2026-12-21
+- [x] `pan-seared-seabass-with-lemon-butter-sauce` — reviewed 2026-12-21
+- [x] `pancakes` — reviewed 2026-12-21
+- [x] `pasta-salad` — reviewed 2026-12-21
+- [x] `pineapple-cheese-cherry-sticks` — reviewed 2026-12-21
+- [x] `pineapple-gazpacho` — reviewed 2026-12-21
+- [x] `poached-egg` — reviewed 2026-12-21
 - [ ] `poached-fish-florentine`
 - [ ] `pomme-puree-french-mashed-potatoes`
 - [ ] `potato-and-leek-soup-potage-parmentier`
