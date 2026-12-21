@@ -20,6 +20,9 @@ These are targeted content checks, not full publication approvals:
 
 The remaining cuisines still require comparable recipe-by-recipe method, quantity, yield, timing, authenticity, and safety review.
 
+- **Indian (126 records):** An additional content-consistency pass has covered the cuisine folder. Corrected the Vegetable Korma method so optional melon and poppy seeds are explicitly conditional. Several records still have unconfirmed or blank serving yields; these have not been guessed.
+- **Continental (89 records):** An additional content-consistency pass has covered the cuisine folder. Corrected the Classic Hamburger method so the optional Worcestershire sauce is actually incorporated into the patty mixture. The broader audit still needs independent culinary/authenticity checks and final publication sign-off.
+
 ## Yield follow-up records
 
 The automated editorial audit identified 43 recipes without supplied serving/yield metadata. These values are intentionally not guessed. Focused review records document the currently reviewed groups:
