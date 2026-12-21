@@ -161,14 +161,14 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `potato-leek-soup` — reviewed 2026-12-21
 - [x] `prawn-bisque` — reviewed 2026-12-21
 - [x] `prawn-shrimp-cocktail` — reviewed 2026-12-21
-- [ ] `roasted-white-fish-with-orange-ginger-gel`
-- [ ] `russian-salad`
-- [ ] `scrambled-eggs`
-- [ ] `steam-fish-with-hollandaise-sauce`
-- [ ] `supreme-of-chicken-with-mushroom-veloute-and-truffle-mash`
-- [ ] `tomato-sauce`
-- [ ] `vegetable-rice-salad`
-- [ ] `veloute-sauce`
+- [x] `roasted-white-fish-with-orange-ginger-gel` — reviewed 2026-12-21
+- [x] `russian-salad` — reviewed 2026-12-21
+- [x] `scrambled-eggs` — reviewed 2026-12-21
+- [x] `steam-fish-with-hollandaise-sauce` — reviewed 2026-12-21
+- [x] `supreme-of-chicken-with-mushroom-veloute-and-truffle-mash` — reviewed 2026-12-21
+- [x] `tomato-sauce` — reviewed 2026-12-21
+- [x] `vegetable-rice-salad` — reviewed 2026-12-21
+- [x] `veloute-sauce` — reviewed 2026-12-21
 - [ ] `waffle`
 - [ ] `waldorf-salad`
 
