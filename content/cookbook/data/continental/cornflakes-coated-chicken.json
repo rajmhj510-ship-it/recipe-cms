@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "55 min, including marinating",
   "difficulty": "Easy",
+  "servings": "4 servings",
   "image": "assets/images/continental/cornflakes-coated-chicken.jpg",
   "ingredients": [
     {
@@ -94,6 +95,5 @@
     "Use a thermometer to check that every fillet reaches 74°C (165°F); coating colour alone does not confirm doneness.",
     "Do not overcrowd the fryer or tray, as this can lead to uneven cooking.",
     "Keep raw chicken and its utensils separate from cooked food and ready-to-eat ingredients."
-  ],
-  "servings": "4 servings"
+  ]
 }
