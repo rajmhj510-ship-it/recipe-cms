@@ -5,6 +5,7 @@
   "category": "Indian",
   "time": "45 min",
   "difficulty": "Easy",
+  "servings": "4 servings",
   "image": "assets/images/indian/matar-paneer.jpg",
   "ingredients": [
     {
@@ -95,6 +96,5 @@
     "Use fresh, soft paneer for the best creamy texture.",
     "Crush kasuri methi between your palms before adding it to release its aroma.",
     "For extra depth of flavor, lightly roast the spices before adding them to the masala."
-  ],
-  "servings": "4 servings"
+  ]
 }
