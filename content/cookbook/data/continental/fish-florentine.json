@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "45 min",
   "difficulty": "Medium",
+  "servings": "4 servings",
   "image": "assets/images/continental/fish-florentine.jpg",
   "ingredients": [
     {
@@ -110,6 +111,5 @@
     "Keep the Mornay sauce thick enough to coat the fish without drowning it.",
     "Fish thickness varies; use a thermometer and cook the thickest part to 63°C (145°F).",
     "If the topping browns too quickly, loosely cover the dish with foil while the fish finishes cooking."
-  ],
-  "servings": "4 servings"
+  ]
 }
