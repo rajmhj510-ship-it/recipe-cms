@@ -1,9 +1,11 @@
 {
   "id": 215,
   "title": "Sweet and Sour Chicken",
+  "description": "Crispy battered chicken pieces are coated in a glossy sweet-and-sour sauce made with ketchup, vinegar, sugar and soy. Bell peppers, onion and pineapple add color and freshness; serve immediately with steamed rice.",
   "category": "Chinese",
   "time": "About 40 min",
   "difficulty": "Medium",
+  "servings": "4 servings",
   "image": "assets/images/chinese/sweet-and-sour-chicken.jpg",
   "ingredients": [
     {
@@ -94,7 +96,5 @@
     "Fry chicken twice for extra crispiness.",
     "Don’t overcook vegetables—they should remain vibrant and crunchy.",
     "Balance sweetness and tanginess by adjusting sugar and vinegar to taste."
-  ],
-  "description": "Crispy battered chicken pieces are coated in a glossy sweet-and-sour sauce made with ketchup, vinegar, sugar and soy. Bell peppers, onion and pineapple add color and freshness; serve immediately with steamed rice.",
-  "servings": "4 servings"
+  ]
 }
