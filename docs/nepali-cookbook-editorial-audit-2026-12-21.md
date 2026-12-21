@@ -42,6 +42,15 @@ The seven missing values should be added only after a recipe author or a verifie
 
 All ingredient entries in the ten reviewed files use quantity-first formatting where a measured quantity is present (for example, `1 tbsp mustard oil`). Descriptive amounts such as `Salt, to taste`, `Water as needed`, and `Oil, enough for deep frying` are intentionally retained because no fixed quantity is specified.
 
+## Source-backed correction: Yomari
+
+The Yomari record originally named blackstrap molasses while describing a chaku-style filling. This was corrected to **100 g chaku (Nepali cane-jaggery molasses)** and the description now names chaku explicitly. The combination with khuwa is retained as a variation rather than represented as the only traditional filling.
+
+Evidence:
+- Department of Plant Resources, *Ethnobotanical Study of Traditional Foods*: describes Yomari as rice flour filled with sesame and molasses: https://dpr.gov.np/wp-content/uploads/2023/08/18.-Ethnobotanical-Study-of-Traditional.pdf
+- Department of Food Technology and Quality Control, *Food Research Bulletin 2017/18*, “Study on the Cracking Properties of Yomari”: describes rice-flour dough filled with brown cane sugar (chaku) and sesame: https://nepalindata.com/media/resources/items/10/bFood_Research_Bulletin_2017_18.pdf
+- Lalitpur Metropolitan City, *Intangible Heritages of Lalitpur*: documents chaku and khuwa as recognized Yomari fillings: https://www.lmc.gov.np/sites/lalitpurmun.gov.np/files/documents/Report%20On%20Intangible%20Heritage%20of%20Lalitpur.pdf
+
 ## Review status
 
-This is an editorial tracking record for the 10 Nepali recipe files. It does not change production database records or claim source verification for details that the cited recipe source does not provide.
+This is an editorial tracking record for the 10 Nepali recipe files. The Yomari ingredient wording correction is committed to the source JSON. The seven missing serving counts remain intentionally blank. This focused review does not certify every culinary, provenance, food-safety, or image-rights dimension for every Nepali recipe.
