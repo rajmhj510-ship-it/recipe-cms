@@ -1,11 +1,12 @@
 {
   "id": 452,
   "title": "Gajar Ka Halwa",
+  "description": "Gajar ka halwa is a North Indian carrot dessert slowly cooked with milk, ghee, sugar and khoya, then scented with cardamom and saffron. Red winter carrots are traditional when available, but any sweet, tender carrots work. Serve warm with toasted nuts.",
   "category": "Indian",
-  "image": "assets/images/indian/gajar-ka-halwa.jpg",
   "time": "1 hr 40 min–2 hr",
   "difficulty": "Medium",
   "servings": 4,
+  "image": "assets/images/indian/gajar-ka-halwa.jpg",
   "ingredients": [
     {
       "title": "Ingredients",
@@ -78,6 +79,5 @@
     "Khoya Quality: Use fresh, unsweetened khoya for depth — avoid milk powder substitutes in fine dining.",
     "Serve warm, or cool promptly and refrigerate leftovers in a covered container because the halwa contains milk and khoya. Reheat thoroughly before serving.",
     "Serving Suggestion: Pair with warm malai kulfi, or serve in tasting portions for dessert platters."
-  ],
-  "description": "Gajar ka halwa is a North Indian carrot dessert slowly cooked with milk, ghee, sugar and khoya, then scented with cardamom and saffron. Red winter carrots are traditional when available, but any sweet, tender carrots work. Serve warm with toasted nuts."
+  ]
 }
