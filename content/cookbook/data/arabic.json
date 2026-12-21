@@ -27,8 +27,8 @@
     "category": "Arabic",
     "file": "data/arabic/chicken-shawarma.json",
     "image": "assets/images/arabic/chicken-shawarma.jpg",
-    "description": "Juicy marinated chicken roasted with bold spices and served with classic shawarma accompaniments.",
-    "time": "About 4 hr 30 min (includes at least 4 hr marination)",
+    "description": "Chicken Shawarma is one of the Middle East's most popular street foods, featuring tender, spice-marinated chicken roasted until lightly charred and juicy. Traditionally served in warm pita bread with garlic sauce, fresh vegetables, and pickles, it delivers bold flavors in every bite.",
+    "time": "About 4 hr 30 min (includes 4 hr minimum marination; longer if overnight)",
     "difficulty": "Easy",
     "servings": "4–6 servings"
   },
@@ -60,7 +60,7 @@
     "category": "Arabic",
     "file": "data/arabic/baba-ghanoush.json",
     "image": "assets/images/arabic/baba-ghanoush.jpg",
-    "description": "Smoky roasted eggplant dip mixed with tahini, garlic, lemon, and olive oil.",
+    "description": "Baba Ghanoush is a traditional Arabic smoky eggplant dip made with roasted eggplants, tahini, lemon juice, garlic, and olive oil. It has a creamy yet slightly chunky texture and a rich, smoky flavor, commonly served as part of a mezze platter with warm pita bread.",
     "time": "50 min",
     "difficulty": "Medium",
     "servings": "4–6 servings"
@@ -82,7 +82,7 @@
     "category": "Arabic",
     "file": "data/arabic/pita-bread.json",
     "image": "assets/images/arabic/pita-bread.jpg",
-    "description": "Soft, fluffy pocket bread perfect for wraps, sandwiches, and dipping into flavorful spreads.",
+    "description": "Pita Bread is a traditional Arabic flatbread with a soft texture and signature pocket. Freshly baked, it is perfect for stuffing with fillings, serving alongside mezze, or dipping into hummus, baba ghanoush, and labneh.",
     "time": "2 hr 30 min",
     "difficulty": "Medium",
     "servings": "8–10 pitas"

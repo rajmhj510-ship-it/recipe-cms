@@ -5,9 +5,10 @@
     "category": "Nepali",
     "file": "data/nepali/jhol-momo.json",
     "image": "nepali/jhol-momo.jpg",
-    "description": "Steamed Nepali dumplings served in a warm, tangy sesame-tomato broth with roasted sesame, chilies and timur.",
+    "description": "Jhol Mo:Mo is a Nepali favorite of steamed dumplings served in a warm, tangy and gently spicy sesame-tomato broth. Roasted sesame, chilies, garlic, ginger and timur give the jhol its nutty depth and distinctive Himalayan aroma.",
     "time": "30 min for the jhol, using prepared steamed momos",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": 4
   },
   {
     "id": 702,
@@ -95,7 +96,7 @@
     "category": "Nepali",
     "file": "data/nepali/bara.json",
     "image": "nepali/bara.png",
-    "description": "A savoury Newari pancake made from split black-lentil flour, ginger and asafoetida, cooked on an oiled pan.",
+    "description": "A traditional Newari savoury pancake made from split black-lentil flour, ginger and asafoetida, shaped into thick rounds and cooked on a hot, oiled iron pan.",
     "time": "1 hr resting (preparation and cooking time not specified)",
     "difficulty": "Medium"
   }

@@ -7,7 +7,8 @@
     "image": "assets/images/chinese/fish-szechuan-sauce.jpg",
     "time": "About 40 min",
     "difficulty": "Medium",
-    "description": "Pan-fried white fish fillets are served with a bold Sichuan sauce of dried chilies, Sichuan peppercorns, garlic, ginger, doubanjiang and black vinegar. The sauce is savory, tangy and gently numbing, with fresh scallions and cilantro to finish."
+    "description": "Pan-fried white fish fillets are served with a bold Sichuan sauce of dried chilies, Sichuan peppercorns, garlic, ginger, doubanjiang and black vinegar. The sauce is savory, tangy and gently numbing, with fresh scallions and cilantro to finish.",
+    "servings": "4 servings"
   },
   {
     "id": 202,
@@ -117,7 +118,8 @@
     "image": "assets/images/chinese/hot-garlic-chicken.jpg",
     "time": "35 min (includes 15 min marinating)",
     "difficulty": "Medium",
-    "description": "A bold Chinese-style stir-fry of chicken pieces coated in a glossy garlic-chili sauce with ginger, onion and bell pepper. Soy, vinegar, ketchup and a little sugar balance the heat; serve hot with steamed rice or noodles."
+    "description": "A bold Chinese-style stir-fry of chicken pieces coated in a glossy garlic-chili sauce with ginger, onion and bell pepper. Soy, vinegar, ketchup and a little sugar balance the heat; serve hot with steamed rice or noodles.",
+    "servings": "4 portions"
   },
   {
     "id": 214,
@@ -247,7 +249,8 @@
     "image": "assets/images/chinese/vegetable-manchurian.jpg",
     "time": "35 min",
     "difficulty": "Medium",
-    "description": "Vegetable Manchurian features crisp-fried balls made from cabbage, carrot, capsicum and spring onion, tossed in a savory Indo-Chinese sauce with soy, chili, garlic and ginger. Serve hot as an appetizer or with fried rice and noodles."
+    "description": "Vegetable Manchurian features crisp-fried balls made from cabbage, carrot, capsicum and spring onion, tossed in a savory Indo-Chinese sauce with soy, chili, garlic and ginger. Serve hot as an appetizer or with fried rice and noodles.",
+    "servings": "3–4 servings"
   },
   {
     "id": 227,
