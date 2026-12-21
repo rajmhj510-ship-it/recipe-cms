@@ -80,11 +80,10 @@
     }
   ],
   "servingSuggestions": {
-    "Restaurant Style": [
+    "title": "Serving Suggestions",
+    "items": [
       "Serve immediately while hot and crispy.",
-      "Brush with a little ghee before serving for a richer aroma."
-    ],
-    "Traditional Accompaniments": [
+      "Brush with a little ghee before serving for a richer aroma.",
       "South Indian vegetable sambar",
       "Fresh coconut chutney",
       "Tomato chutney"
