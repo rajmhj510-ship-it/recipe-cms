@@ -94,7 +94,7 @@
     {
       "title": "Fry Until Crisp",
       "steps": [
-        "Heat the oil in a deep, heavy pot to 175°C (350°F).",
+        "Heat the oil in a deep, heavy pot to 175°C (350°F). Do not fill the pot more than halfway, and leave ample headroom to prevent overflow.",
         "Fry the ravioli in small batches for about 1–2 minutes, turning as needed, until golden and crisp.",
         "Drain on a wire rack and season lightly with salt."
       ]
@@ -121,5 +121,6 @@
     "Cook fresh ravioli before breading; frying raw fresh pasta for only a minute or two will not cook it through.",
     "Cool and dry the cooked ravioli before coating so the breadcrumbs adhere and the oil splatters less.",
     "Fry in small batches and let the oil return to temperature between batches."
-  ]
+  ],
+  "yield": "4 servings"
 }
