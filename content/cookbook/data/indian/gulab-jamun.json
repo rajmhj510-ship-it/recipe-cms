@@ -1,11 +1,12 @@
 {
   "id": 448,
   "title": "Gulab Jamun",
+  "description": "Gulab jamun are soft khoya-based milk dumplings, gently fried until deep golden and soaked in a warm cardamom-scented sugar syrup. The dough should be soft and handled lightly, and the oil must stay moderate so the centres cook before the outside darkens.",
   "category": "Indian",
-  "image": "assets/images/indian/gulab-jamun.jpg",
   "time": "2 hr 30 min",
   "difficulty": "Medium",
   "servings": 6,
+  "image": "assets/images/indian/gulab-jamun.jpg",
   "ingredients": [
     {
       "title": "For the Gulab Jamun",
@@ -84,6 +85,5 @@
     "Khoya quality: Fresh, full-fat khoya gives soft and melt-in-the-mouth gulab jamuns.",
     "Frying: Low, slow frying is crucial. High heat will brown the exterior but leave the center raw.",
     "Syrup consistency: Should be slightly sticky, not watery, to coat the gulab jamun perfectly."
-  ],
-  "description": "Gulab jamun are soft khoya-based milk dumplings, gently fried until deep golden and soaked in a warm cardamom-scented sugar syrup. The dough should be soft and handled lightly, and the oil must stay moderate so the centres cook before the outside darkens."
+  ]
 }
