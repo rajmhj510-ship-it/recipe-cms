@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "60 min",
   "difficulty": "Medium",
+  "servings": "4 servings",
   "image": "assets/images/continental/chicken-cordon-bleu.jpg",
   "ingredients": [
     {
@@ -98,6 +99,5 @@
     "Seal the filling fully inside the chicken; exposed cheese can leak during cooking.",
     "Use a thermometer to confirm the chicken reaches 74°C (165°F). Color alone is not a reliable doneness check.",
     "Allow the chicken to rest briefly before slicing so the hot cheese settles."
-  ],
-  "servings": "4 servings"
+  ]
 }
