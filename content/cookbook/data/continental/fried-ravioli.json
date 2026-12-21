@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "1 hr 10 min",
   "difficulty": "Medium",
+  "servings": "4 servings",
   "image": "assets/images/continental/fried-ravioli.jpg",
   "ingredients": [
     {
@@ -121,6 +122,5 @@
     "Cook fresh ravioli before breading; frying raw fresh pasta for only a minute or two will not cook it through.",
     "Cool and dry the cooked ravioli before coating so the breadcrumbs adhere and the oil splatters less.",
     "Fry in small batches and let the oil return to temperature between batches."
-  ],
-  "servings": "4 servings"
+  ]
 }
