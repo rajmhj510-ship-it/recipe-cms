@@ -5,6 +5,7 @@
   "category": "Chinese",
   "time": "25 min",
   "difficulty": "Medium",
+  "servings": "4 servings",
   "image": "assets/images/chinese/hot-garlic-with-chinese-vegetables.jpg",
   "ingredients": [
     {
@@ -119,6 +120,5 @@
     "For an extra garlic-forward flavor, lightly smash several garlic cloves and sauté them gently before adding the minced garlic.",
     "Add the sauce near the end of cooking so the vegetables remain crisp and the sauce forms a light glossy coating.",
     "Adjust the fresh chilies according to the desired level of heat."
-  ],
-  "servings": "4 servings"
+  ]
 }
