@@ -172,6 +172,9 @@ for (const file of walk(dataRoot)) {
   }
 
   recipeCount++;
+  if (Object.hasOwn(recipe, "yield")) {
+    errors.push(`${label}: unsupported "yield" field; use "servings" for numeric servings or a text yield label.`);
+  }
   const originalRecipe = JSON.stringify(recipe);
   let repaired = false;
   let incomplete = false;
