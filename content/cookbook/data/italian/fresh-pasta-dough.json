@@ -1,14 +1,87 @@
 {
-  "id":"915","title":"Fresh Egg Pasta Dough","description":"A classic Italian egg pasta dough made with finely milled 00 flour and fresh eggs. After kneading and resting, it can be rolled into tagliatelle, fettuccine, lasagne sheets, or thin sheets for ravioli and other filled pasta.","category":"Italian","time":"1 hr","difficulty":"Medium","image":"assets/images/italian/fresh-pasta-dough.jpg",
-  "ingredients":[{"title":"For the Dough","items":["400 g Italian 00 flour or all-purpose flour","4 large eggs (about 200 g without shells)","1 tsp fine sea salt","1 tsp extra-virgin olive oil, optional","A little extra flour or water for adjusting the dough, as needed"]}],
-  "instruction":[
-    {"title":"Prepare the Flour","steps":["Place the flour on a clean work surface or in a large bowl and make a wide well in the centre.","Sprinkle the salt over the flour."]},
-    {"title":"Incorporate the Eggs","steps":["Crack the eggs into the well and add the olive oil if using.","Beat the eggs with a fork, gradually drawing flour in from the sides until a thick paste forms.","Use a bench scraper or your hands to bring the remaining flour into the mixture."]},
-    {"title":"Knead the Dough","steps":["Knead for about 8–10 minutes until the dough is smooth, elastic, and no longer sticky.","If the dough is crumbly and will not come together, wet your hands or add water a teaspoon at a time.","If it is sticky, dust lightly with flour; avoid adding too much, which can make the pasta tough."]},
-    {"title":"Rest the Dough","steps":["Shape into a ball and wrap tightly in food-safe wrap or cover in an airtight container.","Rest for 30–45 minutes at room temperature so the gluten relaxes and the dough becomes easier to roll."]},
-    {"title":"Roll and Shape","steps":["Cut the dough into 4 portions and keep the unused portions covered so they do not dry out.","Flatten one portion and pass it through a pasta machine on the widest setting. Fold and repeat once or twice until the sheet is smooth.","Reduce the setting gradually, passing the dough through each thickness until it is thin enough for the pasta shape.","Cut into tagliatelle or fettuccine ribbons, or use thin sheets for lasagne and ravioli. Dust lightly with flour or semolina to prevent sticking."]},
-    {"title":"Cook the Fresh Pasta","steps":["Bring a large pot of salted water to a rolling boil.","Cook ribbons for about 2–4 minutes, depending on thickness, until tender but still firm.","For filled pasta, follow the filling recipe and cook until the pasta is tender and the filling is hot.","Drain and toss immediately with the prepared sauce."]}
+  "id": "915",
+  "title": "Fresh Egg Pasta Dough",
+  "description": "A classic Italian egg pasta dough made with finely milled 00 flour and fresh eggs. After kneading and resting, it can be rolled into tagliatelle, fettuccine, lasagne sheets, or thin sheets for ravioli and other filled pasta.",
+  "category": "Italian",
+  "time": "1 hr",
+  "difficulty": "Medium",
+  "image": "assets/images/italian/fresh-pasta-dough.jpg",
+  "ingredients": [
+    {
+      "title": "For the Dough",
+      "items": [
+        "400 g Italian 00 flour or all-purpose flour",
+        "4 large eggs (about 200 g without shells)",
+        "1 tsp fine sea salt",
+        "1 tsp extra-virgin olive oil, optional",
+        "A little extra flour or water for adjusting the dough, as needed"
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Pasta Dough Notes","items":["Use for tagliatelle, fettuccine, lasagne sheets, ravioli, or tortellini.","Serve with tomato ragù, butter and sage, pesto, or a light cream sauce.","Fresh pasta is best used the same day; shaped pasta can be refrigerated briefly or frozen in portions."]},
-  "chefTips":["Use 4 large eggs for 400 g flour as a reliable starting ratio; egg size and flour absorption can vary.","Knead until smooth, then rest the dough; resting is essential for easy rolling.","Keep unused dough covered while shaping so the surface does not dry out.","Fresh egg pasta can be refrigerated in a covered container and used within 24 hours, or frozen for longer storage.","Fresh pasta cooks much faster than dried pasta, so check it early."]
+  "instruction": [
+    {
+      "title": "Prepare the Flour",
+      "steps": [
+        "Place the flour on a clean work surface or in a large bowl and make a wide well in the centre.",
+        "Sprinkle the salt over the flour."
+      ]
+    },
+    {
+      "title": "Incorporate the Eggs",
+      "steps": [
+        "Crack the eggs into the well and add the olive oil if using.",
+        "Beat the eggs with a fork, gradually drawing flour in from the sides until a thick paste forms.",
+        "Use a bench scraper or your hands to bring the remaining flour into the mixture."
+      ]
+    },
+    {
+      "title": "Knead the Dough",
+      "steps": [
+        "Knead for about 8–10 minutes until the dough is smooth, elastic, and no longer sticky.",
+        "If the dough is crumbly and will not come together, wet your hands or add water a teaspoon at a time.",
+        "If it is sticky, dust lightly with flour; avoid adding too much, which can make the pasta tough."
+      ]
+    },
+    {
+      "title": "Rest the Dough",
+      "steps": [
+        "Shape into a ball and wrap tightly in food-safe wrap or cover in an airtight container.",
+        "Rest for 30–45 minutes at room temperature so the gluten relaxes and the dough becomes easier to roll."
+      ]
+    },
+    {
+      "title": "Roll and Shape",
+      "steps": [
+        "Cut the dough into 4 portions and keep the unused portions covered so they do not dry out.",
+        "Flatten one portion and pass it through a pasta machine on the widest setting. Fold and repeat once or twice until the sheet is smooth.",
+        "Reduce the setting gradually, passing the dough through each thickness until it is thin enough for the pasta shape.",
+        "Cut into tagliatelle or fettuccine ribbons, or use thin sheets for lasagne and ravioli. Dust lightly with flour or semolina to prevent sticking."
+      ]
+    },
+    {
+      "title": "Cook the Fresh Pasta",
+      "steps": [
+        "Bring a large pot of salted water to a rolling boil.",
+        "Cook ribbons for about 2–4 minutes, depending on thickness, until tender but still firm.",
+        "For filled pasta, follow the filling recipe and cook until the pasta is tender and the filling is hot.",
+        "Drain and toss immediately with the prepared sauce."
+      ]
+    }
+  ],
+  "servingSuggestions": {
+    "title": "Pasta Dough Notes",
+    "items": [
+      "Use for tagliatelle, fettuccine, lasagne sheets, ravioli, or tortellini.",
+      "Serve with tomato ragù, butter and sage, pesto, or a light cream sauce.",
+      "Fresh pasta is best used the same day; shaped pasta can be refrigerated briefly or frozen in portions."
+    ]
+  },
+  "chefTips": [
+    "Use 4 large eggs for 400 g flour as a reliable starting ratio; egg size and flour absorption can vary.",
+    "Knead until smooth, then rest the dough; resting is essential for easy rolling.",
+    "Keep unused dough covered while shaping so the surface does not dry out.",
+    "Fresh egg pasta can be refrigerated in a covered container and used within 24 hours, or frozen for longer storage.",
+    "Fresh pasta cooks much faster than dried pasta, so check it early."
+  ],
+  "yield": "About 4–6 servings, depending on pasta shape"
 }
