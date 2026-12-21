@@ -1,11 +1,12 @@
 {
   "id": 416,
   "title": "Hara Bhara Kebab (Green Veggie Patties)",
+  "description": "Hara bhara kebab are Indian green vegetable patties made with spinach, peas, potato, herbs and warm spices, often finished with cashews for crunch. Removing excess moisture from the greens helps the patties hold their shape. Shallow-fry until crisp and golden, then serve with coriander-mint chutney.",
   "category": "Indian",
-  "image": "assets/images/indian/hara-bhara-kebab.jpg",
   "time": "45 min",
   "difficulty": "Easy",
   "servings": "12–15 medium kebabs (about 4 appetizer servings)",
+  "image": "assets/images/indian/hara-bhara-kebab.jpg",
   "ingredients": [
     {
       "title": "Main Ingredients",
@@ -98,6 +99,5 @@
     "For baking, brush or spray the patties lightly with oil and bake at 190°C, turning once, until firm and browned; timing varies with thickness.",
     "Paneer adds richness but is optional; you can replace with extra mashed potato or peas.",
     "Adjust spices as per your heat tolerance."
-  ],
-  "description": "Hara bhara kebab are Indian green vegetable patties made with spinach, peas, potato, herbs and warm spices, often finished with cashews for crunch. Removing excess moisture from the greens helps the patties hold their shape. Shallow-fry until crisp and golden, then serve with coriander-mint chutney."
+  ]
 }
