@@ -7,7 +7,8 @@
     "image": "assets/images/continental/fried-fish-with-tartar-sauce.jpg",
     "description": "Crispy golden fried fish served with a creamy homemade tartar sauce, delivering a classic continental seafood favorite with a light, flaky interior.",
     "time": "50 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 servings"
   },
   {
     "id": 302,
@@ -17,7 +18,8 @@
     "image": "assets/images/continental/pancakes.jpg",
     "description": "Light, fluffy pancakes with a tender crumb, perfect for breakfast and served with butter, maple syrup, fresh fruits, or whipped cream.",
     "time": "35 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 303,
@@ -27,7 +29,8 @@
     "image": "assets/images/continental/poached-egg.jpg",
     "description": "A perfectly poached egg with delicate, tender whites and a rich, silky runny yolk, prepared using classic continental culinary techniques.",
     "time": "10 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "2 servings (2 eggs each)"
   },
   {
     "id": 304,
@@ -37,7 +40,8 @@
     "image": "assets/images/continental/scrambled-eggs.jpg",
     "description": "Creamy, soft scrambled eggs cooked gently over low heat with butter for a luxurious restaurant-quality breakfast.",
     "time": "10 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": 2
   },
   {
     "id": 305,
@@ -47,7 +51,8 @@
     "image": "assets/images/continental/omelet.jpg",
     "description": "A light and fluffy omelet filled with premium ingredients, delivering a classic continental breakfast with a tender, creamy texture.",
     "time": "15 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": 1
   },
   {
     "id": 306,
@@ -57,7 +62,8 @@
     "image": "assets/images/continental/classic-french-style-omelet.jpg",
     "description": "An authentic French-style omelet featuring a silky, pale-yellow exterior and a soft, creamy center prepared with classic culinary precision.",
     "time": "10 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": 1
   },
   {
     "id": 307,
@@ -67,7 +73,8 @@
     "image": "assets/images/continental/fried-eggs.jpg",
     "description": "Perfectly fried eggs with tender whites and rich golden yolks, cooked gently for a classic continental breakfast.",
     "time": "10 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": 1
   },
   {
     "id": 308,
@@ -77,7 +84,8 @@
     "image": "assets/images/continental/eggs-benedict.jpg",
     "description": "A luxurious Eggs Benedict featuring toasted English muffins, poached eggs, Canadian bacon, and silky homemade Hollandaise sauce.",
     "time": "35 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "2 servings (4 muffin halves)"
   },
   {
     "id": 309,
