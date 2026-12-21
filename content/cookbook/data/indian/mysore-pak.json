@@ -1,11 +1,12 @@
 {
   "id": 451,
   "title": "Mysore Pak",
+  "description": "Mysore Pak is a classic South Indian sweet made by cooking roasted gram flour with sugar syrup and generous ghee until the mixture turns porous and aromatic. It is set while warm and cut into pieces with a rich, crumbly, melt-in-the-mouth texture.",
   "category": "Indian",
-  "image": "assets/images/indian/mysore-pak.jpg",
   "time": "40 min",
   "difficulty": "Medium",
   "servings": 16,
+  "image": "assets/images/indian/mysore-pak.jpg",
   "ingredients": [
     {
       "title": "Ingredients",
@@ -60,6 +61,5 @@
     "Low Heat Cooking: Crucial to avoid burning; slow and steady gives the soft texture.",
     "Consistency Check: The right point is when the mixture leaves the sides and makes a spongy sound when stirred.",
     "Store in a clean, airtight container in a cool, dry place. Shelf life depends on moisture, handling and room temperature; refrigerate if the kitchen is hot or humid and avoid relying on a fixed 7–10 day guarantee."
-  ],
-  "description": "Mysore Pak is a classic South Indian sweet made by cooking roasted gram flour with sugar syrup and generous ghee until the mixture turns porous and aromatic. It is set while warm and cut into pieces with a rich, crumbly, melt-in-the-mouth texture."
+  ]
 }
