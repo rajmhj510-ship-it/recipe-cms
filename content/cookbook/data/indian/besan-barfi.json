@@ -1,11 +1,12 @@
 {
   "id": 444,
   "title": "Besan Barfi (Gram Flour Fudge)",
+  "description": "Besan barfi is an Indian gram-flour fudge made by slowly roasting besan in ghee, combining it with sugar syrup and allowing the mixture to set into sliceable pieces. Gentle roasting is essential for a nutty flavour and to remove the raw taste of the flour. Cardamom and nuts provide a simple aromatic finish.",
   "category": "Indian",
-  "image": "assets/images/indian/besan-barfi.jpg",
   "time": "2 hr",
   "difficulty": "Medium",
   "servings": 20,
+  "image": "assets/images/indian/besan-barfi.jpg",
   "ingredients": [
     {
       "title": "Ingredients",
@@ -70,6 +71,5 @@
     "Add the hot syrup gradually and stir carefully because the mixture can bubble and splatter.",
     "Spread the mixture promptly in the prepared tray, as it begins to firm as it cools.",
     "Store covered and discard if it develops an off smell, visible mould or signs of moisture spoilage."
-  ],
-  "description": "Besan barfi is an Indian gram-flour fudge made by slowly roasting besan in ghee, combining it with sugar syrup and allowing the mixture to set into sliceable pieces. Gentle roasting is essential for a nutty flavour and to remove the raw taste of the flour. Cardamom and nuts provide a simple aromatic finish."
+  ]
 }
