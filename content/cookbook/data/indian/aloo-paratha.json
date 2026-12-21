@@ -5,6 +5,7 @@
   "category": "Indian",
   "time": "50 min",
   "difficulty": "Medium",
+  "servings": "Makes 6 medium parathas",
   "image": "assets/images/indian/aloo-paratha.jpg",
   "ingredients": [
     {
@@ -98,6 +99,5 @@
     "Resting the dough ensures softer parathas.",
     "Adjust spices in the filling according to your taste preference.",
     "Use medium to medium-high heat and adjust as needed; excessively high heat can brown the outside before the stuffed centre is fully heated."
-  ],
-  "servings": "Makes 6 medium parathas"
+  ]
 }
