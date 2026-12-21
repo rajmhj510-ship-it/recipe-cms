@@ -1,16 +1,94 @@
 {
-  "id":"612","title":"Nachos with Roasted Corn Salsa","description":"Crisp tortilla chips are topped with melted Oaxaca, Monterey Jack, and cheddar, then finished with a bright roasted-corn salsa of bell pepper, red onion, jalapeño, lime, and cilantro. This meat-free version is best served straight from the oven.","category":"Mexican","time":"30 min","difficulty":"Easy","image":"assets/images/mexican/nachos-with-corn-salsa.jpg",
-  "ingredients":[
-    {"title":"For the Nachos","items":["300 g thick-cut corn tortilla chips","200 g shredded melting cheese, such as Oaxaca, Monterey Jack, or cheddar","1 tsp smoked paprika","½ tsp chilli powder","A pinch of salt"]},
-    {"title":"For the Roasted Corn Salsa","items":["1 cup fresh or frozen corn kernels","1 small red bell pepper, finely diced","½ small red onion, finely diced","1 small jalapeño, finely chopped","2 tbsp chopped fresh cilantro","1 tbsp fresh lime juice","1 tsp olive oil","Salt and black pepper, to taste"]},
-    {"title":"Optional Garnishes","items":["Mexican crema or sour cream","Guacamole or sliced avocado","Pickled red onion","Extra fresh cilantro","Sliced radishes"]}
+  "id": "612",
+  "title": "Nachos with Roasted Corn Salsa",
+  "description": "Crisp tortilla chips are topped with melted Oaxaca, Monterey Jack, and cheddar, then finished with a bright roasted-corn salsa of bell pepper, red onion, jalapeño, lime, and cilantro. This meat-free version is best served straight from the oven.",
+  "category": "Mexican",
+  "time": "30 min",
+  "difficulty": "Easy",
+  "image": "assets/images/mexican/nachos-with-corn-salsa.jpg",
+  "ingredients": [
+    {
+      "title": "For the Nachos",
+      "items": [
+        "300 g thick-cut corn tortilla chips",
+        "200 g shredded melting cheese, such as Oaxaca, Monterey Jack, or cheddar",
+        "1 tsp smoked paprika",
+        "½ tsp chilli powder",
+        "A pinch of salt"
+      ]
+    },
+    {
+      "title": "For the Roasted Corn Salsa",
+      "items": [
+        "1 cup fresh or frozen corn kernels",
+        "1 small red bell pepper, finely diced",
+        "½ small red onion, finely diced",
+        "1 small jalapeño, finely chopped",
+        "2 tbsp chopped fresh cilantro",
+        "1 tbsp fresh lime juice",
+        "1 tsp olive oil",
+        "Salt and black pepper, to taste"
+      ]
+    },
+    {
+      "title": "Optional Garnishes",
+      "items": [
+        "Mexican crema or sour cream",
+        "Guacamole or sliced avocado",
+        "Pickled red onion",
+        "Extra fresh cilantro",
+        "Sliced radishes"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Prepare the Corn Salsa","steps":["Heat the olive oil in a skillet over medium-high heat.","Add the corn and cook for about 5 minutes, stirring occasionally, until lightly charred. If using frozen corn, thaw and pat dry first.","Transfer to a bowl and cool slightly. Fold in the red pepper, red onion, jalapeño, cilantro, and lime juice.","Season with salt and black pepper. Set aside."]},
-    {"title":"Prepare the Nachos","steps":["Heat the oven to 190°C (375°F).","Arrange the tortilla chips in a single layer on an oven-safe tray.","Sprinkle evenly with smoked paprika, chilli powder, and a pinch of salt.","Scatter the shredded cheese over the chips."]},
-    {"title":"Bake","steps":["Bake for 5–7 minutes until the cheese is melted and bubbling."]},
-    {"title":"Finish and Serve","steps":["Remove the nachos from the oven.","Spoon the roasted corn salsa over the top just before serving.","Add crema, guacamole, pickled onions, radishes, or extra cilantro if desired.","Serve immediately while the chips are crisp."]}
+  "instruction": [
+    {
+      "title": "Prepare the Corn Salsa",
+      "steps": [
+        "Heat the olive oil in a skillet over medium-high heat.",
+        "Add the corn and cook for about 5 minutes, stirring occasionally, until lightly charred. If using frozen corn, thaw and pat dry first.",
+        "Transfer to a bowl and cool slightly. Fold in the red pepper, red onion, jalapeño, cilantro, and lime juice.",
+        "Season with salt and black pepper. Set aside."
+      ]
+    },
+    {
+      "title": "Prepare the Nachos",
+      "steps": [
+        "Heat the oven to 190°C (375°F).",
+        "Arrange the tortilla chips in a single layer on an oven-safe tray.",
+        "Sprinkle evenly with smoked paprika, chilli powder, and a pinch of salt.",
+        "Scatter the shredded cheese over the chips."
+      ]
+    },
+    {
+      "title": "Bake",
+      "steps": [
+        "Bake for 5–7 minutes until the cheese is melted and bubbling."
+      ]
+    },
+    {
+      "title": "Finish and Serve",
+      "steps": [
+        "Remove the nachos from the oven.",
+        "Spoon the roasted corn salsa over the top just before serving.",
+        "Add crema, guacamole, pickled onions, radishes, or extra cilantro if desired.",
+        "Serve immediately while the chips are crisp."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve immediately as a vegetarian appetizer or party snack.","Pair with guacamole, salsa verde, or extra crema.","Add black beans on the side for a more substantial snack."]},
-  "chefTips":["Let the roasted corn cool slightly before mixing with the fresh vegetables so the salsa stays crisp.","Drain and dry frozen corn before charring to reduce splattering.","Add the salsa after baking so the tortilla chips remain crisp.","Use a good melting cheese and keep the layer even."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve immediately as a vegetarian appetizer or party snack.",
+      "Pair with guacamole, salsa verde, or extra crema.",
+      "Add black beans on the side for a more substantial snack."
+    ]
+  },
+  "chefTips": [
+    "Let the roasted corn cool slightly before mixing with the fresh vegetables so the salsa stays crisp.",
+    "Drain and dry frozen corn before charring to reduce splattering.",
+    "Add the salsa after baking so the tortilla chips remain crisp.",
+    "Use a good melting cheese and keep the layer even."
+  ],
+  "yield": "4–6 appetizer servings"
 }
