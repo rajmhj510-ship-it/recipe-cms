@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "1 hr 15 min",
   "difficulty": "Medium",
+  "servings": "About 500 ml",
   "image": "assets/images/continental/espagnole-sauce.jpg",
   "ingredients": [
     {
@@ -69,6 +70,5 @@
     "Maintain a gentle simmer and skim regularly for a cleaner finish.",
     "Strain the sauce after simmering for a smooth texture.",
     "Espagnole is traditionally a base sauce, not usually served as thickly as a finished gravy."
-  ],
-  "servings": "About 500 ml"
+  ]
 }
