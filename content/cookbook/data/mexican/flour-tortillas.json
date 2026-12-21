@@ -5,6 +5,7 @@
   "category": "Mexican",
   "time": "70 min",
   "difficulty": "Easy",
+  "servings": "12 tortillas, about 20–23 cm each",
   "image": "assets/images/mexican/flour-tortillas.jpg",
   "ingredients": [
     {
@@ -72,6 +73,5 @@
     "A slightly soft dough makes more pliable tortillas, but it should not stick heavily to your hands.",
     "Resting the dough twice makes it easier to roll thinly without springing back.",
     "Reheat briefly on a hot skillet; keep covered in a towel so the tortillas do not dry out."
-  ],
-  "servings": "12 tortillas, about 20–23 cm each"
+  ]
 }
