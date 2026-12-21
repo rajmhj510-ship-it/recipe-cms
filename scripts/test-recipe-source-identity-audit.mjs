@@ -17,12 +17,13 @@ const rows = [
   { id: 3, title: "New Recipe", slug: "new-recipe", githubId: null },
   { id: 4, title: "Potato Chili", slug: "potato-chili", githubId: null },
   { id: 5, title: "Legacy Recipe", slug: "legacy-recipe", githubId: 999 },
+  { id: 6, title: "Legacy Aloo Record", slug: "legacy-aloo-record", githubId: 10 },
 ];
 
 const report = auditRecipeSourceIdentities(rows, source);
-assert.equal(report.databaseRowCount, 5);
+assert.equal(report.databaseRowCount, 6);
 assert.equal(report.sourceRecordCount, 4);
-assert.equal(report.linkedRowCount, 3);
+assert.equal(report.linkedRowCount, 4);
 assert.equal(report.counts.aligned, 0);
 assert.equal(report.counts.mismatched, 2);
 assert.equal(report.counts.mismatchedTargetOccupied, 2);
@@ -33,6 +34,14 @@ assert.equal(report.counts.unmatchedLinked, 1);
 assert.equal(report.mismatched[0].targetOccupants[0].databaseId, 2);
 assert.equal(report.mismatched[1].targetOccupants[0].databaseId, 1);
 assert.equal(report.ambiguous[0].candidates.length, 2);
+assert.equal(report.counts.externalTargetOccupants, 1);
+assert.deepEqual(report.externalTargetOccupants[0], {
+  databaseId: 6,
+  title: "Legacy Aloo Record",
+  githubId: 10,
+  slug: "legacy-aloo-record",
+  currentSourceTitle: "Aloo Gobi",
+});
 
 const freeTarget = auditRecipeSourceIdentities(
   [{ id: 8, title: "Aloo Gobi", slug: "aloo-gobi", githubId: null }],
@@ -40,5 +49,6 @@ const freeTarget = auditRecipeSourceIdentities(
 );
 assert.equal(freeTarget.counts.unlinked, 1);
 assert.equal(freeTarget.unlinked[0].candidateGithubId, 10);
+assert.equal(freeTarget.counts.externalTargetOccupants, 0);
 
 console.log("Recipe source identity audit tests passed.");
