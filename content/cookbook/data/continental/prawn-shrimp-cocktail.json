@@ -1,16 +1,96 @@
 {
-  "id":"362","title":"Prawn (Shrimp) Cocktail","description":"A classic Continental seafood starter of chilled poached prawns served with crisp lettuce, cucumber, and a tangy Marie Rose sauce. Serve in chilled glasses or on appetizer plates with lemon wedges.","category":"Continental","time":"25 min, plus chilling","difficulty":"Easy","image":"assets/images/continental/prawn-shrimp-cocktail.jpg",
-  "ingredients":[
-    {"title":"For the Prawns","items":["400 g large raw prawns or shrimp, peeled and deveined, tails left on if desired","1 litre water","3–4 lemon slices","1 bay leaf","6–8 black peppercorns","1 tsp salt","Ice and cold water, for chilling"]},
-    {"title":"For the Marie Rose Sauce","items":["4 tbsp mayonnaise","2 tbsp tomato ketchup","½ tsp Worcestershire sauce","1 tsp lemon juice","A few drops of hot sauce, to taste","1 tsp brandy or Cognac, optional","A pinch of paprika","Salt and white pepper, to taste"]},
-    {"title":"For Assembly","items":["2 cups crisp iceberg lettuce, finely shredded","½ cucumber, julienned or diced","4–6 cherry tomatoes, halved","Fresh dill or parsley, for garnish","Lemon wedges, to serve"]}
+  "id": "362",
+  "title": "Prawn (Shrimp) Cocktail",
+  "description": "A classic Continental seafood starter of chilled poached prawns served with crisp lettuce, cucumber, and a tangy Marie Rose sauce. Serve in chilled glasses or on appetizer plates with lemon wedges.",
+  "category": "Continental",
+  "time": "25 min, plus chilling",
+  "difficulty": "Easy",
+  "image": "assets/images/continental/prawn-shrimp-cocktail.jpg",
+  "ingredients": [
+    {
+      "title": "For the Prawns",
+      "items": [
+        "400 g large raw prawns or shrimp, peeled and deveined, tails left on if desired",
+        "1 litre water",
+        "3–4 lemon slices",
+        "1 bay leaf",
+        "6–8 black peppercorns",
+        "1 tsp salt",
+        "Ice and cold water, for chilling"
+      ]
+    },
+    {
+      "title": "For the Marie Rose Sauce",
+      "items": [
+        "4 tbsp mayonnaise",
+        "2 tbsp tomato ketchup",
+        "½ tsp Worcestershire sauce",
+        "1 tsp lemon juice",
+        "A few drops of hot sauce, to taste",
+        "1 tsp brandy or Cognac, optional",
+        "A pinch of paprika",
+        "Salt and white pepper, to taste"
+      ]
+    },
+    {
+      "title": "For Assembly",
+      "items": [
+        "2 cups crisp iceberg lettuce, finely shredded",
+        "½ cucumber, julienned or diced",
+        "4–6 cherry tomatoes, halved",
+        "Fresh dill or parsley, for garnish",
+        "Lemon wedges, to serve"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Poach the Prawns","steps":["Bring the water, lemon slices, bay leaf, peppercorns, and salt to a gentle simmer.","Add the prawns and cook for about 2–3 minutes, depending on size, until opaque, pearly, and firm. Avoid cooking until tightly curled.","Transfer immediately to an ice bath to stop cooking.","Drain, pat dry, cover, and refrigerate until thoroughly chilled."]},
-    {"title":"Make the Marie Rose Sauce","steps":["Mix the mayonnaise, ketchup, Worcestershire sauce, lemon juice, hot sauce, brandy if using, paprika, salt, and white pepper.","Taste and adjust the balance of sweetness, acidity, and heat.","Cover and refrigerate until serving."]},
-    {"title":"Assemble","steps":["Place shredded lettuce and cucumber in chilled cocktail glasses or appetizer bowls.","Arrange the chilled prawns around the rim or on top of the lettuce.","Spoon the Marie Rose sauce over or alongside the prawns.","Garnish with cherry tomatoes, dill or parsley, and a lemon wedge."]},
-    {"title":"Serve Chilled","steps":["Serve immediately after assembly, keeping any remaining prawns and sauce refrigerated.","Do not leave the finished cocktail at room temperature for more than 2 hours."]}
+  "instruction": [
+    {
+      "title": "Poach the Prawns",
+      "steps": [
+        "Bring the water, lemon slices, bay leaf, peppercorns, and salt to a gentle simmer.",
+        "Add the prawns and cook for about 2–3 minutes, depending on size, until opaque, pearly, and firm. Avoid cooking until tightly curled.",
+        "Transfer immediately to an ice bath to stop cooking.",
+        "Drain, pat dry, cover, and refrigerate until thoroughly chilled."
+      ]
+    },
+    {
+      "title": "Make the Marie Rose Sauce",
+      "steps": [
+        "Mix the mayonnaise, ketchup, Worcestershire sauce, lemon juice, hot sauce, brandy if using, paprika, salt, and white pepper.",
+        "Taste and adjust the balance of sweetness, acidity, and heat.",
+        "Cover and refrigerate until serving."
+      ]
+    },
+    {
+      "title": "Assemble",
+      "steps": [
+        "Place shredded lettuce and cucumber in chilled cocktail glasses or appetizer bowls.",
+        "Arrange the chilled prawns around the rim or on top of the lettuce.",
+        "Spoon the Marie Rose sauce over or alongside the prawns.",
+        "Garnish with cherry tomatoes, dill or parsley, and a lemon wedge."
+      ]
+    },
+    {
+      "title": "Serve Chilled",
+      "steps": [
+        "Serve immediately after assembly, keeping any remaining prawns and sauce refrigerated.",
+        "Do not leave the finished cocktail at room temperature for more than 2 hours."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve well chilled in cocktail glasses or on chilled appetizer plates.","Accompany with lemon wedges and toasted brown bread.","Ideal as a starter for a seafood meal or festive menu."]},
-  "chefTips":["Do not overcook the prawns; they should be opaque and firm, not tightly curled or rubbery.","Chill the prawns and serving glasses before assembly.","Use good-quality mayonnaise or mayonnaise made with pasteurized eggs.","Keep the finished cocktail refrigerated until serving and do not leave it at room temperature for more than 2 hours."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve well chilled in cocktail glasses or on chilled appetizer plates.",
+      "Accompany with lemon wedges and toasted brown bread.",
+      "Ideal as a starter for a seafood meal or festive menu."
+    ]
+  },
+  "chefTips": [
+    "Do not overcook the prawns; they should be opaque and firm, not tightly curled or rubbery.",
+    "Chill the prawns and serving glasses before assembly.",
+    "Use good-quality mayonnaise or mayonnaise made with pasteurized eggs.",
+    "Keep the finished cocktail refrigerated until serving and do not leave it at room temperature for more than 2 hours."
+  ],
+  "yield": "4 servings"
 }
