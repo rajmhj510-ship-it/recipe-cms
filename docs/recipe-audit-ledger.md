@@ -20,6 +20,7 @@ These are targeted content checks, not full publication approvals:
 
 The remaining cuisines still require comparable recipe-by-recipe method, quantity, yield, timing, authenticity, and safety review.
 
+- **Italian (21/21):** Recipe-by-recipe content consistency pass completed on 2026-12-21. Checked ingredient-to-method alignment, dough/yield arithmetic, fermentation and cook-time wording, and core food-safety steps. No clear defect justified an unsupported quantity or recipe rewrite in this pass; this is not a source-backed authenticity or image-rights approval.
 - **Indian (126 records):** An additional content-consistency pass has covered the cuisine folder. Corrected the Vegetable Korma method so optional melon and poppy seeds are explicitly conditional. Several records still have unconfirmed or blank serving yields; these have not been guessed.
 - **Continental (89 records):** An additional content-consistency pass has covered the cuisine folder. Corrected the Classic Hamburger method so the optional Worcestershire sauce is actually incorporated into the patty mixture. The broader audit still needs independent culinary/authenticity checks and final publication sign-off.
 - **Mexican (25 records):** An additional content-consistency pass has covered the cuisine folder. No clear ingredient-to-method defect requiring an unsupported change was confirmed in this pass; recipe yields and authenticity still require final review.
