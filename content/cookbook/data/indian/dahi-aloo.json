@@ -87,16 +87,6 @@
         "Drizzle a little ghee or butter on top, if desired.",
         "Garnish with fresh coriander."
       ]
-    },
-    {
-      "title": "Serving Suggestions",
-      "steps": [
-        "Pairs perfectly with:",
-        "Butter naan / Garlic naan",
-        "Tandoori roti",
-        "Jeera rice / Steamed basmati",
-        "Laccha paratha"
-      ]
     }
   ],
   "chefTips": [
@@ -104,5 +94,15 @@
     "Use baby potatoes for the best presentation.",
     "Add a pinch of sugar if yogurt is too sour — balances flavors.",
     "Freshly roasted fennel and kasuri methi elevate aroma."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Butter naan / Garlic naan",
+      "Tandoori roti",
+      "Jeera rice / Steamed basmati",
+      "Laccha paratha",
+      "Pairs perfectly with"
+    ]
+  }
 }
