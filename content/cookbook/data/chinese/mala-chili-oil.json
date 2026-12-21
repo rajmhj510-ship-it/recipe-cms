@@ -1,9 +1,11 @@
 {
   "id": 204,
   "title": "Mala Chili Oil (Sichuan Style)",
+  "description": "A Sichuan-style mala chili oil infused with toasted Sichuan peppercorns, star anise, cinnamon, bay leaves, garlic, ginger and shallot. The combination of chili heat and numbing pepper aroma makes it a flavorful finishing oil for noodles, dumplings and hot dishes; refrigerate promptly.",
   "category": "Chinese",
   "time": "30 min",
   "difficulty": "Medium",
+  "servings": "about 1 cup",
   "image": "assets/images/chinese/mala-chili-oil.jpg",
   "ingredients": [
     {
@@ -76,7 +78,5 @@
     "Use a mix of coarse and fine chili flakes for depth of heat.",
     "Adjust Sichuan peppercorn quantity for numbing effect.",
     "Fried garlic or shallots increase aroma significantly."
-  ],
-  "description": "A Sichuan-style mala chili oil infused with toasted Sichuan peppercorns, star anise, cinnamon, bay leaves, garlic, ginger and shallot. The combination of chili heat and numbing pepper aroma makes it a flavorful finishing oil for noodles, dumplings and hot dishes; refrigerate promptly.",
-  "servings": "about 1 cup"
+  ]
 }
