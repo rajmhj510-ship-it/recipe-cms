@@ -273,14 +273,14 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `rajma-masala` — reviewed
 - [x] `rasam` — reviewed
 - [x] `rasmalai` — reviewed
-- [ ] `rava-coconut-laddu`
+- [x] `rava-coconut-laddu` — reviewed 2026-12-21
 - [x] `rava-kesari` — reviewed
-- [ ] `red-gravy`
-- [ ] `reshmi-kabab`
+- [x] `red-gravy` — reviewed 2026-12-21
+- [x] `reshmi-kabab` — reviewed 2026-12-21
 - [x] `sambar` — reviewed
-- [ ] `samosa`
-- [ ] `sandesh`
-- [ ] `seekh-kebab`
+- [x] `samosa` — reviewed 2026-12-21
+- [x] `sandesh` — reviewed 2026-12-21
+- [x] `seekh-kebab` — reviewed 2026-12-21
 - [x] `shahi-tukda` — reviewed
 - [x] `signature-curry-formula` — reviewed
 - [x] `south-indian-coconut-based-gravy` — reviewed
@@ -290,8 +290,8 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `tomato-chutney` — reviewed
 - [x] `tomato-rice` — reviewed
 - [x] `tomato-shorba` — reviewed
-- [ ] `vegetable-cutlets`
-- [ ] `vegetable-jhalfrezi`
+- [x] `vegetable-cutlets` — reviewed 2026-12-21
+- [x] `vegetable-jhalfrezi` — reviewed 2026-12-21
 - [ ] `vegetable-korma`
 - [ ] `vegetable-pakoda-fritters`
 - [ ] `vegetable-pakoda`
