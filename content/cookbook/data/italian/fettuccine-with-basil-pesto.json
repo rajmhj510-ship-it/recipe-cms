@@ -5,6 +5,7 @@
   "category": "Italian",
   "time": "25 min",
   "difficulty": "Easy",
+  "servings": "4 servings",
   "image": "assets/images/italian/fettuccine-with-basil-pesto.jpg",
   "ingredients": [
     {
@@ -87,6 +88,5 @@
     "Use short pulses rather than running the processor continuously to limit heat and oxidation.",
     "Never boil pesto in the pan; toss it with hot pasta off the heat.",
     "Use pasta water to adjust consistency and help the pesto cling to the pasta."
-  ],
-  "servings": "4 servings"
+  ]
 }
