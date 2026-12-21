@@ -5,6 +5,7 @@
   "category": "Thai",
   "time": "1 hr",
   "difficulty": "Medium",
+  "servings": "4 servings",
   "image": "assets/images/thai/khao-soi-kai.jpg",
   "ingredients": [
     {
@@ -107,6 +108,5 @@
     "Use a thermometer to confirm 74°C (165°F) in the thickest part of the chicken.",
     "Fry the noodle garnish in small batches and drain on a wire rack so it stays crisp.",
     "Balance the finished broth with fish sauce, lime, and palm sugar rather than making it overly sweet."
-  ],
-  "servings": "4 servings"
+  ]
 }
