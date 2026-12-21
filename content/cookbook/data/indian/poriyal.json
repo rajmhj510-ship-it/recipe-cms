@@ -1,11 +1,12 @@
 {
   "id": 465,
   "title": "Poriyal",
+  "description": "Poriyal is a simple South Indian vegetable side in which blanched beans or other vegetables are tossed with a mustard-seed, urad-dal and curry-leaf tempering. Fresh grated coconut is folded through at the end for a light, fragrant finish.",
   "category": "Indian",
-  "image": "assets/images/indian/poriyal.jpg",
   "time": "20 min",
   "difficulty": "Easy",
   "servings": 4,
+  "image": "assets/images/indian/poriyal.jpg",
   "ingredients": [
     {
       "title": "Vegetables",
@@ -85,6 +86,5 @@
     "Tempering oil: Use coconut oil for authentic South Indian flavor; olive or vegetable oil will taste different.",
     "If using frozen coconut, thaw it in the refrigerator and drain excess moisture before adding.",
     "Visual appeal: Mix vegetables of different colors for a vibrant, restaurant-worthy look."
-  ],
-  "description": "Poriyal is a simple South Indian vegetable side in which blanched beans or other vegetables are tossed with a mustard-seed, urad-dal and curry-leaf tempering. Fresh grated coconut is folded through at the end for a light, fragrant finish."
+  ]
 }
