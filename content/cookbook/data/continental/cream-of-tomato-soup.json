@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "50 min",
   "difficulty": "Easy",
+  "servings": "4–6 servings",
   "image": "assets/images/continental/cream-of-tomato-soup.jpg",
   "ingredients": [
     {
@@ -88,6 +89,5 @@
     "Cook the flour briefly in the butter before adding stock to avoid a raw flour taste.",
     "Blend carefully in batches when the soup is hot.",
     "Do not boil after adding the milk and cream. For a dairy-free variation, use olive oil and an unsweetened plant-based cream."
-  ],
-  "servings": "4–6 servings"
+  ]
 }
