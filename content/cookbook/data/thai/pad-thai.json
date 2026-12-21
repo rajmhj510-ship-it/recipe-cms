@@ -64,7 +64,7 @@
       "steps": [
         "Heat 1 tablespoon of oil in a wok over medium-high heat.",
         "Add the tofu and cook until lightly golden on several sides. Transfer to a plate.",
-        "Add the shrimp and stir-fry until opaque and firm. If using chicken instead, cook until the thickest pieces reach 74°C (165°F). Transfer to the plate."
+        "Add the shrimp and stir-fry until opaque and firm. If using chicken instead of shrimp, omit the shrimp and cook the sliced chicken until the thickest pieces reach 74°C (165°F). Transfer the cooked protein to the plate."
       ]
     },
     {
@@ -115,5 +115,6 @@
     "Adjust the sauce before adding it to the wok; brands of tamarind paste vary in strength.",
     "Cook shrimp until opaque and firm, or chicken to 74°C (165°F).",
     "Use a wide hot wok and cook in batches if needed to avoid steaming the noodles."
-  ]
+  ],
+  "yield": "2 servings"
 }
