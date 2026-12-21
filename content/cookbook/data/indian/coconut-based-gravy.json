@@ -5,6 +5,7 @@
   "category": "Indian",
   "time": "30 min",
   "difficulty": "Medium",
+  "servings": "4–6 servings",
   "image": "assets/images/indian/coconut-based-gravy.jpg",
   "ingredients": [
     {
@@ -88,6 +89,5 @@
     "Adjust the amount of tamarind to balance the tanginess to your taste.",
     "Simmer the gravy gently to allow the flavors to blend well.",
     "Coconut oil gives the most authentic South Indian flavor."
-  ],
-  "servings": "4–6 servings"
+  ]
 }
