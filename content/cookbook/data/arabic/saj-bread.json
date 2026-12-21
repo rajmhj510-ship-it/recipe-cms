@@ -5,6 +5,7 @@
   "category": "Arabic",
   "time": "1 hr",
   "difficulty": "Medium",
+  "servings": "8 large rounds",
   "image": "assets/images/arabic/saj-bread.jpg",
   "ingredients": [
     {
@@ -68,6 +69,5 @@
     "Roll dough extremely thin for traditional saj elasticity.",
     "Keep cooked bread covered in a towel to retain softness and steam.",
     "Work quickly when placing dough on the hot saj to prevent drying."
-  ],
-  "servings": "8 large rounds"
+  ]
 }
