@@ -169,12 +169,12 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `tomato-sauce` — reviewed 2026-12-21
 - [x] `vegetable-rice-salad` — reviewed 2026-12-21
 - [x] `veloute-sauce` — reviewed 2026-12-21
-- [ ] `waffle`
-- [ ] `waldorf-salad`
+- [x] `waffle` — reviewed 2026-12-21
+- [x] `waldorf-salad` — reviewed 2026-12-21
 
 ## Indian (126)
 
-- [ ] `advanced-kitchen-king-masala`
+- [x] `advanced-kitchen-king-masala` — reviewed 2026-12-21
 - [x] `aloo-chaat` — reviewed 2026-12-21
 - [x] `aloo-chop` — reviewed 2026-12-18
 - [x] `aloo-dum` — reviewed 2026-12-18
@@ -208,15 +208,15 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `churma-ladoo` — reviewed 2026-12-21
 - [x] `classic-bengali-sandesh` — reviewed 2026-12-21
 - [x] `classic-chole` — reviewed 2026-12-18
-- [ ] `coconut-based-gravy`
+- [x] `coconut-based-gravy` — reviewed 2026-12-21
 - [x] `coconut-chutney` — reviewed 2026-12-18
 - [x] `curd-rice` — reviewed 2026-12-18
 - [x] `dahi-aloo` — reviewed 2026-12-18
-- [ ] `dal-makhani`
-- [ ] `dal-tadka`
-- [ ] `dhaniya-chutney`
+- [x] `dal-makhani` — reviewed 2026-12-21
+- [x] `dal-tadka` — reviewed 2026-12-21
+- [x] `dhaniya-chutney` — reviewed 2026-12-21
 - [x] `doodh-barfi` — reviewed 2026-12-18
-- [ ] `dosa`
+- [x] `dosa` — reviewed 2026-12-21
 - [ ] `fish-amritsari`
 - [x] `fish-curry` — reviewed 2026-12-18
 - [x] `fried-green-chili` — reviewed 2026-12-18
