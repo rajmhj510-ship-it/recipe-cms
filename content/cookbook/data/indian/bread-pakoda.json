@@ -1,11 +1,12 @@
 {
   "id": 414,
   "title": "Bread Pakoda",
+  "description": "Bread pakoda is a popular Indian tea-time snack made by sandwiching spiced potato filling between bread slices, coating the sandwich in gram-flour batter and deep-frying until crisp. Let the filling cool fully before assembling, and fry at a steady moderate temperature so the coating cooks without burning.",
   "category": "Indian",
-  "image": "assets/images/indian/bread-pakoda.jpg",
   "time": "60 min",
   "difficulty": "Medium",
   "servings": "8–10 bread pakodas",
+  "image": "assets/images/indian/bread-pakoda.jpg",
   "ingredients": [
     {
       "title": "For the Filling",
@@ -98,6 +99,5 @@
     "Frying temperature: Maintain medium heat so the coating becomes crisp and golden without burning.",
     "Bread: Regular white bread works well; slightly thick slices are easier to handle and hold more filling.",
     "Serving: Bread pakodas are best served immediately while hot and crisp."
-  ],
-  "description": "Bread pakoda is a popular Indian tea-time snack made by sandwiching spiced potato filling between bread slices, coating the sandwich in gram-flour batter and deep-frying until crisp. Let the filling cool fully before assembling, and fry at a steady moderate temperature so the coating cooks without burning."
+  ]
 }
