@@ -330,20 +330,20 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `poulet-a-la-pizza` — reviewed 2026-12-21
 - [x] `spaghetti-aglio-e-olio` — reviewed 2026-12-21
 - [x] `spaghetti-bolognese` — reviewed 2026-12-21
-- [ ] `spaghetti-carbonara`
-- [ ] `tomato-sauce`
+- [x] `spaghetti-carbonara` — reviewed 2026-12-21
+- [x] `tomato-sauce` — reviewed 2026-12-21
 
 ## Malaysian (1)
 
-- [ ] `hokkien-mee`
+- [x] `hokkien-mee` — reviewed 2026-12-21
 
 ## Mexican (25)
 
-- [ ] `chicken-enchiladas`
-- [ ] `chicken-fajitas`
-- [ ] `chicken-quesadillas`
-- [ ] `chicken-tacos`
-- [ ] `chimichanga`
+- [x] `chicken-enchiladas` — reviewed 2026-12-21
+- [x] `chicken-fajitas` — reviewed 2026-12-21
+- [x] `chicken-quesadillas` — reviewed 2026-12-21
+- [x] `chicken-tacos` — reviewed 2026-12-21
+- [x] `chimichanga` — reviewed 2026-12-21
 - [ ] `classic-loaded-nachos`
 - [ ] `corn-tortillas`
 - [ ] `entomatado-de-pollo`
