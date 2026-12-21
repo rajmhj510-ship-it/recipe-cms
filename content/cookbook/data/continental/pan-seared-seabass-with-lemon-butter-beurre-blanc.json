@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Medium",
+  "servings": "2 servings",
   "image": "assets/images/continental/pan-seared-seabass-with-lemon-butter-beurre-blanc.jpg",
   "ingredients": [
     {
@@ -90,6 +91,5 @@
     "Use cold butter and whisk it in gradually to form a stable beurre blanc.",
     "Beurre blanc can split if overheated; keep it warm but never boiling.",
     "Use a thermometer to confirm the fish reaches 63°C (145°F) at its thickest point."
-  ],
-  "servings": "2 servings"
+  ]
 }
