@@ -56,7 +56,12 @@
     "Do not stack rolled puris – they may stick.",
     "If puris are not puffing:",
     "Oil may be too cold.",
-    "Dough might be too soft or rolled unevenly.",
-    "Best served hot with potato curry (aloo bhaji), chana masala, or halwa."
-  ]
+    "Dough might be too soft or rolled unevenly."
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with potato curry (aloo bhaji), chole, or other Indian curries."
+    ]
+  }
 }
