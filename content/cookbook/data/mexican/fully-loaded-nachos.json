@@ -5,6 +5,7 @@
   "category": "Mexican",
   "time": "30 min",
   "difficulty": "Easy",
+  "servings": "4–6 appetizer servings or 2–3 main-course servings",
   "image": "assets/images/mexican/loaded-nachos.jpg",
   "ingredients": [
     {
@@ -97,6 +98,5 @@
     "Layer cheese between the chips so it binds the toppings throughout.",
     "Add avocado, tomato, crema, and salsa after baking to keep them fresh.",
     "Serve immediately; nachos soften as they stand."
-  ],
-  "servings": "4–6 appetizer servings or 2–3 main-course servings"
+  ]
 }
