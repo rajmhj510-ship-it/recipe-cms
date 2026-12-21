@@ -5,6 +5,7 @@
   "category": "Italian",
   "time": "28–52 hr, including 24–48 hr cold fermentation, bulk rest, final proof and baking.",
   "difficulty": "Medium",
+  "servings": "2 medium pizzas of about 250 g dough each",
   "image": "assets/images/italian/pizza-margherita.jpg",
   "ingredients": [
     {
@@ -90,6 +91,5 @@
     "Use a thin layer of sauce; too much liquid can leave the centre soggy.",
     "Keep the dough covered while it proofs and rests.",
     "A thoroughly preheated stone or steel helps create a well-baked base in a home oven."
-  ],
-  "servings": "2 medium pizzas of about 250 g dough each"
+  ]
 }
