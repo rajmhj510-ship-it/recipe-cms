@@ -56,17 +56,17 @@
         "When cool enough to handle but still warm and pliable, divide into equal portions. Shape into small discs or press into lightly greased sandesh moulds.",
         "Garnish with pistachios/almonds and apply silver leaf."
       ]
-    },
-    {
-      "title": "Serving Suggestion",
-      "steps": [
-        "Chill the sandesh promptly in a covered container and serve cold or slightly cool. Because it is made with fresh chenna, keep refrigerated and do not leave at room temperature for extended periods."
-      ]
     }
   ],
   "chefTips": [
     "The chenna should be smooth, moist and cohesive. If it is too wet, drain briefly; if it is too dry, the sandesh may become crumbly.",
     "Flavors: Infuse with saffron, rose, or even seasonal fruit (mango, strawberry puree) for gourmet variations.",
     "Presentation: Serve on a chilled plate, garnished with silver leaf, microgreens, or edible flowers for a restaurant-style finish."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Chill the sandesh promptly in a covered container and serve cold or slightly cool. Because it is made with fresh chenna, keep refrigerated and do not leave at room temperature for extended periods."
+    ]
+  }
 }
