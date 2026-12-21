@@ -1,7 +1,10 @@
 {
   "id": 491,
   "title": "Chicken Tandoori (Simple Yogurt Marinade)",
+  "description": "Tandoori chicken is marinated in thick yogurt, lemon, ginger, garlic and warming spices, then roasted or grilled until tender with charred edges. This home-oven version uses bone-in chicken pieces and Kashmiri chili for colour. Marinate under refrigeration and cook until the thickest pieces are safely done.",
   "category": "Indian",
+  "time": "7 hr (includes at least 6 hr marination)",
+  "difficulty": "Medium",
   "image": "assets/images/indian/chicken-tandoori.jpg",
   "ingredients": [
     {
@@ -81,8 +84,5 @@
     "For charred edges, finish briefly under a hot broiler or over direct grill heat, but verify the centre is fully cooked before serving.",
     "Oil: Mustard oil gives a slightly pungent, traditional flavor; neutral oils work fine too.",
     "Kashmiri chili powder: Adds vibrant color without overpowering heat."
-  ],
-  "description": "Tandoori chicken is marinated in thick yogurt, lemon, ginger, garlic and warming spices, then roasted or grilled until tender with charred edges. This home-oven version uses bone-in chicken pieces and Kashmiri chili for colour. Marinate under refrigeration and cook until the thickest pieces are safely done.",
-  "time": "7 hr (includes at least 6 hr marination)",
-  "difficulty": "Medium"
+  ]
 }
