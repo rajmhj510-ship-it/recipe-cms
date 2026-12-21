@@ -54,12 +54,39 @@
   ],
   "instruction": [
     {
-      "title": "Instructions",
+      "title": "Cook the Lamb",
       "steps": [
-        "1. Cook the Lamb:\n• Place lamb, onions, garlic, spices, and water in a large pot.\n• Bring to a boil, then reduce heat and simmer 1.5–2 hours until tender. Check the largest pieces reach at least 63°C (145°F); continue simmering until fork-tender.\n• Skim impurities from the surface.\n• Remove lamb and strain broth for later use.",
-        "2. Prepare the Jameed/Yogurt Sauce:\n• Soak jameed if using dried, then blend until smooth.\n• In a saucepan, combine the blended jameed or yogurt with up to 2 cups reserved lamb broth, adding it gradually until the sauce is smooth and pourable.\n• Cook on low heat, stirring constantly to prevent curdling.\n• Add ghee and season with salt.\n• Simmer until thick and creamy.",
-        "3. Cook the Rice:\n• Heat ghee and lightly toast soaked rice for 2–3 minutes.\n• Add 4 cups lamb broth and salt.\n• Bring to boil, reduce heat, cover, and simmer 12–15 minutes until fluffy.",
-        "4. Assemble the Mansaf:\n• Spread flatbread on a large platter (optional traditional base).\n• Layer rice, then lamb pieces on top.\n• Pour warm jameed sauce generously over everything.\n• Garnish with toasted nuts and parsley."
+        "Place lamb, onions, garlic, spices, and water in a large pot.",
+        "Bring to a boil, then reduce heat and simmer 1.5–2 hours until tender. Check the largest pieces reach at least 63°C (145°F); continue simmering until fork-tender.",
+        "Skim impurities from the surface.",
+        "Remove lamb and strain broth for later use."
+      ]
+    },
+    {
+      "title": "Prepare the Jameed/Yogurt Sauce",
+      "steps": [
+        "Soak jameed if using dried, then blend until smooth.",
+        "In a saucepan, combine the blended jameed or yogurt with up to 2 cups reserved lamb broth, adding it gradually until the sauce is smooth and pourable.",
+        "Cook on low heat, stirring constantly to prevent curdling.",
+        "Add ghee and season with salt.",
+        "Simmer until thick and creamy."
+      ]
+    },
+    {
+      "title": "Cook the Rice",
+      "steps": [
+        "Heat ghee and lightly toast soaked rice for 2–3 minutes.",
+        "Add 4 cups lamb broth and salt.",
+        "Bring to boil, reduce heat, cover, and simmer 12–15 minutes until fluffy."
+      ]
+    },
+    {
+      "title": "Assemble the Mansaf",
+      "steps": [
+        "Spread flatbread on a large platter (optional traditional base).",
+        "Layer rice, then lamb pieces on top.",
+        "Pour warm jameed sauce generously over everything.",
+        "Garnish with toasted nuts and parsley."
       ]
     }
   ],

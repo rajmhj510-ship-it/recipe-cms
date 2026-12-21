@@ -58,12 +58,40 @@
   ],
   "instruction": [
     {
-      "title": "Method",
+      "title": "Prepare the Meat",
       "steps": [
-        "1. Prepare the Meat:\n• Rub chicken or lamb with 2 tbsp of the listed spice mix and salt. Marinate at least 1 hour. Reserve 1 tbsp of the spice mix for the rice; store any remaining blend airtight for another use.\n• Heat ghee in a large pot and sauté onions, garlic, and tomatoes until golden.\n• Add whole spices, dried lime, and meat. Sear until browned.\n• Add the listed 1.5–2 litres water, bring to a boil, skim impurities, then simmer until tender (about 45 minutes for chicken or 2 hours for lamb). Check chicken reaches 74°C (165°F); lamb should reach at least 63°C (145°F) and be tender.\n• Remove meat and reserve strained stock.",
-        "2. Cook the Rice:\n• Heat ghee in a wide pot and sauté onions until golden.\n• Add garlic, whole spices, and soaked rice. Stir gently.\n• Pour in hot stock, add the reserved 1 tbsp spice mix, and salt.\n• Cover and cook on low heat for 15–20 minutes until fluffy.",
-        "3. Final Smoking (Dum Technique):\n• Place cooked meat over the rice.\n• Heat charcoal outdoors until red hot and place it in a small heatproof foil cup on the rice.\n• Drizzle ghee over the charcoal and immediately cover the pot tightly.\n• Let the smoke infuse for 10–15 minutes. Perform this step outdoors only, away from buildings and openings; never use burning charcoal indoors or in an enclosed or partly enclosed space because of carbon-monoxide poisoning risk.",
-        "4. Garnish & Serve:\n• Fluff rice gently and arrange meat on top.\n• Drizzle saffron milk.\n• Garnish with the toasted nuts and optional raisins, if using.\n• Serve hot with tomato chutney or yogurt."
+        "Rub chicken or lamb with 2 tbsp of the listed spice mix and salt. Marinate at least 1 hour. Reserve 1 tbsp of the spice mix for the rice; store any remaining blend airtight for another use.",
+        "Heat ghee in a large pot and sauté onions, garlic, and tomatoes until golden.",
+        "Add whole spices, dried lime, and meat. Sear until browned.",
+        "Add the listed 1.5–2 litres water, bring to a boil, skim impurities, then simmer until tender (about 45 minutes for chicken or 2 hours for lamb). Check chicken reaches 74°C (165°F); lamb should reach at least 63°C (145°F) and be tender.",
+        "Remove meat and reserve strained stock."
+      ]
+    },
+    {
+      "title": "Cook the Rice",
+      "steps": [
+        "Heat ghee in a wide pot and sauté onions until golden.",
+        "Add garlic, whole spices, and soaked rice. Stir gently.",
+        "Pour in hot stock, add the reserved 1 tbsp spice mix, and salt.",
+        "Cover and cook on low heat for 15–20 minutes until fluffy."
+      ]
+    },
+    {
+      "title": "Final Smoking (Dum Technique)",
+      "steps": [
+        "Place cooked meat over the rice.",
+        "Heat charcoal outdoors until red hot and place it in a small heatproof foil cup on the rice.",
+        "Drizzle ghee over the charcoal and immediately cover the pot tightly.",
+        "Let the smoke infuse for 10–15 minutes. Perform this step outdoors only, away from buildings and openings; never use burning charcoal indoors or in an enclosed or partly enclosed space because of carbon-monoxide poisoning risk."
+      ]
+    },
+    {
+      "title": "Garnish & Serve",
+      "steps": [
+        "Fluff rice gently and arrange meat on top.",
+        "Drizzle saffron milk.",
+        "Garnish with the toasted nuts and optional raisins, if using.",
+        "Serve hot with tomato chutney or yogurt."
       ]
     }
   ],

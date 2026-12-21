@@ -21,12 +21,36 @@
   ],
   "instruction": [
     {
-      "title": "Method",
+      "title": "Prepare Dough",
       "steps": [
-        "1. Prepare Dough:\n• In a large mixing bowl, combine flour, salt, and sugar.\n• Make a well, add olive oil, water, and yeast (if using).\n• Mix until it forms a shaggy dough.\n• Knead 8–10 minutes by hand (or 5 minutes in a stand mixer) until smooth and elastic.",
-        "2. Rest & Ferment:\n• Place dough in a lightly oiled bowl, cover with a damp cloth.\n• Rest 30–45 minutes (yeast dough) or 15 minutes (yeast-free) until supple but not overly airy.",
-        "3. Shape:\n• Divide dough into 8 equal pieces and roll into smooth balls.\n• Cover and rest 10 minutes to relax gluten.\n• Roll each ball into a paper-thin circle (30–35 cm wide), as thin as possible.",
-        "4. Cook on Saj or Substitute:\n• Preheat saj dome or inverted wok/flat griddle to medium-high heat.\n• Place dough on surface and smooth quickly with palm or cloth.\n• Cook 30–45 seconds per side until blistered with golden spots.\n• Transfer to cloth-lined basket and cover to keep soft."
+        "In a large mixing bowl, combine flour, salt, and sugar.",
+        "Make a well, add olive oil, water, and yeast (if using).",
+        "Mix until it forms a shaggy dough.",
+        "Knead 8–10 minutes by hand (or 5 minutes in a stand mixer) until smooth and elastic."
+      ]
+    },
+    {
+      "title": "Rest & Ferment",
+      "steps": [
+        "Place dough in a lightly oiled bowl, cover with a damp cloth.",
+        "Rest 30–45 minutes (yeast dough) or 15 minutes (yeast-free) until supple but not overly airy."
+      ]
+    },
+    {
+      "title": "Shape",
+      "steps": [
+        "Divide dough into 8 equal pieces and roll into smooth balls.",
+        "Cover and rest 10 minutes to relax gluten.",
+        "Roll each ball into a paper-thin circle (30–35 cm wide), as thin as possible."
+      ]
+    },
+    {
+      "title": "Cook on Saj or Substitute",
+      "steps": [
+        "Preheat saj dome or inverted wok/flat griddle to medium-high heat.",
+        "Place dough on surface and smooth quickly with palm or cloth.",
+        "Cook 30–45 seconds per side until blistered with golden spots.",
+        "Transfer to cloth-lined basket and cover to keep soft."
       ]
     }
   ],
