@@ -5,6 +5,7 @@
   "category": "Spanish",
   "time": "60 min",
   "difficulty": "Medium",
+  "servings": "20–24 medium churros (about 5–6 servings)",
   "image": "assets/images/spanish/churros.jpg",
   "ingredients": [
     {
@@ -157,6 +158,5 @@
     "For commercial or restaurant production, standardize the piped length and dough weight so frying time and portion size remain consistent.",
     "Churros are at their peak immediately after frying; avoid holding them for long periods before service.",
     "For a premium restaurant version, finish with warm chocolate crémeux, salted caramel, vanilla ice cream, and a small amount of flaky sea salt."
-  ],
-  "servings": "20–24 medium churros (about 5–6 servings)"
+  ]
 }
