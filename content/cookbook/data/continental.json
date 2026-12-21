@@ -95,7 +95,8 @@
     "image": "assets/images/continental/boiled-eggs.jpg",
     "description": "Perfectly boiled eggs with precise cooking times for soft, medium, or hard centers, ideal for breakfast or elegant brunch dishes.",
     "time": "15 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 eggs"
   },
   {
     "id": 310,
@@ -105,7 +106,8 @@
     "image": "assets/images/continental/classic-french-toast.jpg",
     "description": "Classic French Pain Perdu featuring buttery brioche soaked in rich vanilla custard and pan-fried until golden with a creamy interior.",
     "time": "25 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 311,
@@ -115,7 +117,8 @@
     "image": "assets/images/continental/hash-brown-potato.jpg",
     "description": "Golden, crispy hash browns with a tender potato center, prepared using professional techniques for maximum crunch and flavor.",
     "time": "35 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 hash-brown patties"
   },
   {
     "id": 312,
@@ -125,7 +128,8 @@
     "image": "assets/images/continental/grilled-chicken-&-avocado-club-sandwich.jpg",
     "description": "A premium grilled chicken and avocado club sandwich layered with fresh vegetables, artisan bread, and creamy garlic aioli.",
     "time": "35 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "2 servings"
   },
   {
     "id": 313,
@@ -135,7 +139,8 @@
     "image": "assets/images/continental/club-sandwich.jpg",
     "description": "A classic triple-layer club sandwich filled with grilled chicken, crispy bacon, fresh vegetables, and creamy mayonnaise.",
     "time": "20 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "1 triple-decker sandwich"
   },
   {
     "id": 314,
@@ -145,7 +150,8 @@
     "image": "assets/images/continental/hamburger.jpg",
     "description": "A gourmet hamburger featuring a juicy handcrafted beef patty, brioche bun, aged cheese, and fresh premium toppings.",
     "time": "35 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 burgers"
   },
   {
     "id": 315,
@@ -155,7 +161,8 @@
     "image": "assets/images/continental/classic-hamburger.jpg",
     "description": "A classic beef hamburger served on toasted brioche with melted cheese, crispy bacon, caramelized onions, and homemade aioli.",
     "time": "35 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 burgers"
   },
   {
     "id": 316,
@@ -165,7 +172,8 @@
     "image": "assets/images/continental/pan-seared-seabass-with-lemon-butter-sauce.jpg",
     "description": "Pan-seared seabass with crisp golden skin, served alongside a silky lemon butter sauce for an elegant restaurant-quality seafood dish.",
     "time": "30 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "2 servings"
   },
   {
     "id": 317,
