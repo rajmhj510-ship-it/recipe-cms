@@ -1,9 +1,11 @@
 {
   "id": 207,
   "title": "Sichuan Chicken Chili",
+  "description": "Sichuan chicken chili features bite-sized chicken pieces fried until crisp, then tossed with dried red chilies, Sichuan peppercorns, garlic, ginger and scallion. The result is fragrant, spicy and gently numbing, with optional peanuts or sesame for garnish.",
   "category": "Chinese",
   "time": "30–40 min",
   "difficulty": "Medium",
+  "servings": "2 servings",
   "image": "assets/images/chinese/sichuan-chicken-chili.jpg",
   "ingredients": [
     {
@@ -73,7 +75,5 @@
     "Serve immediately on a hot plate.",
     "Not all chilies are meant to be eaten — traditionally, you pick the chicken out from the chili bed.",
     "Best with steamed white rice or Sichuan-style cold noodles."
-  ],
-  "description": "Sichuan chicken chili features bite-sized chicken pieces fried until crisp, then tossed with dried red chilies, Sichuan peppercorns, garlic, ginger and scallion. The result is fragrant, spicy and gently numbing, with optional peanuts or sesame for garnish.",
-  "servings": "2 servings"
+  ]
 }
