@@ -33,7 +33,7 @@ The automated editorial audit originally identified 43 recipes without supplied 
 
 - [Arabic yield review](arabic-cookbook-yield-review-2026-12-21.md): 11 records.
 - [Chinese editorial audit](chinese-cookbook-editorial-audit-2026-12-21.md): 1 record.
-- [Indian yield review](indian-cookbook-yield-review-2026-12-21.md): 24 records.
+- [Indian yield review](indian-cookbook-yield-review-2026-12-21.md): 21 records remain without supplied yields after rechecking three records that now carry explicit yield labels.
 - [Nepali editorial audit](nepali-cookbook-editorial-audit-2026-12-21.md): 7 records.
 
 Total currently unresolved: 40 records. No servings were added without an explicit recipe yield or reliable supporting source.
