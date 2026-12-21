@@ -23,6 +23,8 @@ These are targeted content checks, not full publication approvals:
 
 The remaining cuisines still require comparable recipe-by-recipe method, quantity, yield, timing, authenticity, and safety review.
 
+- **Mexican focused second pass completed (25/25):** The final 7 records—Nachos with Roasted Tomato Salsa Roja, Paneer Enchiladas, Salsa Roja, Salsa Verde, Quick Mexican Crema, Spicy Black Beans with Tortilla Chips, and Homemade Tortilla Chips—were rechecked for ingredient/method alignment, optional ingredients, timing, and storage. Clarified optional sour cream/yogurt and white pepper in the relevant records. Together with the preceding Mexican batches, all 25 Mexican recipe JSONs now have a second focused consistency pass; this is not source-backed authenticity or publication approval.
+
 - **Mexican focused second pass (6 additional records):** Rechecked Mexican Chopped Salad, Mexican Street Corn Salad, Mexican Rice, Mushroom Burrito, Mushroom Tostadas, and Nachos with Roasted Corn Salsa. Corrected the optional extra chilli powder in Mexican Street Corn Salad. No other clear defect justified a change in this batch. Optional ingredients and method alignment were checked across all six.
 
 - **Mexican focused second pass (6 records):** Rechecked Chicken Enchiladas, Chicken Fajitas, Chicken Quesadillas, Chicken Tacos, Chimichangas, and Classic Loaded Nachos. Found a significant method omission in Entomatado de Pollo during the follow-up cross-check: the canned-crushed-tomato alternative was not actually added to the blender after skipping the charring step. Corrected that branch and clarified optional cilantro in Chicken Quesadillas. This pass also rechecked the earlier Entomatado correction for both tomato options.
