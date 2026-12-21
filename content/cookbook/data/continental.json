@@ -799,7 +799,8 @@
     "image": "assets/images/continental/cream-of-mushroom-soup.jpg",
     "description": "A smooth and creamy mushroom soup prepared with sautéed mushrooms, herbs, stock, and fresh cream.",
     "time": "35 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 378,
@@ -809,7 +810,8 @@
     "image": "assets/images/continental/egg-mayonnaise.jpg",
     "description": "Perfectly cooked eggs served with silky homemade mayonnaise, capers, herbs, and elegant continental garnishes.",
     "time": "30 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 379,
@@ -819,7 +821,8 @@
     "image": "assets/images/continental/chicken-soup.jpg",
     "description": "A comforting European-style chicken soup prepared with clarified homemade stock, tender chicken, vegetables, and fresh herbs.",
     "time": "1 hr 35 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 servings"
   },
   {
     "id": 380,
@@ -829,7 +832,8 @@
     "image": "assets/images/continental/chicken-a-la-kiev.jpg",
     "description": "Classic breaded chicken breast filled with garlic-herb butter that melts into a rich, flavorful center when sliced.",
     "time": "1 hr 5 min",
-    "difficulty": "Hard"
+    "difficulty": "Hard",
+    "servings": "4 servings"
   },
   {
     "id": 381,
@@ -839,7 +843,8 @@
     "image": "assets/images/continental/niçoise-salad.jpg",
     "description": "A classic French salad featuring seared tuna, potatoes, green beans, olives, eggs, tomatoes, and a Dijon vinaigrette.",
     "time": "35 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "2 servings"
   },
   {
     "id": 382,
@@ -849,7 +854,8 @@
     "image": "assets/images/continental/crispy-chicken-strips-with-garlic-herb-aioli.jpg",
     "description": "Golden crispy chicken strips served with a creamy roasted garlic and herb aioli for a restaurant-style appetizer or main.",
     "time": "2 hr 45 min, including 2 hr marinating",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 servings"
   },
   {
     "id": 383,
@@ -859,7 +865,8 @@
     "image": "assets/images/continental/waffle.jpg",
     "description": "Light, fluffy, and crisp homemade waffles served with classic toppings like maple syrup, berries, whipped cream, or chocolate sauce.",
     "time": "30 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "6–8 waffles"
   },
   {
     "id": 384,
@@ -869,7 +876,8 @@
     "image": "assets/images/continental/bouquet-garni.jpg",
     "description": "A classic bundle of fresh herbs used to infuse stocks, soups, sauces, and stews with delicate aromatic flavor in French cuisine.",
     "time": "5 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "1 herb bundle"
   },
   {
     "id": 385,
