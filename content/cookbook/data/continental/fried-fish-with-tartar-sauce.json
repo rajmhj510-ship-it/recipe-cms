@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "50 min",
   "difficulty": "Medium",
+  "servings": "4 servings",
   "image": "assets/images/continental/fried-fish-with-tartar-sauce.jpg",
   "ingredients": [
     {
@@ -101,6 +102,5 @@
     "Pat the fish dry before dusting so the batter adheres evenly.",
     "Do not overcrowd the fryer; small batches help maintain oil temperature.",
     "Use a thermometer to confirm the fish reaches 63°C (145°F) at its thickest point."
-  ],
-  "servings": "4 servings"
+  ]
 }
