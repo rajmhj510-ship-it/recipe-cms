@@ -5,6 +5,7 @@
   "category": "Indian",
   "time": "25 min",
   "difficulty": "Easy",
+  "servings": "4–6 servings",
   "image": "assets/images/indian/yellow-gravy.jpg",
   "ingredients": [
     {
@@ -92,6 +93,5 @@
     "Besan needs to be cooked well to avoid the raw taste; keep the heat low to medium to prevent burning.",
     "You can add vegetables like potatoes, peas, or cauliflower to make a vegetable curry.",
     "For a richer flavor, substitute some oil with ghee."
-  ],
-  "servings": "4–6 servings"
+  ]
 }
