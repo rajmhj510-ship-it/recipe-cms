@@ -5,6 +5,7 @@
   "category": "Arabic",
   "time": "2 hr 30 min",
   "difficulty": "Medium",
+  "servings": "8–10 pitas",
   "image": "assets/images/arabic/pita-bread.jpg",
   "ingredients": [
     {
@@ -83,6 +84,5 @@
     "High heat and a baking stone create instant steam, essential for puffing.",
     "Don't over-flour the surface—too much flour prevents puffing.",
     "Serve fresh; pita loses pocket structure over time."
-  ],
-  "servings": "8–10 pitas"
+  ]
 }
