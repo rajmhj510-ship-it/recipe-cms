@@ -1,11 +1,12 @@
 {
   "id": 409,
   "title": "Aloo Chaat",
+  "description": "Aloo chaat is a North Indian-style snack of crisp, spiced potato cubes tossed with onion, tomato, herbs and tangy chutneys. This version adds optional yogurt for a creamy Delhi-style variation and is finished with sev and pomegranate. Assemble just before serving to preserve the contrast between crisp potatoes and fresh toppings.",
   "category": "Indian",
-  "image": "assets/images/indian/aloo-chaat.jpg",
   "time": "30 min",
   "difficulty": "Easy",
   "servings": 4,
+  "image": "assets/images/indian/aloo-chaat.jpg",
   "ingredients": [
     {
       "title": "For the Potatoes",
@@ -75,6 +76,5 @@
     "Keep the chutneys, yogurt and crisp toppings separate until just before serving.",
     "The chutneys and chaat masala vary in saltiness; taste before adding the final salt.",
     "For a vegan version, use oil instead of ghee and omit the yogurt."
-  ],
-  "description": "Aloo chaat is a North Indian-style snack of crisp, spiced potato cubes tossed with onion, tomato, herbs and tangy chutneys. This version adds optional yogurt for a creamy Delhi-style variation and is finished with sev and pomegranate. Assemble just before serving to preserve the contrast between crisp potatoes and fresh toppings."
+  ]
 }
