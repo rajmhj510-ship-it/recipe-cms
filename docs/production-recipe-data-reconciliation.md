@@ -52,11 +52,33 @@ No production data was changed during this cross-check. Do not automatically rea
 
 ## Interrupted production import incident
 
-During the 2026-12-21 production deployment attempt for commit `fc3059c`, the build's production migration step started the cookbook importer with `--apply`. The deployment was canceled after a read-only check showed source-ID/title conflicts. A follow-up read-only query found 14 recipe rows with `updatedAt` timestamps during that build window. Their currently linked source records have different titles from the database recipes, including Aloo Chop / Paneer Tikka, Aloo Dum / Paneer Butter Masala, Bread Pakoda / Pakoda (Onion Base), Chicken Curry / Fish Amritsari, Chicken Tikka / Seekh Kebab, Dal Tadka / Matar Paneer, Hyderabadi Dum Biryani / Special Masala Fish Curry, Kadai Mushroom / Chicken Biryani, Kori Gassi / Fish Curry, and Pork Vindaloo / Idli.
+During the 2026-12-21 production deployment attempt for commit `fc3059c`, the build's production migration step started the cookbook importer with `--apply`. The deployment was canceled after a read-only check showed source-ID/title conflicts.
 
-After cancellation, the database still reported 428 rows, 220 non-null `githubId` values, and 208 null `githubId` values. The importer may have changed image, serving, yield, or estimated timing fields on the 14 touched rows; the prior field values were not captured in this session, so no restoration has been attempted. Treat these 14 rows as requiring recovery/review from a reliable pre-deployment snapshot before further production imports.
+A Neon point-in-time branch was created from production at `2026-12-21T04:36:10Z`, before the importer ran:
+- Branch: `pre-import-snapshot-2026-12-21`
+- Branch ID: `br-odd-sunset-awdr1hl4`
+- Parent production branch: `br-wispy-breeze-awbseixd`
 
-The importer now stops and reports a manual-review conflict when an existing source-ID match has a different case-insensitive title. This guard is covered by the importer integration test. Production cookbook imports are also disabled by default during deployment; they require the explicit Vercel environment setting `ENABLE_PRODUCTION_COOKBOOK_IMPORT=true` after identity review. Future production builds therefore run migrations without automatically applying recipe imports unless that opt-in is deliberately enabled. The deployment attempt was canceled; the previous ready production deployment remains the active release.
+A read-only full-row comparison against that snapshot found 14 recipe rows whose `updatedAt` changed during the import window. Ten rows had their image and image path replaced with assets belonging to another recipe:
+
+| Database row | Recipe | Pre-import image | Post-import image |
+| ---: | --- | --- | --- |
+| 49 | Aloo Chop | `paneer-tikka.jpg` | `aloo-chop.jpg` |
+| 50 | Aloo Dum | `paneer-butter-masala.jpg` | `aloo-dum.jpg` |
+| 60 | Bread Pakoda | `pakoda-onion-base.jpg` | `bread-pakoda.jpg` |
+| 62 | Chana Masala | `palak-paneer.jpg` | `chana-masala.jpg` |
+| 73 | Chicken Tikka | `seekh-kebab.jpg` | `chicken-tikka.jpg` |
+| 79 | Dahi Aloo | `vegetable-korma.jpg` | `dahi-aloo.jpg` |
+| 80 | Dal Tadka | `matar-paneer.jpg` | `dal-tadka.jpg` |
+| 90 | Hyderabadi Dum Biryani (Chicken) | `special-fish-curry.jpg` | `hyderabadi-dum-biryani.jpg` |
+| 98 | Kori Gassi (Mangalorean Chicken Curry) | `kori-gassi.jpg` | `fish-curry.jpg` |
+| 115 | Pork Vindaloo | `pork-vindaloo.jpg` | `idli.jpg` |
+
+The other four touched rows (IDs 52, 67, 72, and 93) had only their `updatedAt` changed; no other column differed in the full-row comparison. The comparison found no changes to serving, yield, or timing values on these 14 rows.
+
+After cancellation, production still reported 428 rows, 220 non-null `githubId` values, and 208 null `githubId` values. The point-in-time branch preserves the exact pre-import values for recovery. No production restoration has been run yet.
+
+The importer now stops and reports a manual-review conflict when an existing source-ID match has a different case-insensitive title, and also skips slug/title matches whose existing `githubId` belongs to a different source record. Both safeguards are covered by integration tests. Production cookbook imports are disabled by default during deployment; they require the explicit Vercel environment setting `ENABLE_PRODUCTION_COOKBOOK_IMPORT=true` after identity review. Future production builds therefore run migrations without automatically applying recipe imports unless that opt-in is deliberately enabled. The deployment attempt was canceled; the previous ready production deployment remains the active release.
 
 ## Sitemap consistency
 
