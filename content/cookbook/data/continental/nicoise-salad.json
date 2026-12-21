@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Medium",
+  "servings": "2 servings",
   "image": "assets/images/continental/niçoise-salad.jpg",
   "ingredients": [
     {
@@ -80,6 +81,5 @@
     "Cook the potatoes until tender but still holding their shape.",
     "Cool the eggs promptly in an ice bath before peeling.",
     "Use cooked tuna rather than raw or rare fish for a lower-risk preparation, especially when serving children, pregnant people, older adults, or anyone with a weakened immune system."
-  ],
-  "servings": "2 servings"
+  ]
 }
