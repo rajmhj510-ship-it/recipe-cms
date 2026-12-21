@@ -1,11 +1,67 @@
 {
-  "id":"921","title":"Italian Herb Seasoning","description":"A versatile dried-herb blend inspired by the herbs commonly used in Italian cooking. Mix oregano, basil, thyme, marjoram, rosemary, and sage for an easy seasoning for tomato sauces, pizza, roasted vegetables, marinades, and dressings.","category":"Italian","time":"5 min","difficulty":"Easy","image":"assets/images/italian/italian-seasoning.jpg",
-  "ingredients":[{"title":"For the Herb Blend","items":["10 g dried oregano","8 g dried basil","6 g dried thyme","5 g dried marjoram","4 g dried rosemary, lightly crushed","3 g dried sage, crumbled","2 g dried savory, optional","½ tsp crushed red pepper flakes, optional","½ tsp garlic granules, optional"]}],
-  "instruction":[
-    {"title":"Prepare the Herbs","steps":["Check that all herbs are completely dry and free of moisture.","Rub the rosemary and sage gently between your fingers to break larger pieces into smaller flakes."]},
-    {"title":"Mix the Seasoning","steps":["Combine the oregano, basil, thyme, marjoram, rosemary, sage, and savory if using in a clean, dry bowl.","Add the red pepper flakes and garlic granules if desired.","Mix thoroughly so the herbs are evenly distributed."]},
-    {"title":"Store","steps":["Transfer to a clean, dry, airtight jar.","Label with the preparation date and store in a cool, dark cupboard away from heat and moisture.","The blend can be used immediately; resting it is not required."]}
+  "id": "921",
+  "title": "Italian Herb Seasoning",
+  "description": "A versatile dried-herb blend inspired by the herbs commonly used in Italian cooking. Mix oregano, basil, thyme, marjoram, rosemary, and sage for an easy seasoning for tomato sauces, pizza, roasted vegetables, marinades, and dressings.",
+  "category": "Italian",
+  "time": "5 min",
+  "difficulty": "Easy",
+  "image": "assets/images/italian/italian-seasoning.jpg",
+  "ingredients": [
+    {
+      "title": "For the Herb Blend",
+      "items": [
+        "10 g dried oregano",
+        "8 g dried basil",
+        "6 g dried thyme",
+        "5 g dried marjoram",
+        "4 g dried rosemary, lightly crushed",
+        "3 g dried sage, crumbled",
+        "2 g dried savory, optional",
+        "½ tsp crushed red pepper flakes, optional",
+        "½ tsp garlic granules, optional"
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"How to Use the Blend","items":["Add to tomato sauce, pizza sauce, or pasta dishes.","Sprinkle over roasted vegetables or potatoes before baking.","Mix with olive oil and lemon juice for a quick marinade or dressing.","Use with chicken, pork, fish, or grilled vegetables."]},
-  "chefTips":["Use dried herbs that are fragrant and within their best-flavour period.","Crush rosemary and sage lightly so they distribute more evenly.","Add a small amount first and adjust to taste; dried herbs can become dominant if overused.","For tomato sauces and seafood, add earlier in cooking so the dried herbs have time to soften.","For a brighter finish, add fresh basil or parsley just before serving."]
+  "instruction": [
+    {
+      "title": "Prepare the Herbs",
+      "steps": [
+        "Check that all herbs are completely dry and free of moisture.",
+        "Rub the rosemary and sage gently between your fingers to break larger pieces into smaller flakes."
+      ]
+    },
+    {
+      "title": "Mix the Seasoning",
+      "steps": [
+        "Combine the oregano, basil, thyme, marjoram, rosemary, sage, and savory if using in a clean, dry bowl.",
+        "Add the red pepper flakes and garlic granules if desired.",
+        "Mix thoroughly so the herbs are evenly distributed."
+      ]
+    },
+    {
+      "title": "Store",
+      "steps": [
+        "Transfer to a clean, dry, airtight jar.",
+        "Label with the preparation date and store in a cool, dark cupboard away from heat and moisture.",
+        "The blend can be used immediately; resting it is not required."
+      ]
+    }
+  ],
+  "servingSuggestions": {
+    "title": "How to Use the Blend",
+    "items": [
+      "Add to tomato sauce, pizza sauce, or pasta dishes.",
+      "Sprinkle over roasted vegetables or potatoes before baking.",
+      "Mix with olive oil and lemon juice for a quick marinade or dressing.",
+      "Use with chicken, pork, fish, or grilled vegetables."
+    ]
+  },
+  "chefTips": [
+    "Use dried herbs that are fragrant and within their best-flavour period.",
+    "Crush rosemary and sage lightly so they distribute more evenly.",
+    "Add a small amount first and adjust to taste; dried herbs can become dominant if overused.",
+    "For tomato sauces and seafood, add earlier in cooking so the dried herbs have time to soften.",
+    "For a brighter finish, add fresh basil or parsley just before serving."
+  ],
+  "yield": "About ½ cup"
 }
