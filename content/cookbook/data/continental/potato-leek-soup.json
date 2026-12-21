@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "3 hr, including chilling",
   "difficulty": "Easy",
+  "servings": "4–6 servings",
   "image": "assets/images/continental/potato-&-leek-soup.jpg",
   "ingredients": [
     {
@@ -89,6 +90,5 @@
     "Blend only until smooth; overworking potatoes can create a gluey texture.",
     "Cool promptly and keep refrigerated at 4°C (40°F) or below until serving.",
     "This is a chilled soup; do not leave it at room temperature for more than 2 hours."
-  ],
-  "servings": "4–6 servings"
+  ]
 }
