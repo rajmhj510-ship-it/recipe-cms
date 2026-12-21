@@ -5,6 +5,7 @@
   "category": "Mexican",
   "time": "75 min",
   "difficulty": "Medium",
+  "servings": "4 servings (3 enchiladas per serving)",
   "image": "assets/images/mexican/chicken-enchiladas.jpg",
   "ingredients": [
     {
@@ -103,6 +104,5 @@
     "Soften corn tortillas before filling so they roll without cracking.",
     "Use Oaxaca or Chihuahua cheese for a good melt.",
     "Cook chicken to 74°C (165°F) and keep raw chicken utensils separate from ready-to-eat toppings."
-  ],
-  "servings": "4 servings (3 enchiladas per serving)"
+  ]
 }
