@@ -175,18 +175,18 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 ## Indian (126)
 
 - [ ] `advanced-kitchen-king-masala`
-- [ ] `aloo-chaat`
+- [x] `aloo-chaat` — reviewed 2026-12-21
 - [x] `aloo-chop` — reviewed 2026-12-18
 - [x] `aloo-dum` — reviewed 2026-12-18
-- [ ] `aloo-gobi`
+- [x] `aloo-gobi` — reviewed 2026-12-21
 - [x] `aloo-matar-bhaji` — reviewed 2026-12-18
-- [ ] `aloo-paratha`
-- [ ] `aloo-tikki`
-- [ ] `badam-barfi`
+- [x] `aloo-paratha` — reviewed 2026-12-21
+- [x] `aloo-tikki` — reviewed 2026-12-21
+- [x] `badam-barfi` — reviewed 2026-12-21
 - [x] `baingan-bharta` — reviewed 2026-12-18
-- [ ] `balushahi`
-- [ ] `bengali-chenna-rasgulla`
-- [ ] `besan-barfi`
+- [x] `balushahi` — reviewed 2026-12-21
+- [x] `bengali-chenna-rasgulla` — reviewed 2026-12-21
+- [x] `besan-barfi` — reviewed 2026-12-21
 - [ ] `bhature`
 - [ ] `boondi-raita`
 - [ ] `bread-pakoda`
