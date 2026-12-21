@@ -37,6 +37,19 @@ The importer now tries an exact case-insensitive title match after source-ID and
 
 This snapshot was read-only. No production recipe rows, categories, or source IDs were changed during the comparison.
 
+## Exact-title identity cross-check
+
+A second read-only comparison on 2026-12-21 compared all 428 production rows with the 363 current source records using case-insensitive, trimmed exact titles:
+
+- 160 unlinked database rows have exactly one matching source title.
+- 29 of those source IDs are already assigned to another database row. In 28 cases, the already-linked row has a different title; one is a duplicate row with the same title.
+- 131 unlinked rows match a source ID that is not currently linked. These represent 122 distinct source IDs because nine source IDs each match two legacy database rows with duplicate titles.
+- 48 unlinked rows have no exact-title match in the current source index.
+
+These are identity-review findings, not authorization to link or delete records. In particular, the importer currently gives an existing `githubId` match priority over title matching. The 28 different-title source-ID conflicts therefore need investigation before a production import is used to refresh images, serving metadata, or estimated timings for those records. The nine duplicate-title pairs also require canonical-record review; the importer correctly skips ambiguous title-only matches.
+
+No production data was changed during this cross-check. Do not automatically reassign existing source IDs, merge duplicate rows, or delete unmatched rows based only on these counts.
+
 ## Sitemap consistency
 
 The public recipe collection and sitemap now share the same canonical selector. It normalizes recipe titles and prefers a GitHub-linked record when duplicate titles exist. This removes sitemap URLs for duplicate records hidden from the public collection.
