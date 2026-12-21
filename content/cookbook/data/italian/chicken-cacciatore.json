@@ -5,6 +5,7 @@
   "category": "Italian",
   "time": "1 hr 20 min",
   "difficulty": "Medium",
+  "servings": "4 servings",
   "image": "assets/images/italian/chicken-cacciatore.jpg",
   "ingredients": [
     {
@@ -104,6 +105,5 @@
     "Sear skin-side down first and avoid crowding the pan.",
     "Braise gently and verify 74°C (165°F) in the thickest part of the chicken.",
     "If the sauce tastes too acidic, simmer a little longer before considering a small pinch of sugar."
-  ],
-  "servings": "4 servings"
+  ]
 }
