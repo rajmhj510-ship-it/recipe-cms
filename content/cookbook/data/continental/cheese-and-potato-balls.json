@@ -34,7 +34,7 @@
     {
       "title": "For Frying and Serving",
       "items": [
-        "Neutral oil, for deep-frying",
+        "About 1 L neutral oil, or enough to safely deep-fry the balls in the chosen pot",
         "Fresh parsley or chives, chopped, for garnish",
         "Marinara sauce or another preferred dipping sauce"
       ]
@@ -96,5 +96,6 @@
     "Seal the mozzarella completely inside each ball to reduce leaks in the hot oil.",
     "Keep the oil near 175°C (350°F) and fry in batches. Oil that is too cool makes the coating greasy; oil that is too hot can brown the outside before the centre heats.",
     "If preparing ahead, freeze the shaped, uncoated balls on a tray and transfer them to a covered container. Thaw overnight in the refrigerator before breading and frying."
-  ]
+  ],
+  "servings": "about 20–24 balls"
 }
