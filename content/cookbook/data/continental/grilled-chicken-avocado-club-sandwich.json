@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Medium",
+  "servings": "2 servings",
   "image": "assets/images/continental/grilled-chicken-&-avocado-club-sandwich.jpg",
   "ingredients": [
     {
@@ -83,6 +84,5 @@
     "Toast the bread lightly so it supports the filling without becoming too hard.",
     "Add avocado just before assembly and use a little lemon juice to slow browning.",
     "Keep the sandwich layers balanced and avoid overfilling so it cuts neatly."
-  ],
-  "servings": "2 servings"
+  ]
 }
