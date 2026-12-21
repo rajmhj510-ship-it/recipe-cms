@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "3 hr, including 2 hr marinating",
   "difficulty": "Easy",
+  "servings": "4 servings",
   "image": "assets/images/continental/cilantro-yogurt-chicken.jpg",
   "ingredients": [
     {
@@ -89,6 +90,5 @@
     "Marinate in the refrigerator and keep the raw-chicken marinade separate from the serving sauce.",
     "Chicken breast can dry out more quickly than thighs; use a thermometer and remove it as soon as it reaches 74°C (165°F).",
     "Reserve some fresh cilantro for the sauce rather than cooking all the herbs in the marinade."
-  ],
-  "servings": "4 servings"
+  ]
 }
