@@ -352,14 +352,14 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `guacamole` — reviewed 2026-12-21
 - [x] `mexican-chicken-salad` — reviewed 2026-12-21
 - [x] `mexican-chopped-salad` — reviewed 2026-12-21
-- [ ] `mexican-corn-salad`
-- [ ] `mexican-rice`
-- [ ] `mushroom-burrito`
-- [ ] `mushroom-tostadas`
-- [ ] `nachos-with-corn-salsa`
-- [ ] `nachos-with-fresh-tomato-salsa`
-- [ ] `paneer-enchiladas`
-- [ ] `salsa-roja`
+- [x] `mexican-corn-salad` — reviewed 2026-12-21
+- [x] `mexican-rice` — reviewed 2026-12-21
+- [x] `mushroom-burrito` — reviewed 2026-12-21
+- [x] `mushroom-tostadas` — reviewed 2026-12-21
+- [x] `nachos-with-corn-salsa` — reviewed 2026-12-21
+- [x] `nachos-with-fresh-tomato-salsa` — reviewed 2026-12-21
+- [x] `paneer-enchiladas` — reviewed 2026-12-21
+- [x] `salsa-roja` — reviewed 2026-12-21
 - [ ] `salsa-verde`
 - [ ] `sour-cream`
 - [ ] `spicy-beans-with-tortilla-chips`
