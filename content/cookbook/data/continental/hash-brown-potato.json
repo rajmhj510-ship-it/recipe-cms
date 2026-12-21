@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Easy",
+  "servings": "4 hash-brown patties",
   "image": "assets/images/continental/hash-brown-potato.jpg",
   "ingredients": [
     {
@@ -66,6 +67,5 @@
     "Avoid adding egg or flour unless you specifically want a firmer, bound potato cake.",
     "Do not crowd the pan. Cook in batches if necessary so the oil temperature stays steady.",
     "Turn only once the first side has formed a firm golden crust."
-  ],
-  "servings": "4 hash-brown patties"
+  ]
 }
