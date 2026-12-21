@@ -1,15 +1,87 @@
 {
-  "id":"319","title":"Roasted White Fish with Orange-Ginger Butter Sauce","description":"Oven-roasted white fish is finished with a bright orange and ginger butter sauce. The quick pan sauce is reduced until fragrant and lightly glossy, giving a simple citrus contrast to the delicate fish.","category":"Continental","time":"40 min","difficulty":"Medium","image":"assets/images/continental/roasted-white-fish-with-orange-ginger-gel.jpg",
-  "ingredients":[
-    {"title":"For the Fish","items":["2 skinless white-fish fillets, such as cod, halibut, or seabass (about 150–180 g each)","1 tbsp olive oil","Salt and white pepper, to taste","2 sprigs fresh thyme or dill"]},
-    {"title":"For the Orange-Ginger Butter Sauce","items":["200 ml freshly squeezed orange juice, strained","1 tsp finely grated orange zest","10 g fresh ginger, finely grated","1 tbsp dry white wine or water","1 tsp honey, optional","40 g cold unsalted butter, cubed","1 tsp lemon juice, to taste","A pinch of salt"]},
-    {"title":"For Serving","items":["Seasonal vegetables, such as asparagus or baby carrots","Cauliflower purée or saffron rice, optional","Fresh herbs or orange segments, for garnish"]}
+  "id": "319",
+  "title": "Roasted White Fish with Orange-Ginger Butter Sauce",
+  "description": "Oven-roasted white fish is finished with a bright orange and ginger butter sauce. The quick pan sauce is reduced until fragrant and lightly glossy, giving a simple citrus contrast to the delicate fish.",
+  "category": "Continental",
+  "time": "40 min",
+  "difficulty": "Medium",
+  "image": "assets/images/continental/roasted-white-fish-with-orange-ginger-gel.jpg",
+  "ingredients": [
+    {
+      "title": "For the Fish",
+      "items": [
+        "2 skinless white-fish fillets, such as cod, halibut, or seabass (about 150–180 g each)",
+        "1 tbsp olive oil",
+        "Salt and white pepper, to taste",
+        "2 sprigs fresh thyme or dill"
+      ]
+    },
+    {
+      "title": "For the Orange-Ginger Butter Sauce",
+      "items": [
+        "200 ml freshly squeezed orange juice, strained",
+        "1 tsp finely grated orange zest",
+        "10 g fresh ginger, finely grated",
+        "1 tbsp dry white wine or water",
+        "1 tsp honey, optional",
+        "40 g cold unsalted butter, cubed",
+        "1 tsp lemon juice, to taste",
+        "A pinch of salt"
+      ]
+    },
+    {
+      "title": "For Serving",
+      "items": [
+        "Seasonal vegetables, such as asparagus or baby carrots",
+        "Cauliflower purée or saffron rice, optional",
+        "Fresh herbs or orange segments, for garnish"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Prepare the Fish","steps":["Heat the oven to 190°C (375°F).","Pat the fish dry and season both sides lightly with salt and white pepper.","Heat the olive oil in an oven-safe skillet over medium heat. Sear the fish presentation-side down for 1–2 minutes to develop light colour.","Turn carefully, add the thyme or dill, and transfer the skillet to the oven.","Roast for about 5–8 minutes depending on thickness. Check the thickest part; fish should reach 63°C (145°F), turn opaque, and flake easily. Rest briefly."]},
-    {"title":"Make the Orange-Ginger Butter Sauce","steps":["While the fish cooks, combine the orange juice, zest, ginger, white wine or water, and honey if using in a small saucepan.","Simmer gently until reduced by about half and the flavour is concentrated.","Strain if you prefer a smooth sauce. Return the liquid to low heat.","Remove from the heat and whisk in the cold butter a few cubes at a time until glossy.","Season with a pinch of salt and lemon juice to balance the sweetness. Keep warm without boiling."]},
-    {"title":"Plate and Serve","steps":["Place the fish on warm plates.","Spoon the orange-ginger butter sauce around the fish rather than over crisped surfaces.","Arrange seasonal vegetables and cauliflower purée or saffron rice alongside.","Finish with fresh herbs or a few orange segments and serve immediately."]}
+  "instruction": [
+    {
+      "title": "Prepare the Fish",
+      "steps": [
+        "Heat the oven to 190°C (375°F).",
+        "Pat the fish dry and season both sides lightly with salt and white pepper.",
+        "Heat the olive oil in an oven-safe skillet over medium heat. Sear the fish presentation-side down for 1–2 minutes to develop light colour.",
+        "Turn carefully, add the thyme or dill, and transfer the skillet to the oven.",
+        "Roast for about 5–8 minutes depending on thickness. Check the thickest part; fish should reach 63°C (145°F), turn opaque, and flake easily. Rest briefly."
+      ]
+    },
+    {
+      "title": "Make the Orange-Ginger Butter Sauce",
+      "steps": [
+        "While the fish cooks, combine the orange juice, zest, ginger, white wine or water, and honey if using in a small saucepan.",
+        "Simmer gently until reduced by about half and the flavour is concentrated.",
+        "Strain if you prefer a smooth sauce. Return the liquid to low heat.",
+        "Remove from the heat and whisk in the cold butter a few cubes at a time until glossy.",
+        "Season with a pinch of salt and lemon juice to balance the sweetness. Keep warm without boiling."
+      ]
+    },
+    {
+      "title": "Plate and Serve",
+      "steps": [
+        "Place the fish on warm plates.",
+        "Spoon the orange-ginger butter sauce around the fish rather than over crisped surfaces.",
+        "Arrange seasonal vegetables and cauliflower purée or saffron rice alongside.",
+        "Finish with fresh herbs or a few orange segments and serve immediately."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve with cauliflower purée or saffron rice.","Pair with butter-glazed asparagus, baby carrots, or green beans.","A crisp Sauvignon Blanc or Albariño complements the citrus sauce."]},
-  "chefTips":["Pat the fish dry before searing or roasting for better texture.","Use a thermometer to confirm 63°C (145°F) in the thickest part of the fish.","Reduce the orange juice before adding butter so the sauce is flavourful rather than watery.","Whisk in cold butter off the heat and do not boil the finished sauce."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with cauliflower purée or saffron rice.",
+      "Pair with butter-glazed asparagus, baby carrots, or green beans.",
+      "A crisp Sauvignon Blanc or Albariño complements the citrus sauce."
+    ]
+  },
+  "chefTips": [
+    "Pat the fish dry before searing or roasting for better texture.",
+    "Use a thermometer to confirm 63°C (145°F) in the thickest part of the fish.",
+    "Reduce the orange juice before adding butter so the sauce is flavourful rather than watery.",
+    "Whisk in cold butter off the heat and do not boil the finished sauce."
+  ],
+  "yield": "2 servings"
 }
