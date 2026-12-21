@@ -1,11 +1,12 @@
 {
   "id": 475,
   "title": "Baingan Bharta",
+  "description": "Baingan Bharta is a smoky North Indian eggplant dish made by roasting whole eggplants until soft, then mashing the flesh into a spiced onion-tomato masala with green chilies, ginger, garlic and coriander. Serve warm with roti, naan or rice.",
   "category": "Indian",
-  "image": "assets/images/indian/baingan-bharta.jpg",
   "time": "50 min",
   "difficulty": "Medium",
   "servings": 4,
+  "image": "assets/images/indian/baingan-bharta.jpg",
   "ingredients": [
     {
       "title": "For the Roasted Eggplant",
@@ -74,6 +75,5 @@
     "Texture: Mash the eggplant by hand rather than in a blender to maintain a fibrous, rustic texture.",
     "Flavor Depth: Slow-cook the tomato-onion masala until oil separates—it builds a rich, layered flavor.",
     "Optional Twist: A teaspoon of roasted cumin powder or smoked paprika can elevate the aroma for fine dining."
-  ],
-  "description": "Baingan Bharta is a smoky North Indian eggplant dish made by roasting whole eggplants until soft, then mashing the flesh into a spiced onion-tomato masala with green chilies, ginger, garlic and coriander. Serve warm with roti, naan or rice."
+  ]
 }
