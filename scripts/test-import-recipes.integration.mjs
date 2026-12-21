@@ -400,8 +400,9 @@ try {
 
   // A source ID linked to a different title is a conflict, not permission
   // to refresh another recipe's image or serving metadata.
+  rmSync(path.join(fixtureDir, "atomic-import-rollback-fixture.json"), { force: true });
   writeFileSync(
-    path.join(fixtureDir, "atomic-import-rollback-fixture.json"),
+    path.join(fixtureDir, "atomic-import-fixture-renamed.json"),
     JSON.stringify({ ...fixture, image: "assets/images/test/final-image.webp", title: "Atomic Import Fixture — Renamed" }, null, 2),
   );
   const renamedImport = runImporter(["--apply"]);
@@ -428,7 +429,45 @@ try {
     ["atomic-import-fixture-renamed"],
   );
   assert.equal(renamedSlug.rows[0].total, 0);
+  rmSync(path.join(fixtureDir, "atomic-import-fixture-renamed.json"), { force: true });
+  writeFileSync(
+    path.join(fixtureDir, "atomic-import-rollback-fixture.json"),
+    JSON.stringify(fixture, null, 2),
+  );
   console.log("PASS: source ID/title conflicts are skipped without changing recipe metadata or creating duplicates.");
+
+  // Editorial title suffixes are accepted when the stable JSON filename
+  // still matches the existing recipe slug.
+  const titleVariant = {
+    id: 900009,
+    title: "Legacy Title Variant",
+    category: "Test",
+    image: "assets/images/test/legacy-title-original.webp",
+    ingredients: [{ title: "Ingredients", items: ["1 test ingredient"] }],
+    instruction: [{ title: "Instructions", steps: ["Cook the test recipe."] }],
+  };
+  const titleVariantFile = path.join(fixtureDir, "legacy-title-variant.json");
+  writeFileSync(titleVariantFile, JSON.stringify(titleVariant, null, 2));
+  const titleVariantFirstImport = runImporter(["--apply"]);
+  assert.equal(titleVariantFirstImport.status, 0, titleVariantFirstImport.output);
+  writeFileSync(
+    titleVariantFile,
+    JSON.stringify({
+      ...titleVariant,
+      title: "Legacy Title Variant (Home Style)",
+      image: "assets/images/test/legacy-title-updated.webp",
+    }, null, 2),
+  );
+  const titleVariantSecondImport = runImporter(["--apply"]);
+  assert.equal(titleVariantSecondImport.status, 0, titleVariantSecondImport.output);
+  const titleVariantRows = await client.query(
+    'SELECT title, "imagePath" FROM "Recipe" WHERE "githubId" = $1',
+    [titleVariant.id],
+  );
+  assert.deepEqual(titleVariantRows.rows, [
+    { title: titleVariant.title, imagePath: "assets/images/test/legacy-title-updated.webp" },
+  ]);
+  console.log("PASS: stable source filenames allow legitimate editorial title variants without duplicate recipes.");
 
   // A slug match must not overwrite a row that already carries a
   // different GitHub source ID.
