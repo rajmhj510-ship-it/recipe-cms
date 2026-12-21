@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "30 min",
   "difficulty": "Easy",
+  "servings": "4 servings",
   "image": "assets/images/continental/cream-of-green-peas-soup.jpg",
   "ingredients": [
     {
@@ -76,6 +77,5 @@
     "Do not add baking soda to the soup. It can soften the peas excessively and affect flavour.",
     "For a lighter soup, replace some of the cream with milk or omit it.",
     "Blend in batches and follow the blender manufacturer's guidance for hot liquids."
-  ],
-  "servings": "4 servings"
+  ]
 }
