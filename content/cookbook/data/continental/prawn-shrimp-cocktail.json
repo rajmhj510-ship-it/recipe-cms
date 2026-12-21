@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "25 min, plus chilling",
   "difficulty": "Easy",
+  "servings": "4 servings",
   "image": "assets/images/continental/prawn-shrimp-cocktail.jpg",
   "ingredients": [
     {
@@ -91,6 +92,5 @@
     "Chill the prawns and serving glasses before assembly.",
     "Use good-quality mayonnaise or mayonnaise made with pasteurized eggs.",
     "Keep the finished cocktail refrigerated until serving and do not leave it at room temperature for more than 2 hours."
-  ],
-  "servings": "4 servings"
+  ]
 }
