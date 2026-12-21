@@ -5,6 +5,7 @@
   "category": "Indian",
   "time": "40 min",
   "difficulty": "Easy",
+  "servings": "4 servings",
   "image": "assets/images/indian/palak-paneer.jpg",
   "ingredients": [
     {
@@ -102,6 +103,5 @@
     "For a silky-smooth restaurant-style texture, blend the cooked onion-tomato masala before combining it with the spinach puree.",
     "Use soft, fresh paneer and avoid overcooking it so the cubes remain tender.",
     "Add lemon juice at the end to balance the richness of the gravy."
-  ],
-  "servings": "4 servings"
+  ]
 }
