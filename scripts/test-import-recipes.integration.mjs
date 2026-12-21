@@ -375,6 +375,29 @@ try {
   });
   console.log("PASS: repeat import skips existing recipe without duplicating rows.");
 
+  // Legacy rows matched by slug must be linked to their stable source ID.
+  await client.query(
+    'UPDATE "Recipe" SET "githubId" = NULL WHERE slug = $1',
+    ["atomic-import-rollback-fixture"],
+  );
+  const plannedSourceIdLink = runImporter();
+  assert.equal(plannedSourceIdLink.status, 0, plannedSourceIdLink.output);
+  assert.match(plannedSourceIdLink.output, /Source ID links planned: 1/);
+  const beforeSourceIdLink = await client.query(
+    'SELECT "githubId" FROM "Recipe" WHERE slug = $1',
+    ["atomic-import-rollback-fixture"],
+  );
+  assert.equal(beforeSourceIdLink.rows[0].githubId, null);
+  const appliedSourceIdLink = runImporter(["--apply"]);
+  assert.equal(appliedSourceIdLink.status, 0, appliedSourceIdLink.output);
+  assert.match(appliedSourceIdLink.output, /Existing source IDs linked: 1/);
+  const afterSourceIdLink = await client.query(
+    'SELECT "githubId" FROM "Recipe" WHERE slug = $1',
+    ["atomic-import-rollback-fixture"],
+  );
+  assert.equal(afterSourceIdLink.rows[0].githubId, fixture.id);
+  console.log("PASS: existing slug-matched recipes are linked to source IDs without changing editor content.");
+
   // A stable source ID must win over a changed title/slug; do not create a duplicate.
   writeFileSync(
     path.join(fixtureDir, "atomic-import-rollback-fixture.json"),
