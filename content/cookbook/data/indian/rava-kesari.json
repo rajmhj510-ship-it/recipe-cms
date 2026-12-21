@@ -28,7 +28,7 @@
     {
       "title": "Preparation",
       "steps": [
-        "Heat the water and optional milk together with the saffron until steaming. If using edible orange food coloring, add a small pinch now. Keep hot for adding to the roasted rava; do not allow the mixture to boil over.",
+        "Heat the water and optional ½ cup milk together until steaming. Keep the separately prepared saffron-infused 2 tbsp milk ready for the finishing stage. If using edible orange food coloring, add a small pinch to the hot liquid now. Keep hot for adding to the roasted rava; do not allow the mixture to boil over.",
         "Heat 2 tbsp ghee in a heavy-bottom pan, roast cashews until golden, then raisins until they puff. Remove and set aside."
       ]
     },
@@ -51,14 +51,7 @@
       "steps": [
         "Add sugar gradually, stirring constantly (the mixture will loosen and then thicken again).",
         "Add remaining ghee in stages, mixing until the kesari turns glossy and leaves the sides of the pan.",
-        "Stir in cardamom powder, fried cashews, and raisins."
-      ]
-    },
-    {
-      "title": "Plating Suggestion (Fine Dining Style)",
-      "steps": [
-        "Plate as individual saffron domes on banana leaf or a marble plate.",
-        "Serve warm with filter coffee or as part of a South Indian thali."
+        "Stir in the saffron-infused milk, cardamom powder, fried cashews, and raisins."
       ]
     }
   ],
@@ -68,5 +61,12 @@
     "Texture: Ensure the rava is roasted perfectly—no shortcuts. This prevents stickiness and ensures a melt-in-mouth feel.",
     "Aromatic Layering: Saffron + cardamom create a luxurious aroma. A drop of rose water can be added for a subtle floral note.",
     "Serving Style: Mold the kesari into small domes using a katori (bowl), garnish with 2 cashews on top, and brush lightly with melted ghee for shine."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Plate as individual saffron domes on banana leaf or a marble plate.",
+      "Serve warm with filter coffee or as part of a South Indian thali."
+    ]
+  }
 }
