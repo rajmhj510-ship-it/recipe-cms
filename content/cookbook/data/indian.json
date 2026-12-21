@@ -533,7 +533,8 @@
     "image": "assets/images/indian/churmaladoo.jpg",
     "time": "1 hr 30 min",
     "difficulty": "Medium",
-    "description": "Churma ladoo are traditional Rajasthani sweets made by frying or baking firm whole-wheat dough pieces, grinding them into a coarse crumb and binding the mixture with warm ghee and melted jaggery. Roasted nuts and cardamom add flavour. This version uses deep-fried dough and makes about 15 ladoos, depending on size."
+    "description": "Churma ladoo are traditional Rajasthani sweets made by frying or baking firm whole-wheat dough pieces, grinding them into a coarse crumb and binding the mixture with warm ghee and melted jaggery. Roasted nuts and cardamom add flavour. This version uses deep-fried dough and makes about 15 ladoos, depending on size.",
+    "servings": 15
   },
   {
     "id": 450,
@@ -543,7 +544,8 @@
     "image": "assets/images/indian/rava-coconut-laddu.jpg",
     "time": "40 min",
     "difficulty": "Easy",
-    "description": "Soft, fragrant Indian laddus made with roasted semolina, fresh coconut, cardamom, cashews, and raisins, bound with warm milk and sugar. These tender sweets are shaped while warm and refrigerated because they contain fresh coconut and milk."
+    "description": "Soft, fragrant Indian laddus made with roasted semolina, fresh coconut, cardamom, cashews, and raisins, bound with warm milk and sugar. These tender sweets are shaped while warm and refrigerated because they contain fresh coconut and milk.",
+    "servings": 18
   },
   {
     "id": 451,
@@ -553,7 +555,8 @@
     "image": "assets/images/indian/mysore-pak.jpg",
     "time": "40 min",
     "difficulty": "Medium",
-    "description": "Mysore Pak is a classic South Indian sweet made by cooking roasted gram flour with sugar syrup and generous ghee until the mixture turns porous and aromatic. It is set while warm and cut into pieces with a rich, crumbly, melt-in-the-mouth texture."
+    "description": "Mysore Pak is a classic South Indian sweet made by cooking roasted gram flour with sugar syrup and generous ghee until the mixture turns porous and aromatic. It is set while warm and cut into pieces with a rich, crumbly, melt-in-the-mouth texture.",
+    "servings": 16
   },
   {
     "id": 452,
@@ -563,7 +566,8 @@
     "image": "assets/images/indian/gajar-ka-halwa.jpg",
     "time": "1 hr 40 min–2 hr",
     "difficulty": "Medium",
-    "description": "Gajar ka halwa is a North Indian carrot dessert slowly cooked with milk, ghee, sugar and khoya, then scented with cardamom and saffron. Red winter carrots are traditional when available, but any sweet, tender carrots work. Serve warm with toasted nuts."
+    "description": "Gajar ka halwa is a North Indian carrot dessert slowly cooked with milk, ghee, sugar and khoya, then scented with cardamom and saffron. Red winter carrots are traditional when available, but any sweet, tender carrots work. Serve warm with toasted nuts.",
+    "servings": 4
   },
   {
     "id": 453,
@@ -573,7 +577,8 @@
     "image": "assets/images/indian/kheer.jpg",
     "time": "1 hr 15 min",
     "difficulty": "Medium",
-    "description": "A classic Indian rice pudding simmered slowly in milk until creamy, then sweetened with sugar and scented with cardamom. Finish with saffron, toasted nuts, or raisins where listed for a rich, comforting dessert."
+    "description": "A classic Indian rice pudding simmered slowly in milk until creamy, then sweetened with sugar and scented with cardamom. Finish with saffron, toasted nuts, or raisins where listed for a rich, comforting dessert.",
+    "servings": 8
   },
   {
     "id": 454,
@@ -583,7 +588,8 @@
     "image": "assets/images/indian/shahi-tukda.jpg",
     "time": "1 hr",
     "difficulty": "Medium",
-    "description": "Shahi Tukda is a rich North Indian dessert of crisp ghee-fried bread soaked briefly in cardamom syrup and topped with creamy rabri made by reducing milk with khoya, saffron, and nuts. Serve warm or chilled."
+    "description": "Shahi Tukda is a rich North Indian dessert of crisp ghee-fried bread soaked briefly in cardamom syrup and topped with creamy rabri made by reducing milk with khoya, saffron, and nuts. Serve warm or chilled.",
+    "servings": 8
   },
   {
     "id": 455,
@@ -593,7 +599,8 @@
     "image": "assets/images/indian/medu-vada.jpg",
     "time": "5 hr",
     "difficulty": "Medium",
-    "description": "Medu vada are crisp, doughnut-shaped South Indian fritters made from a fluffy ground urad-dal batter seasoned with ginger, chilies, curry leaves and pepper. The batter should be thick and aerated so the vadas stay light inside. Serve hot with coconut chutney and sambar."
+    "description": "Medu vada are crisp, doughnut-shaped South Indian fritters made from a fluffy ground urad-dal batter seasoned with ginger, chilies, curry leaves and pepper. The batter should be thick and aerated so the vadas stay light inside. Serve hot with coconut chutney and sambar.",
+    "servings": 8
   },
   {
     "id": 456,
@@ -603,7 +610,8 @@
     "image": "assets/images/indian/mint-chutney.jpg",
     "time": "10 min",
     "difficulty": "Easy",
-    "description": "Pudina Chutney is a bright green Indian condiment blended from fresh mint and coriander with green chilies, ginger, lemon juice and roasted cumin. A little sugar balances the herbs and acidity; serve with samosas, pakoras, kebabs, sandwiches or grilled foods."
+    "description": "Pudina Chutney is a bright green Indian condiment blended from fresh mint and coriander with green chilies, ginger, lemon juice and roasted cumin. A little sugar balances the herbs and acidity; serve with samosas, pakoras, kebabs, sandwiches or grilled foods.",
+    "servings": "Yield: 1 cup"
   },
   {
     "id": 457,
