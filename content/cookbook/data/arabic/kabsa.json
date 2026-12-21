@@ -60,12 +60,38 @@
   ],
   "instruction": [
     {
-      "title": "Instructions",
+      "title": "Prepare and Cook the Meat",
       "steps": [
-        "1. Prepare and Cook the Meat:\n• Heat oil or ghee in a large heavy-bottomed pot over medium heat.\n• Sauté onions until golden brown. Add garlic and stir for 1 minute.\n• Add chicken or lamb pieces and sear until lightly browned.\n• Add tomatoes, carrots, bell pepper, the Kabsa spice mix, loomi, salt, and pepper. Cook for 5–7 minutes until aromatic.\n• Add 4–5 cups water or unsalted stock. Cover and simmer until the meat is tender. For chicken, check the thickest pieces reach 74°C (165°F), usually about 25–35 minutes depending on size. For lamb, simmer about 1½–2 hours until fork-tender.\n• Remove the meat and strain the cooking liquid. Measure 4½ cups for the rice, adding water if needed.",
-        "2. Cook the Rice:\n• In a separate pot, heat ghee or oil and sauté the whole spices (cinnamon stick, cloves, cardamom pods, bay leaf) for 1 minute.\n• Add the rice and tomato paste; stir to coat the grains.\n• Pour in the measured 4½ cups of reserved meat stock. Bring to a boil, then reduce heat to low, cover, and simmer 15–20 minutes until the rice is tender.",
-        "3. Combine Meat and Rice:\n• Layer cooked rice over the meat in the pot (do not stir).\n• Cover tightly and simmer on very low heat for 10–15 minutes to allow flavors to meld.",
-        "4. Finish and Serve:\n• Transfer rice to a large serving platter.\n• Place meat on top.\n• Garnish with toasted almonds, pine nuts, fried onions, and parsley.\n• Serve with yogurt or fresh salad."
+        "Heat oil or ghee in a large heavy-bottomed pot over medium heat.",
+        "Sauté onions until golden brown. Add garlic and stir for 1 minute.",
+        "Add chicken or lamb pieces and sear until lightly browned.",
+        "Add tomatoes, carrots, bell pepper, the Kabsa spice mix, loomi, salt, and pepper. Cook for 5–7 minutes until aromatic.",
+        "Add 4–5 cups water or unsalted stock. Cover and simmer until the meat is tender. For chicken, check the thickest pieces reach 74°C (165°F), usually about 25–35 minutes depending on size. For lamb, simmer about 1½–2 hours until fork-tender.",
+        "Remove the meat and strain the cooking liquid. Measure 4½ cups for the rice, adding water if needed."
+      ]
+    },
+    {
+      "title": "Cook the Rice",
+      "steps": [
+        "In a separate pot, heat ghee or oil and sauté the whole spices (cinnamon stick, cloves, cardamom pods, bay leaf) for 1 minute.",
+        "Add the rice and tomato paste; stir to coat the grains.",
+        "Pour in the measured 4½ cups of reserved meat stock. Bring to a boil, then reduce heat to low, cover, and simmer 15–20 minutes until the rice is tender."
+      ]
+    },
+    {
+      "title": "Combine Meat and Rice",
+      "steps": [
+        "Layer cooked rice over the meat in the pot (do not stir).",
+        "Cover tightly and simmer on very low heat for 10–15 minutes to allow flavors to meld."
+      ]
+    },
+    {
+      "title": "Finish and Serve",
+      "steps": [
+        "Transfer rice to a large serving platter.",
+        "Place meat on top.",
+        "Garnish with toasted almonds, pine nuts, fried onions, and parsley.",
+        "Serve with yogurt or fresh salad."
       ]
     }
   ],
