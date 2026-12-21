@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "1 hr 15 min",
   "difficulty": "Medium",
+  "servings": "2 servings",
   "image": "assets/images/continental/grilled-chicken-breast-with-hasselback-potato-glazed-carrot-&-savoury-beetroot-purée.jpg",
   "ingredients": [
     {
@@ -118,6 +119,5 @@
     "Start the potatoes first because they take longer than the chicken.",
     "Roast or boil the beetroot ahead of time; blend the purée shortly before serving.",
     "Use a thermometer to confirm that chicken reaches 74°C (165°F), then rest before slicing."
-  ],
-  "servings": "2 servings"
+  ]
 }
