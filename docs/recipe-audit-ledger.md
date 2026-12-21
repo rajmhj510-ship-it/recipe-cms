@@ -23,6 +23,8 @@ These are targeted content checks, not full publication approvals:
 
 The remaining cuisines still require comparable recipe-by-recipe method, quantity, yield, timing, authenticity, and safety review.
 
+- **Other small-cuisine focused second pass (5/5):** Rechecked American Baked Macaroni and Cheese, Malaysian Hokkien Mee, Spanish Churros, Tibetan Thenthuk, and Vietnamese Fresh Spring Rolls. Ingredient/method alignment, optional components, timing, yields, handling, and the existing image-path mappings were reviewed. No new recipe-content correction was justified in this batch. This is a focused consistency check, not source-backed authenticity or publication approval.
+
 - **Turkish focused second pass completed (6/6):** Rechecked Adana Kebab, Pistachio Baklava, Hünkar Beğendi, İskender Kebab, Künefe, and Tulumba. Removed an unused, unreferenced sugar quantity from the baklava pastry ingredients, clarified reserving butter to grease the Künefe pan, and made Tulumba's optional lemon peel conditional. The other three records needed no additional change in this pass. This is a focused consistency check, not source-backed authenticity or publication approval.
 
 - **Indo-Chinese focused second pass completed (5/5):** Rechecked Butter Garlic Chicken, Chicken Manchow Soup, Manchow Soup, Potato Chili, and Vegetable Manchow Soup against the five-file inventory. Corrected the optional mushroom instructions in both Manchow soups and made the optional Sichuan peppercorns and doubanjiang conditional in Potato Chili. The other two records needed no additional change. This is a focused consistency check, not source-backed authenticity or publication approval.
