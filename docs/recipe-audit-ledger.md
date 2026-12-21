@@ -62,14 +62,14 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `hot-garlic-sauce` — reviewed 2026-12-21
 - [x] `julienne-carrot-salad` — reviewed 2026-12-21
 - [x] `kung-pao-chicken` — reviewed 2026-12-21
-- [ ] `mala-chili-oil`
-- [ ] `mantou`
-- [ ] `potato-chili`
-- [ ] `premium-vegetable-fried-rice`
-- [ ] `shredded-chicken-with-black-bean-sauce`
-- [ ] `sichuan-chicken-chili`
-- [ ] `soft-fried-chicken-with-hot-bean-sauce`
-- [ ] `spring-rolls`
+- [x] `mala-chili-oil` — reviewed 2026-12-21
+- [x] `mantou` — reviewed 2026-12-21
+- [x] `potato-chili` — reviewed 2026-12-21
+- [x] `premium-vegetable-fried-rice` — reviewed 2026-12-21
+- [x] `shredded-chicken-with-black-bean-sauce` — reviewed 2026-12-21
+- [x] `sichuan-chicken-chili` — reviewed 2026-12-21
+- [x] `soft-fried-chicken-with-hot-bean-sauce` — reviewed 2026-12-21
+- [x] `spring-rolls` — reviewed 2026-12-21
 - [ ] `stir-fried-vegetables-oyster-noodles`
 - [ ] `sweet-and-sour-chicken`
 - [ ] `szechuan-fish`
