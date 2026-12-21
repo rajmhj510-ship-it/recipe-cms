@@ -153,14 +153,14 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `pineapple-cheese-cherry-sticks` — reviewed 2026-12-21
 - [x] `pineapple-gazpacho` — reviewed 2026-12-21
 - [x] `poached-egg` — reviewed 2026-12-21
-- [ ] `poached-fish-florentine`
-- [ ] `pomme-puree-french-mashed-potatoes`
-- [ ] `potato-and-leek-soup-potage-parmentier`
-- [ ] `potato-croquettes`
-- [ ] `potato-egg-salad`
-- [ ] `potato-leek-soup`
-- [ ] `prawn-bisque`
-- [ ] `prawn-shrimp-cocktail`
+- [x] `poached-fish-florentine` — reviewed 2026-12-21
+- [x] `pomme-puree-french-mashed-potatoes` — reviewed 2026-12-21
+- [x] `potato-and-leek-soup-potage-parmentier` — reviewed 2026-12-21
+- [x] `potato-croquettes` — reviewed 2026-12-21
+- [x] `potato-egg-salad` — reviewed 2026-12-21
+- [x] `potato-leek-soup` — reviewed 2026-12-21
+- [x] `prawn-bisque` — reviewed 2026-12-21
+- [x] `prawn-shrimp-cocktail` — reviewed 2026-12-21
 - [ ] `roasted-white-fish-with-orange-ginger-gel`
 - [ ] `russian-salad`
 - [ ] `scrambled-eggs`
