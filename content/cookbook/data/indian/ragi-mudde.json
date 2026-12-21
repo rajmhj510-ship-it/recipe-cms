@@ -16,14 +16,6 @@
         "½ tsp salt (optional)",
         "1 tsp ghee (clarified butter) per serving (optional, for finishing)"
       ]
-    },
-    {
-      "title": "Accompaniments (optional, restaurant style)",
-      "items": [
-        "Sambar (South Indian lentil stew)",
-        "Jaggery & ghee",
-        "Spiced yogurt (curd with green chili, ginger, and curry leaves)"
-      ]
     }
   ],
   "instruction": [
@@ -75,5 +67,13 @@
     "Continuous stirring: Prevents lumps and ensures even cooking.",
     "Serving style: Traditionally, Mudde is served on a banana leaf with sides like sambar, rasam, or spiced chutney.",
     "Temperature: Serve hot – Ragi Mudde hardens as it cools."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Sambar (South Indian lentil stew)",
+      "Jaggery & ghee",
+      "Spiced yogurt (curd with green chili, ginger, and curry leaves)"
+    ]
+  }
 }
