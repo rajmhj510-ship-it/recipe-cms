@@ -1,10 +1,12 @@
 {
   "id": 214,
   "title": "Chicken Fried Rice",
+  "description": "A quick Chinese-style fried rice made with chilled jasmine rice, diced chicken, scrambled eggs, peas, carrots and spring onions. Light soy, oyster sauce and sesame oil season the grains while keeping the chicken tender.",
   "category": "Chinese",
-  "image": "assets/images/chinese/chicken-fried-rice.jpg",
   "time": "30 min",
   "difficulty": "Easy",
+  "servings": "3–4 servings",
+  "image": "assets/images/chinese/chicken-fried-rice.jpg",
   "ingredients": [
     {
       "title": "For the chicken",
@@ -105,7 +107,5 @@
     "High Heat: Use a wok over high heat to get that “wok hei” smoky flavor.",
     "Oil Distribution: Coat rice grains evenly with oil to prevent sticking and to achieve a slightly glossy look.",
     "Layering Flavors: Cook chicken, eggs, and vegetables separately, then combine, to maintain distinct textures."
-  ],
-  "description": "A quick Chinese-style fried rice made with chilled jasmine rice, diced chicken, scrambled eggs, peas, carrots and spring onions. Light soy, oyster sauce and sesame oil season the grains while keeping the chicken tender.",
-  "servings": "3–4 servings"
+  ]
 }
