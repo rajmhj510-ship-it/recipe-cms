@@ -40,6 +40,7 @@ console.log("Migration completed");
         PATH: `${directory}:${process.env.PATH ?? ""}`,
         PRISMA_MIGRATE_RETRY_BASE_MS: "1",
         NODE_ENV: "test",
+        ENABLE_PRODUCTION_COOKBOOK_IMPORT: "true",
         COOKBOOK_IMPORT_SCRIPT_FOR_TESTS: fakeImporter,
         COOKBOOK_IMPORT_MARKER: importMarker,
       },
@@ -52,6 +53,30 @@ console.log("Migration completed");
   assert.match(result.stdout, /Migration completed/);
   assert.match(result.stdout, /Cookbook import completed/);
   assert.equal(readFileSync(importMarker, "utf8"), "--apply");
+
+  // Production imports are opt-in so ordinary deployments cannot mutate
+  // recipe data before the source identity reconciliation has been reviewed.
+  rmSync(importMarker, { force: true });
+  const skippedImport = spawnSync(
+    process.execPath,
+    ["scripts/deploy-production-migrations.mjs"],
+    {
+      encoding: "utf8",
+      env: {
+        ...process.env,
+        PATH: `${directory}:${process.env.PATH ?? ""}`,
+        PRISMA_MIGRATE_RETRY_BASE_MS: "1",
+        NODE_ENV: "test",
+        COOKBOOK_IMPORT_SCRIPT_FOR_TESTS: fakeImporter,
+        COOKBOOK_IMPORT_MARKER: importMarker,
+      },
+    },
+  );
+  assert.equal(skippedImport.status, 0, skippedImport.stderr || skippedImport.stdout);
+  assert.match(skippedImport.stdout, /Skipping production cookbook import/);
+  assert.equal(existsSync(importMarker), false);
+  console.log("PASS: production cookbook import is skipped unless explicitly enabled.");
+
   console.log("PASS: retries transient P1002 advisory-lock failures and runs the cookbook importer after migrations");
   rmSync(importMarker, { force: true });
   writeFileSync(fakePrisma, [
