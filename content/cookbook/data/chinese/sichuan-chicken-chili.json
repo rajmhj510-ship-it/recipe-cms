@@ -70,10 +70,13 @@
       ]
     }
   ],
-  "chefTips": [
-    "-----------Serving Suggestions-----------",
-    "Serve immediately on a hot plate.",
-    "Not all chilies are meant to be eaten — traditionally, you pick the chicken out from the chili bed.",
-    "Best with steamed white rice or Sichuan-style cold noodles."
-  ]
+  "chefTips": [],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve immediately on a hot plate.",
+      "Traditionally, pick the chicken pieces out of the chili bed rather than eating all the dried chilies.",
+      "Serve with steamed white rice or Sichuan-style cold noodles."
+    ]
+  }
 }
