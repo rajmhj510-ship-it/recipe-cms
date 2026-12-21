@@ -1,9 +1,11 @@
 {
+  "id": 3002,
   "title": "Hünkar Beğendi",
-  "category": "Turkish",
   "description": "A luxurious Ottoman-era Turkish dish featuring slow-braised tender lamb served over a silky smoky eggplant purée enriched with butter, milk, and cheese.",
+  "category": "Turkish",
   "time": "2 hr 15 min",
   "difficulty": "Medium",
+  "servings": "4 servings",
   "image": "assets/images/turkish/hunkar-begendi.jpg",
   "ingredients": [
     {
@@ -117,7 +119,5 @@
     "Add the cheese gradually and stir continuously to create a silky, glossy purée.",
     "Do not overpower the eggplant with spices; its smoky flavor should remain the star.",
     "Serve immediately after plating for the best contrast between the hot lamb and creamy eggplant."
-  ],
-  "id": 3002,
-  "servings": "4 servings"
+  ]
 }
