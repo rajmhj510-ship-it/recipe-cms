@@ -23,6 +23,8 @@ These are targeted content checks, not full publication approvals:
 
 The remaining cuisines still require comparable recipe-by-recipe method, quantity, yield, timing, authenticity, and safety review.
 
+- **Mexican focused second pass (6 records):** Rechecked Chicken Enchiladas, Chicken Fajitas, Chicken Quesadillas, Chicken Tacos, Chimichangas, and Classic Loaded Nachos. Found a significant method omission in Entomatado de Pollo during the follow-up cross-check: the canned-crushed-tomato alternative was not actually added to the blender after skipping the charring step. Corrected that branch and clarified optional cilantro in Chicken Quesadillas. This pass also rechecked the earlier Entomatado correction for both tomato options.
+
 - **Thai focused second pass (14/14):** Rechecked all 14 Thai recipe JSONs against the directory inventory. Clarified optional chilli/basil garnishes and the optional Nam Khon variation in Tom Kha Gai and Tom Yum Gai, and made the optional chilli-vinegar accompaniment explicit for Khao Moo Daeng. The other 11 records needed no additional correction in this pass. This is a focused consistency check, not source-backed authenticity or publication approval.
 
 - **Italian focused second pass completed (21/21):** The final 3 records—Spaghetti with Bolognese-Style Ragù, Spaghetti Carbonara, and Italian Tomato Sauce—were rechecked for ingredient/method alignment, timing, yields, and handling. No additional correction was justified. Together with the preceding Italian batches, all 21 Italian recipe JSONs now have a second focused consistency pass; this does not constitute source-backed authenticity or publication approval.
