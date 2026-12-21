@@ -5,6 +5,7 @@
   "category": "Italian",
   "time": "35 min",
   "difficulty": "Medium",
+  "servings": "4 servings",
   "image": "assets/images/italian/chicken-piccata.jpg",
   "ingredients": [
     {
@@ -91,6 +92,5 @@
     "Rinse capers if they are very salty.",
     "Finish the sauce with cold butter off the heat for a glossy emulsion.",
     "White wine adds flavour but can be replaced with additional stock and a little lemon juice."
-  ],
-  "servings": "4 servings"
+  ]
 }
