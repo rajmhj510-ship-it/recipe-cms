@@ -23,6 +23,8 @@ These are targeted content checks, not full publication approvals:
 
 The remaining cuisines still require comparable recipe-by-recipe method, quantity, yield, timing, authenticity, and safety review.
 
+- **Indian focused pass (6 additional records):** Rechecked Dahi Aloo, Dal Makhani, Dal Tadka, Dhaniya Chutney, Doodh Barfi, and Dosa for ingredient/method alignment, quantities, timing, yields, optional ingredients, and handling. Corrected Dal Tadka and Dhaniya Chutney methods so optional chana dal and optional sugar are not treated as mandatory. No other clear defect justified a change in this batch. This is a focused consistency check, not full culinary/authenticity or publication approval.
+
 - **Indian focused pass (6 additional records):** Rechecked Bread Pakoda, Brown Gravy, Classic Bengali Sandesh, Coconut-Based Gravy, Coconut Chutney, and Curd Rice for ingredient/method alignment, quantities, timing, yields, optional ingredients, and handling. Corrected Coconut-Based Gravy so optional fennel seeds are not treated as mandatory, and clarified the listed vinegar alternative and optional silver-leaf garnish in Classic Bengali Sandesh. Brown Gravy's missing yield remains unfilled rather than guessed. This is a focused consistency check, not full culinary/authenticity or publication approval.
 
 - **Indian focused pass (6 additional records):** Rechecked Aloo Chaat, Aloo Chop, Aloo Matar Bhaji, Aloo Paratha, Aloo Tikki, and Badam Barfi for ingredient/method alignment, quantities, timing, yields, optional ingredients, and handling. No clear defect justified a recipe change in this batch. This is a focused consistency check, not full culinary/authenticity or publication approval.
