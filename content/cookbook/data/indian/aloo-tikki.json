@@ -3,83 +3,20 @@
   "title": "Aloo Tikki",
   "category": "Indian",
   "image": "assets/images/indian/aloo-tikki.jpg",
-  "time": "50 min (plus cooling time for potatoes)",
+  "time": "50 min (plus cooling and optional chilling time)",
   "difficulty": "Easy",
-  "servings": "Servings: 10 medium tikkis",
+  "servings": "Makes 10 medium tikkis",
   "ingredients": [
-    {
-      "title": "For the Tikki",
-      "items": [
-        "500 g floury potatoes, boiled, peeled, and cooled completely",
-        "2 green chilies, finely chopped",
-        "2 tbsp fresh coriander leaves, finely chopped",
-        "1 tsp grated ginger",
-        "½ tsp red chili powder",
-        "1 tsp roasted cumin powder",
-        "½ tsp dry mango powder (amchur) or 1 tsp lemon juice",
-        "½ tsp chaat masala",
-        "3 tbsp cornflour (for binding)",
-        "Salt, to taste",
-        "Oil or ghee, for shallow-frying",
-        "Fine breadcrumbs, as needed (optional, only if the potato mixture remains too soft after chilling)"
-      ]
-    },
-    {
-      "title": "Optional Stuffing (for restaurant-style surprise filling)",
-      "items": [
-        "50 g green peas, boiled and lightly mashed",
-        "½ tsp coriander powder",
-        "¼ tsp garam masala",
-        "Salt, to taste",
-        "1 tsp oil, for cooking the stuffing"
-      ]
-    }
+    {"title": "For the Tikki", "items": ["500 g floury potatoes, boiled, peeled, and cooled completely", "2 green chilies, finely chopped", "2 tbsp fresh coriander leaves, finely chopped", "1 tsp grated ginger", "½ tsp red chili powder", "1 tsp roasted cumin powder", "½ tsp dry mango powder (amchur) or 1 tsp lemon juice", "½ tsp chaat masala", "3 tbsp cornflour (for binding)", "Salt, to taste", "Oil or ghee, for shallow-frying", "Fine breadcrumbs, as needed (optional, only if the potato mixture remains too soft after chilling)"]},
+    {"title": "Optional Stuffing (for restaurant-style surprise filling)", "items": ["50 g green peas, boiled and lightly mashed", "½ tsp coriander powder", "¼ tsp garam masala", "Salt, to taste", "1 tsp oil, for cooking the stuffing"]}
   ],
   "instruction": [
-    {
-      "title": "Prep the Potatoes",
-      "steps": [
-        "Boil the potatoes until just tender when pierced with a knife; avoid overcooking them until waterlogged. Drain thoroughly, peel while manageable, then cool completely before mashing.",
-        "Mash the cooled potatoes until mostly smooth, with no large lumps. If they feel moist, spread them on a plate for a few minutes so excess steam can escape."
-      ]
-    },
-    {
-      "title": "Make the Stuffing (optional but chef’s touch)",
-      "steps": [
-        "Heat 1 tsp oil in a pan. Add peas, coriander powder, garam masala, and salt.",
-        "Cook for 1–2 min, then let cool."
-      ]
-    },
-    {
-      "title": "Prepare the Tikki Mixture",
-      "steps": [
-        "In a large mixing bowl, combine mashed potatoes, green chili, coriander leaves, ginger, red chili powder, roasted cumin, amchur, chaat masala, cornflour, and salt.",
-        "Mix gently; avoid over-mixing to keep the texture fluffy.",
-        "If the mixture remains too soft after chilling briefly, add the optional fine breadcrumbs a little at a time until the patties hold their shape."
-      ]
-    },
-    {
-      "title": "Shape",
-      "steps": [
-        "Divide into equal portions.",
-        "If using stuffing: flatten one portion, place 1 tsp stuffing in the center, and close edges to form a patty.",
-        "Flatten slightly for even cooking."
-      ]
-    },
-    {
-      "title": "Cooking",
-      "steps": [
-        "Heat a heavy-bottom skillet or tawa on medium heat.",
-        "Add the listed oil or ghee to the skillet.",
-        "Shallow-fry over medium heat for about 3–4 minutes per side, adjusting the heat so the crust becomes golden and crisp without burning. Turn carefully once the first side has formed a firm crust.",
-        "Do not overcrowd the pan; cook in batches."
-      ]
-    }
+    {"title": "Prep the Potatoes", "steps": ["Boil the potatoes until just tender when pierced with a knife; avoid overcooking them until waterlogged. Drain thoroughly, peel while manageable, then cool completely before mashing.", "Mash the cooled potatoes until mostly smooth, with no large lumps. If they feel moist, spread them on a plate for a few minutes so excess steam can escape."]},
+    {"title": "Make the Stuffing (optional but chef’s touch)", "steps": ["Heat 1 tsp oil in a pan. Add peas, coriander powder, garam masala, and salt.", "Cook for 1–2 min, then let cool."]},
+    {"title": "Prepare the Tikki Mixture", "steps": ["In a large mixing bowl, combine mashed potatoes, green chili, coriander leaves, ginger, red chili powder, roasted cumin, amchur, chaat masala, cornflour, and salt.", "Mix gently; avoid over-mixing to keep the texture fluffy.", "If the mixture is too soft to shape, cover and chill it for 15–20 minutes. If it remains too soft, add the optional fine breadcrumbs a little at a time until the patties hold their shape."]},
+    {"title": "Shape", "steps": ["Divide into 10 equal portions.", "If using stuffing: flatten one portion, place 1 tsp stuffing in the center, and close edges to form a patty.", "Flatten slightly for even cooking."]},
+    {"title": "Cooking", "steps": ["Heat a heavy-bottom skillet or tawa on medium heat.", "Add the listed oil or ghee to the skillet.", "Shallow-fry over medium heat for about 3–4 minutes per side, adjusting the heat so the crust becomes golden and crisp without burning. Turn carefully once the first side has formed a firm crust.", "Do not overcrowd the pan; cook in batches."]}
   ],
-  "chefTips": [
-    "Binding: Adjust cornflour depending on moisture level of potatoes. If too wet, add breadcrumbs.",
-    "If the mixture is too soft to shape, first chill it briefly; add a little more cornflour or fine breadcrumbs only if needed, as too much binder can make the tikkis dense.",
-    "Chilling shaped tikkis for 15–20 minutes can help them hold their shape, especially when the potato mixture is soft."
-  ],
+  "chefTips": ["Binding: Adjust cornflour depending on moisture level of potatoes. If too wet, add breadcrumbs.", "If the mixture is too soft to shape, first chill it briefly; add a little more cornflour or fine breadcrumbs only if needed, as too much binder can make the tikkis dense.", "Chilling shaped tikkis for 15–20 minutes can help them hold their shape, especially when the potato mixture is soft."],
   "description": "Aloo tikki are shallow-fried Indian potato patties seasoned with green chili, ginger, coriander and tangy spices. This recipe includes an optional spiced-pea filling. Serve freshly fried with mint and tamarind chutneys, or turn the patties into chaat with yogurt and crisp toppings."
 }
