@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "40 min",
   "difficulty": "Medium",
+  "servings": "2 servings",
   "image": "assets/images/continental/steam-fish-with-hollandaise-sauce.jpg",
   "ingredients": [
     {
@@ -91,6 +92,5 @@
     "Cooking time depends on fillet thickness; verify 63°C (145°F) in the thickest part.",
     "Use pasteurized egg yolks for Hollandaise because the yolks are only gently heated.",
     "Make Hollandaise close to serving time and do not hold it at room temperature or at a high temperature for long."
-  ],
-  "servings": "2 servings"
+  ]
 }
