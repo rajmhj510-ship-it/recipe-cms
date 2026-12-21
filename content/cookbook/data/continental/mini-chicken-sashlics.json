@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "2 hr 45 min, including 2 hr marinating",
   "difficulty": "Medium",
+  "servings": "4 servings",
   "image": "assets/images/continental/mini-chicken-sashlics.jpg",
   "ingredients": [
     {
@@ -97,6 +98,5 @@
     "Marinate in the refrigerator and never reuse the raw-chicken marinade as a serving sauce.",
     "Use a thermometer to confirm 74°C (165°F) in the thickest chicken piece.",
     "Do not pack the skewers tightly; a little space helps the chicken cook evenly."
-  ],
-  "servings": "4 servings"
+  ]
 }
