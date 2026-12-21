@@ -1,6 +1,7 @@
 {
   "id": 406,
   "title": "Makhani Gravy",
+  "description": "Makhani gravy is a smooth, mildly sweet Indian tomato and cashew sauce enriched with butter, cream and dried fenugreek leaves. It works as a base for paneer, vegetables or chicken curries. Simmer the tomatoes until fully softened, then blend and strain for a silky finish.",
   "category": "Indian",
   "time": "1 hr 15 min",
   "difficulty": "Medium",
@@ -101,6 +102,5 @@
     "Freeze in clearly labelled portions and thaw in the refrigerator before reheating thoroughly.",
     "Use as a base for Butter Chicken, Paneer Makhani, Butter Paneer Masala, Dal Makhani, or vegetable makhani curries.",
     "For extra richness, reserve a little of the listed additional butter and cream for the final finish."
-  ],
-  "description": "Makhani gravy is a smooth, mildly sweet Indian tomato and cashew sauce enriched with butter, cream and dried fenugreek leaves. It works as a base for paneer, vegetables or chicken curries. Simmer the tomatoes until fully softened, then blend and strain for a silky finish."
+  ]
 }
