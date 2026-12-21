@@ -5,6 +5,7 @@
   "category": "Thai",
   "time": "45 min, plus 2–4 hr marinating",
   "difficulty": "Medium",
+  "servings": "4 servings",
   "image": "assets/images/thai/thai-chicken-satay-with-peanut-sauce.jpg",
   "ingredients": [
     {
@@ -114,6 +115,5 @@
     "Marinate in the refrigerator and reserve any clean basting liquid before adding raw chicken.",
     "Do not reuse raw-chicken marinade as a dipping sauce.",
     "Cook chicken to 74°C (165°F) in the thickest part and avoid charring the outside before the centre is done."
-  ],
-  "servings": "4 servings"
+  ]
 }
