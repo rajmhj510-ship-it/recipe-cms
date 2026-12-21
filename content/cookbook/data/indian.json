@@ -1323,7 +1323,7 @@
     "image": "assets/images/indian/advanced-kitchen-king-masala.jpg",
     "time": "75 min",
     "difficulty": "Medium",
-    "servings": "",
+    "servings": "About 1 batch",
     "description": "A fragrant Indian all-purpose spice blend made from gently roasted whole spices and combined with onion, garlic and tomato powders. Use a small amount to season vegetable curries, paneer gravies and other dishes. This quick version assumes the powdered ingredients are already prepared or purchased; making them from fresh ingredients requires separate drying time."
   },
   {
@@ -1345,7 +1345,7 @@
     "image": "assets/images/indian/balushahi.jpg",
     "time": "90 min",
     "difficulty": "Medium",
-    "servings": "",
+    "servings": "Makes approximately 20–22 pieces",
     "description": "Balushahi is a North Indian fried sweet with a crisp, flaky exterior and a tender centre, finished with a light sugar coating. Its characteristic texture comes from a lightly mixed, short dough and slow frying at a controlled temperature. This version uses yogurt and a small amount of raising agents for a gently layered result."
   },
   {
@@ -1356,7 +1356,8 @@
     "image": "assets/images/indian/coconut-based-gravy.jpg",
     "description": "A South Indian-style coconut gravy with roasted spices, aromatics, and tamarind.",
     "time": "30 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4–6 servings"
   },
   {
     "id": 527,
