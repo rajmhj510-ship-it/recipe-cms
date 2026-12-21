@@ -50,6 +50,14 @@ These are identity-review findings, not authorization to link or delete records.
 
 No production data was changed during this cross-check. Do not automatically reassign existing source IDs, merge duplicate rows, or delete unmatched rows based only on these counts.
 
+## Interrupted production import incident
+
+During the 2026-12-21 production deployment attempt for commit `fc3059c`, the build's production migration step started the cookbook importer with `--apply`. The deployment was canceled after a read-only check showed source-ID/title conflicts. A follow-up read-only query found 14 recipe rows with `updatedAt` timestamps during that build window. Their currently linked source records have different titles from the database recipes, including Aloo Chop / Paneer Tikka, Aloo Dum / Paneer Butter Masala, Bread Pakoda / Pakoda (Onion Base), Chicken Curry / Fish Amritsari, Chicken Tikka / Seekh Kebab, Dal Tadka / Matar Paneer, Hyderabadi Dum Biryani / Special Masala Fish Curry, Kadai Mushroom / Chicken Biryani, Kori Gassi / Fish Curry, and Pork Vindaloo / Idli.
+
+After cancellation, the database still reported 428 rows, 220 non-null `githubId` values, and 208 null `githubId` values. The importer may have changed image, serving, yield, or estimated timing fields on the 14 touched rows; the prior field values were not captured in this session, so no restoration has been attempted. Treat these 14 rows as requiring recovery/review from a reliable pre-deployment snapshot before further production imports.
+
+The importer now stops and reports a manual-review conflict when an existing source-ID match has a different case-insensitive title. This guard is covered by the importer integration test. Future production builds should not refresh metadata for those conflicting IDs. The deployment attempt was canceled; the previous ready production deployment remains the active release.
+
 ## Sitemap consistency
 
 The public recipe collection and sitemap now share the same canonical selector. It normalizes recipe titles and prefers a GitHub-linked record when duplicate titles exist. This removes sitemap URLs for duplicate records hidden from the public collection.
