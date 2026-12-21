@@ -181,7 +181,8 @@
     "image": "assets/images/indian/aloo-chop.jpg",
     "time": "45 min",
     "difficulty": "Medium",
-    "description": "Bengali aloo chop are spiced mashed-potato patties coated in seasoned chickpea-flour batter and deep-fried until crisp. Panch phoron gives the filling its characteristic Bengali aroma; cumin seeds can be used for a simpler variation. Allow the filling to cool before shaping and frying so the patties hold together."
+    "description": "Bengali aloo chop are spiced mashed-potato patties coated in seasoned chickpea-flour batter and deep-fried until crisp. Panch phoron gives the filling its characteristic Bengali aroma; cumin seeds can be used for a simpler variation. Allow the filling to cool before shaping and frying so the patties hold together.",
+    "servings": "Yield: 12–15 chops"
   },
   {
     "id": 418,
@@ -191,7 +192,8 @@
     "image": "assets/images/indian/paneer-tikka.jpg",
     "time": "1 hr 30 min (including at least 1 hr marination)",
     "difficulty": "Easy",
-    "description": "Paneer Tikka consists of paneer cubes and optional onion, capsicum and tomatoes marinated in thick yogurt, gram flour, lemon, mustard oil and tandoori spices. The skewers are roasted, grilled or pan-cooked until the edges are lightly charred; serve with green chutney and lemon."
+    "description": "Paneer Tikka consists of paneer cubes and optional onion, capsicum and tomatoes marinated in thick yogurt, gram flour, lemon, mustard oil and tandoori spices. The skewers are roasted, grilled or pan-cooked until the edges are lightly charred; serve with green chutney and lemon.",
+    "servings": "Serves: 4"
   },
   {
     "id": 419,
@@ -201,7 +203,8 @@
     "image": "assets/images/indian/chicken-tikka.jpg",
     "time": "20 min",
     "difficulty": "Medium",
-    "description": "Chicken tikka consists of boneless chicken pieces coated in a spiced yogurt marinade and roasted or grilled until tender with charred edges. Boneless thighs stay juicier than breast meat. Serve with mint chutney, lemon wedges and lightly pickled onions."
+    "description": "Chicken tikka consists of boneless chicken pieces coated in a spiced yogurt marinade and roasted or grilled until tender with charred edges. Boneless thighs stay juicier than breast meat. Serve with mint chutney, lemon wedges and lightly pickled onions.",
+    "servings": "Serves: 4–6"
   },
   {
     "id": 420,
@@ -211,7 +214,8 @@
     "image": "assets/images/indian/seekh-kebab.jpg",
     "time": "25 min",
     "difficulty": "Medium",
-    "description": "Seekh kebab are spiced minced-meat skewers seasoned with onion, ginger, garlic, herbs and warm spices, then grilled or roasted until lightly charred and juicy. Squeezing excess moisture from the onion and chilling the mixture help the kebabs hold their shape."
+    "description": "Seekh kebab are spiced minced-meat skewers seasoned with onion, ginger, garlic, herbs and warm spices, then grilled or roasted until lightly charred and juicy. Squeezing excess moisture from the onion and chilling the mixture help the kebabs hold their shape.",
+    "servings": "Serves: 6–8"
   },
   {
     "id": 421,
@@ -221,7 +225,8 @@
     "image": "assets/images/indian/chicken-seekh-kabab.jpg",
     "time": "1 hr 30 min (including chilling)",
     "difficulty": "Medium",
-    "description": "Juicy Indian chicken seekh kababs are made from finely minced chicken mixed with grated onion, fresh herbs, ginger-garlic, toasted spices, egg, and roasted gram flour. The chilled mixture is shaped around skewers and grilled, oven-roasted, or pan-cooked until safely done."
+    "description": "Juicy Indian chicken seekh kababs are made from finely minced chicken mixed with grated onion, fresh herbs, ginger-garlic, toasted spices, egg, and roasted gram flour. The chilled mixture is shaped around skewers and grilled, oven-roasted, or pan-cooked until safely done.",
+    "servings": "Yield: 8–10 kababs"
   },
   {
     "id": 422,
@@ -231,7 +236,8 @@
     "image": "assets/images/indian/reshmi-kabab.jpg",
     "time": "20 min",
     "difficulty": "Medium",
-    "description": "Reshmi kabab are tender, creamy chicken skewers marinated in yogurt, cream, cashew paste and mild spices. Boneless chicken thighs stay especially juicy, while high heat gives the outside a light char. Serve with mint chutney, onion rings and lemon."
+    "description": "Reshmi kabab are tender, creamy chicken skewers marinated in yogurt, cream, cashew paste and mild spices. Boneless chicken thighs stay especially juicy, while high heat gives the outside a light char. Serve with mint chutney, onion rings and lemon.",
+    "servings": "Serves: 4–5"
   },
   {
     "id": 423,
@@ -241,7 +247,8 @@
     "image": "assets/images/indian/chicken-boti-kabab.jpg",
     "time": "5 hr (includes at least 4 hr marination)",
     "difficulty": "Medium",
-    "description": "Chicken boti kabab features boneless chicken pieces marinated in yogurt, cream, aromatics and warm spices, then grilled or roasted until tender with lightly charred edges. Chicken thighs help keep the kebabs juicy. Serve hot with mint chutney, onion rings and lemon."
+    "description": "Chicken boti kabab features boneless chicken pieces marinated in yogurt, cream, aromatics and warm spices, then grilled or roasted until tender with lightly charred edges. Chicken thighs help keep the kebabs juicy. Serve hot with mint chutney, onion rings and lemon.",
+    "servings": "Serves: 4"
   },
   {
     "id": 424,
@@ -251,7 +258,8 @@
     "image": "assets/images/indian/paneer-shami-kebab.jpg",
     "time": "1 hr 15 min (including soaking and chilling)",
     "difficulty": "Medium",
-    "description": "Paneer shami kebab is a vegetarian take on the classic shami-style patty, combining grated paneer with cooked chana dal, herbs and warm spices. The mixture is shaped into flat discs and shallow-fried until crisp outside and tender inside. Serve with mint chutney and pickled onions."
+    "description": "Paneer shami kebab is a vegetarian take on the classic shami-style patty, combining grated paneer with cooked chana dal, herbs and warm spices. The mixture is shaped into flat discs and shallow-fried until crisp outside and tender inside. Serve with mint chutney and pickled onions.",
+    "servings": "Servings: 8–10 kebabs"
   },
   {
     "id": 425,
