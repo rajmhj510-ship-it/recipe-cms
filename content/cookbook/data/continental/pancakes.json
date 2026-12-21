@@ -1,16 +1,91 @@
 {
-  "id":302,"title":"Buttermilk Pancakes","description":"Fluffy American-style buttermilk pancakes made with a light baking-powder-and-baking-soda batter. Cooked on a lightly greased griddle until golden, they are served with maple syrup, fresh berries, and whipped cream.","category":"Continental","time":"35 min","difficulty":"Easy","image":"assets/images/continental/pancakes.jpg",
-  "ingredients":[
-    {"title":"For the Pancakes","items":["200 g all-purpose flour","2 tbsp granulated sugar","1½ tsp baking powder","½ tsp baking soda","½ tsp fine salt","300 ml buttermilk","2 large eggs","50 g unsalted butter, melted and slightly cooled","1 tsp vanilla extract","Neutral oil or clarified butter, for cooking"]},
-    {"title":"For Serving","items":["Warm maple syrup","Fresh berries, such as blueberries, strawberries, or raspberries","Whipped cream or mascarpone, optional","Icing sugar, for dusting","Fruit compote or toasted nuts, optional"]}
+  "id": 302,
+  "title": "Buttermilk Pancakes",
+  "description": "Fluffy American-style buttermilk pancakes made with a light baking-powder-and-baking-soda batter. Cooked on a lightly greased griddle until golden, they are served with maple syrup, fresh berries, and whipped cream.",
+  "category": "Continental",
+  "time": "35 min",
+  "difficulty": "Easy",
+  "image": "assets/images/continental/pancakes.jpg",
+  "ingredients": [
+    {
+      "title": "For the Pancakes",
+      "items": [
+        "200 g all-purpose flour",
+        "2 tbsp granulated sugar",
+        "1½ tsp baking powder",
+        "½ tsp baking soda",
+        "½ tsp fine salt",
+        "300 ml buttermilk",
+        "2 large eggs",
+        "50 g unsalted butter, melted and slightly cooled",
+        "1 tsp vanilla extract",
+        "Neutral oil or clarified butter, for cooking"
+      ]
+    },
+    {
+      "title": "For Serving",
+      "items": [
+        "Warm maple syrup",
+        "Fresh berries, such as blueberries, strawberries, or raspberries",
+        "Whipped cream or mascarpone, optional",
+        "Icing sugar, for dusting",
+        "Fruit compote or toasted nuts, optional"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Mix the Dry Ingredients","steps":["Whisk together the flour, sugar, baking powder, baking soda, and salt in a large bowl."]},
-    {"title":"Mix the Wet Ingredients","steps":["In a separate bowl, whisk the buttermilk, eggs, melted butter, and vanilla until combined."]},
-    {"title":"Combine the Batter","steps":["Pour the wet ingredients into the dry ingredients.","Fold gently with a spatula just until no large pockets of dry flour remain. A few small lumps are fine; do not overmix.","Rest the batter for 5–10 minutes. It should be thick but spoonable."]},
-    {"title":"Cook the Pancakes","steps":["Heat a nonstick pan or griddle over medium heat and lightly grease it with neutral oil or clarified butter.","Pour about ¼ cup of batter per pancake, leaving space between pancakes.","Cook for about 2–3 minutes until bubbles appear on the surface and the edges look set.","Flip once and cook for another 1–2 minutes until golden and cooked through.","Keep cooked pancakes warm on a tray in a 90°C (200°F) oven while cooking the remaining batter."]},
-    {"title":"Serve","steps":["Stack the pancakes on warm plates.","Drizzle with warm maple syrup and add fresh berries.","Finish with whipped cream or mascarpone and a light dusting of icing sugar if desired."]}
+  "instruction": [
+    {
+      "title": "Mix the Dry Ingredients",
+      "steps": [
+        "Whisk together the flour, sugar, baking powder, baking soda, and salt in a large bowl."
+      ]
+    },
+    {
+      "title": "Mix the Wet Ingredients",
+      "steps": [
+        "In a separate bowl, whisk the buttermilk, eggs, melted butter, and vanilla until combined."
+      ]
+    },
+    {
+      "title": "Combine the Batter",
+      "steps": [
+        "Pour the wet ingredients into the dry ingredients.",
+        "Fold gently with a spatula just until no large pockets of dry flour remain. A few small lumps are fine; do not overmix.",
+        "Rest the batter for 5–10 minutes. It should be thick but spoonable."
+      ]
+    },
+    {
+      "title": "Cook the Pancakes",
+      "steps": [
+        "Heat a nonstick pan or griddle over medium heat and lightly grease it with neutral oil or clarified butter.",
+        "Pour about ¼ cup of batter per pancake, leaving space between pancakes.",
+        "Cook for about 2–3 minutes until bubbles appear on the surface and the edges look set.",
+        "Flip once and cook for another 1–2 minutes until golden and cooked through.",
+        "Keep cooked pancakes warm on a tray in a 90°C (200°F) oven while cooking the remaining batter."
+      ]
+    },
+    {
+      "title": "Serve",
+      "steps": [
+        "Stack the pancakes on warm plates.",
+        "Drizzle with warm maple syrup and add fresh berries.",
+        "Finish with whipped cream or mascarpone and a light dusting of icing sugar if desired."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve with warm maple syrup and fresh berries.","Add whipped cream, mascarpone, or fruit compote.","Pair with coffee, tea, or fresh fruit juice for breakfast or brunch."]},
-  "chefTips":["Do not overmix the batter; overworking develops gluten and makes pancakes tough.","A few small lumps are normal and help keep the pancakes tender.","Cook over medium heat so the centre cooks before the outside becomes too dark.","For extra-light pancakes, separate the eggs, fold beaten egg whites to soft peaks into the finished batter, and cook gently."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with warm maple syrup and fresh berries.",
+      "Add whipped cream, mascarpone, or fruit compote.",
+      "Pair with coffee, tea, or fresh fruit juice for breakfast or brunch."
+    ]
+  },
+  "chefTips": [
+    "Do not overmix the batter; overworking develops gluten and makes pancakes tough.",
+    "A few small lumps are normal and help keep the pancakes tender.",
+    "Cook over medium heat so the centre cooks before the outside becomes too dark.",
+    "For extra-light pancakes, separate the eggs, fold beaten egg whites to soft peaks into the finished batter, and cook gently."
+  ],
+  "yield": "4 servings"
 }
