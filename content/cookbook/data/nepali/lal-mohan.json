@@ -2,10 +2,11 @@
   "id": 705,
   "title": "Lal Mohan",
   "category": "Nepali",
-  "image": "nepali/lal-mohan.jpg",
+  "description": "Lal Mohan is a Nepali syrup-soaked dough sweet in the gulab-jamun family, made here with flour, semolina, yogurt and ghee. The small dough balls are gently fried until cooked through, then soaked in cardamom-scented sugar syrup. This home-style version includes optional milk powder and semolina for a slightly richer, more textured centre.",
   "time": "1 hr",
   "difficulty": "Medium",
   "servings": 12,
+  "image": "nepali/lal-mohan.jpg",
   "ingredients": [
     {
       "title": "For the Dough",
@@ -92,6 +93,5 @@
     "Fry slowly over low to medium-low heat. If the fat is too hot, the outside can brown before the centre cooks.",
     "Keep the syrup warm, not rapidly boiling, while soaking.",
     "Semolina and milk powder are optional variations; omitting them gives a softer, simpler dough."
-  ],
-  "description": "Lal Mohan is a Nepali syrup-soaked dough sweet in the gulab-jamun family, made here with flour, semolina, yogurt and ghee. The small dough balls are gently fried until cooked through, then soaked in cardamom-scented sugar syrup. This home-style version includes optional milk powder and semolina for a slightly richer, more textured centre."
+  ]
 }
