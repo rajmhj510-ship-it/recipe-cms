@@ -5,6 +5,7 @@
   "category": "Mexican",
   "time": "20 min",
   "difficulty": "Easy",
+  "servings": "About 2 cups",
   "image": "assets/images/mexican/salsa-roja.jpg",
   "ingredients": [
     {
@@ -68,6 +69,5 @@
     "Roasting enhances sweetness and adds smoky depth.",
     "Remove some chile seeds for a milder salsa, or add another chile for more heat.",
     "Add lime gradually so the acidity does not overpower the roasted vegetables."
-  ],
-  "servings": "About 2 cups"
+  ]
 }
