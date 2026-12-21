@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "3 hr",
   "difficulty": "Easy",
+  "servings": "About 1.5–2 litres, depending on simmering and straining",
   "image": "assets/images/continental/chicken-broth.jpg",
   "ingredients": [
     {
@@ -86,6 +87,5 @@
     "Blanching the bones is optional; it gives a cleaner appearance but can remove some surface flavor.",
     "Avoid heavy salting at the beginning. Season after straining, especially if the broth will be reduced.",
     "Cool broth promptly and refrigerate it in shallow containers. Do not leave a large stockpot at room temperature to cool."
-  ],
-  "servings": "About 1.5–2 litres, depending on simmering and straining"
+  ]
 }
