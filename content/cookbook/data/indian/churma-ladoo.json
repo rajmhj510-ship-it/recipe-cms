@@ -1,11 +1,12 @@
 {
   "id": 449,
   "title": "Churma Ladoo",
+  "description": "Churma ladoo are traditional Rajasthani sweets made by frying or baking firm whole-wheat dough pieces, grinding them into a coarse crumb and binding the mixture with warm ghee and melted jaggery. Roasted nuts and cardamom add flavour. This version uses deep-fried dough and makes about 15 ladoos, depending on size.",
   "category": "Indian",
-  "image": "assets/images/indian/churmaladoo.jpg",
   "time": "1 hr 30 min",
   "difficulty": "Medium",
   "servings": 15,
+  "image": "assets/images/indian/churmaladoo.jpg",
   "ingredients": [
     {
       "title": "For the Churma Base",
@@ -81,6 +82,5 @@
   "chefTips": [
     "Texture Secret: Add semolina for a subtle crunch that feels luxurious.",
     "Premium Touch: Use desi ghee and organic jaggery for the best flavor."
-  ],
-  "description": "Churma ladoo are traditional Rajasthani sweets made by frying or baking firm whole-wheat dough pieces, grinding them into a coarse crumb and binding the mixture with warm ghee and melted jaggery. Roasted nuts and cardamom add flavour. This version uses deep-fried dough and makes about 15 ladoos, depending on size."
+  ]
 }
