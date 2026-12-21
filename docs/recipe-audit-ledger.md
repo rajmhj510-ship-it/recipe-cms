@@ -217,13 +217,13 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `dhaniya-chutney` — reviewed 2026-12-21
 - [x] `doodh-barfi` — reviewed 2026-12-18
 - [x] `dosa` — reviewed 2026-12-21
-- [ ] `fish-amritsari`
+- [x] `fish-amritsari` — reviewed 2026-12-21
 - [x] `fish-curry` — reviewed 2026-12-18
 - [x] `fried-green-chili` — reviewed 2026-12-18
 - [x] `gajar-ka-halwa` — reviewed 2026-12-18
-- [ ] `goan-sannas`
+- [x] `goan-sannas` — reviewed 2026-12-21
 - [x] `gobi-masala` — reviewed 2026-12-18
-- [ ] `gulab-jamun`
+- [x] `gulab-jamun` — reviewed 2026-12-21
 - [x] `hara-bhara-kebab` — reviewed 2026-12-18
 - [x] `hyderabadi-dum-biryani` — reviewed 2026-12-18
 - [x] `idiyappam` — reviewed 2026-12-18
@@ -243,17 +243,17 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 - [x] `makhani-gravy` — reviewed
 - [x] `malai-kofta-curry` — reviewed
 - [x] `masala-dosa` — reviewed
-- [ ] `matar-paneer`
+- [x] `matar-paneer` — reviewed 2026-12-21
 - [x] `medu-vada` — reviewed
 - [x] `mint-chutney` — reviewed
-- [ ] `mixed-vegetable-salad`
+- [x] `mixed-vegetable-salad` — reviewed 2026-12-21
 - [x] `motichoor-ladoo` — reviewed
-- [ ] `mulligatawny-soup`
-- [ ] `mutton-rogan-josh`
+- [x] `mulligatawny-soup` — reviewed 2026-12-21
+- [x] `mutton-rogan-josh` — reviewed 2026-12-21
 - [x] `mysore-pak` — reviewed
 - [x] `nargisi-kofta` — reviewed
 - [x] `neer-dosa` — reviewed
-- [ ] `pakoda-onion-base`
+- [x] `pakoda-onion-base` — reviewed 2026-12-21
 - [ ] `palak-paneer`
 - [ ] `paneer-butter-masala`
 - [x] `paneer-shami-kebab` — reviewed
