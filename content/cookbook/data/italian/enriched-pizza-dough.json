@@ -5,6 +5,7 @@
   "category": "Italian",
   "time": "28–54 hr, including 24–48 hr cold fermentation, bulk rest, final proof and baking.",
   "difficulty": "Medium",
+  "servings": "7 dough balls of about 265 g each",
   "image": "assets/images/italian/enriched-pizza-dough.jpg",
   "ingredients": [
     {
@@ -89,6 +90,5 @@
     "Avoid overloading the centre with toppings, as enriched dough can brown before a very wet centre cooks through.",
     "Brush the crust lightly with olive oil after baking if desired.",
     "Reserve up to 50 g of the measured 600 g water and add it gradually only if needed; do not add water beyond the listed formula."
-  ],
-  "servings": "7 dough balls of about 265 g each"
+  ]
 }
