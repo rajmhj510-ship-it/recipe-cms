@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Medium",
+  "servings": "4 burgers",
   "image": "assets/images/continental/classic-hamburger.jpg",
   "ingredients": [
     {
@@ -94,6 +95,5 @@
     "Handle the beef gently; overmixing makes the patties dense.",
     "Cook ground beef to 71°C (160°F); colour alone is not a reliable doneness check.",
     "Keep raw beef separate from ready-to-eat toppings and wash hands and utensils after handling it."
-  ],
-  "servings": "4 burgers"
+  ]
 }
