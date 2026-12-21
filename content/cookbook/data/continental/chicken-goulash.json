@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "1 hr 20 min, plus optional marinating",
   "difficulty": "Medium",
+  "servings": "4 servings",
   "image": "assets/images/continental/chicken-goulash.jpg",
   "ingredients": [
     {
@@ -104,6 +105,5 @@
     "Add paprika away from direct high heat so it does not scorch and become bitter.",
     "Chicken thighs stay moist during simmering. If using chicken breast instead, add it later and cook only until it reaches 74°C (165°F).",
     "Temper the sour cream and avoid boiling after adding it to reduce the risk of curdling."
-  ],
-  "servings": "4 servings"
+  ]
 }
