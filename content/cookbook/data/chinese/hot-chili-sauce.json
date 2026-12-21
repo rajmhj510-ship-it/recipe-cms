@@ -84,8 +84,12 @@
     "Use enough oil to fully preserve and mellow the chili paste.",
     "Pixian doubanjiang gives authentic Sichuan depth.",
     "Flavor develops as it rests in the refrigerator; keep chilled and use within 4 days.",
-    "Do not burn aromatics during oil infusion.",
-    "───────── Culinary Uses ─────────",
-    "This sauce pairs perfectly with dim sum, noodles, dumplings, stir-fries, or grilled meats."
-  ]
+    "Do not burn aromatics during oil infusion."
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Use as a condiment with dim sum, noodles, dumplings, stir-fries, or grilled meats."
+    ]
+  }
 }
