@@ -68,9 +68,12 @@
       ]
     }
   ],
-  "serves": "about 4 | North Indian",
-  "serving_suggestion": [
-    "Spoon the hot curry into a serving dish and arrange the koftas in the gravy just before serving.",
-    "Serve with steamed basmati rice, naan or roti."
-  ]
+  "servings": "About 4 servings",
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Spoon the hot curry into a serving dish and arrange the koftas in the gravy just before serving.",
+      "Serve with steamed basmati rice, naan or roti."
+    ]
+  }
 }
