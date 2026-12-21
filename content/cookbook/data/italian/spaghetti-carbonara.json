@@ -1,14 +1,80 @@
 {
-  "id":"912","title":"Spaghetti Carbonara","description":"A classic Roman pasta of spaghetti, crisp guanciale, Pecorino Romano, black pepper, and an egg-based sauce. The sauce is emulsified off the heat with starchy pasta water; no cream is needed for its silky texture.","category":"Italian","time":"25 min","difficulty":"Medium","image":"assets/images/italian/spaghetti-carbonara.jpg",
-  "ingredients":[{"title":"For the Carbonara","items":["200 g spaghetti","100 g guanciale, cut into small batons (pancetta is a substitute)","2 pasteurized egg yolks","1 pasteurized whole egg","60 g finely grated Pecorino Romano, plus extra for serving","Freshly ground black pepper","Salt, for the pasta water"]}
+  "id": "912",
+  "title": "Spaghetti Carbonara",
+  "description": "A classic Roman pasta of spaghetti, crisp guanciale, Pecorino Romano, black pepper, and an egg-based sauce. The sauce is emulsified off the heat with starchy pasta water; no cream is needed for its silky texture.",
+  "category": "Italian",
+  "time": "25 min",
+  "difficulty": "Medium",
+  "image": "assets/images/italian/spaghetti-carbonara.jpg",
+  "ingredients": [
+    {
+      "title": "For the Carbonara",
+      "items": [
+        "200 g spaghetti",
+        "100 g guanciale, cut into small batons (pancetta is a substitute)",
+        "2 pasteurized egg yolks",
+        "1 pasteurized whole egg",
+        "60 g finely grated Pecorino Romano, plus extra for serving",
+        "Freshly ground black pepper",
+        "Salt, for the pasta water"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Render the Guanciale","steps":["Place the guanciale in a cold skillet and set over low to medium-low heat.","Cook slowly, stirring occasionally, until the fat renders and the pieces are golden and crisp, about 6–8 minutes.","Remove the skillet from the heat and keep the rendered fat in the pan."]},
-    {"title":"Cook the Spaghetti","steps":["Bring a large pot of water to a boil and salt it lightly because the guanciale and cheese are already salty.","Cook the spaghetti until al dente, following the packet instructions.","Reserve at least 150 ml of pasta water before draining."]},
-    {"title":"Prepare the Egg and Cheese Mixture","steps":["In a bowl, whisk together the pasteurized egg yolks, whole egg, Pecorino Romano, and a generous amount of black pepper until thick.","Whisk in 1–2 tablespoons of warm pasta water to loosen the mixture slightly."]},
-    {"title":"Emulsify the Sauce","steps":["Add the drained spaghetti to the skillet with the guanciale and rendered fat. Toss to coat.","Remove the pan from direct heat and allow it to cool for 20–30 seconds.","Pour in the egg and cheese mixture while tossing vigorously.","Add reserved pasta water a little at a time until the sauce is glossy and clings to the strands. Do not return the pan to high heat or the eggs may scramble."]},
-    {"title":"Finish and Serve","steps":["Divide among warm plates immediately.","Finish with extra Pecorino Romano and freshly cracked black pepper."]}
+  "instruction": [
+    {
+      "title": "Render the Guanciale",
+      "steps": [
+        "Place the guanciale in a cold skillet and set over low to medium-low heat.",
+        "Cook slowly, stirring occasionally, until the fat renders and the pieces are golden and crisp, about 6–8 minutes.",
+        "Remove the skillet from the heat and keep the rendered fat in the pan."
+      ]
+    },
+    {
+      "title": "Cook the Spaghetti",
+      "steps": [
+        "Bring a large pot of water to a boil and salt it lightly because the guanciale and cheese are already salty.",
+        "Cook the spaghetti until al dente, following the packet instructions.",
+        "Reserve at least 150 ml of pasta water before draining."
+      ]
+    },
+    {
+      "title": "Prepare the Egg and Cheese Mixture",
+      "steps": [
+        "In a bowl, whisk together the pasteurized egg yolks, whole egg, Pecorino Romano, and a generous amount of black pepper until thick.",
+        "Whisk in 1–2 tablespoons of warm pasta water to loosen the mixture slightly."
+      ]
+    },
+    {
+      "title": "Emulsify the Sauce",
+      "steps": [
+        "Add the drained spaghetti to the skillet with the guanciale and rendered fat. Toss to coat.",
+        "Remove the pan from direct heat and allow it to cool for 20–30 seconds.",
+        "Pour in the egg and cheese mixture while tossing vigorously.",
+        "Add reserved pasta water a little at a time until the sauce is glossy and clings to the strands. Do not return the pan to high heat or the eggs may scramble."
+      ]
+    },
+    {
+      "title": "Finish and Serve",
+      "steps": [
+        "Divide among warm plates immediately.",
+        "Finish with extra Pecorino Romano and freshly cracked black pepper."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve immediately while the sauce is silky.","Pair with a simple green salad and crusty bread.","Offer extra Pecorino Romano and black pepper at the table."]},
-  "chefTips":["Guanciale gives the most traditional flavour; pancetta can be used if guanciale is unavailable.","Use pasteurized eggs for a lower-risk preparation because the sauce is not cooked to a firm set.","Remove the pan from the heat before adding the egg mixture to prevent scrambling.","Add pasta water gradually; too much at once can make the sauce thin.","Traditional Roman carbonara contains no cream."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve immediately while the sauce is silky.",
+      "Pair with a simple green salad and crusty bread.",
+      "Offer extra Pecorino Romano and black pepper at the table."
+    ]
+  },
+  "chefTips": [
+    "Guanciale gives the most traditional flavour; pancetta can be used if guanciale is unavailable.",
+    "Use pasteurized eggs for a lower-risk preparation because the sauce is not cooked to a firm set.",
+    "Remove the pan from the heat before adding the egg mixture to prevent scrambling.",
+    "Add pasta water gradually; too much at once can make the sauce thin.",
+    "Traditional Roman carbonara contains no cream."
+  ],
+  "yield": "2 servings"
 }
