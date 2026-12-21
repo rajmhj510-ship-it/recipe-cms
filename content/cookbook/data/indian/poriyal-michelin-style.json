@@ -1,11 +1,12 @@
 {
   "id": 466,
   "title": "Poriyal (Michelin-Style)",
+  "description": "This refined poriyal pairs tender-crisp green beans, baby carrots and bell peppers with a South Indian coconut-oil tempering of mustard, urad dal, chana dal, chilies and curry leaves. Fresh coconut, lime and toasted sesame finish the vegetable side with texture and brightness.",
   "category": "Indian",
-  "image": "assets/images/indian/poriyal-michelin-style.jpg",
   "time": "25 min",
   "difficulty": "Medium",
   "servings": 4,
+  "image": "assets/images/indian/poriyal-michelin-style.jpg",
   "ingredients": [
     {
       "title": "Vegetables",
@@ -86,6 +87,5 @@
     "Color & texture: Blanch vegetables separately to prevent overcooking and maintain vibrant colors.",
     "Flavor layering: Add aromatics like ginger, black pepper, and lime at different stages to create depth.",
     "Plating: Height and contrast elevate the dish visually—think vertical stack, not just a pile."
-  ],
-  "description": "This refined poriyal pairs tender-crisp green beans, baby carrots and bell peppers with a South Indian coconut-oil tempering of mustard, urad dal, chana dal, chilies and curry leaves. Fresh coconut, lime and toasted sesame finish the vegetable side with texture and brightness."
+  ]
 }
