@@ -1,16 +1,113 @@
 {
-  "id":"363","title":"Prawn Bisque","description":"A rich French-style prawn bisque made with roasted prawn shells, aromatic vegetables, tomato, wine, and seafood stock. The strained soup is enriched with cream and finished with tender sautéed prawns and fresh herbs.","category":"Continental","time":"1 hr 45 min","difficulty":"Medium","image":"assets/images/continental/prawn-bisque.jpg",
-  "ingredients":[
-    {"title":"For the Prawn Stock","items":["600 g raw prawn heads and shells","1 tbsp olive oil","1 medium onion, roughly chopped","1 carrot, roughly chopped","1 leek, white part only, roughly chopped","2 garlic cloves, crushed","1 tbsp tomato paste","60 ml brandy or Cognac, optional","150 ml dry white wine","1 litre unsalted fish or light seafood stock","2 sprigs fresh thyme","1 bay leaf","4–5 black peppercorns"]},
-    {"title":"For the Bisque","items":["2 tbsp unsalted butter","1 small shallot, finely diced","1 small carrot, finely diced","1 small celery stalk, finely diced","1 tbsp all-purpose flour","150 g ripe tomatoes, peeled and chopped, or crushed canned tomatoes","150 ml heavy cream","Salt and white pepper, to taste","A pinch of cayenne or Espelette pepper, optional","2 tsp lemon juice"]},
-    {"title":"For the Garnish","items":["200 g raw prawn tails, peeled and deveined","1 tbsp butter","1 tsp olive oil","Chopped chives or dill"]}
+  "id": "363",
+  "title": "Prawn Bisque",
+  "description": "A rich French-style prawn bisque made with roasted prawn shells, aromatic vegetables, tomato, wine, and seafood stock. The strained soup is enriched with cream and finished with tender sautéed prawns and fresh herbs.",
+  "category": "Continental",
+  "time": "1 hr 45 min",
+  "difficulty": "Medium",
+  "image": "assets/images/continental/prawn-bisque.jpg",
+  "ingredients": [
+    {
+      "title": "For the Prawn Stock",
+      "items": [
+        "600 g raw prawn heads and shells",
+        "1 tbsp olive oil",
+        "1 medium onion, roughly chopped",
+        "1 carrot, roughly chopped",
+        "1 leek, white part only, roughly chopped",
+        "2 garlic cloves, crushed",
+        "1 tbsp tomato paste",
+        "60 ml brandy or Cognac, optional",
+        "150 ml dry white wine",
+        "1 litre unsalted fish or light seafood stock",
+        "2 sprigs fresh thyme",
+        "1 bay leaf",
+        "4–5 black peppercorns"
+      ]
+    },
+    {
+      "title": "For the Bisque",
+      "items": [
+        "2 tbsp unsalted butter",
+        "1 small shallot, finely diced",
+        "1 small carrot, finely diced",
+        "1 small celery stalk, finely diced",
+        "1 tbsp all-purpose flour",
+        "150 g ripe tomatoes, peeled and chopped, or crushed canned tomatoes",
+        "150 ml heavy cream",
+        "Salt and white pepper, to taste",
+        "A pinch of cayenne or Espelette pepper, optional",
+        "2 tsp lemon juice"
+      ]
+    },
+    {
+      "title": "For the Garnish",
+      "items": [
+        "200 g raw prawn tails, peeled and deveined",
+        "1 tbsp butter",
+        "1 tsp olive oil",
+        "Chopped chives or dill"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Prepare the Prawn Stock","steps":["Heat the olive oil in a large heavy saucepan over medium-high heat.","Add the raw prawn heads and shells and cook for 5–7 minutes, stirring, until they turn pink and aromatic.","Add the onion, carrot, leek, and garlic. Cook for 3–4 minutes until softened.","Stir in the tomato paste and cook for 1–2 minutes.","Add the brandy if using and simmer until reduced. Do not ignite the alcohol.","Pour in the white wine and reduce by about half.","Add the seafood stock, thyme, bay leaf, and peppercorns. Simmer gently for 20–25 minutes, skimming any foam.","Strain through a fine sieve, pressing the shells gently to extract flavour. Discard the solids."]},
-    {"title":"Make the Bisque Base","steps":["Melt the butter in a clean saucepan. Add the shallot, carrot, and celery and sweat gently for 6–8 minutes without browning.","Stir in the flour and cook for 1 minute.","Add the tomatoes and gradually whisk in the hot prawn stock to avoid lumps.","Simmer gently for about 20 minutes until the vegetables are soft and the flavours have developed.","Blend carefully until smooth, then strain through a fine sieve for a silky texture.","Return to the pan, stir in the cream, and season with salt, white pepper, and cayenne if using.","Add the lemon juice just before serving. Keep warm over low heat without boiling."]},
-    {"title":"Cook the Prawns","steps":["Heat the butter and olive oil in a skillet over medium heat.","Add the peeled prawns and sauté for about 1–2 minutes per side, depending on size, until opaque and firm.","For a temperature check, the thickest part should reach 63°C (145°F). Season lightly."]},
-    {"title":"Serve","steps":["Ladle the hot bisque into warmed bowls.","Arrange the cooked prawns in the centre of each bowl.","Finish with chopped chives or dill and a small drizzle of cream or herb oil.","Serve immediately."]}
+  "instruction": [
+    {
+      "title": "Prepare the Prawn Stock",
+      "steps": [
+        "Heat the olive oil in a large heavy saucepan over medium-high heat.",
+        "Add the raw prawn heads and shells and cook for 5–7 minutes, stirring, until they turn pink and aromatic.",
+        "Add the onion, carrot, leek, and garlic. Cook for 3–4 minutes until softened.",
+        "Stir in the tomato paste and cook for 1–2 minutes.",
+        "Add the brandy if using and simmer until reduced. Do not ignite the alcohol.",
+        "Pour in the white wine and reduce by about half.",
+        "Add the seafood stock, thyme, bay leaf, and peppercorns. Simmer gently for 20–25 minutes, skimming any foam.",
+        "Strain through a fine sieve, pressing the shells gently to extract flavour. Discard the solids."
+      ]
+    },
+    {
+      "title": "Make the Bisque Base",
+      "steps": [
+        "Melt the butter in a clean saucepan. Add the shallot, carrot, and celery and sweat gently for 6–8 minutes without browning.",
+        "Stir in the flour and cook for 1 minute.",
+        "Add the tomatoes and gradually whisk in the hot prawn stock to avoid lumps.",
+        "Simmer gently for about 20 minutes until the vegetables are soft and the flavours have developed.",
+        "Blend carefully until smooth, then strain through a fine sieve for a silky texture.",
+        "Return to the pan, stir in the cream, and season with salt, white pepper, and cayenne if using.",
+        "Add the lemon juice just before serving. Keep warm over low heat without boiling."
+      ]
+    },
+    {
+      "title": "Cook the Prawns",
+      "steps": [
+        "Heat the butter and olive oil in a skillet over medium heat.",
+        "Add the peeled prawns and sauté for about 1–2 minutes per side, depending on size, until opaque and firm.",
+        "For a temperature check, the thickest part should reach 63°C (145°F). Season lightly."
+      ]
+    },
+    {
+      "title": "Serve",
+      "steps": [
+        "Ladle the hot bisque into warmed bowls.",
+        "Arrange the cooked prawns in the centre of each bowl.",
+        "Finish with chopped chives or dill and a small drizzle of cream or herb oil.",
+        "Serve immediately."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve as a starter with toasted baguette or garlic crostini.","Pair with a dry white wine such as Chardonnay or Riesling.","Finish with fresh chives or dill and a small swirl of cream."]},
-  "chefTips":["Roast the prawn shells until aromatic to build a deep seafood flavour.","Do not simmer prawn shells for too long; a gentle 20–25 minute extraction helps avoid bitter flavours.","Do not ignite the brandy; simmering it reduces the alcohol safely without an open flame.","Strain the stock and finished soup for a smooth texture.","Cook the garnish prawns until opaque and firm; avoid overcooking them."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve as a starter with toasted baguette or garlic crostini.",
+      "Pair with a dry white wine such as Chardonnay or Riesling.",
+      "Finish with fresh chives or dill and a small swirl of cream."
+    ]
+  },
+  "chefTips": [
+    "Roast the prawn shells until aromatic to build a deep seafood flavour.",
+    "Do not simmer prawn shells for too long; a gentle 20–25 minute extraction helps avoid bitter flavours.",
+    "Do not ignite the brandy; simmering it reduces the alcohol safely without an open flame.",
+    "Strain the stock and finished soup for a smooth texture.",
+    "Cook the garnish prawns until opaque and firm; avoid overcooking them."
+  ],
+  "yield": "4–6 starter servings"
 }
