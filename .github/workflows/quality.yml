@@ -92,6 +92,8 @@ jobs:
 
       - name: Test canonical recipe selection
         run: npm run test:canonical-recipes
+      - name: Test production recipe source identity audit
+        run: npm run test:recipe-source-identity-audit
 
       - name: Test cookbook image audit
         run: npm run test:cookbook-image-audit
