@@ -453,3 +453,5 @@ Total currently unresolved: 40 records. No servings were added without an explic
 
 - [x] `fresh-spring-rolls` — reviewed 2026-12-21
 
+
+- **Chinese second pass, batch 3 (8/42):** Rechecked Five-Spice Powder, Glass Noodle Salad, Homemade Chinese Noodles with Stir-Fried Vegetables, Honey Chili Vegetable Balls, Honey Glazed Mushrooms, Hot Chili Sauce, Hot Garlic with Chinese Vegetables, and Hot Garlic Sauce. Corrected Hot Garlic Sauce to explicitly add its listed salt with the other liquid seasonings; the method previously omitted it. No other clear ingredient/method mismatch requiring a correction was identified in this batch. Focused consistency and safety wording review only; not full authenticity or publication approval.
