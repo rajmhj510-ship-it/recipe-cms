@@ -1,17 +1,102 @@
 {
-  "id":"611","title":"Vegetarian Loaded Nachos","description":"Crisp tortilla chips are layered with black beans, refried beans, sweet corn, peppers, and melted cheddar and Monterey Jack, then finished with salsa, avocado, jalapeños, and crema. This hearty meat-free version is ideal for sharing.","category":"Mexican","time":"30 min","difficulty":"Easy","image":"assets/images/mexican/loaded-nachos.jpg",
-  "ingredients":[
-    {"title":"For the Nachos Base","items":["200 g thick-cut tortilla chips","1 cup shredded sharp cheddar","1 cup shredded Monterey Jack","½ cup crumbled queso fresco"]},
-    {"title":"For the Bean and Vegetable Topping","items":["1 cup cooked black beans, rinsed and drained","½ cup refried beans","½ cup sweet corn kernels, drained if canned","½ red bell pepper, finely diced","½ small red onion, finely diced","1 tsp ground cumin","½ tsp smoked paprika","1 tbsp neutral oil, optional","Salt and black pepper, to taste"]},
-    {"title":"For the Fresh Toppings","items":["1 medium tomato, diced","¼ cup pickled jalapeños, sliced","½ ripe avocado, diced","¼ cup chopped fresh cilantro","½ cup sour cream or Mexican crema","½ cup salsa verde or salsa roja","Lime wedges, for serving"]}
+  "id": "611",
+  "title": "Vegetarian Loaded Nachos",
+  "description": "Crisp tortilla chips are layered with black beans, refried beans, sweet corn, peppers, and melted cheddar and Monterey Jack, then finished with salsa, avocado, jalapeños, and crema. This hearty meat-free version is ideal for sharing.",
+  "category": "Mexican",
+  "time": "30 min",
+  "difficulty": "Easy",
+  "image": "assets/images/mexican/loaded-nachos.jpg",
+  "ingredients": [
+    {
+      "title": "For the Nachos Base",
+      "items": [
+        "200 g thick-cut tortilla chips",
+        "1 cup shredded sharp cheddar",
+        "1 cup shredded Monterey Jack",
+        "½ cup crumbled queso fresco"
+      ]
+    },
+    {
+      "title": "For the Bean and Vegetable Topping",
+      "items": [
+        "1 cup cooked black beans, rinsed and drained",
+        "½ cup refried beans",
+        "½ cup sweet corn kernels, drained if canned",
+        "½ red bell pepper, finely diced",
+        "½ small red onion, finely diced",
+        "1 tsp ground cumin",
+        "½ tsp smoked paprika",
+        "1 tbsp neutral oil, optional",
+        "Salt and black pepper, to taste"
+      ]
+    },
+    {
+      "title": "For the Fresh Toppings",
+      "items": [
+        "1 medium tomato, diced",
+        "¼ cup pickled jalapeños, sliced",
+        "½ ripe avocado, diced",
+        "¼ cup chopped fresh cilantro",
+        "½ cup sour cream or Mexican crema",
+        "½ cup salsa verde or salsa roja",
+        "Lime wedges, for serving"
+      ]
+    }
   ],
-  "instruction":[
-    {"title":"Prepare the Bean Mixture","steps":["Heat the oil in a skillet over medium heat if using.","Add the red onion and bell pepper and cook for 3–4 minutes until softened.","Stir in the black beans, refried beans, corn, cumin, paprika, salt, and pepper.","Add 1–2 tablespoons of water if the mixture is too thick. Heat until steaming, then remove from the heat."]},
-    {"title":"Layer the Nachos","steps":["Heat the oven to 190°C (375°F).","Spread half the tortilla chips over a large oven-safe tray.","Scatter over half the bean mixture and half the cheddar and Monterey Jack.","Add the remaining chips, bean mixture, and cheese in a second layer."]},
-    {"title":"Bake","steps":["Bake for 7–10 minutes until the cheese is melted and bubbling.","Remove from the oven and allow to stand for 1 minute."]},
-    {"title":"Add Fresh Toppings","steps":["Scatter over the tomato, pickled jalapeños, avocado, and cilantro.","Drizzle with crema and salsa, or serve the sauces on the side.","Finish with crumbled queso fresco and lime wedges."]},
-    {"title":"Serve","steps":["Serve immediately while the chips are crisp and the cheese is hot."]}
+  "instruction": [
+    {
+      "title": "Prepare the Bean Mixture",
+      "steps": [
+        "Heat the oil in a skillet over medium heat if using.",
+        "Add the red onion and bell pepper and cook for 3–4 minutes until softened.",
+        "Stir in the black beans, refried beans, corn, cumin, paprika, salt, and pepper.",
+        "Add 1–2 tablespoons of water if the mixture is too thick. Heat until steaming, then remove from the heat."
+      ]
+    },
+    {
+      "title": "Layer the Nachos",
+      "steps": [
+        "Heat the oven to 190°C (375°F).",
+        "Spread half the tortilla chips over a large oven-safe tray.",
+        "Scatter over half the bean mixture and half the cheddar and Monterey Jack.",
+        "Add the remaining chips, bean mixture, and cheese in a second layer."
+      ]
+    },
+    {
+      "title": "Bake",
+      "steps": [
+        "Bake for 7–10 minutes until the cheese is melted and bubbling.",
+        "Remove from the oven and allow to stand for 1 minute."
+      ]
+    },
+    {
+      "title": "Add Fresh Toppings",
+      "steps": [
+        "Scatter over the tomato, pickled jalapeños, avocado, and cilantro.",
+        "Drizzle with crema and salsa, or serve the sauces on the side.",
+        "Finish with crumbled queso fresco and lime wedges."
+      ]
+    },
+    {
+      "title": "Serve",
+      "steps": [
+        "Serve immediately while the chips are crisp and the cheese is hot."
+      ]
+    }
   ],
-  "servingSuggestions":{"title":"Serving Suggestions","items":["Serve as a vegetarian appetizer for sharing or a casual main course.","Pair with guacamole, extra salsa, or Mexican rice.","Add grilled mushrooms or roasted vegetables for extra substance."]},
-  "chefTips":["This is a meat-free variation; keep the bean mixture thick so it does not soften the chips too quickly.","Layer cheese between the chips so it binds the toppings throughout.","Add avocado, tomato, crema, and salsa after baking to keep them fresh.","Serve immediately; nachos soften as they stand."]
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve as a vegetarian appetizer for sharing or a casual main course.",
+      "Pair with guacamole, extra salsa, or Mexican rice.",
+      "Add grilled mushrooms or roasted vegetables for extra substance."
+    ]
+  },
+  "chefTips": [
+    "This is a meat-free variation; keep the bean mixture thick so it does not soften the chips too quickly.",
+    "Layer cheese between the chips so it binds the toppings throughout.",
+    "Add avocado, tomato, crema, and salsa after baking to keep them fresh.",
+    "Serve immediately; nachos soften as they stand."
+  ],
+  "yield": "4–6 appetizer servings or 2–3 main-course servings"
 }
