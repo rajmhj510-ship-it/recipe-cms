@@ -24,7 +24,7 @@ This method does not infer identity from a similar title or image basename. It i
   - Production row 315, `Potato Chili`: Chinese source ID 221 (`data/chinese/potato-chili.json`) and Indo-Chinese source ID 1005 (`data/indo-chinese/potato-chili.json`).
   - Production row 336, `Tomato Sauce`: Continental source ID 390 (`data/continental/tomato-sauce.json`) and Italian source ID 903 (`data/italian/tomato-sauce.json`).
 
-Of the 42 uniquely matched rows with a different non-null `githubId`, 27 candidate target IDs are currently occupied by another production row and 15 are unoccupied. The 27 occupied targets require a complete, one-to-one reassignment plan; updating them individually would violate the unique constraint or assign a source ID to the wrong row. The 15 unoccupied targets are candidates only and still require content/image review before any production write.
+Of the 42 uniquely matched rows with a different non-null `githubId`, 27 candidate target IDs are currently occupied by another production row and 15 are unoccupied. Nineteen of those 27 occupying rows are also in the 42-row mismatch set; eight are outside that set and need their own legacy slug/title identity review before the collision chains can be considered complete. The 27 occupied targets require a complete, one-to-one reassignment plan; updating them individually would violate the unique constraint or assign a source ID to the wrong row. The 15 unoccupied targets are candidates only and still require content/image review before any production write.
 
 ## The 42 linked source-ID mismatches
 
