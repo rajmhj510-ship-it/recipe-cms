@@ -23,6 +23,8 @@ These are targeted content checks, not full publication approvals:
 
 The remaining cuisines still require comparable recipe-by-recipe method, quantity, yield, timing, authenticity, and safety review.
 
+- **Thai focused second pass (14/14):** Rechecked all 14 Thai recipe JSONs against the directory inventory. Clarified optional chilli/basil garnishes and the optional Nam Khon variation in Tom Kha Gai and Tom Yum Gai, and made the optional chilli-vinegar accompaniment explicit for Khao Moo Daeng. The other 11 records needed no additional correction in this pass. This is a focused consistency check, not source-backed authenticity or publication approval.
+
 - **Italian focused second pass completed (21/21):** The final 3 records—Spaghetti with Bolognese-Style Ragù, Spaghetti Carbonara, and Italian Tomato Sauce—were rechecked for ingredient/method alignment, timing, yields, and handling. No additional correction was justified. Together with the preceding Italian batches, all 21 Italian recipe JSONs now have a second focused consistency pass; this does not constitute source-backed authenticity or publication approval.
 
 - **Italian focused second pass (6 records):** Rechecked Caprese Salad, Chicken Cacciatore, Chicken Parmigiana, Chicken Piccata, Enriched Pizza Dough, and Creamy Fettuccine Alfredo for ingredient/method alignment, optional ingredients, dough arithmetic, and timing. Clarified optional capers/olives in Chicken Cacciatore and optional red pepper flakes in Chicken Parmigiana. No other clear defect justified a change in this batch. This is a focused consistency check, not source-backed authenticity or publication approval.
