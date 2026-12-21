@@ -5,6 +5,7 @@
   "category": "Arabic",
   "time": "About 4 hr 30 min (includes 4 hr minimum marination; longer if overnight)",
   "difficulty": "Easy",
+  "servings": "4–6 servings",
   "image": "assets/images/arabic/chicken-shawarma.jpg",
   "ingredients": [
     {
@@ -98,6 +99,5 @@
     "Marination: Overnight marination is key for tender, flavorful shawarma.",
     "Char Flavor: Finish under the broiler or on a hot skillet for authentic restaurant char.",
     "Sauce: Homemade garlic sauce elevates the dish dramatically."
-  ],
-  "servings": "4–6 servings"
+  ]
 }
