@@ -1,11 +1,12 @@
 {
   "id": 418,
   "title": "Paneer Tikka",
+  "description": "Paneer Tikka consists of paneer cubes and optional onion, capsicum and tomatoes marinated in thick yogurt, gram flour, lemon, mustard oil and tandoori spices. The skewers are roasted, grilled or pan-cooked until the edges are lightly charred; serve with green chutney and lemon.",
   "category": "Indian",
-  "image": "assets/images/indian/paneer-tikka.jpg",
   "time": "1 hr 30 min (including at least 1 hr marination)",
   "difficulty": "Easy",
   "servings": "4 servings",
+  "image": "assets/images/indian/paneer-tikka.jpg",
   "ingredients": [
     {
       "title": "For the Marinade",
@@ -118,6 +119,5 @@
     "Heat: High cooking heat helps develop the signature golden and lightly charred edges.",
     "Spacing: Do not overcrowd the skewers or pan; leave space between pieces for even cooking.",
     "Paneer texture: Avoid overcooking, as paneer can become firm and chewy."
-  ],
-  "description": "Paneer Tikka consists of paneer cubes and optional onion, capsicum and tomatoes marinated in thick yogurt, gram flour, lemon, mustard oil and tandoori spices. The skewers are roasted, grilled or pan-cooked until the edges are lightly charred; serve with green chutney and lemon."
+  ]
 }
