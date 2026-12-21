@@ -5,6 +5,7 @@
   "category": "Continental",
   "time": "55 min",
   "difficulty": "Medium",
+  "servings": "4 servings",
   "image": "assets/images/continental/poached-fish-florentine.jpg",
   "ingredients": [
     {
@@ -118,6 +119,5 @@
     "Squeeze excess water from the spinach to prevent a watery base.",
     "Cook fish according to thickness and verify 63°C (145°F) in the centre.",
     "Keep the Mornay sauce thick enough to coat the fish without drowning it."
-  ],
-  "servings": "4 servings"
+  ]
 }
