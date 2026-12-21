@@ -303,17 +303,17 @@ Inventory snapshot: 363 recipe JSON files. This is a live checklist; update stat
 
 ## Indo-chinese (5)
 
-- [ ] `butter-garlic-chicken`
-- [ ] `chicken-manchow-soup`
-- [ ] `manchow-soup`
-- [ ] `potato-chili`
-- [ ] `vegetable-manchow-soup`
+- [x] `butter-garlic-chicken` — reviewed 2026-12-21
+- [x] `chicken-manchow-soup` — reviewed 2026-12-21
+- [x] `manchow-soup` — reviewed 2026-12-21
+- [x] `potato-chili` — reviewed 2026-12-21
+- [x] `vegetable-manchow-soup` — reviewed 2026-12-21
 
 ## Italian (21)
 
-- [ ] `caprese-salad`
-- [ ] `chicken-cacciatore`
-- [ ] `chicken-parmigiana`
+- [x] `caprese-salad` — reviewed 2026-12-21
+- [x] `chicken-cacciatore` — reviewed 2026-12-21
+- [x] `chicken-parmigiana` — reviewed 2026-12-21
 - [ ] `chicken-piccata`
 - [ ] `enriched-pizza-dough`
 - [ ] `fettuccine-alfredo-sauce`
