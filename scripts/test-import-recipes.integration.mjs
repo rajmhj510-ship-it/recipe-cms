@@ -210,6 +210,16 @@ try {
     instruction_steps: 1,
   });
   console.log("PASS: successful import persists the full recipe graph.");
+
+  const guardedImport = runImporter(["--apply", "--require-empty-database"]);
+  assert.equal(guardedImport.status, 1, guardedImport.output);
+  assert.match(
+    guardedImport.output,
+    /Refusing fresh cookbook import: database contains 3 recipe rows\. No records were changed\./,
+  );
+  const guardedRecipeCount = await client.query('SELECT COUNT(*)::int AS total FROM "Recipe"');
+  assert.equal(guardedRecipeCount.rows[0].total, 3);
+  console.log("PASS: fresh-import guard refuses a non-empty database without changing rows.");
   const importedTiming = await client.query(
     `SELECT "prepTime", "cookTime", "timeIsEstimated" FROM "Recipe" WHERE slug = $1`,
     ["atomic-import-rollback-fixture"],
