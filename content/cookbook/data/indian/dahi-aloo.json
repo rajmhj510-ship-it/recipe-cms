@@ -6,7 +6,7 @@
   "time": "40 min",
   "difficulty": "Medium",
   "servings": 3,
-  "image": "assets/images/indian/dahi-aloo.jpg",
+  "image": "/cookbook/images/indian/dahi-aloo.jpg",
   "ingredients": [
     {
       "title": "Main",
