@@ -5,7 +5,7 @@
     "category": "Arabic",
     "file": "data/arabic/falafel.json",
     "image": "/cookbook/images/arabic/falafel.jpg",
-    "description": "Golden and crispy chickpea fritters seasoned with fresh herbs and aromatic Middle Eastern spices.",
+    "description": "Falafel is a beloved Middle Eastern street food made from soaked chickpeas, fresh herbs, and aromatic spices. Crispy on the outside and tender inside, it is traditionally served in warm pita bread or as part of a mezze platter with tahini and fresh vegetables.",
     "time": "About 45 min, plus 12–18 hr soaking",
     "difficulty": "Medium",
     "servings": "about 20 falafel balls"
@@ -16,7 +16,7 @@
     "category": "Arabic",
     "file": "data/arabic/hummus.json",
     "image": "/cookbook/images/arabic/hummus.jpg",
-    "description": "Creamy chickpea dip blended with tahini, garlic, lemon juice, and extra virgin olive oil.",
+    "description": "Hummus is one of the most iconic dishes of the Middle East, loved for its silky texture, rich sesame flavor, and bright citrus notes. Made from chickpeas, tahini, lemon, and garlic, it is a versatile dip, spread, or mezze centerpiece enjoyed throughout the Arabic world.",
     "time": "About 1 hr 45 min, plus 12 hr soaking",
     "difficulty": "Easy",
     "servings": 6
@@ -38,7 +38,7 @@
     "category": "Arabic",
     "file": "data/arabic/tahini-paste.json",
     "image": "/cookbook/images/arabic/tahini-paste.jpg",
-    "description": "Smooth sesame seed paste that adds rich, nutty flavor to countless Middle Eastern recipes.",
+    "description": "Tahini Paste is a smooth, rich sesame-based paste made from toasted sesame seeds and oil. It has a nutty, creamy flavor and is widely used as a base for hummus, tahini sauce, and drizzles over roasted vegetables or falafel.",
     "time": "20 min",
     "difficulty": "Easy",
     "servings": "about 1 cup (240 ml)"
@@ -49,7 +49,7 @@
     "category": "Arabic",
     "file": "data/arabic/tahini-sauce.json",
     "image": "/cookbook/images/arabic/tahini-sauce.jpg",
-    "description": "Creamy sesame sauce blended with lemon, garlic, and seasonings for dipping and drizzling.",
+    "description": "A creamy, tangy tahini sauce made by whisking pure sesame paste with fresh lemon juice, garlic, and cold water. Add the water gradually for a smooth, pourable consistency, then finish with olive oil and spices if desired.",
     "time": "10 min",
     "difficulty": "Easy",
     "servings": "about 1 cup (240 ml)"
@@ -71,7 +71,7 @@
     "category": "Arabic",
     "file": "data/arabic/labneh.json",
     "image": "/cookbook/images/arabic/labneh.jpg",
-    "description": "Thick and creamy strained yogurt traditionally served with olive oil, herbs, and warm bread.",
+    "description": "Labneh is a traditional Arabic strained yogurt cheese known for its thick, creamy texture and tangy flavor. Made by draining Greek yogurt, it is commonly served as a dip, spread, or part of a mezze platter with olive oil, herbs, and spices.",
     "time": "24–48 hr",
     "difficulty": "Easy",
     "servings": "about 500 g"
