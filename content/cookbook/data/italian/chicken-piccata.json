@@ -6,7 +6,7 @@
   "time": "35 min",
   "difficulty": "Medium",
   "servings": "4 servings",
-  "image": "assets/images/italian/chicken-piccata.jpg",
+  "image": "/cookbook/images/italian/chicken-piccata.jpg",
   "ingredients": [
     {
       "title": "For the Chicken",
