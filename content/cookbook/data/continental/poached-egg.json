@@ -6,7 +6,7 @@
   "time": "10 min",
   "difficulty": "Medium",
   "servings": "2 servings (2 eggs each)",
-  "image": "assets/images/continental/poached-egg.jpg",
+  "image": "/cookbook/images/continental/poached-egg.jpg",
   "ingredients": [
     {
       "title": "For the Eggs",
