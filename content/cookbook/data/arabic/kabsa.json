@@ -5,7 +5,7 @@
   "category": "Arabic",
   "time": "90 min with chicken; about 2 hr 30 min with lamb",
   "difficulty": "Hard",
-  "image": "assets/images/arabic/kabsa.jpg",
+  "image": "/cookbook/images/arabic/kabsa.jpg",
   "ingredients": [
     {
       "title": "For the Meat",
