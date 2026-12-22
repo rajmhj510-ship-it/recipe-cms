@@ -676,7 +676,7 @@
     "category": "Indian",
     "file": "data/indian/boondi-raita.json",
     "image": "/cookbook/images/indian/boondi-raita.jpg",
-    "time": "20 min",
+    "time": "20 min (plus optional chilling)",
     "difficulty": "Easy",
     "description": "Boondi raita combines crisp gram-flour pearls with whisked yogurt, roasted cumin, chili and fresh herbs. Add the boondi shortly before serving for a little texture, or soak it briefly first for a softer raita. It is a cooling accompaniment to biryani, pulao and spicy meals.",
     "servings": 4
@@ -690,7 +690,7 @@
     "time": "Prep: 30 min | Cooking: 20–25 min",
     "difficulty": "Medium",
     "description": "A classic Rajasthani street snack from Jodhpur: large mild green chilies are slit, filled with tangy spiced potato masala, coated in seasoned gram-flour batter and fried until crisp and golden. Serve hot with green and tamarind chutneys.",
-    "servings": 4
+    "servings": "4 servings (8–10 mirchi vada)"
   },
   {
     "id": 464,
@@ -701,7 +701,7 @@
     "time": "15 min",
     "difficulty": "Easy",
     "description": "Fresh coconut chutney is a South Indian accompaniment made by blending grated coconut with roasted chana dal, green chilies, ginger and coriander. A quick mustard-seed, curry-leaf and urad-dal tempering adds aroma; serve with dosa, idli or vada.",
-    "servings": 4
+    "servings": "About 1 cup"
   },
   {
     "id": 465,
