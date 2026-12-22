@@ -1,7 +1,7 @@
 {
   "id": 208,
-  "title": "Thenthuk (Tibetan Soup)",
-  "description": "Thenthuk is a hearty Tibetan hand-pulled noodle soup with a warming chicken or vegetable-stock broth, tender chicken, mushrooms, carrot and napa cabbage. Pieces of simple wheat dough are stretched directly into the simmering soup and cooked until tender.",
+  "title": "Chicken Thenthuk (Tibetan Hand-Pulled Noodle Soup)",
+  "description": "A home-style chicken version of Tibetan thenthuk: irregular pieces of hand-pulled wheat dough are cooked directly in a warming broth with chicken, onion, tomato, daikon, carrot and spinach. Traditional meat versions often use mutton or yak; chicken is a lighter variation.",
   "category": "Tibetan",
   "time": "50 min",
   "difficulty": "Medium",
@@ -9,80 +9,81 @@
   "image": "assets/images/tibetan/thenthuk.jpg",
   "ingredients": [
     {
-      "title": "For the Dough",
+      "title": "For the Noodle Dough",
       "items": [
-        "2 cups all-purpose flour",
-        "¾ cup water (adjust as needed)",
-        "½ tsp salt",
-        "1 tsp sesame oil"
+        "2 cups all-purpose flour (about 250 g)",
+        "¾ cup water (about 180 ml), added gradually",
+        "½ tsp fine salt"
       ]
     },
     {
       "title": "For the Broth",
       "items": [
-        "6 cups chicken or vegetable stock (preferably homemade)",
-        "200 g chicken breast or thigh, thinly sliced",
-        "100 g shiitake or oyster mushrooms, sliced",
-        "1 medium carrot, julienned",
-        "1 cup Napa cabbage, thinly sliced",
-        "2 stalks spring onion, chopped",
-        "2 cloves garlic, minced",
-        "1-inch piece ginger, minced",
-        "1 tbsp soy sauce",
-        "1 tbsp Shaoxing wine (optional, for authentic depth)",
-        "1 tsp sesame oil",
-        "Salt and white pepper, to taste",
-        "1 tbsp neutral oil, for sautéing the aromatics and chicken"
+        "6 cups (1.4 litres) chicken stock",
+        "200 g boneless chicken thigh or breast, thinly sliced",
+        "1 tbsp neutral oil",
+        "1 small onion, thinly sliced",
+        "2 garlic cloves, minced",
+        "1 tbsp fresh ginger, finely minced",
+        "1 medium tomato, roughly chopped",
+        "1 medium carrot, cut into thin strips",
+        "1 cup daikon radish, cut into thin strips",
+        "1 tbsp light soy sauce, or to taste",
+        "Salt and freshly ground black pepper, to taste",
+        "1 cup spinach, roughly chopped",
+        "2 spring onions, chopped"
       ]
     },
     {
       "title": "Optional Garnishes",
       "items": [
-        "Fresh cilantro or parsley",
-        "Chili oil or flakes",
-        "Crispy fried shallots"
+        "Fresh cilantro, chopped",
+        "Tibetan-style chili flakes or chili oil, to taste"
       ]
     }
   ],
   "instruction": [
     {
-      "title": "Prepare the Dough",
+      "title": "Make and Rest the Dough",
       "steps": [
-        "In a mixing bowl, combine flour and salt. Gradually add water and sesame oil while kneading until a smooth, elastic dough forms.",
-        "Cover with a damp cloth and let rest for 20–30 minutes."
+        "Combine the flour and salt in a bowl. Gradually add the water, mixing until a firm but supple dough forms.",
+        "Knead for 5–7 minutes until smooth. Cover and rest for 20–30 minutes so the dough becomes easier to stretch.",
+        "Keep the dough covered while preparing the broth so its surface does not dry out."
       ]
     },
     {
-      "title": "Prepare the Broth",
+      "title": "Build the Chicken Broth",
       "steps": [
-        "Heat the listed 1 tbsp neutral oil in a wok or deep pot. Sauté garlic and ginger until fragrant.",
-        "Add chicken slices and cook until lightly golden. Continue cooking through the simmering stage until the thickest piece reaches 74°C (165°F).",
-        "Add mushrooms, carrot, and cabbage. Stir-fry for 2–3 minutes.",
-        "Pour in stock, soy sauce and the optional Shaoxing wine if using. Bring to a boil, then reduce heat and simmer for 10 minutes.",
-        "Adjust seasoning with salt, white pepper, and sesame oil."
+        "Heat the neutral oil in a heavy pot over medium heat. Add the onion and cook for 2–3 minutes until beginning to soften.",
+        "Add the garlic and ginger and stir for 30 seconds until fragrant.",
+        "Add the chicken and cook, stirring, until the outside is no longer raw. Add the tomato, carrot and daikon; cook for 2 minutes.",
+        "Pour in the chicken stock and bring to a boil. Reduce to a steady simmer and cook for 10–15 minutes until the vegetables are tender and the thickest chicken pieces reach 74°C (165°F).",
+        "Season with soy sauce, salt and black pepper. Keep the broth simmering while shaping the noodles."
       ]
     },
     {
-      "title": "Make the Noodles",
+      "title": "Pull the Noodles into the Soup",
       "steps": [
-        "Roll the dough into a log about 1 inch thick. Flatten slightly.",
-        "Using your hands, pinch off small portions and stretch/pull them directly into boiling broth (traditional 'hand-pulled' style). Alternatively, roll thin and cut into strips.",
-        "Cook noodles in the simmering broth for 3–5 minutes until tender."
+        "Divide the dough into 3–4 portions. Keep the unused portions covered.",
+        "Flatten one portion into a short strip. Hold it over the simmering broth and stretch it gently, tearing off irregular thumb-length pieces directly into the pot.",
+        "Repeat with the remaining dough, stirring gently so the pieces do not stick together. Add a little stock or hot water if the broth becomes too concentrated.",
+        "Simmer for 3–5 minutes, until the dough pieces are cooked through and no longer taste floury."
       ]
     },
     {
-      "title": "Finish & Serve",
+      "title": "Finish and Serve",
       "steps": [
-        "Ladle the soup with noodles and chicken into bowls.",
-        "Garnish with spring onion and fresh cilantro if using; add the optional chili oil or crispy fried shallots if desired.",
-        "Serve piping hot."
+        "Stir in the spinach and spring onions and cook for about 30–60 seconds, just until the greens wilt.",
+        "Taste and adjust the seasoning. Ladle the noodles, chicken and vegetables into warm bowls.",
+        "Finish with cilantro and chili flakes or chili oil if desired. Serve immediately."
       ]
     }
   ],
   "chefTips": [
-    "Use homemade chicken stock for deeper flavor.",
-    "Slightly undercook vegetables so they retain crunch.",
-    "Pull noodles directly into the broth for authentic texture.",
-    "A touch of sesame oil at the end elevates aroma."
+    "Thenthuk means pulled noodles. Stretch and tear the dough directly into the simmering broth rather than cutting uniform pasta shapes.",
+    "Traditional meat versions commonly use mutton or yak; this recipe is clearly a chicken variation. Beef or mutton can be substituted, with longer simmering as needed.",
+    "Daikon, tomato, onion, ginger and garlic build a simple, characteristic broth. Add leafy greens near the end so they stay fresh.",
+    "The dough should be firm but supple. If it resists stretching, cover and rest it for another 10 minutes.",
+    "Keep the broth simmering while adding the dough pieces so they cook promptly and do not clump."
   ]
 }
