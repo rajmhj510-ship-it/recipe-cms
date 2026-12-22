@@ -4,7 +4,7 @@
     "title": "Tulumba",
     "category": "Turkish",
     "file": "data/turkish/tulumba.json",
-    "image": "assets/images/turkish/tulumba.jpg",
+    "image": "/cookbook/images/turkish/tulumba.jpg",
     "time": "90 min",
     "difficulty": "Professional",
     "description": "Traditional Turkish Tulumba is a classic syrup-soaked fried pastry celebrated for its deeply golden, crisp ridges and light, slightly chewy center. Hot, freshly fried tulumba are soaked briefly in cold syrup, creating the characteristic contrast of crisp exterior and sweet, well-absorbed syrup."
@@ -14,7 +14,7 @@
     "title": "Hünkar Beğendi",
     "category": "Turkish",
     "file": "data/turkish/hunkar-begendi.json",
-    "image": "assets/images/turkish/hunkar-begendi.jpg",
+    "image": "/cookbook/images/turkish/hunkar-begendi.jpg",
     "time": "2 hr 15 min",
     "difficulty": "Medium",
     "description": "A luxurious Ottoman-era Turkish dish featuring slow-braised tender lamb served over a silky smoky eggplant purée enriched with butter, milk, and cheese.",
@@ -26,7 +26,7 @@
     "category": "Turkish",
     "file": "data/turkish/iskender-kebab.json",
     "image": "/cookbook/images/turkish/iskender-kebab.webp",
-    "time": "Marination: at least 2 hr (up to overnight); cooking time not specified",
+    "time": "About 2 hr 45 min, including at least 2 hr marination",
     "difficulty": "Medium",
     "description": "A legendary Bursa specialty featuring thinly sliced seasoned lamb and beef over toasted pide, rich tomato sauce, silky garlic yogurt, and sizzling browned butter."
   },
@@ -45,7 +45,7 @@
     "title": "Pistachio Baklava",
     "category": "Turkish",
     "file": "data/turkish/baklava.json",
-    "image": "assets/images/turkish/baklava.jpg",
+    "image": "/cookbook/images/turkish/baklava.jpg",
     "time": "5 hr 45 min, including at least 4 hr resting",
     "difficulty": "Medium",
     "description": "An exquisite Turkish pastry made with delicate layers of filo, premium pistachios, clarified butter, and fragrant syrup, baked until deeply golden and irresistibly crisp."
@@ -56,7 +56,7 @@
     "category": "Turkish",
     "file": "data/turkish/kunefe.json",
     "image": "/cookbook/images/turkish/kunefe.webp",
-    "time": "Cooking time not specified",
+    "time": "About 40 min",
     "difficulty": "Medium",
     "description": "A spectacular Turkish dessert of crisp golden kadayıf pastry surrounding stretchy melted cheese, finished with fragrant syrup and premium pistachios."
   }
