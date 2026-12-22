@@ -5,9 +5,10 @@
     "category": "Turkish",
     "file": "data/turkish/tulumba.json",
     "image": "/cookbook/images/turkish/tulumba.jpg",
-    "time": "90 min",
+    "time": "About 1 hr 30 min active, plus time to chill the syrup",
     "difficulty": "Professional",
-    "description": "Traditional Turkish Tulumba is a classic syrup-soaked fried pastry celebrated for its deeply golden, crisp ridges and light, slightly chewy center. Hot, freshly fried tulumba are soaked briefly in cold syrup, creating the characteristic contrast of crisp exterior and sweet, well-absorbed syrup."
+    "description": "Traditional Turkish Tulumba is a classic syrup-soaked fried pastry celebrated for its deeply golden, crisp ridges and light, slightly chewy center. Hot, freshly fried tulumba are soaked briefly in cold syrup, creating the characteristic contrast of crisp exterior and sweet, well-absorbed syrup.",
+    "servings": "About 30–35 small pastries"
   },
   {
     "id": 3002,
@@ -28,7 +29,8 @@
     "image": "/cookbook/images/turkish/iskender-kebab.webp",
     "time": "About 2 hr 45 min, including at least 2 hr marination",
     "difficulty": "Medium",
-    "description": "A legendary Bursa specialty featuring thinly sliced seasoned lamb and beef over toasted pide, rich tomato sauce, silky garlic yogurt, and sizzling browned butter."
+    "description": "A legendary Bursa specialty featuring thinly sliced seasoned lamb and beef over toasted pide, rich tomato sauce, silky garlic yogurt, and sizzling browned butter.",
+    "servings": "4 servings"
   },
   {
     "id": 3004,
@@ -38,7 +40,8 @@
     "image": "/cookbook/images/turkish/adana-kebab.webp",
     "time": "1 hr 30 min",
     "difficulty": "Medium",
-    "description": "A legendary charcoal-grilled kebab from southern Turkey made with finely minced lamb, traditional pepper, paprika, and tail fat for an intensely juicy and smoky finish."
+    "description": "A legendary charcoal-grilled kebab from southern Turkey made with finely minced lamb, traditional pepper, paprika, and tail fat for an intensely juicy and smoky finish.",
+    "servings": "4 kebabs (4 servings)"
   },
   {
     "id": 3005,
@@ -46,9 +49,10 @@
     "category": "Turkish",
     "file": "data/turkish/baklava.json",
     "image": "/cookbook/images/turkish/baklava.jpg",
-    "time": "5 hr 45 min, including at least 4 hr resting",
+    "time": "5 hr 45 min (includes at least 4 hr resting)",
     "difficulty": "Medium",
-    "description": "An exquisite Turkish pastry made with delicate layers of filo, premium pistachios, clarified butter, and fragrant syrup, baked until deeply golden and irresistibly crisp."
+    "description": "An exquisite Turkish pastry made with delicate layers of filo, premium pistachios, clarified butter, and fragrant syrup, baked until deeply golden and irresistibly crisp.",
+    "servings": "About 24 pieces"
   },
   {
     "id": 3006,
@@ -58,6 +62,7 @@
     "image": "/cookbook/images/turkish/kunefe.webp",
     "time": "About 40 min",
     "difficulty": "Medium",
-    "description": "A spectacular Turkish dessert of crisp golden kadayıf pastry surrounding stretchy melted cheese, finished with fragrant syrup and premium pistachios."
+    "description": "A spectacular Turkish dessert of crisp golden kadayıf pastry surrounding stretchy melted cheese, finished with fragrant syrup and premium pistachios.",
+    "servings": "6 servings"
   }
 ]
