@@ -447,7 +447,8 @@
     "image": "/cookbook/images/chinese/cabbage-salad.jpg",
     "time": "20 min",
     "difficulty": "Easy",
-    "description": "Cabbage Salad is a fresh and colorful Chinese-inspired salad combining finely shredded green and purple cabbage, crisp carrots, bell peppers, and spring onions with a savory, tangy, lightly spicy sesame dressing. Toasted sesame seeds and roasted nuts add an elegant crunch, making it a refreshing restaurant-style side dish."
+    "description": "Cabbage Salad is a fresh and colorful Chinese-inspired salad combining finely shredded green and purple cabbage, crisp carrots, bell peppers, and spring onions with a savory, tangy, lightly spicy sesame dressing. Toasted sesame seeds and roasted nuts add an elegant crunch, making it a refreshing restaurant-style side dish.",
+    "servings": "4 servings"
   },
   {
     "id": 247,
@@ -457,6 +458,7 @@
     "image": "/cookbook/images/chinese/chinese-chicken-salad-with-sesame-dressing.jpg",
     "time": "35 min",
     "difficulty": "Easy",
-    "description": "Chinese Chicken Salad with Sesame Dressing is a fresh, colorful restaurant-style salad featuring tender poached chicken, crisp mixed greens, shredded cabbage, carrots, cucumber, and bell peppers. A fragrant sesame dressing brings together savory soy sauce, tangy rice vinegar, toasted sesame oil, ginger, garlic, and a touch of sweetness, while toasted nuts and sesame seeds add satisfying crunch."
+    "description": "Chinese Chicken Salad with Sesame Dressing is a fresh, colorful restaurant-style salad featuring tender poached chicken, crisp mixed greens, shredded cabbage, carrots, cucumber, and bell peppers. A fragrant sesame dressing brings together savory soy sauce, tangy rice vinegar, toasted sesame oil, ginger, garlic, and a touch of sweetness, while toasted nuts and sesame seeds add satisfying crunch.",
+    "servings": "4 servings"
   }
 ]
