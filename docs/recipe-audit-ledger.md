@@ -121,14 +121,14 @@ These are targeted content checks, not full publication approvals:
 
 ## Yield follow-up records
 
-The automated editorial audit originally identified 43 recipes without supplied serving/yield metadata. A subsequent recheck found that three Indian records (`idli`, `idiyappam`, and `malai-kofta-curry`) already carry explicit yield labels. Three additional source-backed serving counts have since been added: Kashmiri Pulao (4), Fattoush Salad (4), and Shish Tawook (6). The current unresolved total is therefore 37. These values are intentionally not guessed. Focused review records document the currently reviewed groups:
+The automated editorial audit originally identified 43 recipes without supplied serving/yield metadata. A subsequent recheck found that three Indian records (`idli`, `idiyappam`, and `malai-kofta-curry`) already carry explicit yield labels. Four additional source-backed serving counts have since been added: Kashmiri Pulao (4), Fattoush Salad (4), Shish Tawook (6), and Chinese Bean Curd Soup (4). The current unresolved total is therefore 36. These values are intentionally not guessed. Focused review records document the currently reviewed groups:
 
 - [Arabic yield review](arabic-cookbook-yield-review-2026-12-21.md): 9 records remain.
-- [Chinese editorial audit](chinese-cookbook-editorial-audit-2026-12-21.md): 1 record.
+- [Chinese editorial audit](chinese-cookbook-editorial-audit-2026-12-21.md): 0 records remain; Bean Curd Soup now has a source-backed estimate of 4 servings.
 - [Indian yield review](indian-cookbook-yield-review-2026-12-21.md): 20 records remain without supplied yields after adding the source-backed Kashmiri Pulao yield.
 - [Nepali editorial audit](nepali-cookbook-editorial-audit-2026-12-21.md): 7 records.
 
-Total currently unresolved: 37 records (Arabic 9, Chinese 1, Indian 20, Nepali 7). Three source-backed serving counts were added; all other missing yields remain blank rather than guessed.
+Total currently unresolved: 36 records (Arabic 9, Chinese 0, Indian 20, Nepali 7). Four source-backed serving counts were added; all other missing yields remain blank rather than guessed.
  This is a live checklist; update statuses as each file is fully reviewed.
 
 ## American (1)
@@ -552,3 +552,8 @@ Total currently unresolved: 37 records (Arabic 9, Chinese 1, Indian 20, Nepali 7
 ## Image provenance review (2026-12-22)
 
 A repository-level provenance review found that all 401 historical cookbook image files were migrated from the archived `recipe-cookbook` repository, but neither repository has a root license/notice file or an image-by-image source, creator, permission, or license register. The source image history contains bulk uploads without provenance metadata. This does not prove unauthorized use; it means rights are not established by the repository records. Do not describe the image library as rights-cleared, and do not delete/replace images solely on this finding. See `docs/cookbook-image-provenance-review.md`. The CI's three advisory image findings are recorded there; no image assets were modified.
+
+
+## Source-backed yield update (2026-12-22)
+
+Added `servings: 4` to Chinese `bean-curd-soup.json`. The recipe's 6 cups of stock and 300–400 g tofu were compared with published Basic Bean Curd Soup recipes using 6 cups of stock and explicitly stating 4 servings. This is a close source-backed serving estimate, not a tested batch yield. Sources: https://www.dvo.com/recipe_pages/china/Basic_Bean_Curd_Soup.php and https://www.bigoven.com/recipe/basic-bean-curd-soup/32450 . The Chinese yield review now records zero unresolved yields.
