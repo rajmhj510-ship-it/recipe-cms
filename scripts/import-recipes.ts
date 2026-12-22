@@ -89,6 +89,18 @@ async function main() {
   const files = findJsonFiles(RECIPES_DIR);
   console.log(`Found ${files.length} JSON files.`);
 
+  // A clean source rebuild must never silently reuse legacy database rows.
+  // This opt-in guard is intentionally enforced only for write mode.
+  if (applyChanges && process.argv.includes("--require-empty-database")) {
+    const existingRecipeCount = await prisma.recipe.count();
+    if (existingRecipeCount > 0) {
+      throw new Error(
+        `Refusing fresh cookbook import: database contains ${existingRecipeCount} recipe rows. No records were changed.`,
+      );
+    }
+    console.log("Fresh-import safety check passed: database contains no recipe rows.");
+  }
+
   let imported = 0;
   let updatedImages = 0;
   let skipped = 0;
