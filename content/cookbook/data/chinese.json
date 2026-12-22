@@ -360,7 +360,8 @@
     "image": "assets/images/chinese/vegetarian-vegan-hot-and-sour-soup.jpg",
     "time": "45 min",
     "difficulty": "Medium",
-    "description": "Vegetarian and Vegan Hot and Sour Soup is a rich, aromatic plant-based interpretation of the classic Chinese soup. A deeply savory kombu and shiitake stock is combined with wood ear mushrooms, shiitake, bamboo shoots, and tofu, then balanced with black vinegar, white pepper, soy sauce, and optional chili oil. A soy milk and cornstarch mixture can create delicate vegan egg-style ribbons while maintaining a silky restaurant-quality texture."
+    "description": "A plant-based Chinese hot and sour soup built on a deeply savoury kombu and shiitake stock, with wood ear mushrooms, shiitake, bamboo shoots and tofu. Chinkiang black vinegar provides the tang, while white pepper supplies the characteristic heat. The broth is lightly thickened with cornstarch and finished with sesame oil and scallions; it contains no egg or dairy.",
+    "servings": "4–6 servings"
   },
   {
     "id": 239,
@@ -400,7 +401,8 @@
     "image": "assets/images/chinese/dan-dan-noodles.jpg",
     "time": "35 min",
     "difficulty": "Medium",
-    "description": "Dan Dan Noodles are a classic Sichuan dish featuring springy Chinese wheat noodles coated in a rich, spicy, nutty sauce made with sesame paste, Sichuan chili oil, black vinegar, and fragrant Sichuan pepper. Topped with savory crispy ground pork, spring onions, peanuts, and sesame seeds, this restaurant-style preparation delivers a layered balance of heat, umami, acidity, and aromatic richness."
+    "description": "Sichuan dan dan noodles pair chewy wheat noodles with a bold sauce of chili oil, sesame paste, soy, black vinegar and numbing Sichuan pepper. The noodles are topped with savoury minced pork, Sichuan preserved mustard greens (ya cai), scallions and peanuts. Toss each bowl thoroughly just before eating.",
+    "servings": "4 servings"
   },
   {
     "id": 246,

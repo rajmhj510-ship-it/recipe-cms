@@ -837,11 +837,11 @@
   },
   {
     "id": 381,
-    "title": "Niçoise Salad",
+    "title": "Niçoise Salad (Salade Niçoise)",
     "category": "Continental",
     "file": "data/continental/nicoise-salad.json",
     "image": "assets/images/continental/niçoise-salad.jpg",
-    "description": "A classic French salad featuring seared tuna, potatoes, green beans, olives, eggs, tomatoes, and a Dijon vinaigrette.",
+    "description": "A restaurant-style composed interpretation of salade niçoise, arranged with tuna, tender potatoes, green beans, tomatoes, olives and hard-cooked eggs over crisp leaves. A simple Dijon vinaigrette brings the elements together. Traditional Niçoise versions vary, and some omit potatoes and green beans.",
     "time": "35 min",
     "difficulty": "Medium",
     "servings": "2 servings"

@@ -59,9 +59,10 @@
     "category": "Indian",
     "file": "data/indian/makhani-gravy.json",
     "image": "assets/images/indian/makhani-gravy.jpg",
-    "time": "1 hr 15 min",
-    "difficulty": "Medium",
-    "description": "Makhani gravy is a smooth, mildly sweet Indian tomato and cashew sauce enriched with butter, cream and dried fenugreek leaves. It works as a base for paneer, vegetables or chicken curries. Simmer the tomatoes until fully softened, then blend and strain for a silky finish."
+    "time": "25 min",
+    "difficulty": "Easy",
+    "description": "A smooth North Indian tomato-and-cashew makhani sauce enriched with butter and finished with kasuri methi. This smaller, balanced batch follows Narmadha's basic restaurant-style makhani gravy formula; cream is optional rather than essential.",
+    "servings": "About 1½ cups gravy"
   },
   {
     "id": 407,
@@ -773,7 +774,7 @@
     "category": "Indian",
     "file": "data/indian/dal-makhani.json",
     "image": "assets/images/indian/dal-makhani.jpg",
-    "time": "3 hr (plus 8–12 hr soaking)",
+    "time": "About 3½–4 hr (plus 8–12 hr soaking; pressure-cooker time varies)",
     "difficulty": "Medium",
     "servings": "4–6 servings",
     "description": "Dal Makhani is a slow-simmered North Indian preparation of whole black urad dal and kidney beans cooked with an onion-tomato masala, ginger, garlic and spices. Cream, butter and kasuri methi finish the dal with its characteristic rich, velvety texture."
@@ -874,8 +875,8 @@
     "image": "assets/images/indian/paneer-butter-masala.jpg",
     "time": "45 min",
     "difficulty": "Easy",
-    "servings": 4,
-    "description": "Paneer Butter Masala is a classic North Indian dish that combines soft paneer cubes with a rich, creamy, mildly spiced tomato-cashew gravy. Butter, cream, and aromatic spices give this curry its signature luxurious flavor."
+    "servings": "4 servings",
+    "description": "Restaurant-style Paneer Butter Masala with tender paneer in a smooth, gently spiced tomato-cashew gravy. The cooked masala is blended and strained for a fine texture, then finished with butter, cream and crushed kasuri methi."
   },
   {
     "id": 481,
@@ -1328,14 +1329,14 @@
   },
   {
     "id": 524,
-    "title": "Signature Curry Formula",
+    "title": "Restaurant-Style Mushroom Masala with Matar",
     "category": "Indian",
     "file": "data/indian/signature-curry-formula.json",
     "image": "assets/images/indian/signature-curry-formula.jpg",
-    "time": "45–60 min",
+    "time": "30 min",
     "difficulty": "Medium",
-    "servings": "",
-    "description": "This is a flexible Indian curry template using the prepared Kitchen King masala blend, an onion-tomato base and a choice of vegetables, paneer or chicken. The ingredient quantities provide a starting point; adjust liquid, spice and cooking time to the chosen main ingredient."
+    "servings": 6,
+    "description": "A restaurant-style North Indian-inspired mushroom and green pea curry with a cooked onion-tomato masala, Kitchen King spice blend, whisked curd and cashew paste. Mushrooms are added near the end so they stay juicy while the gravy remains rich and medium-thick."
   },
   {
     "id": 525,
