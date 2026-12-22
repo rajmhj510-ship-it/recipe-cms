@@ -4,7 +4,7 @@
     "title": "Spaghetti with Bolognese-Style Ragù",
     "category": "Italian",
     "file": "data/italian/spaghetti-bolognese.json",
-    "image": "assets/images/continental/spaghetti-bolognese.jpg",
+    "image": "/cookbook/images/italian/spaghetti-bolognese.jpg",
     "description": "Spaghetti with a slow-simmered beef and pork ragù, tomato, wine, milk, and aromatics.",
     "time": "3 hr 30 min",
     "difficulty": "Medium"
@@ -14,7 +14,7 @@
     "title": "Chicken Cacciatore (Hunter-Style Chicken)",
     "category": "Italian",
     "file": "data/italian/chicken-cacciatore.json",
-    "image": "assets/images/italian/chicken-cacciatore.jpg",
+    "image": "/cookbook/images/italian/chicken-cacciatore.jpg",
     "description": "Chicken braised in a rustic tomato and wine sauce with peppers, herbs, and optional olives and capers.",
     "time": "1 hr 20 min",
     "difficulty": "Medium"
@@ -24,7 +24,7 @@
     "title": "Cooked Italian Pizza Sauce",
     "category": "Italian",
     "file": "data/italian/pizza-sauce.json",
-    "image": "assets/images/italian/pizza-sauce.jpg",
+    "image": "/cookbook/images/italian/pizza-sauce.jpg",
     "description": "Authentic Neapolitan-style pizza sauce made with San Marzano tomatoes.",
     "time": "30 min",
     "difficulty": "Easy"
@@ -34,7 +34,7 @@
     "title": "Italian Tomato Sauce (Sugo al Pomodoro)",
     "category": "Italian",
     "file": "data/italian/tomato-sauce.json",
-    "image": "assets/images/italian/tomato-sauce.jpg",
+    "image": "/cookbook/images/italian/tomato-sauce.jpg",
     "description": "Classic slow-simmered Italian tomato sauce with San Marzano tomatoes.",
     "time": "90 min",
     "difficulty": "Easy"
@@ -44,7 +44,7 @@
     "title": "Classic Pizza Dough",
     "category": "Italian",
     "file": "data/italian/pizza-dough.json",
-    "image": "assets/images/italian/pizza-dough.jpg",
+    "image": "/cookbook/images/italian/pizza-dough.jpg",
     "description": "Traditional Neapolitan pizza dough with long cold fermentation.",
     "time": "28–53 hr, including 24–48 hr cold fermentation, bulk rest, final proof and baking.",
     "difficulty": "Medium"
@@ -54,7 +54,7 @@
     "title": "Enriched Pizza Dough",
     "category": "Italian",
     "file": "data/italian/enriched-pizza-dough.json",
-    "image": "assets/images/italian/enriched-pizza-dough.jpg",
+    "image": "/cookbook/images/italian/enriched-pizza-dough.jpg",
     "description": "Rich, buttery pizza dough with milk and olive oil for a tender crust.",
     "time": "28–54 hr, including 24–48 hr cold fermentation, bulk rest, final proof and baking.",
     "difficulty": "Medium"
@@ -64,7 +64,7 @@
     "title": "Hawaiian Pizza",
     "category": "Italian",
     "file": "data/italian/hawaiian-pizza.json",
-    "image": "assets/images/italian/hawaiian-pizza.jpg",
+    "image": "/cookbook/images/italian/hawaiian-pizza.jpg",
     "description": "Classic pizza topped with mozzarella, ham, and grilled pineapple.",
     "time": "16–23 hr, including 12–18 hr cold fermentation, bulk rest, final proof and baking.",
     "difficulty": "Medium"
@@ -74,7 +74,7 @@
     "title": "Pizza alla Funghi (Mushroom Pizza)",
     "category": "Italian",
     "file": "data/italian/pizza-alla-funghi.json",
-    "image": "assets/images/italian/pizza-alla-funghi.jpg",
+    "image": "/cookbook/images/italian/pizza-alla-funghi.jpg",
     "description": "Restaurant-quality mushroom pizza with mozzarella and Parmigiano-Reggiano.",
     "time": "2 hr",
     "difficulty": "Medium"
@@ -84,7 +84,7 @@
     "title": "Pizza Margherita",
     "category": "Italian",
     "file": "data/italian/pizza-margherita.json",
-    "image": "assets/images/italian/pizza-margherita.jpg",
+    "image": "/cookbook/images/italian/pizza-margherita.jpg",
     "description": "Authentic Neapolitan pizza with tomato, mozzarella, basil, and olive oil.",
     "time": "28–52 hr, including 24–48 hr cold fermentation, bulk rest, final proof and baking.",
     "difficulty": "Medium"
@@ -94,7 +94,7 @@
     "title": "Neapolitan Pizza (Pizza Napoletana)",
     "category": "Italian",
     "file": "data/italian/neapolitan-pizza.json",
-    "image": "assets/images/italian/pizza-napoletana.jpg",
+    "image": "/cookbook/images/italian/pizza-napoletana.jpg",
     "description": "Traditional Pizza Napoletana with an airy cornicione and simple toppings.",
     "time": "Fermentation: 9–14 hr at room temperature, or up to 24 hr refrigerated; add shaping, preheating and baking time.",
     "difficulty": "Medium"
@@ -104,7 +104,7 @@
     "title": "Chicken Pizza (Pizza con Pollo)",
     "category": "Italian",
     "file": "data/italian/poulet-a-la-pizza.json",
-    "image": "assets/images/italian/poulet-à-la-pizza.jpg",
+    "image": "/cookbook/images/italian/poulet-à-la-pizza.jpg",
     "description": "Wood-fired style chicken pizza with mozzarella and San Marzano tomato sauce.",
     "time": "24–28 hr, including 20–24 hr cold fermentation, bulk rest, final proof and baking.",
     "difficulty": "Medium"
@@ -114,7 +114,7 @@
     "title": "Caprese Salad (Insalata Caprese)",
     "category": "Italian",
     "file": "data/italian/caprese-salad.json",
-    "image": "assets/images/italian/caprese-salad.jpg",
+    "image": "/cookbook/images/italian/caprese-salad.jpg",
     "description": "Fresh heirloom tomatoes, buffalo mozzarella, basil, and aged balsamic.",
     "time": "15 min",
     "difficulty": "Easy"
@@ -124,7 +124,7 @@
     "title": "Spaghetti Carbonara",
     "category": "Italian",
     "file": "data/italian/spaghetti-carbonara.json",
-    "image": "assets/images/italian/spaghetti-carbonara.jpg",
+    "image": "/cookbook/images/italian/spaghetti-carbonara.jpg",
     "description": "Authentic Roman pasta with guanciale, Pecorino Romano, eggs, and black pepper.",
     "time": "25 min",
     "difficulty": "Medium"
@@ -134,7 +134,7 @@
     "title": "Spaghetti Aglio e Olio",
     "category": "Italian",
     "file": "data/italian/spaghetti-aglio-e-olio.json",
-    "image": "assets/images/italian/spaghetti-aglio-e-olio.jpg",
+    "image": "/cookbook/images/italian/spaghetti-aglio-e-olio.jpg",
     "description": "Simple Italian spaghetti with garlic, olive oil, parsley, and chili flakes.",
     "time": "20 min",
     "difficulty": "Easy"
@@ -144,7 +144,7 @@
     "title": "Fresh Egg Pasta Dough",
     "category": "Italian",
     "file": "data/italian/fresh-pasta-dough.json",
-    "image": "assets/images/italian/fresh-pasta-dough.jpg",
+    "image": "/cookbook/images/italian/fresh-pasta-dough.jpg",
     "description": "Classic Italian egg pasta dough for fresh homemade pasta.",
     "time": "1 hr",
     "difficulty": "Medium"
@@ -154,7 +154,7 @@
     "title": "Mushroom Ravioli with Cream Sauce",
     "category": "Italian",
     "file": "data/italian/mushroom-ravioli-with-cream-sauce.json",
-    "image": "assets/images/italian/mushroom-ravioli-with-cream-sauce.jpg",
+    "image": "/cookbook/images/italian/mushroom-ravioli-with-cream-sauce.jpg",
     "description": "Homemade mushroom-filled ravioli served with a rich Parmesan cream sauce.",
     "time": "90 min",
     "difficulty": "Hard"
@@ -164,7 +164,7 @@
     "title": "Creamy Fettuccine Alfredo",
     "category": "Italian",
     "file": "data/italian/fettuccine-alfredo-sauce.json",
-    "image": "assets/images/italian/fettuccine-afredo-sauce.jpg",
+    "image": "/cookbook/images/italian/fettuccine-afredo-sauce.jpg",
     "description": "Silky, restaurant-quality Alfredo sauce with butter, cream, and Parmigiano-Reggiano.",
     "time": "25 min",
     "difficulty": "Easy"
@@ -174,7 +174,7 @@
     "title": "Fettuccine with Basil Pesto",
     "category": "Italian",
     "file": "data/italian/fettuccine-with-basil-pesto.json",
-    "image": "assets/images/italian/fettuccine-with-basil-pesto.jpg",
+    "image": "/cookbook/images/italian/fettuccine-with-basil-pesto.jpg",
     "description": "Fresh fettuccine tossed with classic basil pesto and Italian cheeses.",
     "time": "25 min",
     "difficulty": "Easy"
@@ -184,7 +184,7 @@
     "title": "Chicken Parmigiana",
     "category": "Italian",
     "file": "data/italian/chicken-parmigiana.json",
-    "image": "assets/images/italian/chicken-parmigiana.jpg",
+    "image": "/cookbook/images/italian/chicken-parmigiana.jpg",
     "description": "Breaded chicken baked with tomato sauce, mozzarella, and Parmesan cheese.",
     "time": "1 hr",
     "difficulty": "Medium"
@@ -194,7 +194,7 @@
     "title": "Chicken Piccata",
     "category": "Italian",
     "file": "data/italian/chicken-piccata.json",
-    "image": "assets/images/italian/chicken-piccata.jpg",
+    "image": "/cookbook/images/italian/chicken-piccata.jpg",
     "description": "Pan-seared chicken in a buttery lemon, white wine, and caper sauce.",
     "time": "35 min",
     "difficulty": "Medium"
@@ -204,7 +204,7 @@
     "title": "Italian Herb Seasoning",
     "category": "Italian",
     "file": "data/italian/italian-seasoning.json",
-    "image": "assets/images/italian/italian-seasoning.jpg",
+    "image": "/cookbook/images/italian/italian-seasoning.jpg",
     "description": "Restaurant-quality Italian herb blend for pasta, pizza, marinades, and roasted vegetables.",
     "time": "5 min",
     "difficulty": "Easy"
