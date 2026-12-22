@@ -42,16 +42,6 @@
   ],
   "instruction": [
     {
-      "title": "Prepare the Fish",
-      "steps": [
-        "Season the fish lightly with salt and white pepper and brush with olive oil.",
-        "Place each fillet on a small piece of parchment or banana leaf. Add a lemon slice and a sprig of dill or tarragon.",
-        "Set the fish in a steamer basket over gently simmering water. Keep the water below the basket and cover with a tight-fitting lid.",
-        "Steam for about 6–10 minutes depending on thickness. Check the thickest part; fish should reach 63°C (145°F), turn opaque, and flake easily.",
-        "Lift out carefully and serve promptly."
-      ]
-    },
-    {
       "title": "Make the Hollandaise",
       "steps": [
         "Place the pasteurized egg yolks and vinegar in a heatproof bowl over a saucepan of barely simmering water. The bowl should not touch the water.",
@@ -67,6 +57,16 @@
         "Steam the asparagus or beans until tender-crisp.",
         "Blanch the carrots until just tender and toss with a little butter.",
         "Keep the vegetables warm while plating."
+      ]
+    },
+    {
+      "title": "Prepare the Fish",
+      "steps": [
+        "Season the fish lightly with salt and white pepper and brush with olive oil.",
+        "Place each fillet on a small piece of parchment or banana leaf. Add a lemon slice and a sprig of dill or tarragon.",
+        "Set the fish in a steamer basket over gently simmering water. Keep the water below the basket and cover with a tight-fitting lid.",
+        "Steam for about 6–10 minutes depending on thickness. Check the thickest part; fish should reach 63°C (145°F), turn opaque, and flake easily.",
+        "Lift out carefully and serve promptly."
       ]
     },
     {
