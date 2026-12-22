@@ -445,7 +445,7 @@
     "category": "Continental",
     "file": "data/continental/potato-croquettes.json",
     "image": "/cookbook/images/continental/potato-croquettes.jpg",
-    "description": "Crispy golden potato croquettes with Parmesan and herb filling.",
+    "description": "Smooth mashed potatoes are enriched with butter, Parmesan, herbs, and pasteurized egg yolks, shaped into small cylinders, crumbed, and fried until crisp and golden. Serve with aioli or a fresh herb dip.",
     "time": "1 hr 20 min, including chilling",
     "difficulty": "Medium",
     "servings": "About 16–20 croquettes"
@@ -456,7 +456,7 @@
     "category": "Continental",
     "file": "data/continental/vegetable-rice-salad.json",
     "image": "/cookbook/images/continental/vegetable-rice-salad.jpg",
-    "description": "Colorful rice salad with fresh vegetables and a light Dijon vinaigrette.",
+    "description": "A chilled salad of fluffy long-grain rice, crisp vegetables, fresh herbs, and a tangy Dijon vinaigrette. It makes a colourful side dish for grilled chicken or fish, or a light vegetarian lunch.",
     "time": "45 min, plus chilling",
     "difficulty": "Easy",
     "servings": "4 servings"
@@ -467,7 +467,7 @@
     "category": "Continental",
     "file": "data/continental/chicken-broth.json",
     "image": "/cookbook/images/continental/chicken-broth.jpg",
-    "description": "Classic clear chicken broth slowly simmered with aromatic vegetables and herbs.",
+    "description": "A clear, gently simmered chicken broth made from chicken bones, wings, and aromatic vegetables. Use it as a light soup on its own or as a flavorful base for sauces, risotto, and other soups.",
     "time": "3 hr",
     "difficulty": "Easy",
     "servings": "About 1.5–2 litres, depending on simmering and straining"
@@ -478,8 +478,8 @@
     "category": "Continental",
     "file": "data/continental/grilled-chicken-sizzler.json",
     "image": "/cookbook/images/continental/grilled-chicken-sizzler.jpg",
-    "description": "Grilled chicken served on a sizzling platter with vegetables, mashed potatoes, and demi-glace sauce.",
-    "time": "2 hr 45 min",
+    "description": "Seasoned grilled chicken is served on a very hot sizzler plate with blanched vegetables, mashed potatoes or herbed rice, and a savoury brown-stock sauce. Prepare the components ahead and assemble just before serving.",
+    "time": "2 hr 45 min, including 2 hr marinating",
     "difficulty": "Medium",
     "servings": "2 servings"
   },
@@ -489,8 +489,8 @@
     "category": "Continental",
     "file": "data/continental/mini-chicken-sashlics.json",
     "image": "/cookbook/images/continental/mini-chicken-sashlics.jpg",
-    "description": "Mini grilled chicken skewers with colorful vegetables and balsamic glaze.",
-    "time": "2 hr 45 min",
+    "description": "Small skewers of yogurt-marinated chicken are grilled with colourful peppers, zucchini, and red onion, then brushed with a light balsamic-butter glaze. Serve as a party starter or with rice and salad for a main course.",
+    "time": "2 hr 45 min, including 2 hr marinating",
     "difficulty": "Medium",
     "servings": "4 servings"
   },
@@ -500,7 +500,7 @@
     "category": "Continental",
     "file": "data/continental/potato-leek-soup.json",
     "image": "/cookbook/images/continental/potato-&-leek-soup.jpg",
-    "description": "Classic creamy potato and leek soup finished with herbs and optional truffle oil.",
+    "description": "A classic chilled French soup of gently cooked leeks, potatoes, stock, milk, and cream, blended until smooth and served cold with chives. It is a refreshing summer version of the traditional potato-and-leek soup.",
     "time": "3 hr, including chilling",
     "difficulty": "Easy",
     "servings": "4–6 servings"
@@ -511,7 +511,7 @@
     "category": "Continental",
     "file": "data/continental/potato-and-leek-soup-potage-parmentier.json",
     "image": "/cookbook/images/continental/potato-and-leek-soup(potage-parmentier).jpg",
-    "description": "Classic creamy potato and leek soup finished with herbs and optional truffle oil.",
+    "description": "A classic French hot soup of gently sweated leeks, floury potatoes, and stock, blended until smooth and finished with cream. Its mild, savoury flavour makes it a comforting starter served with chives and crusty bread.",
     "time": "55 min",
     "difficulty": "Easy",
     "servings": "4–6 servings"
@@ -522,7 +522,7 @@
     "category": "Continental",
     "file": "data/continental/kentucky-fried-chicken.json",
     "image": "/cookbook/images/continental/kentucky-fried-chicken.jpg",
-    "description": "Classic Continental-style crispy fried chicken marinated in buttermilk, coated in seasoned flour, and fried until golden brown.",
+    "description": "Bone-in chicken pieces are marinated in seasoned buttermilk, coated in a spiced flour crust, and fried until crisp and golden. This home-style Southern-inspired fried chicken is served with mashed potatoes, vegetables, or a simple gravy.",
     "time": "50 min, plus 6 hr or overnight marinating",
     "difficulty": "Medium",
     "servings": "4–6 servings"
