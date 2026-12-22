@@ -6,7 +6,7 @@
   "time": "1 hr",
   "difficulty": "Medium",
   "servings": 8,
-  "image": "assets/images/indian/shahi-tukda.jpg",
+  "image": "/cookbook/images/indian/shahi-tukda.jpg",
   "ingredients": [
     {
       "title": "For Fried Bread",
