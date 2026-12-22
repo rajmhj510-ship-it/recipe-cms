@@ -6,7 +6,7 @@
   "time": "2 hr 30 min",
   "difficulty": "Medium",
   "servings": "12 buns",
-  "image": "assets/images/chinese/mantou.jpg",
+  "image": "/cookbook/images/chinese/mantou.jpg",
   "ingredients": [
     {
       "title": "For the Dough",
