@@ -5,7 +5,7 @@
   "category": "Indian",
   "time": "30 min",
   "difficulty": "Easy",
-  "image": "assets/images/indian/curd-rice.jpg",
+  "image": "/cookbook/images/indian/curd-rice.jpg",
   "ingredients": [
     {
       "title": "For the Rice",
