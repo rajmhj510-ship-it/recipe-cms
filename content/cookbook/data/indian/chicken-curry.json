@@ -5,7 +5,7 @@
   "category": "Indian",
   "time": "1 hr 30 min, plus at least 2 hr marinating",
   "difficulty": "Medium",
-  "image": "assets/images/indian/chicken-curry.jpg",
+  "image": "/cookbook/images/indian/chicken-curry.jpg",
   "ingredients": [
     {
       "title": "For the Marinade",
