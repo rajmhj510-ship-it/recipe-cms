@@ -533,8 +533,8 @@
     "category": "Continental",
     "file": "data/continental/cornflakes-coated-chicken.json",
     "image": "/cookbook/images/continental/cornflakes-coated-chicken.jpg",
-    "description": "Crispy chicken breast coated with crunchy cornflakes and served with garlic aioli and fresh greens.",
-    "time": "55 min",
+    "description": "Chicken breast fillets are coated in seasoned crushed cornflakes and cooked until crisp and golden. This crunchy alternative to breadcrumb coating can be fried or oven-baked and is served with lemon and a simple dipping sauce.",
+    "time": "55 min, including marinating",
     "difficulty": "Easy",
     "servings": "4 servings"
   },
@@ -544,7 +544,7 @@
     "category": "Continental",
     "file": "data/continental/steam-fish-with-hollandaise-sauce.json",
     "image": "/cookbook/images/continental/steam-fish-with-hollandaise-sauce.jpg",
-    "description": "Delicately steamed white fish served with silky Hollandaise sauce and seasonal vegetables for an elegant continental seafood dish.",
+    "description": "White fish is gently steamed with lemon and fresh herbs, then served with a silky Hollandaise sauce and seasonal vegetables. The mild steaming method keeps the fish moist while the lemon butter sauce adds richness.",
     "time": "40 min",
     "difficulty": "Medium",
     "servings": "2 servings"
@@ -555,7 +555,7 @@
     "category": "Continental",
     "file": "data/continental/grilled-eggplant-salad.json",
     "image": "/cookbook/images/continental/grilled-eggplant-salad.jpg",
-    "description": "Fresh grilled eggplant salad with vegetables, feta cheese, and chef's vinaigrette.",
+    "description": "Tender grilled eggplant is combined with tomatoes, roasted red pepper, olives, red onion, basil, and peppery greens. A light red-wine vinaigrette and crumbled feta finish this Mediterranean-inspired salad.",
     "time": "40 min",
     "difficulty": "Easy",
     "servings": "4 servings"
@@ -566,7 +566,7 @@
     "category": "Continental",
     "file": "data/continental/french-onion-soup.json",
     "image": "/cookbook/images/continental/french-onion-soup.jpg",
-    "description": "Classic French onion soup topped with toasted baguette and melted Gruyère cheese.",
+    "description": "Slowly caramelized onions are simmered in a savoury beef stock with thyme and white wine, then topped with toasted baguette and Gruyère. The bowls are briefly grilled until the cheese is melted and golden.",
     "time": "1 hr 30 min",
     "difficulty": "Medium",
     "servings": "4 servings"
@@ -577,7 +577,7 @@
     "category": "Continental",
     "file": "data/continental/fish-florentine.json",
     "image": "/cookbook/images/continental/fish-florentine.jpg",
-    "description": "Pan-seared white fish served over creamy Florentine spinach and baked with Mornay sauce.",
+    "description": "Tender white fish is baked over a creamy spinach base and topped with a cheese-enriched Mornay sauce. The dish is finished in the oven until the sauce is bubbling and the fish is cooked through.",
     "time": "45 min",
     "difficulty": "Medium",
     "servings": "4 servings"
@@ -588,7 +588,7 @@
     "category": "Continental",
     "file": "data/continental/poached-fish-florentine.json",
     "image": "/cookbook/images/continental/poached-fish-florentine.jpg",
-    "description": "Delicately poached white fish served on Florentine spinach with rich Mornay sauce.",
+    "description": "Delicate white fish is gently poached in an aromatic court bouillon, placed on a buttery spinach base, and finished with a cheese-enriched Mornay sauce. Serve hot with lemon and seasonal vegetables.",
     "time": "55 min",
     "difficulty": "Medium",
     "servings": "4 servings"
@@ -599,7 +599,7 @@
     "category": "Continental",
     "file": "data/continental/court-bouillon-for-poaching-fish.json",
     "image": "/cookbook/images/continental/court-bouillon (for poaching fish).jpg",
-    "description": "Classic aromatic poaching liquid for fish made with white wine, vegetables, herbs, and spices.",
+    "description": "A lightly seasoned aromatic poaching liquid made with water, white wine, lemon, vegetables, and herbs. Court bouillon gives delicate fish a gentle flavour without overpowering it.",
     "time": "30 min",
     "difficulty": "Easy",
     "servings": "About 1 litre before poaching"
@@ -610,7 +610,7 @@
     "category": "Continental",
     "file": "data/continental/fried-ravioli.json",
     "image": "/cookbook/images/continental/fried-ravioli.jpg",
-    "description": "Breaded and deep-fried ravioli served with roasted tomato coulis or truffle aioli.",
+    "description": "Fresh ricotta-and-spinach ravioli are cooked until just tender, cooled, coated in breadcrumbs, and fried until crisp and golden. Serve as a starter with roasted tomato sauce or a garlic-herb dip.",
     "time": "1 hr 10 min",
     "difficulty": "Medium",
     "servings": "4 servings"
