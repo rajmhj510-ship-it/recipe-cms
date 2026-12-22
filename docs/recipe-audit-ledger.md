@@ -551,7 +551,7 @@ Total currently unresolved: 36 records (Arabic 9, Chinese 0, Indian 20, Nepali 7
 
 ## Image provenance review (2026-12-22)
 
-A repository-level provenance review found that all 401 historical cookbook image files were migrated from the archived `recipe-cookbook` repository, but neither repository has a root license/notice file or an image-by-image source, creator, permission, or license register. The source image history contains bulk uploads without provenance metadata. This does not prove unauthorized use; it means rights are not established by the repository records. Do not describe the image library as rights-cleared, and do not delete/replace images solely on this finding. See `docs/cookbook-image-provenance-review.md`. The CI's three advisory image findings are recorded there; no image assets were modified.
+The user confirms that all existing cookbook images were generated in ChatGPT. For this project audit, treat the existing image library as user-authorized generated content; the earlier repository-only provenance concern is closed by the user's confirmation. No image files were modified. Continue to check technical integrity, image-to-recipe matching, dimensions, and manifest consistency; do not replace or regenerate images without the user's permission.
 
 
 ## Source-backed yield update (2026-12-22)
@@ -561,4 +561,4 @@ Added `servings: 4` to Chinese `bean-curd-soup.json`. The recipe's 6 cups of sto
 
 ## Image manifest reconciliation (2026-12-22)
 
-The committed cookbook image manifest was corrected from 381 stale entries to 386 unique cuisine-folder assets. Two obsolete entries were removed and seven existing assets were added (including Nepali Bara/Yomari, Tibetan Thenthuk, Malaysian Hokkien Mee, and three Turkish images). Verification against the Git tree found zero missing and zero unlisted cuisine-folder assets. Shared root-level logo and placeholder images remain excluded. Image-rights provenance remains unresolved as described in docs/cookbook-image-provenance-review.md.
+The committed cookbook image manifest was corrected from 381 stale entries to 386 unique cuisine-folder assets. Two obsolete entries were removed and seven existing assets were added (including Nepali Bara/Yomari, Tibetan Thenthuk, Malaysian Hokkien Mee, and three Turkish images). Verification against the Git tree found zero missing and zero unlisted cuisine-folder assets. Shared root-level logo and placeholder images remain excluded. The user confirms all existing images were generated in ChatGPT; image rights are not an outstanding audit blocker.
