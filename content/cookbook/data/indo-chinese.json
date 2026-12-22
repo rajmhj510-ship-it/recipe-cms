@@ -18,7 +18,8 @@
     "image": "/cookbook/images/indo-chinese/chicken-manchow-soup.jpg",
     "time": "35 min",
     "difficulty": "Medium",
-    "description": "Chicken Manchow Soup is a bold Indo-Chinese restaurant-style soup combining tender chicken, finely chopped vegetables, aromatic garlic, ginger, green chilies, soy sauce, and chili sauce in a rich chicken broth. Lightly thickened for a silky texture and finished with crispy fried noodles, garlic, and chicken, it delivers a satisfying contrast of heat, crunch, and savory depth."
+    "description": "Chicken Manchow Soup is a bold Indo-Chinese restaurant-style soup combining tender chicken, finely chopped vegetables, aromatic garlic, ginger, green chilies, soy sauce, and chili sauce in a rich chicken broth. Lightly thickened for a silky texture and finished with crispy fried noodles, garlic, and chicken, it delivers a satisfying contrast of heat, crunch, and savory depth.",
+    "servings": "4 servings"
   },
   {
     "id": 1003,
@@ -28,7 +29,8 @@
     "image": "/cookbook/images/indo-chinese/vegetable-manchow-soup.jpg",
     "time": "45 min",
     "difficulty": "Medium",
-    "description": "Vegetable Manchow Soup is a vibrant Indo-Chinese soup packed with crisp vegetables, aromatic seasoning, and a lightly thickened savory broth. Finished with fresh bean sprouts, spring onions, and crunchy fried noodles, it delivers the signature combination of silky soup and crisp textures found in restaurant-style Manchow Soup."
+    "description": "Vegetable Manchow Soup is a vibrant Indo-Chinese soup packed with crisp vegetables, aromatic seasoning, and a lightly thickened savory broth. Finished with fresh bean sprouts, spring onions, and crunchy fried noodles, it delivers the signature combination of silky soup and crisp textures found in restaurant-style Manchow Soup.",
+    "servings": "4–6 servings"
   },
   {
     "id": 1004,
@@ -38,7 +40,8 @@
     "image": "/cookbook/images/indo-chinese/manchow-soup.jpg",
     "time": "30 min",
     "difficulty": "Medium",
-    "description": "Manchow Soup is a popular Indo-Chinese restaurant-style soup packed with finely chopped vegetables, aromatic garlic, ginger, green chilies, soy sauce, and chili sauce. A lightly thickened savory broth is finished with spring onions, crispy fried garlic, and crunchy fried noodles for the signature contrast of textures and flavors."
+    "description": "Manchow Soup is a popular Indo-Chinese restaurant-style soup packed with finely chopped vegetables, aromatic garlic, ginger, green chilies, soy sauce, and chili sauce. A lightly thickened savory broth is finished with spring onions, crispy fried garlic, and crunchy fried noodles for the signature contrast of textures and flavors.",
+    "servings": "4 servings"
   },
   {
     "id": 1005,
@@ -48,6 +51,7 @@
     "image": "/cookbook/images/indo-chinese/potato-chili.jpg",
     "time": "50 min",
     "difficulty": "Medium",
-    "description": "Potato Chili is a crispy and flavorful Indo-Chinese style dish featuring golden potatoes tossed in a spicy, tangy, savory chili sauce. Fragrant dried chilies, Sichuan peppercorns, garlic, ginger, and fermented chili bean paste create layers of heat and umami, while vinegar and sugar provide a balanced sweet-sour finish."
+    "description": "Potato Chili is a crispy and flavorful Indo-Chinese style dish featuring golden potatoes tossed in a spicy, tangy, savory chili sauce. Fragrant dried chilies, Sichuan peppercorns, garlic, ginger, and fermented chili bean paste create layers of heat and umami, while vinegar and sugar provide a balanced sweet-sour finish.",
+    "servings": "3–4 servings"
   }
 ]
