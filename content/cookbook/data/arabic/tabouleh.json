@@ -1,6 +1,6 @@
 {
   "id": 112,
-  "title": "Lebanese Tabouleh",
+  "title": "Lebanese Tabbouleh",
   "description": "A parsley-dominant Lebanese herb salad with a small amount of fine bulgur, ripe tomatoes, scallions, mint, lemon juice and extra-virgin olive oil. The herbs and vegetables lead; bulgur is a supporting ingredient. Traditionally served with crisp romaine hearts for scooping.",
   "category": "Arabic",
   "time": "45 min",
@@ -19,8 +19,7 @@
     {
       "title": "Bulgur",
       "items": [
-        "½ cup fine #1 bulgur wheat",
-        "3 cups cold water, for soaking"
+        "1 cup cold water, or enough to cover the bulgur"
       ]
     },
     {
