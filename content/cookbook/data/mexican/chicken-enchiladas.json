@@ -6,7 +6,7 @@
   "time": "75 min",
   "difficulty": "Medium",
   "servings": "4 servings (3 enchiladas per serving)",
-  "image": "assets/images/mexican/chicken-enchiladas.jpg",
+  "image": "/cookbook/images/mexican/chicken-enchiladas.jpg",
   "ingredients": [
     {
       "title": "For the Chicken",
@@ -28,7 +28,7 @@
         "½ small onion",
         "1 tsp ground cumin",
         "1 tsp dried Mexican oregano",
-        "480 ml chicken broth, as needed",
+        "250–480 ml reserved chicken-cooking broth, as needed",
         "1 tbsp vegetable oil",
         "Salt and black pepper, to taste"
       ]
