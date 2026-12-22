@@ -31,8 +31,7 @@ function walkJson(directory) {
 }
 
 function normalizedId(value) {
-  if (typeof value !== "string" && typeof value !== "number") return "";
-  return String(value).trim();
+  return Number.isSafeInteger(value) && value > 0 ? String(value) : "";
 }
 
 const master = readJson(masterPath, "content/cookbook/data/index.json");
