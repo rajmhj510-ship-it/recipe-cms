@@ -282,7 +282,8 @@
     "image": "/cookbook/images/chinese/five-spice-powder.jpg",
     "time": "10 min",
     "difficulty": "Easy",
-    "description": "A fragrant and aromatic Chinese spice blend made from toasted Sichuan peppercorns, fennel seeds, star anise, cloves, and cassia cinnamon. This homemade five-spice powder adds a warm, savory, slightly sweet, and peppery flavor to meats, stir-fries, braises, vegetables, tofu, and marinades."
+    "description": "A fragrant and aromatic Chinese spice blend made from toasted Sichuan peppercorns, fennel seeds, star anise, cloves, and cassia cinnamon. This homemade five-spice powder adds a warm, savory, slightly sweet, and peppery flavor to meats, stir-fries, braises, vegetables, tofu, and marinades.",
+    "servings": "about ¼ cup"
   },
   {
     "id": 228,
@@ -290,9 +291,10 @@
     "category": "Chinese",
     "file": "data/chinese/chicken-chili.json",
     "image": "/cookbook/images/chinese/chicken-chili-la-zi-ji-inspired.jpg",
-    "description": "An Indo-Chinese chicken stir-fry with peppers, onions, ginger, garlic, and a glossy chilli sauce.",
+    "description": "Chicken Chili is a vibrant Indo-Chinese stir-fry featuring tender, marinated chicken tossed with crisp bell peppers, onions, aromatic ginger and garlic, and dried red chilies in a glossy, balanced sauce. High-heat wok cooking gives the dish a smoky, savory character with layers of spicy, sweet, tangy, and umami flavors.",
     "time": "40 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 servings"
   },
   {
     "id": 230,
@@ -302,7 +304,8 @@
     "image": "/cookbook/images/chinese/hot-garlic-with-chinese-vegetables.jpg",
     "time": "25 min",
     "difficulty": "Medium",
-    "description": "Hot Garlic with Chinese Vegetables is a vibrant restaurant-style stir-fry combining crisp bok choy, Chinese broccoli, snow peas, shiitake mushrooms, and carrots with an aromatic hot garlic sauce. Fresh garlic, ginger, and chilies provide bold heat, while soy and oyster sauces create a rich savory glaze that coats the vegetables while keeping them tender-crisp."
+    "description": "Hot Garlic with Chinese Vegetables is a vibrant restaurant-style stir-fry combining crisp bok choy, Chinese broccoli, snow peas, shiitake mushrooms, and carrots with an aromatic hot garlic sauce. Fresh garlic, ginger, and chilies provide bold heat, while soy and oyster sauces create a rich savory glaze that coats the vegetables while keeping them tender-crisp.",
+    "servings": "4 servings"
   },
   {
     "id": 231,
@@ -312,7 +315,8 @@
     "image": "/cookbook/images/chinese/vegetable-fried-rice.jpg",
     "time": "30 min active, plus overnight rice chilling",
     "difficulty": "Medium",
-    "description": "Vegetable Fried Rice is a classic Chinese-style wok dish made with fluffy, separate grains of jasmine or basmati rice tossed with colorful vegetables, aromatic garlic, ginger, onions, and savory soy sauce. High-heat cooking creates a lightly smoky wok hei character while sesame oil adds a fragrant finish."
+    "description": "Vegetable Fried Rice is a classic Chinese-style wok dish made with fluffy, separate grains of jasmine or basmati rice tossed with colorful vegetables, aromatic garlic, ginger, onions, and savory soy sauce. High-heat cooking creates a lightly smoky wok hei character while sesame oil adds a fragrant finish.",
+    "servings": "4–6 servings"
   },
   {
     "id": 232,
@@ -322,7 +326,8 @@
     "image": "/cookbook/images/chinese/premium-vegetable-fried-rice.jpg",
     "time": "30 min",
     "difficulty": "Medium",
-    "description": "Premium Vegetable Fried Rice is an elevated restaurant-style fried rice featuring fragrant jasmine or basmati rice tossed with colorful crisp vegetables, earthy mushrooms, sweet baby corn, and roasted cashews. High-heat wok cooking develops a smoky wok hei character, while soy sauce, sesame oil, and aromatic garlic and ginger create a rich and balanced finish."
+    "description": "Premium Vegetable Fried Rice is an elevated restaurant-style fried rice featuring fragrant jasmine or basmati rice tossed with colorful crisp vegetables, earthy mushrooms, sweet baby corn, and roasted cashews. High-heat wok cooking develops a smoky wok hei character, while soy sauce, sesame oil, and aromatic garlic and ginger create a rich and balanced finish.",
+    "servings": "2–3 servings"
   },
   {
     "id": 233,
@@ -332,7 +337,8 @@
     "image": "/cookbook/images/chinese/julienne-carrot-salad.jpg",
     "time": "20 min",
     "difficulty": "Medium",
-    "description": "Julienne Carrot Salad is a fresh, vibrant Chinese-style salad featuring finely cut carrots, crisp cucumber, red bell pepper, and scallions tossed in a fragrant sesame-soy dressing. Rice vinegar, ginger, garlic, and a touch of sugar create a balanced sweet, tangy, and savory profile, while toasted sesame seeds and peanuts add aroma and crunch."
+    "description": "Julienne Carrot Salad is a fresh, vibrant Chinese-style salad featuring finely cut carrots, crisp cucumber, red bell pepper, and scallions tossed in a fragrant sesame-soy dressing. Rice vinegar, ginger, garlic, and a touch of sugar create a balanced sweet, tangy, and savory profile, while toasted sesame seeds and peanuts add aroma and crunch.",
+    "servings": "4 servings"
   },
   {
     "id": 234,
@@ -342,7 +348,8 @@
     "image": "/cookbook/images/chinese/chinese-cucumber-salad.jpg",
     "time": "30 min",
     "difficulty": "Easy",
-    "description": "Chinese Cucumber Salad is a refreshing Sichuan-style cold dish made with smashed cucumbers tossed in a bright, aromatic dressing of fresh garlic, light soy sauce, Chinese black vinegar, sesame oil, sugar, and chili oil. The smashed cucumber technique creates a rustic texture with plenty of cracks for the savory, tangy, and spicy dressing to cling to."
+    "description": "Chinese Cucumber Salad is a refreshing Sichuan-style cold dish made with smashed cucumbers tossed in a bright, aromatic dressing of fresh garlic, light soy sauce, Chinese black vinegar, sesame oil, sugar, and chili oil. The smashed cucumber technique creates a rustic texture with plenty of cracks for the savory, tangy, and spicy dressing to cling to.",
+    "servings": "4 servings"
   },
   {
     "id": 235,
