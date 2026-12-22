@@ -986,7 +986,8 @@
     "image": "/cookbook/images/indian/chicken-vindaloo.jpg",
     "time": "1 hr 30 min (plus 2–3 hr marination)",
     "difficulty": "Medium",
-    "description": "Goan-style chicken vindaloo is a tangy, warmly spiced curry in which vinegar, dried chilies, garlic and whole spices create its distinctive sharp, aromatic sauce. This home-style version uses a vinegar marinade and a freshly ground masala; adjust the vinegar and chili to balance the heat and acidity."
+    "description": "Goan-style chicken vindaloo is a tangy, warmly spiced curry in which vinegar, dried chilies, garlic and whole spices create its distinctive sharp, aromatic sauce. This home-style version uses a vinegar marinade and a freshly ground masala; adjust the vinegar and chili to balance the heat and acidity.",
+    "servings": "4–6 servings"
   },
   {
     "id": 491,
@@ -996,7 +997,8 @@
     "image": "/cookbook/images/indian/chicken-tandoori.jpg",
     "time": "7 hr (includes at least 6 hr marination)",
     "difficulty": "Medium",
-    "description": "Tandoori chicken is marinated in thick yogurt, lemon, ginger, garlic and warming spices, then roasted or grilled until tender with charred edges. This home-oven version uses bone-in chicken pieces and Kashmiri chili for colour. Marinate under refrigeration and cook until the thickest pieces are safely done."
+    "description": "Tandoori chicken is marinated in thick yogurt, lemon, ginger, garlic and warming spices, then roasted or grilled until tender with charred edges. This home-oven version uses bone-in chicken pieces and Kashmiri chili for colour. Marinate under refrigeration and cook until the thickest pieces are safely done.",
+    "servings": "3–4 servings"
   },
   {
     "id": 492,
@@ -1006,7 +1008,8 @@
     "image": "/cookbook/images/indian/tandoori-chicken.jpg",
     "time": "8 hr 45 min",
     "difficulty": "Medium",
-    "description": "Tandoori Chicken is a classic North Indian dish featuring chicken marinated in ginger-garlic, Kashmiri chili, hung yogurt, mustard oil, and aromatic spices, then cooked at high heat for a smoky, charred exterior and juicy, flavorful interior."
+    "description": "Tandoori Chicken is a classic North Indian dish featuring chicken marinated in ginger-garlic, Kashmiri chili, hung yogurt, mustard oil, and aromatic spices, then cooked at high heat for a smoky, charred exterior and juicy, flavorful interior.",
+    "servings": "3–4 servings"
   },
   {
     "id": 493,
@@ -1016,7 +1019,8 @@
     "image": "/cookbook/images/indian/pork-vindaloo.jpg",
     "time": "Prep: 20 min (plus at least 4 hr marination) | Cook: 1 hr 30 min–2 hr",
     "difficulty": "Medium",
-    "description": "Pork Vindaloo is one of Goa's most iconic dishes, known for its bold flavors, tangy vinegar marinade, and aromatic spices. Slow-cooked until the pork is tender, this classic curry delivers a perfect balance of heat, acidity, and richness."
+    "description": "Pork Vindaloo is one of Goa's most iconic dishes, known for its bold flavors, tangy vinegar marinade, and aromatic spices. Slow-cooked until the pork is tender, this classic curry delivers a perfect balance of heat, acidity, and richness.",
+    "servings": "4–6 servings"
   },
   {
     "id": 494,
@@ -1037,7 +1041,8 @@
     "image": "/cookbook/images/indian/chicken-65.jpg",
     "time": "About 1 hr 15 min (plus optional 6–8 hr refrigerated marination)",
     "difficulty": "Medium",
-    "description": "Chicken 65 is a popular South Indian fried chicken appetizer featuring juicy boneless chicken coated in a spiced yogurt marinade, cornflour, and rice flour for a crisp exterior. A quick tempering of garlic, green chilies, curry leaves, and Kashmiri chili gives it its signature restaurant-style aroma and flavor."
+    "description": "Chicken 65 is a popular South Indian fried chicken appetizer featuring juicy boneless chicken coated in a spiced yogurt marinade, cornflour, and rice flour for a crisp exterior. A quick tempering of garlic, green chilies, curry leaves, and Kashmiri chili gives it its signature restaurant-style aroma and flavor.",
+    "servings": 4
   },
   {
     "id": 496,
@@ -1047,7 +1052,8 @@
     "image": "/cookbook/images/indian/fish-curry.jpg",
     "time": "40 min",
     "difficulty": "Easy",
-    "description": "Fish Curry is a comforting Indian-style curry featuring tender white fish simmered in a fragrant masala and creamy coconut milk base. Mustard oil, Kashmiri chili, coriander, cumin, and aromatic spices create a rich, balanced gravy that pairs beautifully with rice or Indian breads."
+    "description": "Fish Curry is a comforting Indian-style curry featuring tender white fish simmered in a fragrant masala and creamy coconut milk base. Mustard oil, Kashmiri chili, coriander, cumin, and aromatic spices create a rich, balanced gravy that pairs beautifully with rice or Indian breads.",
+    "servings": 4
   },
   {
     "id": 497,
