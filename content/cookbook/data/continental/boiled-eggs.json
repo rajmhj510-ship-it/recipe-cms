@@ -6,7 +6,7 @@
   "time": "15 min",
   "difficulty": "Easy",
   "servings": "4 eggs",
-  "image": "assets/images/continental/boiled-eggs.jpg",
+  "image": "/cookbook/images/continental/boiled-eggs.jpg",
   "ingredients": [
     {
       "title": "Ingredients",
