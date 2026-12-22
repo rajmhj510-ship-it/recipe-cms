@@ -1151,7 +1151,8 @@
     "image": "/cookbook/images/indian/masala-dosa.jpg",
     "time": "14–18 hr (including soaking and fermentation; varies with room temperature)",
     "difficulty": "Medium",
-    "description": "Masala Dosa is one of South India's most iconic dishes, featuring a crispy fermented rice and lentil crêpe filled with a lightly spiced potato masala. Served with coconut chutney, tomato chutney, and sambar, it is a beloved breakfast and restaurant favorite."
+    "description": "Masala Dosa is one of South India's most iconic dishes, featuring a crispy fermented rice and lentil crêpe filled with a lightly spiced potato masala. Served with coconut chutney, tomato chutney, and sambar, it is a beloved breakfast and restaurant favorite.",
+    "servings": "About 20 masala dosas"
   },
   {
     "id": 506,
@@ -1172,7 +1173,7 @@
     "image": "/cookbook/images/indian/bhature.jpg",
     "time": "2 hr 30 min",
     "difficulty": "Medium",
-    "servings": 4,
+    "servings": "Makes 8–10 bhature",
     "description": "Bhature are fluffy, soft, and lightly crisp deep-fried Indian breads made from refined flour, semolina, yogurt, and a leavening mixture. Traditionally served hot with chole, they are a popular North Indian favorite."
   },
   {
@@ -1194,7 +1195,7 @@
     "image": "/cookbook/images/indian/aloo-paratha.jpg",
     "time": "50 min",
     "difficulty": "Medium",
-    "servings": 4,
+    "servings": "Makes 6 medium parathas",
     "description": "Aloo Paratha is a classic North Indian flatbread stuffed with a flavorful spiced potato filling. Crispy on the outside and soft inside, it is traditionally served with yogurt, pickle, butter, or chai, making it a popular breakfast and comfort meal."
   },
   {
@@ -1205,7 +1206,7 @@
     "image": "/cookbook/images/indian/puri-bhaji.jpg",
     "time": "45 min",
     "difficulty": "Easy",
-    "servings": 4,
+    "servings": "4 servings",
     "description": "Puri Bhaji is a classic Indian breakfast featuring crispy, deep-fried whole wheat puris served with a lightly spiced potato curry. Simple, comforting, and satisfying, it is a favorite across many regions of India."
   },
   {
@@ -1216,7 +1217,7 @@
     "image": "/cookbook/images/indian/sambar.jpg",
     "time": "50 min",
     "difficulty": "Medium",
-    "servings": 6,
+    "servings": 4,
     "description": "Sambar is a classic South Indian lentil and vegetable stew made with toor dal, tamarind, vegetables, and aromatic spices. It is a staple accompaniment for rice, idli, dosa, vada, and many other South Indian dishes."
   },
   {
