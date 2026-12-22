@@ -606,3 +606,8 @@ The committed cookbook image manifest was corrected from 381 stale entries to 38
 
 
 - **Recipe consistency follow-up (2026-12-22):** Clarified Makhani Gravy's finishing-fat allocation (80 ml cream plus 20 ml reserved; 25 g of the additional butter in the base plus 5 g reserved) so the finishing step no longer calls for cream that was already fully used. Repositioned Tabouleh as a bulgur-forward variation, corrected its make-ahead/dressing sequence, and kept its yield unresolved due to the materially different herb-to-bulgur ratio. Removed residual authenticity wording from the Mustang-Style Aloo method and serving suggestions. No images were changed.
+
+
+## Admin-only access and retired member endpoints (2026-12-22)
+
+A final access-control review confirms that the `/admin` area is gated by the signed `admin_session` cookie and server-side `requireAdmin` check; the session uses HMAC-SHA-256, a 32-byte minimum secret, a seven-day expiry and HTTP-only/SameSite cookie attributes. The admin login is rate-limited to five attempts per ten minutes using a database-backed bucket keyed by an HMAC of the trusted `x-real-ip` value. Public member sign-in, sign-up, account and password-recovery pages return not-found, and the catch-all member-auth API returns 404. The public subscription UI and endpoint are absent; the legacy Subscriber database model is retained so existing records are not destructively removed. Removed the unused `subscribe` rate-limit scope so the rate-limit helper now exposes only the admin-login path. Security checks are included in the repository's existing CI scripts. This is a code/configuration review; final production behavior still requires post-deployment smoke testing.

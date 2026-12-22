@@ -1,7 +1,7 @@
 import { createHmac } from "node:crypto";
 import { prisma } from "@/lib/prisma";
 
-type RateLimitScope = "admin-login" | "subscribe";
+type RateLimitScope = "admin-login";
 
 type RateLimitOptions = {
   scope: RateLimitScope;
