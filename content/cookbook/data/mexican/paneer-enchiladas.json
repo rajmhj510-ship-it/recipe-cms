@@ -6,7 +6,7 @@
   "time": "50 min",
   "difficulty": "Medium",
   "servings": "3 servings (2 enchiladas per serving)",
-  "image": "assets/images/mexican/paneer-enchiladas.jpg",
+  "image": "/cookbook/images/mexican/paneer-enchiladas.jpg",
   "ingredients": [
     {
       "title": "For the Paneer Filling",
