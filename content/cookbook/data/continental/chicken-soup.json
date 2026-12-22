@@ -6,7 +6,7 @@
   "time": "95 min",
   "difficulty": "Medium",
   "servings": "4 servings",
-  "image": "assets/images/continental/chicken-soup.jpg",
+  "image": "/cookbook/images/continental/chicken-soup.jpg",
   "ingredients": [
     {
       "title": "For the Chicken Stock",

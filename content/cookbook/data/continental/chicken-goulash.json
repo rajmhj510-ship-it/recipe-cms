@@ -6,7 +6,7 @@
   "time": "1 hr 20 min",
   "difficulty": "Medium",
   "servings": "4 servings",
-  "image": "assets/images/continental/chicken-goulash.jpg",
+  "image": "/cookbook/images/continental/chicken-goulash.jpg",
   "ingredients": [
     {
       "title": "For the Chicken",

@@ -6,7 +6,7 @@
   "time": "30 min",
   "difficulty": "Easy",
   "servings": "6–8 waffles",
-  "image": "assets/images/continental/waffle.jpg",
+  "image": "/cookbook/images/continental/waffle.jpg",
   "ingredients": [
     {
       "title": "For the Waffle Batter",
