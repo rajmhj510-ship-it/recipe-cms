@@ -78,5 +78,12 @@
     "Use a mix of coarse and fine chili flakes for depth of heat.",
     "Adjust Sichuan peppercorn quantity for numbing effect.",
     "Fried garlic or shallots increase aroma significantly."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Drizzle over dan dan noodles, dumplings, wontons, hot pot or stir-fried vegetables.",
+      "Add a little at a time to control the numbing heat; keep in a clean airtight jar."
+    ]
+  }
 }

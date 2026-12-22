@@ -107,5 +107,12 @@
     "High Heat: Use a wok over high heat to get that “wok hei” smoky flavor.",
     "Oil Distribution: Coat rice grains evenly with oil to prevent sticking and to achieve a slightly glossy look.",
     "Layering Flavors: Cook chicken, eggs, and vegetables separately, then combine, to maintain distinct textures."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot as a main dish with chili oil or a little extra light soy sauce at the table.",
+      "Pair with hot-and-sour soup, spring rolls or a simple stir-fried vegetable side."
+    ]
+  }
 }

@@ -76,5 +76,12 @@
     "Layer flavors: ginger, garlic, mushrooms, and a hint of soy create depth without overpowering tofu.",
     "For presentation, arrange vegetables and tofu evenly and add herbs just before serving."
   ],
-  "servings": 4
+  "servings": 4,
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot as a light starter before a Chinese meal.",
+      "Pair with steamed rice, stir-fried greens or a small plate of dumplings."
+    ]
+  }
 }

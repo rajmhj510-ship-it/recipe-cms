@@ -97,5 +97,12 @@
     "Caramelize sugar properly: Adds depth of color and a subtle sweetness.",
     "Braise gently until the thickest part of each drumstick reaches 74°C (165°F); timing varies with size. A food thermometer is more reliable than appearance.",
     "Finish with sesame oil: Adds that signature Chinese aroma."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with steamed jasmine rice to absorb the braising sauce.",
+      "Add a side of bok choy or Chinese greens and garnish with sliced scallions."
+    ]
+  }
 }

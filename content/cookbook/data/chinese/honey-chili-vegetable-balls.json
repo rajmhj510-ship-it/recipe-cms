@@ -95,5 +95,12 @@
     "Even Frying: Keep oil at medium heat to ensure balls cook through without burning.",
     "Sauce Consistency: Use a cornstarch slurry to get that glossy, clingy sauce just like in restaurants.",
     "Flavor Balance: Honey for sweetness, soy sauce for umami, vinegar for tang, and chili for heat – adjust to taste."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot as an appetizer with chili-garlic sauce or a light soy-vinegar dip.",
+      "Pair with vegetable fried rice or Hakka noodles for an Indo-Chinese-style meal."
+    ]
+  }
 }

@@ -85,5 +85,12 @@
   "chefTips": [
     "Smooth buns create a cloud-like appearance; avoid cracks.",
     "Do not overcrowd the steamer; buns expand during cooking."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve warm alongside braised pork, soy-braised chicken or saucy vegetable dishes.",
+      "For a snack, split and lightly pan-fry the buns, then serve with condensed milk or a savory dip."
+    ]
+  }
 }

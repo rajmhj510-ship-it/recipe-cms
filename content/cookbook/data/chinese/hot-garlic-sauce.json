@@ -75,5 +75,12 @@
     "Avoid browning garlic — it becomes bitter.",
     "Mix fresh chilies + chili paste for better depth of heat.",
     "Works great as stir-fry sauce or dumpling dip."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Use as a finishing sauce for stir-fried chicken, vegetables, tofu or noodles.",
+      "Add gradually while cooking and adjust with a splash of stock or water to suit the dish."
+    ]
+  }
 }

@@ -86,5 +86,12 @@
     "Add balls only at the end to prevent sogginess.",
     "Adjust chili sauce based on spice tolerance.",
     "Best served immediately for best texture."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with vegetable fried rice or Hakka noodles as a main course.",
+      "For a dry starter, reduce the sauce and toss the balls just before serving so they retain their texture."
+    ]
+  }
 }

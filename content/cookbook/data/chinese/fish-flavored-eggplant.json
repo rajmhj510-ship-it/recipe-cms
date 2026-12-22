@@ -101,5 +101,12 @@
     "Pixian doubanjiang gives the characteristic savory, spicy fish-fragrant profile; despite the name, this dish traditionally contains no fish.",
     "Balance vinegar and sugar at the end for signature sweet-sour profile.",
     "Some chefs steam eggplant first, then flash-fry for a silkier texture."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with steamed jasmine rice and sliced scallions.",
+      "Pair with a simple stir-fried green vegetable to balance the rich, spicy-sour sauce."
+    ]
+  }
 }

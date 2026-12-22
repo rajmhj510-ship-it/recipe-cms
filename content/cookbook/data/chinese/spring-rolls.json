@@ -85,5 +85,12 @@
     "Double-fry for extra crispiness: fry once lightly, cool, then fry again until golden.",
     "Don’t overfill wrappers to ensure tight rolling and even cooking.",
     "Serve immediately with sweet chili sauce, plum sauce, or soy-vinegar dip."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with sweet chili sauce, plum sauce or a soy-vinegar dipping sauce.",
+      "Pair with hot-and-sour soup or fried rice; drain on a rack so the wrappers stay crisp."
+    ]
+  }
 }

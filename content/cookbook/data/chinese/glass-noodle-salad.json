@@ -98,5 +98,12 @@
     "Toss noodles with sesame oil to prevent sticking.",
     "Balance savory, sweet, tangy, and spicy flavors carefully.",
     "For best texture, serve immediately after dressing."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve chilled or at cool room temperature as a refreshing side dish.",
+      "Pair with grilled chicken, tofu or dumplings; add herbs and dressing shortly before serving."
+    ]
+  }
 }

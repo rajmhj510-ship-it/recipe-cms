@@ -79,5 +79,12 @@
     "Pour eggs slowly while stirring to create silky ribbons.",
     "Adjust acidity with a pinch of sugar if tomatoes are too sour.",
     "Homemade chicken stock significantly improves flavor."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot as a light starter before fried rice or noodles.",
+      "Finish with spring onion and a few drops of sesame oil; serve immediately while the egg ribbons are tender."
+    ]
+  }
 }

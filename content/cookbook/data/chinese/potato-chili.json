@@ -80,5 +80,12 @@
   "chefTips": [
     "Plate immediately while hot.",
     "Serve as a standalone side, with steamed jasmine rice, or next to stir-fried tofu or meat."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve immediately as a spicy appetizer or side with steamed rice and Hakka noodles.",
+      "Pair with other Indo-Chinese dishes and add spring onion greens just before serving."
+    ]
+  }
 }

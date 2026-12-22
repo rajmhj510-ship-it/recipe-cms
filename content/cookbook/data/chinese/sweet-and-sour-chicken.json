@@ -96,5 +96,12 @@
     "Fry chicken twice for extra crispiness.",
     "Don’t overcook vegetables—they should remain vibrant and crunchy.",
     "Balance sweetness and tanginess by adjusting sugar and vinegar to taste."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with steamed jasmine rice or egg fried rice.",
+      "Pair with stir-fried greens and garnish with scallions just before serving."
+    ]
+  }
 }

@@ -97,5 +97,12 @@
     "Use Shaoxing wine for authentic depth of flavor.",
     "Keep vegetables crunchy; don’t overcook.",
     "Sauce should be thick, glossy, and cling to chicken, not watery."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with steamed jasmine rice, egg fried rice or Hakka noodles.",
+      "Add a side of stir-fried bok choy or cucumber salad to balance the spicy garlic sauce."
+    ]
+  }
 }

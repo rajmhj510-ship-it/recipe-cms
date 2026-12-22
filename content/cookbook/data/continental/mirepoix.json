@@ -48,5 +48,13 @@
     "Uniform cuts help the vegetables cook evenly.",
     "Sweating draws out sweetness without browning; use moderate heat and stir occasionally.",
     "For a brown stock, roast or brown the vegetables instead of gently sweating them."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Uses and Applications",
+    "items": [
+      "Use as the aromatic base for stocks, soups, stews, braises and sauces; sweat gently in butter or oil without browning for a classic white base.",
+      "For brown stocks, sauces and braises, allow the vegetables to caramelize lightly to develop deeper flavor.",
+      "Prepare a larger batch, portion and refrigerate briefly or freeze for convenient mise en place."
+    ]
+  }
 }

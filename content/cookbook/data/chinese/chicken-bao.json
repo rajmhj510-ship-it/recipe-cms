@@ -87,5 +87,12 @@
     "Always proof twice: first bulk ferment, then shaped proof.",
     "Don’t overfill; balance bun-to-filling ratio.",
     "Control steaming heat – medium-high prevents bursting."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve freshly steamed with black vinegar, chili oil or a light soy-vinegar dipping sauce.",
+      "Pair with cucumber salad or a bowl of clear soup; serve immediately while the buns are soft."
+    ]
+  }
 }

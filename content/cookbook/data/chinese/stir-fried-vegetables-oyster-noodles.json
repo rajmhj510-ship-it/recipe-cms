@@ -92,5 +92,12 @@
     "Prep everything in advance: Once the wok is hot, stir-frying happens in seconds.",
     "Use fresh oyster sauce: Gives a natural umami punch, better than the cheaper dark, thick sauces.",
     "Noodle texture: Slightly undercook noodles so they don’t go mushy when stir-fried."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve immediately as a complete noodle main, garnished with spring onions and sesame seeds.",
+      "Pair with dumplings or a light clear soup; add chili oil at the table if desired."
+    ]
+  }
 }

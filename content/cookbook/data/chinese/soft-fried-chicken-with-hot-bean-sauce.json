@@ -92,5 +92,12 @@
   "chefTips": [
     "Soft chicken texture: Marinate with egg white and cornstarch to get silky, tender restaurant-style mouthfeel.",
     "Control spice: Doubanjiang is very salty and spicy — adjust according to taste."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with steamed rice and a simple stir-fried vegetable side.",
+      "Add sliced scallions and a little sesame oil just before serving."
+    ]
+  }
 }
