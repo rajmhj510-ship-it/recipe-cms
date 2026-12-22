@@ -1,7 +1,7 @@
 # Arabic cookbook yield review
 
 Review date: 2026-12-21  
-Scope: the 11 Arabic recipe records originally flagged by the automated editorial audit because their `servings` field was absent. Six source-supported yields have now been added on 2026-12-22; five remain unresolved.
+Scope: the 11 Arabic recipe records originally flagged by the automated editorial audit because their `servings` field was absent. Eight source-supported yields have now been added on 2026-12-22; three remain unresolved.
 
 ## Findings
 
@@ -12,9 +12,9 @@ The ingredient lists and instruction steps were inspected for an explicit finish
 | `chicken-kabsa.json` | 1.5–2 kg whole chicken and 2 cups rice; a close Kabsa recipe with 3 lb chicken and 2 cups basmati rice states 8 servings | Set servings to 8; see source note below |
 | `fattoush-salad.json` | 2–3 pita breads and a large salad; a close 2-pita recipe states 4 servings | Set servings to 4; source note below |
 | `kabsa.json` | 1.5 kg chicken (or lamb) and 3 cups rice; a close chicken Kabsa recipe with the same chicken and rice quantities states 8 servings | Set servings to 8 for the chicken version; see source note below |
-| `kibbeh.json` | Bulgur and meat mixture with a separate filling; no stated piece count | Keep yield blank |
+| `kibbeh.json` | 2 cups bulgur, 500 g shell meat and 300 g filling meat; close 325 g bulgur / 500 g shell meat / 250 g filling recipe makes 22 | Set an approximate piece yield; see source note below |
 | `kofta.json` | 500 g ground lamb; a close lamb-kofta recipe using the same mince quantity states 4 servings | Set servings to 4; see source note below |
-| `maklouba.json` | 1.5 kg meat and 3 cups rice; no stated portions | Keep yield blank |
+| `maklouba.json` | 1.5 kg meat and 3 cups rice; close 1.5 kg chicken / 500 g rice maqluba recipe states 8 servings | Set 8 servings for the chicken version; see source note below |
 | `mandi.json` | 1.5–2 kg chicken or lamb with rice; no stated portions | Keep yield blank |
 | `mansaf.json` | 2 kg lamb and 3 cups rice; close source uses 1½–2 kg lamb and 3 cups rice and states 8 servings | Set servings to 8; see source note below |
 | `shakshuka.json` | 6–8 eggs are specified, but no serving count is stated | Keep yield blank |
@@ -34,7 +34,7 @@ The ingredient lists and instruction steps were inspected for an explicit finish
 
 Do not infer portions from meat weight, rice volume, egg count, or the number of pita breads. Those quantities are not a reliable substitute for a recipe's intended serving size, especially where the dish may be served as a shared platter or as part of a larger meal.
 
-The source-backed follow-up changed `fattoush-salad.json` (`servings: 4`), `shish-tawook.json` (`servings: 6`), `mansaf.json` (`servings: 8`), `chicken-kabsa.json` (`servings: 8`), and `kofta.json` (`servings: 4`). The other five records remain without a yield until a tested batch or sufficiently close source confirms it.
+The source-backed follow-up changed `fattoush-salad.json` (`servings: 4`), `shish-tawook.json` (`servings: 6`), `mansaf.json` (`servings: 8`), `chicken-kabsa.json` (`servings: 8`), and `kofta.json` (`servings: 4`). The other three records remain without a yield until a tested batch or sufficiently close source confirms it.
 
 ## Limits
 
@@ -49,3 +49,9 @@ A subsequent file-by-file pass covered all 22 Arabic recipe records and found tw
 - `labneh.json`: a chef tip described refrigeration during straining as necessary for "safe fermentation". Labneh is strained yogurt, not a fermentation step in this recipe; the wording now correctly says refrigeration is for food safety and texture.
 
 Five Arabic yields remain intentionally blank after the additional Kabsa source check. This additional pass is a consistency review, not a complete independent verification of regional authenticity, every quantity, or all food-safety dimensions.
+
+
+## Additional source-backed yield additions (2026-12-22)
+
+- **Kibbeh:** Added `servings: "About 22 kibbeh"`. The current recipe uses 2 cups fine bulgur, 500 g shell meat and 300 g filling meat. BBC Good Food's fried kibbeh recipe makes 22 pieces with 325 g fine bulgur, 500 g shell mince and 250 g filling mince. The ingredient quantities and stuffed fried form are close; shell hydration and shaping may differ, so the piece count remains approximate and is not a tested batch yield. Source: https://www.bbcgoodfood.com/premium/fried-kibbeh-bulgur-meat-parcels .
+- **Maklouba:** Added `servings: "8 servings (chicken version)"`. The current recipe uses 1.5 kg bone-in chicken (or lamb) and 3 cups basmati rice. Gimme Recipe's chicken maqluba states 8 servings and uses 1.5 kg bone-in chicken with about 2½ cups basmati rice. The vegetable layers and rice quantity differ, and the source is for chicken; the label therefore identifies the chicken version and is a close-scale estimate, not a tested yield. Source: https://gimmerecipe.com/recipes/maqluba-with-spiced-chicken .
