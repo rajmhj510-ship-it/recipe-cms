@@ -92,8 +92,8 @@
     "category": "Nepali",
     "file": "data/nepali/yomari.json",
     "image": "/cookbook/images/nepali/yomari.png",
-    "description": "A traditional Newari steamed rice-flour dumpling filled with sweet molasses, sesame, coconut and khuwa.",
-    "time": "15–20 min steaming (preparation time not specified)",
+    "description": "A traditional Newari steamed rice-flour dumpling shaped by hand and filled with a sweet mixture of chaku (Nepali cane-jaggery molasses), roasted sesame, coconut and khuwa.",
+    "time": "15–20 min steaming, plus preparation and shaping (not timed)",
     "difficulty": "Medium",
     "servings": "About 21 yomari"
   },
@@ -103,7 +103,7 @@
     "category": "Nepali",
     "file": "data/nepali/bara.json",
     "image": "/cookbook/images/nepali/bara.png",
-    "description": "A traditional Newari savoury pancake made from soaked and ground black gram (urad dal), ginger and asafoetida, shaped into thick rounds and cooked on a lightly oiled griddle.",
+    "description": "A traditional Newari wo (bara): a savoury pancake made from ground black gram, seasoned simply with ginger, asafoetida and salt, then cooked on a lightly oiled griddle. The batter is shaped directly on the pan; it is not kneaded into a dough.",
     "time": "About 7–9 hr, including 6–8 hr soaking and 30–60 min resting",
     "difficulty": "Medium",
     "servings": "About 13 baras"
