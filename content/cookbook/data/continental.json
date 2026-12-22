@@ -797,7 +797,7 @@
     "category": "Continental",
     "file": "data/continental/cream-of-mushroom-soup.json",
     "image": "/cookbook/images/continental/cream-of-mushroom-soup.jpg",
-    "description": "A smooth and creamy mushroom soup prepared with sautéed mushrooms, herbs, stock, and fresh cream.",
+    "description": "A creamy mushroom soup with deeply sautéed mushrooms, onion, thyme, and stock. Part of the mushrooms are blended into the soup while a few browned slices are reserved for garnish and texture.",
     "time": "35 min",
     "difficulty": "Easy",
     "servings": "4 servings"
@@ -808,7 +808,7 @@
     "category": "Continental",
     "file": "data/continental/egg-mayonnaise.json",
     "image": "/cookbook/images/continental/egg-mayonnaise.jpg",
-    "description": "Perfectly cooked eggs served with silky homemade mayonnaise, capers, herbs, and elegant continental garnishes.",
+    "description": "A simple Continental starter of firm-boiled eggs served with smooth homemade mayonnaise, capers, cornichons, and fresh herbs. The mayonnaise is made with pasteurized egg yolks and kept chilled until serving.",
     "time": "30 min",
     "difficulty": "Easy",
     "servings": "4 servings"
@@ -819,8 +819,8 @@
     "category": "Continental",
     "file": "data/continental/chicken-soup.json",
     "image": "/cookbook/images/continental/chicken-soup.jpg",
-    "description": "A comforting European-style chicken soup prepared with clarified homemade stock, tender chicken, vegetables, and fresh herbs.",
-    "time": "1 hr 35 min",
+    "description": "A comforting clear chicken soup made with a gently simmered homemade stock, tender shredded chicken, and finely diced vegetables. A little white wine and cream are optional finishes for a richer Continental-style bowl.",
+    "time": "95 min",
     "difficulty": "Medium",
     "servings": "4 servings"
   },
@@ -830,9 +830,9 @@
     "category": "Continental",
     "file": "data/continental/chicken-a-la-kiev.json",
     "image": "/cookbook/images/continental/chicken-a-la-kiev.jpg",
-    "description": "Classic breaded chicken breast filled with garlic-herb butter that melts into a rich, flavorful center when sliced.",
-    "time": "1 hr 5 min",
-    "difficulty": "Hard",
+    "description": "A classic breaded chicken dish filled with chilled parsley-and-garlic butter. The chicken is sealed, crumbed, fried until golden, and finished in the oven so the centre cooks through while the herb butter melts inside.",
+    "time": "65 min",
+    "difficulty": "Medium",
     "servings": "4 servings"
   },
   {
@@ -852,7 +852,7 @@
     "category": "Continental",
     "file": "data/continental/crispy-chicken-strips-with-garlic-herb-aioli.json",
     "image": "/cookbook/images/continental/crispy-chicken-strips-with-garlic-herb-aioli.jpg",
-    "description": "Golden crispy chicken strips served with a creamy roasted garlic and herb aioli for a restaurant-style appetizer or main.",
+    "description": "Tender chicken strips are marinated in seasoned buttermilk, coated in a crisp flour-and-cornstarch crust, and fried until golden. Serve with a fresh garlic-herb aioli and lemon wedges.",
     "time": "2 hr 45 min, including 2 hr marinating",
     "difficulty": "Medium",
     "servings": "4 servings"
@@ -863,7 +863,7 @@
     "category": "Continental",
     "file": "data/continental/waffle.json",
     "image": "/cookbook/images/continental/waffle.jpg",
-    "description": "Light, fluffy, and crisp homemade waffles served with classic toppings like maple syrup, berries, whipped cream, or chocolate sauce.",
+    "description": "Golden homemade waffles with a crisp outside and a light, fluffy centre. The batter is enriched with melted butter and vanilla, while whipped egg whites give the waffles extra lift. Serve warm with berries, maple syrup, or whipped cream.",
     "time": "30 min",
     "difficulty": "Easy",
     "servings": "6–8 waffles"
@@ -874,7 +874,7 @@
     "category": "Continental",
     "file": "data/continental/bouquet-garni.json",
     "image": "/cookbook/images/continental/bouquet-garni.jpg",
-    "description": "A classic bundle of fresh herbs used to infuse stocks, soups, sauces, and stews with delicate aromatic flavor in French cuisine.",
+    "description": "Bouquet garni is a classic French bundle of herbs used to gently flavor stocks, soups, sauces, braises, and stews. The bundle is removed before serving, leaving the liquid aromatic without loose herb pieces.",
     "time": "5 min",
     "difficulty": "Easy",
     "servings": "1 herb bundle"
