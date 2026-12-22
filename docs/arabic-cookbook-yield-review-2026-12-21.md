@@ -72,3 +72,11 @@ Five Arabic yields remain intentionally blank after the additional Kabsa source 
 ## Additional style and service-method consistency correction (2026-12-22)
 
 - **Tabouleh:** Renamed the record `Tabouleh (Bulgur-Forward Salad)` and clarified its description as a bulgur-forward variation rather than implying that its current 2-cup parsley / ½-cup bulgur ratio represents the parsley-dominant Lebanese style. The chef tip now explains how to shift toward that herb-forward style. Also changed the method to keep prepared components separate when making ahead and dress shortly before serving; this avoids the soggy texture risk from the previous instruction to refrigerate the fully dressed salad for at least 30 minutes. Source context: Mama's Lebanese Kitchen says to mix immediately before serving and uses 4 bunches parsley with ¼ cup bulgur for four servings: https://mamaslebanesekitchen.com/salads/authentic-lebanese-tabbouleh-recipe/ . Yield remains blank because the current ratio differs materially.
+
+
+
+## Source-backed recipe adaptation (2026-12-22)
+
+- **Tabouleh:** Replaced the previous bulgur-forward variation with Julie Taboulie's parsley-dominant Lebanese taboulie: 3 bunches parsley, 1/3 cup mint, 1/2 cup fine bulgur, 4 tomatoes, 6 scallions, 3/4–1 cup lemon juice, 1/2 cup extra-virgin olive oil and 1 1/2 tsp salt, served with romaine hearts. The bulgur is soaked in cold water, drained and squeezed dry; the salad is dressed and served promptly. The source states 6 servings, now recorded in the CMS. Source: https://www.julietaboulie.com/taboulie .
+
+This supersedes the earlier decision to leave the bulgur-forward variation's yield blank. The new CMS recipe follows the parsley-dominant source formula; the exact CMS batch has not been independently kitchen-tested.

@@ -1,117 +1,70 @@
 {
   "id": 404,
   "title": "Brown Gravy",
-  "description": "This Indian brown onion-tomato gravy is a versatile base for restaurant-style curries. Slowly browned onions provide colour and depth, while ginger, garlic, tomatoes and whole spices build the sauce. Blend until smooth and use as a starting point for a curry, adjusting the final seasoning and consistency for the dish.",
+  "description": "A North Indian/Sindhi-style brown onion masala base with deeply softened onions, garlic, tomatoes, ginger and warm spices. It is a thick, robust curry base rather than a pourable finished sauce; loosen it with water when finishing a dish. The formula follows chef Hari Ghotra's brown masala method.",
   "category": "Indian",
-  "time": "90 min",
+  "time": "50 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/brown-gravy.jpg",
   "ingredients": [
     {
-      "title": "Aromatics & Base",
+      "title": "Onion and Tomato Base",
       "items": [
-        "650 g onions, thinly sliced",
-        "325 g tomatoes, roughly chopped",
-        "32 g ginger, peeled and chopped",
-        "32 g peeled garlic",
-        "2 small green chilies (optional)"
+        "2 tbsp cooking oil",
+        "4 medium onions, finely diced",
+        "6 garlic cloves, finely chopped",
+        "800 g plum tomatoes, chopped",
+        "8 cm piece fresh ginger, finely grated"
       ]
     },
     {
-      "title": "Oils & Fats",
+      "title": "Spices and Herbs",
       "items": [
-        "100 ml refined oil or ghee"
-      ]
-    },
-    {
-      "title": "Whole Spices",
-      "items": [
-        "2 small bay leaves",
-        "1 cinnamon stick (1½ inches)",
-        "4 green cardamom pods",
-        "4 cloves",
-        "1 black cardamom pod",
-        "¾ tsp cumin seeds",
-        "A small pinch of mace",
-        "6–7 black peppercorns"
-      ]
-    },
-    {
-      "title": "Ground Spices",
-      "items": [
-        "¾ tsp turmeric powder",
-        "1 tbsp plus 1 tsp coriander powder",
-        "1½ tsp Kashmiri red chili powder",
-        "¾ tsp garam masala"
-      ]
-    },
-    {
-      "title": "Liquids",
-      "items": [
-        "1 L hot water or stock"
-      ]
-    },
-    {
-      "title": "Seasoning",
-      "items": [
-        "About 2 tsp salt"
+        "1½ tsp turmeric powder",
+        "3 fresh green chillies, finely chopped",
+        "½ tsp red chilli powder",
+        "2 tsp garam masala",
+        "1 handful fresh coriander stalks, finely chopped",
+        "1 handful fresh coriander leaves, chopped, for finishing",
+        "Salt, to taste"
       ]
     }
   ],
   "instruction": [
     {
-      "title": "Caramelize the Onions",
+      "title": "Brown the Onions",
       "steps": [
-        "Heat the oil or ghee in a heavy-bottom pan.",
-        "Add bay leaves, cinnamon, cardamom, cloves, cumin, mace, and peppercorns.",
-        "Sauté for 30 seconds until aromatic.",
-        "Cook the onions over medium to medium-low heat for about 25–35 minutes, stirring regularly, until evenly deep golden brown. Reduce the heat if the edges darken too quickly; burnt onions make the gravy bitter."
+        "Heat the oil in a heavy pan over medium-high heat. Add the onions and cook for a few minutes, stirring, until they begin to soften and lose moisture.",
+        "Reduce the heat to low-medium, add the chopped garlic and continue cooking gently for at least 30 minutes, stirring regularly, until the onions are a deep golden brown and fully softened. Do not let them scorch; add a small splash of water if the pan catches."
       ]
     },
     {
-      "title": "Add Aromatics",
+      "title": "Build the Masala",
       "steps": [
-        "Add ginger, garlic, and green chilies.",
-        "Cook for 2–3 minutes until the raw aroma disappears."
+        "Add the chopped tomatoes, grated ginger, turmeric, green chillies, red chilli powder, coriander stalks and salt.",
+        "Cook for 5–10 minutes, stirring, until the tomatoes collapse and the mixture becomes a thick, cohesive masala."
       ]
     },
     {
-      "title": "Cook the Tomatoes",
+      "title": "Finish",
       "steps": [
-        "Add tomatoes, salt, turmeric, coriander powder, and chili powder.",
-        "Cook until tomatoes soften completely.",
-        "Continue until oil begins separating from the masala."
-      ]
-    },
-    {
-      "title": "Simmer",
-      "steps": [
-        "Pour in hot water or stock.",
-        "Reduce heat and simmer gently for 30 minutes."
-      ]
-    },
-    {
-      "title": "Blend Smooth",
-      "steps": [
-        "Remove whole spices if desired.",
-        "If using a countertop blender, allow the mixture to cool until no longer steaming heavily. Blend in small batches, never filling the jar more than halfway with hot liquid; vent the lid according to the blender manufacturer's instructions and cover with a folded towel."
-      ]
-    },
-    {
-      "title": "Final Seasoning",
-      "steps": [
-        "Return gravy to the pan.",
-        "Add garam masala.",
-        "Adjust salt to taste.",
-        "Simmer for another 5 minutes."
+        "Stir in the garam masala and cook for another 2–3 minutes so the spice is heated through.",
+        "Fold in the chopped coriander leaves. Use as a thick curry base, or cool and portion for later use. Add water when adapting it to a finished curry, as required."
       ]
     }
   ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Use as a base for meat, paneer or vegetable curries; add the main ingredient and enough water to reach the desired consistency.",
+      "For a finished curry, simmer the selected protein or vegetables in the masala until fully cooked.",
+      "Serve the finished curry with rice, roti or naan."
+    ]
+  },
   "chefTips": [
-    "Cool the gravy promptly in shallow containers. Refrigerate and use within 3–4 days, or freeze in portions for longer storage. Reheat until steaming hot throughout.",
-    "The gravy can be portioned and frozen. Thaw in the refrigerator and reheat thoroughly; avoid repeatedly cooling and reheating the same batch.",
-    "For korma, add cream and nuts.",
-    "For rogan josh, add yogurt and extra red chili.",
-    "For bhuna, cook meat directly in the gravy until thick."
+    "The deep golden-brown onion stage creates the characteristic colour and robust flavour; cook slowly and avoid burning.",
+    "This is a concentrated masala base, not a ready-to-serve thin gravy. Add water only when building the final curry.",
+    "The source author recommends adding garam masala at the end; it is included in the finishing stage here.",
+    "Cool promptly in shallow containers before refrigerating or freezing."
   ]
 }

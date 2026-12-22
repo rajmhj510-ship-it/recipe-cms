@@ -592,11 +592,11 @@ The committed cookbook image manifest was corrected from 381 stale entries to 38
 - **Nepali Mustang Aloo authenticity wording (2026-12-22):** Reclassified the current broad-spice/mustard-oil version as `Mustang-Style Aloo (Spiced Potatoes)` rather than claiming it is the authentic traditional formula. The current version remains intact; the description and chef tip distinguish it from documented Thakali preparations emphasizing ghee, jimbu, rock salt and timmur. This is a source-backed wording correction, not a full regional-authenticity certification. Two Nepali yields remain unresolved.
 
 
-## Current yield status (2026-12-22)
+## Current yield status (2026-12-22, superseding earlier count)
 
-- **Unresolved yields: 5 total** — Nepali 1, Arabic 1, Indian 3.
-- Thirty-one additional source-backed yield updates have been committed after the earlier 36-unresolved baseline.
-- Remaining blanks are intentional where no sufficiently close source or tested batch supports a reliable count. This yield status does not certify full regional authenticity or publication approval.
+- **Unresolved yields: 1 total** — Nepali 1, Arabic 0, Indian 0.
+- The five previously unresolved records were reworked against suitable source recipes. Tabouleh, Brown Gravy, Makhani Gravy and the former Signature Curry Formula now have source-supported yields. Mustang Aloo was rewritten to the simpler Thakali ghee-and-jimbu preparation, but the restaurant chef source does not publish a batch yield; its yield remains blank rather than inferred.
+- The source-backed recipe adaptations and their limits are recorded below and in the cuisine-specific review notes. A source-backed yield does not certify that the CMS batch has been independently kitchen-tested.
 
 
 - **Arabic Shakshuka yield follow-up (2026-12-22):** Added `servings: 4` based on close recipes using six eggs and stating four servings. The current version is more egg-forward and has less tomato, so the value is a conservative estimate rather than a tested batch. Tabouleh remains unresolved because the current parsley-to-bulgur ratio differs materially from the closest four-serving references.
@@ -611,3 +611,18 @@ The committed cookbook image manifest was corrected from 381 stale entries to 38
 ## Admin-only access and retired member endpoints (2026-12-22)
 
 A final access-control review confirms that the `/admin` area is gated by the signed `admin_session` cookie and server-side `requireAdmin` check; the session uses HMAC-SHA-256, a 32-byte minimum secret, a seven-day expiry and HTTP-only/SameSite cookie attributes. The admin login is rate-limited to five attempts per ten minutes using a database-backed bucket keyed by an HMAC of the trusted `x-real-ip` value. Public member sign-in, sign-up, account and password-recovery pages return not-found, and the catch-all member-auth API returns 404. The public subscription UI and endpoint are absent; the legacy Subscriber database model is retained so existing records are not destructively removed. Removed the unused `subscribe` rate-limit scope so the rate-limit helper now exposes only the admin-login path. Security checks are included in the repository's existing CI scripts. This is a code/configuration review; final production behavior still requires post-deployment smoke testing.
+
+
+## Five unresolved-yield recipe source adaptations (2026-12-22)
+
+- **Mustang Aloo:** Replaced the broad mustard-oil/spice-blend interpretation with the simpler Thakali preparation described by Jimbu Thakali by Capital Grill: firm Mustang potatoes are boiled, sliced, pan-grilled with salt, then finished with ghee and jimbu; timmur chop and chilli sauce are served separately. The source gives the ingredient identity and method but no weights or yield. The CMS batch uses 800 g potatoes, 2 tbsp ghee and 1 tsp dried jimbu as clearly identified editorial home-kitchen measures, not source-published quantities. The yield remains blank. Sources: https://jimbuthakali.com/blog/mustang-aloo and https://jimbuthakali.com/blog/authentic-thakali-cuisine .
+
+- **Lebanese Tabouleh:** Replaced the bulgur-forward variation with Julie Taboulie's parsley-dominant Lebanese taboulie formula: 3 bunches parsley, 1/3 cup mint, 1/2 cup fine bulgur, 4 tomatoes, 6 scallions, 3/4–1 cup lemon juice, 1/2 cup olive oil and 1 1/2 tsp salt, served with romaine. Added the source's stated yield of 6 servings. The method now cold-soaks and squeezes the bulgur and dresses the salad shortly before service. Source: https://www.julietaboulie.com/taboulie .
+
+- **Brown Gravy:** Replaced the prior whole-spice onion-tomato gravy with Hari Ghotra's North Indian/Sindhi-style brown onion masala: 4 onions, 6 garlic cloves, 800 g plum tomatoes, ginger, turmeric, coriander stalks, green chillies, chilli powder and garam masala. The source states the batch makes at least 8 portions. The method now cooks the onions deeply and adds garam masala at the end, consistent with the author's clarification. Source: https://www.harighotra.co.uk/brown-masala-sauce-recipe .
+
+- **Makhani Gravy:** Replaced the oversized, internally complicated formula with Narmadha's basic restaurant-style tomato-cashew makhani gravy: 4 tomatoes, 10–12 cashews, oil, 1 1/2 tbsp butter, whole spices, ginger-garlic paste, chilli, turmeric, garam masala, sugar and kasuri methi, with optional cream. The source reports a yield of about 1 1/2 cups; that yield is now recorded. Source: https://www.namscorner.com/basic-makhani-gravy-recipe-restaurant-style-makhani-gravy/ .
+
+- **Former Signature Curry Formula:** Replaced the non-specific choose-your-own-protein template with Restaurant-Style Mushroom Masala with Matar, using the published ingredient structure and method: mushrooms, peas, onion-tomato masala, Kitchen King, curd, cashew paste and kasuri methi. The source states 6 servings; the CMS recipe now records 6 servings. Source: https://myfoodstory.com/mushroom-masala/ .
+
+These are source-aligned editorial adaptations, not claims that the exact CMS batches have been independently tested. No recipe images were replaced or regenerated.

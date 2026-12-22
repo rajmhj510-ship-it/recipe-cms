@@ -1,72 +1,95 @@
 {
   "id": 524,
-  "title": "Signature Curry Formula Using Advanced Kitchen King Masala",
-  "description": "This is a flexible Indian curry template using the prepared Kitchen King masala blend, an onion-tomato base and a choice of vegetables, paneer or chicken. The ingredient quantities provide a starting point; adjust liquid, spice and cooking time to the chosen main ingredient.",
+  "title": "Restaurant-Style Mushroom Masala with Matar",
+  "description": "A restaurant-style North Indian-inspired mushroom and green pea curry with a cooked onion-tomato masala, Kitchen King spice blend, whisked curd and cashew paste. Mushrooms are added near the end so they stay juicy while the gravy remains rich and medium-thick.",
   "category": "Indian",
-  "time": "45–60 min",
+  "time": "30 min",
   "difficulty": "Medium",
   "image": "assets/images/indian/signature-curry-formula.jpg",
   "ingredients": [
     {
-      "title": "Ingredients",
+      "title": "Aromatics and Tempering",
       "items": [
-        "3 tbsp cooking oil or ghee",
-        "2 medium onions, finely chopped",
-        "4 garlic cloves, minced",
-        "1-inch piece of ginger, minced",
-        "2 medium tomatoes, puréed",
-        "2 tsp advanced Kitchen King masala (adjust to taste)",
-        "Salt, to taste",
-        "½ tsp red chili powder (optional, for extra heat)",
-        "3 tbsp cream or yogurt (optional, for richness)",
-        "500 g vegetables, paneer, or chicken",
-        "Fresh coriander leaves, for garnish",
-        "½–¾ cup water, for simmering and adjusting the gravy"
+        "2 tbsp mustard oil or neutral cooking oil",
+        "1 tsp mustard seeds",
+        "½ tsp cumin seeds",
+        "2 sprigs curry leaves",
+        "2 green chillies, slit lengthwise",
+        "½ cup finely chopped onion",
+        "1 tbsp ginger-garlic paste"
+      ]
+    },
+    {
+      "title": "Masala and Gravy",
+      "items": [
+        "1 medium ripe tomato, pureed",
+        "½ tsp turmeric powder",
+        "½ tsp ground cumin",
+        "1 tsp ground coriander",
+        "1 tsp Kashmiri red chilli powder",
+        "1 tsp Kitchen King masala",
+        "1 tsp salt, or to taste",
+        "¼ cup plain curd, whisked until smooth",
+        "2 tbsp cashew paste",
+        "½ cup water, divided"
+      ]
+    },
+    {
+      "title": "Mushrooms and Finish",
+      "items": [
+        "200 g button mushrooms (about 2½ cups), cleaned and quartered or halved",
+        "½ cup green peas, fresh or frozen",
+        "½ tsp kasuri methi, toasted and crushed",
+        "¾-inch piece fresh ginger, cut into fine juliennes",
+        "2 tbsp fresh coriander leaves, chopped",
+        "1 tbsp fresh cream (optional)"
       ]
     }
   ],
   "instruction": [
     {
-      "title": "Base Preparation",
+      "title": "Prepare the Mushrooms",
       "steps": [
-        "Heat oil or ghee in a heavy-bottomed pan.",
-        "Add finely chopped onions. Sauté on medium-low flame until golden brown (the caramelization adds depth).",
-        "Add minced garlic and ginger. Sauté 1–2 minutes until aromatic."
+        "Clean the mushrooms and cut them into halves or quarters, keeping the pieces fairly large because they shrink as they cook.",
+        "Whisk the curd until smooth and keep it at room temperature while preparing the masala."
       ]
     },
     {
-      "title": "Masala Layer",
+      "title": "Make the Masala Base",
       "steps": [
-        "Add pureed tomato. Cook until oil separates from the mixture.",
-        "Sprinkle 2 tsp Advanced Kitchen King Masala and optional red chili powder.",
-        "Cook for 2–3 minutes, stirring constantly, so the spices bloom."
+        "Heat the oil in a kadai or heavy pan over medium heat. Add the mustard seeds and cumin seeds; let them sizzle for 10–15 seconds without burning.",
+        "Add the curry leaves, green chillies and chopped onion. Sauté for 2–3 minutes until the onion turns light golden.",
+        "Add the tomato puree, ginger-garlic paste, turmeric, cumin, coriander, Kashmiri chilli powder, Kitchen King masala and salt. Stir, cover and cook for 2–3 minutes, stirring once or twice, until the masala is cooked and oil begins to separate."
       ]
     },
     {
-      "title": "Protein or Vegetables",
+      "title": "Enrich and Simmer",
       "steps": [
-        "Add your choice of vegetables, paneer, or chicken.",
-        "Stir well, coating with the masala.",
-        "Add ½–¾ cup water, adjusting for the ingredient and desired gravy thickness. Cover and simmer until the main ingredient is cooked through: vegetables until tender, paneer just until heated through, or chicken until the thickest pieces reach 74°C. The time varies with the type and size of the ingredients.",
-        "Vegetables: 10–12 minutes",
-        "Paneer: 5–7 minutes",
-        "Chicken: 15–20 minutes"
+        "Lower the heat. Add the whisked curd and cashew paste, stirring continuously for 1–2 minutes so the curd incorporates smoothly without splitting.",
+        "Add about ¼ cup water and the green peas. Bring to a gentle boil and simmer for 5–6 minutes, until the peas are tender."
       ]
     },
     {
-      "title": "Finishing Touches",
+      "title": "Cook the Mushrooms and Finish",
       "steps": [
-        "If using cream, lower the heat and stir it in gently. If using yogurt, whisk it first and add gradually over low heat to reduce curdling.",
-        "Adjust salt and spice.",
-        "Garnish with fresh coriander leaves."
+        "Add the mushrooms and crushed kasuri methi. Cook for 2–3 minutes, just until the mushrooms are cooked but still juicy. Add some or all of the remaining water if needed to adjust the gravy consistency.",
+        "Turn off the heat. Garnish with ginger juliennes and chopped coriander. Add the optional cream if a richer finish is desired.",
+        "Rest for 5 minutes before serving so the mushrooms absorb the masala."
       ]
     }
   ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with roti, naan, paratha or steamed basmati rice.",
+      "Pair with cucumber salad or a simple raita to balance the spiced gravy."
+    ]
+  },
   "chefTips": [
-    "Caramelized onions + roasted spices = restaurant magic.",
-    "Add cream at the end to prevent curdling and maintain a silky texture.",
-    "Simmer on low heat for deeper flavor; rushing this step is a common home-cook mistake.",
-    "For extra aroma, sprinkle a pinch of garam masala (or extra Kitchen King Masala) just before serving.",
-    "For chicken, use a food thermometer to verify 74°C in the thickest pieces; do not rely on the suggested time alone."
-  ]
+    "Cook the onion-tomato masala until the oil separates; this develops the deeper flavour expected in a restaurant-style curry.",
+    "Keep the heat low and stir continuously when adding curd to prevent it from splitting.",
+    "Add mushrooms only after the gravy and peas are ready; they cook quickly and can turn watery if overcooked.",
+    "Allow the curry to rest for about 5 minutes before serving."
+  ],
+  "servings": 6
 }

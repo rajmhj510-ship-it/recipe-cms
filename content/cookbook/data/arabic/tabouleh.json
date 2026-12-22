@@ -1,93 +1,85 @@
 {
   "id": 112,
-  "title": "Tabouleh (Bulgur-Forward Salad)",
-  "description": "A bulgur-forward variation on tabouleh with parsley, mint, tomatoes, onion, and a bright lemon-olive oil dressing. It is more grain-heavy than the parsley-dominant Lebanese style and works as a refreshing mezze side.",
+  "title": "Lebanese Tabouleh",
+  "description": "A parsley-dominant Lebanese herb salad with a small amount of fine bulgur, ripe tomatoes, scallions, mint, lemon juice and extra-virgin olive oil. The herbs and vegetables lead; bulgur is a supporting ingredient. Traditionally served with crisp romaine hearts for scooping.",
   "category": "Arabic",
   "time": "45 min",
   "difficulty": "Easy",
   "image": "assets/images/arabic/tabouleh.jpg",
   "ingredients": [
     {
-      "title": "For the base",
+      "title": "Herbs and Vegetables",
       "items": [
-        "½ cup fine bulgur wheat",
-        "1 cup boiling water",
-        "Pinch of salt"
+        "3 bunches fresh flat-leaf parsley leaves, washed, thoroughly dried and finely chopped",
+        "⅓ cup fresh mint leaves, finely chopped",
+        "4 firm, ripe tomatoes, finely diced",
+        "6 scallions, white and green parts thinly sliced"
       ]
     },
     {
-      "title": "Fresh herbs & vegetables",
+      "title": "Bulgur",
       "items": [
-        "2 cups flat-leaf parsley, finely chopped (stems removed)",
-        "½ cup fresh mint, finely chopped",
-        "4 medium ripe tomatoes, finely diced",
-        "1 medium cucumber, finely diced (optional for extra freshness)",
-        "4–5 spring onions or 1 small red onion, finely diced"
+        "½ cup fine #1 bulgur wheat",
+        "3 cups cold water, for soaking"
       ]
     },
     {
-      "title": "Dressing",
+      "title": "Dressing and Service",
       "items": [
-        "¼ cup freshly squeezed lemon juice (about 2 lemons)",
-        "¼ cup high-quality extra-virgin olive oil",
-        "Salt, to taste",
-        "Freshly ground black pepper, to taste",
-        "Optional: pinch of allspice or sumac for depth"
+        "¾–1 cup freshly squeezed lemon juice",
+        "½ cup extra-virgin olive oil",
+        "1½ tsp sea salt, or to taste",
+        "Romaine lettuce hearts, for serving"
       ]
     }
   ],
   "instruction": [
     {
+      "title": "Wash and Dry the Herbs",
+      "steps": [
+        "At least 30 minutes before chopping, wash the parsley and mint thoroughly in cold water.",
+        "Shake off excess water and drain stem-side down. Use a salad spinner or clean towels to dry the leaves thoroughly; wet herbs make the salad watery.",
+        "Finely chop the parsley and mint with a sharp knife."
+      ]
+    },
+    {
       "title": "Soak the Bulgur",
       "steps": [
-        "Place the fine bulgur in a heatproof bowl with a pinch of salt.",
-        "Add boiling water just to cover, then cover the bowl and leave for 15–20 minutes until tender but not mushy.",
-        "Drain any excess water thoroughly and fluff with a fork."
+        "Place the fine bulgur in a bowl and cover with the cold water.",
+        "Soak for about 20 minutes, or until the grains are completely tender when pressed between your fingers.",
+        "Drain well. Squeeze the bulgur by hand to remove excess water; it should be moist but not waterlogged."
       ]
     },
     {
-      "title": "Prepare the Herbs and Vegetables",
+      "title": "Prepare and Combine",
       "steps": [
-        "Finely chop the parsley and mint by hand to avoid bruising.",
-        "Dice the tomatoes and onion uniformly. Prepare the optional cucumber if using."
+        "Finely dice the tomatoes and thinly slice the scallions.",
+        "Place the tomatoes and scallions in a large bowl, then add the chopped parsley and mint.",
+        "Sprinkle the drained bulgur evenly over the herbs and vegetables."
       ]
     },
     {
-      "title": "Combine the Salad",
+      "title": "Dress and Serve",
       "steps": [
-        "Combine the bulgur, parsley, mint, tomatoes, onion, and optional cucumber in a large bowl.",
-        "Toss gently but thoroughly."
-      ]
-    },
-    {
-      "title": "Make and Add the Dressing",
-      "steps": [
-        "Whisk together the lemon juice, olive oil, salt, pepper, and optional allspice or sumac.",
-        "Pour the dressing over the salad and mix well."
-      ]
-    },
-    {
-      "title": "Rest and Serve",
-      "steps": [
-        "For the freshest texture, refrigerate the chopped vegetables, herbs and drained bulgur separately if preparing ahead.",
-        "Whisk and add the dressing shortly before serving, then taste and adjust the seasoning.",
-        "If the salad has already been dressed, allow it to rest briefly (about 10–15 minutes) before serving rather than holding it dressed for an extended period. Garnish with reserved mint leaves if desired."
+        "Add ¾ cup lemon juice, the olive oil and salt. Toss thoroughly, preferably by hand, without crushing the herbs.",
+        "Taste and add more lemon juice or salt as needed. The salad should be bright and juicy, not soggy.",
+        "Serve as soon as possible with crisp romaine hearts for scooping."
       ]
     }
   ],
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve as part of a mezze platter with hummus and baba ghanoush",
-      "Pair with grilled meats or kebabs",
-      "Enjoy with warm pita or saj bread",
-      "Serve chilled as a refreshing side salad"
+      "Serve with romaine hearts as part of a Lebanese mezze spread.",
+      "Pair with hummus, grilled vegetables, kebabs or roast meats.",
+      "Serve freshly dressed rather than holding it for a long period."
     ]
   },
   "chefTips": [
-    "This version is deliberately more bulgur-forward. For a parsley-dominant Lebanese style, substantially increase the parsley and reduce the bulgur.",
-    "Chop herbs finely by hand and dry them well to preserve texture and avoid a watery salad.",
-    "Dress shortly before serving so the herbs and vegetables stay fresh and the salad does not become soggy.",
-    "Serve cool or at room temperature and garnish with fresh mint leaves and a light olive-oil drizzle."
-  ]
+    "Dry the parsley and mint thoroughly before chopping; excess water dilutes the dressing.",
+    "Use fine #1 bulgur and keep its quantity modest. Lebanese tabouleh is herb-forward, not a grain salad.",
+    "Use a sharp knife and chop the herbs finely without bruising them.",
+    "Start with ¾ cup lemon juice, then adjust toward 1 cup according to the acidity of the lemons and tomatoes."
+  ],
+  "servings": 6
 }

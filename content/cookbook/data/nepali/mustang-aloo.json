@@ -1,7 +1,7 @@
 {
   "id": 708,
-  "title": "Mustang-Style Aloo (Spiced Potatoes)",
-  "description": "A contemporary, timur-forward potato preparation inspired by flavors associated with Nepal’s Mustang region. This version uses mustard oil, garlic, ginger and a broader spice blend to crisp boiled potatoes; it is one interpretation rather than a claim to a single traditional Thakali preparation.",
+  "title": "Mustang Aloo (Thakali Ghee & Jimbu Potatoes)",
+  "description": "A simple Thakali preparation associated with Mustang: firm potatoes are boiled, sliced and pan-grilled with salt, ghee and dried jimbu until crisp-edged and tender. Serve with timmur chop and hot chilli sauce on the side; the potatoes themselves remain mild. The home-kitchen measures are standardized for this batch from a chef-described method.",
   "category": "Nepali",
   "time": "40 min",
   "difficulty": "Easy",
@@ -10,98 +10,62 @@
     {
       "title": "For the Potatoes",
       "items": [
-        "800 g Mustang potatoes (or baby potatoes), washed and cleaned",
-        "1½ tsp salt, for boiling",
-        "Water, enough for boiling"
-      ]
-    },
-    {
-      "title": "For the Spiced Mustard Oil Base",
-      "items": [
-        "4 tbsp mustard oil",
-        "6 garlic cloves, finely chopped",
-        "1-inch piece of ginger, finely chopped",
-        "3–4 dried red chilies, broken into pieces",
-        "1½ tsp timur (Nepali Sichuan pepper), lightly crushed"
-      ]
-    },
-    {
-      "title": "For the Himalayan Spice Mix",
-      "items": [
-        "1 tsp cumin powder",
-        "1½ tsp coriander powder",
-        "½ tsp turmeric powder",
-        "1½ tsp Kashmiri red chili powder",
-        "½ tsp black pepper powder",
+        "800 g firm Mustang potatoes (or small waxy potatoes), scrubbed",
+        "Water, enough to boil the potatoes",
         "Salt, to taste"
       ]
     },
     {
-      "title": "For Finishing",
+      "title": "For Pan-Grilling",
       "items": [
-        "A small handful of fresh coriander leaves, chopped",
-        "2 tbsp chopped spring onions (optional)",
-        "1½ tbsp fresh lemon juice",
-        "1 tbsp roasted sesame seeds (optional)"
+        "2 tbsp ghee, plus a little more if needed",
+        "1 tsp dried jimbu (Himalayan herb)"
+      ]
+    },
+    {
+      "title": "To Serve (Optional)",
+      "items": [
+        "Timmur chop, to serve",
+        "Hot chilli sauce, to serve"
       ]
     }
   ],
   "instruction": [
     {
-      "title": "Preparing the Potatoes",
+      "title": "Boil the Potatoes",
       "steps": [
-        "Wash Mustang potatoes thoroughly to remove soil.",
-        "Boil potatoes in salted water until just tender but still firm.",
-        "Drain, cool slightly, and cut into large bite-sized pieces. Keep the skin on for a rustic texture if the potatoes are clean and tender-skinned."
+        "Place the whole potatoes in a pot and cover with cold water. Bring to a boil and cook until just tender but still firm; avoid overcooking so the slices hold their shape.",
+        "Drain the potatoes and leave until cool enough to handle. Peel if desired, then cut into medium-thickness slices."
       ]
     },
     {
-      "title": "Creating the Mustard Oil Flavor",
+      "title": "Pan-Grill",
       "steps": [
-        "Heat mustard oil in a heavy pan until it just begins to smoke. Remove the pan from the heat and let it cool briefly before adding the aromatics; keep your face and hands clear of hot oil.",
-        "Add garlic, ginger, and dried red chilies. Fry until aromatic and lightly golden.",
-        "Add crushed timur and allow it to release its citrusy Himalayan aroma."
+        "Heat a wide heavy pan over medium heat. Arrange the potato slices in a single layer, season lightly with salt and grill until the first side develops light golden patches.",
+        "Turn the slices carefully. Add the ghee and toss or turn the potatoes to coat them evenly.",
+        "Add the dried jimbu and continue pan-grilling, turning occasionally, until the potatoes are deeper golden, crisp at the edges and fragrant. Add a little more ghee only if the pan becomes dry."
       ]
     },
     {
-      "title": "Spicing the Potatoes",
+      "title": "Serve",
       "steps": [
-        "Add turmeric, cumin powder, coriander powder, chili powder, black pepper, and salt.",
-        "Stir the spices quickly in the oil to bloom their flavors without burning.",
-        "Add boiled potatoes and gently toss until every piece is coated with the spice mixture."
-      ]
-    },
-    {
-      "title": "Crisping the Mustang Aloo",
-      "steps": [
-        "Cook on medium heat for 8–12 minutes, turning occasionally.",
-        "Allow the potatoes to develop a golden crispy exterior while absorbing the Himalayan spices.",
-        "Avoid stirring too aggressively to keep the potato pieces intact."
-      ]
-    },
-    {
-      "title": "Final Touch",
-      "steps": [
-        "Turn off the heat and add lemon juice.",
-        "Garnish with fresh coriander, and add the optional spring onions and roasted sesame seeds if using.",
-        "Rest for 5 minutes before serving to allow the flavors to settle."
+        "Taste and adjust the salt. Transfer to a warm serving plate.",
+        "Serve hot with timmur chop and hot chilli sauce on the side, if desired."
       ]
     }
   ],
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve hot with Nepali dal bhat.",
-      "Enjoy as a snack with chiura (beaten rice) and achar.",
-      "Pairs beautifully with sekuwa, grilled meat, or Himalayan tea.",
-      "Serve as a rustic side dish for a Nepali mountain-style meal."
+      "Serve as a Thakali-style starter or side dish.",
+      "Pair with dal bhat, seasonal tarkari and a Thakali meal set.",
+      "Offer timmur chop and hot chilli sauce separately so the potatoes remain mild."
     ]
   },
   "chefTips": [
-    "Use firm potatoes like Mustang potatoes because they hold their shape and become crispy outside.",
-    "Heat mustard oil carefully in a well-ventilated area. Once it just begins to smoke, take the pan off the heat and let it cool briefly before continuing.",
-    "Timur gives this version its characteristic citrusy, tingling note. Some documented Thakali Mustang preparations are simpler, emphasizing ghee and jimbu rather than a broad masala.",
-    "Keep potato pieces slightly large for a rustic texture.",
-    "For deeper flavor, rest the cooked Mustang Aloo for 5 minutes before serving, as directed in the method."
+    "Use firm, small potatoes that hold their shape after boiling.",
+    "Do not boil until falling apart; the slices need to withstand pan-grilling.",
+    "Add jimbu to the hot ghee near the end so its aroma blooms without scorching.",
+    "The documented Thakali preparation is deliberately simple: potato, salt, ghee and jimbu. Do not add a broad masala blend to this version."
   ]
 }

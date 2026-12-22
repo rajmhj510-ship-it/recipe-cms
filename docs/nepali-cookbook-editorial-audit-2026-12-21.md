@@ -114,3 +114,11 @@ Nine of the ten Nepali recipes now have serving or piece-yield metadata. `mustan
 ## Additional terminology consistency correction (2026-12-22)
 
 - **Mustang Aloo:** Removed the remaining unsupported implication of a definitive traditional formula from the cooking method and serving suggestions. The potato-skin instruction now describes rustic texture rather than calling it authentic, and the dal-bhat pairing no longer labels the current variation as a traditional preparation. This is consistent with the recipe's revised `Mustang-Style Aloo (Spiced Potatoes)` title and description.
+
+
+
+## Source-backed Thakali recipe adaptation (2026-12-22)
+
+- **Mustang Aloo:** Replaced the contemporary mustard-oil and broad-spice variation with the simpler Thakali preparation described by Jimbu Thakali by Capital Grill: boil firm Mustang potatoes, slice, pan-grill with salt, then finish with ghee and jimbu until golden. Timmur chop and hot chilli sauce are served separately. The source does not publish exact ingredient weights or a serving yield. For a reproducible CMS home batch, the recipe uses 800 g potatoes, 2 tbsp ghee and 1 tsp dried jimbu; these are editorially standardized measures, not source-published amounts. The yield remains blank rather than being guessed. Sources: https://jimbuthakali.com/blog/mustang-aloo and https://jimbuthakali.com/blog/authentic-thakali-cuisine .
+
+This supersedes the earlier broad-spice variation and its authenticity disclaimer. The updated record now follows the source's core ingredient identity and cooking method, while clearly separating standardized home-batch measures from the restaurant's unquantified chef method.

@@ -88,3 +88,13 @@ This is a focused review of missing yield metadata, not independent verification
 
 - **Plain Rice:** Added `servings: 4`. The current recipe uses 1 cup basmati rice and 1½–1¾ cups water. Holy Cow Vegan's plain basmati rice recipe uses 1 cup raw basmati rice and states 4 servings; Once Upon a Chef uses the same 1 cup rice and 1¾ cups water and states 4 servings. This is a close quantity match, not a tested batch yield. Sources: https://holycowvegan.net/basmati-rice-recipe-how-to-cook-basmati-rice/ and https://www.onceuponachef.com/recipes/perfect-basmati-rice.html .
 - **South Indian Coconut-Based Gravy:** Added `servings: "4 servings"`. The current gravy uses 1 cup grated coconut with chilies, ginger, aromatics, mustard, curry leaves and water. Thasneen's South Indian coconut curry uses 1 cup grated coconut with green chili, ginger, turmeric, mustard seeds and curry leaves and states 4 servings; the current formula adds garlic, shallots and more liquid, so this is a close-scale accompaniment yield estimate, not a tested batch. Source: https://thasneen.com/easy-to-make-coconut-curry-or-thengacurry-south-indian-recipe/ .
+
+
+
+## Source-backed recipe adaptation (2026-12-22)
+
+- **Brown Gravy:** Replaced the previous mixed whole-spice gravy with a North Indian/Sindhi-style brown onion masala based on Hari Ghotra's recipe. The new batch uses 4 onions, 6 garlic cloves, 800 g plum tomatoes, ginger, turmeric, coriander stalks, green chillies, chilli powder and garam masala. The source states at least 8 portions; the CMS yield is now recorded as "At least 8 portions". Source: https://www.harighotra.co.uk/brown-masala-sauce-recipe .
+- **Makhani Gravy:** Replaced the oversized tomato-cashew batch and ambiguous finishing-fat allocation with Narmadha's basic restaurant-style formula (4 tomatoes, 10–12 cashews, 1 1/2 tbsp butter, whole spices, ginger-garlic paste, kasuri methi and optional cream). The source states a yield of 1 1/2 cups; the CMS yield is now "About 1 1/2 cups gravy". Source: https://www.namscorner.com/basic-makhani-gravy-recipe-restaurant-style-makhani-gravy/ .
+- **Former Signature Curry Formula:** Replaced the flexible protein/vegetable template with Restaurant-Style Mushroom Masala with Matar, based on My Food Story's published recipe and Kitchen King masala method. The source states 6 servings; the CMS yield is now 6. Source: https://myfoodstory.com/mushroom-masala/ .
+
+This supersedes the earlier three unresolved Indian-yield entries. These are source-aligned recipe adaptations, not independent kitchen tests.

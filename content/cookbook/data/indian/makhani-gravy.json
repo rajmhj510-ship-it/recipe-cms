@@ -1,106 +1,83 @@
 {
   "id": 406,
   "title": "Makhani Gravy",
-  "description": "Makhani gravy is a smooth, mildly sweet Indian tomato and cashew sauce enriched with butter, cream and dried fenugreek leaves. It works as a base for paneer, vegetables or chicken curries. Simmer the tomatoes until fully softened, then blend and strain for a silky finish.",
+  "description": "A smooth North Indian tomato-and-cashew makhani sauce enriched with butter and finished with kasuri methi. This smaller, balanced batch follows Narmadha's basic restaurant-style makhani gravy formula; cream is optional rather than essential.",
   "category": "Indian",
-  "time": "1 hr 15 min",
-  "difficulty": "Medium",
+  "time": "25 min",
+  "difficulty": "Easy",
   "image": "assets/images/indian/makhani-gravy.jpg",
   "ingredients": [
     {
-      "title": "Base Cooking",
+      "title": "Tomato and Cashew Base",
       "items": [
-        "50 ml oil",
-        "50 g unsalted butter",
-        "6 green cardamom pods",
-        "4 cloves",
-        "1 cinnamon stick (1 inch)",
-        "1 small bay leaf",
-        "1 black cardamom pod (optional)"
+        "4 medium ripe tomatoes",
+        "10–12 cashew nuts",
+        "Water, enough for blanching and adjusting the gravy"
       ]
     },
     {
-      "title": "Main Body",
+      "title": "Tempering and Seasoning",
       "items": [
-        "1.2 kg fresh ripe tomatoes, quartered",
-        "20 g ginger, peeled and chopped",
-        "30 g garlic, peeled and chopped",
-        "10 g Kashmiri red chili powder",
-        "80 g cashew nuts, soaked in warm water for 20 minutes",
+        "1 tbsp neutral cooking oil",
+        "1½ tbsp unsalted butter, divided",
+        "2 bay leaves",
+        "2 cloves",
+        "1 small cinnamon stick",
+        "2 tsp ginger-garlic paste",
+        "1 tsp red chilli powder (Kashmiri chilli powder for a milder colour-focused version)",
+        "½ tsp turmeric powder",
+        "½ tsp garam masala",
+        "1 tsp sugar",
         "Salt, to taste"
       ]
     },
     {
-      "title": "Finishing & Balancing",
+      "title": "Finishing",
       "items": [
-        "15–20 g honey or sugar",
-        "100 ml fresh cream",
-        "3 g kasuri methi, toasted and crushed",
-        "30 g additional butter"
+        "2 tsp dried kasuri methi, crushed",
+        "1 tbsp fresh cream (optional)"
       ]
     }
   ],
   "instruction": [
     {
-      "title": "Heat & Temper",
+      "title": "Blanch and Puree",
       "steps": [
-        "Heat oil and 25 g butter in a heavy-bottomed pot over medium heat.",
-        "Add green cardamom, cloves, cinnamon, and bay leaf. Add the optional black cardamom if using.",
-        "Sauté for 30–40 seconds until fragrant."
+        "Bring a small pot of water to a boil. Add the tomatoes and cashews and blanch for 4–5 minutes.",
+        "Remove from the heat and allow to cool enough to handle. Peel the tomatoes and reserve the blanching liquid.",
+        "Blend the peeled tomatoes and cashews into a smooth puree, adding a little reserved liquid only if needed."
       ]
     },
     {
-      "title": "Build the Base",
+      "title": "Build the Gravy",
       "steps": [
-        "Add chopped ginger and garlic.",
-        "Sauté gently without browning.",
-        "Add tomatoes, soaked cashews, salt, and Kashmiri red chili powder.",
-        "Mix thoroughly."
+        "Heat the oil and ½ tbsp of the butter in a heavy pan. Add the bay leaves, cloves and cinnamon and sauté briefly until fragrant.",
+        "Add the ginger-garlic paste and cook for about 1 minute without browning it.",
+        "Add the tomato-cashew puree, chilli powder, turmeric, garam masala, sugar and salt. Add enough reserved liquid to create a thick but flowing gravy.",
+        "Cover and simmer gently for about 10 minutes, stirring occasionally, until the gravy is cooked through and thickened."
       ]
     },
     {
-      "title": "Simmer Gently",
+      "title": "Finish",
       "steps": [
-        "Cover and cook on medium-low heat for 30–40 minutes.",
-        "Stir occasionally to prevent sticking.",
-        "Cook until tomatoes are completely soft and the oil begins to separate."
-      ]
-    },
-    {
-      "title": "Blend to Silk",
-      "steps": [
-        "Remove whole spices if desired.",
-        "Allow the mixture to cool until it is no longer steaming heavily before blending. Blend hot liquids in small batches, never filling the jar more than halfway; vent the lid according to the blender manufacturer's instructions and cover with a folded towel.",
-        "Blend into a very smooth puree.",
-        "For a restaurant-quality finish, strain through a fine sieve or chinois."
-      ]
-    },
-    {
-      "title": "Refine & Finish",
-      "steps": [
-        "Return the puree to the pot.",
-        "Add honey or sugar.",
-        "Add the remaining 25 g from the original 50 g butter and 25 g of the listed additional butter; reserve the remaining 5 g for the final gloss. Add 80 ml of the listed cream, reserving the remaining 20 ml for finishing.",
-        "Add toasted crushed kasuri methi.",
-        "Simmer gently for 5–7 minutes.",
-        "Adjust seasoning and sweetness as needed."
-      ]
-    },
-    {
-      "title": "Final Gloss",
-      "steps": [
-        "Finish the gravy with the reserved 20 ml cream and 5 g additional butter, swirling until glossy. If making a large batch for later use, cool and store the base without the reserved finishing portion; add it when reheating for service."
+        "Add the remaining 1 tbsp butter and simmer for 2–3 minutes until incorporated.",
+        "Crush the kasuri methi between your palms and stir it into the gravy. Turn off the heat.",
+        "Stir in the optional cream just before serving. For a silkier restaurant finish, pass the gravy through a fine sieve."
       ]
     }
   ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Use as the sauce base for paneer makhani, vegetable makhani or butter chicken; add the cooked main ingredient and simmer gently.",
+      "Serve finished makhani curries with naan, roti or steamed basmati rice."
+    ]
+  },
   "chefTips": [
-    "Tomato quality is crucial; use ripe, naturally sweet tomatoes for the best flavor.",
-    "Avoid boiling the gravy after adding cream to prevent splitting.",
-    "Straining the blended gravy creates an exceptionally smooth restaurant-style texture.",
-    "Cashews provide body and richness without needing excessive cream.",
-    "Cool the gravy promptly in shallow containers, refrigerate covered and use within 3–4 days, or freeze in portions. Reheat until steaming hot throughout.",
-    "Freeze in clearly labelled portions and thaw in the refrigerator before reheating thoroughly.",
-    "Use as a base for Butter Chicken, Paneer Makhani, Butter Paneer Masala, Dal Makhani, or vegetable makhani curries.",
-    "For a glossy finish, reserve 5 g of the listed additional butter and 20 ml of the listed cream; add them after reheating or just before serving."
-  ]
+    "Use ripe red tomatoes for the best colour and balanced acidity.",
+    "Blanching the cashews with the tomatoes softens them for a smoother puree.",
+    "Keep the simmer gentle after adding butter and cream.",
+    "For a make-ahead base, omit the optional cream and add it when finishing the curry."
+  ],
+  "servings": "About 1½ cups gravy"
 }
