@@ -1324,10 +1324,10 @@
     "title": "White Gravy for Paneer or Chicken",
     "category": "Indian",
     "file": "data/indian/white-gravy-cco.json",
-    "image": "/cookbook/images/indian/white-gravy-for-paneer-or-chicken.jpg",
-    "time": "55 min",
+    "image": "/cookbook/images/indian/white-gravy-cc.jpg",
+    "time": "50 min",
     "difficulty": "Medium",
-    "servings": 5,
+    "servings": "About 700–800 ml",
     "description": "White Gravy is a rich, creamy curry base made with cashews, onions, cream, and milk. It is perfect for paneer, chicken, kofta, and other mildly spiced Indian dishes."
   },
   {
@@ -1336,8 +1336,8 @@
     "category": "Indian",
     "file": "data/indian/advanced-kitchen-king-masala.json",
     "image": "/cookbook/images/indian/advanced-kitchen-king-masala.jpg",
-    "time": "75 min",
-    "difficulty": "Medium",
+    "time": "20 min (using prepared powders)",
+    "difficulty": "Easy",
     "servings": "About 1 batch",
     "description": "A fragrant Indian all-purpose spice blend made from gently roasted whole spices and combined with onion, garlic and tomato powders. Use a small amount to season vegetable curries, paneer gravies and other dishes. This quick version assumes the powdered ingredients are already prepared or purchased; making them from fresh ingredients requires separate drying time."
   },
@@ -1358,7 +1358,7 @@
     "category": "Indian",
     "file": "data/indian/balushahi.json",
     "image": "/cookbook/images/indian/balushahi.jpg",
-    "time": "90 min",
+    "time": "About 2 hr 45 min, including resting and setting; frying time varies by batch",
     "difficulty": "Medium",
     "servings": "Makes approximately 20–22 pieces",
     "description": "Balushahi is a North Indian fried sweet with a crisp, flaky exterior and a tender centre, finished with a light sugar coating. Its characteristic texture comes from a lightly mixed, short dough and slow frying at a controlled temperature. This version uses yogurt and a small amount of raising agents for a gently layered result."
@@ -1369,7 +1369,7 @@
     "category": "Indian",
     "file": "data/indian/coconut-based-gravy.json",
     "image": "/cookbook/images/indian/coconut-based-gravy.jpg",
-    "description": "A South Indian-style coconut gravy with roasted spices, aromatics, and tamarind.",
+    "description": "This South Indian-style coconut gravy blends roasted coconut, chilies, coriander and aromatics with tamarind for a rich, tangy sauce. It can be served with rice, idli or dosa, or used to simmer vegetables until tender. Adjust the tamarind and water to balance the acidity and thickness.",
     "time": "30 min",
     "difficulty": "Medium",
     "servings": "4–6 servings"
@@ -1380,8 +1380,8 @@
     "category": "Indian",
     "file": "data/indian/kadai-mushroom.json",
     "image": "/cookbook/images/indian/kadai-mushroom.jpg",
-    "description": "Button mushrooms and bell pepper simmered in a spiced onion-tomato masala.",
-    "time": "40 min",
+    "description": "Kadai Mushroom is a North Indian curry of tender button mushrooms and capsicum simmered in a freshly blended onion-tomato masala with ginger, garlic, chilies and warming spices. Kasuri methi and coriander finish the dish; serve with naan, roti or rice.",
+    "time": "40 min (prep: about 15 min; cooking: about 25 min)",
     "difficulty": "Easy",
     "servings": "3–4 servings"
   }
