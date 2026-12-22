@@ -90,5 +90,12 @@
     "Balance: Adjust jaggery and tamarind according to the natural acidity of the tomatoes.",
     "For ordinary home preparation, refrigerate in a clean airtight container and use within 3–4 days. Longer storage requires a tested canning process; an oil layer alone does not make it shelf-stable.",
     "Serving: The chutney works especially well as an accompaniment to South Indian breakfasts and as a spicy-tangy sandwich spread."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with idli, dosa, uttapam, vada or savory snacks.",
+      "Use as a spread for sandwiches or as a tangy accompaniment to rice and dal."
+    ]
+  }
 }

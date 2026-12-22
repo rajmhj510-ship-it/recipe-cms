@@ -86,5 +86,12 @@
     "Tempering oil: Use coconut oil for authentic South Indian flavor; olive or vegetable oil will taste different.",
     "If using frozen coconut, thaw it in the refrigerator and drain excess moisture before adding.",
     "Visual appeal: Mix vegetables of different colors for a vibrant, restaurant-worthy look."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve warm with steamed rice, sambar, rasam or curd rice.",
+      "Add grated coconut at the end and pair with papad or pickle."
+    ]
+  }
 }

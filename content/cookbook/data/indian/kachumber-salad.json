@@ -78,5 +78,12 @@
     "Presentation: Uniform 5 mm dice creates a clean, refined restaurant-style appearance.",
     "Variations: Add grated carrot, diced radish, or pomegranate seeds for extra texture, color, and freshness.",
     "If preparing ahead, keep the chopped vegetables covered and refrigerated, and add salt and dressing immediately before serving."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve chilled as a fresh side with dal, biryani, kebabs or grilled tandoori dishes.",
+      "Dress just before serving so the cucumber and tomato remain crisp."
+    ]
+  }
 }

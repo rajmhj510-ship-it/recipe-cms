@@ -111,5 +111,12 @@
     "Flavor: Add a small amount of freshly ground black pepper at the end for extra warmth.",
     "Pressure-cooker timing varies with the cooker and size of the trotters. Follow the manufacturer's fill limits and pressure-release instructions, and continue cooking until the connective tissue is very tender.",
     "Serving: Fresh lemon, coriander, and ginger brighten the rich broth just before serving."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve piping hot with naan, tandoori roti or steamed basmati rice.",
+      "Finish with ginger juliennes, coriander and lemon; offer sliced onion and green chili separately."
+    ]
+  }
 }

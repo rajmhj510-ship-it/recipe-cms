@@ -102,5 +102,12 @@
     "Maintain a consistent oil temperature. Oil that is too cool makes pakodas greasy, while oil that is too hot can brown them before the vegetables cook through.",
     "For extra flavor, add finely chopped coriander leaves and a pinch of garam masala to the batter.",
     "These are best enjoyed fresh because they lose crispness during storage."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve immediately with mint-coriander chutney or tamarind chutney.",
+      "Pair with masala chai; drain on a rack and serve while the coating is crisp."
+    ]
+  }
 }

@@ -69,5 +69,12 @@
     "Do not overcook the chhena with sugar; it should remain soft and melt-in-mouth.",
     "Experiment with flavors: pistachio, mango, chocolate, or saffron for a gourmet touch.",
     "Keep sandesh refrigerated in a clean, covered container and use within 2–3 days for best quality."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve chilled or slightly cool, cut into small portions and garnish lightly with pistachio or saffron.",
+      "Pair with unsweetened tea after a meal; keep refrigerated and serve fresh."
+    ]
+  }
 }

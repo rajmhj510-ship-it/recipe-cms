@@ -88,5 +88,12 @@
     "Sugar syrup: One-string consistency is crucial; too thick = hard ladoos, too thin = soggy.",
     "Syrup absorption: Add boondi to warm syrup, not hot, for even soaking.",
     "Because the recipe includes milk, cool the ladoos promptly and refrigerate them in a covered container. Avoid claiming a fixed room-temperature shelf life."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve at room temperature as a festive sweet or part of a mithai platter.",
+      "Pair with unsweetened masala chai or coffee; store covered in an airtight container."
+    ]
+  }
 }

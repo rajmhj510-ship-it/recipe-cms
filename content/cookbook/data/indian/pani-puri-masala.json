@@ -71,5 +71,12 @@
     "Teekha pani (spicy, green chili forward).",
     "Meetha pani (sweet-sour tamarind-jaggery water with light masala).",
     "This masala isn’t just for pani puri — you can also use it in jaljeera, chaas, fruit chaat, or spicy lemonade."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Whisk a small measured amount into chilled water with tamarind, mint, coriander and black salt to make pani for golgappa.",
+      "It can also be used sparingly to season potato-chickpea filling; taste before adding extra salt."
+    ]
+  }
 }

@@ -77,5 +77,12 @@
     "Oil temperature: Medium heat ensures crispy outside and cooked inside. Too hot = brown outside, raw inside.",
     "Sugar syrup: Must be warm, not hot, when adding jalebis; this allows proper absorption.",
     "Serving: Serve hot for the perfect texture and shine."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve warm and freshly made, with rabri or thickened sweetened milk.",
+      "Pair with masala chai; drain briefly after syruping so the exterior stays crisp."
+    ]
+  }
 }

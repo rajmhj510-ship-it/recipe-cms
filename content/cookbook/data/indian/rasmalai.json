@@ -82,5 +82,12 @@
     "Saffron soaked in warm milk enhances both flavor and color.",
     "Chill well; Rasmalai tastes best cold.",
     "Cool and refrigerate the finished rasmalai promptly. Keep it covered and use within 2–3 days for best quality."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve well chilled with a little thickened saffron milk and chopped pistachios.",
+      "Plate one or two pieces per portion as a dessert after a rich meal."
+    ]
+  }
 }

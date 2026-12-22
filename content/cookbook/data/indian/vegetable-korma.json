@@ -109,5 +109,12 @@
     "Choose coconut milk or cream for the sauce; the optional fresh-cream garnish adds extra richness.",
     "Use low heat after adding yogurt to keep the sauce silky, not split.",
     "For banquets, keep sauce and vegetables separate until final reheating, so colors stay bright."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with naan, paratha, appam or mild vegetable pulao.",
+      "Pair with cucumber raita and a fresh salad to balance the creamy, spiced gravy."
+    ]
+  }
 }

@@ -85,5 +85,12 @@
     "Khoya quality: Fresh, full-fat khoya gives soft and melt-in-the-mouth gulab jamuns.",
     "Frying: Low, slow frying is crucial. High heat will brown the exterior but leave the center raw.",
     "Syrup consistency: Should be slightly sticky, not watery, to coat the gulab jamun perfectly."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve warm or at room temperature with a little of the cardamom syrup.",
+      "Pair with vanilla ice cream or rabri for a festive dessert; garnish with chopped pistachios."
+    ]
+  }
 }

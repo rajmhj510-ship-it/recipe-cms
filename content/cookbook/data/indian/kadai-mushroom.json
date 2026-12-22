@@ -73,5 +73,12 @@
   "chefTips": [
     "For a richer finish, stir in the optional butter listed in the ingredients.",
     "Slightly char the mushrooms on high heat before adding to the curry for a smoky flavor."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with naan, roti, paratha or jeera rice.",
+      "Pair with onion rings and a cooling cucumber raita to balance the spiced masala."
+    ]
+  }
 }

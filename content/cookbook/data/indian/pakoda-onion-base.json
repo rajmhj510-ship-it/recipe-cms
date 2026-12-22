@@ -78,5 +78,12 @@
     "Oil Temperature Control: Too hot = burnt outside, raw inside; too low = soggy pakodas.",
     "Veggie Variations: Replace onions with shredded cabbage, grated potato, spinach, cauliflower florets, or mixed vegetables.",
     "Serving Suggestion: Pair with mint-coriander chutney or tamarind chutney, plus hot masala chai for a true street-food vibe."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with mint-coriander chutney or tamarind chutney.",
+      "Pair with masala chai as a teatime snack; add chaat masala just before serving."
+    ]
+  }
 }

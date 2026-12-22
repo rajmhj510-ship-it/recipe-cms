@@ -80,5 +80,12 @@
   "chefTips": [
     "Tomatoes: Use ripe, flavorful tomatoes for natural sweetness and depth; avoid underripe or excessively sour tomatoes.",
     "Classic style: Traditional tomato shorba does not require cream, keeping the soup light and aromatic."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot as a light starter, finished with coriander and a little black pepper.",
+      "Pair with toasted bread, naan or a small serving of steamed rice."
+    ]
+  }
 }

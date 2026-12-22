@@ -61,5 +61,12 @@
     "Fermentation booster (if climate is cold): Place the vessel inside an oven with the light on or near a warm spot.",
     "Serving style: Serve with coconut chutney, tomato chutney, and hotel-style sambar. Garnish chutneys with tempered curry leaves, mustard seeds, and dry red chilies for an authentic restaurant feel."
   ],
-  "servings": "About 25 idlis"
+  "servings": "About 25 idlis",
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with sambar, coconut chutney and podi mixed with sesame oil or ghee.",
+      "For a fuller South Indian breakfast, add medu vada and filter coffee."
+    ]
+  }
 }

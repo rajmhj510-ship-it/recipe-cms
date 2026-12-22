@@ -65,5 +65,12 @@
     "Plating: Use a ring mold to shape halawa into a neat cylinder or dome.",
     "Garnish: Top with gold/silver leaf (vark), slivered pistachios, and a saffron strand.",
     "Pairing: Serve warm with masala chai or as a side to puris (for traditional service)."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve warm as a breakfast or teatime sweet, optionally with poori for a festive combination.",
+      "Garnish with toasted nuts and raisins; serve soon after cooking while soft and fragrant."
+    ]
+  }
 }

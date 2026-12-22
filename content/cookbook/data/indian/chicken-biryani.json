@@ -118,5 +118,12 @@
     "Marination: Overnight marination allows deeper spice penetration and tender meat.",
     "The dum time is an estimate and depends on pot size, heat and chicken-piece size. Verify that the thickest chicken pieces reach 74°C and the rice is tender before serving.",
     "Fry the onions before marinating so the measured portion can cool completely before it touches the raw chicken; reserve the rest for the dum layers."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with cucumber-mint raita, mirchi ka salan or a lightly dressed kachumber salad.",
+      "Offer lemon wedges and sliced onion on the side; rest the biryani briefly before portioning."
+    ]
+  }
 }

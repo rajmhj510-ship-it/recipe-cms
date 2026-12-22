@@ -88,5 +88,12 @@
     "Keep the batter thick enough to coat each patty evenly. Add water a little at a time rather than all at once.",
     "Fry in small batches and allow the oil to return to temperature between batches.",
     "Panch phoron gives the Bengali-style flavour; cumin alone makes a different, simpler variation."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with kasundi or mustard sauce, mint-coriander chutney and a cup of masala chai.",
+      "Add sliced onion and lemon at the table for a sharp contrast to the spiced potato filling."
+    ]
+  }
 }

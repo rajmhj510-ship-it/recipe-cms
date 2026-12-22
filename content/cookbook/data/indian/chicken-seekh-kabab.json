@@ -116,5 +116,12 @@
     "Resting: Chilling the mixture allows the flavors to develop and makes shaping easier.",
     "Cook until the centre reaches 74°C, then remove promptly to avoid drying out the kebabs.",
     "Skewers: If using wooden skewers, soak them in water for 30 minutes before cooking to reduce the risk of burning."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve straight from the grill with mint chutney, lemon wedges and onion rings.",
+      "Pair with naan or roomali roti, salad and a little yogurt sauce."
+    ]
+  }
 }

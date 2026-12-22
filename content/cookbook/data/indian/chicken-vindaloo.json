@@ -91,5 +91,12 @@
     "Vindaloo is known for its vinegar-led tang, but the amount needed varies with vinegar strength. Adjust gradually near the end rather than assuming every vinegar tastes the same.",
     "A low, gentle simmer helps the chicken stay juicy and absorb the masala fully."
   ],
-  "servings": "4–6 servings"
+  "servings": "4–6 servings",
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with steamed basmati rice or Goan sannas to balance the tangy, spicy gravy.",
+      "Offer cooling cucumber raita or a simple onion-cucumber salad on the side."
+    ]
+  }
 }

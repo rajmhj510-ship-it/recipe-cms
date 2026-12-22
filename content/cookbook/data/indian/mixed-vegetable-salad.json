@@ -90,5 +90,12 @@
     "Mango: Raw mango adds a naturally tangy element and can be adjusted according to its sourness.",
     "Serving: Dress the salad shortly before serving to prevent the vegetables from becoming watery.",
     "Chilling: A brief 15–20 minute chill makes the salad especially refreshing while keeping the vegetables crisp."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve chilled as a fresh side with biryani, kebabs, grilled meats or a rich curry.",
+      "Dress shortly before serving and keep the vegetables crisp."
+    ]
+  }
 }

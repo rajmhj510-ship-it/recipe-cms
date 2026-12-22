@@ -72,5 +72,12 @@
     "Slightly undercook if you prefer very soft, melt-in-mouth pedas.",
     "For an exotic flavor, you can add a drop of rose water or kewra essence.",
     "Keep the finished pedas refrigerated and use clean, dry hands or utensils when shaping and storing them."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve at room temperature as a small sweet after a meal or on a mithai platter.",
+      "Pair with masala chai or coffee; keep covered and refrigerate if made with fresh khoya."
+    ]
+  }
 }

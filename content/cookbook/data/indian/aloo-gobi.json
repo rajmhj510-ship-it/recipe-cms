@@ -98,5 +98,12 @@
     "Parboiling is optional; if you skip it, add the potatoes first and give them a head start before adding cauliflower.",
     "Avoid adding too much water: aloo gobi is usually served as a relatively dry sabzi, not a soup-like curry.",
     "Stir gently to keep the cauliflower florets intact."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with hot roti, paratha or steamed basmati rice.",
+      "Pair with dal, plain yogurt or cucumber raita for a balanced vegetarian meal."
+    ]
+  }
 }

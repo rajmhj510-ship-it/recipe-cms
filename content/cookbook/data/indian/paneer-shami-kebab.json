@@ -100,5 +100,12 @@
     "Fat Choice: Ghee adds luxurious aroma—restaurants often use a 50:50 oil-ghee mix for balance.",
     "Make Ahead: Shape kebabs and refrigerate (up to 24 hrs); fry just before serving.",
     "For a smoky flavour, add a little smoked paprika to the mixture rather than using burning charcoal indoors."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with mint chutney, lemon wedges and finely sliced onion.",
+      "Pair with roomali roti or naan, or serve as a vegetarian starter on a mezze-style platter."
+    ]
+  }
 }

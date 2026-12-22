@@ -96,5 +96,12 @@
     "Fry in small batches so the oil temperature does not drop sharply.",
     "Irregular, loosely dropped portions develop crisp edges.",
     "Serve immediately for the best texture."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with green chutney, tamarind chutney or tomato ketchup.",
+      "Enjoy as a teatime snack with masala chai or as a crunchy starter before a meal."
+    ]
+  }
 }

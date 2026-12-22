@@ -114,5 +114,12 @@
     "Cool puris completely before storing airtight. Fill only at the moment of serving.",
     "Balance tang, spice, and sweetness for restaurant-level finesse.",
     "Cook sprouts thoroughly for a safer home preparation, and keep all cooked fillings refrigerated until service."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve immediately with chilled spiced pani, tamarind chutney and the prepared potato-chickpea filling.",
+      "Keep puris, filling and pani separate until serving so the shells stay crisp."
+    ]
+  }
 }

@@ -95,5 +95,12 @@
     "Cool the gravy promptly in shallow containers, refrigerate covered and use within 3–4 days, or freeze in portions. Reheat until steaming hot throughout.",
     "Freeze for up to 1 month in portion-sized containers or ice-cube trays.",
     "Use as a base for paneer, chicken, vegetable, kofta, or curry dishes."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Use as a cooked curry base for paneer, vegetables, chicken or kofta; simmer the chosen main ingredient in the gravy until fully cooked.",
+      "Adjust water or stock to suit the dish and finish with fresh coriander or cream only when appropriate."
+    ]
+  }
 }

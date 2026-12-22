@@ -93,5 +93,12 @@
     "Temperature: Keep the meat mixture cold while shaping; warm meat is more likely to break apart on the skewers.",
     "Use a food thermometer to confirm the centre reaches 71°C for lamb or beef, or 74°C for chicken mince.",
     "For a smoky flavor, use the optional smoked paprika; never burn charcoal in an enclosed kitchen."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with mint chutney, lemon wedges, onion rings and naan or roomali roti.",
+      "Pair with a simple kachumber salad and yogurt sauce for a kebab platter."
+    ]
+  }
 }

@@ -100,5 +100,12 @@
     "For baking, brush or spray the patties lightly with oil and bake at 190°C, turning once, until firm and browned; timing varies with thickness.",
     "Paneer adds richness but is optional; you can replace with extra mashed potato or peas.",
     "Adjust spices as per your heat tolerance."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with mint-coriander chutney and lemon wedges.",
+      "Use as a vegetarian starter or tuck into a bun with sliced onion and yogurt sauce."
+    ]
+  }
 }

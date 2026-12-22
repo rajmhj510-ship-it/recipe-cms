@@ -59,5 +59,12 @@
     "Full-Fat Milk Only – Ensures creamy, rich taste.",
     "Flavor Balance – Cardamom and saffron should be subtle, not overpowering.",
     "Keep the finished barfi refrigerated because it contains fresh milk solids; discard if it has been left out for an extended period or shows signs of spoilage."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve in small squares at room temperature as part of a festive mithai platter.",
+      "Pair with unsweetened masala chai or coffee; keep covered in the refrigerator if made with fresh dairy."
+    ]
+  }
 }

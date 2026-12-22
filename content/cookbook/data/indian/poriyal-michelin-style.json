@@ -87,5 +87,12 @@
     "Color & texture: Blanch vegetables separately to prevent overcooking and maintain vibrant colors.",
     "Flavor layering: Add aromatics like ginger, black pepper, and lime at different stages to create depth.",
     "Plating: Height and contrast elevate the dish visually—think vertical stack, not just a pile."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve as a vegetable side with steamed rice, sambar, rasam or a South Indian thali.",
+      "Finish with fresh coconut just before serving and keep the vegetables tender-crisp."
+    ]
+  }
 }

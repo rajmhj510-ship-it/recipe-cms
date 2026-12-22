@@ -98,5 +98,12 @@
     "Coating: Coat the cutlets evenly with bread crumbs for a crisp exterior.",
     "Frying: Maintain medium heat so the cutlets become golden and crisp without browning too quickly.",
     "Make-ahead: Shape and coat the cutlets in advance, refrigerate, and fry just before serving."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with mint-coriander chutney, tomato ketchup or tamarind chutney.",
+      "Pair with masala chai as a snack, or serve in a bun with sliced onion and chutney."
+    ]
+  }
 }

@@ -64,5 +64,12 @@
     "The syrup should reach a light one-string stage; undercooked syrup can leave the katli too soft, while overcooked syrup can make it hard and crumbly.",
     "Rolling: Work quickly while warm; once cool, it hardens and cracks.",
     "Luxury Twist: Add a pinch of saffron or cardamom powder to the syrup for a premium restaurant flavor."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve thin diamond-shaped pieces at room temperature as part of a festive mithai platter.",
+      "Pair with masala chai or coffee; store airtight to prevent drying."
+    ]
+  }
 }

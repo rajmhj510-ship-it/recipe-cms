@@ -107,5 +107,12 @@
     "Texture: Avoid excessive stirring once the potatoes are tender so they remain intact instead of breaking down.",
     "Water: Keep this preparation relatively dry; add only enough water to cook the potatoes without making a gravy.",
     "Peas: Fresh peas provide excellent texture, while frozen peas are convenient and work well when properly thawed."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with poori or paratha for a classic home-style combination.",
+      "For a lighter meal, pair with steamed rice, dal and a squeeze of lemon."
+    ]
+  }
 }

@@ -67,5 +67,12 @@
     "Use premium Mamra almonds for best flavor and aroma.",
     "Always cook on medium-low heat to avoid crystallization.",
     "For a vegan version, use a plant-based fat in place of ghee and replace the saffron milk with a plant-based milk."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Cut into small diamonds and serve at room temperature as part of a mithai platter.",
+      "Pair with unsweetened masala chai or strong coffee; store covered so the surface does not dry."
+    ]
+  }
 }

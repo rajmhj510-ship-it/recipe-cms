@@ -89,5 +89,12 @@
     "Cook the onion until golden and the tomato masala until thick and no longer raw-tasting before adding the water.",
     "Add lemon juice at the end if using it instead of amchur, then adjust gradually to taste.",
     "For a smoother gravy, blend the cooked onion-tomato masala before adding the potatoes."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with luchi, kachori or flaky paratha for a Bengali-style meal.",
+      "It also pairs well with steamed basmati rice and a simple cucumber salad."
+    ]
+  }
 }

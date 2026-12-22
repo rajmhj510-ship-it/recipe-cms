@@ -102,5 +102,12 @@
     "A few drops of coconut oil at the end elevates the curry to top-restaurant richness.",
     "Pair with Neer Dosa, steamed rice, or Ragi Mudde for an authentic South Indian experience.",
     "Use a food thermometer to confirm the thickest chicken pieces reach 74°C; cooking time varies with the size of the pieces."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with neer dosa, steamed rice, kori rotti or appam.",
+      "Add fresh coriander and a little coconut oil just before serving; offer lime wedges on the side."
+    ]
+  }
 }

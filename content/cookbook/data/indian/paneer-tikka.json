@@ -119,5 +119,12 @@
     "Heat: High cooking heat helps develop the signature golden and lightly charred edges.",
     "Spacing: Do not overcrowd the skewers or pan; leave space between pieces for even cooking.",
     "Paneer texture: Avoid overcooking, as paneer can become firm and chewy."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with mint-coriander chutney, lemon wedges and pickled onion.",
+      "Pair with naan and kachumber salad, or add to a North Indian grill platter."
+    ]
+  }
 }

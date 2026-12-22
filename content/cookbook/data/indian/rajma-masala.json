@@ -95,5 +95,12 @@
     "Flavor: Kasuri methi added near the end provides a subtle restaurant-style aroma.",
     "Serving: Rajma pairs especially well with steamed basmati rice, traditionally served as rajma chawal.",
     "For a smoky flavour, add a small pinch of smoked paprika rather than using burning charcoal in an enclosed kitchen."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with steamed basmati rice or jeera rice for rajma-chawal.",
+      "Pair with onion-cucumber salad, lemon wedges and a spoon of plain yogurt."
+    ]
+  }
 }

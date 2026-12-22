@@ -71,5 +71,12 @@
     "Binding: Slightly undercooked sugar syrup leads to softer laddus; overcooking makes them hard.",
     "Presentation: Uniform size and smooth finish elevate it to restaurant style.",
     "Fresh coconut and milk make these laddus perishable. Refrigerate promptly and avoid relying on a fixed one-week room-temperature shelf life."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve at room temperature as a teatime sweet or part of a festive mithai platter.",
+      "Pair with filter coffee or masala chai; store airtight once fully cooled."
+    ]
+  }
 }

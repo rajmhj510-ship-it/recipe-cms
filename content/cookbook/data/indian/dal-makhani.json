@@ -93,5 +93,12 @@
     "Kasuri methi: Crush the dried fenugreek leaves between your palms before adding to release their aroma.",
     "For a smoky variation, add the optional smoked paprika with the ground spices. Do not burn charcoal in an enclosed kitchen.",
     "Resting: Let the finished dal rest for a few minutes before serving; the flavors deepen and the consistency becomes richer."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with butter naan, tandoori roti, jeera rice or steamed basmati rice.",
+      "Add a little cream and fresh coriander at the table; pair with onion salad and pickle."
+    ]
+  }
 }

@@ -79,5 +79,12 @@
     "Khoya Quality: Use fresh, unsweetened khoya for depth — avoid milk powder substitutes in fine dining.",
     "Serve warm, or cool promptly and refrigerate leftovers in a covered container because the halwa contains milk and khoya. Reheat thoroughly before serving.",
     "Serving Suggestion: Pair with warm malai kulfi, or serve in tasting portions for dessert platters."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve warm in small bowls, finished with toasted nuts and a little cardamom.",
+      "For a richer dessert, add a small scoop of vanilla kulfi or serve with chilled rabri."
+    ]
+  }
 }

@@ -87,5 +87,12 @@
     "Presentation: Serve chilled with a light cumin dusting and fresh mint for a clean, refined finish.",
     "Pairing: Raita works especially well with biryani, kebabs, pulao, and spicy curries as a cooling accompaniment.",
     "Refrigerate leftovers promptly in a covered container and use within 1–2 days. Do not leave yogurt-based raita at room temperature for an extended period."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve chilled alongside biryani, pulao, paratha, kebabs or spicy curries.",
+      "Add roasted cumin and fresh coriander just before serving; keep refrigerated."
+    ]
+  }
 }

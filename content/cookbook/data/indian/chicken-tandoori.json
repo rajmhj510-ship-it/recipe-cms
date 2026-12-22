@@ -85,5 +85,12 @@
     "Oil: Mustard oil gives a slightly pungent, traditional flavor; neutral oils work fine too.",
     "Kashmiri chili powder: Adds vibrant color without overpowering heat."
   ],
-  "servings": "3–4 servings"
+  "servings": "3–4 servings",
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with mint-coriander chutney, lemon wedges and pickled onion.",
+      "Pair with naan, roomali roti or a North Indian grill platter with salad and raita."
+    ]
+  }
 }

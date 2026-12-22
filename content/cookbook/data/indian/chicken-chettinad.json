@@ -84,5 +84,12 @@
     "Bone-in chicken absorbs flavors better and makes the curry richer.",
     "Use coconut oil for that authentic South Indian aroma, but you can substitute with vegetable oil if unavailable.",
     "Let the curry rest for 10 minutes before serving to deepen the flavors."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with steamed rice, appam, dosa or flaky parotta.",
+      "Pair with a cooling cucumber raita and finish with fresh curry leaves or coriander."
+    ]
+  }
 }

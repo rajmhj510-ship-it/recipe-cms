@@ -119,5 +119,12 @@
     "Basting: Brush with the butter-cream mixture during cooking to prevent the chicken from drying out.",
     "Cooking: Use high heat for a lightly charred exterior while avoiding overcooking the chicken.",
     "Always verify the thickest chicken pieces reach 74°C with a food thermometer; surface colour alone is not a reliable doneness test."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with mint-coriander chutney, lemon wedges and lightly pickled onions.",
+      "Pair with naan or roomali roti and a crisp salad; avoid holding too long after grilling so the kebabs stay moist."
+    ]
+  }
 }

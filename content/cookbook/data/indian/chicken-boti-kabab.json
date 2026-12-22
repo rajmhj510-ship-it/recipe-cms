@@ -127,5 +127,12 @@
     "Smoky flavor: The dhungar method adds tandoori-style smokiness when cooking without charcoal.",
     "Avoid overcooking, but always verify the thickest chicken pieces reach 74°C. Serve promptly while hot.",
     "Char: Finish over high heat briefly to develop flavorful charred edges without drying the center."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with mint-coriander chutney, lemon wedges and lightly pickled onions.",
+      "Pair with roomali roti or naan and a simple salad for a kebab roll or platter."
+    ]
+  }
 }

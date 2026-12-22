@@ -75,5 +75,12 @@
     "Don’t skip side-scraping — the malai (milk cream) scraped from the sides enriches texture.",
     "Balance saffron — too much can overpower the delicate sweetness.",
     "Kheer can be made ahead, but cool it promptly and refrigerate covered. Stir before serving and loosen with milk if it becomes too thick."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve chilled in small bowls or warm, depending on preference.",
+      "Finish with toasted nuts and a few saffron strands; pair with a festive meal or serve as a simple dessert."
+    ]
+  }
 }

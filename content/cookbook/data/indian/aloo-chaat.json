@@ -76,5 +76,12 @@
     "Keep the chutneys, yogurt and crisp toppings separate until just before serving.",
     "The chutneys and chaat masala vary in saltiness; taste before adding the final salt.",
     "For a vegan version, use oil instead of ghee and omit the yogurt."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve immediately as a snack with tamarind chutney, green coriander chutney, yogurt and a sprinkle of chaat masala.",
+      "Finish with sev, pomegranate seeds or chopped coriander just before serving so the toppings stay crisp."
+    ]
+  }
 }

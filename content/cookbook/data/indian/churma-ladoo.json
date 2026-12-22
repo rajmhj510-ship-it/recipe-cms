@@ -82,5 +82,12 @@
   "chefTips": [
     "Texture Secret: Add semolina for a subtle crunch that feels luxurious.",
     "Premium Touch: Use desi ghee and organic jaggery for the best flavor."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve as a traditional Rajasthani sweet after a meal or with a small glass of warm milk.",
+      "Pair with masala chai; store in an airtight container once completely cool."
+    ]
+  }
 }

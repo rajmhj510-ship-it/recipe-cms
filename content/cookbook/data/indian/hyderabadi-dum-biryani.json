@@ -116,5 +116,12 @@
     "Slow-cook (dum) gently; avoid lifting the lid too early.",
     "Saffron soaked in warm milk gives authentic aroma and color.",
     "Dum time is an estimate, not a doneness guarantee. Verify the thickest chicken pieces reach 74°C and the rice is fully cooked before serving."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with mirchi ka salan, cucumber-onion raita and a fresh kachumber salad.",
+      "Let the sealed biryani rest before opening, then lift portions gently to preserve the rice layers."
+    ]
+  }
 }

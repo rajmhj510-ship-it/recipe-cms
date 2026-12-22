@@ -71,5 +71,12 @@
     "Freshly cracked black pepper and ginger give the dish its characteristic warmth; add them to taste.",
     "Ghee is the secret for richness—don’t skimp.",
     "Cashews should be golden and crisp, not burnt."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with coconut chutney and sambar.",
+      "Finish with a little ghee and pair with filter coffee for a traditional South Indian breakfast."
+    ]
+  }
 }

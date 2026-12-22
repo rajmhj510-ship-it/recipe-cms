@@ -66,5 +66,12 @@
     "Roast whole spices gently and stop as soon as they smell aromatic; burnt spices make the blend bitter.",
     "Let spices cool fully before grinding and before sealing the jar to avoid trapped condensation.",
     "Start with a small amount when seasoning a dish, then adjust to taste."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Use a small measured amount in onion-tomato masala for paneer, vegetable or chicken curries; bloom briefly in oil before adding liquid.",
+      "Add gradually because commercial Kitchen King blends vary in salt and heat. Store the dry blend airtight and away from light."
+    ]
+  }
 }

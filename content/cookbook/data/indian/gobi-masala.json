@@ -75,5 +75,12 @@
   ],
   "chefTips": [
     "Golden Color: Blanch cauliflower in hot water with a pinch of turmeric before frying for brighter color."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve with chapati, paratha, naan or steamed basmati rice.",
+      "Pair with dal and cucumber raita for a complete vegetarian meal."
+    ]
+  }
 }

@@ -82,5 +82,12 @@
     "Layer flavors: A light tempering of cumin and fresh herbs elevates the dish from simple to gourmet.",
     "For make-ahead preparation, keep the yogurt base and boondi separate in the refrigerator. Combine shortly before serving and keep the finished raita chilled.",
     "This raita pairs perfectly with Biryani, Pulao, or Tandoori dishes, giving a creamy, spiced contrast."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve chilled alongside biryani, pulao, paratha or spicy kebabs.",
+      "Finish with a pinch of roasted cumin and chopped coriander just before serving."
+    ]
+  }
 }

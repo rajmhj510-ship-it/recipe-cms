@@ -81,5 +81,12 @@
     "Binding: Adjust cornflour depending on moisture level of potatoes. If too wet, add breadcrumbs.",
     "If the mixture is too soft to shape, first chill it briefly; add a little more cornflour or fine breadcrumbs only if needed, as too much binder can make the tikkis dense.",
     "Chilling shaped tikkis for 15–20 minutes can help them hold their shape, especially when the potato mixture is soft."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with tamarind chutney and mint-coriander chutney; add yogurt and sev for chaat.",
+      "Pair with chana masala to make a filling tikki chole plate."
+    ]
+  }
 }

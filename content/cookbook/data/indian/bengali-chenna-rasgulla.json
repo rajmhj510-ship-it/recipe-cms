@@ -78,5 +78,12 @@
     "Shape balls without cracks, as cracks can widen during cooking.",
     "Use a wide pan with ample syrup and maintain a steady boil so the balls can expand without sticking together.",
     "Do not stir the balls with a spoon while they cook. Cool them in the syrup and refrigerate promptly after cooling."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve chilled in a little of its syrup as a Bengali dessert.",
+      "Offer after a rich meal in small portions; keep refrigerated and serve cool."
+    ]
+  }
 }

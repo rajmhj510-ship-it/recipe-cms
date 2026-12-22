@@ -111,5 +111,12 @@
     "Protein: Cooked chicken works well for a non-vegetarian version, while cubed tofu makes a suitable vegetarian option.",
     "Serving: Warm naan or crusty bread pairs especially well with the rich, aromatic soup.",
     "Cool leftovers promptly in shallow containers, refrigerate covered and use within 3–4 days. Reheat until steaming hot throughout."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot as a starter with crusty bread or toasted naan.",
+      "For a more substantial meal, pair with steamed rice and finish with fresh coriander and a squeeze of lemon."
+    ]
+  }
 }
