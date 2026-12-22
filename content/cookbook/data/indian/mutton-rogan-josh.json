@@ -1,9 +1,9 @@
 {
   "id": 498,
-  "title": "Mutton Rogan Josh",
-  "description": "Rogan Josh is a signature dish of Kashmiri cuisine, celebrated for its deep red hue, aromatic spices, and rich flavor. Traditionally slow-cooked, it balances tender mutton with layers of spices and yogurt for a velvety, luxurious curry.",
+  "title": "Kashmiri Rogan Josh (Pandit Style)",
+  "description": "A Kashmiri Pandit-style rogan josh: bone-in mutton gently braised in mustard oil with Kashmiri chilli, fennel, dry ginger, yogurt and whole spices. This version deliberately omits onion, garlic and tomato; it is distinct from restaurant adaptations that use browned onion paste.",
   "category": "Indian",
-  "time": "100 min",
+  "time": "Prep: 20 min | Cooking: 1 hr 45 min–2 hr 15 min",
   "difficulty": "Medium",
   "servings": "4–6 servings",
   "image": "assets/images/indian/mutton-rogan-josh.jpg",
@@ -11,85 +11,79 @@
     {
       "title": "For the Mutton",
       "items": [
-        "1 kg mutton (goat or lamb), preferably bone-in, cut into medium-sized pieces",
-        "120 ml mustard oil (or ghee)"
-      ]
-    },
-    {
-      "title": "For the Spice Base",
-      "items": [
-        "3 tbsp Kashmiri red chili powder (for color and mild heat)",
-        "2 tbsp fennel powder",
-        "1½ tbsp dry ginger powder (sonth)",
-        "1 tbsp ground coriander",
-        "½ tsp turmeric powder",
-        "1 tsp freshly ground garam masala powder"
-      ]
-    },
-    {
-      "title": "Whole Spices",
-      "items": [
-        "5–6 green cardamom pods",
-        "2 black cardamom pods",
-        "6–7 cloves",
-        "1 large cinnamon stick",
-        "2 bay leaves",
-        "¼ tsp asafoetida (hing)",
+        "1 kg bone-in mutton (goat or lamb), cut into 4–5 cm pieces",
+        "4 tbsp mustard oil",
         "Salt, to taste"
       ]
     },
     {
-      "title": "For Creaminess & Balance",
+      "title": "For the Yogurt-Spice Mixture",
       "items": [
-        "200 g whisked yogurt (hung curd)",
-        "2 medium onions, browned and blended into an optional onion paste."
+        "200 g plain full-fat yogurt, whisked until smooth and at room temperature",
+        "2 tbsp Kashmiri red chilli powder, adjusted to its strength",
+        "2 tbsp ground fennel",
+        "1 tbsp dry ginger powder (sonth)",
+        "1 tsp ground cumin",
+        "½ tsp ground black cardamom",
+        "¼ tsp ground cinnamon",
+        "½ tsp salt, or as needed"
       ]
     },
     {
-      "title": "For Finishing",
+      "title": "For the Whole-Spice Tempering",
       "items": [
-        "600–700 ml warm water or mutton stock",
-        "A small handful of fresh coriander leaves, for garnish",
-        "8–10 saffron strands, soaked in 2 tbsp warm milk (optional)"
+        "2 green cardamom pods, lightly crushed",
+        "2 black cardamom pods, lightly crushed",
+        "5 cloves",
+        "1 small cinnamon stick (about 5 cm)",
+        "2 bay leaves (tej patta)",
+        "¼ tsp asafoetida (hing), dissolved in 2 tbsp warm water"
+      ]
+    },
+    {
+      "title": "For Braising",
+      "items": [
+        "700–800 ml hot water, added as needed"
       ]
     }
   ],
   "instruction": [
     {
-      "title": "Preparing the Mutton",
+      "title": "Prepare the Mutton and Yogurt",
       "steps": [
-        "Pat the mutton dry with disposable paper towels if needed; do not wash raw meat, as splashes can spread bacteria around the sink and work surfaces. Discard the towels promptly.",
-        "Heat the mustard oil carefully until it shimmers, then reduce the heat. Do not leave it unattended or allow it to smoke heavily. Brown the mutton in batches and set aside."
+        "Pat the mutton dry and season lightly with salt. Keep refrigerated while preparing the spice mixture.",
+        "Whisk the yogurt until completely smooth. Mix in the Kashmiri chilli powder, fennel, dry ginger, cumin, ground black cardamom, cinnamon and measured salt. Set aside; bringing the yogurt closer to room temperature helps it incorporate smoothly."
       ]
     },
     {
-      "title": "Spice Infusion",
+      "title": "Heat the Mustard Oil and Bloom the Spices",
       "steps": [
-        "In the same oil, add whole spices (cardamoms, cloves, cinnamon, bay leaves). Let them release aroma.",
-        "Add hing, then quickly stir in the Kashmiri chili powder dissolved in 2 tbsp of the measured warm water or stock."
+        "Heat the mustard oil in a heavy, wide pot over medium heat until it just begins to shimmer and release its sharp aroma. Reduce the heat; do not leave it unattended or allow it to smoke heavily.",
+        "Add the green and black cardamom, cloves, cinnamon stick and bay leaves. Stir briefly until fragrant.",
+        "Add the mutton in batches and brown lightly on several sides. Return all the meat to the pot."
       ]
     },
     {
-      "title": "Building the Base",
+      "title": "Build the Yogurt Gravy",
       "steps": [
-        "Return browned mutton to the pan. Toss to coat in spiced oil.",
-        "Add fennel powder, dry ginger powder, coriander powder, turmeric, and salt.",
-        "Lower heat and add whisked yogurt gradually, stirring constantly to prevent splitting.",
-        "(Optional restaurant touch: stir in onion paste here for a silkier gravy.)"
+        "Lower the heat. Add the asafoetida water and stir, taking care because it may splutter.",
+        "Add the yogurt-spice mixture gradually in several additions, stirring continuously after each addition so the yogurt emulsifies into the oil rather than splitting.",
+        "Cook gently for 8–10 minutes, stirring frequently, until the yogurt mixture thickens and coats the mutton."
       ]
     },
     {
-      "title": "Slow Cooking",
+      "title": "Braise Until Tender",
       "steps": [
-        "Add the remaining measured warm water or stock, cover and simmer gently for about 60–90 minutes, or until the mutton is tender. Timing varies with the cut, age of the animal and piece size; add a little more hot water only if needed and stir occasionally.",
-        "Adjust consistency: gravy should be medium-thick, coating the mutton pieces luxuriously."
+        "Add about 600 ml hot water and bring to a gentle simmer. Cover partially and cook over low heat for 75–100 minutes, turning the meat occasionally.",
+        "Check the mutton for tenderness. Add more hot water in small amounts if needed and continue simmering until the meat is tender and the gravy is aromatic. Cooking time varies with the cut and age of the animal.",
+        "Uncover for the final 5–10 minutes if the gravy needs reducing. The traditional-style gravy is relatively fluid, with a red layer of spiced oil on the surface; it should not be thickened with cream."
       ]
     },
     {
-      "title": "Finishing Touch",
+      "title": "Rest and Serve",
       "steps": [
-        "Stir in garam masala and saffron milk (if using). Simmer for 5 minutes.",
-        "Rest the curry for 15 minutes before serving to allow flavors to mature."
+        "Taste and adjust salt. Rest the curry, covered, for 10–15 minutes before serving.",
+        "Serve hot with steamed rice or traditional Kashmiri rice. Avoid heavy cream or a coriander garnish in this Pandit-style version."
       ]
     }
   ],
@@ -102,9 +96,11 @@
     ]
   },
   "chefTips": [
-    "Use bone-in mutton – bones enrich the curry with depth.",
-    "Do not rush the simmering – slow cooking extracts flavor and tenderizes meat naturally.",
-    "Kashmiri chili powder gives the gravy its characteristic red colour with moderate heat; adjust the amount to the strength of the powder.",
-    "Oil separation is key – the dish is ready when the oil floats on top of the gravy."
+    "This is specifically a Kashmiri Pandit-style version: onion, garlic and tomato are intentionally omitted. Kashmiri Muslim and restaurant versions may use different aromatics and methods.",
+    "Use bone-in goat or lamb for a fuller braising liquor; trim only excess hard fat.",
+    "Kashmiri chilli powder contributes colour as well as heat. Adjust the quantity to the product's strength rather than adding generic hot chilli powder.",
+    "Whisk the yogurt thoroughly and add it gradually over low heat while stirring to reduce the risk of curdling.",
+    "Keep the simmer gentle. A hard boil can toughen the meat and cause the yogurt gravy to split.",
+    "Do not add cream or flour to thicken the finished curry; reduce gently if a more concentrated gravy is desired."
   ]
 }
