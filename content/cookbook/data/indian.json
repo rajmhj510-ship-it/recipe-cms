@@ -38,9 +38,10 @@
     "category": "Indian",
     "file": "data/indian/brown-gravy.json",
     "image": "/cookbook/images/indian/brown-gravy.jpg",
-    "time": "90 min",
+    "time": "50 min",
     "difficulty": "Medium",
-    "description": "This Indian brown onion-tomato gravy is a versatile base for restaurant-style curries. Slowly browned onions provide colour and depth, while ginger, garlic, tomatoes and whole spices build the sauce. Blend until smooth and use as a starting point for a curry, adjusting the final seasoning and consistency for the dish."
+    "description": "A North Indian/Sindhi-style brown onion masala base with deeply softened onions, garlic, tomatoes, ginger and warm spices. It is a thick, robust curry base rather than a pourable finished sauce; loosen it with water when finishing a dish. The formula follows chef Hari Ghotra's brown masala method.",
+    "servings": "At least 8 portions"
   },
   {
     "id": 405,
@@ -81,7 +82,7 @@
     "category": "Indian",
     "file": "data/indian/aloo-tikki.json",
     "image": "/cookbook/images/indian/aloo-tikki.jpg",
-    "time": "20 min",
+    "time": "50 min (plus cooling and optional chilling time)",
     "difficulty": "Easy",
     "description": "Aloo tikki are shallow-fried Indian potato patties seasoned with green chili, ginger, coriander and tangy spices. This recipe includes an optional spiced-pea filling. Serve freshly fried with mint and tamarind chutneys, or turn the patties into chaat with yogurt and crisp toppings.",
     "servings": "Makes 10 medium tikkis"
