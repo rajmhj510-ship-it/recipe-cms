@@ -6,7 +6,7 @@
   "time": "30 min",
   "difficulty": "Easy",
   "servings": "4–6 appetizer servings or 2–3 main-course servings",
-  "image": "assets/images/mexican/loaded-nachos.jpg",
+  "image": "/cookbook/images/mexican/loaded-nachos.jpg",
   "ingredients": [
     {
       "title": "For the Nachos Base",
@@ -97,6 +97,7 @@
     "This is a meat-free variation; keep the bean mixture thick so it does not soften the chips too quickly.",
     "Layer cheese between the chips so it binds the toppings throughout.",
     "Add avocado, tomato, crema, and salsa after baking to keep them fresh.",
-    "Serve immediately; nachos soften as they stand."
+    "Serve immediately; nachos soften as they stand.",
+    "For a strictly vegetarian version, choose cheeses made with microbial or other vegetarian rennet; some traditional cheeses use animal rennet."
   ]
 }
