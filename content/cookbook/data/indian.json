@@ -445,8 +445,8 @@
     "category": "Indian",
     "file": "data/indian/kaju-katli.json",
     "image": "/cookbook/images/indian/kajukatli.jpg",
-    "time": "45 min",
-    "difficulty": "Medium",
+    "time": "1 hr",
+    "difficulty": "Intermediate",
     "description": "Kaju Katli is a smooth Indian cashew fudge made by cooking finely ground cashews with sugar syrup until the mixture forms a soft dough. It is rolled thin, cut into diamonds and optionally finished with rose or kewra water and edible silver leaf.",
     "servings": 24
   },
@@ -456,7 +456,7 @@
     "category": "Indian",
     "file": "data/indian/classic-bengali-sandesh.json",
     "image": "/cookbook/images/indian/classic-bengali-sandesh.jpg",
-    "time": "60 min",
+    "time": "1 hr",
     "difficulty": "Medium",
     "description": "Bengali sandesh is a delicate sweet made from fresh chenna gently cooked with sugar until it becomes smooth and mouldable. Cardamom and saffron add fragrance, while pistachios or almonds provide a simple garnish. The mixture should remain moist and tender rather than dry or crumbly.",
     "servings": 14
@@ -467,7 +467,7 @@
     "category": "Indian",
     "file": "data/indian/kalakand.json",
     "image": "/cookbook/images/indian/kalakand.jpg",
-    "time": "90 min",
+    "time": "2–2½ hr (plus extra time if making paneer from scratch)",
     "difficulty": "Medium",
     "description": "Kalakand is a soft, grainy Indian milk cake made by reducing full-fat milk and cooking it with paneer, condensed milk, sugar and ghee. Cardamom and saffron perfume the mixture, which is set in a tray and garnished with nuts and optional edible silver leaf; keep refrigerated.",
     "servings": 15
@@ -489,7 +489,7 @@
     "category": "Indian",
     "file": "data/indian/kopra-paak.json",
     "image": "/cookbook/images/indian/kopra-paak.jpg",
-    "time": "2 hr",
+    "time": "2 hrs",
     "difficulty": "Medium",
     "description": "Kopra Paak is a rich Indian coconut burfi made by cooking finely grated fresh coconut with khoya, sugar, milk and ghee until the mixture thickens and sets. Saffron and cardamom add fragrance, while chopped nuts and optional edible silver leaf finish the squares.",
     "servings": 20
@@ -511,8 +511,8 @@
     "category": "Indian",
     "file": "data/indian/rasmalai.json",
     "image": "/cookbook/images/indian/rasmalai.jpg",
-    "time": "90 min",
-    "difficulty": "Medium",
+    "time": "4 hr 30 min (including chilling)",
+    "difficulty": "Hard",
     "description": "Soft chhena patties soaked in sugar syrup and served chilled in a creamy, cardamom-scented milk rabri. Finish with the listed nuts and saffron for a celebratory Indian dessert.",
     "servings": 6
   },
