@@ -1,7 +1,7 @@
 # Arabic cookbook yield review
 
 Review date: 2026-12-21  
-Scope: the 11 Arabic recipe records originally flagged by the automated editorial audit because their `servings` field was absent. Nine source-supported yields have now been added on 2026-12-22; two remain unresolved.
+Scope: the 11 Arabic recipe records originally flagged by the automated editorial audit because their `servings` field was absent. Ten source-supported yields have now been added on 2026-12-22; one remains unresolved.
 
 ## Findings
 
@@ -17,7 +17,7 @@ The ingredient lists and instruction steps were inspected for an explicit finish
 | `maklouba.json` | 1.5 kg meat and 3 cups rice; close 1.5 kg chicken / 500 g rice maqluba recipe states 8 servings | Set 8 servings for the chicken version; see source note below |
 | `mandi.json` | 1.5–2 kg chicken and 3 cups rice; a close 1.5–2 kg chicken mandi recipe with 400 g rice states 8 servings (6–8) | Set 6–8 servings for the chicken version; see source note below |
 | `mansaf.json` | 2 kg lamb and 3 cups rice; close source uses 1½–2 kg lamb and 3 cups rice and states 8 servings | Set servings to 8; see source note below |
-| `shakshuka.json` | 6–8 eggs are specified, but no serving count is stated | Keep yield blank |
+| `shakshuka.json` | 6–8 eggs and 400 g tomatoes; close shakshuka recipes with 6 eggs state 4 servings | Set servings to 4; see source note below |
 | `shish-tawook.json` | 1 kg boneless chicken; a published Shish Tawook recipe with the same chicken quantity states 6 servings | Set servings to 6; source note below |
 | `tabouleh.json` | Bulgur, herbs and vegetables; no finished volume or portions | Keep yield blank |
 
@@ -34,7 +34,7 @@ The ingredient lists and instruction steps were inspected for an explicit finish
 
 Do not infer portions from meat weight, rice volume, egg count, or the number of pita breads. Those quantities are not a reliable substitute for a recipe's intended serving size, especially where the dish may be served as a shared platter or as part of a larger meal.
 
-The source-backed follow-up also changed `kibbeh.json` (`servings: "About 22 kibbeh"`), `maklouba.json` (`servings: "8 servings (chicken version)"`), and `mandi.json` (`servings: "6–8 servings (chicken version)"`), in addition to Fattoush Salad, Shish Tawook, Mansaf, Chicken Kabsa, and Kofta. The other two records remain without a yield until a tested batch or sufficiently close source confirms it.
+The source-backed follow-up also changed `kibbeh.json` (`servings: "About 22 kibbeh"`), `maklouba.json` (`servings: "8 servings (chicken version)"`), and `mandi.json` (`servings: "6–8 servings (chicken version)"`), in addition to Fattoush Salad, Shish Tawook, Mansaf, Chicken Kabsa, and Kofta. `tabouleh.json` remains without a yield because the current herb-to-bulgur ratio differs materially from the closest published serving references.
 
 ## Limits
 
@@ -60,3 +60,10 @@ Five Arabic yields remain intentionally blank after the additional Kabsa source 
 ## Further source-backed yield follow-up (2026-12-22)
 
 - **Mandi:** Added `servings: "6–8 servings (chicken version)"`. The current recipe uses 1.5–2 kg whole chicken and 3 cups basmati rice. LinsFood's chicken mandi uses a 1.5–2 kg whole chicken with 400 g basmati rice and states 8 servings (6–8); the chicken size matches and the current rice quantity is somewhat larger. This is a close-scale estimate for the chicken version only; the lamb alternative is not independently verified. Source: https://www.linsfood.com/chicken-mandi-recipe-yemeni-chicken-rice/ .
+
+
+## Further source-backed yield follow-up (2026-12-22)
+
+- **Shakshuka:** Added `servings: 4`. The current recipe uses 6–8 eggs with 400 g tomatoes, peppers and aromatics. The NHS shakshuka serves 4 and uses 6 medium eggs, while the Cornell Cooperative Extension version serves 4–6 with 6 eggs. The current recipe is more egg-forward and uses less tomato than those sources, so four servings is a conservative meal yield estimate rather than an exact formula match or tested batch. Sources: https://www.nhs.uk/healthier-families/recipes/shakshuka/ and https://s3.amazonaws.com/assets.cce.cornell.edu/attachments/73073/Breakfast_Benefits_4.24.25.pdf .
+
+- **Tabouleh:** Yield remains blank. The current recipe uses 2 cups parsley with ½ cup bulgur; the closest Lebanese-style sources that state four servings use substantially more parsley (typically 3–4 bunches) and less bulgur (about ¼ cup). Do not transfer their yield to this materially different herb-to-grain ratio without a tested batch. Sources reviewed: https://mamaslebanesekitchen.com/salads/authentic-lebanese-tabbouleh-recipe/ and https://www.acedarspoon.com/lebanese-tabbouleh/ .

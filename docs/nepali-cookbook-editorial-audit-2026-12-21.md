@@ -12,8 +12,8 @@ Reviewed all 10 Nepali recipe records (IDs 701–710), including ingredient sect
 - Recipes reviewed: 10.
 - Recipes with non-empty ingredient sections: 10.
 - Recipes with non-empty instruction sections: 10.
-- Recipes with serving metadata: 8.
-- Recipes without a supplied serving count: 2.
+- Recipes with serving metadata: 9.
+- Recipes without a supplied serving count: 1.
 - Ingredient lines with quantity placed after the ingredient name: 0 detected.
 - Empty instruction sections: 0.
 
@@ -24,7 +24,7 @@ Reviewed all 10 Nepali recipe records (IDs 701–710), including ingredient sect
 | 701 | Jhol Mo:Mo (Soup Mo:Mo) | 4 | Recipe specifies 24 prepared momos and 6 per serving. The displayed 30-minute time applies to the jhol and assumes prepared steamed momos. |
 | 702 | Buff Steamed Mo:Mo | 6 | Close-scale comparison: 500 g buff mince and 2 cups flour; published matching-scale recipe states 6 servings. |
 | 703 | Chicken Kurkure | 3–4 servings | Close-scale appetizer comparison: a published Kurkure Chicken recipe uses 500 g boneless chicken and states 3–4 servings; coating and sauce differ, so this is an estimate. |
-| 704 | Chicken Kurkure (Breadcrumb-Coated) | Missing | Ingredients specify 250 g chicken; no sufficiently close source yield found. |
+| 704 | Chicken Kurkure (Breadcrumb-Coated) | 2–3 servings | Close-scale crispy chicken-finger comparison: a published breaded chicken-finger recipe uses 250 g chicken and states 2–3 servings; coating and seasoning differ. |
 | 705 | Lal Mohan | 12 | Method divides the dough into 12 equal portions. |
 | 706 | Malpuwa | 6 | Serving count is supplied; method does not specify an exact pancake count. |
 | 707 | Jeri | 6–8 servings | Close-scale estimate from a published 500 g flour jalebi recipe stating 6–8 servings; the batter and syrup formulations differ, so this is not a tested yield. |
@@ -34,7 +34,7 @@ Reviewed all 10 Nepali recipe records (IDs 701–710), including ingredient sect
 
 ## Editorial decision
 
-Two Nepali recipes still lack a defensible serving or piece yield: Chicken Kurkure (Breadcrumb-Coated) and Mustang Aloo. Keep those fields absent until a sufficiently close source or tested batch confirms them. Do not infer servings from ingredient weights alone.
+Mustang Aloo is the only Nepali recipe still lacking a defensible serving or piece yield. Keep its field absent until a sufficiently close source or tested batch confirms it. Do not infer servings from ingredient weights alone.
 
 ## Ingredient formatting
 
@@ -99,3 +99,8 @@ This earlier cross-check predates the source-backed follow-up below; the current
 ## Additional regional-authenticity wording correction (2026-12-22)
 
 - **Mustang Aloo:** Changed the title from `Authentic Nepali Mustang Aloo` to `Mustang-Style Aloo (Spiced Potatoes)` and clarified that this is a contemporary, timur-forward interpretation, not a definitive traditional formula. The current recipe uses mustard oil and a broad spice blend; documented Thakali preparations from Jimbu Thakali emphasize Mustang potatoes, ghee, salt and jimbu, while the Hotel Association of Nepal's *Thaal ma Nepal* describes rock salt, black pepper, garlic, jimbu and timmur. The existing ingredient list was not rewritten to imitate a different recipe; the title and description now distinguish the current variation from simpler regional preparations. Sources: https://jimbuthakali.com/blog/mustang-aloo and https://www.hotelassociationnepal.org.np/pdf/downloads/HAN-Yearbook-2025.pdf#page=145 .
+
+
+## Additional source-backed yield follow-up (2026-12-22)
+
+- **Chicken Kurkure (Breadcrumb-Coated):** Added `servings: "2–3 servings"`. The current appetizer uses 250 g boneless chicken with flour, cornflour and breadcrumbs. Tasted Recipes' Crispy Chicken Fingers uses 250 g chicken strips and a flour/breadcrumb coating and states 2–3 servings. The seasoning and marinade differ, so this is a close-scale appetizer estimate, not a tested yield or authenticity reference. Source: https://tastedrecipes.com/recipe/crispy-chicken-fingers/ .
