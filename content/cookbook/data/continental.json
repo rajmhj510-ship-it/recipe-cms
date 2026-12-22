@@ -23,7 +23,7 @@
   },
   {
     "id": 303,
-    "title": "Poached Egg",
+    "title": "Poached Eggs",
     "category": "Continental",
     "file": "data/continental/poached-egg.json",
     "image": "assets/images/continental/poached-egg.jpg",
@@ -221,7 +221,7 @@
   },
   {
     "id": 321,
-    "title": "Meat Balls (Deep-Fried, Ketchup-Glazed)",
+    "title": "Meatballs (Deep-Fried, Ketchup-Glazed)",
     "category": "Continental",
     "file": "data/continental/meat-balls-deep-fried-ketchup-glazed.json",
     "image": "assets/images/continental/meat-balls (deep-fried- ketchup-glazed).jpg",
@@ -485,7 +485,7 @@
   },
   {
     "id": 346,
-    "title": "Mini Chicken Sashlics",
+    "title": "Mini Chicken Shashliks",
     "category": "Continental",
     "file": "data/continental/mini-chicken-sashlics.json",
     "image": "assets/images/continental/mini-chicken-sashlics.jpg",
@@ -529,7 +529,7 @@
   },
   {
     "id": 351,
-    "title": "Cornflakes Coated Chicken",
+    "title": "Cornflakes-Coated Chicken",
     "category": "Continental",
     "file": "data/continental/cornflakes-coated-chicken.json",
     "image": "assets/images/continental/cornflakes-coated-chicken.jpg",
