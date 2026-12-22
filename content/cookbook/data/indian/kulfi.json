@@ -6,7 +6,7 @@
   "time": "8 hr 45 min",
   "difficulty": "Medium",
   "servings": 8,
-  "image": "assets/images/indian/kulfi.jpg",
+  "image": "/cookbook/images/indian/kulfi.jpg",
   "ingredients": [
     {
       "title": "For the Kulfi Base",
