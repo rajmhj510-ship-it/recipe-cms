@@ -44,14 +44,12 @@ function validateImage(image, file) {
     return;
   }
 
-  let relative = image.replace(/\\/g, "/").replace(/^\/+/, "");
-  if (relative.startsWith("assets/images/")) {
-    relative = relative.slice("assets/images/".length);
-  } else if (relative.startsWith("cookbook/images/")) {
-    relative = relative.slice("cookbook/images/".length);
-  } else if (relative.startsWith("public/cookbook/images/")) {
-    relative = relative.slice("public/cookbook/images/".length);
+  if (!image.startsWith("/cookbook/images/")) {
+    errors.push(`${label}: image path must use the canonical "/cookbook/images/..." URL (${image})`);
+    return;
   }
+
+  const relative = image.slice("/cookbook/images/".length);
 
   const segments = relative.split("/");
   if (segments.some((segment) => segment === ".." || segment === ".")) {
