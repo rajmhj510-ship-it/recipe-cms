@@ -93,9 +93,10 @@
     "category": "Italian",
     "file": "data/italian/pizza-margherita.json",
     "image": "/cookbook/images/italian/pizza-margherita.jpg",
-    "description": "Authentic Neapolitan pizza with tomato, mozzarella, basil, and olive oil.",
+    "description": "A classic Neapolitan-inspired pizza topped with uncooked crushed tomatoes, fresh mozzarella, basil, and extra-virgin olive oil. A simple topping and well-fermented dough let the crust and ingredients shine.",
     "time": "28–52 hr, including 24–48 hr cold fermentation, bulk rest, final proof and baking.",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "2 medium pizzas of about 250 g dough each"
   },
   {
     "id": 909,
@@ -103,9 +104,10 @@
     "category": "Italian",
     "file": "data/italian/neapolitan-pizza.json",
     "image": "/cookbook/images/italian/pizza-napoletana.jpg",
-    "description": "Traditional Pizza Napoletana with an airy cornicione and simple toppings.",
+    "description": "A traditional Neapolitan-style pizza with a soft, airy rim, a thin centre, simple raw tomato sauce, fresh mozzarella, and basil. The dough ferments slowly before being hand-stretched and baked at very high heat.",
     "time": "Fermentation: 9–14 hr at room temperature, or up to 24 hr refrigerated; add shaping, preheating and baking time.",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 pizzas of about 250 g dough each"
   },
   {
     "id": 910,
@@ -113,9 +115,10 @@
     "category": "Italian",
     "file": "data/italian/poulet-a-la-pizza.json",
     "image": "/cookbook/images/italian/poulet-à-la-pizza.jpg",
-    "description": "Wood-fired style chicken pizza with mozzarella and San Marzano tomato sauce.",
+    "description": "A homemade pizza topped with a light tomato and basil sauce, tender seasoned chicken, fresh mozzarella, and Parmesan. The chicken is cooked before it goes onto the pizza so it reaches a safe temperature without overbaking the crust.",
     "time": "24–28 hr, including 20–24 hr cold fermentation, bulk rest, final proof and baking.",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "2 individual pizzas, about 10–12 inches each"
   },
   {
     "id": 911,
@@ -123,9 +126,10 @@
     "category": "Italian",
     "file": "data/italian/caprese-salad.json",
     "image": "/cookbook/images/italian/caprese-salad.jpg",
-    "description": "Fresh heirloom tomatoes, buffalo mozzarella, basil, and aged balsamic.",
+    "description": "A simple Italian salad of ripe tomatoes, fresh mozzarella, basil, and extra-virgin olive oil. This dish depends on good ingredients and careful seasoning; a little aged balsamic is an optional modern finish rather than a traditional requirement.",
     "time": "15 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 starter servings"
   },
   {
     "id": 912,
@@ -133,9 +137,10 @@
     "category": "Italian",
     "file": "data/italian/spaghetti-carbonara.json",
     "image": "/cookbook/images/italian/spaghetti-carbonara.jpg",
-    "description": "Authentic Roman pasta with guanciale, Pecorino Romano, eggs, and black pepper.",
+    "description": "A classic Roman pasta of spaghetti, crisp guanciale, Pecorino Romano, black pepper, and an egg-based sauce. The sauce is emulsified off the heat with starchy pasta water; no cream is needed for its silky texture.",
     "time": "25 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "2 servings"
   },
   {
     "id": 914,
@@ -143,9 +148,10 @@
     "category": "Italian",
     "file": "data/italian/spaghetti-aglio-e-olio.json",
     "image": "/cookbook/images/italian/spaghetti-aglio-e-olio.jpg",
-    "description": "Simple Italian spaghetti with garlic, olive oil, parsley, and chili flakes.",
+    "description": "A classic Neapolitan pasta of spaghetti tossed with gently infused extra-virgin olive oil, sliced garlic, chilli, parsley, and starchy pasta water. The simple emulsion coats the pasta without cream or a heavy sauce.",
     "time": "20 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 915,
@@ -153,9 +159,10 @@
     "category": "Italian",
     "file": "data/italian/fresh-pasta-dough.json",
     "image": "/cookbook/images/italian/fresh-pasta-dough.jpg",
-    "description": "Classic Italian egg pasta dough for fresh homemade pasta.",
+    "description": "A classic Italian egg pasta dough made with finely milled 00 flour and fresh eggs. After kneading and resting, it can be rolled into tagliatelle, fettuccine, lasagne sheets, or thin sheets for ravioli and other filled pasta.",
     "time": "1 hr",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "About 4–6 servings, depending on pasta shape"
   },
   {
     "id": 916,
@@ -163,9 +170,10 @@
     "category": "Italian",
     "file": "data/italian/mushroom-ravioli-with-cream-sauce.json",
     "image": "/cookbook/images/italian/mushroom-ravioli-with-cream-sauce.jpg",
-    "description": "Homemade mushroom-filled ravioli served with a rich Parmesan cream sauce.",
-    "time": "90 min",
-    "difficulty": "Hard"
+    "description": "Delicate handmade egg pasta parcels are filled with sautéed mixed mushrooms, shallot, Parmesan, and thyme, then served with a light white-wine cream sauce. Allow the filling to cool completely before shaping so the ravioli seal neatly.",
+    "time": "1 hr 30 min",
+    "difficulty": "Hard",
+    "servings": "3–4 servings"
   },
   {
     "id": 917,
