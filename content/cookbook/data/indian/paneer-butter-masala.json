@@ -1,7 +1,7 @@
 {
   "id": 480,
   "title": "Paneer Butter Masala",
-  "description": "Paneer Butter Masala is a classic North Indian dish that combines soft paneer cubes with a rich, creamy, mildly spiced tomato-cashew gravy. Butter, cream, and aromatic spices give this curry its signature luxurious flavor.",
+  "description": "Restaurant-style Paneer Butter Masala with tender paneer in a smooth, gently spiced tomato-cashew gravy. The cooked masala is blended and strained for a fine texture, then finished with butter, cream and crushed kasuri methi.",
   "category": "Indian",
   "time": "45 min",
   "difficulty": "Easy",
@@ -19,13 +19,14 @@
         "¼ cup cashew nuts, soaked in warm water for 15 minutes",
         "½ cup fresh cream",
         "1 tsp red chili powder (adjust to taste)",
-        "1 tsp turmeric powder",
+        "¼ tsp turmeric powder",
         "1 tsp garam masala",
         "1 tsp coriander powder",
         "½ tsp cumin seeds",
         "1 tsp sugar (optional, to balance acidity)",
         "Salt, to taste",
-        "½ cup water, or as required for the desired consistency"
+        "½ cup water, or as required for the desired consistency",
+        "1 tsp kasuri methi (dried fenugreek leaves), crushed between the palms"
       ]
     },
     {
@@ -45,50 +46,42 @@
   ],
   "instruction": [
     {
-      "title": "Preparing the Cashew Paste",
+      "title": "Prepare the Cashew Paste",
       "steps": [
-        "Drain the soaked cashews and blend them with 2–3 tbsp water until smooth.",
-        "Set the cashew paste aside."
+        "Drain the soaked cashews and blend with 2–3 tbsp water until completely smooth. Set aside."
       ]
     },
     {
-      "title": "Sautéing the Onions and Spices",
+      "title": "Build the Tomato Masala",
       "steps": [
-        "Heat the butter and the optional oil, if using, in a heavy-bottomed pan over medium heat.",
-        "Add cumin seeds and let them splutter.",
-        "Add finely chopped onions and sauté until golden brown.",
-        "Add ginger-garlic paste and cook for 1–2 minutes until aromatic."
+        "Heat the 3 tbsp butter and optional oil in a heavy pan over medium heat. Add cumin seeds and let them sizzle briefly.",
+        "Add the chopped onion and sauté until soft and lightly golden; avoid dark browning.",
+        "Add ginger-garlic paste and cook for 1–2 minutes until its raw aroma disappears.",
+        "Add the puréed tomatoes, Kashmiri or mild red chili powder, turmeric, coriander powder and salt. Cook for 10–12 minutes, stirring regularly, until the tomatoes lose their raw smell and the fat begins to show at the edges."
       ]
     },
     {
-      "title": "Preparing the Tomato Base",
+      "title": "Blend and Finish the Gravy",
       "steps": [
-        "Add pureed tomatoes and cook for about 8–10 minutes until the oil separates.",
-        "Stir in red chili powder, turmeric powder, coriander powder, and salt.",
-        "Cook for another 2–3 minutes to allow the spices to blend into the tomato base."
+        "Let the cooked masala cool briefly. Transfer it to a blender, add the cashew paste and blend until completely smooth. Work in batches if necessary and vent hot steam safely.",
+        "Pass the blended gravy through a fine sieve for a restaurant-smooth finish, pressing with a ladle. Discard any coarse residue.",
+        "Return the gravy to the pan. Add up to ½ cup water gradually to reach a thick, flowing consistency. Simmer gently for 4–5 minutes.",
+        "Stir in the garam masala and optional sugar. Taste and adjust salt and acidity."
       ]
     },
     {
-      "title": "Making the Gravy",
+      "title": "Prepare and Add the Paneer",
       "steps": [
-        "Add the prepared cashew paste and mix well.",
-        "Cook for 3–4 minutes, stirring occasionally.",
-        "Add water to adjust the consistency and bring the gravy to a gentle simmer.",
-        "Stir in sugar, if using, and garam masala."
+        "If desired, lightly sauté the paneer cubes in the separately listed 1 tbsp butter just until lightly golden. Do not fry them hard, or they may become chewy.",
+        "Add the paneer to the simmering gravy and warm gently for 2–3 minutes.",
+        "Lower the heat. Stir in the cream and crushed kasuri methi; heat gently without allowing the gravy to boil vigorously."
       ]
     },
     {
-      "title": "Cooking the Paneer",
+      "title": "Garnish and Serve",
       "steps": [
-        "In a separate pan, lightly sauté the paneer cubes in 1 tbsp butter until golden, if desired.",
-        "Add the paneer cubes to the gravy and warm gently for about 2–3 minutes. Stir in the cream over low heat and heat through without allowing the gravy to boil vigorously."
-      ]
-    },
-    {
-      "title": "Garnishing and Serving",
-      "steps": [
-        "Garnish with a swirl of fresh cream and chopped coriander leaves.",
-        "Serve hot with naan, roti, or steamed basmati rice."
+        "Finish with a small swirl of cream and chopped coriander.",
+        "Serve immediately with naan, roti or steamed basmati rice."
       ]
     }
   ],
@@ -101,10 +94,11 @@
     ]
   },
   "chefTips": [
-    "For a smoother gravy, strain the tomato-cashew mixture before cooking it further.",
-    "Use fresh, soft paneer for the best texture.",
-    "Adjust the amount of butter and cream to make the curry richer or lighter according to taste.",
-    "Avoid overcooking the paneer so that the cubes remain soft and tender.",
-    "If preparing ahead, keep the gravy and paneer separate, refrigerate promptly and combine shortly before serving for the softest paneer texture."
+    "For a fine restaurant-style texture, blend the cooked tomato-onion masala with the cashew paste and pass it through a fine sieve.",
+    "Use ripe, flavourful tomatoes. If they are especially tart, add the optional sugar a little at a time rather than masking the tomato flavour.",
+    "Crush kasuri methi between your palms immediately before adding it to release its aroma.",
+    "Use fresh, soft paneer. If it is firm, soak the cubes briefly in hot (not boiling) water, then drain before adding to the gravy.",
+    "Do not boil the gravy hard after adding cream; gentle heat keeps the finish smooth.",
+    "For make-ahead preparation, refrigerate the gravy and paneer separately and combine shortly before serving."
   ]
 }
