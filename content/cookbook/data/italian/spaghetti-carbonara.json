@@ -6,7 +6,7 @@
   "time": "25 min",
   "difficulty": "Medium",
   "servings": "2 servings",
-  "image": "assets/images/italian/spaghetti-carbonara.jpg",
+  "image": "/cookbook/images/italian/spaghetti-carbonara.jpg",
   "ingredients": [
     {
       "title": "For the Carbonara",
