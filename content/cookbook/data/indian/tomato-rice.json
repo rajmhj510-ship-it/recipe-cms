@@ -5,7 +5,7 @@
   "category": "Indian",
   "time": "45 min",
   "difficulty": "Easy",
-  "image": "assets/images/indian/tomato-rice.jpg",
+  "image": "/cookbook/images/indian/tomato-rice.jpg",
   "ingredients": [
     {
       "title": "For the Rice",
