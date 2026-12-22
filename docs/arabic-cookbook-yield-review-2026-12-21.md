@@ -9,11 +9,11 @@ The ingredient lists and instruction steps were inspected for an explicit finish
 
 | Recipe file | Ingredient/method context | Decision |
 | --- | --- | --- |
-| `chicken-kabsa.json` | Whole chicken and rice; no stated finished portions | Keep yield blank |
+| `chicken-kabsa.json` | 1.5–2 kg whole chicken and 2 cups rice; a close Kabsa recipe with 3 lb chicken and 2 cups basmati rice states 8 servings | Set servings to 8; see source note below |
 | `fattoush-salad.json` | 2–3 pita breads and a large salad; a close 2-pita recipe states 4 servings | Set servings to 4; source note below |
 | `kabsa.json` | 1.5 kg chicken or lamb and 3 cups rice; no stated portions | Keep yield blank |
 | `kibbeh.json` | Bulgur and meat mixture with a separate filling; no stated piece count | Keep yield blank |
-| `kofta.json` | 500 g ground meat; no skewer or patty count | Keep yield blank |
+| `kofta.json` | 500 g ground lamb; a close lamb-kofta recipe using the same mince quantity states 4 servings | Set servings to 4; see source note below |
 | `maklouba.json` | 1.5 kg meat and 3 cups rice; no stated portions | Keep yield blank |
 | `mandi.json` | 1.5–2 kg chicken or lamb with rice; no stated portions | Keep yield blank |
 | `mansaf.json` | 2 kg lamb and 3 cups rice; close source uses 1½–2 kg lamb and 3 cups rice and states 8 servings | Set servings to 8; see source note below |
@@ -26,12 +26,14 @@ The ingredient lists and instruction steps were inspected for an explicit finish
 - **Fattoush Salad:** The current recipe specifies 2–3 pita breads and a large vegetable/herb salad. Zwilling's Fattoush recipe uses 2 pita breads and explicitly states 4 servings; its salad quantities are broadly comparable. Added `servings: 4`, treating this as a shared salad/mezze side rather than a main-course portion. Source: https://www.zwilling.com/ca/magazine/inspiring-recipes/recipe-culinary-world-middle-east-fattoush.html .
 - **Shish Tawook:** The current recipe specifies 1 kg boneless chicken. A published Shish Tawook recipe using the same 1 kg boneless chicken quantity states 6 servings. Added `servings: 6`; the serving count is based on the matching main-protein quantity, not a guessed skewer count. Source: https://www.sugarspicenmore.com/chicken-shish-tawook/ .
 - **Mansaf:** The current recipe specifies 2 kg bone-in lamb and 3 cups basmati rice. Hungry Paprikas' Jordanian Mansaf recipe states 8 servings and uses 1½–2 kg bone-in lamb plus 3 cups medium-grain rice. Added `servings: 8` as a close-scale yield match based on the same lamb and rice quantities. The rice variety and jameed formulation differ, so this is not an exact formula match or tested batch yield. Source: https://www.hungrypaprikas.com/mansaf/ .
+- **Chicken Kabsa:** The current recipe specifies a 1.5–2 kg whole chicken and 2 cups basmati rice. Gimme Delicious' Chicken Kabsa states 8 servings and uses a 3 lb whole chicken with the same 2 cups basmati rice. Added `servings: 8`; the chicken size is slightly smaller in the source, so this is a close scale comparison, not a tested yield. Source: https://gimmedelicious.com/chicken-kabsa/ .
+- **Kofta:** The current recipe uses 500 g ground lamb. The Tasteful Pantry's Middle Eastern lamb kofta recipe uses the same 500 g lamb mince and states 4 servings. Added `servings: 4` based on the matching main-protein quantity; spice and shaping details differ, so this is not an exact formula match or tested batch yield. Source: https://thetastefulpantry.com/lamb-kofta/ .
 
 ## Editorial decision
 
 Do not infer portions from meat weight, rice volume, egg count, or the number of pita breads. Those quantities are not a reliable substitute for a recipe's intended serving size, especially where the dish may be served as a shared platter or as part of a larger meal.
 
-The source-backed follow-up changed `fattoush-salad.json` (`servings: 4`), `shish-tawook.json` (`servings: 6`), and `mansaf.json` (`servings: 8`). The other eight records remain without a yield until a tested batch or sufficiently close source confirms it.
+The source-backed follow-up changed `fattoush-salad.json` (`servings: 4`), `shish-tawook.json` (`servings: 6`), `mansaf.json` (`servings: 8`), `chicken-kabsa.json` (`servings: 8`), and `kofta.json` (`servings: 4`). The other six records remain without a yield until a tested batch or sufficiently close source confirms it.
 
 ## Limits
 
@@ -45,4 +47,4 @@ A subsequent file-by-file pass covered all 22 Arabic recipe records and found tw
 - `mansaf.json`: the ingredient list included warm water to dissolve dried jameed, but the method did not tell the cook to use it. The method now specifies soaking/dissolving dried jameed in that measured water and omitting it when using Greek yogurt.
 - `labneh.json`: a chef tip described refrigeration during straining as necessary for "safe fermentation". Labneh is strained yogurt, not a fermentation step in this recipe; the wording now correctly says refrigeration is for food safety and texture.
 
-Eight Arabic yields remain intentionally blank after the source-backed Mansaf addition. This additional pass is a consistency review, not a complete independent verification of regional authenticity, every quantity, or all food-safety dimensions.
+Six Arabic yields remain intentionally blank after the additional Chicken Kabsa and Kofta source checks. This additional pass is a consistency review, not a complete independent verification of regional authenticity, every quantity, or all food-safety dimensions.
