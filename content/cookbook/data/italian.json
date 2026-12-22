@@ -5,9 +5,10 @@
     "category": "Italian",
     "file": "data/italian/spaghetti-bolognese.json",
     "image": "/cookbook/images/italian/spaghetti-bolognese.jpg",
-    "description": "Spaghetti with a slow-simmered beef and pork ragù, tomato, wine, milk, and aromatics.",
+    "description": "Spaghetti is tossed with a slow-simmered meat ragù of beef, pork, onion, carrot, celery, tomato, wine, and milk. This home-style Bolognese-inspired sauce is finished with Parmigiano Reggiano and fresh parsley.",
     "time": "3 hr 30 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "6 servings"
   },
   {
     "id": 901,
@@ -15,9 +16,10 @@
     "category": "Italian",
     "file": "data/italian/chicken-cacciatore.json",
     "image": "/cookbook/images/italian/chicken-cacciatore.jpg",
-    "description": "Chicken braised in a rustic tomato and wine sauce with peppers, herbs, and optional olives and capers.",
+    "description": "Bone-in chicken pieces are browned and slowly braised in a rustic tomato and white-wine sauce with onion, carrot, celery, peppers, herbs, olives, and capers. Serve with polenta, pasta, or crusty bread to enjoy the rich sauce.",
     "time": "1 hr 20 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 servings"
   },
   {
     "id": 902,
@@ -25,9 +27,10 @@
     "category": "Italian",
     "file": "data/italian/pizza-sauce.json",
     "image": "/cookbook/images/italian/pizza-sauce.jpg",
-    "description": "Authentic Neapolitan-style pizza sauce made with San Marzano tomatoes.",
+    "description": "A simple cooked tomato sauce for homemade pizza, made with crushed plum tomatoes, olive oil, garlic, oregano, and fresh basil. Simmering briefly concentrates the flavour while keeping the sauce spreadable rather than thick like a pasta sauce.",
     "time": "30 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "About 600–700 g"
   },
   {
     "id": 903,
@@ -35,9 +38,10 @@
     "category": "Italian",
     "file": "data/italian/tomato-sauce.json",
     "image": "/cookbook/images/italian/tomato-sauce.jpg",
-    "description": "Classic slow-simmered Italian tomato sauce with San Marzano tomatoes.",
-    "time": "90 min",
-    "difficulty": "Easy"
+    "description": "A slow-simmered Italian tomato sauce built on a gentle soffritto of onion, carrot, and celery, with garlic, herbs, and good-quality canned tomatoes. It is a versatile sauce for pasta, baked dishes, and other Italian recipes.",
+    "time": "1 hr 30 min",
+    "difficulty": "Easy",
+    "servings": "About 1.2–1.5 litres, depending on simmering and blending"
   },
   {
     "id": 904,
@@ -45,9 +49,10 @@
     "category": "Italian",
     "file": "data/italian/pizza-dough.json",
     "image": "/cookbook/images/italian/pizza-dough.jpg",
-    "description": "Traditional Neapolitan pizza dough with long cold fermentation.",
+    "description": "A lean, moderately hydrated pizza dough made with 00 flour, water, salt, yeast, and a little olive oil. Slow cold fermentation develops flavour and makes the dough easier to stretch into a light, airy crust.",
     "time": "28–53 hr, including 24–48 hr cold fermentation, bulk rest, final proof and baking.",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 dough balls of about 210–215 g each"
   },
   {
     "id": 905,
@@ -55,9 +60,10 @@
     "category": "Italian",
     "file": "data/italian/enriched-pizza-dough.json",
     "image": "/cookbook/images/italian/enriched-pizza-dough.jpg",
-    "description": "Rich, buttery pizza dough with milk and olive oil for a tender crust.",
+    "description": "A moderately enriched pizza dough made with 00 flour, water, milk, yeast, sugar, salt, and olive oil. Its softer crumb suits thicker, tender pizza bases.",
     "time": "28–54 hr, including 24–48 hr cold fermentation, bulk rest, final proof and baking.",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "7 dough balls of about 265 g each"
   },
   {
     "id": 906,
@@ -65,9 +71,10 @@
     "category": "Italian",
     "file": "data/italian/hawaiian-pizza.json",
     "image": "/cookbook/images/italian/hawaiian-pizza.jpg",
-    "description": "Classic pizza topped with mozzarella, ham, and grilled pineapple.",
-    "time": "16–23 hr, including 12–18 hr cold fermentation, bulk rest, final proof and baking.",
-    "difficulty": "Medium"
+    "description": "A sweet-savoury pizza topped with tomato, mozzarella, cooked ham, and lightly charred pineapple. This popular modern pizza is baked on a hot stone or steel until the crust is crisp and the cheese is bubbling.",
+    "time": "16–23 hr, including 12–18 hr cold fermentation",
+    "difficulty": "Medium",
+    "servings": "1 large 30 cm pizza (2–3 servings)"
   },
   {
     "id": 907,
@@ -75,9 +82,10 @@
     "category": "Italian",
     "file": "data/italian/pizza-alla-funghi.json",
     "image": "/cookbook/images/italian/pizza-alla-funghi.jpg",
-    "description": "Restaurant-quality mushroom pizza with mozzarella and Parmigiano-Reggiano.",
+    "description": "A savoury Italian mushroom pizza topped with mozzarella, garlic-sautéed mushrooms, thyme, and Parmesan. Pre-cooking the mushrooms removes excess moisture and helps keep the crust crisp.",
     "time": "2 hr",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "2 small pizzas or 1 large thicker-crust pizza"
   },
   {
     "id": 908,
