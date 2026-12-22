@@ -183,7 +183,8 @@
     "image": "/cookbook/images/chinese/shredded-chicken-with-black-bean-sauce.jpg",
     "time": "About 40 min",
     "difficulty": "Medium",
-    "description": "Tender chicken breast is gently poached, shredded and coated in a savory fermented black bean sauce with garlic, ginger and scallions. The warm, umami-rich chicken is finished with sesame oil and makes a satisfying dish with steamed jasmine rice."
+    "description": "Tender chicken breast is gently poached, shredded and coated in a savory fermented black bean sauce with garlic, ginger and scallions. The warm, umami-rich chicken is finished with sesame oil and makes a satisfying dish with steamed jasmine rice.",
+    "servings": "4 servings"
   },
   {
     "id": 219,
@@ -191,9 +192,10 @@
     "category": "Chinese",
     "file": "data/chinese/chicken-bao.json",
     "image": "/cookbook/images/chinese/chicken-bao.jpg",
-    "time": "2 hr 15 min",
+    "time": "About 2 hr 30 min–3 hr, including proofing and chilling",
     "difficulty": "Advanced",
-    "description": "Soft, fluffy steamed bao buns are filled with seasoned chicken, napa cabbage, scallions, ginger and garlic. The dough is yeast-raised and pleated around the savory filling, then steamed until the buns are light and the chicken is fully cooked."
+    "description": "Soft, fluffy steamed bao buns are filled with seasoned chicken, napa cabbage, scallions, ginger and garlic. The dough is yeast-raised and pleated around the savory filling, then steamed until the buns are light and the chicken is fully cooked.",
+    "servings": "12–14 bao"
   },
   {
     "id": 220,
@@ -203,7 +205,8 @@
     "image": "/cookbook/images/chinese/fish-flavored-eggplant.jpg",
     "time": "35 min",
     "difficulty": "Medium",
-    "description": "Sichuan-style yúxiāng eggplant is a savory, tangy and gently sweet dish made with tender eggplant, garlic, ginger, scallion and pickled chili bean paste. Despite its name, the traditional fish-fragrant seasoning contains no fish; optional pork adds extra savoriness."
+    "description": "Sichuan-style yúxiāng eggplant is a savory, tangy and gently sweet dish made with tender eggplant, garlic, ginger, scallion and pickled chili bean paste. Despite its name, the traditional fish-fragrant seasoning contains no fish; optional pork adds extra savoriness.",
+    "servings": "3–4 servings"
   },
   {
     "id": 221,
@@ -213,7 +216,8 @@
     "image": "/cookbook/images/chinese/potato-chili.jpg",
     "time": "25 min",
     "difficulty": "Easy",
-    "description": "A quick Chinese-style stir-fry of finely julienned potato with fresh green chilies, garlic, ginger and scallion. A light soy-and-black-vinegar sauce seasons the crisp-tender potato strips, while Sichuan pepper adds optional fragrance."
+    "description": "A quick Chinese-style stir-fry of finely julienned potato with fresh green chilies, garlic, ginger and scallion. A light soy-and-black-vinegar sauce seasons the crisp-tender potato strips, while Sichuan pepper adds optional fragrance.",
+    "servings": "1–2 servings"
   },
   {
     "id": 222,
@@ -223,7 +227,8 @@
     "image": "/cookbook/images/chinese/stir-fried-vegetables-oyster-noodles.jpg",
     "time": "30 min",
     "difficulty": "Easy",
-    "description": "Fresh egg noodles are tossed in a hot wok with broccoli, carrot, bell pepper, snow peas, garlic and ginger. Oyster sauce, light and dark soy, and a touch of sesame oil create a savory glaze while the vegetables stay crisp-tender."
+    "description": "Fresh egg noodles are tossed in a hot wok with broccoli, carrot, bell pepper, snow peas, garlic and ginger. Oyster sauce, light and dark soy, and a touch of sesame oil create a savory glaze while the vegetables stay crisp-tender.",
+    "servings": "2–3 servings"
   },
   {
     "id": 223,
@@ -231,9 +236,10 @@
     "category": "Chinese",
     "file": "data/chinese/bok-choy-black-mushrooms.json",
     "image": "/cookbook/images/chinese/bok-choy-black-mushrooms.jpg",
-    "time": "20 min active, plus 30–45 min mushroom soaking",
+    "time": "20 min active + 30–45 min mushroom soaking",
     "difficulty": "Easy",
-    "description": "Tender-crisp baby bok choy and rehydrated shiitake mushrooms are stir-fried with garlic and ginger, then coated in a savory oyster-soy glaze. A simple vegetable side with deep mushroom flavor and a glossy finish."
+    "description": "Tender-crisp baby bok choy and rehydrated shiitake mushrooms are stir-fried with garlic and ginger, then coated in a savory oyster-soy glaze. A simple vegetable side with deep mushroom flavor and a glossy finish.",
+    "servings": "4 servings"
   },
   {
     "id": 224,
@@ -243,7 +249,8 @@
     "image": "/cookbook/images/chinese/honey-chili-vegetable-balls.jpg",
     "time": "40 min",
     "difficulty": "Medium",
-    "description": "Crisp vegetable balls made with cabbage, carrot, capsicum and spring onion are tossed in a glossy honey-chili sauce with garlic, ginger, soy and vinegar. Serve hot as a sweet-spicy appetizer or alongside fried rice and noodles."
+    "description": "Crisp vegetable balls made with cabbage, carrot, capsicum and spring onion are tossed in a glossy honey-chili sauce with garlic, ginger, soy and vinegar. Serve hot as a sweet-spicy appetizer or alongside fried rice and noodles.",
+    "servings": "3–4 servings"
   },
   {
     "id": 225,
@@ -253,7 +260,8 @@
     "image": "/cookbook/images/chinese/glass-noodle-salad.jpg",
     "time": "30 min",
     "difficulty": "Easy",
-    "description": "A refreshing Chinese glass noodle salad combining mung bean noodles with cucumber, carrot, bell pepper and spring onion. A sesame-soy dressing with rice vinegar, garlic and ginger brings the ingredients together; add fully cooked shrimp, chicken or tofu if desired."
+    "description": "A refreshing Chinese glass noodle salad combining mung bean noodles with cucumber, carrot, bell pepper and spring onion. A sesame-soy dressing with rice vinegar, garlic and ginger brings the ingredients together; add fully cooked shrimp, chicken or tofu if desired.",
+    "servings": "2–3 servings"
   },
   {
     "id": 226,
