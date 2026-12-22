@@ -709,8 +709,8 @@
     "category": "Continental",
     "file": "data/continental/chicken-cordon-bleu.json",
     "image": "/cookbook/images/continental/chicken-cordon-bleu.jpg",
-    "description": "Golden breaded chicken breast stuffed with premium ham and Swiss cheese, served with a creamy Dijon or Mornay sauce.",
-    "time": "1 hr",
+    "description": "Chicken breasts are filled with cooked ham and Swiss-style cheese, rolled, breaded, and cooked until crisp and golden. Serve with a simple creamy Mornay-style sauce, lemon, and vegetables.",
+    "time": "60 min",
     "difficulty": "Medium",
     "servings": "4 servings"
   },
@@ -720,7 +720,7 @@
     "category": "Continental",
     "file": "data/continental/greek-salad-horiatiki.json",
     "image": "/cookbook/images/continental/greek-salad.jpg",
-    "description": "A traditional Mediterranean salad featuring ripe tomatoes, cucumber, olives, crisp vegetables, and a slab of authentic feta cheese.",
+    "description": "A traditional Greek village salad of ripe tomatoes, cucumber, green pepper, red onion, Kalamata olives, and a thick piece of feta. Finished simply with extra-virgin olive oil, red-wine vinegar, and dried oregano.",
     "time": "20 min",
     "difficulty": "Easy",
     "servings": "4 servings"
@@ -731,7 +731,7 @@
     "category": "Continental",
     "file": "data/continental/chicken-schnitzel.json",
     "image": "/cookbook/images/continental/chicken-schnitzel.jpg",
-    "description": "Crispy golden chicken schnitzel coated in seasoned breadcrumbs and served with classic continental side dishes.",
+    "description": "Thin chicken cutlets are coated in seasoned breadcrumbs and shallow-fried until crisp and golden. Serve hot with lemon wedges, parsley, and a simple potato or green salad.",
     "time": "35 min",
     "difficulty": "Medium",
     "servings": "4 servings"
@@ -742,8 +742,8 @@
     "category": "Continental",
     "file": "data/continental/chicken-goulash.json",
     "image": "/cookbook/images/continental/chicken-goulash.jpg",
-    "description": "Tender chicken simmered in a rich paprika-infused goulash sauce with peppers, onions, tomatoes, and sour cream.",
-    "time": "1 hr 20 min, plus optional marinating",
+    "description": "A paprika-rich chicken stew with softened onions, bell peppers, tomatoes, and caraway. This comforting goulash-style dish is finished with a spoonful of sour cream and is delicious with spaetzle, mashed potatoes, or rice.",
+    "time": "1 hr 20 min",
     "difficulty": "Medium",
     "servings": "4 servings"
   },
@@ -753,8 +753,8 @@
     "category": "Continental",
     "file": "data/continental/grilled-chicken-tuscan-potatoes-buttered-vegetables-chicken-jus.json",
     "image": "/cookbook/images/continental/grilled-chicken-with-tuscan-potatoes-buttered-vegetables-&-chicken-jus.jpg",
-    "description": "Juicy grilled chicken breast served with crispy Tuscan potatoes, buttered seasonal vegetables, and a classic chicken jus.",
-    "time": "2 hr 45 min",
+    "description": "Herb-seasoned grilled chicken is served with golden garlic-rosemary potatoes, buttered seasonal vegetables, and a reduced chicken jus. Prepare the potatoes and sauce while the chicken marinates for an organised main course.",
+    "time": "2 hr 45 min, including 2 hr marinating",
     "difficulty": "Medium",
     "servings": "4 servings"
   },
@@ -764,7 +764,7 @@
     "category": "Continental",
     "file": "data/continental/grilled-chicken-breast-hasselback-potato-glazed-carrot-beetroot-puree.json",
     "image": "/cookbook/images/continental/grilled-chicken-breast-with-hasselback-potato-glazed-carrot-&-savoury-beetroot-purée.jpg",
-    "description": "Grilled chicken breast plated with crispy Hasselback potato, honey-glazed carrots, and smooth savoury beetroot purée.",
+    "description": "A composed Continental main course of herb-seasoned grilled chicken, crisp Hasselback potato, honey-glazed carrots, and a smooth savoury beetroot purée. The components can be prepared in stages and brought together just before serving.",
     "time": "1 hr 15 min",
     "difficulty": "Medium",
     "servings": "2 servings"
@@ -775,7 +775,7 @@
     "category": "Continental",
     "file": "data/continental/chicken-a-la-king.json",
     "image": "/cookbook/images/continental/chicken-à-la-king.jpg",
-    "description": "Tender chicken in a creamy velouté sauce with mushrooms, peppers, and herbs, served in a classic continental style.",
+    "description": "Tender poached chicken, mushrooms, and green pepper are folded into a creamy chicken velouté enriched with cream and a little dry sherry. Serve the comforting sauce over puff-pastry shells, rice pilaf, or egg noodles.",
     "time": "50 min",
     "difficulty": "Medium",
     "servings": "4 servings"
@@ -786,7 +786,7 @@
     "category": "Continental",
     "file": "data/continental/buffalo-wings.json",
     "image": "/cookbook/images/continental/buffalo-wings.jpg",
-    "description": "Extra crispy fried chicken wings tossed in a classic buttery Buffalo sauce and served with blue cheese dressing and fresh vegetables.",
+    "description": "Crisp chicken wings are fried until cooked through, then tossed in a tangy, buttery hot-pepper sauce. Serve immediately with celery, carrot sticks, and blue-cheese dressing or ranch.",
     "time": "45 min, plus optional 1–12 hr chilling",
     "difficulty": "Medium",
     "servings": "4 servings"
