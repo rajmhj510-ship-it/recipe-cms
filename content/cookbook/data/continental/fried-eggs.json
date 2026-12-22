@@ -6,7 +6,7 @@
   "time": "10 min",
   "difficulty": "Easy",
   "servings": 1,
-  "image": "assets/images/continental/fried-eggs.jpg",
+  "image": "/cookbook/images/continental/fried-eggs.jpg",
   "ingredients": [
     {
       "title": "Ingredients (per serving)",
