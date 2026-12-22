@@ -300,11 +300,6 @@
     "category": "chinese"
   },
   {
-    "src": "/cookbook/images/chinese/thenthuk.jpg",
-    "name": "thenthuk",
-    "category": "chinese"
-  },
-  {
     "src": "/cookbook/images/chinese/tomato-egg-drop-soup.jpg",
     "name": "tomato egg drop soup",
     "category": "chinese"
@@ -1625,6 +1620,11 @@
     "category": "italian"
   },
   {
+    "src": "/cookbook/images/malaysian/hokkien-mee.jpg",
+    "name": "hokkien mee",
+    "category": "malaysian"
+  },
+  {
     "src": "/cookbook/images/mexican/chicken-enchiladas.jpg",
     "name": "chicken enchiladas",
     "category": "mexican"
@@ -1745,6 +1745,11 @@
     "category": "mexican"
   },
   {
+    "src": "/cookbook/images/nepali/bara.png",
+    "name": "bara",
+    "category": "nepali"
+  },
+  {
     "src": "/cookbook/images/nepali/buff-steamed-momo.jpg",
     "name": "buff steamed momo",
     "category": "nepali"
@@ -1785,6 +1790,11 @@
     "category": "nepali"
   },
   {
+    "src": "/cookbook/images/nepali/yomari.png",
+    "name": "yomari",
+    "category": "nepali"
+  },
+  {
     "src": "/cookbook/images/spanish/churros.jpg",
     "name": "churros",
     "category": "spanish"
@@ -1807,11 +1817,6 @@
   {
     "src": "/cookbook/images/thai/gai-thod.jpg",
     "name": "gai thod",
-    "category": "thai"
-  },
-  {
-    "src": "/cookbook/images/thai/hokkien-mee.jpg",
-    "name": "hokkien mee",
     "category": "thai"
   },
   {
@@ -1890,6 +1895,16 @@
     "category": "thai"
   },
   {
+    "src": "/cookbook/images/tibetan/thenthuk.jpg",
+    "name": "thenthuk",
+    "category": "tibetan"
+  },
+  {
+    "src": "/cookbook/images/turkish/adana-kebab.webp",
+    "name": "adana kebab",
+    "category": "turkish"
+  },
+  {
     "src": "/cookbook/images/turkish/baklava.jpg",
     "name": "baklava",
     "category": "turkish"
@@ -1897,6 +1912,16 @@
   {
     "src": "/cookbook/images/turkish/hunkar-begendi.jpg",
     "name": "hunkar begendi",
+    "category": "turkish"
+  },
+  {
+    "src": "/cookbook/images/turkish/iskender-kebab.webp",
+    "name": "iskender kebab",
+    "category": "turkish"
+  },
+  {
+    "src": "/cookbook/images/turkish/kunefe.webp",
+    "name": "kunefe",
     "category": "turkish"
   },
   {
