@@ -1,27 +1,27 @@
 # Indian cookbook yield review
 
 Review date: 2026-12-21  
-Scope: a recheck of the 24 Indian recipe records originally flagged by the automated editorial audit. Seventeen now have explicit yield labels in the current JSON (`idli`, `idiyappam`, `malai-kofta-curry`, `kashmiri-pulao`, `jeera-rice`, `curd-rice`, `sambar`, `tomato-rice`, `chicken-curry`, `tandoori-chicken`, `chicken-65`, `chicken-vindaloo`, `chicken-shahi-korma`, `fish-curry`, `lemon-rice`, `chicken-tandoori`, and `neer-dosa`); 7 records remain without supplied serving/yield metadata as of 2026-12-22.
+Scope: a recheck of the 24 Indian recipe records originally flagged by the automated editorial audit. Eighteen now have explicit yield labels in the current JSON (`idli`, `idiyappam`, `malai-kofta-curry`, `kashmiri-pulao`, `jeera-rice`, `curd-rice`, `sambar`, `tomato-rice`, `chicken-curry`, `tandoori-chicken`, `chicken-65`, `chicken-vindaloo`, `chicken-shahi-korma`, `fish-curry`, `lemon-rice`, `chicken-tandoori`, `neer-dosa`, and `masala-dosa`); 6 records remain without supplied serving/yield metadata as of 2026-12-22.
 
 ## Findings
 
-The listed ingredient sections and instruction steps were checked for an explicit finished serving count, batch yield, or directly stated number of portions/pieces. Nine additional yields are now supported by close base-ingredient matches to published recipe sources; the 7 records below still have no reliable numerical yield:
+The listed ingredient sections and instruction steps were checked for an explicit finished serving count, batch yield, or directly stated number of portions/pieces. Ten additional yields are now supported by close base-ingredient matches to published recipe sources; the 6 records below still have no reliable numerical yield:
 
 | Recipe file | Editorial observation | Decision |
 | --- | --- | --- |
 | `brown-gravy.json` | Sauce base; no finished volume or portion count stated | Keep yield blank |
 | `chicken-65.json` | 600 g boneless chicken; close 500 g Chicken 65 recipes state 4 servings | Set servings to 4; see source note below |
 | `chicken-curry.json` | 1 kg chicken with yogurt, onions, tomatoes and spices; close 1 kg chicken curry recipes state 4 servings | Set servings to 4; see source note below |
-| `chicken-shahi-korma.json` | No explicit finished portions in the method | Keep yield blank |
+| `chicken-shahi-korma.json` | 1 kg bone-in chicken; close 1 kg Shahi Korma recipes state 4–6 servings | Set servings to 4–6; see source note below |
 | `chicken-tandoori.json` | 1.2–1.5 kg whole chicken; close 1.2 kg tandoori roast chicken recipes state 3–4 servings | Set servings to 3–4; see source note below |
 | `chicken-vindaloo.json` | 1 kg bone-in chicken; close Goan vindaloo recipes with 1 kg chicken state 4–6 servings | Set servings to 4–6; see source note below |
 | `curd-rice.json` | 1 cup raw rice with 2 cups curd and optional milk; a close 1-cup rice curd-rice recipe states 4 servings | Set servings to 4; see source note below |
-| `fish-curry.json` | No explicit finished portions in the method | Keep yield blank |
+| `fish-curry.json` | 500 g firm white fish; close 500 g Indian fish curry recipes state 4 servings | Set servings to 4; see source note below |
 | `jeera-rice.json` | 1 cup basmati rice and 1½–1¾ cups water; a close 1-cup basmati jeera-rice recipe states 4 servings | Set servings to 4; see source note below |
 | `kashmiri-pulao.json` | 1½ cups basmati rice; a close published recipe using the same rice quantity states 4 servings | Added `servings: 4`; see source note below |
-| `lemon-rice.json` | No explicit finished portions in the method | Keep yield blank |
+| `lemon-rice.json` | 1 cup (200 g) raw rice; close 1-cup lemon rice recipes state 3–4 servings | Set servings to 3–4; see source note below |
 | `makhani-gravy.json` | Sauce batch quantities supplied; no finished volume or portions stated | Keep yield blank |
-| `masala-dosa.json` | Batter and potato filling quantities supplied; no dosa count stated | Keep yield blank |
+| `masala-dosa.json` | 2 cups rice, ½ cup urad dal and 4 potatoes; close 2-cup/½-cup masala dosa recipe makes 20 dosas | Set approximate piece yield; see source note below |
 | `neer-dosa.json` | 2 cups raw rice; close 2-cup rice neer dosa recipe makes 18–20 dosas | Set approximate piece yield; see source note below |
 | `plain-rice.json` | Rice-to-water ratio supplied; no portion count stated | Keep yield blank |
 | `pork-vindaloo.json` | Meat quantity supplied; no portion count stated | Keep yield blank |
@@ -46,7 +46,7 @@ The listed ingredient sections and instruction steps were checked for an explici
 
 Do not derive servings from raw rice volume, meat weight, egg count, or generic serving suggestions. Several of these records are sauces, gravies, or flexible formulas, for which a portion count would be especially misleading without a stated finished yield.
 
-The source-backed JSON updates include `kashmiri-pulao.json` (`servings: 4`), `jeera-rice.json` (`servings: 4`), `curd-rice.json` (`servings: 4`), `sambar.json` (`servings: 4`), `tomato-rice.json` (`servings: 4`), `chicken-curry.json` (`servings: 4`), and `tandoori-chicken.json` (`servings: "3–4 servings"`). The other 7 records remain without a yield until a tested batch or a sufficiently close source confirms it.
+The source-backed JSON updates include `kashmiri-pulao.json` (`servings: 4`), `jeera-rice.json` (`servings: 4`), `curd-rice.json` (`servings: 4`), `sambar.json` (`servings: 4`), `tomato-rice.json` (`servings: 4`), `chicken-curry.json` (`servings: 4`), and `tandoori-chicken.json` (`servings: "3–4 servings"`). The other 6 records remain without a yield until a tested batch or a sufficiently close source confirms it.
 
 ## Limits
 
@@ -76,3 +76,6 @@ This is a focused review of missing yield metadata, not independent verification
 
 - **Chicken Tandoori (Simple Yogurt Marinade):** Added `servings: "3–4 servings"`. The current recipe uses a 1.2–1.5 kg whole chicken cut into pieces. Nish Kitchen's tandoori roast chicken uses a 1.2 kg whole chicken and states 5 servings, while Lonumedhu's 1.2 kg Indian-style tandoori roast chicken states 3–4 servings. The conservative 3–4 range matches the close-size source comparison; marinade formulations differ, so this is not a tested yield. Sources: https://nishkitchen.com/tandoori-chicken/ and https://lonumedhu.com/node/1124 .
 - **Neer Dosa:** Added `servings: "About 18–20 dosas"`. The current recipe uses 2 cups raw rice with optional 2 tbsp coconut. Astray Recipes' Neer Dosa uses the same 2 cups rice and reports 18–20 dosas; the source does not include coconut, and the finished count depends on dosa diameter/thickness, so the CMS value is approximate. Source: https://www.astray.com/recipes/?show=Neer+dosa .
+
+
+- **Masala Dosa:** Added `servings: "About 20 masala dosas"`. The current recipe uses 2 cups rice, ½ cup urad dal, and 4 medium potatoes. BeExtraVegant's Masala Dosa recipe uses the same rice/urad ratio and 5 medium potatoes, and states 20 masala dosas. This is a close-scale approximate piece yield; dosa diameter, batter thickness and griddle size affect the final count. Source: https://beextravegant.com/masala-dosa-recipe/ .

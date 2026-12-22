@@ -34,7 +34,7 @@ The ingredient lists and instruction steps were inspected for an explicit finish
 
 Do not infer portions from meat weight, rice volume, egg count, or the number of pita breads. Those quantities are not a reliable substitute for a recipe's intended serving size, especially where the dish may be served as a shared platter or as part of a larger meal.
 
-The source-backed follow-up changed `fattoush-salad.json` (`servings: 4`), `shish-tawook.json` (`servings: 6`), `mansaf.json` (`servings: 8`), `chicken-kabsa.json` (`servings: 8`), and `kofta.json` (`servings: 4`). The other two records remain without a yield until a tested batch or sufficiently close source confirms it.
+The source-backed follow-up also changed `kibbeh.json` (`servings: "About 22 kibbeh"`), `maklouba.json` (`servings: "8 servings (chicken version)"`), and `mandi.json` (`servings: "6–8 servings (chicken version)"`), in addition to Fattoush Salad, Shish Tawook, Mansaf, Chicken Kabsa, and Kofta. The other two records remain without a yield until a tested batch or sufficiently close source confirms it.
 
 ## Limits
 
