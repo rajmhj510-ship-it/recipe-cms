@@ -4,7 +4,7 @@
     "title": "Chicken Thenthuk (Tibetan Hand-Pulled Noodle Soup)",
     "category": "Tibetan",
     "file": "data/tibetan/thenthuk.json",
-    "image": "assets/images/tibetan/thenthuk.jpg",
+    "image": "/cookbook/images/tibetan/thenthuk.jpg",
     "description": "A home-style chicken version of Tibetan thenthuk: irregular pieces of hand-pulled wheat dough are cooked directly in a warming broth with chicken, onion, tomato, daikon, carrot and spinach. Traditional meat versions often use mutton or yak; chicken is a lighter variation.",
     "time": "50 min",
     "difficulty": "Medium"
