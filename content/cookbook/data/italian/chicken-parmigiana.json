@@ -6,7 +6,7 @@
   "time": "1 hr",
   "difficulty": "Medium",
   "servings": "4 servings",
-  "image": "assets/images/italian/chicken-parmigiana.jpg",
+  "image": "/cookbook/images/italian/chicken-parmigiana.jpg",
   "ingredients": [
     {
       "title": "For the Chicken",
