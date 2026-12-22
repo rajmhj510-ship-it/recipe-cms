@@ -6,7 +6,7 @@
   "time": "1 hr",
   "difficulty": "Medium",
   "servings": 4,
-  "image": "assets/images/indian/chicken-chettinad.jpg",
+  "image": "/cookbook/images/indian/chicken-chettinad.jpg",
   "ingredients": [
     {
       "title": "For Chicken Marinade",
