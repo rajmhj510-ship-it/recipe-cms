@@ -5,7 +5,7 @@
   "category": "Indian",
   "time": "1 hr",
   "difficulty": "Medium",
-  "servings": 4,
+  "servings": "4 servings",
   "image": "/cookbook/images/indian/chicken-chettinad.jpg",
   "ingredients": [
     {
@@ -50,7 +50,7 @@
       "title": "Marinate the Chicken",
       "steps": [
         "Mix chicken with turmeric, red chili powder, salt, and lemon juice.",
-        "Keep aside for 20–30 minutes."
+        "Cover and refrigerate for 20–30 minutes."
       ]
     },
     {
