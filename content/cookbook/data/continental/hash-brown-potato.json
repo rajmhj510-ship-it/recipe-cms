@@ -6,7 +6,7 @@
   "time": "35 min",
   "difficulty": "Easy",
   "servings": "4 hash-brown patties",
-  "image": "assets/images/continental/hash-brown-potato.jpg",
+  "image": "/cookbook/images/continental/hash-brown-potato.jpg",
   "ingredients": [
     {
       "title": "For the Hash Browns",
