@@ -5,9 +5,10 @@
     "category": "Thai",
     "file": "data/thai/pad-thai.json",
     "image": "/cookbook/images/thai/pad-thai.jpg",
-    "description": "Thailand's iconic stir-fried rice noodles tossed with shrimp, tofu, eggs, peanuts, and tamarind sauce.",
+    "description": "Thailand's iconic stir-fried rice noodles are tossed with a balanced tamarind, fish sauce, and palm sugar dressing, then combined with shrimp, tofu, egg, bean sprouts, and spring onion. Finish with crushed peanuts, lime, and chilli to taste.",
     "time": "35 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "2 servings"
   },
   {
     "id": 802,
@@ -15,9 +16,10 @@
     "category": "Thai",
     "file": "data/thai/gaeng-garee.json",
     "image": "/cookbook/images/thai/gaeng-garee.jpg",
-    "description": "Mild and creamy Thai yellow curry paste made with aromatic spices and fragrant herbs.",
+    "description": "A fragrant Thai yellow curry paste made with dried red chillies, lemongrass, galangal, shallots, garlic, warm spices, turmeric, and a little shrimp paste. Use it as the flavour base for Thai yellow chicken curry, seafood curry, or vegetable curry.",
     "time": "35 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "About ½ cup curry paste"
   },
   {
     "id": 803,
@@ -25,9 +27,10 @@
     "category": "Thai",
     "file": "data/thai/nam-prik-gaeng-kiew-wan.json",
     "image": "/cookbook/images/thai/nam-prik-gaeng-kiew-wan.jpg",
-    "description": "Traditional Thai green curry paste bursting with fresh herbs, chilies, and aromatic spices.",
+    "description": "A fragrant Thai green curry paste made with fresh green chillies, lemongrass, galangal, coriander root, shallots, garlic, toasted spices, and shrimp paste. Use it as the base for Thai green chicken, seafood, tofu, or vegetable curry.",
     "time": "35 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "About ½ cup curry paste"
   },
   {
     "id": 804,
@@ -35,9 +38,10 @@
     "category": "Thai",
     "file": "data/thai/chicken-satay-with-peanut-sauce.json",
     "image": "/cookbook/images/thai/thai-chicken-satay-with-peanut-sauce.jpg",
-    "description": "Grilled marinated chicken skewers served with a rich, creamy, and flavorful peanut dipping sauce.",
+    "description": "Tender chicken strips are marinated with coconut milk, curry paste, turmeric, and warm spices, threaded onto skewers, and grilled until lightly charred. Serve with a creamy peanut dipping sauce and a refreshing cucumber relish.",
     "time": "45 min, plus 2–4 hr marinating",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 servings"
   },
   {
     "id": 805,
@@ -45,9 +49,10 @@
     "category": "Thai",
     "file": "data/thai/tom-yam-kai.json",
     "image": "/cookbook/images/thai/tom-yam-kai.jpg",
-    "description": "Spicy and sour Thai chicken soup infused with lemongrass, lime leaves, and fresh herbs.",
+    "description": "A bold Thai chicken soup infused with lemongrass, galangal, makrut lime leaves, shallots, and fresh chillies, then seasoned with fish sauce and lime. Add Thai chilli jam and a little evaporated milk for the creamy Nam Khon variation.",
     "time": "35 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 servings"
   },
   {
     "id": 806,
@@ -55,9 +60,10 @@
     "category": "Thai",
     "file": "data/thai/sweet-eggplant-and-oyster-mushroom-stir-fry.json",
     "image": "/cookbook/images/thai/thai-sweet-eggplant-and-oyster-mushroom-stir-fry.jpg",
-    "description": "Tender eggplant and oyster mushrooms stir-fried in a sweet, savory, and aromatic sauce.",
+    "description": "Tender Thai eggplant and oyster mushrooms are stir-fried with garlic, shallot, fresh chilli, and a balanced savoury-sweet sauce, then finished with fragrant Thai basil. Serve hot with steamed jasmine rice.",
     "time": "30 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "3 servings"
   },
   {
     "id": 807,
@@ -65,9 +71,10 @@
     "category": "Thai",
     "file": "data/thai/tom-kha-gai.json",
     "image": "/cookbook/images/thai/tom-kha-gai.jpg",
-    "description": "Creamy coconut chicken soup flavored with galangal, lemongrass, lime leaves, and mushrooms.",
+    "description": "A fragrant Thai soup of chicken, coconut milk, mushrooms, lemongrass, galangal, and makrut lime leaves, balanced with fish sauce and fresh lime. Its creamy, aromatic broth is gently simmered rather than boiled.",
     "time": "35 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 servings"
   },
   {
     "id": 808,
@@ -75,9 +82,10 @@
     "category": "Thai",
     "file": "data/thai/por-pia-tod.json",
     "image": "/cookbook/images/thai/por-pia-tod.jpg",
-    "description": "Crispy deep-fried Thai spring rolls filled with vegetables, glass noodles, and savory seasonings.",
+    "description": "Crisp Thai spring rolls are filled with seasoned pork, glass noodles, cabbage, carrot, bean sprouts, and mushrooms, then fried until golden. Serve with a sweet-sour chilli dipping sauce as a starter or snack.",
     "time": "50 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "20 spring rolls (about 4–5 servings)"
   },
   {
     "id": 811,
