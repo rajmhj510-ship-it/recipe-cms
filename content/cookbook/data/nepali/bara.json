@@ -1,20 +1,20 @@
 {
   "id": 710,
   "title": "Newari Bara (Wo)",
-  "description": "A traditional Newari savoury pancake made from split black-lentil flour, ginger and asafoetida, shaped into thick rounds and cooked on a hot, oiled iron pan.",
+  "description": "A traditional Newari wo (bara): a savoury pancake made from ground black gram, seasoned simply with ginger, asafoetida and salt, then cooked on a lightly oiled griddle. The batter is shaped directly on the pan; it is not kneaded into a dough.",
   "category": "Nepali",
-  "time": "1 hr resting, plus preparation and cooking (not timed)",
+  "time": "About 1 hr 30 min, including 1 hr resting",
   "difficulty": "Medium",
   "image": "nepali/bara.png",
   "ingredients": [
     {
       "title": "For the Bara Batter",
       "items": [
-        "500 g split black lentil flour",
-        "1 tbsp ginger juice or ginger paste",
+        "500 g split black gram (urad dal) flour",
+        "1 tbsp ginger paste",
         "½ tsp asafoetida",
         "Salt, to taste",
-        "Warm water, as needed to make a dough"
+        "Approximately 600–700 ml water, added gradually to make a thick, spoonable batter"
       ]
     },
     {
@@ -26,35 +26,30 @@
   ],
   "instruction": [
     {
-      "title": "Mix and Rest",
+      "title": "Make and Rest the Batter",
       "steps": [
-        "Combine the split black lentil flour, ginger juice or paste, salt and asafoetida in a bowl.",
-        "Gradually add warm water and knead until a smooth, workable dough forms.",
-        "Cover with a wet cloth and leave to rest for 1 hour."
+        "Whisk the black gram flour, ginger paste, asafoetida and salt together in a large bowl.",
+        "Gradually whisk in the water until you have a thick, smooth batter that can be scooped and spread with a spoon. It should hold its shape on the griddle but not be stiff enough to knead or roll.",
+        "Cover and rest for 1 hour. If the batter thickens as it rests, loosen it with a little water and mix until uniform."
       ]
     },
     {
-      "title": "Shape the Bara",
+      "title": "Shape and Cook the Wo",
       "steps": [
-        "Heat an iron pan or griddle and lightly grease it with mustard oil.",
-        "Take a portion of dough weighing approximately 60 g.",
-        "Shape it into a round patty about 3 inches wide and 1 cm thick."
-      ]
-    },
-    {
-      "title": "Cook",
-      "steps": [
-        "Place the patty on the hot, oiled pan.",
-        "Cook until the underside is golden, then turn and cook the other side until golden and cooked through.",
-        "Repeat with the remaining dough, lightly oiling the pan as needed.",
-        "Serve warm."
+        "Heat a flat iron griddle or heavy frying pan over medium-low to medium heat and lightly grease it with mustard oil.",
+        "Spoon a portion of batter onto the pan and spread it gently into a round patty about 8–9 cm wide and 8–10 mm thick. Wet the back of the spoon lightly if the batter sticks.",
+        "Drizzle a little mustard oil around the edge. Cook until the underside is set and golden-brown in patches and the top begins to look dry, about 3–4 minutes.",
+        "Turn carefully and cook the second side until browned and the centre is cooked through, another 2–3 minutes. Reduce the heat if the outside colours before the centre sets.",
+        "Repeat with the remaining batter, lightly greasing the pan between batches. Serve hot."
       ]
     }
   ],
   "chefTips": [
-    "Add warm water gradually so the mixture remains firm enough to shape into patties.",
-    "Keep the patties close to the stated 1 cm thickness so they cook through evenly.",
-    "The traditional recipe suggests serving Bara with Timmure Golbhenda."
+    "The batter should be thick and spoonable, not a kneadable dough. Add water gradually because flour absorption varies.",
+    "Resting helps hydrate the lentil flour; stir the batter again before cooking and adjust with a splash of water if necessary.",
+    "Cook over moderate heat so the centre sets before the outside becomes too dark.",
+    "For a traditional variation, press a shallow well into the centre and cook with an egg or a little minced meat topping, if desired.",
+    "Serve with tomato achar or a Newari-style sesame-tomato accompaniment."
   ],
   "servings": "About 13 baras"
 }
