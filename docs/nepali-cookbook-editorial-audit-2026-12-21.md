@@ -59,3 +59,16 @@ Evidence:
 ## Review status
 
 This is an editorial tracking record for the 10 Nepali recipe files. Source-backed Yomari wording and Jeri timing corrections are committed to the source JSON. The seven missing serving counts remain intentionally blank. This focused review does not certify every culinary, provenance, food-safety, or image-rights dimension for every Nepali recipe.
+
+
+## Additional yield-source cross-check (2026-12-22)
+
+A targeted source search was conducted for the seven missing Nepali yields. It did not justify filling any of the seven fields:
+
+- **Yomari:** The Nepal Tourism Board's *Experience Nepal: Globalizing Nepalese Heritage Cuisine* recipe (p. 72) uses the same principal quantities as this record—600 g rice flour, 1 tsp oil, 100 g molasses, 2 tbsp sesame, 1 tbsp coconut, and 100 g khuwa—but does not state a finished piece count. This is a strong ingredient/method match but supplies no yield: https://trade.ntb.gov.np/wp-content/uploads/2018/05/Experience_Nepal_Globalizing_Nepalese_Heritage_Cuisine_Recipe_Book.pdf
+- **Bara/Wo:** The same Nepal Tourism Board cookbook specifies 500 g split black-lentil flour and approximately 60 g portions, matching the current flour-based method, but does not state the total number of patties. Water is added as needed, so a finished dough weight cannot be calculated from the recipe. A separate Newari recipe source reports about 10 pieces but uses 500 g dry lentils soaked and ground, a materially different preparation; that count is not transferable: https://www.thegundruk.com/bara-wo-the-newari-pancake/
+- **Buff momo:** Published recipes using 500 g meat vary in wrapper quantity, filling ratio, and finished piece size. One contemporary recipe gives a range of 45–55 pieces, but it uses 400 g flour and a different filling formula; another public recipe uses 60 wrappers with 500 g chicken. Neither is a direct match for this buff recipe, so no piece count was copied.
+- **Jeri:** A published Nepali cookbook recipe reports 20 pieces, but the available recipe record does not establish that its batter formulation and piping size match this record. Do not transfer the count without a tested batch or a matching formula.
+- **Chicken Kurkure, Mustang Aloo, and Malpuwa:** The sources found either used materially different formulations or did not state a finished count. The existing Malpuwa serving metadata remains as supplied; no pancake count was inferred.
+
+The seven missing serving values therefore remain intentionally absent. Source links were checked for context only; they do not establish exact yield equivalence unless the ingredient formula and shaping size match.
