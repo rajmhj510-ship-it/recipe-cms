@@ -10,11 +10,11 @@ The listed ingredient sections and instruction steps were checked for an explici
 | Recipe file | Editorial observation | Decision |
 | --- | --- | --- |
 | `brown-gravy.json` | Sauce base; no finished volume or portion count stated | Keep yield blank |
-| `chicken-65.json` | Chicken quantity supplied; no finished piece count or servings | Keep yield blank |
+| `chicken-65.json` | 600 g boneless chicken; close 500 g Chicken 65 recipes state 4 servings | Set servings to 4; see source note below |
 | `chicken-curry.json` | 1 kg chicken with yogurt, onions, tomatoes and spices; close 1 kg chicken curry recipes state 4 servings | Set servings to 4; see source note below |
 | `chicken-shahi-korma.json` | No explicit finished portions in the method | Keep yield blank |
 | `chicken-tandoori.json` | Whole chicken is cut into pieces, but no serving count is stated | Keep yield blank |
-| `chicken-vindaloo.json` | No explicit finished portions in the method | Keep yield blank |
+| `chicken-vindaloo.json` | 1 kg bone-in chicken; close Goan vindaloo recipes with 1 kg chicken state 4–6 servings | Set servings to 4–6; see source note below |
 | `curd-rice.json` | 1 cup raw rice with 2 cups curd and optional milk; a close 1-cup rice curd-rice recipe states 4 servings | Set servings to 4; see source note below |
 | `fish-curry.json` | No explicit finished portions in the method | Keep yield blank |
 | `jeera-rice.json` | 1 cup basmati rice and 1½–1¾ cups water; a close 1-cup basmati jeera-rice recipe states 4 servings | Set servings to 4; see source note below |
@@ -46,7 +46,7 @@ The listed ingredient sections and instruction steps were checked for an explici
 
 Do not derive servings from raw rice volume, meat weight, egg count, or generic serving suggestions. Several of these records are sauces, gravies, or flexible formulas, for which a portion count would be especially misleading without a stated finished yield.
 
-The source-backed JSON updates include `kashmiri-pulao.json` (`servings: 4`), `jeera-rice.json` (`servings: 4`), `curd-rice.json` (`servings: 4`), `sambar.json` (`servings: 4`), `tomato-rice.json` (`servings: 4`), `chicken-curry.json` (`servings: 4`), and `tandoori-chicken.json` (`servings: "3–4 servings"`). The other 14 records remain without a yield until a tested batch or a sufficiently close source confirms it.
+The source-backed JSON updates include `kashmiri-pulao.json` (`servings: 4`), `jeera-rice.json` (`servings: 4`), `curd-rice.json` (`servings: 4`), `sambar.json` (`servings: 4`), `tomato-rice.json` (`servings: 4`), `chicken-curry.json` (`servings: 4`), and `tandoori-chicken.json` (`servings: "3–4 servings"`). The other 12 records remain without a yield until a tested batch or a sufficiently close source confirms it.
 
 ## Limits
 
@@ -57,3 +57,9 @@ This is a focused review of missing yield metadata, not independent verification
 
 - **Chicken Curry:** The current recipe uses 1 kg chicken with yogurt, onions, tomatoes, ginger-garlic and a conventional Indian spice base. Chef Kunal Kapur's Indian chicken curry uses 1 kg curry-cut chicken and states 4 servings, with closely comparable onion, yogurt, tomato and spice components. Added `servings: 4`; sauce and marinade ratios differ, so this is a close-scale serving estimate rather than a tested yield. Source: https://www.chefkunalkapur.com/recipe/sunday-special-chicken-curry-recipe-homemade-chicken-gravy-kunal-kapur-recipes/ .
 - **Tandoori Chicken (Two-Stage Marinade):** The current recipe uses a 1.2–1.5 kg whole chicken cut into 8–10 pieces. Nish Kitchen's tandoori roast chicken uses a 1.2 kg whole chicken and states 5 servings; Lonumedhu's Indian-style tandoori roast chicken uses 1.2 kg and states 3–4 servings. Added `servings: "3–4 servings"` as a conservative range across close-size whole-chicken recipes; marinade formulations differ and this is not a tested yield. Sources: https://nishkitchen.com/tandoori-chicken/ and https://lonumedhu.com/node/1124 .
+
+
+## Additional source-backed yield additions (2026-12-22)
+
+- **Chicken 65:** The current recipe uses 600 g boneless chicken thighs. Samsung's Chicken 65 recipe uses 500 g boneless chicken and states 4 servings; additional 500 g recipes from MAGGI and Times Food also give 4–5 servings. Added `servings: 4` as a conservative close-scale estimate for the slightly larger 600 g batch; coating and tempering formulations differ, so this is not a tested yield. Sources: https://images.samsung.com/is/content/samsung/p5/in/microsite/microwave/Recipes_CookBook.pdf#page=27 , https://www.maggi.in/en/recipes/chicken-65/ , and https://recipes.timesofindia.com/recipes/chicken-65/amp_recipeshow/53683545.cms .
+- **Chicken Vindaloo:** The current recipe uses 1 kg bone-in, skinless chicken with vinegar, onions, tomatoes and whole spices. ItsGoa's Goan Chicken Vindaloo uses 1 kg bone-in chicken and states 4 servings; The Curry Guy's Goan vindaloo also uses 1 kg bone-in chicken and states 4–6 servings. Added `servings: "4–6 servings"` as a close-scale range; the current tomato/spice and coconut options differ, so this is not a tested yield. Sources: https://itsgoa.com/food/goan-chicken-vindaloo-greatcurryrecipes and https://greatcurryrecipes.net/2023/06/21/goan-chicken-vindaloo/ .
