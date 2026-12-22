@@ -18,7 +18,8 @@
     "image": "/cookbook/images/chinese/kung-pao-chicken.jpg",
     "time": "35 min",
     "difficulty": "Medium",
-    "description": "Kung Pao Chicken is a classic Sichuan dish featuring tender diced chicken tossed with dried red chilies, fragrant Sichuan peppercorns, roasted peanuts, and scallions in a glossy sweet, savory, and tangy sauce. High-heat wok cooking creates an aromatic, smoky finish characteristic of professional restaurant-style preparation."
+    "description": "Kung Pao Chicken is a classic Sichuan dish featuring tender diced chicken tossed with dried red chilies, fragrant Sichuan peppercorns, roasted peanuts, and scallions in a glossy sweet, savory, and tangy sauce. High-heat wok cooking creates an aromatic, smoky finish characteristic of professional restaurant-style preparation.",
+    "servings": "4 servings"
   },
   {
     "id": 203,
@@ -28,7 +29,8 @@
     "image": "/cookbook/images/chinese/chili-oil.jpg",
     "time": "35 min",
     "difficulty": "Easy",
-    "description": "A fragrant Chinese chili oil made by infusing neutral oil with Sichuan peppercorns, star anise, cinnamon, garlic, ginger and shallot, then pouring it over crushed chili flakes. Use a little at a time to add warmth and aroma to noodles, dumplings and stir-fries; refrigerate promptly."
+    "description": "A fragrant Chinese chili oil made by infusing neutral oil with Sichuan peppercorns, star anise, cinnamon, garlic, ginger and shallot, then pouring it over crushed chili flakes. Use a little at a time to add warmth and aroma to noodles, dumplings and stir-fries; refrigerate promptly.",
+    "servings": "about 1 cup"
   },
   {
     "id": 204,
@@ -38,7 +40,8 @@
     "image": "/cookbook/images/chinese/mala-chili-oil.jpg",
     "time": "30 min",
     "difficulty": "Medium",
-    "description": "A Sichuan-style mala chili oil infused with toasted Sichuan peppercorns, star anise, cinnamon, bay leaves, garlic, ginger and shallot. The combination of chili heat and numbing pepper aroma makes it a flavorful finishing oil for noodles, dumplings and hot dishes; refrigerate promptly."
+    "description": "A Sichuan-style mala chili oil infused with toasted Sichuan peppercorns, star anise, cinnamon, bay leaves, garlic, ginger and shallot. The combination of chili heat and numbing pepper aroma makes it a flavorful finishing oil for noodles, dumplings and hot dishes; refrigerate promptly.",
+    "servings": "about 1 cup"
   },
   {
     "id": 205,
@@ -48,7 +51,8 @@
     "image": "/cookbook/images/chinese/hot-chili-sauce.jpg",
     "time": "30 min",
     "difficulty": "Medium",
-    "description": "A bold Chinese chili sauce built from dried and fresh red chilies, garlic, ginger, scallions, fermented black beans and Pixian doubanjiang. Shaoxing wine, soy, Sichuan pepper and a touch of sugar create a deep, savory heat; refrigerate promptly after cooling."
+    "description": "A bold Chinese chili sauce built from dried and fresh red chilies, garlic, ginger, scallions, fermented black beans and Pixian doubanjiang. Shaoxing wine, soy, Sichuan pepper and a touch of sugar create a deep, savory heat; refrigerate promptly after cooling.",
+    "servings": "about 1½ cups"
   },
   {
     "id": 206,
@@ -58,7 +62,8 @@
     "image": "/cookbook/images/chinese/hot-garlic-sauce.jpg",
     "time": "20 min",
     "difficulty": "Easy",
-    "description": "A quick, punchy garlic-chili sauce made by gently cooking fresh garlic and red chilies in oil, then simmering them with soy, vinegar and stock. A little cornstarch gives it a light coating consistency for stir-fries, noodles and dipping."
+    "description": "A quick, punchy garlic-chili sauce made by gently cooking fresh garlic and red chilies in oil, then simmering them with soy, vinegar and stock. A little cornstarch gives it a light coating consistency for stir-fries, noodles and dipping.",
+    "servings": "about 1 cup (240 ml)"
   },
   {
     "id": 207,
@@ -68,7 +73,8 @@
     "image": "/cookbook/images/chinese/sichuan-chicken-chili.jpg",
     "time": "30–40 min",
     "difficulty": "Medium",
-    "description": "Sichuan chicken chili features bite-sized chicken pieces fried until crisp, then tossed with dried red chilies, Sichuan peppercorns, garlic, ginger and scallion. The result is fragrant, spicy and gently numbing, with optional peanuts or sesame for garnish."
+    "description": "Sichuan chicken chili features bite-sized chicken pieces fried until crisp, then tossed with dried red chilies, Sichuan peppercorns, garlic, ginger and scallion. The result is fragrant, spicy and gently numbing, with optional peanuts or sesame for garnish.",
+    "servings": "2 servings"
   },
   {
     "id": 209,
@@ -78,7 +84,8 @@
     "image": "/cookbook/images/chinese/mantou.jpg",
     "time": "2 hr 30 min",
     "difficulty": "Medium",
-    "description": "Mantou are soft, lightly sweet Chinese steamed wheat buns made from a simple yeast-raised dough. These plain, fluffy buns are steamed until tender and can be served warm on their own or alongside savory dishes."
+    "description": "Mantou are soft, lightly sweet Chinese steamed wheat buns made from a simple yeast-raised dough. These plain, fluffy buns are steamed until tender and can be served warm on their own or alongside savory dishes.",
+    "servings": "12 buns"
   },
   {
     "id": 210,
