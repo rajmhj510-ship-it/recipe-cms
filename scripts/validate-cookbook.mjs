@@ -49,7 +49,7 @@ function validateImage(image, file) {
     relative = image.slice("/cookbook/images/".length);
   } else if (label.includes("/data/nepali/")) {
     // Nepali records are deliberately migrated in the second audit phase.
-    relative = image.replace(/^\\/+/, "");
+    relative = image;
   } else {
     errors.push(`${label}: image path must use the canonical "/cookbook/images/..." URL (${image})`);
     return;
