@@ -6,7 +6,7 @@
   "time": "Prep: 30 min | Cook: 40 min",
   "difficulty": "Medium",
   "servings": "4 servings",
-  "image": "assets/images/indian/special-fish-curry.jpg",
+  "image": "/cookbook/images/indian/special-fish-curry.jpg",
   "ingredients": [
     {
       "title": "For the Fish Marinade",
