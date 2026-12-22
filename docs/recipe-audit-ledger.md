@@ -644,3 +644,19 @@ There are 208 legacy database rows with no `githubId`. A read-only comparison of
 A field-by-field dry run of the five revised recipes found content differences in all five records (database row IDs 23, 61, 100, 303 and 358). Differences include recipe titles, descriptions, ingredient and method sections, serving suggestions, chef tips and yield metadata. Images, image paths, prep/cook timing, difficulty, slugs, featured flags and favorite flags were intentionally excluded from synchronization. The planner is read-only, uses exact source IDs for recipe matching, reports slug candidates only for manual review, and has no automatic apply mode.
 
 No production database writes were performed. A future content update must preserve editor-owned fields, resolve the 42 identity conflicts and legacy candidates separately, and be tested against an isolated database branch before any production application.
+
+
+## Production database identity and repeated-title review (2026-12-22)
+
+A read-only comparison of the current 365 GitHub source records against the 428 production `Recipe` rows found that source IDs alone are not a safe identity key: 77 rows have a `githubId` whose source title disagrees with the database title. The title-based cross-check found 346 database rows with a unique exact normalized-title candidate, 82 without one, 316 source records with one database title match, and 15 source titles matching multiple database rows. There are 20 repeated-title pairs in the database. These are candidate relationships, not permission to merge or rewrite records.
+
+A deeper read-only content comparison of all 20 repeated-title pairs found:
+
+- All 20 pairs currently point to the same `image` and `imagePath` values. This is a database reference comparison only; it does not re-count repository image files. The existing one-time image inventory remains **386 unique recipe-image paths**.
+- Seven pairs have identical ordered ingredient-item text and identical ordered instruction-step text: Buff Steamed Mo:Mo (143/356), Fish-Flavored Eggplant (31/167), Hot Chili Sauce (33/173), Jhol Mo:Mo (146/357), White Gravy (135/311), İskender Kebab (157/372), and Künefe (158/373). Their other recipe metadata is not fully identical, so even these should not be auto-merged.
+- Thirteen pairs differ in ingredient and/or instruction text. Examples include Béchamel Sauce (186/379), Chicken à la Kiev (191/380), Chicken à la King (192/381), French Onion Soup (221/383), Niçoise Salad (245/390), and Velouté Sauce (271/400). These are not safe duplicate-delete candidates.
+- Creation/update timestamps show several second rows created later (notably IDs 379–400 on 2026-12-18), but chronology alone does not establish which row is canonical. Both records must be retained until their provenance, editorial changes, admin flags, and usage are checked.
+
+**Decision:** no production writes, ID reassignment, merge, or deletion. Do not use title-only, slug-only, or `githubId`-only matching to synchronize content. Reconcile identity using cuisine + source filename + normalized slug + title + ingredient/method fingerprints, then review any differences and references before a separately approved migration. The five earlier sample content-sync candidates must also be revalidated against this identity evidence before any write is proposed.
+
+The latest GitHub `main` quality workflow for commit `c086cd47be3d380153e51a5d20f1ef717ec5a8aa` (run #2570) completed successfully. This does not validate or mutate production database data.
