@@ -6,7 +6,7 @@
   "time": "2 hr 30 min",
   "difficulty": "Medium",
   "servings": 6,
-  "image": "assets/images/indian/gulab-jamun.jpg",
+  "image": "/cookbook/images/indian/gulab-jamun.jpg",
   "ingredients": [
     {
       "title": "For the Gulab Jamun",
