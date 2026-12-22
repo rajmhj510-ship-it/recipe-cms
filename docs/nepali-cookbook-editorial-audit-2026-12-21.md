@@ -28,7 +28,7 @@ Reviewed all 10 Nepali recipe records (IDs 701–710), including ingredient sect
 | 705 | Lal Mohan | 12 | Method divides the dough into 12 equal portions. |
 | 706 | Malpuwa | 6 | Serving count is supplied; method does not specify an exact pancake count. |
 | 707 | Jeri | 6–8 servings | Close-scale estimate from a published 500 g flour jalebi recipe stating 6–8 servings; the batter and syrup formulations differ, so this is not a tested yield. |
-| 708 | Authentic Nepali Mustang Aloo | Missing | Ingredients specify 800 g potatoes; no sufficiently close source yield found. |
+| 708 | Mustang-Style Aloo (Spiced Potatoes) | Missing | Ingredients specify 800 g potatoes; no sufficiently close source yield found. |
 | 709 | Traditional Newari Yomari | About 21 yomari | Scaled estimate based on a published 1 kg rice-flour recipe; not a tested batch count. |
 | 710 | Newari Bara (Wo) | About 13 baras | Approximate piece yield from a closely matching 500 g flour recipe. |
 
@@ -56,7 +56,7 @@ Evidence:
 
 ## Review status
 
-This is an editorial tracking record for the 10 Nepali recipe files. Source-backed Yomari wording and Jeri timing corrections are committed to the source JSON. This earlier cross-check predates the source-backed follow-up below; the current unresolved count is four. This focused review does not certify every culinary, provenance, food-safety, or image-rights dimension for every Nepali recipe.
+This is an editorial tracking record for the 10 Nepali recipe files. Source-backed Yomari wording and Jeri timing corrections are committed to the source JSON. This earlier cross-check predates the source-backed follow-ups below; four yields remained unresolved at that stage. This focused review does not certify every culinary, provenance, food-safety, or image-rights dimension for every Nepali recipe.
 
 
 ## Additional yield-source cross-check (2026-12-22)
@@ -104,3 +104,8 @@ This earlier cross-check predates the source-backed follow-up below; the current
 ## Additional source-backed yield follow-up (2026-12-22)
 
 - **Chicken Kurkure (Breadcrumb-Coated):** Added `servings: "2–3 servings"`. The current appetizer uses 250 g boneless chicken with flour, cornflour and breadcrumbs. Tasted Recipes' Crispy Chicken Fingers uses 250 g chicken strips and a flour/breadcrumb coating and states 2–3 servings. The seasoning and marinade differ, so this is a close-scale appetizer estimate, not a tested yield or authenticity reference. Source: https://tastedrecipes.com/recipe/crispy-chicken-fingers/ .
+
+
+## Current Nepali yield status (2026-12-22)
+
+Nine of the ten Nepali recipes now have serving or piece-yield metadata. `mustang-aloo.json` remains intentionally blank because the reviewed sources do not establish a reliable serving count for this particular version. This is the only unresolved Nepali yield; it should remain blank until a tested batch or close formula match supports a value.
