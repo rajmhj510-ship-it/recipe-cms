@@ -66,7 +66,7 @@
   },
   {
     "id": 407,
-    "title": "White Gravy",
+    "title": "White Gravy (Shahi/Korma Base)",
     "category": "Indian",
     "file": "data/indian/white-gravy.json",
     "image": "/cookbook/images/indian/white-gravy.jpg",
@@ -418,7 +418,7 @@
   },
   {
     "id": 439,
-    "title": "Badam Barfi",
+    "title": "Badam Barfi (Almond Fudge)",
     "category": "Indian",
     "file": "data/indian/badam-barfi.json",
     "image": "/cookbook/images/indian/badam-barfi.jpg",
@@ -440,7 +440,7 @@
   },
   {
     "id": 441,
-    "title": "Kaju Katli",
+    "title": "Kaju Katli (Cashew Fudge)",
     "category": "Indian",
     "file": "data/indian/kaju-katli.json",
     "image": "/cookbook/images/indian/kajukatli.jpg",
@@ -462,7 +462,7 @@
   },
   {
     "id": 443,
-    "title": "Kalakand",
+    "title": "Kalakand (Milk Cake)",
     "category": "Indian",
     "file": "data/indian/kalakand.json",
     "image": "/cookbook/images/indian/kalakand.jpg",
@@ -484,7 +484,7 @@
   },
   {
     "id": 445,
-    "title": "Kopra Paak",
+    "title": "Kopra Paak (Coconut Burfi)",
     "category": "Indian",
     "file": "data/indian/kopra-paak.json",
     "image": "/cookbook/images/indian/kopra-paak.jpg",
@@ -572,7 +572,7 @@
   },
   {
     "id": 453,
-    "title": "Kheer",
+    "title": "Kheer (Rice Pudding)",
     "category": "Indian",
     "file": "data/indian/kheer.json",
     "image": "/cookbook/images/indian/kheer.jpg",
@@ -792,7 +792,7 @@
   },
   {
     "id": 473,
-    "title": "Aloo Dum (Spicy Potato Curry)",
+    "title": "Aloo Dum",
     "category": "Indian",
     "file": "data/indian/aloo-dum.json",
     "image": "/cookbook/images/indian/aloo-dum.jpg",
@@ -814,7 +814,7 @@
   },
   {
     "id": 475,
-    "title": "Baingan Bharta (Smoky Mashed Eggplant)",
+    "title": "Baingan Bharta",
     "category": "Indian",
     "file": "data/indian/baingan-bharta.json",
     "image": "/cookbook/images/indian/baingan-bharta.jpg",
@@ -825,7 +825,7 @@
   },
   {
     "id": 476,
-    "title": "Gobi Masala (Cauliflower Masala)",
+    "title": "Gobi Masala",
     "category": "Indian",
     "file": "data/indian/gobi-masala.json",
     "image": "/cookbook/images/indian/gobi-masala.jpg",
@@ -836,7 +836,7 @@
   },
   {
     "id": 477,
-    "title": "Aloo Gobi (Potato & Cauliflower Curry)",
+    "title": "Aloo Gobi",
     "category": "Indian",
     "file": "data/indian/aloo-gobi.json",
     "image": "/cookbook/images/indian/aloo-gobi.jpg",
@@ -1027,7 +1027,7 @@
   },
   {
     "id": 495,
-    "title": "Chicken 65",
+    "title": "Chicken 65 (Crispy, Juicy, Authentic)",
     "category": "Indian",
     "file": "data/indian/chicken-65.json",
     "image": "/cookbook/images/indian/chicken-65.jpg",
@@ -1285,7 +1285,7 @@
   },
   {
     "id": 519,
-    "title": "Yellow Gravy",
+    "title": "Yellow Gravy (Yogurt-Besan Gravy)",
     "category": "Indian",
     "file": "data/indian/yellow-gravy.json",
     "image": "/cookbook/images/indian/yellow-gravy.jpg",
@@ -1318,7 +1318,7 @@
   },
   {
     "id": 523,
-    "title": "Advanced Kitchen King Masala",
+    "title": "Homemade Kitchen King Masala",
     "category": "Indian",
     "file": "data/indian/advanced-kitchen-king-masala.json",
     "image": "/cookbook/images/indian/advanced-kitchen-king-masala.jpg",
