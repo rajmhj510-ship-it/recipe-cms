@@ -334,13 +334,13 @@
   },
   {
     "id": 236,
-    "title": "Crispy Fried Lettuce",
+    "title": "Chinese Stir-Fried Lettuce with Garlic",
     "category": "Chinese",
     "file": "data/chinese/crispy-fried-lettuce.json",
     "image": "assets/images/chinese/crispy-fried-lettuce.jpg",
-    "time": "20 min",
-    "difficulty": "Medium",
-    "description": "Crispy Fried Lettuce is a delicate Chinese-style appetizer featuring fresh romaine or iceberg lettuce lightly coated in seasoned cornstarch and quickly deep-fried until crisp on the outside while remaining tender inside. A fragrant garlic and chili finish, with optional soy, oyster sauce, and sesame oil, adds savory depth without overpowering the fresh character of the lettuce."
+    "time": "15 min",
+    "difficulty": "Easy",
+    "description": "A quick Chinese vegetable side made by flash-stir-frying crisp romaine or cos lettuce with garlic in a very hot wok. A restrained seasoning of salt or oyster sauce lets the lettuce stay bright, tender-crisp and fresh; it is cooked in minutes, not battered or deep-fried."
   },
   {
     "id": 237,

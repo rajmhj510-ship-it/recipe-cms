@@ -681,13 +681,13 @@
   },
   {
     "id": 463,
-    "title": "Fried Green Chili",
+    "title": "Jodhpuri Mirchi Vada (Stuffed Green Chili Fritters)",
     "category": "Indian",
     "file": "data/indian/fried-green-chili.json",
     "image": "assets/images/indian/fried-green-chili.jpg",
-    "time": "40 min",
+    "time": "Prep: 30 min | Cooking: 20–25 min",
     "difficulty": "Medium",
-    "description": "Stuffed fried green chilies are a crisp Indian snack made by filling mild long chilies with a savoury mixture, dipping them in gram-flour batter and frying until golden. Choose mild bajji chilies, remove the seeds if you prefer less heat, and let the filling cool before stuffing.",
+    "description": "A classic Rajasthani street snack from Jodhpur: large mild green chilies are slit, filled with tangy spiced potato masala, coated in seasoned gram-flour batter and fried until crisp and golden. Serve hot with green and tamarind chutneys.",
     "servings": 4
   },
   {
@@ -1057,13 +1057,13 @@
   },
   {
     "id": 498,
-    "title": "Mutton Rogan Josh",
+    "title": "Kashmiri Rogan Josh (Pandit Style)",
     "category": "Indian",
     "file": "data/indian/mutton-rogan-josh.json",
     "image": "assets/images/indian/mutton-rogan-josh.jpg",
-    "time": "1.5 hr",
+    "time": "Prep: 20 min | Cooking: 1 hr 45 min–2 hr 15 min",
     "difficulty": "Medium",
-    "description": "Rogan Josh is a signature dish of Kashmiri cuisine, celebrated for its deep red hue, aromatic spices, and rich flavor. Traditionally slow-cooked, it balances tender mutton with layers of spices and yogurt for a velvety, luxurious curry.",
+    "description": "A Kashmiri Pandit-style rogan josh: bone-in mutton gently braised in mustard oil with Kashmiri chilli, fennel, dry ginger, yogurt and whole spices. This version deliberately omits onion, garlic and tomato; it is distinct from restaurant adaptations that use browned onion paste.",
     "servings": "4–6 servings"
   },
   {
