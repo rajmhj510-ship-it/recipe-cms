@@ -1,7 +1,7 @@
 {
   "id": 2001,
   "title": "Churros",
-  "description": "Churros are a classic Spanish-style fried pastry known for their deeply crisp ridged exterior, tender and lightly airy center, delicate cinnamon-sugar coating, and rich chocolate dipping sauce. The professional texture comes from properly cooked choux-style dough, controlled egg incorporation, a large star nozzle, and frying at a precise temperature.",
+  "description": "Traditional Spanish-style churros made from a simple flour-and-water dough, piped into ridged lengths and fried until crisp and golden. They are coated in sugar and served with a thick dark chocolate dipping sauce.",
   "category": "Spanish",
   "time": "60 min",
   "difficulty": "Medium",
@@ -12,15 +12,8 @@
       "title": "For the Churros Dough",
       "items": [
         "250 ml water",
-        "60 ml whole milk",
-        "50 g unsalted butter",
-        "15 g neutral cooking oil",
-        "15 g granulated sugar",
-        "3 g fine sea salt",
-        "150 g maida (all-purpose flour)",
-        "100 g beaten whole eggs (approximately 2 large eggs)",
-        "1 tsp vanilla extract",
-        "½ orange, finely grated zest (optional)"
+        "250 g all-purpose flour",
+        "5 g fine sea salt"
       ]
     },
     {
@@ -30,11 +23,10 @@
       ]
     },
     {
-      "title": "For the Cinnamon Sugar",
+      "title": "For the Sugar Coating",
       "items": [
-        "150 g superfine granulated sugar",
-        "5 g ground cinnamon",
-        "1 g fine sea salt"
+        "100 g granulated sugar",
+        "½ tsp ground cinnamon, optional"
       ]
     },
     {
@@ -51,82 +43,58 @@
   ],
   "instruction": [
     {
-      "title": "Preparing the Churros Dough",
+      "title": "Prepare the Churros Dough",
       "steps": [
-        "Combine water, whole milk, butter, neutral oil, sugar, and salt in a heavy-bottomed saucepan.",
-        "Heat over medium heat until the mixture reaches a full simmer and the butter has completely melted.",
-        "Remove the saucepan from the heat and immediately add all of the sifted flour at once.",
-        "Stir vigorously with a wooden spoon or heatproof spatula until no dry flour remains and a smooth dough forms.",
-        "Return the saucepan to medium-low heat and cook the dough for approximately 1½–2 minutes, stirring continuously.",
-        "Continue cooking until the dough pulls away cleanly from the sides of the pan and a thin film forms on the bottom.",
-        "Do not skip this drying stage, as excess moisture can produce greasy or poorly structured churros."
+        "Bring the water and salt to a full boil in a saucepan.",
+        "Place the flour in a heatproof mixing bowl. Pour the boiling water over the flour all at once.",
+        "Stir vigorously with a sturdy wooden spoon until no dry flour remains and a firm, smooth dough forms. The dough should be thick and cohesive, not pourable.",
+        "Cover and rest for 5–10 minutes until cool enough to handle safely but still warm and pliable. Do not add eggs or milk; traditional Spanish churros use a simple flour-and-water dough."
       ]
     },
     {
-      "title": "Incorporating the Eggs",
+      "title": "Pipe and Shape",
       "steps": [
-        "Transfer the hot dough to the bowl of a stand mixer fitted with the paddle attachment.",
-        "Mix on low speed for 2–3 minutes to release excess steam and allow the dough to cool slightly.",
-        "Gradually add the beaten eggs in several additions, mixing thoroughly after each addition.",
-        "Add vanilla extract and optional finely grated orange zest.",
-        "Continue mixing until the dough becomes smooth, glossy, and homogeneous.",
-        "The finished dough should be firm enough to retain the shape of a star nozzle and should fall slowly from the paddle in a thick ribbon.",
-        "Do not add all the egg automatically if the dough has already reached the correct consistency; the exact absorption can vary slightly with flour and egg size."
+        "Fit a strong piping bag with a large star nozzle, approximately 10–12 mm wide.",
+        "Transfer the warm dough to the piping bag and press out any large air pockets.",
+        "Pipe uniform 10–12 cm lengths onto small parchment squares, keeping the dough and parchment away from the hot oil until ready to fry.",
+        "Lower each parchment square carefully into the oil using tongs. Once the churro releases, lift the parchment out with tongs. Never pipe dough directly over hot oil.",
+        "Avoid making the churros excessively thick, as the centre may remain undercooked before the exterior becomes crisp."
       ]
     },
     {
-      "title": "Piping and Shaping",
+      "title": "Fry the Churros",
       "steps": [
-        "Transfer the churros dough into a strong piping bag fitted with a large closed-star nozzle approximately 12–15 mm in diameter.",
-        "Pipe the dough onto small parchment squares in uniform 12–14 cm lengths. Keep the dough and parchment away from the hot oil until ready to fry.",
-        "For consistent restaurant presentation, pipe uniform lengths and thicknesses.",
-        "Lower each parchment square carefully into the hot oil using tongs. Once the churro releases, lift the parchment out with tongs; never pipe dough directly over hot oil.",
-        "Avoid making the churros excessively thick, as the center may remain undercooked before the exterior becomes properly crisp."
-      ]
-    },
-    {
-      "title": "Frying the Churros",
-      "steps": [
-        "Heat the frying oil to approximately 175–180°C in a deep, heavy-bottomed pan or commercial fryer. Do not fill the pan more than halfway, and leave ample headroom for bubbling.",
-        "Carefully place the churros into the hot oil without overcrowding the frying vessel.",
-        "Fry in small batches so the oil temperature remains stable.",
-        "Fry for approximately 3–4 minutes, turning the churros occasionally for even browning.",
-        "Maintain the oil close to 175°C throughout frying. Avoid allowing the temperature to remain significantly below 170°C, as the churros may absorb excess oil.",
-        "Avoid temperatures above approximately 185°C, as the exterior can brown too quickly while the interior remains undercooked.",
-        "Continue frying until the churros are deeply golden, crisp, and visibly ridged.",
+        "Heat the frying oil to 175–180°C (350–355°F) in a deep, heavy-bottomed pan or commercial fryer. Do not fill the pan more than halfway.",
+        "Fry in small batches, turning as needed, for about 3–4 minutes until deeply golden, crisp, and cooked through.",
+        "Keep the oil temperature steady; avoid overcrowding, which can lower the temperature and make the churros greasy.",
         "Remove with a spider or slotted utensil and drain briefly on a wire rack."
       ]
     },
     {
-      "title": "Cinnamon Sugar Coating",
+      "title": "Coat with Sugar",
       "steps": [
-        "Combine superfine sugar, ground cinnamon, and a small pinch of sea salt in a wide bowl or tray.",
-        "While the churros are still hot, transfer them directly into the cinnamon-sugar mixture.",
-        "Roll gently until the entire surface is evenly coated.",
-        "Shake off excess sugar and place the churros on a wire rack or serving tray.",
-        "For the best texture, serve the churros within a few minutes of frying."
+        "Combine the granulated sugar and optional cinnamon in a wide bowl or tray.",
+        "While the churros are still hot, roll them gently in the sugar mixture until evenly coated.",
+        "Shake off excess sugar and place on a wire rack. Serve soon after frying for the best crisp texture."
       ]
     },
     {
-      "title": "Preparing the Chocolate Sauce",
+      "title": "Prepare the Chocolate Sauce",
       "steps": [
         "Finely chop the dark chocolate and place it in a heatproof bowl.",
-        "Combine heavy cream and glucose syrup or honey in a saucepan.",
+        "Combine the heavy cream and glucose syrup or honey in a saucepan.",
         "Heat until the cream reaches a gentle simmer without allowing it to boil aggressively.",
-        "Pour the hot cream mixture over the chopped chocolate and allow it to stand for approximately 1 minute.",
-        "Whisk slowly from the center outward until the chocolate and cream form a smooth, glossy emulsion.",
-        "Add butter, vanilla, and sea salt and whisk until completely incorporated.",
-        "Keep the sauce warm at approximately 40–45°C for service."
+        "Pour the hot cream mixture over the chopped chocolate and let stand for about 1 minute.",
+        "Whisk slowly from the centre outward until smooth and glossy.",
+        "Whisk in the butter, vanilla, and sea salt until fully incorporated. Keep warm for serving."
       ]
     },
     {
-      "title": "Restaurant-Style Finishing",
+      "title": "Serve",
       "steps": [
-        "Arrange 3–4 freshly fried churros on a warm dessert plate.",
-        "Serve with warm dark chocolate dipping sauce in a small ramekin or sauce vessel.",
-        "For a premium presentation, add a small spoonful of dulce de leche or salted caramel.",
-        "Optional: garnish with finely grated orange zest, a light dusting of cinnamon, or a few flakes of sea salt.",
-        "Serve immediately while the churros are crisp and the chocolate sauce remains warm."
+        "Arrange the freshly fried churros on a serving plate.",
+        "Serve with warm dark chocolate dipping sauce in a small bowl.",
+        "Serve immediately while the churros are crisp and the chocolate sauce is warm."
       ]
     }
   ],
@@ -142,21 +110,13 @@
     ]
   },
   "chefTips": [
-    "Cook the flour mixture on the stovetop before adding the eggs. Properly drying the dough is essential for a crisp exterior and stable interior.",
-    "Do not add the eggs while the dough is extremely hot, as excessive heat can partially cook the eggs and produce an uneven dough.",
-    "Add the eggs gradually. The exact amount absorbed can vary depending on flour, egg size, and how thoroughly the dough was dried.",
-    "Use a large closed-star nozzle. The ridges increase the surface area, creating the characteristic crisp texture and allowing the churros to cook more evenly.",
-    "Do not use a small round nozzle for professional churros, as the resulting smooth surface will not provide the same crisp ridged texture.",
-    "Maintain frying oil at approximately 175–180°C. Temperature control is one of the most important factors in achieving a crisp, non-greasy churro.",
-    "Avoid overcrowding the fryer, as adding too many churros at once can cause a significant temperature drop and increase oil absorption.",
-    "Use a wire rack rather than placing the churros directly on paper towels for an extended period. A rack allows steam to escape and helps preserve the crisp crust.",
-    "Coat the churros in cinnamon sugar immediately after frying while the surface is still hot and slightly oily so the sugar adheres evenly.",
-    "For a refined flavor profile, add a small amount of orange zest to the dough or cinnamon sugar.",
-    "Use good-quality dark chocolate with approximately 60–70% cocoa for a balanced sauce that is rich without becoming excessively sweet.",
-    "For an especially glossy chocolate sauce, whisk the butter into the finished ganache at the end rather than boiling it with the cream.",
-    "The finished churro should have a deeply golden, crisp, ridged exterior and a tender, lightly airy interior without being doughy or greasy.",
-    "For commercial or restaurant production, standardize the piped length and dough weight so frying time and portion size remain consistent.",
-    "Churros are at their peak immediately after frying; avoid holding them for long periods before service.",
-    "For a premium restaurant version, finish with warm chocolate crémeux, salted caramel, vanilla ice cream, and a small amount of flaky sea salt."
+    "Traditional Spanish churros are made from a simple flour-and-water dough; eggs and milk are not needed.",
+    "Pour boiling water over the flour and mix thoroughly to remove dry pockets before piping.",
+    "Use a large star nozzle to create the characteristic ridges and a crisp surface.",
+    "Keep the oil near 175–180°C; too cool makes greasy churros, while too hot browns the outside before the centre cooks.",
+    "Fry in small batches and allow the oil to return to temperature between batches.",
+    "Pipe uniform lengths and thicknesses so the churros cook evenly.",
+    "Coat in sugar while hot so it adheres, and serve promptly because churros soften as they stand.",
+    "Use good-quality dark chocolate for a balanced dipping sauce."
   ]
 }
