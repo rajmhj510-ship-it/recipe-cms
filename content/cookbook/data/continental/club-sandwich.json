@@ -6,7 +6,7 @@
   "time": "20 min",
   "difficulty": "Easy",
   "servings": "1 triple-decker sandwich",
-  "image": "assets/images/continental/club-sandwich.jpg",
+  "image": "/cookbook/images/continental/club-sandwich.jpg",
   "ingredients": [
     {
       "title": "For the Sandwich",
