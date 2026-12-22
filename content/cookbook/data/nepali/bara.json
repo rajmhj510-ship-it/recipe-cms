@@ -51,5 +51,12 @@
     "For a traditional variation, press a shallow well into the centre and cook with an egg or a little minced meat topping, if desired.",
     "Serve with tomato achar or a Newari-style sesame-tomato accompaniment."
   ],
-  "servings": "About 13 baras"
+  "servings": "About 13 baras",
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve hot with tomato-sesame achar or a fresh coriander-tomato chutney.",
+      "For a Newari snack plate, top with a fried egg or a little spiced minced meat and serve with beaten rice and seasonal pickle."
+    ]
+  }
 }

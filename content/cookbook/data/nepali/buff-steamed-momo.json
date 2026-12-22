@@ -90,5 +90,12 @@
     "Use Timur for authentic Nepali flavor.",
     "Never over-steam — momos should be glossy, not wrinkled."
   ],
-  "servings": 6
+  "servings": 6,
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve immediately with a freshly made tomato-sesame achar and a little timmur.",
+      "Offer chopped coriander, sliced green chilli and a light drizzle of mustard oil at the table."
+    ]
+  }
 }

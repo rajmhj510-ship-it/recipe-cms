@@ -94,5 +94,12 @@
     "Fry over moderate heat. If the pancakes brown before the centres set, reduce the heat.",
     "For crispier edges, use a slightly thinner batter and pour smaller portions; for softer malpuwa, keep the batter thicker.",
     "Dip briefly in warm syrup so the pancakes are coated without becoming waterlogged."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve the malpuwa warm, with a spoonful of rabri or lightly thickened sweetened milk.",
+      "Finish with chopped pistachios or almonds and a few strands of saffron if desired."
+    ]
+  }
 }

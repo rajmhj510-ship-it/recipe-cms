@@ -82,5 +82,12 @@
     "Mustard oil gives authentic Nepali aroma—don’t skip if possible.",
     "Adjust thickness: jhol should coat momos but still be drinkable.",
     "Fresh timur is key for authentic tingling spice flavor."
-  ]
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve the steamed momos hot in the warm sesame-tomato jhol, with extra chopped coriander and spring onion.",
+      "Offer timmur-chilli achar or fresh green chilli on the side for diners who want more heat."
+    ]
+  }
 }
