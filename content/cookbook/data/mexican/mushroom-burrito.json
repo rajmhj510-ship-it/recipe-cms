@@ -6,7 +6,7 @@
   "time": "35 min",
   "difficulty": "Easy",
   "servings": "4 burritos",
-  "image": "assets/images/mexican/mushroom-burrito.jpg",
+  "image": "/cookbook/images/mexican/mushroom-burrito.jpg",
   "ingredients": [
     {
       "title": "For the Mushroom Filling",
