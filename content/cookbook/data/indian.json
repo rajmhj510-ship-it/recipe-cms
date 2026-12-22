@@ -1107,7 +1107,8 @@
     "image": "/cookbook/images/indian/idli.jpg",
     "time": "14–18 hr (including soaking and fermentation; varies with room temperature)",
     "difficulty": "Medium",
-    "description": "Soft, fluffy, steamed South Indian rice cakes prepared by fermenting rice and urad dal batter. A classic breakfast served with chutney and sambar."
+    "description": "Soft, fluffy, steamed South Indian rice cakes prepared by fermenting rice and urad dal batter. A classic breakfast served with chutney and sambar.",
+    "servings": "About 25 idlis"
   },
   {
     "id": 502,
@@ -1117,7 +1118,8 @@
     "image": "/cookbook/images/indian/idiyappam.jpg",
     "time": "40 min",
     "difficulty": "Medium",
-    "description": "Idiyappam, also known as string hoppers, are delicate steamed nests made by pressing a soft rice-flour dough into thin strands. They are common in Kerala and Tamil Nadu and are served with coconut milk, vegetable stew or curry. Use finely roasted idiyappam flour for the smoothest strands."
+    "description": "Idiyappam, also known as string hoppers, are delicate steamed nests made by pressing a soft rice-flour dough into thin strands. They are common in Kerala and Tamil Nadu and are served with coconut milk, vegetable stew or curry. Use finely roasted idiyappam flour for the smoothest strands.",
+    "servings": "4 servings"
   },
   {
     "id": 503,
@@ -1138,7 +1140,8 @@
     "image": "/cookbook/images/indian/neer-dosa.jpg",
     "time": "5–7 hr (including soaking and resting; no fermentation)",
     "difficulty": "Easy",
-    "description": "Neer Dosa is a delicate, lacy South Indian rice crêpe originating from the Mangalorean and Udupi regions. Unlike traditional dosas, it requires no fermentation, making it a quick yet elegant dish that pairs beautifully with chutneys, curries, and coastal specialties."
+    "description": "Neer Dosa is a delicate, lacy South Indian rice crêpe originating from the Mangalorean and Udupi regions. Unlike traditional dosas, it requires no fermentation, making it a quick yet elegant dish that pairs beautifully with chutneys, curries, and coastal specialties.",
+    "servings": "About 18–20 dosas"
   },
   {
     "id": 505,
