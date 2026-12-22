@@ -6,7 +6,7 @@
   "time": "1 hr",
   "difficulty": "Medium",
   "servings": "4 servings (2 chicken pieces per serving)",
-  "image": "assets/images/mexican/entomatado-de-pollo.jpg",
+  "image": "/cookbook/images/mexican/entomatado-de-pollo.jpg",
   "ingredients": [
     {
       "title": "For the Chicken",
