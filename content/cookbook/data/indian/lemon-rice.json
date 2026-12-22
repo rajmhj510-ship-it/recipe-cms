@@ -5,7 +5,7 @@
   "category": "Indian",
   "time": "25 min",
   "difficulty": "Easy",
-  "image": "assets/images/indian/lemon-rice.jpg",
+  "image": "/cookbook/images/indian/lemon-rice.jpg",
   "ingredients": [
     {
       "title": "For the Rice",
