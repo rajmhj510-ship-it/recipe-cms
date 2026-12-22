@@ -885,7 +885,7 @@
     "category": "Continental",
     "file": "data/continental/mirepoix.json",
     "image": "/cookbook/images/continental/mirepoix.jpg",
-    "description": "The traditional French aromatic vegetable base of onion, carrot, and celery, essential for building depth in stocks, soups, sauces, and braises.",
+    "description": "Mirepoix is a classic French aromatic base of onion, carrot, and celery. The vegetables are cut evenly and gently sweated to build flavour in stocks, soups, sauces, stews, braises, and other savoury dishes.",
     "time": "15 min",
     "difficulty": "Easy",
     "servings": "Variable; use the stated 2:1:1 vegetable ratio"
@@ -896,7 +896,7 @@
     "category": "Continental",
     "file": "data/continental/bechamel-sauce-white-sauce.json",
     "image": "/cookbook/images/continental/béchamel-sauce.jpg",
-    "description": "Classic French white mother sauce made with butter, flour, and milk.",
+    "description": "A classic French white sauce made by whisking milk into a pale butter-and-flour roux. Its smooth, gently seasoned texture makes it a useful base for gratins, lasagna, baked pasta, and Mornay sauce.",
     "time": "20 min",
     "difficulty": "Easy",
     "servings": "about 500 ml"
@@ -907,7 +907,7 @@
     "category": "Continental",
     "file": "data/continental/veloute-sauce.json",
     "image": "/cookbook/images/continental/velouté-sauce.jpg",
-    "description": "Classic French mother sauce prepared with a blond roux and white stock.",
+    "description": "A classic French mother sauce made by whisking white stock into a pale butter-and-flour roux. Smooth and delicately savoury, it is the base for sauces served with poultry, fish, and veal.",
     "time": "35 min",
     "difficulty": "Easy",
     "servings": "About 500 ml"
@@ -918,7 +918,7 @@
     "category": "Continental",
     "file": "data/continental/espagnole-sauce-brown-sauce.json",
     "image": "/cookbook/images/continental/espagnole-sauce.jpg",
-    "description": "Rich French brown mother sauce made with brown roux, mirepoix, and stock.",
+    "description": "A classic French brown mother sauce made with a deeply browned roux, caramelized mirepoix, tomato paste, and brown stock. It is simmered and strained before being used as the base for demi-glace and other rich meat sauces.",
     "time": "1 hr 15 min",
     "difficulty": "Medium",
     "servings": "About 500 ml"
@@ -929,7 +929,7 @@
     "category": "Continental",
     "file": "data/continental/tomato-sauce.json",
     "image": "/cookbook/images/continental/tomate-sauce.jpg",
-    "description": "Classic French tomato mother sauce with herbs, mirepoix, and stock.",
+    "description": "A classic French mother sauce made by slowly cooking tomatoes with mirepoix, herbs, and stock. The finished sauce is strained or blended for a smooth texture and can be used as a base for a range of French tomato-based preparations.",
     "time": "1 hr 15 min",
     "difficulty": "Easy",
     "servings": "About 500–600 ml"
@@ -940,7 +940,7 @@
     "category": "Continental",
     "file": "data/continental/hollandaise-sauce.json",
     "image": "/cookbook/images/continental/hollandaise-sauce.jpg",
-    "description": "Rich emulsified French mother sauce made with egg yolks, butter, and lemon.",
+    "description": "A classic French mother sauce made by emulsifying egg yolks with warm butter and bright lemon juice. Its rich, silky texture is traditionally served with eggs, asparagus, vegetables, and fish.",
     "time": "20 min",
     "difficulty": "Medium",
     "servings": "About 200 ml"
@@ -951,7 +951,7 @@
     "category": "Continental",
     "file": "data/continental/mayonnaise.json",
     "image": "/cookbook/images/continental/mayonnaise.jpg",
-    "description": "Classic cold emulsified French mother sauce made with egg yolk and oil.",
+    "description": "A classic French cold emulsion made by gradually whisking neutral oil into egg yolk, mustard, and lemon juice or vinegar. Use as a sandwich spread, dip, or base for sauces such as tartar and rémoulade.",
     "time": "10 min",
     "difficulty": "Easy",
     "servings": "About 150 ml"
@@ -962,7 +962,7 @@
     "category": "Continental",
     "file": "data/continental/chicken-supreme-with-supreme-sauce.json",
     "image": "/cookbook/images/continental/chicken-supreme.jpg",
-    "description": "Pan-seared chicken supreme with a cream-enriched velouté, sautéed potatoes, and seasonal vegetables.",
+    "description": "Pan-seared chicken supreme is served with a delicate cream-enriched velouté sauce, golden sautéed potatoes, and seasonal vegetables. A refined Continental main course for a special meal.",
     "time": "90 min",
     "difficulty": "Medium",
     "servings": "4 servings"
