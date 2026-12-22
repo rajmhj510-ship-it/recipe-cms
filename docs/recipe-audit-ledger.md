@@ -584,3 +584,6 @@ The committed cookbook image manifest was corrected from 381 stale entries to 38
 
 
 - **Indian Masala Dosa yield follow-up (2026-12-22):** Added `servings: "About 20 masala dosas"` based on a close published recipe using 2 cups rice, ½ cup urad dal and a similar potato filling, which states 20 dosas. Piece count remains approximate because dosa size and thickness vary. Six Indian yields remain unresolved.
+
+
+- **Nepali Chicken Kurkure yield follow-up (2026-12-22):** Added `servings: "3–4 servings"` for the 500 g chicken appetizer based on a published Kurkure Chicken recipe with the same chicken weight and a stated 3–4 serving yield. The coating and sauce differ, so the label is a close-scale estimate, not a tested yield or authenticity reference. Two Nepali yields remain unresolved.

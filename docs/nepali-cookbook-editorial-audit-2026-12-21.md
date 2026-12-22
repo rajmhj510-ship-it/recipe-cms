@@ -12,8 +12,8 @@ Reviewed all 10 Nepali recipe records (IDs 701–710), including ingredient sect
 - Recipes reviewed: 10.
 - Recipes with non-empty ingredient sections: 10.
 - Recipes with non-empty instruction sections: 10.
-- Recipes with serving metadata: 7.
-- Recipes without a supplied serving count: 3.
+- Recipes with serving metadata: 8.
+- Recipes without a supplied serving count: 2.
 - Ingredient lines with quantity placed after the ingredient name: 0 detected.
 - Empty instruction sections: 0.
 
@@ -23,7 +23,7 @@ Reviewed all 10 Nepali recipe records (IDs 701–710), including ingredient sect
 | ---: | --- | --- | --- |
 | 701 | Jhol Mo:Mo (Soup Mo:Mo) | 4 | Recipe specifies 24 prepared momos and 6 per serving. The displayed 30-minute time applies to the jhol and assumes prepared steamed momos. |
 | 702 | Buff Steamed Mo:Mo | 6 | Close-scale comparison: 500 g buff mince and 2 cups flour; published matching-scale recipe states 6 servings. |
-| 703 | Chicken Kurkure | Missing | Ingredients specify 500 g chicken; no sufficiently close source yield found. |
+| 703 | Chicken Kurkure | 3–4 servings | Close-scale appetizer comparison: a published Kurkure Chicken recipe uses 500 g boneless chicken and states 3–4 servings; coating and sauce differ, so this is an estimate. |
 | 704 | Chicken Kurkure (Breadcrumb-Coated) | Missing | Ingredients specify 250 g chicken; no sufficiently close source yield found. |
 | 705 | Lal Mohan | 12 | Method divides the dough into 12 equal portions. |
 | 706 | Malpuwa | 6 | Serving count is supplied; method does not specify an exact pancake count. |
@@ -34,7 +34,7 @@ Reviewed all 10 Nepali recipe records (IDs 701–710), including ingredient sect
 
 ## Editorial decision
 
-Three Nepali recipes still lack a defensible serving or piece yield: the two Chicken Kurkure variants and Mustang Aloo. Keep those fields absent until a sufficiently close source or tested batch confirms them. Do not infer servings from ingredient weights alone.
+Two Nepali recipes still lack a defensible serving or piece yield: Chicken Kurkure (Breadcrumb-Coated) and Mustang Aloo. Keep those fields absent until a sufficiently close source or tested batch confirms them. Do not infer servings from ingredient weights alone.
 
 ## Ingredient formatting
 
@@ -89,3 +89,8 @@ This earlier cross-check predates the source-backed follow-up below; the current
 ## Additional food-safety wording correction (2026-12-22)
 
 - **Chicken Kurkure:** Clarified that the initial one-hour chicken marinade, as well as the optional overnight marinade, must be refrigerated. The earlier method explicitly mentioned refrigeration only for the overnight option, leaving the first-hour handling ambiguous. The updated instruction says to cover and refrigerate for at least one hour.
+
+
+## Additional source-backed yield follow-up (2026-12-22)
+
+- **Chicken Kurkure:** Added `servings: "3–4 servings"`. The current appetizer uses 500 g boneless chicken cut into strips. Tasted Recipes' Kurkure Chicken recipe uses the same 500 g boneless chicken quantity and explicitly states 3–4 servings. Its sauce and coating differ from the current cornflake-crusted version, so this is a close-scale appetizer serving estimate, not a tested yield or authenticity reference. Source: https://tastedrecipes.com/recipe/appetizing-kurkure-chicken/ .
