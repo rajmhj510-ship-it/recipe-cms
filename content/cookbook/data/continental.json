@@ -621,7 +621,7 @@
     "category": "Continental",
     "file": "data/continental/pasta-salad.json",
     "image": "/cookbook/images/continental/pasta-salad.jpg",
-    "description": "A refreshing Mediterranean-style pasta salad featuring al dente pasta, crisp vegetables, creamy feta cheese, and a light homemade vinaigrette. Perfect as a side dish or a satisfying main course with optional protein additions.",
+    "description": "A colourful pasta salad with al dente farfalle or penne, tomatoes, cucumber, olives, roasted peppers, feta, and a simple red-wine vinaigrette. Serve chilled or at room temperature as a side dish or light lunch.",
     "time": "30 min",
     "difficulty": "Easy",
     "servings": "4 servings"
@@ -632,7 +632,7 @@
     "category": "Continental",
     "file": "data/continental/prawn-shrimp-cocktail.json",
     "image": "/cookbook/images/continental/prawn-shrimp-cocktail.jpg",
-    "description": "Poached prawns served with a classic Marie Rose sauce over crisp lettuce, finished with fresh herbs and lemon for a timeless continental appetizer.",
+    "description": "A classic Continental seafood starter of chilled poached prawns served with crisp lettuce, cucumber, and a tangy Marie Rose sauce. Serve in chilled glasses or on appetizer plates with lemon wedges.",
     "time": "25 min, plus chilling",
     "difficulty": "Easy",
     "servings": "4 servings"
@@ -643,7 +643,7 @@
     "category": "Continental",
     "file": "data/continental/prawn-bisque.json",
     "image": "/cookbook/images/continental/prawn-bisque.jpg",
-    "description": "A rich and velvety French-style prawn bisque prepared from roasted prawn shells, aromatic vegetables, cream, and finished with buttery seared prawns.",
+    "description": "A rich French-style prawn bisque made with roasted prawn shells, aromatic vegetables, tomato, wine, and seafood stock. The strained soup is enriched with cream and finished with tender sautéed prawns and fresh herbs.",
     "time": "1 hr 45 min",
     "difficulty": "Medium",
     "servings": "4–6 starter servings"
@@ -654,7 +654,7 @@
     "category": "Continental",
     "file": "data/continental/grilled-steaks-with-hollandaise-sauce.json",
     "image": "/cookbook/images/continental/grilled-steaks-with-hollandaise-sauce.jpg",
-    "description": "Perfectly grilled premium beef steaks paired with silky homemade Hollandaise sauce and classic continental accompaniments.",
+    "description": "Grilled beef steaks are served with a rich, lemony Hollandaise sauce made by emulsifying warm butter with egg yolks. Add asparagus or potatoes for a classic Continental main course.",
     "time": "45 min",
     "difficulty": "Hard",
     "servings": "2 servings"
@@ -665,8 +665,8 @@
     "category": "Continental",
     "file": "data/continental/pineapple-gazpacho.json",
     "image": "/cookbook/images/continental/pineapple-gazpacho.jpg",
-    "description": "A refreshing chilled pineapple and vegetable gazpacho with bright tropical flavors, finished with elegant fine-dining garnishes.",
-    "time": "2 hr 20 min",
+    "description": "A refreshing chilled soup inspired by Spanish gazpacho, blending ripe pineapple with cucumber, yellow pepper, celery, ginger, lime, and olive oil. Its balance of sweet fruit, fresh vegetables, and citrus makes a bright summer starter.",
+    "time": "2 hr 20 min, including chilling",
     "difficulty": "Easy",
     "servings": "4 starter servings"
   },
@@ -676,7 +676,7 @@
     "category": "Continental",
     "file": "data/continental/classic-chicken-ballotine.json",
     "image": "/cookbook/images/continental/classic-chicken-ballotine.jpg",
-    "description": "Tender chicken thighs stuffed with a delicate chicken mousse, gently poached, pan-seared, and served with a rich velouté or jus.",
+    "description": "Boneless chicken thighs are filled with a light chicken mousse, rolled into neat parcels, roasted until safely cooked, and finished with a golden sear. Serve in medallions with a simple white-wine chicken jus and seasonal vegetables.",
     "time": "1 hr 30 min",
     "difficulty": "Hard",
     "servings": "4 servings"
@@ -687,7 +687,7 @@
     "category": "Continental",
     "file": "data/continental/classic-caesar-salad.json",
     "image": "/cookbook/images/continental/cassic-caesar-salad.jpg",
-    "description": "Crisp romaine lettuce tossed with authentic Caesar dressing, homemade croutons, and freshly shaved Parmesan cheese.",
+    "description": "Crisp romaine lettuce is tossed with a savoury garlic-and-anchovy dressing, crunchy homemade croutons, and finely grated Parmesan. Serve immediately as a starter or add grilled chicken for a more substantial meal.",
     "time": "30 min",
     "difficulty": "Easy",
     "servings": "4 starter servings"
@@ -698,8 +698,8 @@
     "category": "Continental",
     "file": "data/continental/chilled-watermelon-feta-soup.json",
     "image": "/cookbook/images/continental/chilled-watermelon-&-feta-soup.jpg",
-    "description": "A refreshing chilled watermelon soup balanced with cucumber, feta cheese, herbs, and elegant fine-dining garnishes.",
-    "time": "2 hr 20 min",
+    "description": "A refreshing cold summer soup blending ripe watermelon with cucumber, red pepper, tomato, mint, and lime. Crumbled feta adds a salty contrast, while toasted seeds or nuts provide crunch.",
+    "time": "2 hr 20 min, including chilling",
     "difficulty": "Easy",
     "servings": "4 starter servings"
   },
