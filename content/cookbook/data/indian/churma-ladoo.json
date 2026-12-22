@@ -6,7 +6,7 @@
   "time": "1 hr 30 min",
   "difficulty": "Medium",
   "servings": 15,
-  "image": "assets/images/indian/churmaladoo.jpg",
+  "image": "/cookbook/images/indian/churmaladoo.jpg",
   "ingredients": [
     {
       "title": "For the Churma Base",
