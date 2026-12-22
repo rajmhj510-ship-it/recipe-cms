@@ -1250,7 +1250,7 @@
     "image": "/cookbook/images/indian/lemon-rice.jpg",
     "time": "25 min",
     "difficulty": "Easy",
-    "servings": 4,
+    "servings": "3–4 servings",
     "description": "A classic South Indian rice dish flavored with fresh lemon juice, curry leaves, and a fragrant tempering of spices. Perfect as a light main or a side, often paired with yogurt, pickles, or papad."
   },
   {
@@ -1272,7 +1272,7 @@
     "image": "/cookbook/images/indian/vegetable-pulao.jpg",
     "time": "45 min",
     "difficulty": "Easy",
-    "servings": 4,
+    "servings": "4 servings",
     "description": "A fragrant one-pot rice dish made with basmati rice, aromatic whole spices, and colorful mixed vegetables. Light, flavorful, and perfect for everyday meals or festive occasions."
   },
   {
@@ -1303,9 +1303,9 @@
     "category": "Indian",
     "file": "data/indian/yellow-gravy.json",
     "image": "/cookbook/images/indian/yellow-gravy.jpg",
-    "time": "30 min",
+    "time": "25 min",
     "difficulty": "Easy",
-    "servings": 4,
+    "servings": "4–6 servings",
     "description": "Yellow Gravy is a classic Indian curry base that uses yogurt and gram flour (besan) to create a rich, tangy, and creamy gravy. This gravy is often used with vegetables or paneer."
   },
   {
@@ -1316,7 +1316,7 @@
     "image": "/cookbook/images/indian/south-indian-cbg.jpg",
     "time": "35 min",
     "difficulty": "Easy",
-    "servings": 4,
+    "servings": "4 servings",
     "description": "South Indian coconut-based gravy that works beautifully as a base or accompaniment for Fish Curry, Vegetable Stew, and Prawns. This gravy is creamy, aromatic, and balanced with traditional spices."
   },
   {
