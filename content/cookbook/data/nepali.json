@@ -84,7 +84,8 @@
     "image": "/cookbook/images/nepali/mustang-aloo.jpg",
     "description": "A simple Thakali potato preparation: firm Mustang potatoes are boiled, sliced and pan-grilled in ghee with dried jimbu until golden and crisp at the edges. Serve with timmur chop or chili sauce on the side.",
     "time": "40 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 709,
