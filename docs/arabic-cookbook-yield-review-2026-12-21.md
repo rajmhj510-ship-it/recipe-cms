@@ -1,7 +1,7 @@
 # Arabic cookbook yield review
 
 Review date: 2026-12-21  
-Scope: the 11 Arabic recipe records flagged by the automated editorial audit because their `servings` field is absent.
+Scope: the 11 Arabic recipe records originally flagged by the automated editorial audit because their `servings` field was absent. Two source-supported yields were added on 2026-12-22; nine remain unresolved.
 
 ## Findings
 
@@ -10,7 +10,7 @@ The ingredient lists and instruction steps were inspected for an explicit finish
 | Recipe file | Ingredient/method context | Decision |
 | --- | --- | --- |
 | `chicken-kabsa.json` | Whole chicken and rice; no stated finished portions | Keep yield blank |
-| `fattoush-salad.json` | Multiple vegetables and 2–3 pita breads; no stated bowl or portion count | Keep yield blank |
+| `fattoush-salad.json` | 2–3 pita breads and a large salad; a close 2-pita recipe states 4 servings | Set servings to 4; source note below |
 | `kabsa.json` | 1.5 kg chicken or lamb and 3 cups rice; no stated portions | Keep yield blank |
 | `kibbeh.json` | Bulgur and meat mixture with a separate filling; no stated piece count | Keep yield blank |
 | `kofta.json` | 500 g ground meat; no skewer or patty count | Keep yield blank |
@@ -18,8 +18,13 @@ The ingredient lists and instruction steps were inspected for an explicit finish
 | `mandi.json` | 1.5–2 kg chicken or lamb with rice; no stated portions | Keep yield blank |
 | `mansaf.json` | 2 kg lamb, rice and jameed sauce; no stated platter/portion count | Keep yield blank |
 | `shakshuka.json` | 6–8 eggs are specified, but no serving count is stated | Keep yield blank |
-| `shish-tawook.json` | 1 kg chicken; no skewer count or serving count | Keep yield blank |
+| `shish-tawook.json` | 1 kg boneless chicken; a published Shish Tawook recipe with the same chicken quantity states 6 servings | Set servings to 6; source note below |
 | `tabouleh.json` | Bulgur, herbs and vegetables; no finished volume or portions | Keep yield blank |
+
+## Source-backed yield additions (2026-12-22)
+
+- **Fattoush Salad:** The current recipe specifies 2–3 pita breads and a large vegetable/herb salad. Zwilling's Fattoush recipe uses 2 pita breads and explicitly states 4 servings; its salad quantities are broadly comparable. Added `servings: 4`, treating this as a shared salad/mezze side rather than a main-course portion. Source: https://www.zwilling.com/ca/magazine/inspiring-recipes/recipe-culinary-world-middle-east-fattoush.html .
+- **Shish Tawook:** The current recipe specifies 1 kg boneless chicken. A published Shish Tawook recipe using the same 1 kg boneless chicken quantity states 6 servings. Added `servings: 6`; the serving count is based on the matching main-protein quantity, not a guessed skewer count. Source: https://www.sugarspicenmore.com/chicken-shish-tawook/ .
 
 ## Editorial decision
 
