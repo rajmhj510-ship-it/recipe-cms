@@ -12,8 +12,8 @@ Reviewed all 10 Nepali recipe records (IDs 701–710), including ingredient sect
 - Recipes reviewed: 10.
 - Recipes with non-empty ingredient sections: 10.
 - Recipes with non-empty instruction sections: 10.
-- Recipes with serving metadata: 6.
-- Recipes without a supplied serving count: 4.
+- Recipes with serving metadata: 7.
+- Recipes without a supplied serving count: 3.
 - Ingredient lines with quantity placed after the ingredient name: 0 detected.
 - Empty instruction sections: 0.
 
@@ -27,14 +27,14 @@ Reviewed all 10 Nepali recipe records (IDs 701–710), including ingredient sect
 | 704 | Chicken Kurkure (Breadcrumb-Coated) | Missing | Ingredients specify 250 g chicken; no sufficiently close source yield found. |
 | 705 | Lal Mohan | 12 | Method divides the dough into 12 equal portions. |
 | 706 | Malpuwa | 6 | Serving count is supplied; method does not specify an exact pancake count. |
-| 707 | Jeri | Missing | Ingredient quantities are supplied, but no sufficiently close source yield found. |
+| 707 | Jeri | 6–8 servings | Close-scale estimate from a published 500 g flour jalebi recipe stating 6–8 servings; the batter and syrup formulations differ, so this is not a tested yield. |
 | 708 | Authentic Nepali Mustang Aloo | Missing | Ingredients specify 800 g potatoes; no sufficiently close source yield found. |
 | 709 | Traditional Newari Yomari | About 21 yomari | Scaled estimate based on a published 1 kg rice-flour recipe; not a tested batch count. |
 | 710 | Newari Bara (Wo) | About 13 baras | Approximate piece yield from a closely matching 500 g flour recipe. |
 
 ## Editorial decision
 
-Four Nepali recipes still lack a defensible serving or piece yield: the two Chicken Kurkure variants, Jeri, and Mustang Aloo. Keep those fields absent until a sufficiently close source or tested batch confirms them. Do not infer servings from ingredient weights alone.
+Three Nepali recipes still lack a defensible serving or piece yield: the two Chicken Kurkure variants and Mustang Aloo. Keep those fields absent until a sufficiently close source or tested batch confirms them. Do not infer servings from ingredient weights alone.
 
 ## Ingredient formatting
 
@@ -79,3 +79,8 @@ This earlier cross-check predates the source-backed follow-up below; the current
 
 
 - **Buff Steamed Mo:Mo:** Added `servings: 6`. Keep & Cut's buff momo recipe uses 1 lb (about 454 g) buffalo mince and 2 cups flour, close to the current recipe's 500 g buff mince and 2 cups flour, and states 6 servings. Filling aromatics and wrapper hydration differ; this is a close-scale serving estimate, not a tested dumpling count. Source: https://keepandcut.com/animals/buffalo/recipes/buff-momo/ .
+
+
+## Additional source-backed yield follow-up (2026-12-22)
+
+- **Jeri:** Added `servings: "6–8 servings"`. Your Food Lab's jalebi recipe specifies 500 g refined flour and serves 6–8 people, matching the current Jeri recipe's 500 g maida as its principal batter ingredient. The current recipe adds cornflour and rice flour and uses a different syrup ratio, so this is a close-scale serving estimate only—not a verified piece count or tested yield. Source: https://www.youtube.com/watch?v=hgwdaU-K5wk .
