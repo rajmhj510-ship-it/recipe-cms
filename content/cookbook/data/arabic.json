@@ -93,7 +93,7 @@
     "category": "Arabic",
     "file": "data/arabic/grilled-vegetable-pita.json",
     "image": "/cookbook/images/arabic/grilled-vegetable-pita.jpg",
-    "description": "Warm pita stuffed with smoky grilled vegetables and fresh Mediterranean-inspired flavors.",
+    "description": "Grilled Vegetable Pita is a wholesome Arabic wrap filled with smoky grilled vegetables, creamy garlic yogurt sauce, fresh herbs, and warm pita bread. It's perfect for a light lunch, dinner, or part of a mezze spread.",
     "time": "40 min",
     "difficulty": "Easy",
     "servings": 4
@@ -104,7 +104,7 @@
     "category": "Arabic",
     "file": "data/arabic/khubz.json",
     "image": "/cookbook/images/arabic/khubz.jpg",
-    "description": "Traditional Arabic flatbread with a soft interior and lightly crisp golden crust.",
+    "description": "Khubz is a traditional Arabic flatbread known for its soft, airy texture and signature pocket. It is commonly served fresh with mezze, used for scooping dips, or filled with grilled meats and vegetables.",
     "time": "1 hr 30 min",
     "difficulty": "Medium",
     "servings": 8
@@ -115,7 +115,7 @@
     "category": "Arabic",
     "file": "data/arabic/saj-bread.json",
     "image": "/cookbook/images/arabic/saj-bread.jpg",
-    "description": "Thin and flexible flatbread cooked on a saj griddle, ideal for wraps and sandwiches.",
+    "description": "Saj Bread is a traditional thin Arabic flatbread cooked on a convex griddle called a saj. It is soft, pliable, and slightly blistered, making it ideal for wraps, mezze platters, and serving with grilled meats, labneh, and za’atar.",
     "time": "1 hr",
     "difficulty": "Medium",
     "servings": "8 large rounds"
@@ -126,9 +126,10 @@
     "category": "Arabic",
     "file": "data/arabic/tabouleh.json",
     "image": "/cookbook/images/arabic/tabouleh.jpg",
-    "description": "Refreshing parsley salad with bulgur, tomatoes, mint, and a bright lemon dressing.",
+    "description": "A parsley-dominant Lebanese herb salad with a small amount of fine bulgur, ripe tomatoes, scallions, mint, lemon juice and extra-virgin olive oil. The herbs and vegetables lead; bulgur is a supporting ingredient. Traditionally served with crisp romaine hearts for scooping.",
     "time": "45 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": 6
   },
   {
     "id": 113,
@@ -136,9 +137,10 @@
     "category": "Arabic",
     "file": "data/arabic/fattoush-salad.json",
     "image": "/cookbook/images/arabic/fattoush-salad.jpg",
-    "description": "Fresh garden vegetables tossed with crispy pita chips and tangy sumac vinaigrette.",
+    "description": "Fattoush Salad is a traditional Arabic salad made with fresh vegetables, herbs, and crispy toasted pita bread, all tossed in a tangy sumac and pomegranate molasses dressing. It is refreshing, crunchy, and vibrant, commonly served as part of a mezze spread.",
     "time": "25 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": 4
   },
   {
     "id": 114,
@@ -146,9 +148,10 @@
     "category": "Arabic",
     "file": "data/arabic/kabsa.json",
     "image": "/cookbook/images/arabic/kabsa.jpg",
-    "description": "Classic Arabian rice dish cooked with fragrant spices and tender meat for rich flavor.",
+    "description": "Kabsa is a traditional Arabic spiced rice dish made with tender chicken or lamb cooked in a rich blend of aromatic spices, tomatoes, and vegetables, served over fragrant basmati rice and garnished with nuts and herbs.",
     "time": "90 min with chicken; about 2 hr 30 min with lamb",
-    "difficulty": "Hard"
+    "difficulty": "Hard",
+    "servings": 8
   },
   {
     "id": 115,
@@ -156,9 +159,10 @@
     "category": "Arabic",
     "file": "data/arabic/chicken-kabsa.json",
     "image": "/cookbook/images/arabic/chicken-kabsa.jpg",
-    "description": "Aromatic spiced rice served with juicy chicken in a comforting traditional Arabian style.",
-    "time": "About 2 hr 30 min (includes at least 1 hr marination)",
-    "difficulty": "Hard"
+    "description": "Chicken Kabsa is a traditional Arabic rice dish made with roasted chicken and fragrant basmati rice cooked in a rich blend of spices, tomatoes, and aromatic stock. It is a festive, flavorful dish commonly served on large platters for sharing.",
+    "time": "1 hr 30 min, plus at least 1 hr marinating",
+    "difficulty": "Hard",
+    "servings": 8
   },
   {
     "id": 116,
@@ -166,9 +170,10 @@
     "category": "Arabic",
     "file": "data/arabic/maklouba.json",
     "image": "/cookbook/images/arabic/maklouba.jpg",
-    "description": "Layered rice, vegetables, and meat flipped upside down for an impressive presentation.",
+    "description": "Maklouba is a traditional Arabic upside-down rice dish made with layers of spiced meat, fried or roasted vegetables, and fragrant basmati rice, cooked together and flipped for a dramatic presentation. It is rich, aromatic, and commonly served for family gatherings and festive occasions.",
     "time": "2 hr 30 min",
-    "difficulty": "Hard"
+    "difficulty": "Hard",
+    "servings": "8 servings (chicken version)"
   },
   {
     "id": 117,
