@@ -819,7 +819,7 @@
     "category": "Indian",
     "file": "data/indian/baingan-bharta.json",
     "image": "/cookbook/images/indian/baingan-bharta.jpg",
-    "time": "45 min",
+    "time": "50 min",
     "difficulty": "Medium",
     "servings": 4,
     "description": "Baingan Bharta is a smoky North Indian eggplant dish made by roasting whole eggplants until soft, then mashing the flesh into a spiced onion-tomato masala with green chilies, ginger, garlic and coriander. Serve warm with roti, naan or rice."
@@ -841,7 +841,7 @@
     "category": "Indian",
     "file": "data/indian/aloo-gobi.json",
     "image": "/cookbook/images/indian/aloo-gobi.jpg",
-    "time": "40 min",
+    "time": "35 min",
     "difficulty": "Medium",
     "servings": 4,
     "description": "Aloo gobi is a classic Indian vegetable dish combining potatoes and cauliflower with turmeric, cumin, coriander and warming spices. This version uses a little water to help the vegetables cook through while keeping the finished dish mostly dry. The cauliflower should be tender but still hold its shape."
@@ -854,7 +854,7 @@
     "image": "/cookbook/images/indian/matar-paneer.jpg",
     "time": "45 min",
     "difficulty": "Easy",
-    "servings": 4,
+    "servings": "4 servings",
     "description": "Matar Paneer is a classic North Indian curry made with soft paneer cubes and green peas simmered in a rich, spiced tomato-onion gravy. It is comforting, flavorful, and pairs beautifully with naan, roti, or steamed basmati rice."
   },
   {
@@ -865,7 +865,7 @@
     "image": "/cookbook/images/indian/palak-paneer.jpg",
     "time": "40 min",
     "difficulty": "Easy",
-    "servings": 4,
+    "servings": "4 servings",
     "description": "Palak Paneer is an iconic North Indian dish featuring soft paneer cubes simmered in a creamy, vibrant spinach sauce. Fresh spinach, aromatic spices, and a touch of cream or yogurt create a comforting and flavorful curry."
   },
   {
