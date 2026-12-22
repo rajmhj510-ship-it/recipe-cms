@@ -29,7 +29,7 @@ symlinkSync(outsideImage, path.join(imageRoot, "escape.jpg"));
 const baseRecipe = {
   title: "Validator Fixture",
   category: "Test",
-  image: "assets/images/valid.jpg",
+  image: "/cookbook/images/valid.jpg",
   ingredients: [{ title: "Ingredients", items: ["1 test item"] }],
   instruction: [{ title: "Method", steps: ["Cook the fixture."] }],
 };
@@ -119,17 +119,17 @@ try {
   assert.match(remote.stderr, /external image URLs are not allowed/);
   console.log("PASS: unsafe external image references remain blocked.");
 
-  const placeholder = validate({ ...baseRecipe, image: "assets/images/placeholder.png" });
+  const placeholder = validate({ ...baseRecipe, image: "/cookbook/images/placeholder.png" });
   assert.equal(placeholder.status, 1);
   assert.match(placeholder.stderr, /placeholder images are not allowed/);
   console.log("PASS: placeholder cookbook images are rejected.");
 
-  const traversal = validate({ ...baseRecipe, image: "assets/images/../../outside.jpg" });
+  const traversal = validate({ ...baseRecipe, image: "/cookbook/images/../../outside.jpg" });
   assert.equal(traversal.status, 1);
   assert.match(traversal.stderr, /must not contain traversal segments/);
   console.log("PASS: image path traversal remains blocked.");
 
-  const symlink = validate({ ...baseRecipe, image: "assets/images/escape.jpg" });
+  const symlink = validate({ ...baseRecipe, image: "/cookbook/images/escape.jpg" });
   assert.equal(symlink.status, 1);
   assert.match(symlink.stderr, /image symlink must resolve inside/);
   console.log("PASS: image symlinks escaping the library remain blocked.");
