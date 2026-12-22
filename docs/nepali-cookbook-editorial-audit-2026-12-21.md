@@ -22,21 +22,19 @@ Reviewed all 10 Nepali recipe records (IDs 701–710), including ingredient sect
 | ID | Recipe | Serving metadata | Editorial note |
 | ---: | --- | --- | --- |
 | 701 | Jhol Mo:Mo (Soup Mo:Mo) | 4 | Recipe specifies 24 prepared momos and 6 per serving. The displayed 30-minute time applies to the jhol and assumes prepared steamed momos. |
-| 702 | Buff Steamed Mo:Mo | 6 | Ingredients specify 500 g buff mince and wrapper dough, but no finished momo count or servings are supplied. |
-| 703 | Chicken Kurkure | Missing | Ingredients specify 500 g chicken; no serving count or finished piece count is supplied. |
-| 704 | Chicken Kurkure (Breadcrumb-Coated) | Missing | Ingredients specify 250 g chicken; no serving count or finished piece count is supplied. |
+| 702 | Buff Steamed Mo:Mo | 6 | Close-scale comparison: 500 g buff mince and 2 cups flour; published matching-scale recipe states 6 servings. |
+| 703 | Chicken Kurkure | Missing | Ingredients specify 500 g chicken; no sufficiently close source yield found. |
+| 704 | Chicken Kurkure (Breadcrumb-Coated) | Missing | Ingredients specify 250 g chicken; no sufficiently close source yield found. |
 | 705 | Lal Mohan | 12 | Method divides the dough into 12 equal portions. |
 | 706 | Malpuwa | 6 | Serving count is supplied; method does not specify an exact pancake count. |
-| 707 | Jeri | Missing | Ingredient quantities are supplied, but no finished jeri count or serving count is stated. |
-| 708 | Authentic Nepali Mustang Aloo | Missing | Ingredients specify 800 g potatoes; no serving count is stated. |
-| 709 | Traditional Newari Yomari | About 21 yomari | Approximate piece yield scaled from a published 1 kg rice-flour recipe; see source note. |
-| 710 | Newari Bara (Wo) | About 13 baras | Approximate piece yield from a closely matching 500 g flour recipe; see source note. |
+| 707 | Jeri | Missing | Ingredient quantities are supplied, but no sufficiently close source yield found. |
+| 708 | Authentic Nepali Mustang Aloo | Missing | Ingredients specify 800 g potatoes; no sufficiently close source yield found. |
+| 709 | Traditional Newari Yomari | About 21 yomari | Scaled estimate based on a published 1 kg rice-flour recipe; not a tested batch count. |
+| 710 | Newari Bara (Wo) | About 13 baras | Approximate piece yield from a closely matching 500 g flour recipe. |
 
 ## Editorial decision
 
-Do not infer serving counts from ingredient weights alone. In particular, the two Chicken Kurkure recipes are separate variants with different chicken quantities and coatings; do not copy one recipe's yield to the other. The Yomari and Bara recipes also remain without a serving count because the source does not specify the finished yield.
-
-The four still-missing values should be added only after a recipe author or a verified source confirms the intended yield. Keep the serving field absent rather than publishing a guessed value.
+Four Nepali recipes still lack a defensible serving or piece yield: the two Chicken Kurkure variants, Jeri, and Mustang Aloo. Keep those fields absent until a sufficiently close source or tested batch confirms them. Do not infer servings from ingredient weights alone.
 
 ## Ingredient formatting
 
