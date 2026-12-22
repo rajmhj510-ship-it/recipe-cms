@@ -1,11 +1,11 @@
 # Arabic cookbook yield review
 
 Review date: 2026-12-21  
-Scope: the 11 Arabic recipe records originally flagged by the automated editorial audit because their `servings` field was absent. Two source-supported yields were added on 2026-12-22; nine remain unresolved.
+Scope: the 11 Arabic recipe records originally flagged by the automated editorial audit because their `servings` field was absent. Five source-supported yields have now been added on 2026-12-22; six remain unresolved.
 
 ## Findings
 
-The ingredient lists and instruction steps were inspected for an explicit finished serving count or a directly stated batch yield. One additional close-scale source match supports Mansaf at 8 servings; the remaining unresolved records are listed below:
+The ingredient lists and instruction steps were inspected for an explicit finished serving count or a directly stated batch yield. Three additional close-scale source matches support Mansaf (8 servings), Chicken Kabsa (8 servings), and Kofta (4 servings); the remaining unresolved records are listed below:
 
 | Recipe file | Ingredient/method context | Decision |
 | --- | --- | --- |
