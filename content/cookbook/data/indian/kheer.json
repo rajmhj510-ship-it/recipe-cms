@@ -6,7 +6,7 @@
   "time": "1 hr 15 min",
   "difficulty": "Medium",
   "servings": 8,
-  "image": "assets/images/indian/kheer.jpg",
+  "image": "/cookbook/images/indian/kheer.jpg",
   "ingredients": [
     {
       "title": "Ingredients",
