@@ -557,3 +557,8 @@ A repository-level provenance review found that all 401 historical cookbook imag
 ## Source-backed yield update (2026-12-22)
 
 Added `servings: 4` to Chinese `bean-curd-soup.json`. The recipe's 6 cups of stock and 300–400 g tofu were compared with published Basic Bean Curd Soup recipes using 6 cups of stock and explicitly stating 4 servings. This is a close source-backed serving estimate, not a tested batch yield. Sources: https://www.dvo.com/recipe_pages/china/Basic_Bean_Curd_Soup.php and https://www.bigoven.com/recipe/basic-bean-curd-soup/32450 . The Chinese yield review now records zero unresolved yields.
+
+
+## Image manifest reconciliation (2026-12-22)
+
+The committed cookbook image manifest was corrected from 381 stale entries to 386 unique cuisine-folder assets. Two obsolete entries were removed and seven existing assets were added (including Nepali Bara/Yomari, Tibetan Thenthuk, Malaysian Hokkien Mee, and three Turkish images). Verification against the Git tree found zero missing and zero unlisted cuisine-folder assets. Shared root-level logo and placeholder images remain excluded. Image-rights provenance remains unresolved as described in docs/cookbook-image-provenance-review.md.
