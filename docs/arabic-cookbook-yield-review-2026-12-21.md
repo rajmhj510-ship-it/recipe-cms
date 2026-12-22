@@ -30,7 +30,7 @@ The ingredient lists and instruction steps were inspected for an explicit finish
 
 Do not infer portions from meat weight, rice volume, egg count, or the number of pita breads. Those quantities are not a reliable substitute for a recipe's intended serving size, especially where the dish may be served as a shared platter or as part of a larger meal.
 
-No recipe JSON values were changed during this yield-only review. Add serving metadata only when a tested recipe yield or a credible source confirms it.
+The source-backed follow-up changed `fattoush-salad.json` (`servings: 4`) and `shish-tawook.json` (`servings: 6`). The other nine records remain without a yield until a tested batch or sufficiently close source confirms it.
 
 ## Limits
 
