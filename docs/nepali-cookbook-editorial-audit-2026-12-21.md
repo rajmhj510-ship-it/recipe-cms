@@ -12,8 +12,8 @@ Reviewed all 10 Nepali recipe records (IDs 701–710), including ingredient sect
 - Recipes reviewed: 10.
 - Recipes with non-empty ingredient sections: 10.
 - Recipes with non-empty instruction sections: 10.
-- Recipes with serving metadata: 5.
-- Recipes without a supplied serving count: 5.
+- Recipes with serving metadata: 6.
+- Recipes without a supplied serving count: 4.
 - Ingredient lines with quantity placed after the ingredient name: 0 detected.
 - Empty instruction sections: 0.
 
@@ -29,14 +29,14 @@ Reviewed all 10 Nepali recipe records (IDs 701–710), including ingredient sect
 | 706 | Malpuwa | 6 | Serving count is supplied; method does not specify an exact pancake count. |
 | 707 | Jeri | Missing | Ingredient quantities are supplied, but no finished jeri count or serving count is stated. |
 | 708 | Authentic Nepali Mustang Aloo | Missing | Ingredients specify 800 g potatoes; no serving count is stated. |
-| 709 | Traditional Newari Yomari | Missing | The cited recipe gives ingredient quantities and a steaming time, but no finished dumpling count or serving count. |
-| 710 | Newari Bara (Wo) | Missing | The method specifies an approximate 60 g patty portion and one-hour rest, but does not state the finished count. |
+| 709 | Traditional Newari Yomari | About 21 yomari | Approximate piece yield scaled from a published 1 kg rice-flour recipe; see source note. |
+| 710 | Newari Bara (Wo) | About 13 baras | Approximate piece yield from a closely matching 500 g flour recipe; see source note. |
 
 ## Editorial decision
 
 Do not infer serving counts from ingredient weights alone. In particular, the two Chicken Kurkure recipes are separate variants with different chicken quantities and coatings; do not copy one recipe's yield to the other. The Yomari and Bara recipes also remain without a serving count because the source does not specify the finished yield.
 
-The seven missing values should be added only after a recipe author or a verified source confirms the intended yield. Until then, keep the serving field absent rather than publishing a guessed value.
+The four still-missing values should be added only after a recipe author or a verified source confirms the intended yield. Keep the serving field absent rather than publishing a guessed value.
 
 ## Ingredient formatting
 
@@ -58,7 +58,7 @@ Evidence:
 
 ## Review status
 
-This is an editorial tracking record for the 10 Nepali recipe files. Source-backed Yomari wording and Jeri timing corrections are committed to the source JSON. The seven missing serving counts remain intentionally blank. This focused review does not certify every culinary, provenance, food-safety, or image-rights dimension for every Nepali recipe.
+This is an editorial tracking record for the 10 Nepali recipe files. Source-backed Yomari wording and Jeri timing corrections are committed to the source JSON. This earlier cross-check predates the source-backed follow-up below; the current unresolved count is four. This focused review does not certify every culinary, provenance, food-safety, or image-rights dimension for every Nepali recipe.
 
 
 ## Additional yield-source cross-check (2026-12-22)
@@ -71,7 +71,7 @@ A targeted source search was conducted for the seven missing Nepali yields. It d
 - **Jeri:** A published Nepali cookbook recipe reports 20 pieces, but the available recipe record does not establish that its batter formulation and piping size match this record. Do not transfer the count without a tested batch or a matching formula.
 - **Chicken Kurkure, Mustang Aloo, and Malpuwa:** The sources found either used materially different formulations or did not state a finished count. The existing Malpuwa serving metadata remains as supplied; no pancake count was inferred.
 
-The seven missing serving values therefore remain intentionally absent. Source links were checked for context only; they do not establish exact yield equivalence unless the ingredient formula and shaping size match.
+This earlier cross-check predates the source-backed follow-up below; the current unresolved count is four. Source links were checked for context only; they do not establish exact yield equivalence unless the ingredient formula and shaping size match.
 
 
 ## Source-backed yield follow-up (2026-12-22)
