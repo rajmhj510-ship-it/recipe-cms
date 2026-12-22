@@ -1,7 +1,7 @@
 {
   "id": 238,
   "title": "Vegetarian / Vegan Hot and Sour Soup",
-  "description": "Vegetarian and Vegan Hot and Sour Soup is a rich, aromatic plant-based interpretation of the classic Chinese soup. A deeply savory kombu and shiitake stock is combined with wood ear mushrooms, shiitake, bamboo shoots, and tofu, then balanced with black vinegar, white pepper, soy sauce, and optional chili oil. A soy milk and cornstarch mixture can create delicate vegan egg-style ribbons while maintaining a silky restaurant-quality texture.",
+  "description": "A plant-based Chinese hot and sour soup built on a deeply savoury kombu and shiitake stock, with wood ear mushrooms, shiitake, bamboo shoots and tofu. Chinkiang black vinegar provides the tang, while white pepper supplies the characteristic heat. The broth is lightly thickened with cornstarch and finished with sesame oil and scallions; it contains no egg or dairy.",
   "category": "Chinese",
   "time": "45 min",
   "difficulty": "Medium",
@@ -43,13 +43,6 @@
       "items": [
         "2½ tbsp cornstarch",
         "3 tbsp cold water"
-      ]
-    },
-    {
-      "title": "For the Optional Vegan Egg Ribbons",
-      "items": [
-        "3 tbsp unsweetened soy milk",
-        "1 tbsp cornstarch"
       ]
     },
     {
@@ -97,15 +90,6 @@
       ]
     },
     {
-      "title": "Creating Vegan Egg Ribbons",
-      "steps": [
-        "For the optional vegan egg-style finish, whisk together unsweetened soy milk and 1 tbsp cornstarch.",
-        "Reduce the soup to a gentle swirl.",
-        "Slowly drizzle the soy milk mixture into the soup while stirring lightly in one direction to create delicate ribbon-like strands.",
-        "Alternatively, omit the mixture and serve the soup without egg-style ribbons."
-      ]
-    },
-    {
       "title": "Final Flavor Finish",
       "steps": [
         "Stir in sesame oil just before serving.",
@@ -137,7 +121,7 @@
     "Adjust the black vinegar at the end because prolonged cooking can soften its sharp acidity.",
     "White pepper is essential for the characteristic hot flavor and provides a different heat profile from chili oil.",
     "Add cornstarch slurry gradually so the soup becomes glossy and lightly thickened rather than gummy.",
-    "For the vegan egg ribbons, maintain a gentle swirl and drizzle the soy milk mixture slowly for delicate strands.",
-    "Add sesame oil and chili oil near the end to preserve their aroma and flavor."
+    "Add sesame oil and chili oil near the end to preserve their aroma and flavor.",
+    "Keep the soup fully plant-based by using vegetable stock and checking that the soy sauce, vinegar and optional Shaoxing wine contain no animal-derived ingredients."
   ]
 }
