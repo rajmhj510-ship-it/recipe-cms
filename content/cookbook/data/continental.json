@@ -357,8 +357,8 @@
     "category": "Continental",
     "file": "data/continental/cilantro-yogurt-chicken.json",
     "image": "/cookbook/images/continental/cilantro-yogurt-chicken.jpg",
-    "description": "Tender yogurt-marinated chicken infused with cilantro and herbs.",
-    "time": "3 hr",
+    "description": "Juicy chicken is marinated in thick yogurt, fresh cilantro, garlic, ginger, lemon, and warm spices, then roasted or pan-seared. A separate cool cilantro-yogurt sauce adds freshness at the table.",
+    "time": "3 hr, including 2 hr marinating",
     "difficulty": "Easy",
     "servings": "4 servings"
   },
@@ -368,7 +368,7 @@
     "category": "Continental",
     "file": "data/continental/onion-rings.json",
     "image": "/cookbook/images/continental/onion-rings.jpg",
-    "description": "Classic crispy onion rings coated with a light batter and panko breadcrumbs.",
+    "description": "Thick onion rings are dipped in a light buttermilk-and-sparkling-water batter, coated in panko, and fried until crisp and golden. Serve immediately with garlic mayonnaise, aioli, or spicy ketchup.",
     "time": "35 min",
     "difficulty": "Easy",
     "servings": "4 servings"
@@ -379,7 +379,7 @@
     "category": "Continental",
     "file": "data/continental/russian-salad.json",
     "image": "/cookbook/images/continental/russian-salad.jpg",
-    "description": "Traditional Russian salad with vegetables, creamy dressing, and optional chicken.",
+    "description": "A chilled salad of diced potatoes, carrots, peas, pickles, hard-cooked eggs, and optional cooked chicken or ham, folded through a creamy mustard mayonnaise dressing. Cut the ingredients evenly for the classic balanced texture.",
     "time": "45 min, plus chilling",
     "difficulty": "Easy",
     "servings": "4 servings"
@@ -390,7 +390,7 @@
     "category": "Continental",
     "file": "data/continental/mutton-broth.json",
     "image": "/cookbook/images/continental/mutton-broth.jpg",
-    "description": "Clear and flavorful mutton broth simmered with aromatic vegetables and herbs.",
+    "description": "A clear, deeply flavoured broth made by slowly simmering mutton bones and meat with root vegetables, herbs, and whole spices. Serve as a light soup or use as a base for other soups and stews.",
     "time": "2 hr 45 min",
     "difficulty": "Medium",
     "servings": "About 1.5 litres, depending on simmering and straining"
@@ -401,7 +401,7 @@
     "category": "Continental",
     "file": "data/continental/lamb-stew-printaniere.json",
     "image": "/cookbook/images/continental/lamb-stew-printanière.jpg",
-    "description": "Slow-braised lamb stew with spring vegetables in a rich aromatic sauce.",
+    "description": "A spring-style lamb stew of slowly braised shoulder or neck in white wine and stock, finished with tender seasonal vegetables, parsley, and a light touch of lemon. The vegetables are cooked separately and folded in at the end to retain their colour and texture.",
     "time": "2 hr 30 min",
     "difficulty": "Medium",
     "servings": "4–6 servings"
@@ -412,7 +412,7 @@
     "category": "Continental",
     "file": "data/continental/fish-fingers.json",
     "image": "/cookbook/images/continental/fish-fingers.jpg",
-    "description": "Golden crispy fish fingers served with tartar sauce and lemon wedges.",
+    "description": "Firm white fish is cut into even batons, coated in seasoned panko breadcrumbs, and fried until crisp and golden. Serve hot with tartar sauce, lemon wedges, and a fresh salad.",
     "time": "40 min",
     "difficulty": "Easy",
     "servings": "4 servings"
@@ -423,7 +423,7 @@
     "category": "Continental",
     "file": "data/continental/mixed-green-julienne-salad.json",
     "image": "/cookbook/images/continental/mixed-green-julienne-salad.jpg",
-    "description": "Elegant mixed greens and julienned vegetables with classic continental vinaigrette.",
+    "description": "A crisp salad of tender mixed greens and finely cut vegetables, finished with Parmesan, toasted nuts, and a light Dijon vinaigrette. The vegetables add colour and crunch while the greens keep the salad fresh and delicate.",
     "time": "20 min",
     "difficulty": "Easy",
     "servings": "4 servings"
@@ -434,7 +434,7 @@
     "category": "Continental",
     "file": "data/continental/cream-of-spinach-soup.json",
     "image": "/cookbook/images/continental/cream-of-spinach-soup.jpg",
-    "description": "Smooth spinach soup finished with cream, nutmeg, and fresh herbs.",
+    "description": "A velvety spinach soup made with fresh spinach, potato, leek, and stock, finished with milk and cream. Blanching and cooling the spinach before blending helps retain its fresh green colour.",
     "time": "35 min",
     "difficulty": "Easy",
     "servings": "4 servings"
