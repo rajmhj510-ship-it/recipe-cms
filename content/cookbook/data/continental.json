@@ -181,7 +181,7 @@
     "category": "Continental",
     "file": "data/continental/pan-seared-seabass-with-lemon-butter-beurre-blanc.json",
     "image": "/cookbook/images/continental/pan-seared-seabass-with-lemon-butter-beurre-blanc.jpg",
-    "description": "Perfectly pan-seared seabass paired with a rich, velvety lemon butter beurre blanc, finished with refined continental presentation.",
+    "description": "Crisp-skinned seabass is served with a silky French beurre blanc made by reducing white wine, vinegar, shallot, and lemon before whisking in cold butter. Seasonal vegetables and potato purée complete this elegant seafood main course.",
     "time": "35 min",
     "difficulty": "Medium",
     "servings": "2 servings"
@@ -192,7 +192,7 @@
     "category": "Continental",
     "file": "data/continental/baked-fish-with-orange-ginger-gel.json",
     "image": "/cookbook/images/continental/baked-fish-with-orange-ginger-gel.jpg",
-    "description": "Oven-baked white fish complemented by a vibrant orange-ginger gel and delicate beurre blanc, creating a refined modern seafood plate.",
+    "description": "Tender oven-finished white fish is served with a bright orange-and-ginger gel, seasonal vegetables, and an optional classic beurre blanc. The citrus gel adds a clean sweet-tart contrast while the butter sauce provides richness.",
     "time": "45 min",
     "difficulty": "Medium",
     "servings": "4 servings"
@@ -203,7 +203,7 @@
     "category": "Continental",
     "file": "data/continental/roasted-white-fish-with-orange-ginger-gel.json",
     "image": "/cookbook/images/continental/roasted-white-fish-with-orange-ginger-gel.jpg",
-    "description": "Roasted premium white fish served with a smooth orange–ginger gel, citrus accents, and elegant fine-dining presentation.",
+    "description": "Oven-roasted white fish is finished with a bright orange and ginger butter sauce. The quick pan sauce is reduced until fragrant and lightly glossy, giving a simple citrus contrast to the delicate fish.",
     "time": "40 min",
     "difficulty": "Medium",
     "servings": "2 servings"
@@ -214,7 +214,7 @@
     "category": "Continental",
     "file": "data/continental/meatballs-with-tomato-sauce.json",
     "image": "/cookbook/images/continental/meatballs-with-tomato-sauce.jpg",
-    "description": "Tender homemade meatballs gently simmered in a rich tomato sauce, finished with Parmesan and fresh herbs for classic comfort.",
+    "description": "Tender beef meatballs are browned in a skillet and gently simmered in a simple tomato, garlic, and herb sauce until cooked through. Serve with pasta, mashed potatoes, or crusty bread.",
     "time": "50 min",
     "difficulty": "Medium",
     "servings": "4–6 servings"
@@ -225,7 +225,7 @@
     "category": "Continental",
     "file": "data/continental/meat-balls-deep-fried-ketchup-glazed.json",
     "image": "/cookbook/images/continental/meat-balls (deep-fried- ketchup-glazed).jpg",
-    "description": "Golden deep-fried meatballs glazed with warm tomato ketchup, featuring a crisp exterior and juicy, flavorful center.",
+    "description": "Small seasoned meatballs are fried until browned and cooked through, then tossed in a simple warm ketchup glaze. Serve as a party appetizer or with mashed potatoes and vegetables for a main course.",
     "time": "40 min",
     "difficulty": "Medium",
     "servings": "About 16–20 meatballs"
@@ -236,8 +236,8 @@
     "category": "Continental",
     "file": "data/continental/waldorf-salad.json",
     "image": "/cookbook/images/continental/waldorf-salad.jpg",
-    "description": "A timeless Waldorf salad combining crisp apples, celery, grapes, toasted walnuts, and creamy mayonnaise over fresh lettuce.",
-    "time": "20 min",
+    "description": "A classic American salad created at the Waldorf Hotel, combining crisp apples, celery, grapes, and toasted walnuts in a light mayonnaise dressing. Served on lettuce leaves, it balances sweetness, acidity, crunch, and creaminess.",
+    "time": "20 min, plus chilling",
     "difficulty": "Easy",
     "servings": "4 servings"
   },
@@ -247,7 +247,7 @@
     "category": "Continental",
     "file": "data/continental/supreme-of-chicken-with-mushroom-veloute-and-truffle-mash.json",
     "image": "/cookbook/images/continental/supreme-of-chicken-with-mushroom-velouté-&-Truffle-mash.jpg",
-    "description": "Pan-seared chicken supreme served with silky mushroom velouté, truffle mashed potatoes, and glazed seasonal vegetables.",
+    "description": "Pan-seared, oven-finished chicken breast is served with a smooth mushroom velouté, buttery truffle mashed potatoes, and glazed seasonal vegetables. A refined Continental main course for a special meal.",
     "time": "60 min",
     "difficulty": "Medium",
     "servings": "2 servings"
@@ -258,7 +258,7 @@
     "category": "Continental",
     "file": "data/continental/pomme-puree-french-mashed-potatoes.json",
     "image": "/cookbook/images/continental/pomme-puree-french-mashed-potatoes.jpg",
-    "description": "Classic French mashed potatoes enriched with butter and warm milk for an ultra-silky texture.",
+    "description": "A classic French potato purée with an exceptionally smooth, silky texture. Potatoes are passed through a ricer and enriched gradually with butter and warm milk, making an elegant accompaniment to roasted meats, poultry, and rich sauces.",
     "time": "45 min",
     "difficulty": "Medium",
     "servings": "4–6 servings"
