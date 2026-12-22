@@ -1,11 +1,11 @@
 # Indian cookbook yield review
 
 Review date: 2026-12-21  
-Scope: a recheck of the 24 Indian recipe records originally flagged by the automated editorial audit. Eighteen now have explicit yield labels in the current JSON (`idli`, `idiyappam`, `malai-kofta-curry`, `kashmiri-pulao`, `jeera-rice`, `curd-rice`, `sambar`, `tomato-rice`, `chicken-curry`, `tandoori-chicken`, `chicken-65`, `chicken-vindaloo`, `chicken-shahi-korma`, `fish-curry`, `lemon-rice`, `chicken-tandoori`, `neer-dosa`, and `masala-dosa`); 6 records remain without supplied serving/yield metadata as of 2026-12-22.
+Scope: a recheck of the 24 Indian recipe records originally flagged by the automated editorial audit. Nineteen now have explicit yield labels in the current JSON (`idli`, `idiyappam`, `malai-kofta-curry`, `kashmiri-pulao`, `jeera-rice`, `curd-rice`, `sambar`, `tomato-rice`, `chicken-curry`, `tandoori-chicken`, `chicken-65`, `chicken-vindaloo`, `chicken-shahi-korma`, `fish-curry`, `lemon-rice`, `chicken-tandoori`, `neer-dosa`, `masala-dosa`, and `pork-vindaloo`); 5 records remain without supplied serving/yield metadata as of 2026-12-22.
 
 ## Findings
 
-The listed ingredient sections and instruction steps were checked for an explicit finished serving count, batch yield, or directly stated number of portions/pieces. Ten additional yields are now supported by close base-ingredient matches to published recipe sources; the 6 records below still have no reliable numerical yield:
+The listed ingredient sections and instruction steps were checked for an explicit finished serving count, batch yield, or directly stated number of portions/pieces. Eleven additional yields are now supported by close base-ingredient matches to published recipe sources; the 5 records below still have no reliable numerical yield:
 
 | Recipe file | Editorial observation | Decision |
 | --- | --- | --- |
@@ -24,7 +24,7 @@ The listed ingredient sections and instruction steps were checked for an explici
 | `masala-dosa.json` | 2 cups rice, ½ cup urad dal and 4 potatoes; close 2-cup/½-cup masala dosa recipe makes 20 dosas | Set approximate piece yield; see source note below |
 | `neer-dosa.json` | 2 cups raw rice; close 2-cup rice neer dosa recipe makes 18–20 dosas | Set approximate piece yield; see source note below |
 | `plain-rice.json` | Rice-to-water ratio supplied; no portion count stated | Keep yield blank |
-| `pork-vindaloo.json` | Meat quantity supplied; no portion count stated | Keep yield blank |
+| `pork-vindaloo.json` | 1 kg pork shoulder; close Goan pork vindaloo recipes using 1 kg pork state 4–6 servings | Set servings to 4–6; see source note below |
 | `sambar.json` | 1 cup toor dal with vegetables; a close 1-cup toor dal sambar recipe states 4 servings | Set servings to 4; see source note below |
 | `signature-curry-formula.json` | Described as a flexible formula; no batch yield stated | Keep yield blank |
 | `south-indian-coconut-based-gravy.json` | Gravy ingredients supplied; no finished volume or portions stated | Keep yield blank |
@@ -46,7 +46,7 @@ The listed ingredient sections and instruction steps were checked for an explici
 
 Do not derive servings from raw rice volume, meat weight, egg count, or generic serving suggestions. Several of these records are sauces, gravies, or flexible formulas, for which a portion count would be especially misleading without a stated finished yield.
 
-The source-backed JSON updates include `kashmiri-pulao.json` (`servings: 4`), `jeera-rice.json` (`servings: 4`), `curd-rice.json` (`servings: 4`), `sambar.json` (`servings: 4`), `tomato-rice.json` (`servings: 4`), `chicken-curry.json` (`servings: 4`), and `tandoori-chicken.json` (`servings: "3–4 servings"`). The other 6 records remain without a yield until a tested batch or a sufficiently close source confirms it.
+The source-backed JSON updates include `kashmiri-pulao.json` (`servings: 4`), `jeera-rice.json` (`servings: 4`), `curd-rice.json` (`servings: 4`), `sambar.json` (`servings: 4`), `tomato-rice.json` (`servings: 4`), `chicken-curry.json` (`servings: 4`), and `tandoori-chicken.json` (`servings: "3–4 servings"`). The other 5 records remain without a yield until a tested batch or a sufficiently close source confirms it.
 
 ## Limits
 
@@ -79,3 +79,6 @@ This is a focused review of missing yield metadata, not independent verification
 
 
 - **Masala Dosa:** Added `servings: "About 20 masala dosas"`. The current recipe uses 2 cups rice, ½ cup urad dal, and 4 medium potatoes. BeExtraVegant's Masala Dosa recipe uses the same rice/urad ratio and 5 medium potatoes, and states 20 masala dosas. This is a close-scale approximate piece yield; dosa diameter, batter thickness and griddle size affect the final count. Source: https://beextravegant.com/masala-dosa-recipe/ .
+
+
+- **Pork Vindaloo:** Added `servings: "4–6 servings"`. The current recipe uses 1 kg pork shoulder or belly with vinegar, onions, tomatoes and spices. SBS Food's Goan banquet recipe uses 1 kg pork shoulder with 2 onions and states 4 servings; The Curry Guy's Goan pork vindaloo uses 1 kg pork and states 4–6 servings. The current tomato/stock balance differs, so the range is a close-scale estimate rather than a tested yield. Sources: https://www.sbs.com.au/food/recipe/pork-vindaloo-goan-banquet/imllmhttl and https://greatcurryrecipes.net/2013/05/22/vindaloo-curry-recipe-authentic-goan-pork-vindaloo/ .
