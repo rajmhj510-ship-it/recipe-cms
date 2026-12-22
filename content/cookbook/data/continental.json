@@ -93,7 +93,7 @@
     "category": "Continental",
     "file": "data/continental/boiled-eggs.json",
     "image": "/cookbook/images/continental/boiled-eggs.jpg",
-    "description": "Perfectly boiled eggs with precise cooking times for soft, medium, or hard centers, ideal for breakfast or elegant brunch dishes.",
+    "description": "Boiled eggs are a versatile breakfast and salad ingredient. This hot-water method gives repeatable soft, jammy, or hard yolks, followed by rapid cooling to stop carryover cooking and make peeling easier.",
     "time": "15 min",
     "difficulty": "Easy",
     "servings": "4 eggs"
@@ -104,7 +104,7 @@
     "category": "Continental",
     "file": "data/continental/classic-french-toast.json",
     "image": "/cookbook/images/continental/classic-french-toast.jpg",
-    "description": "Classic French Pain Perdu featuring buttery brioche soaked in rich vanilla custard and pan-fried until golden with a creamy interior.",
+    "description": "Thick slices of day-old brioche or challah are dipped in a vanilla-scented egg custard and pan-cooked until golden outside and tender inside. Finish with berries, maple syrup, and a light dusting of icing sugar.",
     "time": "25 min",
     "difficulty": "Easy",
     "servings": "4 servings"
@@ -115,7 +115,7 @@
     "category": "Continental",
     "file": "data/continental/hash-brown-potato.json",
     "image": "/cookbook/images/continental/hash-brown-potato.jpg",
-    "description": "Golden, crispy hash browns with a tender potato center, prepared using professional techniques for maximum crunch and flavor.",
+    "description": "Grated potatoes are squeezed dry, seasoned simply, and pan-fried until the outside is crisp and golden and the centre is tender. Serve hot as a breakfast side or as a base for eggs and smoked fish.",
     "time": "35 min",
     "difficulty": "Easy",
     "servings": "4 hash-brown patties"
@@ -126,7 +126,7 @@
     "category": "Continental",
     "file": "data/continental/grilled-chicken-avocado-club-sandwich.json",
     "image": "/cookbook/images/continental/grilled-chicken-&-avocado-club-sandwich.jpg",
-    "description": "A premium grilled chicken and avocado club sandwich layered with fresh vegetables, artisan bread, and creamy garlic aioli.",
+    "description": "A toasted triple-decker sandwich layered with grilled chicken, ripe avocado, crisp lettuce, tomato, cheese, and garlic mayonnaise. Add bacon if desired and serve with fries or a fresh salad.",
     "time": "35 min",
     "difficulty": "Medium",
     "servings": "2 servings"
@@ -137,7 +137,7 @@
     "category": "Continental",
     "file": "data/continental/club-sandwich.json",
     "image": "/cookbook/images/continental/club-sandwich.jpg",
-    "description": "A classic triple-layer club sandwich filled with grilled chicken, crispy bacon, fresh vegetables, and creamy mayonnaise.",
+    "description": "A triple-decker toasted sandwich layered with cooked chicken, crisp bacon, lettuce, tomato, egg, and mayonnaise. Cut into neat triangles and serve with fries or a small salad for a classic café-style lunch.",
     "time": "20 min",
     "difficulty": "Easy",
     "servings": "1 triple-decker sandwich"
@@ -148,7 +148,7 @@
     "category": "Continental",
     "file": "data/continental/hamburger.json",
     "image": "/cookbook/images/continental/hamburger.jpg",
-    "description": "A gourmet hamburger featuring a juicy handcrafted beef patty, brioche bun, aged cheese, and fresh premium toppings.",
+    "description": "A straightforward beef burger with a juicy homemade patty, melted cheddar or Gruyère, fresh tomato, lettuce, pickles, and a tangy herb mayonnaise. Serve in toasted brioche buns with fries or a crisp salad.",
     "time": "35 min",
     "difficulty": "Medium",
     "servings": "4 burgers"
@@ -159,7 +159,7 @@
     "category": "Continental",
     "file": "data/continental/classic-hamburger.json",
     "image": "/cookbook/images/continental/classic-hamburger.jpg",
-    "description": "A classic beef hamburger served on toasted brioche with melted cheese, crispy bacon, caramelized onions, and homemade aioli.",
+    "description": "A homemade beef burger with a well-seasoned patty, melted Swiss-style cheese, crisp bacon, caramelized onions, fresh lettuce, tomato, and a quick garlic-Dijon mayonnaise. Serve in toasted brioche buns with fries or salad.",
     "time": "35 min",
     "difficulty": "Medium",
     "servings": "4 burgers"
@@ -170,7 +170,7 @@
     "category": "Continental",
     "file": "data/continental/pan-seared-seabass-with-lemon-butter-sauce.json",
     "image": "/cookbook/images/continental/pan-seared-seabass-with-lemon-butter-sauce.jpg",
-    "description": "Pan-seared seabass with crisp golden skin, served alongside a silky lemon butter sauce for an elegant restaurant-quality seafood dish.",
+    "description": "Pan-seared seabass with crisp skin is finished with a quick lemon, garlic, and caper butter pan sauce. This simpler sauce is lighter and faster than a classic beurre blanc, making it an easy weeknight seafood dish.",
     "time": "30 min",
     "difficulty": "Easy",
     "servings": "2 servings"
