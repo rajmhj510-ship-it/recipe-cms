@@ -181,9 +181,10 @@
     "category": "Arabic",
     "file": "data/arabic/mansaf.json",
     "image": "/cookbook/images/arabic/mansaf.jpg",
-    "description": "Jordan's national dish featuring tender lamb, aromatic rice, and creamy fermented yogurt sauce.",
+    "description": "Mansaf is a traditional Jordanian Arabic dish made with tender lamb cooked in aromatic spices and served over rice with a rich fermented jameed yogurt sauce. It is a celebratory dish known for its deep flavor and communal presentation.",
     "time": "2 hr 30 min",
-    "difficulty": "Hard"
+    "difficulty": "Hard",
+    "servings": 8
   },
   {
     "id": 118,
@@ -191,9 +192,10 @@
     "category": "Arabic",
     "file": "data/arabic/mandi.json",
     "image": "/cookbook/images/arabic/mandi.jpg",
-    "description": "Traditional Yemeni-style spiced rice served with slow-cooked, tender, and flavorful meat.",
-    "time": "3 hrs",
-    "difficulty": "Hard"
+    "description": "Mandi is a traditional Yemeni Arabic dish made with fragrant basmati rice and tender slow-cooked chicken or lamb, infused with aromatic spices and finished with a signature charcoal-smoked aroma. It is a celebratory dish known for its depth of flavor and restaurant-style presentation.",
+    "time": "About 3 hr with chicken or 4 hr 15 min with lamb (includes at least 1 hr marination)",
+    "difficulty": "Hard",
+    "servings": "6–8 servings (chicken version)"
   },
   {
     "id": 119,
@@ -201,9 +203,10 @@
     "category": "Arabic",
     "file": "data/arabic/kofta.json",
     "image": "/cookbook/images/arabic/kofta.jpg",
-    "description": "Perfectly seasoned minced meat shaped into skewers or patties and grilled until juicy.",
+    "description": "Kofta is a classic Arabic dish made from seasoned minced lamb or beef, shaped into skewers or logs and grilled or pan-seared until juicy and charred. It is typically served with bread, rice, sauces, and grilled vegetables for a complete meal.",
     "time": "1 hr 30 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": 4
   },
   {
     "id": 120,
@@ -211,9 +214,10 @@
     "category": "Arabic",
     "file": "data/arabic/shakshuka.json",
     "image": "/cookbook/images/arabic/shakshuka.jpg",
-    "description": "Poached eggs simmered in a rich tomato sauce with peppers, garlic, and warming spices.",
+    "description": "Shakshuka is a traditional Arabic-inspired dish of eggs gently poached in a spiced tomato and pepper sauce. It is rich, aromatic, and commonly served for breakfast or brunch with warm bread for dipping.",
     "time": "45 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": 4
   },
   {
     "id": 121,
@@ -221,9 +225,10 @@
     "category": "Arabic",
     "file": "data/arabic/kibbeh.json",
     "image": "/cookbook/images/arabic/kibbeh.jpg",
-    "description": "Crispy bulgur shells filled with savory minced meat, onions, herbs, and pine nuts.",
+    "description": "Kibbeh is a traditional Levantine Arabic dish made from a mixture of fine bulgur wheat and minced meat, shaped into stuffed croquettes and either fried or baked. It features a spiced meat filling and a crisp golden exterior with a soft, flavorful interior.",
     "time": "1 hr 45 min",
-    "difficulty": "Hard"
+    "difficulty": "Hard",
+    "servings": "About 22 kibbeh"
   },
   {
     "id": 122,
@@ -231,8 +236,9 @@
     "category": "Arabic",
     "file": "data/arabic/shish-tawook.json",
     "image": "/cookbook/images/arabic/shish-tawook.jpg",
-    "description": "Tender grilled chicken skewers marinated with yogurt, garlic, lemon, and aromatic spices.",
+    "description": "Shish Tawook is a classic Arabic grilled chicken skewer dish made with tender chicken marinated in yogurt, lemon, garlic, and warm spices, then grilled until juicy and lightly charred. It is commonly served with garlic sauce, pita bread, and pickles.",
     "time": "1 hr 30 min, plus at least 4 hr marinating",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": 6
   }
 ]
