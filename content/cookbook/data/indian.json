@@ -710,7 +710,7 @@
     "file": "data/indian/poriyal.json",
     "image": "/cookbook/images/indian/poriyal.jpg",
     "time": "20 min",
-    "difficulty": "Medium",
+    "difficulty": "Easy",
     "description": "Poriyal is a simple South Indian vegetable side in which blanched beans or other vegetables are tossed with a mustard-seed, urad-dal and curry-leaf tempering. Fresh grated coconut is folded through at the end for a light, fragrant finish.",
     "servings": 4
   },
@@ -786,7 +786,7 @@
     "category": "Indian",
     "file": "data/indian/chana-masala.json",
     "image": "/cookbook/images/indian/chana-masala.jpg",
-    "time": "1 hr 20 min",
+    "time": "1 hr 45 min (plus overnight soaking)",
     "difficulty": "Medium",
     "servings": 4,
     "description": "Chana masala is a North Indian chickpea curry simmered in an onion, tomato and spice base. Cooking the chickpeas until tender before combining them with the masala gives the gravy time to thicken and absorb flavour. Serve with bhature, roti, puri or rice."
