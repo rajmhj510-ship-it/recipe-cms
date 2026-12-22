@@ -1,7 +1,7 @@
 {
   "id": 381,
   "title": "Niçoise Salad (Salade Niçoise)",
-  "description": "A classic French composed salad of tuna, tender potatoes, green beans, tomatoes, olives, and hard-cooked eggs, dressed with a simple Dijon vinaigrette. It can be made with cooked fresh tuna or good-quality canned tuna.",
+  "description": "A restaurant-style composed interpretation of salade niçoise, arranged with tuna, tender potatoes, green beans, tomatoes, olives and hard-cooked eggs over crisp leaves. A simple Dijon vinaigrette brings the elements together. Traditional Niçoise versions vary, and some omit potatoes and green beans.",
   "category": "Continental",
   "time": "35 min",
   "difficulty": "Medium",
@@ -77,9 +77,10 @@
     ]
   },
   "chefTips": [
-    "Traditional Niçoise salads often use canned tuna or anchovies; cooked fresh tuna is a useful variation.",
-    "Cook the potatoes until tender but still holding their shape.",
+    "This is a composed restaurant-style version. For a stricter Niçoise approach, omit the potatoes and green beans and emphasize raw tomatoes, olives, anchovies, tuna and eggs.",
+    "Traditional versions commonly use good-quality canned tuna and/or anchovies; cooked fresh tuna is a useful variation.",
+    "Cook the potatoes until tender but still holding their shape, and dress them lightly while warm.",
     "Cool the eggs promptly in an ice bath before peeling.",
-    "Use cooked tuna rather than raw or rare fish for a lower-risk preparation, especially when serving children, pregnant people, older adults, or anyone with a weakened immune system."
+    "Keep the vinaigrette separate until just before serving if preparing ahead."
   ]
 }
