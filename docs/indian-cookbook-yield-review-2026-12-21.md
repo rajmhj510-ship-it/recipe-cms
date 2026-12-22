@@ -1,11 +1,11 @@
 # Indian cookbook yield review
 
 Review date: 2026-12-21  
-Scope: a recheck of the 24 Indian recipe records originally flagged by the automated editorial audit. Ten now have explicit yield labels in the current JSON (`idli`, `idiyappam`, `malai-kofta-curry`, `kashmiri-pulao`, `jeera-rice`, `curd-rice`, `sambar`, `tomato-rice`, `chicken-curry`, and `tandoori-chicken`); 14 records remain without supplied serving/yield metadata as of 2026-12-22.
+Scope: a recheck of the 24 Indian recipe records originally flagged by the automated editorial audit. Fifteen now have explicit yield labels in the current JSON (`idli`, `idiyappam`, `malai-kofta-curry`, `kashmiri-pulao`, `jeera-rice`, `curd-rice`, `sambar`, `tomato-rice`, `chicken-curry`, `tandoori-chicken`, `chicken-65`, `chicken-vindaloo`, `chicken-shahi-korma`, `fish-curry`, and `lemon-rice`); 9 records remain without supplied serving/yield metadata as of 2026-12-22.
 
 ## Findings
 
-The listed ingredient sections and instruction steps were checked for an explicit finished serving count, batch yield, or directly stated number of portions/pieces. Four additional yields are now supported by close base-ingredient matches to published recipe sources; the 14 records below still have no reliable numerical yield:
+The listed ingredient sections and instruction steps were checked for an explicit finished serving count, batch yield, or directly stated number of portions/pieces. Seven additional yields are now supported by close base-ingredient matches to published recipe sources; the 9 records below still have no reliable numerical yield:
 
 | Recipe file | Editorial observation | Decision |
 | --- | --- | --- |
@@ -46,7 +46,7 @@ The listed ingredient sections and instruction steps were checked for an explici
 
 Do not derive servings from raw rice volume, meat weight, egg count, or generic serving suggestions. Several of these records are sauces, gravies, or flexible formulas, for which a portion count would be especially misleading without a stated finished yield.
 
-The source-backed JSON updates include `kashmiri-pulao.json` (`servings: 4`), `jeera-rice.json` (`servings: 4`), `curd-rice.json` (`servings: 4`), `sambar.json` (`servings: 4`), `tomato-rice.json` (`servings: 4`), `chicken-curry.json` (`servings: 4`), and `tandoori-chicken.json` (`servings: "3–4 servings"`). The other 12 records remain without a yield until a tested batch or a sufficiently close source confirms it.
+The source-backed JSON updates include `kashmiri-pulao.json` (`servings: 4`), `jeera-rice.json` (`servings: 4`), `curd-rice.json` (`servings: 4`), `sambar.json` (`servings: 4`), `tomato-rice.json` (`servings: 4`), `chicken-curry.json` (`servings: 4`), and `tandoori-chicken.json` (`servings: "3–4 servings"`). The other 9 records remain without a yield until a tested batch or a sufficiently close source confirms it.
 
 ## Limits
 
@@ -63,3 +63,10 @@ This is a focused review of missing yield metadata, not independent verification
 
 - **Chicken 65:** The current recipe uses 600 g boneless chicken thighs. Samsung's Chicken 65 recipe uses 500 g boneless chicken and states 4 servings; additional 500 g recipes from MAGGI and Times Food also give 4–5 servings. Added `servings: 4` as a conservative close-scale estimate for the slightly larger 600 g batch; coating and tempering formulations differ, so this is not a tested yield. Sources: https://images.samsung.com/is/content/samsung/p5/in/microsite/microwave/Recipes_CookBook.pdf#page=27 , https://www.maggi.in/en/recipes/chicken-65/ , and https://recipes.timesofindia.com/recipes/chicken-65/amp_recipeshow/53683545.cms .
 - **Chicken Vindaloo:** The current recipe uses 1 kg bone-in, skinless chicken with vinegar, onions, tomatoes and whole spices. ItsGoa's Goan Chicken Vindaloo uses 1 kg bone-in chicken and states 4 servings; The Curry Guy's Goan vindaloo also uses 1 kg bone-in chicken and states 4–6 servings. Added `servings: "4–6 servings"` as a close-scale range; the current tomato/spice and coconut options differ, so this is not a tested yield. Sources: https://itsgoa.com/food/goan-chicken-vindaloo-greatcurryrecipes and https://greatcurryrecipes.net/2023/06/21/goan-chicken-vindaloo/ .
+
+
+## Further source-backed yield additions (2026-12-22)
+
+- **Chicken Shahi Korma:** The current recipe uses 1 kg bone-in chicken with yogurt, onions, cashews, cream and whole spices. Living North's Shahi Chicken Korma uses 1 kg bone-in chicken and states 4–6 servings; another 1 kg Chicken Shahi Korma recipe states 4 servings. Added `servings: "4–6 servings"` as a close-scale range; the current nut/cream balance differs, so this is not a tested yield. Sources: https://www.livingnorth.com/article/turn-heat-chicken-curry-done-three-ways and https://www.cardamum.net/recipes-blog/chicken-shahi-korma .
+- **Fish Curry:** The current recipe uses 500 g firm white fish fillets. Heart UK's South Asian fish curry recipe uses 500 g white fish and states 4 servings; Nish Kitchen's Indian fish curry also uses 500 g fish and states 4 servings. Added `servings: 4` as a close-scale estimate; the curry bases differ (the current recipe uses coconut milk), so this is not a tested yield. Sources: https://www.heartuk.org.uk/downloads/nutrition-academy/south-asian-fcs-cookbookdigital-versionfinal-approved.pdf#page=21 and https://nishkitchen.com/indian-fish-curry-video/ .
+- **Lemon Rice:** The current recipe uses 1 cup (200 g) raw rice. Rajjo's Kitchen's lemon rice uses 1 cup rice and states 4 servings; Sailu's Kitchen gives 3–4 servings for 1 cup raw rice. Added `servings: "3–4 servings"` as a close rice-quantity match; tempering details vary, so this is not a tested yield. Sources: https://rajjoskitchen.com/cuisines/indian/south-indian/ and https://www.sailusfood.com/nimmakaya-annam-lemon-rice .
