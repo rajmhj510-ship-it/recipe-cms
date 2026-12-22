@@ -1,7 +1,7 @@
 {
   "id": 112,
-  "title": "Tabouleh",
-  "description": "Tabouleh is a traditional Arabic parsley salad made with fine bulgur wheat, fresh herbs, tomatoes, onions, and a bright lemon-olive oil dressing. It is known for its refreshing, zesty flavor and is commonly served as part of a mezze platter.",
+  "title": "Tabouleh (Bulgur-Forward Salad)",
+  "description": "A bulgur-forward variation on tabouleh with parsley, mint, tomatoes, onion, and a bright lemon-olive oil dressing. It is more grain-heavy than the parsley-dominant Lebanese style and works as a refreshing mezze side.",
   "category": "Arabic",
   "time": "45 min",
   "difficulty": "Easy",
@@ -69,8 +69,9 @@
     {
       "title": "Rest and Serve",
       "steps": [
-        "Refrigerate for at least 30 minutes to allow the flavours to meld.",
-        "Taste and adjust the seasoning, then serve in a wide, shallow bowl. Garnish with a few reserved mint leaves if desired."
+        "For the freshest texture, refrigerate the chopped vegetables, herbs and drained bulgur separately if preparing ahead.",
+        "Whisk and add the dressing shortly before serving, then taste and adjust the seasoning.",
+        "If the salad has already been dressed, allow it to rest briefly (about 10–15 minutes) before serving rather than holding it dressed for an extended period. Garnish with reserved mint leaves if desired."
       ]
     }
   ],
@@ -84,9 +85,9 @@
     ]
   },
   "chefTips": [
-    "Maintain a high parsley-to-bulgur ratio for authentic freshness.",
-    "Always chop herbs by hand to preserve texture and color.",
-    "Add lemon juice before olive oil for better flavor integration.",
-    "Serve chilled and garnish with fresh mint leaves and olive oil drizzle."
+    "This version is deliberately more bulgur-forward. For a parsley-dominant Lebanese style, substantially increase the parsley and reduce the bulgur.",
+    "Chop herbs finely by hand and dry them well to preserve texture and avoid a watery salad.",
+    "Dress shortly before serving so the herbs and vegetables stay fresh and the salad does not become soggy.",
+    "Serve cool or at room temperature and garnish with fresh mint leaves and a light olive-oil drizzle."
   ]
 }

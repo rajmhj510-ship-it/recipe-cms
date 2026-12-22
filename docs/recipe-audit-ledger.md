@@ -603,3 +603,6 @@ The committed cookbook image manifest was corrected from 381 stale entries to 38
 - **Indian Plain Rice and South Indian Coconut-Based Gravy yields (2026-12-22):** Added 4 servings to each. Plain rice matches two published one-cup basmati recipes stating four servings; the coconut gravy closely matches a South Indian one-cup coconut curry stating four. Both are source-backed scale estimates, not tested batch yields. Three Indian yields remain unresolved: Brown Gravy, Makhani Gravy and Signature Curry Formula.
 - **Nepali Chicken Kurkure (Breadcrumb-Coated) yield (2026-12-22):** Added `servings: "2–3 servings"` based on a published 250 g breaded chicken-finger recipe stating 2–3 servings. Coating and seasoning differ; one Nepali yield remains unresolved (Mustang Aloo).
 
+
+
+- **Recipe consistency follow-up (2026-12-22):** Clarified Makhani Gravy's finishing-fat allocation (80 ml cream plus 20 ml reserved; 25 g of the additional butter in the base plus 5 g reserved) so the finishing step no longer calls for cream that was already fully used. Repositioned Tabouleh as a bulgur-forward variation, corrected its make-ahead/dressing sequence, and kept its yield unresolved due to the materially different herb-to-bulgur ratio. Removed residual authenticity wording from the Mustang-Style Aloo method and serving suggestions. No images were changed.

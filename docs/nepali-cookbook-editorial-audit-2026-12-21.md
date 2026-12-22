@@ -109,3 +109,8 @@ This earlier cross-check predates the source-backed follow-up below; the current
 ## Current Nepali yield status (2026-12-22)
 
 Nine of the ten Nepali recipes now have serving or piece-yield metadata. `mustang-aloo.json` remains intentionally blank because the reviewed sources do not establish a reliable serving count for this particular version. This is the only unresolved Nepali yield; it should remain blank until a tested batch or close formula match supports a value.
+
+
+## Additional terminology consistency correction (2026-12-22)
+
+- **Mustang Aloo:** Removed the remaining unsupported implication of a definitive traditional formula from the cooking method and serving suggestions. The potato-skin instruction now describes rustic texture rather than calling it authentic, and the dal-bhat pairing no longer labels the current variation as a traditional preparation. This is consistent with the recipe's revised `Mustang-Style Aloo (Spiced Potatoes)` title and description.
