@@ -4,7 +4,7 @@
     "title": "Baked Macaroni and Cheese",
     "category": "American",
     "file": "data/american/mac-and-cheese.json",
-    "image": "assets/images/italian/mac-and-cheese.jpg",
+    "image": "/cookbook/images/italian/mac-and-cheese.jpg",
     "time": "50 min",
     "difficulty": "Easy",
     "description": "A classic American comfort dish of tender macaroni in a creamy cheese sauce made with cheddar, Fontina, and Parmesan, finished with a crisp buttery panko topping. Serve as a main course or hearty side dish."
