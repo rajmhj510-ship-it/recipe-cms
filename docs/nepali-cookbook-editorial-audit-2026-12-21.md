@@ -72,3 +72,9 @@ A targeted source search was conducted for the seven missing Nepali yields. It d
 - **Chicken Kurkure, Mustang Aloo, and Malpuwa:** The sources found either used materially different formulations or did not state a finished count. The existing Malpuwa serving metadata remains as supplied; no pancake count was inferred.
 
 The seven missing serving values therefore remain intentionally absent. Source links were checked for context only; they do not establish exact yield equivalence unless the ingredient formula and shaping size match.
+
+
+## Source-backed yield follow-up (2026-12-22)
+
+- **Bara:** Added `servings: "About 13 baras"`. Firfirey's Bara recipe lists the same 500 g split black-lentil flour, 1 tbsp ginger, ½ tsp asafoetida, salt, warm water and mustard oil, and estimates about 13 patties of 60 g. The source labels the piece count as approximate/to confirm, so the CMS yield is explicitly approximate. Source: https://firfirey.travel/food/bara .
+- **Yomari:** Added `servings: "About 21 yomari"`. The current recipe's 600 g rice flour and filling ingredients match the Nepal Tourism Board heritage cookbook's 600 g formulation. Republica reports 35 pieces from 1 kg rice flour; proportional scaling to 600 g gives approximately 21 pieces. This is a scaled estimate, not a tested batch count. Sources: https://trade.ntb.gov.np/wp-content/uploads/2018/05/Experience_Nepal_Globalizing_Nepalese_Heritage_Cuisine_Recipe_Book.pdf#page=37 and https://myrepublica.nagariknetwork.com/news/sweet-delicacy-yomari-and-its-recipe .
