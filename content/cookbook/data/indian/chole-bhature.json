@@ -75,6 +75,15 @@
   ],
   "instruction": [
     {
+      "title": "Preparing the Bhature Dough",
+      "steps": [
+        "Combine maida, sooji, salt, sugar, baking powder and baking soda in a large bowl.",
+        "Add the whisked yogurt and 2 tsp dough oil. Rub and mix until the flour is evenly moistened.",
+        "Gradually add warm water and knead to a soft, smooth, elastic dough. It should be supple but not sticky; add water cautiously because flour absorption varies.",
+        "Cover with a damp cloth and rest for at least 2 hours at cool room temperature while you prepare the chole."
+      ]
+    },
+    {
       "title": "Cooking the Chole",
       "steps": [
         "Drain the soaked chickpeas and place them in a pressure cooker or Instant Pot with fresh water, the optional tea bag, and salt. Pressure-cook until fully tender; cooking time varies with chickpea age and cooker. Remove the tea bag and reserve the cooking liquid.",
@@ -92,16 +101,6 @@
         "Add the boiled chickpeas along with some of their cooking water.",
         "Simmer for 20–25 minutes until the curry becomes thick, glossy, and flavorful.",
         "Finish with the optional butter, garam masala, amchur, and fresh coriander leaves."
-      ]
-    },
-    {
-      "title": "Preparing the Bhature Dough",
-      "steps": [
-        "Combine maida, sooji, salt, sugar, baking powder, and baking soda in a large bowl.",
-        "Add whisked yogurt and the 2 tsp dough oil and mix well.",
-        "Gradually add warm water and knead into a soft dough.",
-        "Knead for 8–10 minutes until the dough becomes smooth.",
-        "Cover and let the dough rest for at least 2 hours."
       ]
     },
     {
@@ -135,11 +134,11 @@
     ]
   },
   "chefTips": [
-    "Soak the chickpeas overnight to ensure they cook evenly and become tender.",
-    "The optional tea bag gives the chole its characteristic deep color; remove it after pressure cooking.",
-    "Cook the onion-tomato masala until the oil separates before adding the chickpeas for deeper flavor.",
-    "Rest the bhatura dough for at least 2 hours to achieve a soft and puffy texture.",
-    "Maintain the oil around 175–185°C and adjust between batches. Oil that is too cool makes bhature greasy; oil that is too hot can brown them before the inside cooks.",
-    "Finish the chole with ghee and fresh lime juice for a richer restaurant-style flavor."
+    "Start the bhature dough first so it can complete its two-hour rest while the chickpeas and curry are cooking.",
+    "Soak the chickpeas overnight, then pressure-cook until fully tender; old chickpeas may need longer cooking.",
+    "The optional tea bag deepens the colour of the chickpeas. Remove it after pressure cooking and do not use a strongly flavoured tea.",
+    "Cook the onion-tomato masala until the oil separates before adding chickpeas, then simmer long enough for the chickpeas to absorb the spices.",
+    "Fry the bhature only when the chole is ready. Keep the oil at 175–185°C and adjust between batches; cool oil makes them greasy, while excessively hot oil browns them before the centre cooks.",
+    "Keep the bhature dough covered during resting and shaping so the surface does not dry out."
   ]
 }
