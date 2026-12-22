@@ -1,59 +1,60 @@
 {
   "id": 463,
-  "title": "Fried Green Chili",
-  "description": "Stuffed fried green chilies are a crisp Indian snack made by filling mild long chilies with a savoury mixture, dipping them in gram-flour batter and frying until golden. Choose mild bajji chilies, remove the seeds if you prefer less heat, and let the filling cool before stuffing.",
+  "title": "Jodhpuri Mirchi Vada (Stuffed Green Chili Fritters)",
+  "description": "A classic Rajasthani street snack from Jodhpur: large mild green chilies are slit, filled with tangy spiced potato masala, coated in seasoned gram-flour batter and fried until crisp and golden. Serve hot with green and tamarind chutneys.",
   "category": "Indian",
-  "time": "40 min",
+  "time": "Prep: 30 min | Cooking: 20–25 min",
   "difficulty": "Medium",
-  "servings": 4,
+  "servings": "4 servings (8–10 mirchi vada)",
   "image": "assets/images/indian/fried-green-chili.jpg",
   "ingredients": [
     {
       "title": "For the Chilies",
       "items": [
-        "12 fresh Bajji Mirchi (mild, long green chilies — not overly hot)",
-        "Ice water, for soaking",
-        "1 tsp lemon juice (to keep color vibrant)"
+        "8–10 large, mild Bhavnagri or banana peppers (about 500–600 g)",
+        "1 tsp lemon juice",
+        "¼ tsp salt"
       ]
     },
     {
-      "title": "For the Stuffing",
+      "title": "For the Potato Filling",
       "items": [
-        "4 tbsp khoya (milk solids), finely grated",
-        "2 tbsp roasted gram flour (besan)",
-        "1 tbsp finely chopped fresh coriander stems",
-        "1 tbsp crushed roasted peanuts",
+        "300 g potatoes (about 3 medium), boiled, peeled and mashed while warm",
+        "1 tbsp neutral oil",
+        "½ tsp cumin seeds",
         "1 tsp fennel seeds, lightly crushed",
-        "½ tsp roasted cumin powder",
-        "¼ tsp garam masala",
-        "Salt, to taste"
-      ]
-    },
-    {
-      "title": "For the Batter",
-      "items": [
-        "1 cup besan (gram flour)",
-        "2 tbsp rice flour (for crispness)",
+        "½ tsp ground coriander",
+        "½ tsp ground cumin",
+        "½ tsp Kashmiri red chili powder",
+        "½ tsp amchur (dry mango powder), or to taste",
         "¼ tsp turmeric powder",
-        "½ tsp red chili powder (Kashmiri for color)",
-        "Salt, to taste",
-        "Chilled soda water, as needed (for light, airy batter)"
+        "A pinch of asafoetida (hing)",
+        "1 green chili, finely chopped (optional)",
+        "1 tsp finely grated ginger",
+        "2 tbsp fresh coriander leaves, finely chopped",
+        "¾ tsp fine salt, or to taste"
       ]
     },
     {
-      "title": "For Frying",
+      "title": "For the Besan Batter",
       "items": [
-        "Refined peanut oil or sunflower oil"
+        "1 cup (100–110 g) besan (gram flour)",
+        "2 tbsp rice flour, for a crisper coating",
+        "¼ tsp ajwain (carom seeds), lightly crushed",
+        "¼ tsp turmeric powder",
+        "½ tsp Kashmiri red chili powder",
+        "A pinch of asafoetida (hing)",
+        "½ tsp fine salt, or to taste",
+        "120–150 ml cold water, added gradually to make a thick, smooth coating batter"
       ]
     },
     {
-      "title": "For Garnish",
+      "title": "For Frying and Serving",
       "items": [
-        "Microgreens or baby coriander leaves",
-        "Edible flowers (optional, for fine-dining plating)",
-        "Smoked paprika dust or edible gold leaf for presentation",
-        "Tamarind reduction, for plating (optional)",
-        "Mint-yogurt gel or thick mint yogurt, for plating (optional)"
+        "About 750 ml neutral oil, or enough for deep-frying in a kadai",
+        "Green chutney, for serving",
+        "Tamarind chutney, for serving",
+        "Lemon wedges, optional"
       ]
     }
   ],
@@ -61,49 +62,63 @@
     {
       "title": "Prepare the Chilies",
       "steps": [
-        "Slit the chilies lengthwise without cutting through completely.",
-        "Remove the seeds and membranes with a small spoon if you prefer a milder result. Wear food-safe gloves when handling hot chilies and avoid touching your eyes.",
-        "Soak in ice water with 1 tsp lemon juice for 10 minutes — keeps them crisp and bright.",
-        "Pat dry thoroughly."
+        "Wash the peppers and dry them thoroughly. Make one lengthwise slit in each pepper, keeping the stem attached and taking care not to cut through the opposite side.",
+        "Remove some or all of the seeds and pale membranes according to the heat of the peppers. Rub the inside lightly with the lemon juice and ¼ tsp salt; set aside while preparing the filling."
       ]
     },
     {
-      "title": "Make the Stuffing",
+      "title": "Make the Spiced Potato Filling",
       "steps": [
-        "In a bowl, mix khoya, roasted gram flour, coriander stems, peanuts, fennel, cumin powder, garam masala, and salt.",
-        "Fill each chili with the stuffing, pressing gently so they don’t split."
+        "Heat 1 tbsp oil in a pan. Add cumin seeds and crushed fennel; let them sizzle briefly without burning.",
+        "Add ginger, optional green chili, asafoetida, ground coriander, ground cumin, Kashmiri chili powder and turmeric. Stir for 15–20 seconds until aromatic.",
+        "Add the warm mashed potatoes, amchur and salt. Mix and cook for 2–3 minutes until the spices are evenly distributed and the filling is fairly dry.",
+        "Turn off the heat, fold in the chopped coriander and spread the filling on a plate to cool completely."
       ]
     },
     {
-      "title": "Make the Batter",
+      "title": "Stuff the Peppers",
       "steps": [
-        "In a mixing bowl, whisk together besan, rice flour, turmeric, chili powder, and salt.",
-        "Add chilled soda water slowly until you get a coating-consistency batter (slightly thicker than tempura).",
-        "Keep chilled — this helps create a crisp shell."
+        "Divide the cooled potato mixture into 8–10 portions. Fill each pepper through the slit, pressing gently so the filling reaches the ends without splitting the pepper.",
+        "If the peppers are very moist, dust them lightly with a little besan before dipping; this helps the batter adhere."
       ]
     },
     {
-      "title": "Fry the Chilies",
+      "title": "Prepare the Batter",
       "steps": [
-        "Heat enough oil for deep-frying to about 170°C. Keep the pan no more than half full and monitor the temperature; never leave hot oil unattended.",
-        "Dip each stuffed chili into the batter, shake off excess, and slide gently into the oil.",
-        "Fry in small batches, turning carefully, until the batter is crisp and golden and the filling is hot throughout, about 3–5 minutes depending on chili size. Drain on a rack or paper towels."
+        "Whisk together the besan, rice flour, ajwain, turmeric, Kashmiri chili powder, asafoetida and salt.",
+        "Gradually whisk in 120 ml cold water. Add a little more only if needed. The batter should be smooth and thick enough to coat the back of a spoon without running off immediately.",
+        "Rest the batter for 5–10 minutes, then whisk briefly before using."
       ]
     },
     {
-      "title": "Fine Dining Plating",
+      "title": "Fry the Mirchi Vada",
       "steps": [
-        "Slice each fried chili diagonally into two or three pieces.",
-        "Arrange artistically on a slate or porcelain plate.",
-        "Add microgreens, a dot of tamarind reduction, and a streak of mint-yogurt gel if using.",
-        "Sprinkle with smoked paprika dust, add edible gold leaf if using, or place an edible flower for elegance."
+        "Heat the frying oil in a deep kadai to 170–175°C. Keep the pan no more than half full and monitor the temperature.",
+        "Dip each stuffed pepper in the batter, turning to coat all sides and allowing excess batter to drip back into the bowl.",
+        "Lower carefully into the oil and fry in small batches over medium heat, turning occasionally, until the coating is crisp and deep golden and the pepper is tender, about 5–7 minutes depending on size.",
+        "Maintain the oil temperature between batches; overcrowding or oil that is too cool makes the coating greasy. Drain the finished vada on a wire rack."
+      ]
+    },
+    {
+      "title": "Serve",
+      "steps": [
+        "Serve hot while the coating is crisp, with green chutney and tamarind chutney. Add lemon wedges if desired."
       ]
     }
   ],
   "chefTips": [
-    "Choose mild, thick-walled bajji chilies. Wear gloves when deseeding and wash hands and utensils thoroughly afterward.",
-    "Textural Contrast: The khoya stuffing brings richness, while peanuts add crunch.",
-    "Visual Impact: Use negative space on the plate and minimal but vibrant garnish.",
-    "Flavor Layering: A smoky element (like paprika dust or charred chili oil) deepens complexity."
-  ]
+    "Choose large, mild, thick-walled Bhavnagri or banana peppers so they can hold the potato filling without tearing.",
+    "The potato filling should be seasoned assertively with salt, fennel and amchur; the pepper and batter soften those flavours.",
+    "Cool the filling completely before stuffing. Warm filling can soften the pepper and make the batter slide off.",
+    "Keep the besan batter thick enough to cling to the pepper. Add water gradually because besan absorbs liquid differently.",
+    "Fry over steady medium heat so the pepper cooks through before the batter becomes too dark.",
+    "For a less spicy result, remove the seeds and inner membranes. Wear gloves if handling hot varieties."
+  ],
+  "servingSuggestions": {
+    "title": "Serving Suggestions",
+    "items": [
+      "Serve immediately with fresh coriander-mint chutney and tangy tamarind chutney.",
+      "Pair with masala chai for a traditional Rajasthani-style snack."
+    ]
+  }
 }
