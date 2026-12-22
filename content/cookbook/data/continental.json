@@ -269,7 +269,7 @@
     "category": "Continental",
     "file": "data/continental/pineapple-cheese-cherry-sticks.json",
     "image": "/cookbook/images/continental/pineapple-cheese-&-cherry-sticks.jpg",
-    "description": "Simple continental canapé made with pineapple, cheese cubes, and maraschino cherries.",
+    "description": "A simple retro-style canapé of juicy pineapple, mild cheese, and bright maraschino cherries threaded onto small skewers. These sweet-savoury bites are quick to assemble for buffets, cocktail parties, and festive platters.",
     "time": "15 min",
     "difficulty": "Easy",
     "servings": "12–15 canapé sticks"
@@ -280,7 +280,7 @@
     "category": "Continental",
     "file": "data/continental/chicken-hawaii-salad.json",
     "image": "/cookbook/images/continental/chicken-hawaii-salad.jpg",
-    "description": "Fresh salad with grilled chicken, pineapple, crisp vegetables, and creamy Hawaiian dressing.",
+    "description": "A fresh, colourful salad of cooked chicken, sweet pineapple, crisp lettuce, cucumber, celery, and bell pepper. A tangy mayonnaise-and-yogurt dressing brings the ingredients together for a light lunch or starter.",
     "time": "35 min",
     "difficulty": "Easy",
     "servings": "2–3 servings"
@@ -291,7 +291,7 @@
     "category": "Continental",
     "file": "data/continental/cream-of-green-peas-soup.json",
     "image": "/cookbook/images/continental/cream-of-green-peas-soup.jpg",
-    "description": "Smooth and creamy green peas soup finished with fresh cream and herbs.",
+    "description": "A smooth, fresh-tasting soup made with green peas, onion, leek, and stock, then finished with a little cream. A short cooking time helps preserve the peas' sweet flavour and bright colour.",
     "time": "30 min",
     "difficulty": "Easy",
     "servings": "4 servings"
@@ -302,7 +302,7 @@
     "category": "Continental",
     "file": "data/continental/pan-seared-pork-chops-with-mustard-cream-sauce.json",
     "image": "/cookbook/images/continental/pan-seared-pork-chops-with-mustard-cream-sauce.jpg",
-    "description": "Juicy pork chops served with a rich Dijon mustard cream sauce.",
+    "description": "Bone-in pork chops are seared until golden, rested until juicy, and served with a smooth Dijon mustard cream sauce. Pair with mashed potatoes and green vegetables for a comforting Continental main course.",
     "time": "35 min",
     "difficulty": "Medium",
     "servings": "4 servings"
@@ -313,8 +313,8 @@
     "category": "Continental",
     "file": "data/continental/grilled-pork-chops-with-mustard-and-sage.json",
     "image": "/cookbook/images/continental/grilled-pork-chops-with-mustard-&-sage.jpg",
-    "description": "Herb-marinated grilled pork chops with Dijon mustard and fresh sage.",
-    "time": "2 hr 30 min",
+    "description": "Pork chops are coated in a Dijon, garlic, Worcestershire, and sage marinade, then grilled until browned and juicy. Serve with seasonal vegetables, grilled tomato, and brown sauce or pan juices.",
+    "time": "2 hr 30 min, including 2 hr marinating",
     "difficulty": "Easy",
     "servings": "4 servings"
   },
@@ -324,8 +324,8 @@
     "category": "Continental",
     "file": "data/continental/cheese-and-potato-balls.json",
     "image": "/cookbook/images/continental/cheese-&-potato balls.jpg",
-    "description": "Golden crispy potato balls stuffed with melted cheese and coated in crunchy breadcrumbs.",
-    "time": "45 min",
+    "description": "Golden, crunchy potato bites with a creamy seasoned centre and a cube of melting mozzarella inside. A crisp breadcrumb coating makes them a crowd-friendly starter served with marinara or a cool dipping sauce.",
+    "time": "45 min, plus chilling",
     "difficulty": "Easy",
     "servings": "about 20–24 balls"
   },
@@ -335,7 +335,7 @@
     "category": "Continental",
     "file": "data/continental/potato-egg-salad.json",
     "image": "/cookbook/images/continental/potato-egg-salad.jpg",
-    "description": "Creamy potato and egg salad with Dijon dressing and fresh herbs.",
+    "description": "Tender baby potatoes and hard-cooked eggs are tossed with celery, red onion, fresh herbs, and a creamy Dijon-mayonnaise dressing. Serve chilled as a light lunch, picnic dish, or side for grilled meats and seafood.",
     "time": "35 min, plus chilling",
     "difficulty": "Easy",
     "servings": "4 servings"
@@ -346,7 +346,7 @@
     "category": "Continental",
     "file": "data/continental/creamy-cauliflower-soup.json",
     "image": "/cookbook/images/continental/creamy-cauliflower-soup.jpg",
-    "description": "Velvety cauliflower soup enriched with cream and aromatic vegetables.",
+    "description": "A smooth, comforting soup of cauliflower, potato, leek, and garlic, enriched with cream and finished with fresh herbs. Potato gives the soup body while the cauliflower provides its delicate flavour.",
     "time": "40 min",
     "difficulty": "Easy",
     "servings": "4–6 servings"
