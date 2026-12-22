@@ -14,6 +14,17 @@
 - [ ] Each local image path points to a file added under `public/cookbook/images/`.
 - [ ] No passwords, API keys, private data, or copied copyrighted text are included.
 
+### Image provenance (complete for every added or replaced image)
+
+| Recipe/image path | Creator or source URL | Rights basis (owned / written permission / license) | License or permission evidence URL | Edits made |
+| --- | --- | --- | --- | --- |
+| | | | | |
+
+- For an original photo, identify the photographer/creator and confirm that the project has permission to publish it.
+- For a third-party image, include the exact source page and license/permission evidence; a direct image URL or a public GitHub URL is not a license.
+- For generated imagery, identify the generating tool/service and confirm the applicable commercial/publication rights.
+- Do not submit an image when its source or permission basis is unknown.
+
 ### Validation
 - [ ] Cookbook validation workflow passes.
 - [ ] I reviewed the rendered recipe JSON and image reference.
