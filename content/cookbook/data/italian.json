@@ -11,7 +11,7 @@
   },
   {
     "id": 901,
-    "title": "Chicken Cacciatore",
+    "title": "Chicken Cacciatore (Hunter-Style Chicken)",
     "category": "Italian",
     "file": "data/italian/chicken-cacciatore.json",
     "image": "assets/images/italian/chicken-cacciatore.jpg",
@@ -71,7 +71,7 @@
   },
   {
     "id": 907,
-    "title": "Pizza alla Funghi",
+    "title": "Pizza alla Funghi (Mushroom Pizza)",
     "category": "Italian",
     "file": "data/italian/pizza-alla-funghi.json",
     "image": "assets/images/italian/pizza-alla-funghi.jpg",
