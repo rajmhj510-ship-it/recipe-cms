@@ -633,3 +633,14 @@ These are source-aligned editorial adaptations, not claims that the exact CMS ba
 - **Unresolved yields: 1 total** — Mustang Aloo (Nepali). Its adapted Thakali ghee-and-jimbu method has no published batch yield; the CMS measures are editorial home-kitchen quantities, so the servings field remains blank.
 - **Resolved source-supported yields: 4** — Lebanese Tabouleh (6 servings), Brown Gravy (at least 8 portions), Makhani Gravy (about 1½ cups gravy), and Restaurant-Style Mushroom Masala with Matar (6 servings).
 - These are source-stated or close source-aligned batch yields, not independent kitchen-test results. The recipe adaptations and their limits are documented above. No images were replaced or regenerated.
+
+
+## Production database content synchronization assessment (2026-12-22)
+
+A read-only production database inspection found 428 recipe rows. The GitHub cookbook contains 365 unique source IDs. Exact `githubId` matching finds 214 source/database pairs; 151 GitHub source IDs have no exact database row. The database has 220 linked rows in total, of which 6 linked IDs are absent from the current source index.
+
+There are 208 legacy database rows with no `githubId`. A read-only comparison of their slugs against recipe filenames found 124 unique filename candidates, 2 ambiguous candidates, and 82 rows with no candidate. Separately, 42 linked rows have a slug candidate whose source ID differs from the row's current `githubId`. These counts are diagnostic only: no IDs were remapped and no legacy rows were changed.
+
+A field-by-field dry run of the five revised recipes found content differences in all five records (database row IDs 23, 61, 100, 303 and 358). Differences include recipe titles, descriptions, ingredient and method sections, serving suggestions, chef tips and yield metadata. Images, image paths, prep/cook timing, difficulty, slugs, featured flags and favorite flags were intentionally excluded from synchronization. The planner is read-only, uses exact source IDs for recipe matching, reports slug candidates only for manual review, and has no automatic apply mode.
+
+No production database writes were performed. A future content update must preserve editor-owned fields, resolve the 42 identity conflicts and legacy candidates separately, and be tested against an isolated database branch before any production application.

@@ -50,6 +50,8 @@ assert.deepEqual(plan.matched[0].changes.map((change) => change.field), [
 assert.equal(plan.matched[0].changes.find((change) => change.field === "servings").source, 6);
 assert.equal(plan.safety.writesPerformed, false);
 assert.equal(plan.safety.automaticApply, false);
+assert.equal(plan.unlinkedDatabaseCount, 0);
+assert.equal(plan.identityConflictCount, 0);
 assert.ok(plan.safety.excludedDatabaseFields.includes("image"));
 assert.ok(plan.safety.excludedDatabaseFields.includes("featured"));
 
@@ -75,6 +77,8 @@ const unlinked = buildCookbookContentSyncPlan([{
 }], source);
 assert.equal(unlinked.missingDatabaseCount, 1);
 assert.equal(unlinked.unmatchedDatabaseCount, 0);
+assert.equal(unlinked.unlinkedDatabaseCount, 1);
+assert.equal(unlinked.unlinkedSlugCandidateCount, 0);
 
 assert.throws(
   () => buildCookbookContentSyncPlan([], [source[0], source[0]]),
@@ -89,3 +93,16 @@ assert.throws(
 );
 
 console.log("Cookbook content sync plan tests passed.");
+
+const legacyCandidate = buildCookbookContentSyncPlan([{
+  id: 902, githubId: null, title: "Tabouleh", slug: "tabouleh",
+}], source);
+assert.equal(legacyCandidate.unlinkedSlugCandidateCount, 1);
+assert.equal(legacyCandidate.unlinkedSlugCandidates[0].candidateSourceId, 112);
+
+const conflictingIdentity = buildCookbookContentSyncPlan([{
+  id: 903, githubId: 999, title: "Tabouleh", slug: "tabouleh",
+}], source);
+assert.equal(conflictingIdentity.identityConflictCount, 1);
+assert.equal(conflictingIdentity.identityConflicts[0].currentSourceId, 999);
+assert.equal(conflictingIdentity.identityConflicts[0].candidateSourceId, 112);
