@@ -359,7 +359,8 @@
     "image": "/cookbook/images/chinese/honey-glazed-mushrooms.jpg",
     "time": "20 min",
     "difficulty": "Easy",
-    "description": "Honey Glazed Mushrooms are a glossy Chinese-style appetizer or side dish featuring golden-seared mushrooms coated in a sweet, savory, tangy glaze. Fragrant garlic and ginger combine with honey, soy sauce, oyster sauce, and rice vinegar, while sesame oil adds a rich aromatic finish."
+    "description": "Honey Glazed Mushrooms are a glossy Chinese-style appetizer or side dish featuring golden-seared mushrooms coated in a sweet, savory, tangy glaze. Fragrant garlic and ginger combine with honey, soy sauce, oyster sauce, and rice vinegar, while sesame oil adds a rich aromatic finish.",
+    "servings": "2–3 servings"
   },
   {
     "id": 236,
@@ -369,7 +370,8 @@
     "image": "/cookbook/images/chinese/crispy-fried-lettuce.jpg",
     "time": "15 min",
     "difficulty": "Easy",
-    "description": "A quick Chinese vegetable side made by flash-stir-frying crisp romaine or cos lettuce with garlic in a very hot wok. A restrained seasoning of salt or oyster sauce lets the lettuce stay bright, tender-crisp and fresh; it is cooked in minutes, not battered or deep-fried."
+    "description": "A quick Cantonese-style vegetable side made by flash-stir-frying crisp romaine or cos lettuce with garlic in a very hot wok. A restrained seasoning of salt or oyster sauce lets the lettuce stay bright, tender-crisp and fresh; it is cooked in minutes, not battered or deep-fried.",
+    "servings": "4 servings"
   },
   {
     "id": 237,
@@ -379,7 +381,8 @@
     "image": "/cookbook/images/chinese/hot-and-sour-soup.jpg",
     "time": "45 min",
     "difficulty": "Medium",
-    "description": "Hot and Sour Soup is a classic Chinese soup known for its bold contrast of sourness, peppery heat, savory broth, tender mushrooms, bamboo shoots, tofu, and delicate egg ribbons. A rich clear stock combined with Chinkiang black vinegar and white pepper creates the characteristic balanced flavor, while cornstarch gives the soup a silky restaurant-style texture."
+    "description": "Hot and Sour Soup is a classic Chinese soup known for its bold contrast of sourness, peppery heat, savory broth, tender mushrooms, bamboo shoots, tofu, and delicate egg ribbons. A rich clear stock combined with Chinkiang black vinegar and white pepper creates the characteristic balanced flavor, while cornstarch gives the soup a silky restaurant-style texture.",
+    "servings": "4–6 servings"
   },
   {
     "id": 238,
@@ -400,7 +403,8 @@
     "image": "/cookbook/images/chinese/vegetable-noodle-soup.jpg",
     "time": "45 min",
     "difficulty": "Medium",
-    "description": "Vegetable Noodle Soup is a comforting Chinese-style bowl featuring springy noodles, crisp seasonal vegetables, and a fragrant vegetable broth infused with ginger, garlic, green onion, soy sauce, and sesame oil. Light yet deeply savory, the soup balances tender vegetables with fresh garnishes and optional chili oil for a warm, aromatic finish."
+    "description": "Vegetable Noodle Soup is a comforting Chinese-style bowl featuring springy noodles, crisp seasonal vegetables, and a fragrant vegetable broth infused with ginger, garlic, green onion, soy sauce, and sesame oil. Light yet deeply savory, the soup balances tender vegetables with fresh garnishes and optional chili oil for a warm, aromatic finish.",
+    "servings": "4 servings"
   },
   {
     "id": 243,
@@ -410,7 +414,8 @@
     "image": "/cookbook/images/chinese/wonton-soup.jpg",
     "time": "45 min",
     "difficulty": "Medium",
-    "description": "Wonton Soup is a classic Chinese comfort dish featuring delicate handmade wontons filled with savory pork, sweet shrimp, ginger, and spring onions, served in a clear aromatic chicken broth. The combination of tender dumplings, fragrant broth, and fresh garnishes creates a refined restaurant-style soup that is light yet deeply satisfying."
+    "description": "Wonton Soup is a classic Chinese comfort dish featuring delicate handmade wontons filled with savory pork, sweet shrimp, ginger, and spring onions, served in a clear aromatic chicken broth. The combination of tender dumplings, fragrant broth, and fresh garnishes creates a refined restaurant-style soup that is light yet deeply satisfying.",
+    "servings": "4–6 servings"
   },
   {
     "id": 244,
@@ -420,7 +425,8 @@
     "image": "/cookbook/images/chinese/homemade-chinese-noodles-with-stir-fried-vegetables.jpg",
     "time": "1 hr 30 min",
     "difficulty": "Medium",
-    "description": "Homemade Chinese Noodles with Stir-Fried Vegetables combines fresh hand-cut noodles with crisp colorful vegetables tossed in a savory soy and oyster sauce glaze. The noodles are kneaded, rested, rolled, and cut by hand before being quickly stir-fried over high heat for a glossy restaurant-style finish with authentic wok hei."
+    "description": "Homemade Chinese Noodles with Stir-Fried Vegetables combines fresh hand-cut noodles with crisp colorful vegetables tossed in a savory soy and oyster sauce glaze. The noodles are kneaded, rested, rolled, and cut by hand before being quickly stir-fried over high heat for a glossy restaurant-style finish with authentic wok hei.",
+    "servings": "3–4 servings"
   },
   {
     "id": 245,
