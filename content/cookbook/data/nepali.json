@@ -16,7 +16,7 @@
     "category": "Nepali",
     "file": "data/nepali/buff-steamed-momo.json",
     "image": "/cookbook/images/nepali/buff-steamed-momo.jpg",
-    "description": "Classic Nepali dumplings filled with finely minced water buffalo, onion, spring onion, ginger, garlic and warming spices, then steamed until tender.",
+    "description": "Buff Steamed Mo:Mo are classic Nepali dumplings filled with finely minced water buffalo, onion, spring onion, ginger, garlic and warming spices. The soft flour wrappers are pleated around the juicy filling and steamed until tender; serve hot with tomato-sesame achar or a spicy jhol.",
     "time": "1 hr 15 min",
     "difficulty": "Medium",
     "servings": 6
@@ -27,7 +27,7 @@
     "category": "Nepali",
     "file": "data/nepali/chicken-kurkure.json",
     "image": "/cookbook/images/nepali/chicken-kurkure.jpg",
-    "description": "Crispy chicken strips marinated with Nepali-style spices, coated in crushed cornflakes and fried until golden; serve with a tangy dip.",
+    "description": "Chicken Kurkure is a crispy, restaurant-style chicken appetizer celebrated for its super crunchy cornflake coating, juicy flavorful chicken, and perfectly balanced seasoning. Golden and crunchy on the outside with tender chicken inside, it is served with dips, lemon, and fresh garnish for a stylish presentation.",
     "time": "About 90 min (plus optional overnight refrigerated marination)",
     "difficulty": "Medium",
     "servings": "3–4 servings"
@@ -38,7 +38,7 @@
     "category": "Nepali",
     "file": "data/nepali/ultimate-restaurant-style-chicken-kurkure.json",
     "image": "/cookbook/images/nepali/ultimate-restaurant-style-chicken-kurkure.jpg",
-    "description": "A crisp, spiced chicken-finger appetizer with a light flour-and-breadcrumb coating, served hot with mint chutney or a dip.",
+    "description": "A crisp, spiced chicken-finger appetizer with a light flour-and-breadcrumb coating. This version uses a simpler coating than the cornflake-crusted Chicken Kurkure recipe, and is best served immediately with mint chutney or a dip.",
     "time": "90 min",
     "difficulty": "Medium",
     "servings": "2–3 servings"
@@ -49,7 +49,7 @@
     "category": "Nepali",
     "file": "data/nepali/lal-mohan.json",
     "image": "/cookbook/images/nepali/lal-mohan.jpg",
-    "description": "Nepali syrup-soaked dough sweets made with flour, semolina, yogurt and ghee, gently fried and soaked in cardamom-scented sugar syrup.",
+    "description": "Lal Mohan is a Nepali syrup-soaked dough sweet in the gulab-jamun family, made here with flour, semolina, yogurt and ghee. The small dough balls are gently fried until cooked through, then soaked in cardamom-scented sugar syrup. This home-style version includes optional milk powder and semolina for a slightly richer, more textured centre.",
     "time": "1 hr",
     "difficulty": "Medium",
     "servings": 12
@@ -60,7 +60,7 @@
     "category": "Nepali",
     "file": "data/nepali/malpuwa.json",
     "image": "/cookbook/images/nepali/malpuwa.jpg",
-    "description": "Soft-centred, lightly crisp-edged fried pancakes made with flour, semolina, milk, fennel and cardamom, briefly dipped in fragrant sugar syrup.",
+    "description": "Malpuwa are soft-centred, lightly crisp-edged fried pancakes popular across parts of South Asia, including Nepal. This home-style version uses flour, semolina, milk, fennel and cardamom, then briefly dips the pancakes in fragrant sugar syrup. Thickness and sweetness can be adjusted to taste; serve warm, with rabri or chopped nuts if desired.",
     "time": "1 hr",
     "difficulty": "Medium",
     "servings": 6
