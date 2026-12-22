@@ -188,7 +188,7 @@ try {
     DROP FUNCTION reject_test_ingredient_item();
   `);
 
-  const successfulImport = runImporter(["--apply"]);
+  const successfulImport = runImporter(["--apply", "--require-empty-database"]);
   assert.equal(successfulImport.status, 0, successfulImport.output);
   assert.match(successfulImport.output, /Imported: 3/);
   const unicodeSlugs = await client.query(
