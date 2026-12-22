@@ -1,17 +1,17 @@
 # Arabic cookbook yield review
 
 Review date: 2026-12-21  
-Scope: the 11 Arabic recipe records originally flagged by the automated editorial audit because their `servings` field was absent. Five source-supported yields have now been added on 2026-12-22; six remain unresolved.
+Scope: the 11 Arabic recipe records originally flagged by the automated editorial audit because their `servings` field was absent. Six source-supported yields have now been added on 2026-12-22; five remain unresolved.
 
 ## Findings
 
-The ingredient lists and instruction steps were inspected for an explicit finished serving count or a directly stated batch yield. Three additional close-scale source matches support Mansaf (8 servings), Chicken Kabsa (8 servings), and Kofta (4 servings); the remaining unresolved records are listed below:
+The ingredient lists and instruction steps were inspected for an explicit finished serving count or a directly stated batch yield. Four additional close-scale source matches support Mansaf (8 servings), Chicken Kabsa (8 servings), Kofta (4 servings), and Kabsa (8 servings for the chicken version); the remaining unresolved records are listed below:
 
 | Recipe file | Ingredient/method context | Decision |
 | --- | --- | --- |
 | `chicken-kabsa.json` | 1.5–2 kg whole chicken and 2 cups rice; a close Kabsa recipe with 3 lb chicken and 2 cups basmati rice states 8 servings | Set servings to 8; see source note below |
 | `fattoush-salad.json` | 2–3 pita breads and a large salad; a close 2-pita recipe states 4 servings | Set servings to 4; source note below |
-| `kabsa.json` | 1.5 kg chicken or lamb and 3 cups rice; no stated portions | Keep yield blank |
+| `kabsa.json` | 1.5 kg chicken (or lamb) and 3 cups rice; a close chicken Kabsa recipe with the same chicken and rice quantities states 8 servings | Set servings to 8 for the chicken version; see source note below |
 | `kibbeh.json` | Bulgur and meat mixture with a separate filling; no stated piece count | Keep yield blank |
 | `kofta.json` | 500 g ground lamb; a close lamb-kofta recipe using the same mince quantity states 4 servings | Set servings to 4; see source note below |
 | `maklouba.json` | 1.5 kg meat and 3 cups rice; no stated portions | Keep yield blank |
@@ -27,13 +27,14 @@ The ingredient lists and instruction steps were inspected for an explicit finish
 - **Shish Tawook:** The current recipe specifies 1 kg boneless chicken. A published Shish Tawook recipe using the same 1 kg boneless chicken quantity states 6 servings. Added `servings: 6`; the serving count is based on the matching main-protein quantity, not a guessed skewer count. Source: https://www.sugarspicenmore.com/chicken-shish-tawook/ .
 - **Mansaf:** The current recipe specifies 2 kg bone-in lamb and 3 cups basmati rice. Hungry Paprikas' Jordanian Mansaf recipe states 8 servings and uses 1½–2 kg bone-in lamb plus 3 cups medium-grain rice. Added `servings: 8` as a close-scale yield match based on the same lamb and rice quantities. The rice variety and jameed formulation differ, so this is not an exact formula match or tested batch yield. Source: https://www.hungrypaprikas.com/mansaf/ .
 - **Chicken Kabsa:** The current recipe specifies a 1.5–2 kg whole chicken and 2 cups basmati rice. Gimme Delicious' Chicken Kabsa states 8 servings and uses a 3 lb whole chicken with the same 2 cups basmati rice. Added `servings: 8`; the chicken size is slightly smaller in the source, so this is a close scale comparison, not a tested yield. Source: https://gimmedelicious.com/chicken-kabsa/ .
+- **Kabsa:** The current recipe's chicken branch uses 1.5 kg chicken and 3 cups basmati rice. Yummy Tummy Aarthi's Kabsa recipe uses the same 1.5 kg whole chicken and 3 cups basmati rice and states 8 servings. Added `servings: 8`, grounded on the chicken version; the current lamb alternative may yield differently. Source: https://www.yummytummyaarthi.com/al-kabsa-recipe-saudi-kabsa-recipe/ .
 - **Kofta:** The current recipe uses 500 g ground lamb. The Tasteful Pantry's Middle Eastern lamb kofta recipe uses the same 500 g lamb mince and states 4 servings. Added `servings: 4` based on the matching main-protein quantity; spice and shaping details differ, so this is not an exact formula match or tested batch yield. Source: https://thetastefulpantry.com/lamb-kofta/ .
 
 ## Editorial decision
 
 Do not infer portions from meat weight, rice volume, egg count, or the number of pita breads. Those quantities are not a reliable substitute for a recipe's intended serving size, especially where the dish may be served as a shared platter or as part of a larger meal.
 
-The source-backed follow-up changed `fattoush-salad.json` (`servings: 4`), `shish-tawook.json` (`servings: 6`), `mansaf.json` (`servings: 8`), `chicken-kabsa.json` (`servings: 8`), and `kofta.json` (`servings: 4`). The other six records remain without a yield until a tested batch or sufficiently close source confirms it.
+The source-backed follow-up changed `fattoush-salad.json` (`servings: 4`), `shish-tawook.json` (`servings: 6`), `mansaf.json` (`servings: 8`), `chicken-kabsa.json` (`servings: 8`), and `kofta.json` (`servings: 4`). The other five records remain without a yield until a tested batch or sufficiently close source confirms it.
 
 ## Limits
 
@@ -47,4 +48,4 @@ A subsequent file-by-file pass covered all 22 Arabic recipe records and found tw
 - `mansaf.json`: the ingredient list included warm water to dissolve dried jameed, but the method did not tell the cook to use it. The method now specifies soaking/dissolving dried jameed in that measured water and omitting it when using Greek yogurt.
 - `labneh.json`: a chef tip described refrigeration during straining as necessary for "safe fermentation". Labneh is strained yogurt, not a fermentation step in this recipe; the wording now correctly says refrigeration is for food safety and texture.
 
-Six Arabic yields remain intentionally blank after the additional Chicken Kabsa and Kofta source checks. This additional pass is a consistency review, not a complete independent verification of regional authenticity, every quantity, or all food-safety dimensions.
+Five Arabic yields remain intentionally blank after the additional Kabsa source check. This additional pass is a consistency review, not a complete independent verification of regional authenticity, every quantity, or all food-safety dimensions.
