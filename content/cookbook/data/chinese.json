@@ -32,7 +32,7 @@
   },
   {
     "id": 204,
-    "title": "Mala Chili Oil",
+    "title": "Mala Chili Oil (Sichuan Style)",
     "category": "Chinese",
     "file": "data/chinese/mala-chili-oil.json",
     "image": "/cookbook/images/chinese/mala-chili-oil.jpg",
@@ -42,7 +42,7 @@
   },
   {
     "id": 205,
-    "title": "Hot Chili Sauce",
+    "title": "Hot Chili Sauce (Làjiāo Jiàng)",
     "category": "Chinese",
     "file": "data/chinese/hot-chili-sauce.json",
     "image": "/cookbook/images/chinese/hot-chili-sauce.jpg",
@@ -72,7 +72,7 @@
   },
   {
     "id": 209,
-    "title": "Mantou",
+    "title": "Mantou (Chinese Steamed Buns)",
     "category": "Chinese",
     "file": "data/chinese/mantou.json",
     "image": "/cookbook/images/chinese/mantou.jpg",
@@ -92,7 +92,7 @@
   },
   {
     "id": 211,
-    "title": "Bean Curd Soup",
+    "title": "Bean Curd Soup (Doufu Tang)-Chinese Tofu Soup",
     "category": "Chinese",
     "file": "data/chinese/bean-curd-soup.json",
     "image": "/cookbook/images/chinese/bean-curd-soup.jpg",
@@ -344,7 +344,7 @@
   },
   {
     "id": 237,
-    "title": "Hot and Sour Soup",
+    "title": "Hot and Sour Soup (Suān Là Tāng)",
     "category": "Chinese",
     "file": "data/chinese/hot-and-sour-soup.json",
     "image": "/cookbook/images/chinese/hot-and-sour-soup.jpg",
