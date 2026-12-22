@@ -84,3 +84,8 @@ This earlier cross-check predates the source-backed follow-up below; the current
 ## Additional source-backed yield follow-up (2026-12-22)
 
 - **Jeri:** Added `servings: "6–8 servings"`. Your Food Lab's jalebi recipe specifies 500 g refined flour and serves 6–8 people, matching the current Jeri recipe's 500 g maida as its principal batter ingredient. The current recipe adds cornflour and rice flour and uses a different syrup ratio, so this is a close-scale serving estimate only—not a verified piece count or tested yield. Source: https://www.youtube.com/watch?v=hgwdaU-K5wk .
+
+
+## Additional food-safety wording correction (2026-12-22)
+
+- **Chicken Kurkure:** Clarified that the initial one-hour chicken marinade, as well as the optional overnight marinade, must be refrigerated. The earlier method explicitly mentioned refrigeration only for the overnight option, leaving the first-hour handling ambiguous. The updated instruction says to cover and refrigerate for at least one hour.
