@@ -95,7 +95,8 @@
     "image": "/cookbook/images/chinese/spring-rolls.jpg",
     "time": "About 1 hr 15 min (with homemade wrappers; less with store-bought)",
     "difficulty": "Medium",
-    "description": "Crisp golden spring rolls are filled with a savory mixture of cabbage, carrot, bean sprouts, shiitake mushrooms and pork, chicken or a vegetarian alternative. Wrap the cooled filling in thin homemade or store-bought wrappers and fry until crunchy."
+    "description": "Crisp golden spring rolls are filled with a savory mixture of cabbage, carrot, bean sprouts, shiitake mushrooms and pork, chicken or a vegetarian alternative. Wrap the cooled filling in thin homemade or store-bought wrappers and fry until crunchy.",
+    "servings": "12–14 rolls"
   },
   {
     "id": 211,
@@ -105,7 +106,8 @@
     "image": "/cookbook/images/chinese/bean-curd-soup.jpg",
     "time": "40 min",
     "difficulty": "Easy",
-    "description": "A light Chinese tofu soup with soft tofu, shiitake mushrooms, carrot and corn in a gently infused ginger-garlic broth. Finish with spring onion, coriander and a little sesame oil; cooked chicken, shrimp or pork can be added if desired."
+    "description": "A light Chinese tofu soup with soft tofu, shiitake mushrooms, carrot and corn in a gently infused ginger-garlic broth. Finish with spring onion, coriander and a little sesame oil; cooked chicken, shrimp or pork can be added if desired.",
+    "servings": 4
   },
   {
     "id": 212,
@@ -115,7 +117,8 @@
     "image": "/cookbook/images/chinese/tomato-egg-drop-soup.jpg",
     "time": "25 min",
     "difficulty": "Easy",
-    "description": "A comforting Chinese soup of ripe tomatoes simmered with garlic, ginger and stock, finished with delicate ribbons of beaten egg. A little soy and sesame oil deepen the flavor, while spring onion and white pepper provide a fresh finish."
+    "description": "A comforting Chinese soup of ripe tomatoes simmered with garlic, ginger and stock, finished with delicate ribbons of beaten egg. A little soy and sesame oil deepen the flavor, while spring onion and white pepper provide a fresh finish.",
+    "servings": "4 servings"
   },
   {
     "id": 213,
@@ -136,7 +139,8 @@
     "image": "/cookbook/images/chinese/chicken-fried-rice.jpg",
     "time": "30 min",
     "difficulty": "Easy",
-    "description": "A quick Chinese-style fried rice made with chilled jasmine rice, diced chicken, scrambled eggs, peas, carrots and spring onions. Light soy, oyster sauce and sesame oil season the grains while keeping the chicken tender."
+    "description": "A quick Chinese-style fried rice made with chilled jasmine rice, diced chicken, scrambled eggs, peas, carrots and spring onions. Light soy, oyster sauce and sesame oil season the grains while keeping the chicken tender.",
+    "servings": "3–4 servings"
   },
   {
     "id": 215,
@@ -146,7 +150,8 @@
     "image": "/cookbook/images/chinese/sweet-and-sour-chicken.jpg",
     "time": "About 40 min",
     "difficulty": "Medium",
-    "description": "Crispy battered chicken pieces are coated in a glossy sweet-and-sour sauce made with ketchup, vinegar, sugar and soy. Bell peppers, onion and pineapple add color and freshness; serve immediately with steamed rice."
+    "description": "Crispy battered chicken pieces are coated in a glossy sweet-and-sour sauce made with ketchup, vinegar, sugar and soy. Bell peppers, onion and pineapple add color and freshness; serve immediately with steamed rice.",
+    "servings": "4 servings"
   },
   {
     "id": 216,
@@ -156,7 +161,8 @@
     "image": "/cookbook/images/chinese/braised-chicken-drumsticks.jpg",
     "time": "1 hr 15 min, plus 30 min marinating",
     "difficulty": "Medium",
-    "description": "Chicken drumsticks are marinated, seared and slowly braised with ginger, garlic, green onion and light and dark soy sauces. The sauce is reduced to a glossy, gently sweet-savory glaze that pairs well with steamed rice."
+    "description": "Chicken drumsticks are marinated, seared and slowly braised with ginger, garlic, green onion and light and dark soy sauces. The sauce is reduced to a glossy, gently sweet-savory glaze that pairs well with steamed rice.",
+    "servings": 4
   },
   {
     "id": 217,
@@ -166,7 +172,8 @@
     "image": "/cookbook/images/chinese/soft-fried-chicken-with-hot-bean-sauce.jpg",
     "time": "About 45 min",
     "difficulty": "Medium",
-    "description": "Tender marinated chicken pieces are coated in starch and fried until crisp, then tossed in a savory, spicy doubanjiang sauce with garlic, ginger and scallions. Serve immediately with steamed rice or noodles so the chicken retains its texture."
+    "description": "Tender marinated chicken pieces are coated in starch and fried until crisp, then tossed in a savory, spicy doubanjiang sauce with garlic, ginger and scallions. Serve immediately with steamed rice or noodles so the chicken retains its texture.",
+    "servings": "4 servings"
   },
   {
     "id": 218,
