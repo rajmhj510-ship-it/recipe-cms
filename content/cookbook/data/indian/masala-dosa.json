@@ -13,7 +13,7 @@
         "2 cups raw rice (dosa rice or parboiled idli rice)",
         "½ cup urad dal (split, skinless black gram)",
         "2 tbsp chana dal (optional)",
-        "1 tbsp fenugreek (methi) seeds",
+        "2 tsp fenugreek (methi) seeds",
         "½ cup poha (flattened rice)",
         "Salt, to taste",
         "Water, as needed for soaking and grinding the batter"
@@ -49,11 +49,13 @@
     {
       "title": "Prepare the Dosa Batter",
       "steps": [
-        "Wash the rice, urad dal, and fenugreek seeds thoroughly. Wash the optional chana dal separately if using.",
-        "Soak the rice, urad dal, optional chana dal and fenugreek seeds for about 4–6 hours. Soak the poha separately for the final 20–30 minutes before grinding.",
-        "Grind everything together with cold water into a smooth, slightly thick batter.",
-        "Cover and ferment for about 8–12 hours in a warm place, until the batter rises noticeably and becomes airy. Cooler rooms may require longer; do not use batter that develops mould or an unpleasant rotten smell.",
-        "Add salt and mix gently before making dosas."
+        "Rinse the rice in several changes of water. In a separate bowl, rinse the urad dal, optional chana dal and fenugreek seeds. Soak the rice and dal mixture separately in plenty of water for 4–6 hours.",
+        "Rinse the poha and soak it separately for the final 20–30 minutes of the soaking period.",
+        "Drain the urad dal mixture, reserving some soaking water. Grind it separately with a little cold water until very smooth, light and aerated; transfer to a large, deep bowl.",
+        "Drain the rice and poha. Grind them together in batches with just enough cold water to make a smooth batter that retains a slight graininess. Combine with the urad batter.",
+        "Mix thoroughly by hand to incorporate air. The batter should be thick but pourable; add water gradually only if needed. Leave ample room in the bowl for it to rise.",
+        "Cover loosely and ferment in a warm, draft-free place for about 8–12 hours, depending on room temperature. The batter should rise, show bubbles and smell pleasantly tangy. In a cool room it may take longer.",
+        "Once fermented, fold in salt gently. Adjust with a little water to a consistency that spreads easily on the tawa; do not beat out all the air."
       ]
     },
     {
@@ -93,12 +95,12 @@
     ]
   },
   "chefTips": [
-    "Maintain a 4:1 ratio of rice to urad dal for crisp and flavorful dosas.",
-    "The batter should remain slightly thick; thin it only when making dosas if needed.",
-    "Always stir the fermented batter gently without overmixing.",
-    "Cook on medium-high heat. A low flame makes the dosa pale, while excessive heat may burn it before it crisps.",
-    "Keep the potato masala soft and mildly seasoned so it complements the crispy dosa.",
-    "For restaurant-quality results, use a well-seasoned cast iron tawa."
+    "For a dependable fermented batter, grind the urad dal separately until fluffy and the rice separately to a fine, slightly grainy texture before combining.",
+    "The batter should be thick enough to hold air but loose enough to spread in a thin circle. Add water after fermentation in small amounts.",
+    "Fermentation depends on room temperature, not the clock alone. Look for visible rise, bubbles and a mild tang rather than relying only on the stated hours.",
+    "A well-seasoned cast-iron tawa gives excellent browning, but it must be at a controlled medium-high heat. If batter refuses to spread, the surface may be too hot; cool it briefly and wipe clean.",
+    "Keep the potato masala moist but not wet so it stays in the dosa without making the centre soggy.",
+    "Serve each dosa as soon as it is cooked for the best crisp texture."
   ],
   "servings": "About 20 masala dosas"
 }
