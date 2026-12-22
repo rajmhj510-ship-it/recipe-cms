@@ -6,7 +6,7 @@
   "time": "60 min",
   "difficulty": "Medium",
   "servings": "8–10 bread pakodas",
-  "image": "assets/images/indian/bread-pakoda.jpg",
+  "image": "/cookbook/images/indian/bread-pakoda.jpg",
   "ingredients": [
     {
       "title": "For the Filling",
