@@ -1,7 +1,7 @@
 {
   "id": 1001,
   "title": "Butter Garlic Chicken",
-  "description": "Butter Garlic Chicken is a popular Indo-Chinese dish featuring crispy fried chicken tossed in a rich, buttery garlic sauce with green chilies, aromatic herbs, and black pepper. Creamy, savory, and packed with bold garlic flavor, it pairs perfectly with fried rice, noodles, or Indian breads.",
+  "description": "A restaurant-style Indo-Chinese butter garlic chicken: crisp, golden chicken pieces are tossed in a glossy butter, garlic, green-chilli and black-pepper sauce, lightly thickened with chicken stock and finished with spring onion and coriander.",
   "category": "Indo-Chinese",
   "time": "50 min",
   "difficulty": "Medium",
@@ -33,7 +33,7 @@
         "1 tbsp refined flour",
         "1 cup (250 ml) chicken stock",
         "½ tsp black pepper powder",
-        "1 tsp dried Italian seasoning",
+        "1 tsp light soy sauce",
         "1 tsp lime juice",
         "Salt, to taste",
         "1 tsp fresh coriander, chopped",
@@ -67,7 +67,7 @@
         "Stir in the chopped green chilies and cook for about 30 seconds.",
         "Sprinkle in the refined flour and cook for another 30 seconds, stirring continuously.",
         "Gradually whisk in the chicken stock until smooth and lump-free.",
-        "Season with black pepper, Italian seasoning, and salt.",
+        "Season with black pepper, light soy sauce, and salt; taste before adding more salt.",
         "Simmer for 2–3 minutes until the sauce thickens slightly."
       ]
     },
@@ -92,10 +92,10 @@
     ]
   },
   "chefTips": [
-    "Use unsalted butter and adjust the seasoning at the end for better flavor control.",
-    "For a richer restaurant-style sauce, stir in 1–2 tbsp fresh cream before adding the chicken.",
-    "Cook the garlic until lightly golden—not dark brown—to avoid bitterness.",
-    "Freshly prepared chicken stock provides the best flavor and body.",
-    "Serve immediately after tossing to keep the chicken crispy."
+    "Use unsalted butter and adjust salt at the end because light soy sauce also contributes salt.",
+    "Cook the garlic until lightly golden, not dark brown, to avoid bitterness.",
+    "For a richer restaurant-style finish, stir in 1–2 tbsp cream just before adding the chicken.",
+    "Fresh chicken stock gives the sauce better body; keep the simmer gentle so the butter sauce remains glossy.",
+    "Toss the fried chicken in the sauce immediately before serving to retain some crispness."
   ]
 }
