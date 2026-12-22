@@ -5,7 +5,7 @@
   "category": "Indian",
   "time": "40 min",
   "difficulty": "Medium",
-  "image": "assets/images/indian/idiyappam.jpg",
+  "image": "/cookbook/images/indian/idiyappam.jpg",
   "ingredients": [
     {
       "title": "Ingredients (Serves 4)",
