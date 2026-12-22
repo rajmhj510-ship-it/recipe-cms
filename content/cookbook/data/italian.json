@@ -181,9 +181,10 @@
     "category": "Italian",
     "file": "data/italian/fettuccine-alfredo-sauce.json",
     "image": "/cookbook/images/italian/fettuccine-afredo-sauce.jpg",
-    "description": "Silky, restaurant-quality Alfredo sauce with butter, cream, and Parmigiano-Reggiano.",
+    "description": "An Italian-American style fettuccine dish coated in a rich sauce of butter, cream, and freshly grated Parmigiano-Reggiano. Pasta water helps emulsify the sauce so it clings smoothly to each ribbon of pasta.",
     "time": "25 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 918,
@@ -191,9 +192,10 @@
     "category": "Italian",
     "file": "data/italian/fettuccine-with-basil-pesto.json",
     "image": "/cookbook/images/italian/fettuccine-with-basil-pesto.jpg",
-    "description": "Fresh fettuccine tossed with classic basil pesto and Italian cheeses.",
+    "description": "Fettuccine is tossed with a fresh basil pesto made from pine nuts, garlic, Parmigiano-Reggiano, Pecorino Romano, and extra-virgin olive oil. The pesto is mixed with hot pasta off the heat to preserve its bright herbal flavour.",
     "time": "25 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 919,
@@ -201,9 +203,10 @@
     "category": "Italian",
     "file": "data/italian/chicken-parmigiana.json",
     "image": "/cookbook/images/italian/chicken-parmigiana.jpg",
-    "description": "Breaded chicken baked with tomato sauce, mozzarella, and Parmesan cheese.",
+    "description": "An Italian-American favourite of thin breaded chicken cutlets, fried until golden, topped with tomato sauce, mozzarella, and Parmesan, then baked until bubbling. Serve with spaghetti or a crisp green salad.",
     "time": "1 hr",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 servings"
   },
   {
     "id": 920,
@@ -211,9 +214,10 @@
     "category": "Italian",
     "file": "data/italian/chicken-piccata.json",
     "image": "/cookbook/images/italian/chicken-piccata.jpg",
-    "description": "Pan-seared chicken in a buttery lemon, white wine, and caper sauce.",
+    "description": "Thin chicken cutlets are lightly floured, pan-seared until golden, and finished in a bright lemon, white-wine, caper, and butter sauce. Serve with angel-hair pasta, risotto, or sautéed seasonal vegetables.",
     "time": "35 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 servings"
   },
   {
     "id": 921,
@@ -221,8 +225,9 @@
     "category": "Italian",
     "file": "data/italian/italian-seasoning.json",
     "image": "/cookbook/images/italian/italian-seasoning.jpg",
-    "description": "Restaurant-quality Italian herb blend for pasta, pizza, marinades, and roasted vegetables.",
+    "description": "A versatile dried-herb blend inspired by the herbs commonly used in Italian cooking. Mix oregano, basil, thyme, marjoram, rosemary, and sage for an easy seasoning for tomato sauces, pizza, roasted vegetables, marinades, and dressings.",
     "time": "5 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "About ½ cup"
   }
 ]
