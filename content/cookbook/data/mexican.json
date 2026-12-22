@@ -181,9 +181,10 @@
     "category": "Mexican",
     "file": "data/mexican/chicken-quesadillas.json",
     "image": "/cookbook/images/mexican/chicken-quesadillas.jpg",
-    "description": "Golden flour tortillas filled with seasoned chicken, vegetables, and melted cheese, then grilled until crisp and delicious.",
+    "description": "Seasoned chicken, sautéed peppers and onions, and melting cheese are folded inside flour tortillas and toasted until crisp and golden. Cut into wedges and serve with salsa, guacamole, crema, and lime.",
     "time": "40 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "2–4 servings (4 quesadillas)"
   },
   {
     "id": 618,
@@ -191,9 +192,10 @@
     "category": "Mexican",
     "file": "data/mexican/chicken-fajitas.json",
     "image": "/cookbook/images/mexican/chicken-fajitas.jpg",
-    "description": "Tender marinated chicken cooked with colorful bell peppers and onions, served sizzling with warm tortillas and classic toppings.",
-    "time": "50 min",
-    "difficulty": "Easy"
+    "description": "Seasoned chicken breast is seared until juicy and served with quickly sautéed strips of red, yellow, and green bell pepper and onion. Warm tortillas, lime, salsa, crema, and guacamole make this a colourful Tex-Mex favourite.",
+    "time": "About 50 min (includes 30 min marinating; up to 2 hr for more flavour)",
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 619,
@@ -201,9 +203,10 @@
     "category": "Mexican",
     "file": "data/mexican/mexican-rice.json",
     "image": "/cookbook/images/mexican/mexican-rice.jpg",
-    "description": "Fluffy Mexican red rice cooked with tomatoes, garlic, onion, and aromatic spices for a flavorful side dish.",
+    "description": "A classic Mexican side dish made by toasting long-grain rice and simmering it in a tomato, onion, garlic, and stock mixture until fluffy and separate. Add peas and carrots for a familiar home-style variation.",
     "time": "40 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 620,
@@ -211,9 +214,10 @@
     "category": "Mexican",
     "file": "data/mexican/chicken-enchiladas.json",
     "image": "/cookbook/images/mexican/chicken-enchiladas.jpg",
-    "description": "Soft corn tortillas filled with tender shredded chicken, smothered in homemade red enchilada sauce, topped with cheese, and baked until bubbly.",
+    "description": "Tender shredded chicken is wrapped in softened corn tortillas, coated in a homemade red chile sauce made with guajillo and ancho chiles, topped with melting cheese, and baked until bubbling. Serve with Mexican rice, beans, crema, and fresh cilantro.",
     "time": "75 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "4 servings (3 enchiladas per serving)"
   },
   {
     "id": 621,
@@ -221,9 +225,10 @@
     "category": "Mexican",
     "file": "data/mexican/paneer-enchiladas.json",
     "image": "/cookbook/images/mexican/paneer-enchiladas.jpg",
-    "description": "A delicious Mexican-Indian fusion dish featuring seasoned paneer wrapped in tortillas and baked with rich enchilada sauce and melted cheese.",
+    "description": "A vegetarian fusion of soft tortillas filled with spiced paneer and peppers, rolled in a mild tomato-chilli enchilada sauce, topped with melting cheese, and baked until bubbling. This is a Mexican-inspired adaptation using Indian paneer rather than a traditional Mexican filling.",
     "time": "50 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "3 servings (2 enchiladas per serving)"
   },
   {
     "id": 622,
@@ -231,9 +236,10 @@
     "category": "Mexican",
     "file": "data/mexican/mushroom-burrito.json",
     "image": "/cookbook/images/mexican/mushroom-burrito.jpg",
-    "description": "A hearty flour tortilla filled with savory seasoned mushrooms, vegetables, beans, and flavorful toppings for a satisfying vegetarian burrito.",
+    "description": "A hearty vegetarian burrito filled with browned mixed mushrooms, sautéed peppers and zucchini, black beans, corn, warm spices, and fresh cilantro. Wrap in a soft flour tortilla and toast lightly for a crisp exterior.",
     "time": "35 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 burritos"
   },
   {
     "id": 623,
@@ -241,9 +247,10 @@
     "category": "Mexican",
     "file": "data/mexican/entomatado-de-pollo.json",
     "image": "/cookbook/images/mexican/entomatado-de-pollo.jpg",
-    "description": "Tender chicken simmered in a rich tomato sauce infused with garlic, onion, chilies, and aromatic Mexican spices.",
-    "time": "60 min",
-    "difficulty": "Medium"
+    "description": "Bone-in chicken thighs and drumsticks are browned and simmered in a smooth roasted tomato sauce with garlic, onion, poblano, oregano, and cumin. Finish with cilantro and optional Mexican crema, and serve with rice or warm tortillas.",
+    "time": "1 hr",
+    "difficulty": "Medium",
+    "servings": "4 servings (2 chicken pieces per serving)"
   },
   {
     "id": 624,
@@ -251,9 +258,10 @@
     "category": "Mexican",
     "file": "data/mexican/mushroom-tostadas.json",
     "image": "/cookbook/images/mexican/mushroom-tostadas.jpg",
-    "description": "Crispy tostadas topped with savory sautéed mushrooms, creamy lime dressing, queso fresco, and fresh Mexican garnishes.",
+    "description": "Crisp corn tortillas are topped with golden sautéed mixed mushrooms, a tangy lime-crema, queso fresco, radish, and fresh herbs. These vegetarian tostadas make a quick Mexican-inspired lunch or starter.",
     "time": "35 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 tostadas"
   },
   {
     "id": 625,
