@@ -119,7 +119,7 @@
   },
   {
     "id": 612,
-    "title": "Nachos with Corn Salsa",
+    "title": "Nachos with Roasted Corn Salsa",
     "category": "Mexican",
     "file": "data/mexican/nachos-with-corn-salsa.json",
     "image": "assets/images/mexican/nachos-with-corn-salsa.jpg",
@@ -229,7 +229,7 @@
   },
   {
     "id": 623,
-    "title": "Entomatado de Pollo (Pollo en Salsa de Tomate)",
+    "title": "Entomatado de Pollo (Mexican Chicken in Tomato Sauce)",
     "category": "Mexican",
     "file": "data/mexican/entomatado-de-pollo.json",
     "image": "assets/images/mexican/entomatado-de-pollo.jpg",
