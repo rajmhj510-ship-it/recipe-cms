@@ -5,7 +5,7 @@ Scope: the 11 Arabic recipe records originally flagged by the automated editoria
 
 ## Findings
 
-The ingredient lists and instruction steps were inspected for an explicit finished serving count or a directly stated batch yield. No reliable numerical yield was stated in the reviewed instructions for these records:
+The ingredient lists and instruction steps were inspected for an explicit finished serving count or a directly stated batch yield. One additional close-scale source match supports Mansaf at 8 servings; the remaining unresolved records are listed below:
 
 | Recipe file | Ingredient/method context | Decision |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ The ingredient lists and instruction steps were inspected for an explicit finish
 | `kofta.json` | 500 g ground meat; no skewer or patty count | Keep yield blank |
 | `maklouba.json` | 1.5 kg meat and 3 cups rice; no stated portions | Keep yield blank |
 | `mandi.json` | 1.5–2 kg chicken or lamb with rice; no stated portions | Keep yield blank |
-| `mansaf.json` | 2 kg lamb, rice and jameed sauce; no stated platter/portion count | Keep yield blank |
+| `mansaf.json` | 2 kg lamb and 3 cups rice; close source uses 1½–2 kg lamb and 3 cups rice and states 8 servings | Set servings to 8; see source note below |
 | `shakshuka.json` | 6–8 eggs are specified, but no serving count is stated | Keep yield blank |
 | `shish-tawook.json` | 1 kg boneless chicken; a published Shish Tawook recipe with the same chicken quantity states 6 servings | Set servings to 6; source note below |
 | `tabouleh.json` | Bulgur, herbs and vegetables; no finished volume or portions | Keep yield blank |
@@ -25,12 +25,13 @@ The ingredient lists and instruction steps were inspected for an explicit finish
 
 - **Fattoush Salad:** The current recipe specifies 2–3 pita breads and a large vegetable/herb salad. Zwilling's Fattoush recipe uses 2 pita breads and explicitly states 4 servings; its salad quantities are broadly comparable. Added `servings: 4`, treating this as a shared salad/mezze side rather than a main-course portion. Source: https://www.zwilling.com/ca/magazine/inspiring-recipes/recipe-culinary-world-middle-east-fattoush.html .
 - **Shish Tawook:** The current recipe specifies 1 kg boneless chicken. A published Shish Tawook recipe using the same 1 kg boneless chicken quantity states 6 servings. Added `servings: 6`; the serving count is based on the matching main-protein quantity, not a guessed skewer count. Source: https://www.sugarspicenmore.com/chicken-shish-tawook/ .
+- **Mansaf:** The current recipe specifies 2 kg bone-in lamb and 3 cups basmati rice. Hungry Paprikas' Jordanian Mansaf recipe states 8 servings and uses 1½–2 kg bone-in lamb plus 3 cups medium-grain rice. Added `servings: 8` as a close-scale yield match based on the same lamb and rice quantities. The rice variety and jameed formulation differ, so this is not an exact formula match or tested batch yield. Source: https://www.hungrypaprikas.com/mansaf/ .
 
 ## Editorial decision
 
 Do not infer portions from meat weight, rice volume, egg count, or the number of pita breads. Those quantities are not a reliable substitute for a recipe's intended serving size, especially where the dish may be served as a shared platter or as part of a larger meal.
 
-The source-backed follow-up changed `fattoush-salad.json` (`servings: 4`) and `shish-tawook.json` (`servings: 6`). The other nine records remain without a yield until a tested batch or sufficiently close source confirms it.
+The source-backed follow-up changed `fattoush-salad.json` (`servings: 4`), `shish-tawook.json` (`servings: 6`), and `mansaf.json` (`servings: 8`). The other eight records remain without a yield until a tested batch or sufficiently close source confirms it.
 
 ## Limits
 
