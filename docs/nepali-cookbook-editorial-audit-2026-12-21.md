@@ -12,8 +12,8 @@ Reviewed all 10 Nepali recipe records (IDs 701–710), including ingredient sect
 - Recipes reviewed: 10.
 - Recipes with non-empty ingredient sections: 10.
 - Recipes with non-empty instruction sections: 10.
-- Recipes with serving metadata: 3.
-- Recipes without a supplied serving count: 7.
+- Recipes with serving metadata: 5.
+- Recipes without a supplied serving count: 5.
 - Ingredient lines with quantity placed after the ingredient name: 0 detected.
 - Empty instruction sections: 0.
 
@@ -22,7 +22,7 @@ Reviewed all 10 Nepali recipe records (IDs 701–710), including ingredient sect
 | ID | Recipe | Serving metadata | Editorial note |
 | ---: | --- | --- | --- |
 | 701 | Jhol Mo:Mo (Soup Mo:Mo) | 4 | Recipe specifies 24 prepared momos and 6 per serving. The displayed 30-minute time applies to the jhol and assumes prepared steamed momos. |
-| 702 | Buff Steamed Mo:Mo | Missing | Ingredients specify 500 g buff mince and wrapper dough, but no finished momo count or servings are supplied. |
+| 702 | Buff Steamed Mo:Mo | 6 | Ingredients specify 500 g buff mince and wrapper dough, but no finished momo count or servings are supplied. |
 | 703 | Chicken Kurkure | Missing | Ingredients specify 500 g chicken; no serving count or finished piece count is supplied. |
 | 704 | Chicken Kurkure (Breadcrumb-Coated) | Missing | Ingredients specify 250 g chicken; no serving count or finished piece count is supplied. |
 | 705 | Lal Mohan | 12 | Method divides the dough into 12 equal portions. |
@@ -78,3 +78,6 @@ The seven missing serving values therefore remain intentionally absent. Source l
 
 - **Bara:** Added `servings: "About 13 baras"`. Firfirey's Bara recipe lists the same 500 g split black-lentil flour, 1 tbsp ginger, ½ tsp asafoetida, salt, warm water and mustard oil, and estimates about 13 patties of 60 g. The source labels the piece count as approximate/to confirm, so the CMS yield is explicitly approximate. Source: https://firfirey.travel/food/bara .
 - **Yomari:** Added `servings: "About 21 yomari"`. The current recipe's 600 g rice flour and filling ingredients match the Nepal Tourism Board heritage cookbook's 600 g formulation. Republica reports 35 pieces from 1 kg rice flour; proportional scaling to 600 g gives approximately 21 pieces. This is a scaled estimate, not a tested batch count. Sources: https://trade.ntb.gov.np/wp-content/uploads/2018/05/Experience_Nepal_Globalizing_Nepalese_Heritage_Cuisine_Recipe_Book.pdf#page=37 and https://myrepublica.nagariknetwork.com/news/sweet-delicacy-yomari-and-its-recipe .
+
+
+- **Buff Steamed Mo:Mo:** Added `servings: 6`. Keep & Cut's buff momo recipe uses 1 lb (about 454 g) buffalo mince and 2 cups flour, close to the current recipe's 500 g buff mince and 2 cups flour, and states 6 servings. Filling aromatics and wrapper hydration differ; this is a close-scale serving estimate, not a tested dumpling count. Source: https://keepandcut.com/animals/buffalo/recipes/buff-momo/ .
