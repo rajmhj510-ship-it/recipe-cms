@@ -5,7 +5,7 @@
   "category": "Indian",
   "time": "40 min",
   "difficulty": "Easy",
-  "image": "assets/images/indian/fish-curry.jpg",
+  "image": "/cookbook/images/indian/fish-curry.jpg",
   "ingredients": [
     {
       "title": "For the Fish Marinade",
