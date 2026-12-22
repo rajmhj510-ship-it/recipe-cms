@@ -47,6 +47,14 @@
   ],
   "instruction": [
     {
+      "title": "Make Homemade Rasam Powder",
+      "steps": [
+        "If making the optional homemade rasam powder, dry-roast the coriander seeds, cumin seeds, peppercorns, dried chilies and toor dal separately over low heat until aromatic; avoid scorching.",
+        "Cool the roasted ingredients completely, then grind them together into a fine or slightly coarse powder.",
+        "Measure 2 tsp for this rasam. Store the remainder in an airtight container away from heat and moisture."
+      ]
+    },
+    {
       "title": "Cook the Toor Dal",
       "steps": [
         "If the dal is not already cooked, rinse a small quantity of dry toor dal and pressure-cook it until completely soft, following the cooker manufacturer's instructions.",
@@ -96,21 +104,12 @@
         "Turn off the heat.",
         "Garnish with freshly chopped coriander leaves."
       ]
-    },
-    {
-      "title": "Make Homemade Rasam Powder",
-      "steps": [
-        "Dry-roast the coriander seeds, cumin seeds, peppercorns, dried chilies and toor dal separately over low heat until aromatic; avoid scorching.",
-        "Allow the roasted spices to cool completely.",
-        "Grind them together into a fine or slightly coarse powder.",
-        "Store the rasam powder in an airtight container and use as needed."
-      ]
     }
   ],
   "chefTips": [
     "Tamarind: Strain the tamarind water well for a smooth rasam without fibrous pieces.",
     "Balance: A small amount of jaggery or sugar can soften excessive sourness without making the rasam sweet.",
-    "Tempering: Freshly tempered mustard, cumin, curry leaves, and garlic provide much of the rasam's characteristic aroma.",
+    "Tempering: Freshly tempered mustard, cumin, curry leaves and optional garlic provide much of the rasam's characteristic aroma.",
     "Dal: Use well-cooked and mashed toor dal for a smooth, lightly creamy body.",
     "Boiling: Avoid vigorously boiling the rasam for too long after adding the dal and spices; gentle simmering preserves the aroma.",
     "Serving: Rasam is best served piping hot with steamed rice or enjoyed as a light, spicy soup."
