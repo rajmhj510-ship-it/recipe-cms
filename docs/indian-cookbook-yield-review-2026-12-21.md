@@ -1,17 +1,17 @@
 # Indian cookbook yield review
 
 Review date: 2026-12-21  
-Scope: a recheck of the 24 Indian recipe records originally flagged by the automated editorial audit. Eight now have explicit yield labels in the current JSON (`idli`, `idiyappam`, `malai-kofta-curry`, `kashmiri-pulao`, `jeera-rice`, `curd-rice`, `sambar`, and `tomato-rice`); 16 records remain without supplied serving/yield metadata as of 2026-12-22.
+Scope: a recheck of the 24 Indian recipe records originally flagged by the automated editorial audit. Ten now have explicit yield labels in the current JSON (`idli`, `idiyappam`, `malai-kofta-curry`, `kashmiri-pulao`, `jeera-rice`, `curd-rice`, `sambar`, `tomato-rice`, `chicken-curry`, and `tandoori-chicken`); 14 records remain without supplied serving/yield metadata as of 2026-12-22.
 
 ## Findings
 
-The listed ingredient sections and instruction steps were checked for an explicit finished serving count, batch yield, or directly stated number of portions/pieces. Four additional yields are now supported by close base-ingredient matches to published recipe sources; the 16 records below still have no reliable numerical yield:
+The listed ingredient sections and instruction steps were checked for an explicit finished serving count, batch yield, or directly stated number of portions/pieces. Four additional yields are now supported by close base-ingredient matches to published recipe sources; the 14 records below still have no reliable numerical yield:
 
 | Recipe file | Editorial observation | Decision |
 | --- | --- | --- |
 | `brown-gravy.json` | Sauce base; no finished volume or portion count stated | Keep yield blank |
 | `chicken-65.json` | Chicken quantity supplied; no finished piece count or servings | Keep yield blank |
-| `chicken-curry.json` | No explicit finished portions in the method | Keep yield blank |
+| `chicken-curry.json` | 1 kg chicken with yogurt, onions, tomatoes and spices; close 1 kg chicken curry recipes state 4 servings | Set servings to 4; see source note below |
 | `chicken-shahi-korma.json` | No explicit finished portions in the method | Keep yield blank |
 | `chicken-tandoori.json` | Whole chicken is cut into pieces, but no serving count is stated | Keep yield blank |
 | `chicken-vindaloo.json` | No explicit finished portions in the method | Keep yield blank |
@@ -28,7 +28,7 @@ The listed ingredient sections and instruction steps were checked for an explici
 | `sambar.json` | 1 cup toor dal with vegetables; a close 1-cup toor dal sambar recipe states 4 servings | Set servings to 4; see source note below |
 | `signature-curry-formula.json` | Described as a flexible formula; no batch yield stated | Keep yield blank |
 | `south-indian-coconut-based-gravy.json` | Gravy ingredients supplied; no finished volume or portions stated | Keep yield blank |
-| `tandoori-chicken.json` | Whole chicken is cut into pieces, but no serving count is stated | Keep yield blank |
+| `tandoori-chicken.json` | 1.2–1.5 kg whole chicken; close 1.2 kg tandoori roast chicken recipe states 3–4 servings | Set servings to 3–4; see source note below |
 | `tomato-rice.json` | 2 cups basmati rice; a close tomato-rice recipe using 2 cups basmati rice states 4 servings | Set servings to 4; see source note below |
 
 ## Source-backed yield addition
@@ -46,8 +46,14 @@ The listed ingredient sections and instruction steps were checked for an explici
 
 Do not derive servings from raw rice volume, meat weight, egg count, or generic serving suggestions. Several of these records are sauces, gravies, or flexible formulas, for which a portion count would be especially misleading without a stated finished yield.
 
-The source-backed JSON updates now include `kashmiri-pulao.json` (`servings: 4`), `jeera-rice.json` (`servings: 4`), `curd-rice.json` (`servings: 4`), `sambar.json` (`servings: 4`), and `tomato-rice.json` (`servings: 4`). The other 16 records remain without a yield until a tested batch or a sufficiently close source confirms it.
+The source-backed JSON updates include `kashmiri-pulao.json` (`servings: 4`), `jeera-rice.json` (`servings: 4`), `curd-rice.json` (`servings: 4`), `sambar.json` (`servings: 4`), `tomato-rice.json` (`servings: 4`), `chicken-curry.json` (`servings: 4`), and `tandoori-chicken.json` (`servings: "3–4 servings"`). The other 14 records remain without a yield until a tested batch or a sufficiently close source confirms it.
 
 ## Limits
 
 This is a focused review of missing yield metadata, not independent verification of every culinary, provenance, food-safety, timing, or image-rights dimension for these 24 recipes.
+
+
+## Additional source-backed yield additions (2026-12-22)
+
+- **Chicken Curry:** The current recipe uses 1 kg chicken with yogurt, onions, tomatoes, ginger-garlic and a conventional Indian spice base. Chef Kunal Kapur's Indian chicken curry uses 1 kg curry-cut chicken and states 4 servings, with closely comparable onion, yogurt, tomato and spice components. Added `servings: 4`; sauce and marinade ratios differ, so this is a close-scale serving estimate rather than a tested yield. Source: https://www.chefkunalkapur.com/recipe/sunday-special-chicken-curry-recipe-homemade-chicken-gravy-kunal-kapur-recipes/ .
+- **Tandoori Chicken (Two-Stage Marinade):** The current recipe uses a 1.2–1.5 kg whole chicken cut into 8–10 pieces. Nish Kitchen's tandoori roast chicken uses a 1.2 kg whole chicken and states 5 servings; Lonumedhu's Indian-style tandoori roast chicken uses 1.2 kg and states 3–4 servings. Added `servings: "3–4 servings"` as a conservative range across close-size whole-chicken recipes; marinade formulations differ and this is not a tested yield. Sources: https://nishkitchen.com/tandoori-chicken/ and https://lonumedhu.com/node/1124 .
