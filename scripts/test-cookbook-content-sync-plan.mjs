@@ -1,0 +1,91 @@
+import assert from "node:assert/strict";
+import { buildCookbookContentSyncPlan } from "../lib/cookbook-content-sync-plan.mjs";
+
+const source = [{
+  id: 112,
+  title: "Lebanese Tabouleh",
+  description: "Parsley-forward salad",
+  category: "Arabic",
+  ingredients: [{ title: "Herbs", items: ["3 bunches parsley", "½ cup mint"] }],
+  instruction: [{ title: "Prepare", steps: ["Chop herbs.", "Toss and serve."] }],
+  servingSuggestions: { title: "Serving", items: ["Serve with romaine."] },
+  chefTips: ["Dry herbs well."],
+  servings: 6,
+  file: "data/arabic/tabouleh.json",
+}];
+
+const database = [{
+  id: 900,
+  githubId: 112,
+  title: "Tabouleh",
+  slug: "tabouleh",
+  description: "Old bulgur-forward salad",
+  category: { name: "Arabic" },
+  ingredientSections: [{ title: "Ingredients", items: ["2 cups parsley", "1 cup bulgur"] }],
+  instructionSections: [{ title: "Method", steps: ["Cook bulgur."] }],
+  servingSuggestions: null,
+  chefTips: ["Old tip"],
+  servings: 4,
+  yieldLabel: null,
+  image: "/uploads/editor-image.webp",
+  imagePath: "editor-image.webp",
+  prepTime: 10,
+  cookTime: 20,
+  timeIsEstimated: false,
+  difficulty: "Easy",
+  featured: true,
+  favorite: true,
+}];
+
+const plan = buildCookbookContentSyncPlan(database, source);
+assert.equal(plan.mode, "read-only-dry-run");
+assert.equal(plan.databaseRecipeCount, 1);
+assert.equal(plan.sourceRecipeCount, 1);
+assert.equal(plan.matchedCount, 1);
+assert.equal(plan.changedRecipeCount, 1);
+assert.deepEqual(plan.matched[0].changes.map((change) => change.field), [
+  "title", "description", "ingredients", "instructions",
+  "servingSuggestions", "chefTips", "servings",
+]);
+assert.equal(plan.matched[0].changes.find((change) => change.field === "servings").source, 6);
+assert.equal(plan.safety.writesPerformed, false);
+assert.equal(plan.safety.automaticApply, false);
+assert.ok(plan.safety.excludedDatabaseFields.includes("image"));
+assert.ok(plan.safety.excludedDatabaseFields.includes("featured"));
+
+const aligned = buildCookbookContentSyncPlan([{
+  ...database[0],
+  title: source[0].title,
+  description: source[0].description,
+  ingredientSections: source[0].ingredients,
+  instructionSections: source[0].instruction,
+  servingSuggestions: source[0].servingSuggestions,
+  chefTips: source[0].chefTips,
+  servings: 6,
+}], source);
+assert.equal(aligned.changedRecipeCount, 0);
+assert.equal(aligned.unchangedRecipeCount, 1);
+
+const missing = buildCookbookContentSyncPlan([], source);
+assert.equal(missing.missingDatabaseCount, 1);
+assert.equal(missing.missingDatabase[0].sourceId, 112);
+
+const unlinked = buildCookbookContentSyncPlan([{
+  id: 901, githubId: null, title: "Legacy", slug: "legacy",
+}], source);
+assert.equal(unlinked.missingDatabaseCount, 1);
+assert.equal(unlinked.unmatchedDatabaseCount, 0);
+
+assert.throws(
+  () => buildCookbookContentSyncPlan([], [source[0], source[0]]),
+  /Duplicate source recipe ID/,
+);
+assert.throws(
+  () => buildCookbookContentSyncPlan([
+    { id: 1, githubId: 112 },
+    { id: 2, githubId: 112 },
+  ], source),
+  /Duplicate database githubId/,
+);
+
+console.log("Cookbook content sync plan tests passed.");

@@ -34,7 +34,9 @@
     "test:admin-auth-security": "node scripts/test-admin-auth-security.mjs",
     "test:canonical-recipes": "node scripts/test-canonical-recipes.mjs",
     "cookbook:audit-source-identities": "node scripts/audit-production-recipe-identities.mjs",
-    "test:recipe-source-identity-audit": "node scripts/test-recipe-source-identity-audit.mjs"
+    "test:recipe-source-identity-audit": "node scripts/test-recipe-source-identity-audit.mjs",
+    "cookbook:sync-plan": "node scripts/plan-cookbook-content-sync.mjs",
+    "test:recipe-content-sync-plan": "node scripts/test-cookbook-content-sync-plan.mjs"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",

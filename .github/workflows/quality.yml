@@ -95,6 +95,9 @@ jobs:
       - name: Test production recipe source identity audit
         run: npm run test:recipe-source-identity-audit
 
+      - name: Test read-only cookbook content sync planning
+        run: npm run test:recipe-content-sync-plan
+
       - name: Test cookbook image audit
         run: npm run test:cookbook-image-audit
 
