@@ -112,6 +112,12 @@ for (const cuisine of master) {
       errors.push(`${entry.file}: recipe ID ${recipeId || "(missing)"} does not match index ID ${id}.`);
     }
 
+    const indexedTitle = typeof entry.title === "string" ? entry.title.trim() : "";
+    const recipeTitle = typeof recipe.title === "string" ? recipe.title.trim() : "";
+    if (!indexedTitle || indexedTitle !== recipeTitle) {
+      errors.push(`${entry.file}: recipe title "${recipeTitle || "(missing)"}" does not match index title "${indexedTitle || "(missing)"}".`);
+    }
+
     if (typeof recipe.category !== "string" ||
         recipe.category.trim().toLowerCase() !== cuisine.category.trim().toLowerCase()) {
       errors.push(`${entry.file}: recipe category "${recipe.category ?? "(missing)"}" does not match cuisine index "${cuisine.category}".`);
