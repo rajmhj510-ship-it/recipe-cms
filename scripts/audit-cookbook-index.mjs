@@ -8,7 +8,6 @@ const errors = [];
 const indexedFiles = new Map();
 const indexedIds = new Map();
 const recipeIds = new Map();
-const titleDifferences = [];
 
 function readJson(file, label) {
   try {
@@ -112,12 +111,10 @@ for (const cuisine of master) {
       errors.push(`${entry.file}: recipe ID ${recipeId || "(missing)"} does not match index ID ${id}.`);
     }
 
-    const indexedTitle = typeof entry.title === "string" ? entry.title.trim() : "";
-    const recipeTitle = typeof recipe.title === "string" ? recipe.title.trim() : "";
-    if (!indexedTitle) {
-      errors.push(`${entry.file}: missing or empty index display title.`);
-    } else if (recipeTitle && indexedTitle !== recipeTitle) {
-      titleDifferences.push(`${entry.file}: index display title "${indexedTitle}"; recipe title "${recipeTitle}".`);
+    for (const field of ["title", "category", "image", "time", "difficulty", "description", "servings"]) {
+      if (JSON.stringify(entry[field]) !== JSON.stringify(recipe[field])) {
+        errors.push(`${entry.file}: index ${field} does not match the individual recipe record.`);
+      }
     }
 
     if (typeof recipe.category !== "string" ||
@@ -152,11 +149,6 @@ for (const file of recipeFiles) {
 
 console.log(`Audited ${recipeFiles.length} recipe files and ${indexedFiles.size} index references across ${master.length} cuisines.`);
 console.log(`Unique index IDs: ${indexedIds.size}; unique recipe-file IDs: ${recipeIds.size}.`);
-if (titleDifferences.length) {
-  console.log(`Display-title differences for editorial review: ${titleDifferences.length}.`);
-  for (const difference of titleDifferences) console.log(`- ${difference}`);
-}
-
 if (errors.length) {
   console.error(`\nCookbook index integrity failed with ${errors.length} issue(s):`);
   for (const error of errors) console.error(`- ${error}`);
