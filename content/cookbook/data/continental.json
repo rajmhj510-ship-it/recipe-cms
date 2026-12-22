@@ -5,7 +5,7 @@
     "category": "Continental",
     "file": "data/continental/fried-fish-with-tartar-sauce.json",
     "image": "/cookbook/images/continental/fried-fish-with-tartar-sauce.jpg",
-    "description": "Crispy golden fried fish served with a creamy homemade tartar sauce, delivering a classic continental seafood favorite with a light, flaky interior.",
+    "description": "Firm white-fish fillets are coated in a light, crisp batter and fried until golden. Serve with a tangy homemade tartar sauce, lemon wedges, and fries or a fresh salad.",
     "time": "50 min",
     "difficulty": "Medium",
     "servings": "4 servings"
@@ -16,7 +16,7 @@
     "category": "Continental",
     "file": "data/continental/pancakes.json",
     "image": "/cookbook/images/continental/pancakes.jpg",
-    "description": "Light, fluffy pancakes with a tender crumb, perfect for breakfast and served with butter, maple syrup, fresh fruits, or whipped cream.",
+    "description": "Fluffy American-style buttermilk pancakes made with a light baking-powder-and-baking-soda batter. Cooked on a lightly greased griddle until golden, they are served with maple syrup, fresh berries, and whipped cream.",
     "time": "35 min",
     "difficulty": "Easy",
     "servings": "4 servings"
@@ -27,7 +27,7 @@
     "category": "Continental",
     "file": "data/continental/poached-egg.json",
     "image": "/cookbook/images/continental/poached-egg.jpg",
-    "description": "A perfectly poached egg with delicate, tender whites and a rich, silky runny yolk, prepared using classic continental culinary techniques.",
+    "description": "Fresh eggs are gently cooked in barely simmering water until the whites are set and the yolks reach the desired consistency. Serve on toasted sourdough with spinach or asparagus, or use as the base for Eggs Benedict and Eggs Florentine.",
     "time": "10 min",
     "difficulty": "Medium",
     "servings": "2 servings (2 eggs each)"
@@ -38,7 +38,7 @@
     "category": "Continental",
     "file": "data/continental/scrambled-eggs.json",
     "image": "/cookbook/images/continental/scrambled-eggs.jpg",
-    "description": "Creamy, soft scrambled eggs cooked gently over low heat with butter for a luxurious restaurant-quality breakfast.",
+    "description": "Eggs are gently cooked in butter over low heat and folded into soft, tender curds. Finish with chives or parsley and serve immediately with toast, sautéed mushrooms, or smoked salmon.",
     "time": "10 min",
     "difficulty": "Easy",
     "servings": 2
@@ -49,7 +49,7 @@
     "category": "Continental",
     "file": "data/continental/omelet.json",
     "image": "/cookbook/images/continental/omelet.jpg",
-    "description": "A light and fluffy omelet filled with premium ingredients, delivering a classic continental breakfast with a tender, creamy texture.",
+    "description": "A soft, folded omelet made with gently cooked eggs, a little milk or cream, and a choice of cheese, cooked ham, spinach, and tomato. Pre-cooking the fillings keeps the omelet tender rather than watery.",
     "time": "15 min",
     "difficulty": "Easy",
     "servings": 1
@@ -60,7 +60,7 @@
     "category": "Continental",
     "file": "data/continental/classic-french-style-omelet.json",
     "image": "/cookbook/images/continental/classic-french-style-omelet.jpg",
-    "description": "An authentic French-style omelet featuring a silky, pale-yellow exterior and a soft, creamy center prepared with classic culinary precision.",
+    "description": "A tender French omelet with a smooth, pale-golden exterior and a soft, finely set centre. Gentle heat, continuous movement, and a quick fold create its characteristic delicate texture.",
     "time": "10 min",
     "difficulty": "Medium",
     "servings": 1
@@ -71,7 +71,7 @@
     "category": "Continental",
     "file": "data/continental/fried-eggs.json",
     "image": "/cookbook/images/continental/fried-eggs.jpg",
-    "description": "Perfectly fried eggs with tender whites and rich golden yolks, cooked gently for a classic continental breakfast.",
+    "description": "Eggs are gently fried in butter or olive oil until the whites are set and the yolks reach the preferred consistency. Serve immediately with toast, sautéed mushrooms, or a traditional breakfast plate.",
     "time": "10 min",
     "difficulty": "Easy",
     "servings": 1
@@ -82,7 +82,7 @@
     "category": "Continental",
     "file": "data/continental/eggs-benedict.json",
     "image": "/cookbook/images/continental/eggs-benedict.jpg",
-    "description": "A luxurious Eggs Benedict featuring toasted English muffins, poached eggs, Canadian bacon, and silky homemade Hollandaise sauce.",
+    "description": "Toasted English muffin halves are topped with warm Canadian bacon, softly poached eggs, and a rich lemon Hollandaise. Serve immediately for a classic brunch dish.",
     "time": "35 min",
     "difficulty": "Medium",
     "servings": "2 servings (4 muffin halves)"
