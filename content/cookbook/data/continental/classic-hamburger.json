@@ -6,7 +6,7 @@
   "time": "35 min",
   "difficulty": "Medium",
   "servings": "4 burgers",
-  "image": "assets/images/continental/classic-hamburger.jpg",
+  "image": "/cookbook/images/continental/classic-hamburger.jpg",
   "ingredients": [
     {
       "title": "For the Beef Patties",
