@@ -4,7 +4,7 @@
     "title": "Pad Thai",
     "category": "Thai",
     "file": "data/thai/pad-thai.json",
-    "image": "assets/images/thai/pad-thai.jpg",
+    "image": "/cookbook/images/thai/pad-thai.jpg",
     "description": "Thailand's iconic stir-fried rice noodles tossed with shrimp, tofu, eggs, peanuts, and tamarind sauce.",
     "time": "35 min",
     "difficulty": "Medium"
@@ -14,7 +14,7 @@
     "title": "Thai Yellow Curry Paste (Nam Prik Gaeng Garee)",
     "category": "Thai",
     "file": "data/thai/gaeng-garee.json",
-    "image": "assets/images/thai/gaeng-garee.jpg",
+    "image": "/cookbook/images/thai/gaeng-garee.jpg",
     "description": "Mild and creamy Thai yellow curry paste made with aromatic spices and fragrant herbs.",
     "time": "35 min",
     "difficulty": "Medium"
@@ -24,7 +24,7 @@
     "title": "Green Curry Paste (Nam Prik Gaeng Kiew Wan)",
     "category": "Thai",
     "file": "data/thai/nam-prik-gaeng-kiew-wan.json",
-    "image": "assets/images/thai/nam-prik-gaeng-kiew-wan.jpg",
+    "image": "/cookbook/images/thai/nam-prik-gaeng-kiew-wan.jpg",
     "description": "Traditional Thai green curry paste bursting with fresh herbs, chilies, and aromatic spices.",
     "time": "35 min",
     "difficulty": "Medium"
@@ -34,7 +34,7 @@
     "title": "Thai Chicken Satay with Peanut Sauce",
     "category": "Thai",
     "file": "data/thai/chicken-satay-with-peanut-sauce.json",
-    "image": "assets/images/thai/thai-chicken-satay-with-peanut-sauce.jpg",
+    "image": "/cookbook/images/thai/thai-chicken-satay-with-peanut-sauce.jpg",
     "description": "Grilled marinated chicken skewers served with a rich, creamy, and flavorful peanut dipping sauce.",
     "time": "45 min, plus 2–4 hr marinating",
     "difficulty": "Medium"
@@ -44,7 +44,7 @@
     "title": "Tom Yum Gai (Thai Spicy and Sour Chicken Soup)",
     "category": "Thai",
     "file": "data/thai/tom-yam-kai.json",
-    "image": "assets/images/thai/tom-yam-kai.jpg",
+    "image": "/cookbook/images/thai/tom-yam-kai.jpg",
     "description": "Spicy and sour Thai chicken soup infused with lemongrass, lime leaves, and fresh herbs.",
     "time": "35 min",
     "difficulty": "Medium"
@@ -54,7 +54,7 @@
     "title": "Sweet Eggplant and Oyster Mushroom Stir-Fry",
     "category": "Thai",
     "file": "data/thai/sweet-eggplant-and-oyster-mushroom-stir-fry.json",
-    "image": "assets/images/thai/thai-sweet-eggplant-and-oyster-mushroom-stir-fry.jpg",
+    "image": "/cookbook/images/thai/thai-sweet-eggplant-and-oyster-mushroom-stir-fry.jpg",
     "description": "Tender eggplant and oyster mushrooms stir-fried in a sweet, savory, and aromatic sauce.",
     "time": "30 min",
     "difficulty": "Easy"
@@ -64,7 +64,7 @@
     "title": "Tom Kha Gai (Thai Coconut Chicken Soup)",
     "category": "Thai",
     "file": "data/thai/tom-kha-gai.json",
-    "image": "assets/images/thai/tom-kha-gai.jpg",
+    "image": "/cookbook/images/thai/tom-kha-gai.jpg",
     "description": "Creamy coconut chicken soup flavored with galangal, lemongrass, lime leaves, and mushrooms.",
     "time": "35 min",
     "difficulty": "Medium"
@@ -74,7 +74,7 @@
     "title": "Por Pia Tod (Thai Crispy Spring Rolls)",
     "category": "Thai",
     "file": "data/thai/por-pia-tod.json",
-    "image": "assets/images/thai/por-pia-tod.jpg",
+    "image": "/cookbook/images/thai/por-pia-tod.jpg",
     "description": "Crispy deep-fried Thai spring rolls filled with vegetables, glass noodles, and savory seasonings.",
     "time": "50 min",
     "difficulty": "Medium"
@@ -84,7 +84,7 @@
     "title": "Tofu Larb (Thai Isan-Style Herb Salad)",
     "category": "Thai",
     "file": "data/thai/tofu-larb.json",
-    "image": "assets/images/thai/tofu-larb.jpg",
+    "image": "/cookbook/images/thai/tofu-larb.jpg",
     "description": "A vibrant Thai salad featuring seasoned tofu, fresh herbs, lime juice, and toasted rice.",
     "time": "25 min",
     "difficulty": "Easy"
@@ -94,7 +94,7 @@
     "title": "Khao Soi Kai (Northern Thai Coconut Curry Noodle Soup)",
     "category": "Thai",
     "file": "data/thai/khao-soi-kai.json",
-    "image": "assets/images/thai/khao-soi-kai.jpg",
+    "image": "/cookbook/images/thai/khao-soi-kai.jpg",
     "description": "Northern Thai coconut curry noodle soup topped with tender chicken and crispy fried noodles.",
     "time": "60 min",
     "difficulty": "Medium"
@@ -104,7 +104,7 @@
     "title": "Gai Pad Khing (Thai Ginger Chicken Stir-Fry)",
     "category": "Thai",
     "file": "data/thai/gai-pad-khing.json",
-    "image": "assets/images/thai/gai-pad-khing.jpg",
+    "image": "/cookbook/images/thai/gai-pad-khing.jpg",
     "description": "A Thai chicken stir-fry with fresh ginger, mushrooms, onion, peppers, and savoury sauce.",
     "time": "30 min",
     "difficulty": "Easy"
@@ -114,7 +114,7 @@
     "title": "Gai Thod (Thai Fried Chicken)",
     "category": "Thai",
     "file": "data/thai/gai-thod.json",
-    "image": "assets/images/thai/gai-thod.jpg",
+    "image": "/cookbook/images/thai/gai-thod.jpg",
     "description": "Thai fried chicken marinated with garlic, coriander root, white pepper, fish sauce, and soy.",
     "time": "1 hr 30 min + 2–4 hr marinating",
     "difficulty": "Medium"
@@ -124,7 +124,7 @@
     "title": "Khao Moo Daeng (Thai Red BBQ Pork with Rice)",
     "category": "Thai",
     "file": "data/thai/khao-moo-daeng.json",
-    "image": "assets/images/thai/khao-moo-daeng.jpg",
+    "image": "/cookbook/images/thai/khao-moo-daeng.jpg",
     "description": "Thai red barbecue pork served over jasmine rice with red gravy, cucumber, and hard-cooked egg.",
     "time": "1 hr 15 min + 6–12 hr marinating",
     "difficulty": "Medium"
@@ -134,7 +134,7 @@
     "title": "Red Curry Paste (Nam Prik Gaeng Daeng)",
     "category": "Thai",
     "file": "data/thai/red-curry-paste.json",
-    "image": "assets/images/thai/thai-red-curry-paste-recipe.jpg",
+    "image": "/cookbook/images/thai/thai-red-curry-paste-recipe.jpg",
     "description": "A Thai red curry paste made with dried chillies, lemongrass, galangal, garlic, shallots, toasted spices, and shrimp paste.",
     "time": "35 min",
     "difficulty": "Medium"
