@@ -3,9 +3,9 @@
   "title": "Jeri",
   "description": "Authentic Nepali Jeri is a traditional deep-fried fermented sweet with a distinctive thick flower-shaped pattern, crisp exterior, light chewy interior, and delicate sugar glaze. Commonly enjoyed with fresh buffalo-milk dahi, this classic Nepali mithai is a popular breakfast and festive delicacy throughout Nepal.",
   "category": "Nepali",
-  "time": "12–16 hr fermentation, plus preparation and cooking",
+  "time": "About 8–12 hr fermentation at 22–26°C, plus preparation and frying",
   "difficulty": "Hard",
-  "image": "nepali/jeri.jpg",
+  "image": "/cookbook/images/nepali/jeri.jpg",
   "ingredients": [
     {
       "title": "For the Batter",
@@ -54,7 +54,7 @@
       "steps": [
         "In a large bowl, combine maida, cornflour, rice flour, sugar, salt, and turmeric.",
         "Add yogurt, ghee, and gradually pour in lukewarm water while whisking continuously until smooth.",
-        "Beat the batter vigorously for 8–10 minutes until light and lump-free.",
+        "Ferment the Batter: Cover and ferment at about 22–26°C for 8–12 hours, until visibly bubbly and lightly aerated with a mild fermented aroma. In a cooler room it may take 12–16 hours. If the room is warmer than 26°C, begin checking earlier; do not leave the batter for the full 12–16 hours in a hot room, as it can over-ferment.",
         "Cover and ferment for 12–16 hours at room temperature (26–30°C) until bubbly with a mild fermented aroma."
       ]
     },

@@ -4,7 +4,7 @@
     "title": "Jhol Mo:Mo (Soup Mo:Mo)",
     "category": "Nepali",
     "file": "data/nepali/jhol-momo.json",
-    "image": "nepali/jhol-momo.jpg",
+    "image": "/cookbook/images/nepali/jhol-momo.jpg",
     "description": "Jhol Mo:Mo is a Nepali favorite of steamed dumplings served in a warm, tangy and gently spicy sesame-tomato broth. Roasted sesame, chilies, garlic, ginger and timur give the jhol its nutty depth and distinctive Himalayan aroma.",
     "time": "30 min for the jhol, using prepared steamed momos",
     "difficulty": "Easy",
@@ -15,68 +15,74 @@
     "title": "Buff Steamed Mo:Mo",
     "category": "Nepali",
     "file": "data/nepali/buff-steamed-momo.json",
-    "image": "nepali/buff-steamed-momo.jpg",
+    "image": "/cookbook/images/nepali/buff-steamed-momo.jpg",
     "description": "Classic Nepali dumplings filled with finely minced water buffalo, onion, spring onion, ginger, garlic and warming spices, then steamed until tender.",
     "time": "1 hr 15 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": 6
   },
   {
     "id": 703,
-    "title": "Chicken Kurkure",
+    "title": "Chicken Kurkure (Cornflake-Crusted)",
     "category": "Nepali",
     "file": "data/nepali/chicken-kurkure.json",
-    "image": "nepali/chicken-kurkure.jpg",
+    "image": "/cookbook/images/nepali/chicken-kurkure.jpg",
     "description": "Crispy chicken strips marinated with Nepali-style spices, coated in crushed cornflakes and fried until golden; serve with a tangy dip.",
     "time": "About 90 min (plus optional overnight refrigerated marination)",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "3–4 servings"
   },
   {
     "id": 704,
-    "title": "Chicken Kurkure (Breadcrumb-Coated)",
+    "title": "Chicken Kurkure (Breadcrumb-Crusted)",
     "category": "Nepali",
     "file": "data/nepali/ultimate-restaurant-style-chicken-kurkure.json",
-    "image": "nepali/ultimate-restaurant-style-chicken-kurkure.jpg",
+    "image": "/cookbook/images/nepali/ultimate-restaurant-style-chicken-kurkure.jpg",
     "description": "A crisp, spiced chicken-finger appetizer with a light flour-and-breadcrumb coating, served hot with mint chutney or a dip.",
     "time": "90 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "2–3 servings"
   },
   {
     "id": 705,
     "title": "Lal Mohan",
     "category": "Nepali",
     "file": "data/nepali/lal-mohan.json",
-    "image": "nepali/lal-mohan.jpg",
+    "image": "/cookbook/images/nepali/lal-mohan.jpg",
     "description": "Nepali syrup-soaked dough sweets made with flour, semolina, yogurt and ghee, gently fried and soaked in cardamom-scented sugar syrup.",
     "time": "1 hr",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": 12
   },
   {
     "id": 706,
     "title": "Malpuwa",
     "category": "Nepali",
     "file": "data/nepali/malpuwa.json",
-    "image": "nepali/malpuwa.jpg",
+    "image": "/cookbook/images/nepali/malpuwa.jpg",
     "description": "Soft-centred, lightly crisp-edged fried pancakes made with flour, semolina, milk, fennel and cardamom, briefly dipped in fragrant sugar syrup.",
     "time": "1 hr",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": 6
   },
   {
     "id": 707,
     "title": "Jeri",
     "category": "Nepali",
     "file": "data/nepali/jeri.json",
-    "image": "nepali/jeri.jpg",
+    "image": "/cookbook/images/nepali/jeri.jpg",
     "description": "Authentic Nepali Jeri is a traditional deep-fried fermented sweet with a distinctive thick flower-shaped pattern, crisp exterior, light chewy interior, and delicate sugar glaze. Commonly enjoyed with fresh buffalo-milk dahi, this classic Nepali mithai is a popular breakfast and festive delicacy throughout Nepal.",
-    "time": "16 hr",
-    "difficulty": "Hard"
+    "time": "About 8–12 hr fermentation at 22–26°C, plus preparation and frying",
+    "difficulty": "Hard",
+    "servings": "6–8 servings"
   },
   {
     "id": 708,
-    "title": "Authentic Nepali Mustang Aloo",
+    "title": "Mustang Aloo (Thakali Ghee & Jimbu Potatoes)",
     "category": "Nepali",
     "file": "data/nepali/mustang-aloo.json",
-    "image": "nepali/mustang-aloo.jpg",
-    "description": "Mustang-style spiced potatoes tossed with mustard oil, garlic, ginger, dried chilies and timur, then pan-crisped and finished with lemon and herbs.",
+    "image": "/cookbook/images/nepali/mustang-aloo.jpg",
+    "description": "A simple Thakali potato preparation: firm Mustang potatoes are boiled, sliced and pan-grilled in ghee with dried jimbu until golden and crisp at the edges. Serve with timmur chop or chili sauce on the side.",
     "time": "40 min",
     "difficulty": "Easy"
   },
@@ -85,19 +91,21 @@
     "title": "Traditional Newari Yomari",
     "category": "Nepali",
     "file": "data/nepali/yomari.json",
-    "image": "nepali/yomari.png",
+    "image": "/cookbook/images/nepali/yomari.png",
     "description": "A traditional Newari steamed rice-flour dumpling filled with sweet molasses, sesame, coconut and khuwa.",
     "time": "15–20 min steaming (preparation time not specified)",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "About 21 yomari"
   },
   {
     "id": 710,
     "title": "Newari Bara (Wo)",
     "category": "Nepali",
     "file": "data/nepali/bara.json",
-    "image": "nepali/bara.png",
-    "description": "A traditional Newari savoury pancake made from split black-lentil flour, ginger and asafoetida, shaped into thick rounds and cooked on a hot, oiled iron pan.",
-    "time": "1 hr resting (preparation and cooking time not specified)",
-    "difficulty": "Medium"
+    "image": "/cookbook/images/nepali/bara.png",
+    "description": "A traditional Newari savoury pancake made from soaked and ground black gram (urad dal), ginger and asafoetida, shaped into thick rounds and cooked on a lightly oiled griddle.",
+    "time": "About 7–9 hr, including 6–8 hr soaking and 30–60 min resting",
+    "difficulty": "Medium",
+    "servings": "About 13 baras"
   }
 ]
