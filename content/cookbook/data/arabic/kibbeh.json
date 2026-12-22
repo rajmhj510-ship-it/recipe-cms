@@ -5,7 +5,7 @@
   "category": "Arabic",
   "time": "1 hr 45 min",
   "difficulty": "Hard",
-  "image": "assets/images/arabic/kibbeh.jpg",
+  "image": "/cookbook/images/arabic/kibbeh.jpg",
   "ingredients": [
     {
       "title": "For the Shell (Kibbeh Dough)",
