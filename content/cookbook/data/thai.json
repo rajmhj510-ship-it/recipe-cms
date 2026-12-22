@@ -93,9 +93,10 @@
     "category": "Thai",
     "file": "data/thai/tofu-larb.json",
     "image": "/cookbook/images/thai/tofu-larb.jpg",
-    "description": "A vibrant Thai salad featuring seasoned tofu, fresh herbs, lime juice, and toasted rice.",
+    "description": "A plant-based take on northeastern Thai larb, made with golden crumbled tofu, toasted rice powder, lime, chilli, shallots, mint, and cilantro. Serve warm or at room temperature with crisp lettuce, cabbage, cucumber, and sticky rice.",
     "time": "25 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "3–4 servings"
   },
   {
     "id": 812,
@@ -103,9 +104,10 @@
     "category": "Thai",
     "file": "data/thai/khao-soi-kai.json",
     "image": "/cookbook/images/thai/khao-soi-kai.jpg",
-    "description": "Northern Thai coconut curry noodle soup topped with tender chicken and crispy fried noodles.",
-    "time": "60 min",
-    "difficulty": "Medium"
+    "description": "A rich Northern Thai curry noodle soup with chicken simmered in coconut milk and aromatic curry paste, served over soft egg noodles and topped with crisp fried noodles, pickled mustard greens, shallots, lime, and cilantro.",
+    "time": "1 hr",
+    "difficulty": "Medium",
+    "servings": "4 servings"
   },
   {
     "id": 813,
@@ -113,9 +115,10 @@
     "category": "Thai",
     "file": "data/thai/gai-pad-khing.json",
     "image": "/cookbook/images/thai/gai-pad-khing.jpg",
-    "description": "A Thai chicken stir-fry with fresh ginger, mushrooms, onion, peppers, and savoury sauce.",
+    "description": "A quick Thai stir-fry of chicken, generous fresh ginger, mushrooms, onion, and peppers in a savoury sauce of oyster sauce, soy, fish sauce, and stock. Serve hot over jasmine rice for a fragrant weeknight meal.",
     "time": "30 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 814,
@@ -123,9 +126,10 @@
     "category": "Thai",
     "file": "data/thai/gai-thod.json",
     "image": "/cookbook/images/thai/gai-thod.jpg",
-    "description": "Thai fried chicken marinated with garlic, coriander root, white pepper, fish sauce, and soy.",
-    "time": "1 hr 30 min + 2–4 hr marinating",
-    "difficulty": "Medium"
+    "description": "Thai-style fried chicken is marinated with garlic, coriander root, white pepper, fish sauce, and soy, then coated in a crisp rice-flour and tapioca crust. Serve with sticky rice and a tangy nam jim jaew dipping sauce.",
+    "time": "1 hr 30 min, plus 2–4 hr marinating",
+    "difficulty": "Medium",
+    "servings": "4–6 servings"
   },
   {
     "id": 815,
@@ -133,9 +137,10 @@
     "category": "Thai",
     "file": "data/thai/khao-moo-daeng.json",
     "image": "/cookbook/images/thai/khao-moo-daeng.jpg",
-    "description": "Thai red barbecue pork served over jasmine rice with red gravy, cucumber, and hard-cooked egg.",
-    "time": "1 hr 15 min + 6–12 hr marinating",
-    "difficulty": "Medium"
+    "description": "Thai red barbecue pork is marinated with five-spice, garlic, soy, honey, and red bean curd, roasted until glazed and tender, then sliced over jasmine rice with a savoury red gravy, cucumber, and hard-cooked egg.",
+    "time": "1 hr 15 min, plus 6–12 hr marinating",
+    "difficulty": "Medium",
+    "servings": "4–6 servings"
   },
   {
     "id": 816,
@@ -143,8 +148,9 @@
     "category": "Thai",
     "file": "data/thai/red-curry-paste.json",
     "image": "/cookbook/images/thai/thai-red-curry-paste-recipe.jpg",
-    "description": "A Thai red curry paste made with dried chillies, lemongrass, galangal, garlic, shallots, toasted spices, and shrimp paste.",
+    "description": "A classic Thai red curry paste made with softened dried red chillies, lemongrass, galangal, garlic, shallots, coriander root, toasted spices, and shrimp paste. Use it as the base for red curry with chicken, seafood, tofu, or vegetables.",
     "time": "35 min",
-    "difficulty": "Medium"
+    "difficulty": "Medium",
+    "servings": "About ½ cup curry paste"
   }
 ]
