@@ -6,7 +6,7 @@
   "time": "1 hr 30 min",
   "difficulty": "Medium",
   "servings": 4,
-  "image": "assets/images/indian/pani-puri-golgappa.jpg",
+  "image": "/cookbook/images/indian/pani-puri-golgappa.jpg",
   "ingredients": [
     {
       "title": "Puri (Crispy Shells)",
