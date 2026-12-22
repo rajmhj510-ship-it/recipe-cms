@@ -45,4 +45,4 @@ A subsequent file-by-file pass covered all 22 Arabic recipe records and found tw
 - `mansaf.json`: the ingredient list included warm water to dissolve dried jameed, but the method did not tell the cook to use it. The method now specifies soaking/dissolving dried jameed in that measured water and omitting it when using Greek yogurt.
 - `labneh.json`: a chef tip described refrigeration during straining as necessary for "safe fermentation". Labneh is strained yogurt, not a fermentation step in this recipe; the wording now correctly says refrigeration is for food safety and texture.
 
-The 11 missing yields remain blank. This additional pass is a consistency review, not a complete independent verification of regional authenticity, every quantity, image rights, or all food-safety dimensions.
+Eight Arabic yields remain intentionally blank after the source-backed Mansaf addition. This additional pass is a consistency review, not a complete independent verification of regional authenticity, every quantity, or all food-safety dimensions.
