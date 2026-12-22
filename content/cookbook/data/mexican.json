@@ -5,7 +5,7 @@
     "category": "Mexican",
     "file": "data/mexican/chimichanga.json",
     "image": "/cookbook/images/mexican/chimichanga.jpg",
-    "description": "A crispy, golden-fried Mexican tortilla filled with a savory mixture of seasoned meat, beans, cheese, and flavorful vegetables.",
+    "description": "Large flour tortillas are filled with seasoned cooked chicken or beef, sautéed peppers and onions, and cheese, then folded into secure parcels and fried until crisp and golden. Serve with guacamole, crema, salsa, and lime.",
     "time": "45 min",
     "difficulty": "Medium",
     "servings": "4 servings (1 chimichanga per serving)"
@@ -16,7 +16,7 @@
     "category": "Mexican",
     "file": "data/mexican/salsa-roja.json",
     "image": "/cookbook/images/mexican/salsa-roja.jpg",
-    "description": "A vibrant Mexican red salsa made with ripe tomatoes, chilies, onion, garlic, and fresh herbs for a rich and spicy flavor.",
+    "description": "A versatile Mexican red salsa made by charring ripe tomatoes, onion, garlic, and fresh chiles, then blending with cilantro and lime. Adjust the chilli level to suit your taste and serve with tacos, eggs, grilled meats, or tortilla chips.",
     "time": "20 min",
     "difficulty": "Easy",
     "servings": "About 2 cups"
@@ -27,7 +27,7 @@
     "category": "Mexican",
     "file": "data/mexican/salsa-verde.json",
     "image": "/cookbook/images/mexican/salsa-verde.jpg",
-    "description": "A fresh and tangy green salsa made with tomatillos, chilies, onion, garlic, and cilantro.",
+    "description": "A bright Mexican green salsa made with tomatillos, serrano or jalapeño chiles, onion, garlic, and cilantro. Roast the ingredients for a smoky flavour or simmer them for a fresher, tangier sauce.",
     "time": "25 min",
     "difficulty": "Easy",
     "servings": "6–8 servings"
@@ -38,7 +38,7 @@
     "category": "Mexican",
     "file": "data/mexican/guacamole.json",
     "image": "/cookbook/images/mexican/guacamole.jpg",
-    "description": "Creamy avocado dip blended with lime, onion, tomato, cilantro, and a touch of chili for a classic Mexican flavor.",
+    "description": "A fresh Mexican avocado dip made with ripe Hass avocados, lime, white onion, chilli, cilantro, and salt. Keep it chunky or mash it smooth, and serve with tortilla chips, tacos, quesadillas, or grilled vegetables.",
     "time": "15 min",
     "difficulty": "Easy",
     "servings": "About 2 cups"
@@ -49,8 +49,8 @@
     "category": "Mexican",
     "file": "data/mexican/sour-cream.json",
     "image": "/cookbook/images/mexican/sour-cream.jpg",
-    "description": "A quick, tangy crema-style topping made by thinning sour cream with milk or cream and seasoning with lime and salt.",
-    "time": "25 min",
+    "description": "A quick, tangy crema-style topping made by thinning sour cream with a little milk or cream, then seasoning with lime and salt. It is an easy drizzle for tacos, enchiladas, nachos, tostadas, and grilled vegetables.",
+    "time": "10 min, plus 15 min chilling",
     "difficulty": "Easy",
     "servings": "About 1 cup"
   },
@@ -60,7 +60,7 @@
     "category": "Mexican",
     "file": "data/mexican/flour-tortillas.json",
     "image": "/cookbook/images/mexican/flour-tortillas.jpg",
-    "description": "Soft and chewy homemade flour tortillas with a tender texture, perfect for tacos, burritos, quesadillas, and wraps.",
+    "description": "Soft, pliable flour tortillas made with flour, lard or shortening, warm water, and a little salt. Resting the dough relaxes the gluten so each tortilla rolls thinly and cooks tender with light golden spots on a hot comal.",
     "time": "70 min",
     "difficulty": "Easy",
     "servings": "12 tortillas, about 20–23 cm each"
@@ -71,7 +71,7 @@
     "category": "Mexican",
     "file": "data/mexican/corn-tortillas.json",
     "image": "/cookbook/images/mexican/corn-tortillas.jpg",
-    "description": "Authentic gluten-free corn tortillas made with masa harina, offering a soft, pliable texture and traditional corn flavor.",
+    "description": "Soft, pliable corn tortillas made from nixtamalized masa harina, warm water, and salt. These naturally gluten-free tortillas are pressed thin and cooked on a hot comal until they develop light brown spots and puff slightly.",
     "time": "45 min",
     "difficulty": "Easy",
     "servings": "18–20 tortillas, about 12–15 cm each"
@@ -82,7 +82,7 @@
     "category": "Mexican",
     "file": "data/mexican/tortilla-chips.json",
     "image": "/cookbook/images/mexican/tortilla-chips.jpg",
-    "description": "Crispy golden tortilla chips made from corn tortillas, perfect for dipping into salsa, guacamole, or serving with Mexican appetizers.",
+    "description": "Totopos are crisp Mexican corn tortilla chips cut into wedges and fried until golden, then lightly salted while hot. They are ideal with salsa, guacamole, queso, or as the base for chilaquiles and nachos.",
     "time": "35 min",
     "difficulty": "Easy",
     "servings": "72 chips (from 12 tortillas)"
