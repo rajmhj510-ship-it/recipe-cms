@@ -6,7 +6,7 @@
   "time": "15 min",
   "difficulty": "Easy",
   "servings": "About 2 cups",
-  "image": "assets/images/mexican/guacamole.jpg",
+  "image": "/cookbook/images/mexican/guacamole.jpg",
   "ingredients": [
     {
       "title": "For the Guacamole (makes about 2 cups)",
