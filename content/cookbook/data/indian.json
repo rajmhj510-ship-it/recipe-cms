@@ -368,7 +368,7 @@
     "category": "Indian",
     "file": "data/indian/bengali-chenna-rasgulla.json",
     "image": "/cookbook/images/indian/bengali-chenna-rasgulla.jpg",
-    "time": "70 min",
+    "time": "1 hr 15 min (plus chilling)",
     "difficulty": "Medium",
     "description": "Bengali chenna rasgulla are soft, spongy cheese balls cooked in a light sugar syrup. Fresh chenna must retain some moisture, be kneaded until smooth and shaped without cracks before cooking in a steadily boiling syrup. This small-batch version makes about 10–12 small rasgullas; the exact yield depends on how the chenna is portioned.",
     "servings": "Makes about 10–12 small rasgullas"
@@ -423,7 +423,7 @@
     "category": "Indian",
     "file": "data/indian/badam-barfi.json",
     "image": "/cookbook/images/indian/badam-barfi.jpg",
-    "time": "60 min",
+    "time": "1 hr 30 min (including setting)",
     "difficulty": "Medium",
     "description": "Badam Barfi is a rich Indian almond fudge made from finely ground blanched almonds cooked with sugar syrup, ghee, saffron and cardamom. The smooth mixture is set in a tray, cut into diamonds and optionally decorated with edible silver leaf and pistachios.",
     "servings": 20
