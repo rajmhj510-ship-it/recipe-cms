@@ -1,7 +1,7 @@
 {
   "id": 245,
   "title": "Dan Dan Noodles",
-  "description": "Dan Dan Noodles are a classic Sichuan dish featuring springy Chinese wheat noodles coated in a rich, spicy, nutty sauce made with sesame paste, Sichuan chili oil, black vinegar, and fragrant Sichuan pepper. Topped with savory crispy ground pork, spring onions, peanuts, and sesame seeds, this restaurant-style preparation delivers a layered balance of heat, umami, acidity, and aromatic richness.",
+  "description": "Sichuan dan dan noodles pair chewy wheat noodles with a bold sauce of chili oil, sesame paste, soy, black vinegar and numbing Sichuan pepper. The noodles are topped with savoury minced pork, Sichuan preserved mustard greens (ya cai), scallions and peanuts. Toss each bowl thoroughly just before eating.",
   "category": "Chinese",
   "time": "35 min",
   "difficulty": "Medium",
@@ -26,12 +26,13 @@
     {
       "title": "For the Spicy Meat Topping",
       "items": [
-        "200 g (7 oz) ground pork or beef",
+        "200 g (7 oz) ground pork",
         "1 tbsp vegetable oil",
         "1 tbsp soy sauce",
         "1 tbsp Shaoxing wine",
         "1 tsp sugar",
-        "1 tsp chili flakes (optional, for extra heat)"
+        "1 tsp chili flakes (optional, for extra heat)",
+        "2 tbsp Sichuan preserved mustard greens (ya cai), finely chopped; rinse briefly if very salty"
       ]
     },
     {
@@ -63,11 +64,10 @@
     {
       "title": "Preparing the Spicy Meat Topping",
       "steps": [
-        "Heat vegetable oil in a wok or skillet over medium heat.",
-        "Add the ground pork and break it apart with a spatula.",
-        "Cook, breaking the meat into small pieces, until no pink remains and the ground pork reaches 71°C (160°F) on an instant-read thermometer.",
-        "Add soy sauce, Shaoxing wine, sugar, and chili flakes if using.",
-        "Continue cooking for approximately 5–6 minutes until the pork is deeply browned and slightly crisp around the edges, confirming it has reached 71°C (160°F).",
+        "Heat the vegetable oil in a wok or skillet over medium-high heat. Add the ground pork and break it into small pieces.",
+        "Cook until the pork is no longer pink and reaches 71°C (160°F) on an instant-read thermometer.",
+        "Add the ya cai and stir-fry for 1–2 minutes so its savoury, fermented flavour melds with the pork.",
+        "Add soy sauce, Shaoxing wine, sugar and optional chili flakes. Continue cooking until the liquid has evaporated and the pork is browned with lightly crisp edges.",
         "Remove from the heat and keep warm."
       ]
     },
@@ -102,13 +102,13 @@
     ]
   },
   "chefTips": [
-    "Use homemade Sichuan chili oil when possible; infusing the oil with chili flakes, garlic, and Sichuan peppercorns gives superior depth.",
+    "Sichuan ya cai (preserved mustard greens) gives the pork topping its characteristic savoury depth. If unavailable, use another Sichuan-style preserved mustard green rather than omitting all fermented seasoning.",
+    "Use homemade Sichuan chili oil with visible chili sediment when possible; the sediment adds colour and flavour to the bowl.",
     "Toast Sichuan peppercorns lightly before grinding to maximize their citrusy aroma and characteristic numbing sensation.",
-    "Taste the sauce before combining it with the noodles and adjust heat, vinegar, salt, or sesame paste as needed.",
+    "Taste the sauce before combining it with the noodles and adjust heat, vinegar, salt or sesame paste as needed.",
     "Fresh Chinese wheat noodles provide the best chewy texture and absorb the sauce particularly well.",
-    "Cook noodles only until al dente so they retain enough structure to carry the rich sauce.",
-    "Cook the ground pork until slightly crisp to create a textural contrast against the soft, coated noodles.",
-    "For a more authentic texture, use chili oil containing visible chili sediment rather than completely strained oil.",
-    "Serve immediately after assembly because the noodles absorb the sauce quickly and are best enjoyed hot."
+    "Cook noodles only until al dente and toss with the sauce immediately before serving.",
+    "Cook the pork until slightly crisp to create a textural contrast against the soft, coated noodles.",
+    "Serve immediately because the noodles absorb the sauce quickly and are best enjoyed hot."
   ]
 }
