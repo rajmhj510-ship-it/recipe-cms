@@ -93,9 +93,10 @@
     "category": "Mexican",
     "file": "data/mexican/nachos-with-fresh-tomato-salsa.json",
     "image": "/cookbook/images/mexican/nachos-with-Fresh-tomato-salsa.jpg",
-    "description": "Crunchy tortilla chips layered with melted cheese and bright fresh tomato salsa for a simple and flavorful Mexican appetizer.",
+    "description": "Crisp tortilla chips are baked with melted Oaxaca and Monterey Jack, then topped with a smoky roasted tomato salsa, black beans, jalapeños, and fresh cilantro. Serve immediately with crema or guacamole for a simple shareable snack.",
     "time": "30 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4–6 appetizer servings"
   },
   {
     "id": 610,
@@ -103,9 +104,10 @@
     "category": "Mexican",
     "file": "data/mexican/classic-loaded-nachos.json",
     "image": "/cookbook/images/mexican/classic-loaded-nachos.jpg",
-    "description": "Crispy tortilla chips loaded with seasoned beef, melted cheese, beans, and fresh toppings for a satisfying restaurant-style appetizer.",
+    "description": "Crisp tortilla chips are layered with seasoned ground beef, black beans, and melting cheddar and Monterey Jack, then finished with fresh tomato, jalapeño, avocado, cilantro, and crema. Build the nachos in layers so every chip gets toppings.",
     "time": "35 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4–6 appetizer servings or 2–3 main-course servings"
   },
   {
     "id": 611,
@@ -113,9 +115,10 @@
     "category": "Mexican",
     "file": "data/mexican/fully-loaded-nachos.json",
     "image": "/cookbook/images/mexican/loaded-nachos.jpg",
-    "description": "Tortilla chips layered with black beans, refried beans, corn, peppers, melted cheese, avocado, salsa, and crema for a hearty vegetarian appetizer.",
+    "description": "Crisp tortilla chips are layered with black beans, refried beans, sweet corn, peppers, and melted cheddar and Monterey Jack, then finished with salsa, avocado, jalapeños, and crema. This hearty meat-free version is ideal for sharing.",
     "time": "30 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4–6 appetizer servings or 2–3 main-course servings"
   },
   {
     "id": 612,
@@ -123,9 +126,10 @@
     "category": "Mexican",
     "file": "data/mexican/nachos-with-corn-salsa.json",
     "image": "/cookbook/images/mexican/nachos-with-corn-salsa.jpg",
-    "description": "Crispy tortilla chips topped with melted cheese and fresh corn salsa, combining creamy, crunchy, sweet, and savory flavors.",
+    "description": "Crisp tortilla chips are topped with melted Oaxaca, Monterey Jack, and cheddar, then finished with a bright roasted-corn salsa of bell pepper, red onion, jalapeño, lime, and cilantro. This meat-free version is best served straight from the oven.",
     "time": "30 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4–6 appetizer servings"
   },
   {
     "id": 613,
@@ -133,9 +137,10 @@
     "category": "Mexican",
     "file": "data/mexican/mexican-chopped-salad.json",
     "image": "/cookbook/images/mexican/mexican-chopped-salad.jpg",
-    "description": "A colorful Mexican-inspired salad featuring crisp vegetables, black beans, corn, Cotija cheese, and a refreshing lime dressing.",
+    "description": "A colourful chopped salad of romaine, cabbage, roasted corn, black beans, peppers, cucumber, tomatoes, and Cotija, tossed with a zesty lime vinaigrette. Serve as a crisp side for tacos and enchiladas or add grilled protein for a main course.",
     "time": "30 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4–6 side servings"
   },
   {
     "id": 614,
@@ -143,9 +148,10 @@
     "category": "Mexican",
     "file": "data/mexican/mexican-chicken-salad.json",
     "image": "/cookbook/images/mexican/mexican-chicken-salad.jpg",
-    "description": "A fresh and hearty salad combining seasoned chicken, mixed greens, vegetables, black beans, and a creamy lime dressing.",
+    "description": "A satisfying salad of seasoned grilled chicken, crisp greens, black beans, sweet corn, tomatoes, avocado, and peppers, finished with a smoky lime-yogurt dressing and crunchy tortilla strips. Serve as a fresh lunch or light main course.",
     "time": "35 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings"
   },
   {
     "id": 615,
@@ -153,9 +159,10 @@
     "category": "Mexican",
     "file": "data/mexican/spicy-beans-with-tortilla-chips.json",
     "image": "/cookbook/images/mexican/spicy-beans-with-tortilla-chips.jpg",
-    "description": "Creamy and spicy seasoned black beans served with crispy homemade tortilla chips and fresh Mexican-inspired toppings.",
+    "description": "Creamy black beans simmered with onion, garlic, jalapeño, tomato paste, and smoky spices are served with crisp homemade tortilla chips. Finish with queso fresco, avocado, cilantro, and crema for a shareable Mexican-inspired starter or light meal.",
     "time": "35 min",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 appetizer servings"
   },
   {
     "id": 616,
@@ -163,9 +170,10 @@
     "category": "Mexican",
     "file": "data/mexican/chicken-tacos.json",
     "image": "/cookbook/images/mexican/chicken-tacos.jpg",
-    "description": "Juicy seasoned chicken tucked into warm corn tortillas and topped with fresh salsa, crunchy cabbage, queso fresco, and zesty garnishes.",
+    "description": "Juicy marinated chicken thighs are grilled or pan-seared, sliced, and served in warm corn tortillas with smoky roasted tomato salsa, crisp cabbage, crema, and queso fresco. Finish with fresh lime and cilantro.",
     "time": "About 1 hr 30 min (with 1 hr marination; longer if marinated up to 4 hr)",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "servings": "4 servings (2 tacos per serving)"
   },
   {
     "id": 617,
