@@ -587,3 +587,6 @@ The committed cookbook image manifest was corrected from 381 stale entries to 38
 
 
 - **Nepali Chicken Kurkure yield follow-up (2026-12-22):** Added `servings: "3–4 servings"` for the 500 g chicken appetizer based on a published Kurkure Chicken recipe with the same chicken weight and a stated 3–4 serving yield. The coating and sauce differ, so the label is a close-scale estimate, not a tested yield or authenticity reference. Two Nepali yields remain unresolved.
+
+
+- **Nepali Mustang Aloo authenticity wording (2026-12-22):** Reclassified the current broad-spice/mustard-oil version as `Mustang-Style Aloo (Spiced Potatoes)` rather than claiming it is the authentic traditional formula. The current version remains intact; the description and chef tip distinguish it from documented Thakali preparations emphasizing ghee, jimbu, rock salt and timmur. This is a source-backed wording correction, not a full regional-authenticity certification. Two Nepali yields remain unresolved.

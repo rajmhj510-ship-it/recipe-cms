@@ -94,3 +94,8 @@ This earlier cross-check predates the source-backed follow-up below; the current
 ## Additional source-backed yield follow-up (2026-12-22)
 
 - **Chicken Kurkure:** Added `servings: "3–4 servings"`. The current appetizer uses 500 g boneless chicken cut into strips. Tasted Recipes' Kurkure Chicken recipe uses the same 500 g boneless chicken quantity and explicitly states 3–4 servings. Its sauce and coating differ from the current cornflake-crusted version, so this is a close-scale appetizer serving estimate, not a tested yield or authenticity reference. Source: https://tastedrecipes.com/recipe/appetizing-kurkure-chicken/ .
+
+
+## Additional regional-authenticity wording correction (2026-12-22)
+
+- **Mustang Aloo:** Changed the title from `Authentic Nepali Mustang Aloo` to `Mustang-Style Aloo (Spiced Potatoes)` and clarified that this is a contemporary, timur-forward interpretation, not a definitive traditional formula. The current recipe uses mustard oil and a broad spice blend; documented Thakali preparations from Jimbu Thakali emphasize Mustang potatoes, ghee, salt and jimbu, while the Hotel Association of Nepal's *Thaal ma Nepal* describes rock salt, black pepper, garlic, jimbu and timmur. The existing ingredient list was not rewritten to imitate a different recipe; the title and description now distinguish the current variation from simpler regional preparations. Sources: https://jimbuthakali.com/blog/mustang-aloo and https://www.hotelassociationnepal.org.np/pdf/downloads/HAN-Yearbook-2025.pdf#page=145 .
