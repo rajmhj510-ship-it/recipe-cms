@@ -1,11 +1,11 @@
 # Indian cookbook yield review
 
 Review date: 2026-12-21  
-Scope: a recheck of the 24 Indian recipe records originally flagged by the automated editorial audit. Three now have explicit yield labels in the current JSON (`idli`, `idiyappam`, and `malai-kofta-curry`); the 21 records below still have no supplied serving/yield metadata as of 2026-12-21.
+Scope: a recheck of the 24 Indian recipe records originally flagged by the automated editorial audit. Four now have explicit yield labels in the current JSON (`idli`, `idiyappam`, `malai-kofta-curry`, and source-backed `kashmiri-pulao`); 20 records remain without supplied serving/yield metadata as of 2026-12-22.
 
 ## Findings
 
-The listed ingredient sections and instruction steps were checked for an explicit finished serving count, batch yield, or directly stated number of portions/pieces. One yield is now supported by a close ingredient-quantity match to a published recipe source; the 20 records below still have no reliable numerical yield:
+The listed ingredient sections and instruction steps were checked for an explicit finished serving count, batch yield, or directly stated number of portions/pieces. One of the originally missing yields is now supported by a close ingredient-quantity match to a published recipe source; the 20 records below still have no reliable numerical yield:
 
 | Recipe file | Editorial observation | Decision |
 | --- | --- | --- |
@@ -18,7 +18,7 @@ The listed ingredient sections and instruction steps were checked for an explici
 | `curd-rice.json` | Rice and curd quantities supplied; no portion count stated | Keep yield blank |
 | `fish-curry.json` | No explicit finished portions in the method | Keep yield blank |
 | `jeera-rice.json` | Rice ratio and cooking method supplied; no finished portions stated | Keep yield blank |
-| `kashmiri-pulao.json` | 1½ cups basmati rice; a close published recipe using the same rice quantity states 4 servings | Set servings to 4; source note below |
+| `kashmiri-pulao.json` | 1½ cups basmati rice; a close published recipe using the same rice quantity states 4 servings | Added `servings: 4`; see source note below |
 | `lemon-rice.json` | No explicit finished portions in the method | Keep yield blank |
 | `makhani-gravy.json` | Sauce batch quantities supplied; no finished volume or portions stated | Keep yield blank |
 | `masala-dosa.json` | Batter and potato filling quantities supplied; no dosa count stated | Keep yield blank |
