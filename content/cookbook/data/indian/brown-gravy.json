@@ -5,7 +5,7 @@
   "category": "Indian",
   "time": "50 min",
   "difficulty": "Medium",
-  "image": "assets/images/indian/brown-gravy.jpg",
+  "image": "/cookbook/images/indian/brown-gravy.jpg",
   "ingredients": [
     {
       "title": "Onion and Tomato Base",
