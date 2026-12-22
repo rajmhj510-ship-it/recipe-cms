@@ -134,3 +134,17 @@ The user's operational rule is applied literally: **any two production recipe ro
 ### Next reconciliation rule
 
 Treat every group above as a duplicate group. Compare ingredients, method, cuisine, source identity, editorial state, and application references to determine canonical content and whether an image is incorrectly assigned. Correcting image assignment or merging/deleting records is a separate change and is not authorized by this report alone.
+
+
+### Ingredient and method comparison across all 73 image groups
+
+A second read-only query compared each row's ordered ingredient text and ordered instruction-step text inside every shared-image group:
+
+- **7 of 73 groups** have identical ordered ingredient text and identical ordered instruction text across all records.
+- **64 groups** contain more than one ingredient-text version.
+- **66 groups** contain more than one instruction-text version.
+- Thus, most same-image groups are not identical recipe-content copies. They remain duplicate records under the user's same-image rule, but many also have a clear content/image-assignment conflict that needs correction rather than a blind merge.
+- Examples of severe image/content mismatches include Gai Thod / Khao Soi Kai (IDs 150/364/429), Boondi Raita / Kachumber Salad (59/92), Chicken 65 / Goan Sannas (63/282), Fish Amritsari / Idiyappam (83/283), and Chicken Biryani / Mutton Rogan Josh (64/291).
+- The seven groups with identical ingredient and instruction text are the same seven already identified in the repeated-title review: Fish-Flavored Eggplant (31/167), Hot Chili Sauce (33/173), White Gravy (135/311), Buff Steamed Mo:Mo (143/356), Jhol Mo:Mo (146/357), İskender Kebab (157/372), and Künefe (158/373).
+
+Comparison is text-exact after whitespace/case normalization, not semantic recipe equivalence. No database rows were changed.
