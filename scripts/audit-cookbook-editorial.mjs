@@ -6,7 +6,11 @@ const dataRoot = path.resolve(
 );
 const warnings = [];
 const missingServingsFiles = [];
+const requiredSectionErrors = [];
 let recipeCount = 0;
+let nonNepaliRecipeCount = 0;
+let servingSuggestionsComplete = 0;
+let chefTipsComplete = 0;
 let metadataComplete = 0;
 let numericServingsComplete = 0;
 let yieldLabelsComplete = 0;
@@ -45,6 +49,31 @@ for (const file of walk(dataRoot)) {
   recipeCount++;
   const label = path.relative(process.cwd(), file);
   const missing = [];
+  const cuisine = path.basename(path.dirname(file));
+
+  if (cuisine !== "nepali") {
+    nonNepaliRecipeCount++;
+    const suggestions = recipe.servingSuggestions;
+    const hasSuggestions = Boolean(
+      suggestions &&
+      typeof suggestions.title === "string" &&
+      suggestions.title.trim() &&
+      Array.isArray(suggestions.items) &&
+      suggestions.items.some((item) => typeof item === "string" && item.trim()),
+    );
+    if (hasSuggestions) {
+      servingSuggestionsComplete++;
+    } else {
+      requiredSectionErrors.push(`${label}: missing non-empty servingSuggestions title/items.`);
+    }
+
+    const tips = Array.isArray(recipe.chefTips) ? recipe.chefTips : [];
+    if (tips.some((tip) => typeof tip === "string" && tip.trim())) {
+      chefTipsComplete++;
+    } else {
+      requiredSectionErrors.push(`${label}: missing non-empty chefTips.`);
+    }
+  }
 
   for (const field of ["description", "time", "difficulty"]) {
     if (typeof recipe[field] !== "string" && typeof recipe[field] !== "number") {
@@ -106,6 +135,14 @@ if (missingServingsFiles.length) {
   for (const file of missingServingsFiles) console.warn(`- ${file}`);
 }
 console.log(`Exact repeated steps: ${duplicateStepCount}; exact repeated ingredient entries: ${duplicateIngredientCount}.`);
+console.log(`Non-Nepali recipes with serving guidance: ${servingSuggestionsComplete}/${nonNepaliRecipeCount}.`);
+console.log(`Non-Nepali recipes with chef tips: ${chefTipsComplete}/${nonNepaliRecipeCount}.`);
+
+if (requiredSectionErrors.length) {
+  console.error(`\\nRequired editorial sections missing (${requiredSectionErrors.length}):`);
+  for (const error of requiredSectionErrors) console.error(`- ${error}`);
+  process.exitCode = 1;
+}
 
 if (warnings.length) {
   console.warn(`\\nEditorial follow-ups (${warnings.length}):`);
