@@ -886,7 +886,7 @@ The sole American record, Baked Macaroni and Cheese (ID 1401), was individually 
 Adopted the [recipe portion and yield guidelines](recipe-portion-and-yield-guidelines.md) as the editorial reference for existing recipes. The standard explicitly distinguishes raw ingredient weights, cooked serving weights, countable batch yields, and per-person portions; it also prohibits unsupported yield inference.
 
 Applied to the existing Nepali momo records:
-- **Buff Steamed Mo:Mo:** standardized to approximately 30 g assembled per regular momo, with 10 pieces per serving; the documented batch is approximately 30 pieces / 3 servings. The 30-piece count is an editorial estimate based on the listed filling and dough quantities and should be confirmed by weighing/portioning in a kitchen.
+- **Buff Steamed Mo:Mo:** standardized to approximately 30 g assembled per regular momo, with 10 pieces per serving; the documented batch is approximately 40 pieces / 4 servings. The 30-piece count is an editorial estimate based on the listed filling and dough quantities and should be confirmed by weighing/portioning in a kitchen.
 - **Jhol Mo:Mo:** updated the broth recipe to specify 40 prepared regular-size momos, 10 per serving for 4 servings. The dumplings are prepared separately, as the recipe states.
 - **Mustang Aloo:** confirmed 4 side-dish servings from 800 g raw potatoes at 200 g per person. This is a side-dish portion calculation, not a main-course yield.
 
@@ -909,4 +909,6 @@ Applied the portion guidance to additional existing-catalogue yield checks. Thes
 
 These checks do not replace kitchen validation. The complete 365-file editorial review remains the catalogue-wide file-content coverage record; the yield-review documents state their narrower scopes explicitly. No production database writes, recipe additions, or image replacements were performed.
 
-The Buff Steamed Mo:Mo dough quantity was further aligned to the regular-piece target: 1½ cups (about 190 g) flour with approximately 95–110 ml water for an estimated 30 wrappers at 8–10 g dough each. This is a calculated target only; actual hydration and piece count require a weighed kitchen test. See the Nepali audit addendum for the rationale.
+The Buff Steamed Mo:Mo dough quantity was further aligned to the regular-piece target: 2 cups (about 250 g) flour with approximately 125–140 ml water for an estimated 40 wrappers at 8–10 g dough each. This is a calculated target only; actual hydration and piece count require a weighed kitchen test. See the Nepali audit addendum for the rationale.
+
+The final Buff momo mass-balance review supersedes the earlier 30-piece estimate: the current recipe targets about 40 pieces / 4 servings. Approximately 800 g of filling portions at 20–22 g each and about 380 g of wrapper dough portions at 8–10 g each align with the project's approximately 30 g assembled-momo standard. This remains an estimate until confirmed by weighing a kitchen batch.
