@@ -869,3 +869,8 @@ The latest `main` commit `81d48150f7952f828753c9ab2213bf5b1e10b813` is deployed 
 ## Current production database source-sync audit (2026-12-23)
 
 A fresh read-only comparison of all 15 GitHub cuisine indexes with production Neon now finds 365 recipe rows, 365 distinct linked GitHub IDs, 0 unlinked rows, and 0 duplicate linked IDs. This supersedes the older 2026-12-21 production snapshot (428 rows / 220 linked / 208 unlinked); the retained pre-import snapshot branch still preserves those historical values. One production title differs by spelling (Lebanese Tabouleh vs Lebanese Tabbouleh). Across image fields, 12 differences are URL-encoding only, 13 point to byte-identical alternate files, and 6 point to files no longer present in the tracked Git tree. The six missing paths and guarded repair plan are documented in [Production recipe source-sync audit](production-recipe-sync-audit-2026-12-23.md). No production writes were performed.
+
+
+## Remaining cuisine editorial review (2026-12-23)
+
+A direct source review covered the remaining 15 records in Indo-Chinese (5), Malaysian (1), Spanish (1), Tibetan (1), Turkish (6), and Vietnamese (1). Raw-protein temperature/rest guidance, raw-sprout handling, ingredient-to-method alignment, and hot-oil handling were checked. No change to recipe content was justified without kitchen testing or stronger evidence. See [Remaining cuisine editorial consistency audit](remaining-cuisines-editorial-audit-2026-12-23.md).
