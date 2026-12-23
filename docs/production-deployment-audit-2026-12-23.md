@@ -6,13 +6,13 @@ Branch: `main`
 
 ## Deployment
 
-- Deployed commit: `81d48150f7952f828753c9ab2213bf5b1e10b813`.
+- Latest production deployment checked: `dpl_E69AU3FFDPTXLJBk7CAxBFWhVgTh`.
+- Deployed Git commit: `809d1b824fbea2b3f57ce96e2c9a90e88e4aa5bb` (parent `d1bafbca3552fc4612c3d6b26dbdc19411cc513d`, the latest application/content source commit at that point).
 - Vercel project: `recipes` (`prj_wfuZUBWZKlp1bwIVLckX4v0HsQFj`), Hobby team `recipe-cms`.
-- Production deployment: `dpl_77L99F4KMiDiQuczkHSep7gMoziA`.
-- Deployment state: `READY`.
-- Production alias: `https://rcms26.vercel.app`.
-- Read-only HTTP checks: homepage `200 OK`; `/recipes` `200 OK`.
-- The production deployment is serving the latest GitHub `main` commit. No rollback was performed.
+- Deployment URL: `https://recipes-6mpmp4w39-recipe-cms.vercel.app`; production alias: `https://rcms26.vercel.app`.
+- Deployment state: `READY`; Vercel confirms the production alias is attached.
+- GitHub `main` has advanced beyond this deployment only through Markdown audit-document updates; no application code, recipe JSON, indexes, or image assets changed after the deployed source commit in this documentation batch. No app redeploy is required for those documentation-only commits.
+- The prior read-only HTTP checks recorded homepage `200 OK` and `/recipes` `200 OK`. No rollback was performed.
 
 ## Live content mismatch found
 
@@ -53,7 +53,7 @@ Recommended guarded correction, after explicit authorization:
 
 ## Current status
 
-- GitHub cookbook content and image manifest: validated by Project quality checks run #3199.
+- GitHub cookbook content and image manifest: validated by Project quality checks run #3210 on source commit `ed91bba1714665c787c5685725a393260a9c5217`; subsequent changes are Markdown-only.
 - Vercel production deployment: `READY`, HTTP 200.
 - Current production recipe table: 365 rows, 365 unique GitHub source IDs, 0 unlinked rows, and 0 duplicate source IDs.
 - Production image paths: 12 differences are URL-encoding only, 13 point to byte-identical alternate files, and 6 point to missing tracked files. The Vietnamese spring-roll path is a byte-identical alternate, not a wrong displayed image.
