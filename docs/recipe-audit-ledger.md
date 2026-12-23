@@ -777,3 +777,8 @@ This section supersedes earlier yield totals and local-validation notes above. T
 - GitHub Actions Project quality checks run #3174 (run ID `51240261002`) passed on this exact commit.
 
 The earlier unresolved-yield totals and references to the prior local checkout are historical snapshots and must not be used as the current status. This automated result confirms structural/editorial completeness checks, not tested yields or source-backed authenticity for every recipe. Focused consistency review and final publication approval remain distinct review standards.
+
+
+## Image reference reconciliation (2026-12-23)
+
+See [Cookbook image-reference reconciliation](cookbook-image-reference-reconciliation-2026-12-23.md) for the physical-image inventory, the 13 byte-identical unreferenced duplicate candidates, and the 20 cuisine images whose status remains unresolved. No image assets or recipe image mappings were changed during this reconciliation.
