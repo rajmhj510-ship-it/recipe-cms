@@ -819,3 +819,8 @@ Reviewed all 25 individual Mexican recipe JSON files. Four vegetarian recipes re
 ## Thai cuisine editorial consistency audit (2026-12-23)
 
 Reviewed all 14 individual Thai recipe JSON files. Two bean-sprout handling corrections were committed: Pad Thai now distinguishes thoroughly cooked sprouts from crisp/lightly cooked sprouts for higher-risk diners, and Por Pia Tod cooks its sprouts through as part of the filling. See [Thai cookbook editorial consistency audit](thai-cookbook-editorial-audit-2026-12-23.md) for the file inventory and FDA evidence.
+
+
+## Indian cuisine editorial consistency audit (2026-12-23)
+
+Read all 126 individual Indian recipe JSON files. One correction was committed to Fish Amritsari (ID 494), removing a duplicated consecutive fish-coating instruction. The audit records distinct recipe variants that should not be merged on title similarity alone, including the two tandoori chicken formulations, two vegetable pakoda formulations, and separate dosa/pani puri preparations. See [Indian cookbook editorial consistency audit](indian-cookbook-editorial-audit-2026-12-23.md) for the complete 126-file inventory and review limits.
