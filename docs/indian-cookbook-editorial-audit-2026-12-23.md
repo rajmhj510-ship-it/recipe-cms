@@ -1,0 +1,166 @@
+# Indian cookbook editorial consistency audit
+
+Audit date: 2026-12-23  
+Branch reviewed: `main`  
+Scope: all 126 individual recipe JSON files in `content/cookbook/data/indian/`.
+
+## Review scope and limits
+
+All 126 individual records were fetched from `main`, read, and parsed as JSON. The editorial pass checked ingredient-to-method alignment, quantities and yields, optional ingredient branches, cooking sequence, temperature and doneness wording, storage guidance, and obvious duplicated or contradictory steps. This is a text-based consistency pass, not a kitchen test, comprehensive regional-authenticity review, nutrition analysis, or visual image approval.
+
+## Correction committed
+
+**Fish Amritsari (ID 494):** Removed a duplicated fish-coating instruction in the “Preparing the Spiced Coating” section. The same action was stated twice in succession. The remaining step still instructs the cook to add the chilled, pre-marinated fish and coat it evenly; the optional refrigerated 10-minute rest remains intact.
+
+The corrected record was fetched again from `main` and parsed successfully as JSON.
+
+## Editorial observations retained for later evidence-based review
+
+- **Chicken Tandoori (ID 491) and Tandoori Chicken (ID 492):** These are two separate marinade formulations (simple yogurt marinade versus two-stage marinade). Keep both as variants unless a deliberate catalogue consolidation is approved.
+- **Vegetable Pakoda (Onion, Potato & Spinach) (ID 412) and Vegetable Pakoda (Cabbage, Cauliflower & Carrot) (ID 413):** Distinct vegetable compositions; not duplicates.
+- **White Gravy (Shahi/Korma Base) (ID 407) and White Gravy for Paneer or Chicken (ID 521):** Related bases with different ingredient balance and application. Do not merge on title similarity alone.
+- **Poriyal (ID 465) and Poriyal (Michelin-Style) (ID 466):** Related preparations, with the latter using a more composed vegetable selection and plating. Confirm catalogue naming and user-facing distinction in a future pass.
+- **Dosa (ID 506) and Masala Dosa (ID 505):** Masala Dosa has its own potato filling and a distinct complete assembly; preserve both.
+- **Pani Puri (ID 430) and Pani Puri Masala (ID 431):** One is a complete assembled snack recipe; the other is a spice blend/pani preparation. Preserve both.
+
+These are catalogue clarity notes, not proven duplicates or defects. No recipe was deleted, merged, or renamed.
+
+## Files reviewed
+
+1. `advanced-kitchen-king-masala.json`
+2. `aloo-chaat.json`
+3. `aloo-chop.json`
+4. `aloo-dum.json`
+5. `aloo-gobi.json`
+6. `aloo-matar-bhaji.json`
+7. `aloo-paratha.json`
+8. `aloo-tikki.json`
+9. `badam-barfi.json`
+10. `baingan-bharta.json`
+11. `balushahi.json`
+12. `bengali-chenna-rasgulla.json`
+13. `besan-barfi.json`
+14. `bhature.json`
+15. `boondi-raita.json`
+16. `bread-pakoda.json`
+17. `brown-gravy.json`
+18. `chana-masala.json`
+19. `chicken-65.json`
+20. `chicken-biryani.json`
+21. `chicken-boti-kabab.json`
+22. `chicken-chettinad.json`
+23. `chicken-curry.json`
+24. `chicken-seekh-kabab.json`
+25. `chicken-shahi-korma.json`
+26. `chicken-shorba.json`
+27. `chicken-tandoori.json`
+28. `chicken-tikka-masala.json`
+29. `chicken-tikka.json`
+30. `chicken-vindaloo.json`
+31. `chole-bhature.json`
+32. `churma-ladoo.json`
+33. `classic-bengali-sandesh.json`
+34. `classic-chole.json`
+35. `coconut-based-gravy.json`
+36. `coconut-chutney.json`
+37. `curd-rice.json`
+38. `dahi-aloo.json`
+39. `dal-makhani.json`
+40. `dal-tadka.json`
+41. `dhaniya-chutney.json`
+42. `doodh-barfi.json`
+43. `dosa.json`
+44. `fish-amritsari.json`
+45. `fish-curry.json`
+46. `fried-green-chili.json`
+47. `gajar-ka-halwa.json`
+48. `goan-sannas.json`
+49. `gobi-masala.json`
+50. `gulab-jamun.json`
+51. `hara-bhara-kebab.json`
+52. `hyderabadi-dum-biryani.json`
+53. `idiyappam.json`
+54. `idli.json`
+55. `jalebi.json`
+56. `jeera-rice.json`
+57. `kachumber-salad.json`
+58. `kadai-mushroom.json`
+59. `kaju-katli.json`
+60. `kalakand.json`
+61. `kashmiri-pulao.json`
+62. `kheer.json`
+63. `kopra-paak.json`
+64. `kori-gassi.json`
+65. `kulfi.json`
+66. `lemon-rice.json`
+67. `makhani-gravy.json`
+68. `malai-kofta-curry.json`
+69. `masala-dosa.json`
+70. `matar-paneer.json`
+71. `medu-vada.json`
+72. `mint-chutney.json`
+73. `mixed-vegetable-salad.json`
+74. `motichoor-ladoo.json`
+75. `mulligatawny-soup.json`
+76. `mutton-rogan-josh.json`
+77. `mysore-pak.json`
+78. `nargisi-kofta.json`
+79. `neer-dosa.json`
+80. `pakoda-onion-base.json`
+81. `palak-paneer.json`
+82. `paneer-butter-masala.json`
+83. `paneer-shami-kebab.json`
+84. `paneer-tikka.json`
+85. `pani-puri-golgappa.json`
+86. `pani-puri-masala.json`
+87. `paya-shorba.json`
+88. `peda.json`
+89. `plain-rice.json`
+90. `poriyal-michelin-style.json`
+91. `poriyal.json`
+92. `pork-vindaloo.json`
+93. `puri-bhaji.json`
+94. `puri.json`
+95. `ragi-mudde.json`
+96. `raita.json`
+97. `rajma-masala.json`
+98. `rasam.json`
+99. `rasmalai.json`
+100. `rava-coconut-laddu.json`
+101. `rava-kesari.json`
+102. `red-gravy.json`
+103. `reshmi-kabab.json`
+104. `sambar.json`
+105. `samosa.json`
+106. `sandesh.json`
+107. `seekh-kebab.json`
+108. `shahi-tukda.json`
+109. `signature-curry-formula.json`
+110. `south-indian-coconut-based-gravy.json`
+111. `special-fish-curry.json`
+112. `suji-halawa.json`
+113. `tandoori-chicken.json`
+114. `tomato-chutney.json`
+115. `tomato-rice.json`
+116. `tomato-shorba.json`
+117. `vegetable-cutlets.json`
+118. `vegetable-jalfrezi.json`
+119. `vegetable-korma.json`
+120. `vegetable-pakoda-fritters.json`
+121. `vegetable-pakoda.json`
+122. `vegetable-pulao.json`
+123. `ven-pongal.json`
+124. `white-gravy-for-paneer-or-chicken.json`
+125. `white-gravy.json`
+126. `yellow-gravy.json`
+
+## Follow-up and limits
+
+- Actual yields, textures, fermentation windows, frying performance, and regional technique were not kitchen-tested.
+- Food-safety and storage wording should be reviewed against current authoritative guidance during the final cross-cuisine pass.
+- No image paths or physical image assets were changed.
+- Run repository-wide cookbook validation, index audit, editorial audit, and relevant tests from a clean checkout after the cuisine batches are integrated.
+
+## Change-control summary
+
+Only the duplicate instruction removal in Fish Amritsari (ID 494) and this audit record are part of this Indian batch. No recipes were added, deleted, merged, or assigned new IDs.
