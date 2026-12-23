@@ -35,7 +35,7 @@ A read-only SELECT on the production Neon `main` branch found:
 | Current `image` | `/cookbook/images/thai/fresh-thai-spring-rolls.jpg` |
 | Current `imagePath` | `assets/images/thai/fresh-thai-spring-rolls.jpg` |
 | Expected `image` | `/cookbook/images/vietnamese/fresh-vietnamese-spring-rolls.jpg` |
-| Expected `imagePath` | `assets/images/vietnamese/fresh-vietnamese-spring-rolls.jpg` |
+| Expected `imagePath` | `/cookbook/images/vietnamese/fresh-vietnamese-spring-rolls.jpg` |
 
 The historical `pre-import-snapshot-2026-12-21` branch contains the same mismatch on its corresponding row (ID 432). The Thai and Vietnamese image files are byte-identical, so the displayed food image itself is correct; the issue is the stored path/cuisine attribution. This is a pre-existing production data mismatch, not a regression introduced by the 2026-12-23 deployment.
 
