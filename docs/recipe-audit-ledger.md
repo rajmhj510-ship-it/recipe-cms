@@ -782,3 +782,10 @@ The earlier unresolved-yield totals and references to the prior local checkout a
 ## Image reference reconciliation (2026-12-23)
 
 See [Cookbook image-reference reconciliation](cookbook-image-reference-reconciliation-2026-12-23.md) for the physical-image inventory, the 13 byte-identical unreferenced duplicate candidates, and the 20 cuisine images whose status remains unresolved. No image assets or recipe image mappings were changed during this reconciliation.
+
+
+## Chinese cuisine editorial consistency audit (2026-12-23)
+
+Reviewed all 42 individual recipe JSON files under `content/cookbook/data/chinese/` for ingredient/method alignment, quantity and optionality references, instruction sequence, yield labels, wording consistency, and obvious food-handling omissions. Six focused corrections were committed: five raw-chicken marinade instructions now explicitly require refrigeration, and Hot and Sour Soup now correctly uses whichever stock (chicken or vegetable) was selected in the ingredient list. See [Chinese cookbook editorial consistency audit](chinese-cookbook-editorial-audit-2026-12-23.md) for the full reviewed-file inventory, correction details, evidence, and limitations.
+
+This is a targeted content consistency pass, not a tested-recipe or comprehensive authenticity certification. Image mappings and assets were not changed. Repository-wide automated validation must be rerun from the updated checkout.
