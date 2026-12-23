@@ -789,3 +789,8 @@ See [Cookbook image-reference reconciliation](cookbook-image-reference-reconcili
 Reviewed all 42 individual recipe JSON files under `content/cookbook/data/chinese/` for ingredient/method alignment, quantity and optionality references, instruction sequence, yield labels, wording consistency, and obvious food-handling omissions. Six focused corrections were committed: five raw-chicken marinade instructions now explicitly require refrigeration, and Hot and Sour Soup now correctly uses whichever stock (chicken or vegetable) was selected in the ingredient list. See [Chinese cookbook editorial consistency audit](chinese-cookbook-editorial-audit-2026-12-23.md) for the full reviewed-file inventory, correction details, evidence, and limitations.
 
 This is a targeted content consistency pass, not a tested-recipe or comprehensive authenticity certification. Image mappings and assets were not changed. Repository-wide automated validation must be rerun from the updated checkout.
+
+
+## Italian cuisine editorial consistency audit (2026-12-23)
+
+Read and parsed all 21 individual Italian recipe JSON files. The review covered ingredient/method alignment, optionality, quantity/yield coherence, dough and pasta process sequence, timing, and obvious handling gaps. No source-backed correction was justified in this pass; Hawaiian Pizza (ID 906) is flagged for a kitchen proofing test because its 12–18 hour cold fermentation plus 2–3 hour warm proof is temperature-sensitive. See [Italian cookbook editorial consistency audit](italian-cookbook-editorial-audit-2026-12-23.md) for the complete file inventory and limits. No recipe or image data changed.
