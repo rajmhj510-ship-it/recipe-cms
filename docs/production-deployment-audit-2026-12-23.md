@@ -16,7 +16,7 @@ Branch: `main`
 
 ## Live content mismatch found
 
-The live homepage and `/recipes` page display Vietnamese Fresh Spring Rolls (Gỏi Cuốn) with this image path:
+The live homepage and `/recipes` page display Vietnamese Fresh Spring Rolls (Gỏi Cuốn) with this non-canonical image path:
 
 `/cookbook/images/thai/fresh-thai-spring-rolls.jpg`
 
@@ -37,13 +37,13 @@ A read-only SELECT on the production Neon `main` branch found:
 | Expected `image` | `/cookbook/images/vietnamese/fresh-vietnamese-spring-rolls.jpg` |
 | Expected `imagePath` | `assets/images/vietnamese/fresh-vietnamese-spring-rolls.jpg` |
 
-The historical `pre-import-snapshot-2026-12-21` branch contains the same mismatch on its corresponding row (ID 432). Therefore this is a pre-existing production data mismatch, not a regression introduced by the 2026-12-23 deployment.
+The historical `pre-import-snapshot-2026-12-21` branch contains the same mismatch on its corresponding row (ID 432). The Thai and Vietnamese image files are byte-identical, so the displayed food image itself is correct; the issue is the stored path/cuisine attribution. This is a pre-existing production data mismatch, not a regression introduced by the 2026-12-23 deployment.
 
 ## Production database safety
 
 The production database reconciliation documents still identify a larger set of source-ID/title/image conflicts. The production cookbook importer remains disabled by default. A broad import or ID remapping could overwrite editor-owned data or assign images to the wrong recipes.
 
-No production database writes were performed during this audit. The row above is a strong, uniquely identified correction candidate because its GitHub source ID, title, and slug all match the canonical source record. However, a production SQL update is still a write to live user data and was not executed in this pass.
+No production database writes were performed during this audit. The row above is a strong, uniquely identified path-normalization candidate because its GitHub source ID, title, and slug all match the canonical source record, and the current file bytes match the canonical Vietnamese asset exactly. However, a production SQL update is still a write to live user data and was not executed in this pass.
 
 Recommended guarded correction, after explicit authorization:
 - Match row ID `798`, GitHub ID `1403`, exact title, exact slug, and the currently observed Thai image/imagePath values.
