@@ -794,3 +794,8 @@ This is a targeted content consistency pass, not a tested-recipe or comprehensiv
 ## Italian cuisine editorial consistency audit (2026-12-23)
 
 Read and parsed all 21 individual Italian recipe JSON files. The review covered ingredient/method alignment, optionality, quantity/yield coherence, dough and pasta process sequence, timing, and obvious handling gaps. No source-backed correction was justified in this pass; Hawaiian Pizza (ID 906) is flagged for a kitchen proofing test because its 12–18 hour cold fermentation plus 2–3 hour warm proof is temperature-sensitive. See [Italian cookbook editorial consistency audit](italian-cookbook-editorial-audit-2026-12-23.md) for the complete file inventory and limits. No recipe or image data changed.
+
+
+## Arabic cuisine editorial consistency audit (2026-12-23)
+
+Read all 22 individual Arabic recipe JSON files. Three corrections were committed: clarified Pita Bread portion weights, split Grilled Vegetable Pita into descriptive method sections, and renamed the generic Tahini Paste method heading. The review also identified two recipe-pair identity questions (Khubz/Pita Bread and Chicken Kabsa/Kabsa) and test-required yield/seasoning notes for Labneh and Tabbouleh. No records were deleted or merged. See [Arabic cookbook editorial consistency audit](arabic-cookbook-editorial-audit-2026-12-23.md) for details and the complete file inventory.
