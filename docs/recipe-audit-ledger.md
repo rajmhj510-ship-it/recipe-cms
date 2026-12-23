@@ -824,3 +824,8 @@ Reviewed all 14 individual Thai recipe JSON files. Two bean-sprout handling corr
 ## Indian cuisine editorial consistency audit (2026-12-23)
 
 Read all 126 individual Indian recipe JSON files. In addition to removing a duplicated fish-coating instruction in Fish Amritsari (ID 494), four further corrections were committed: raw fish marination now requires refrigeration; Paya Shorba's serving-step spelling was corrected; Poriyal (Michelin-Style) no longer describes an oil-coated pan as dry; and Tandoori Chicken now explicitly coats the chicken in its second marinade. The audit also records distinct recipe variants and a generic filename requiring a future slug/index decision. See [Indian cookbook editorial consistency audit](indian-cookbook-editorial-audit-2026-12-23.md) for the full inventory, evidence, and limits.
+
+
+### Additional Indian corrections verified (2026-12-23)
+
+A further four corrections were committed after the initial 126-file review: Fish Amritsari (ID 494) now keeps the raw-fish marinade and coated-fish rest refrigerated; Paya Shorba (ID 428) has a corrected dish-name typo; Poriyal (Michelin-Style) (ID 466) no longer describes oil-based sautéing as a dry-pan step; and Tandoori Chicken (ID 492) now explicitly applies the prepared second marinade to the chicken. The Indian audit document records these follow-up corrections and the outstanding generic filename for Restaurant-Style Mushroom Masala with Matar (ID 524).
