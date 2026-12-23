@@ -908,3 +908,5 @@ Applied the portion guidance to additional existing-catalogue yield checks. Thes
 - Earlier targeted yield-source reviews remain recorded for Arabic and Indian recipes: [Arabic yield review](arabic-cookbook-yield-review-2026-12-21.md) and [Indian yield review](indian-cookbook-yield-review-2026-12-21.md). Those two reviews focus on records originally flagged for missing yields, not every recipe in those cuisines.
 
 These checks do not replace kitchen validation. The complete 365-file editorial review remains the catalogue-wide file-content coverage record; the yield-review documents state their narrower scopes explicitly. No production database writes, recipe additions, or image replacements were performed.
+
+The Buff Steamed Mo:Mo dough quantity was further aligned to the regular-piece target: 1½ cups (about 190 g) flour with approximately 95–110 ml water for an estimated 30 wrappers at 8–10 g dough each. This is a calculated target only; actual hydration and piece count require a weighed kitchen test. See the Nepali audit addendum for the rationale.
