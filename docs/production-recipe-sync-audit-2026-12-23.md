@@ -59,7 +59,7 @@ The Vietnamese Fresh Spring Rolls row (DB ID 798, GitHub ID 1403) is in the byte
 
 A narrow, reversible correction is identifiable for the six missing image paths because all six rows match their GitHub IDs and exact source titles/slugs. The correction should update only `image` and `imagePath`, with a guarded `WHERE` clause that checks row ID, GitHub ID, title, slug, and the exact previously observed image values. Verify exactly six affected rows and re-read them afterward.
 
-No production SQL writes were performed. The Neon connector explicitly requires a user request that unambiguously identifies the production write target before destructive SQL can be run. The general cookbook importer remains disabled; do not run a broad import to repair these six fields.
+The user explicitly authorized the necessary production corrections on 2026-12-23. The six guarded image-path updates and the one guarded Mustang Aloo serving-count update were executed against the Neon production `main` branch. Each statement matched exactly its expected rows; the returned rows were then re-read and verified. The general cookbook importer remains disabled; no broad import was used.
 
 ## Evidence
 
@@ -68,7 +68,7 @@ No production SQL writes were performed. The Neon connector explicitly requires 
 - Production Neon query: `public."Recipe"` read-only SELECT for row counts, linked IDs, titles, image, and imagePath.
 - Historical snapshot branch `pre-import-snapshot-2026-12-21`: read-only count comparison only.
 
-No production data, recipe JSON, index, or physical image asset was modified by this audit.
+Production data was modified only by the seven narrowly guarded row updates documented below. No recipe JSON, index, or physical image asset was modified; all existing images were left untouched.
 
 
 ## `imagePath` field convention
@@ -76,9 +76,9 @@ No production data, recipe JSON, index, or physical image asset was modified by 
 The current `scripts/import-recipes.ts` importer stores the source recipe's `image` value in `imagePath` as well as storing the normalized `image` URL. For canonical cookbook records, both fields should therefore contain the same `/cookbook/images/<cuisine>/<filename>` path. Older production rows may still contain legacy `assets/images/...` or bare relative values in `imagePath`; those legacy values were not included in the 12/13/6 classification above, which compares only the user-facing `image` field. A guarded repair of the six missing image records should set both columns to the exact canonical source path.
 
 
-## Exact guarded SQL plan (prepared, not executed)
+## Exact guarded SQL statement (executed 2026-12-23)
 
-The six current production values were re-read on 2026-12-23 and match the old values in the table above. The following statement is a dry-run artifact only. It is deliberately guarded by the row ID, source ID, title, slug, and both previously observed path values. It will update only rows that still match this exact snapshot and returns the affected rows for verification.
+The six current production values were re-read immediately before the write and matched the old values in the table above. The following statement was executed on the Neon production `main` branch. It was guarded by row ID, source ID, title, slug, and both previously observed path values. It returned exactly six rows, all of which were re-read and verified after the transaction.
 
 ```sql
 WITH expected(id, github_id, title, slug, old_image, old_image_path, new_path) AS (
@@ -122,7 +122,7 @@ WHERE r.id = e.id
 RETURNING r.id, r."githubId", r.title, r.image, r."imagePath";
 ```
 
-Expected affected-row count is exactly 6. If fewer than six rows are returned, stop and re-audit the changed rows; do not broaden the WHERE clause. This statement has not been run because it writes to the live production database.
+Execution result: exactly 6 rows returned. Post-write verification confirmed both `image` and `imagePath` now equal the canonical GitHub source path for all six rows. No WHERE condition was broadened.
 
 
 ## Timing, yield, and image-path metadata audit
@@ -154,14 +154,14 @@ Of the 352 legacy paths, 334 normalize to the same public `image` path after rem
 
 The current importer preserves editor-selected custom images and only updates an importer-managed image pair when the normalized public `image` value changes. It does not proactively rewrite a legacy `imagePath` when the public `image` already resolves correctly. Do not mass-normalize these 362 legacy/bare values without first confirming that no admin or migration workflow relies on the stored raw form.
 
-No production writes were performed for this audit.
+The seven narrowly guarded production corrections described in this report were executed and verified; no bulk sync or broad importer was run.
 
 
 ### Confirmed missing numeric serving count: Mustang Aloo
 
 The one row with both production yield fields empty is not an unknown yield. Its source JSON (`content/cookbook/data/nepali/mustang-aloo.json`, GitHub ID 708) explicitly specifies `"servings": "4 servings"`. The current importer parser recognizes this format as numeric `servings = 4`, but the production row (DB ID 773) still has both `servings` and `yieldLabel` set to NULL. This is a confirmed source-to-production metadata omission.
 
-Prepared guarded SQL (not executed):
+Guarded SQL executed on production `main` (2026-12-23):
 
 ```sql
 UPDATE public."Recipe"
@@ -176,4 +176,4 @@ WHERE id = 773
 RETURNING id, "githubId", title, servings, "yieldLabel";
 ```
 
-Expected affected-row count is exactly one. If it returns zero or more than one row, stop and re-audit; do not broaden the condition. This is a separate, narrowly scoped production correction from the six image-path repairs.
+Execution result: exactly one row returned. A post-write read confirmed `servings = 4` and `yieldLabel` remains NULL, preserving the source's numeric serving representation. The WHERE condition was not broadened. This was applied in the same transaction as the six image-path repairs.
