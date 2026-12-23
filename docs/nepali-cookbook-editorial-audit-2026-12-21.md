@@ -128,3 +128,13 @@ This supersedes the earlier broad-spice variation and its authenticity disclaime
 The earlier section stating that Mustang Aloo was the only Nepali recipe without serving metadata is superseded by the current recipe record. `content/cookbook/data/nepali/mustang-aloo.json` now supplies `servings: "4 servings"`, and the Nepali index entry matches it.
 
 The current repository-wide editorial audit reports non-empty text yield labels for all 365 recipe JSON files, including all 10 Nepali recipes, and zero records without supplied serving/yield metadata. This does not convert the recipe's yield into a tested result; the value remains an editorial serving label. The source-backed adaptation notes above remain unchanged.
+
+## Portion-standard update (2026-12-23)
+
+The portion standards adopted on 2026-12-23 supersede earlier serving-count statements in this historical review:
+
+- **Buff Steamed Mo:Mo (ID 702):** the current source recipe and Nepali index now state approximately 30 regular-size momos, using the project's 30 g assembled-momo reference and 10 pieces per person (approximately 3 servings). This replaces the earlier 6-serving close-scale estimate. The batch count remains an editorial estimate pending a weighed kitchen batch; wrapper hydration and actual filling portioning can change the count.
+- **Jhol Mo:Mo (ID 701):** the current recipe specifies 40 prepared regular-size momos, 10 per serving for 4 servings. This replaces the earlier 24-piece / 6-per-serving statement in this review. The broth is prepared separately and the dumplings are not included in the broth ingredient mass.
+- **Mustang Aloo (ID 708):** the source recipe now states 4 side-dish servings from 800 g raw potatoes at 200 g raw potato per person. This replaces the earlier missing-yield note. It is not a main-course serving estimate.
+
+The canonical current values are in `content/cookbook/data/nepali/*.json` and `content/cookbook/data/nepali.json`. This addendum is the controlling interpretation where older tables or notes in this audit disagree. The 30 g momo reference is a project editorial standard, not an official Nepal-wide standard, and none of these values has been certified by a physical kitchen test.
