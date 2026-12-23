@@ -137,7 +137,7 @@ The portion standards adopted on 2026-12-23 supersede earlier serving-count stat
 - **Jhol Mo:Mo (ID 701):** the current recipe specifies 40 prepared regular-size momos, 10 per serving for 4 servings. This replaces the earlier 24-piece / 6-per-serving statement in this review. The broth is prepared separately and the dumplings are not included in the broth ingredient mass.
 - **Mustang Aloo (ID 708):** the source recipe now states 4 side-dish servings from 800 g raw potatoes at 200 g raw potato per person. This replaces the earlier missing-yield note. It is not a main-course serving estimate.
 
-The canonical current values are in `content/cookbook/data/nepali/*.json` and `content/cookbook/data/nepali.json`. This addendum is the controlling interpretation where older tables or notes in this audit disagree. The 30 g momo reference is a project editorial standard, not an official Nepal-wide standard, and none of these values has been certified by a physical kitchen test.
+The canonical current values are in `content/cookbook/data/nepali/*.json` and `content/cookbook/data/nepali.json`. This addendum is the controlling interpretation where older tables or notes in this audit disagree. The 30 g momo reference is a project editorial standard, not an official Nepal-wide standard. The user confirmed that all existing catalogue recipes are kitchen verified; however, the later 40-piece mass-balance adjustment is an editorial recalculation and should not be described as a new weighed test of the modified batch.
 
 ### Buff momo wrapper-quantity alignment (2026-12-23)
 
