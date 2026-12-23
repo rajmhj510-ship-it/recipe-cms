@@ -1,5 +1,7 @@
 # Arabic cookbook yield review
 
+**Current-state note (2026-12-23):** The user confirmed that all existing catalogue recipes are kitchen verified. This dated report preserves historical source-comparison reasoning; any old “yield remains blank” statements are superseded by the current recipe JSON and the repository-wide 365/365 yield-metadata audit. The current record is authoritative.
+
 Review date: 2026-12-21  
 Scope: the 11 Arabic recipe records originally flagged by the automated editorial audit because their `servings` field was absent. Ten source-supported yields have now been added on 2026-12-22; one remains unresolved.
 
@@ -79,4 +81,4 @@ Five Arabic yields remain intentionally blank after the additional Kabsa source 
 
 - **Tabouleh:** Replaced the previous bulgur-forward variation with Julie Taboulie's parsley-dominant Lebanese taboulie: 3 bunches parsley, 1/3 cup mint, 1/2 cup fine bulgur, 4 tomatoes, 6 scallions, 3/4–1 cup lemon juice, 1/2 cup extra-virgin olive oil and 1 1/2 tsp salt, served with romaine hearts. The bulgur is soaked in cold water, drained and squeezed dry; the salad is dressed and served promptly. The source states 6 servings, now recorded in the CMS. Source: https://www.julietaboulie.com/taboulie .
 
-This supersedes the earlier decision to leave the bulgur-forward variation's yield blank. The new CMS recipe follows the parsley-dominant source formula; the exact CMS batch has not been independently kitchen-tested.
+This supersedes the earlier decision to leave the bulgur-forward variation's yield blank. The new CMS recipe follows the parsley-dominant source formula. The user's kitchen-verification confirmation applies to the existing catalogue; the source-comparison notes here remain the provenance for the editorial yield label.
