@@ -59,7 +59,7 @@ The Vietnamese Fresh Spring Rolls row (DB ID 798, GitHub ID 1403) is in the byte
 
 A narrow, reversible correction is identifiable for the six missing image paths because all six rows match their GitHub IDs and exact source titles/slugs. The correction should update only `image` and `imagePath`, with a guarded `WHERE` clause that checks row ID, GitHub ID, title, slug, and the exact previously observed image values. Verify exactly six affected rows and re-read them afterward.
 
-The user explicitly authorized the necessary production corrections on 2026-12-23. The six guarded image-path updates and the one guarded Mustang Aloo serving-count update were executed against the Neon production `main` branch. Each statement matched exactly its expected rows; the returned rows were then re-read and verified. The general cookbook importer remains disabled; no broad import was used.
+The user explicitly authorized the necessary production corrections on 2026-12-23. Nine narrowly guarded field updates were executed against the Neon production `main` branch: six broken image-path pairs, one Mustang Aloo numeric serving count, the Lebanese Tabbouleh spelling, and the Vietnamese Fresh Spring Rolls canonical cuisine image path. Each statement matched exactly one expected row per update group; all nine rows were re-read and verified. The general cookbook importer remains disabled; no broad import was used.
 
 ## Evidence
 
@@ -68,7 +68,7 @@ The user explicitly authorized the necessary production corrections on 2026-12-2
 - Production Neon query: `public."Recipe"` read-only SELECT for row counts, linked IDs, titles, image, and imagePath.
 - Historical snapshot branch `pre-import-snapshot-2026-12-21`: read-only count comparison only.
 
-Production data was modified only by the seven narrowly guarded row updates documented below. No recipe JSON, index, or physical image asset was modified; all existing images were left untouched.
+Production data was modified only by the nine narrowly guarded field updates documented in this report. No recipe JSON, index, or physical image asset was modified; all existing images were left untouched.
 
 
 ## `imagePath` field convention
@@ -177,3 +177,13 @@ RETURNING id, "githubId", title, servings, "yieldLabel";
 ```
 
 Execution result: exactly one row returned. A post-write read confirmed `servings = 4` and `yieldLabel` remains NULL, preserving the source's numeric serving representation. The WHERE condition was not broadened. This was applied in the same transaction as the six image-path repairs.
+
+
+## Additional guarded metadata corrections (executed 2026-12-23)
+
+Two further source-alignment corrections were applied after the initial seven-row verification:
+
+- **Lebanese Tabbouleh** (DB row 454, GitHub ID 112): corrected the production title spelling from `Lebanese Tabouleh` to the exact GitHub source title `Lebanese Tabbouleh`. The update was guarded by row ID, GitHub ID, slug, and both unchanged image fields. Exactly one row returned and was verified.
+- **Vietnamese Fresh Spring Rolls (Gỏi Cuốn)** (DB row 798, GitHub ID 1403): corrected both `image` and `imagePath` from the Thai-folder path to `/cookbook/images/vietnamese/fresh-vietnamese-spring-rolls.jpg`, matching the GitHub source index. The Thai and Vietnamese image files are byte-identical; no physical image was replaced. The update was guarded by row ID, GitHub ID, title, slug, and both old path values. Exactly one row returned and was verified.
+
+All nine affected rows (six broken image pairs, Mustang Aloo servings, Tabbouleh title, and Vietnamese Spring Rolls image paths) were re-read after the writes. The production recipe count remains 365. A post-write aggregate reports 69 numeric serving counts, 296 text yield labels, zero rows missing both yield fields, and zero empty image URLs. No broad importer, recipe-content sync, image replacement, or deletion was performed.
