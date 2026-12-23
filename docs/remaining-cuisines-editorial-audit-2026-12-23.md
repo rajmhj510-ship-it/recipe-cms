@@ -2,7 +2,7 @@
 
 Audit date: 2026-12-23  
 Branch reviewed: `main`  
-Scope: all 19 individual recipe JSON records across Indo-Chinese, Malaysian, Spanish, Tibetan, Turkish, and Vietnamese.
+Scope: all 15 individual recipe JSON records across Indo-Chinese, Malaysian, Spanish, Tibetan, Turkish, and Vietnamese.
 
 ## Review scope
 
