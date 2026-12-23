@@ -50,3 +50,12 @@ The remaining records were also checked for explicit count/volume yields or a pl
 - No recipe was changed because the current yield labels remain plausible and a physical batch is not available for validation.
 
 This review does not certify authenticity, culinary execution, food safety, or kitchen-tested yields.
+
+### Two additional records in the 42-file inventory
+
+The complete filename inventory identified two records not included in the initial detailed table/list above:
+
+- **Chili Oil:** yield `about 1 cup` from 1 cup neutral oil plus aromatics and chili flakes. This is a batch-volume label, not a number of servings. Retain.
+- **Soft Fried Chicken with Hot Bean Sauce:** yield `4 servings` from 500 g boneless chicken (125 g raw chicken per serving), a lighter shared stir-fry portion when served with rice. Retain.
+
+Together with the table and remaining-record list, these entries complete the 42-file scope.
