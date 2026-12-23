@@ -142,3 +142,7 @@ The canonical current values are in `content/cookbook/data/nepali/*.json` and `c
 ### Buff momo wrapper-quantity alignment (2026-12-23)
 
 The regular-momo target exposed that the earlier 2-cup flour quantity was not a good match for 30 wrappers at 8–10 g dough each. The source JSON now uses 1½ cups (about 190 g) flour and approximately 95–110 ml lukewarm water, added gradually. This is a calculated dough-batch adjustment to target roughly 285–300 g total dough for 30 wrappers; it is not a kitchen-tested measurement. The 20–22 g filling target and approximately 30 g assembled-piece standard remain unchanged. Confirm actual wrapper count and hydration during a physical batch test.
+
+### Final Buff momo batch mass-balance correction (2026-12-23)
+
+This note supersedes the earlier 30-piece estimate and the intermediate 1½-cup wrapper adjustment above. Rechecking the full listed filling mass against the agreed portion weights shows the existing 500 g buff mince plus aromatics, oil and liquid is approximately 800 g filling, enough for about 40 portions at 20–22 g each. The recipe therefore now uses approximately 40 dough balls at 8–10 g each, with 2 cups (about 250 g) flour and approximately 125–140 ml water. That gives a practical target of about 40 assembled momos at approximately 30 g each: 4 servings of 10 pieces. This is a mass-balance estimate based on typical ingredient weights and hydration, not a weighed kitchen batch. The current JSON and Nepali index are the authoritative records.
