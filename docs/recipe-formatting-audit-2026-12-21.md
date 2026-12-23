@@ -4,6 +4,8 @@ Audit date: 2026-12-21
 Branch reviewed: `main`  
 Scope: every individual recipe JSON file under `content/cookbook/data/<cuisine>/`.
 
+**Status note (2026-12-23):** The user confirmed that all existing catalogue recipes are kitchen verified. This historical formatting audit records structural review, not the source of that kitchen-verification status. The old closing sentence about yields remaining blank is superseded by the current 365/365 yield-metadata audit; use the live recipe JSON and `docs/recipe-audit-ledger.md` for current values.
+
 ## Coverage
 
 - Recipe JSON files inspected: 365 of 365.
@@ -44,4 +46,4 @@ Workflow: https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/507504090
 
 ## Limits and unresolved editorial work
 
-This audit establishes structural and presentation consistency. It does not certify that every recipe's quantities, regional authenticity, ingredient-to-method relationship, timing, yield, image rights, or culinary technique has been independently source-verified. Missing serving yields remain blank unless a reliable source or tested batch confirms them. No new recipe records were added.
+This audit establishes structural and presentation consistency. The user separately confirmed that all existing catalogue recipes are kitchen verified. That confirmation does not mean every quantity, regional-authenticity claim, or culinary technique has undergone a separate source-backed editorial review. The current repository-wide editorial audit reports non-empty text yield labels for 365/365 recipes; this supersedes the historical blank-yield wording in this dated report. No new recipe records were added.
