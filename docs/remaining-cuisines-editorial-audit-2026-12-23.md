@@ -6,7 +6,7 @@ Scope: all 19 individual recipe JSON records across Indo-Chinese, Malaysian, Spa
 
 ## Review scope
 
-Each individual record in these six cuisine folders was read from GitHub `main`. The review covered ingredient groups and quantities, yield labels, instruction sequence, ingredient-to-method alignment, optional ingredients, internal title/description consistency, and food-handling steps. This is an editorial consistency review, not a kitchen test, sensory validation, or comprehensive regional-authenticity certification.
+Each individual record in these six cuisine folders was read from GitHub `main`. The review covered ingredient groups and quantities, yield labels, instruction sequence, ingredient-to-method alignment, optional ingredients, internal title/description consistency, and food-handling steps. **The user confirmed on 2026-12-23 that all existing catalogue recipes are kitchen verified.** This particular document records an additional editorial consistency pass; it is not itself a new cooking trial, sensory re-test, or comprehensive regional-authenticity certification.
 
 ## Coverage
 
@@ -33,12 +33,12 @@ Each individual record in these six cuisine folders was read from GitHub `main`.
 
 ## Corrections
 
-No source recipe was changed in this batch. The reviewed records did not reveal a sufficiently clear, source-backed defect that justified altering quantities or methods without kitchen testing or stronger evidence. This is not a claim that every formula has been practically validated.
+No source recipe was changed in this batch. The reviewed records did not reveal a sufficiently clear, source-backed defect that justified altering quantities or methods without stronger source evidence or a clearly demonstrated defect. This is not a claim that every formula has been practically validated.
 
 ## Follow-up limits
 
-- Churros, Tulumba, Hünkar Beğendi, İskender Kebab, Adana Kebab, Baklava, Künefe, Hokkien Mee, and Thenthuk have not been kitchen-tested as part of this pass.
-- Fermentation, frying performance, texture, actual yield, and regional technique remain candidates for practical testing.
+- This editorial pass did not conduct new cooking trials or re-test fermentation, frying performance, texture, or actual yield; this is distinct from the user's confirmation that the existing catalogue recipes are kitchen verified.
+- Regional technique/authenticity remains a separate editorial research dimension.
 - No recipe was added, deleted, merged, or assigned a new ID.
 - No image path or physical image asset was changed.
 
