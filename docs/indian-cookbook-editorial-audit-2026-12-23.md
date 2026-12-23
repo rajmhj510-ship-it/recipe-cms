@@ -164,3 +164,23 @@ These are catalogue clarity notes, not proven duplicates or defects. No recipe w
 ## Change-control summary
 
 Only the duplicate instruction removal in Fish Amritsari (ID 494) and this audit record are part of this Indian batch. No recipes were added, deleted, merged, or assigned new IDs.
+
+
+## Additional corrections committed (2026-12-23)
+
+The following four corrections were made after the initial review notes above:
+
+| Recipe | Correction | Reason |
+| --- | --- | --- |
+| Fish Amritsari (ID 494) | Required refrigeration during the raw-fish marinade and any additional coated-fish rest. | Seafood must be marinated under refrigeration, not at room temperature. |
+| Paya Shorba (ID 428) | Corrected the serving-step typo from “Paya Sorba” to “Paya Shorba.” | Dish-name consistency. |
+| Poriyal (Michelin-Style) (ID 466) | Replaced “dry pan” with “hot pan” in the bell-pepper step, which also specifies measured coconut oil. | Removes a direct method contradiction. |
+| Tandoori Chicken (ID 492) | Added the missing step to add and coat the chicken in the second yogurt-spice marinade before refrigerating it. | The previous method prepared the second marinade but never applied it to the chicken. |
+
+All four updated recipe files were fetched again from `main` and parsed successfully as JSON.
+
+FoodSafety.gov guidance says seafood and other perishable foods should be marinated in the refrigerator, not on the counter: https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety . USDA FSIS also states that food should always be marinated in the refrigerator: https://usda.azureedge.us/about-usda/news/press-releases/2025/06/30/stars-stripes-and-safe-bites .
+
+## Additional catalogue naming note
+
+- **Restaurant-Style Mushroom Masala with Matar (ID 524):** The record is stored as `signature-curry-formula.json`. Its filename is generic and does not identify the recipe. Confirm the canonical slug and cuisine-index reference before renaming it; no path or index was changed in this pass.
