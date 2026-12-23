@@ -845,3 +845,8 @@ The tracked cookbook image manifest was stale at 386 entries. It has been synchr
 ## Repository-wide validation (2026-12-23)
 
 GitHub Actions **Project quality checks run #3198** passed on recipe-content commit `c91eab8ea5ba4137189c2ebe1ac4119b477703a9`. This run includes the latest Indian corrections then present and passed dependency audit (0 vulnerabilities), security/import/time/image tests, lint, typecheck, cookbook JSON/image validation (365 recipe records and 16 non-recipe/index JSON files), index audit (365 recipe files and 365 references across 15 cuisines; all 365 IDs unique and matching), editorial audit (365/365 core metadata; 365/365 text yield labels; 0 missing serving labels; 0 exact duplicate steps/ingredients), Prisma migrations, Next.js build, and social-image smoke test. Later commits in this audit batch changed only documentation and the image manifest; the manifest was regenerated successfully in the passing workflow before the manifest synchronization commit.
+
+
+## Image-manifest synchronization validation (2026-12-23)
+
+The image manifest synchronization commit `5d1dff58a721956190c20d6a5b24c1c5eb2a768f` was validated by GitHub Actions **Project quality checks run #3199** (run ID `51245006177`), which completed successfully. All workflow steps passed, including dependency audit, security and importer tests, recipe-time tests, image audit (398 assets, 0 unreadable/invalid), lint, typecheck, cookbook JSON/image validation, index audit, editorial audit, manifest regeneration, Next.js build, and social-image smoke test. The current main branch documentation commits after this validation do not change application or recipe data.
