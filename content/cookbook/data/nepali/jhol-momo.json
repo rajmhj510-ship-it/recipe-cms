@@ -1,11 +1,11 @@
 {
   "id": 701,
   "title": "Jhol Mo:Mo (Soup Mo:Mo)",
-  "description": "Jhol Mo:Mo is a Nepali favorite of steamed dumplings served in a warm, tangy and gently spicy sesame-tomato broth. Roasted sesame, chilies, garlic, ginger and timur give the jhol its nutty depth and distinctive Himalayan aroma.",
+  "description": "Jhol Mo:Mo is a Nepali favorite of steamed dumplings served in a warm, tangy and gently spicy sesame-tomato broth. Roasted sesame, chilies, garlic, ginger and timur give the jhol its nutty depth and distinctive Himalayan aroma. This recipe serves 4 with 10 regular-size momos per person.",
   "category": "Nepali",
   "time": "30 min for the jhol, using prepared steamed momos",
   "difficulty": "Easy",
-  "servings": "4 servings",
+  "servings": "4 servings (40 momos; 10 pieces per serving)",
   "image": "/cookbook/images/nepali/jhol-momo.jpg",
   "ingredients": [
     {
@@ -30,7 +30,7 @@
     {
       "title": "For Serving",
       "items": [
-        "24 prepared steamed momos (6 per serving; prepare separately using your preferred filling)"
+        "40 prepared regular-size steamed momos (10 per serving; prepare separately using your preferred filling)"
       ]
     }
   ],
@@ -64,7 +64,7 @@
     {
       "title": "Assemble Jhol Mo:Mo",
       "steps": [
-        "Place 6 prepared steamed momos in each deep bowl.",
+        "Place 10 prepared steamed momos in each of 4 deep bowls.",
         "Pour hot jhol (broth) over them generously.",
         "Garnish with fresh coriander and the reserved sesame seeds."
       ]
@@ -72,21 +72,22 @@
     {
       "title": "Presentation Tips",
       "steps": [
-        "Use a deep stone or wooden bowl for rustic appeal.",
+        "Use a deep stone or wooden bowl for a rustic appeal.",
         "Serve immediately so momos remain juicy and not over-soaked."
       ]
     }
   ],
   "chefTips": [
     "Roasting sesame seeds and chilies deeply enhances flavor.",
-    "Mustard oil gives authentic Nepali aroma—don’t skip if possible.",
+    "Mustard oil gives authentic Nepali aroma—don't skip if possible.",
     "Adjust thickness: jhol should coat momos but still be drinkable.",
-    "Fresh timur is key for authentic tingling spice flavor."
+    "Fresh timur is key for authentic tingling spice flavor.",
+    "Regular-size reference: approximately 30 g per assembled momo, with 10 pieces as one standard serving."
   ],
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve the steamed momos hot in the warm sesame-tomato jhol, with extra chopped coriander and spring onion.",
+      "Serve 10 steamed momos per person in warm sesame-tomato jhol, with extra chopped coriander and spring onion.",
       "Offer timmur-chilli achar or fresh green chilli on the side for diners who want more heat."
     ]
   }
