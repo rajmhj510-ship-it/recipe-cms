@@ -138,3 +138,7 @@ The portion standards adopted on 2026-12-23 supersede earlier serving-count stat
 - **Mustang Aloo (ID 708):** the source recipe now states 4 side-dish servings from 800 g raw potatoes at 200 g raw potato per person. This replaces the earlier missing-yield note. It is not a main-course serving estimate.
 
 The canonical current values are in `content/cookbook/data/nepali/*.json` and `content/cookbook/data/nepali.json`. This addendum is the controlling interpretation where older tables or notes in this audit disagree. The 30 g momo reference is a project editorial standard, not an official Nepal-wide standard, and none of these values has been certified by a physical kitchen test.
+
+### Buff momo wrapper-quantity alignment (2026-12-23)
+
+The regular-momo target exposed that the earlier 2-cup flour quantity was not a good match for 30 wrappers at 8–10 g dough each. The source JSON now uses 1½ cups (about 190 g) flour and approximately 95–110 ml lukewarm water, added gradually. This is a calculated dough-batch adjustment to target roughly 285–300 g total dough for 30 wrappers; it is not a kitchen-tested measurement. The 20–22 g filling target and approximately 30 g assembled-piece standard remain unchanged. Confirm actual wrapper count and hydration during a physical batch test.
