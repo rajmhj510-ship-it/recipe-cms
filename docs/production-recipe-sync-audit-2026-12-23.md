@@ -155,3 +155,25 @@ Of the 352 legacy paths, 334 normalize to the same public `image` path after rem
 The current importer preserves editor-selected custom images and only updates an importer-managed image pair when the normalized public `image` value changes. It does not proactively rewrite a legacy `imagePath` when the public `image` already resolves correctly. Do not mass-normalize these 362 legacy/bare values without first confirming that no admin or migration workflow relies on the stored raw form.
 
 No production writes were performed for this audit.
+
+
+### Confirmed missing numeric serving count: Mustang Aloo
+
+The one row with both production yield fields empty is not an unknown yield. Its source JSON (`content/cookbook/data/nepali/mustang-aloo.json`, GitHub ID 708) explicitly specifies `"servings": "4 servings"`. The current importer parser recognizes this format as numeric `servings = 4`, but the production row (DB ID 773) still has both `servings` and `yieldLabel` set to NULL. This is a confirmed source-to-production metadata omission.
+
+Prepared guarded SQL (not executed):
+
+```sql
+UPDATE public."Recipe"
+SET servings = 4,
+    "updatedAt" = NOW()
+WHERE id = 773
+  AND "githubId" = 708
+  AND title = 'Mustang Aloo (Thakali Ghee & Jimbu Potatoes)'
+  AND slug = 'mustang-aloo-thakali-ghee-jimbu-potatoes'
+  AND servings IS NULL
+  AND "yieldLabel" IS NULL
+RETURNING id, "githubId", title, servings, "yieldLabel";
+```
+
+Expected affected-row count is exactly one. If it returns zero or more than one row, stop and re-audit; do not broaden the condition. This is a separate, narrowly scoped production correction from the six image-path repairs.
