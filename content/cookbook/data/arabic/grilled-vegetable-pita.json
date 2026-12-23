@@ -44,12 +44,34 @@
   ],
   "instruction": [
     {
-      "title": "Instructions",
+      "title": "Season the Vegetables",
       "steps": [
-        "Prepare and marinate the vegetables: In a large bowl, combine the olive oil, sumac, cumin, smoked paprika, salt, and pepper. Add the sliced vegetables and toss until evenly coated. Let rest for 10–15 minutes.",
-        "Grill the vegetables: Preheat a grill pan or outdoor grill to medium-high heat. Grill the vegetables in batches until tender and lightly charred, about 3–5 minutes per side for zucchini and eggplant and 5–7 minutes for peppers. Remove from the heat and let cool slightly.",
-        "Make the garlic yogurt sauce: In a small bowl, mix the Greek yogurt, minced garlic, lemon juice, za’atar, and salt. Chill until ready to serve.",
-        "Assemble the pita: Warm the pita breads briefly on the grill or in the oven. Spread the garlic yogurt sauce inside, layer in the grilled vegetables, and add the fresh herbs and optional pickles. Fold or wrap and serve immediately."
+        "In a large bowl, combine the olive oil, sumac, cumin, smoked paprika, salt, and pepper.",
+        "Add the sliced zucchini, eggplant, bell peppers, and red onion. Toss until evenly coated.",
+        "Leave the vegetables to rest for 10–15 minutes while the grill heats."
+      ]
+    },
+    {
+      "title": "Grill the Vegetables",
+      "steps": [
+        "Preheat a grill pan or outdoor grill to medium-high heat.",
+        "Grill the vegetables in batches until tender and lightly charred. Allow about 3–5 minutes per side for zucchini and eggplant and 5–7 minutes for peppers.",
+        "Transfer the grilled vegetables to a clean plate and let them cool slightly."
+      ]
+    },
+    {
+      "title": "Make the Garlic Yogurt Sauce",
+      "steps": [
+        "In a small bowl, mix the Greek yogurt, minced garlic, lemon juice, za’atar, and salt.",
+        "Cover and refrigerate the sauce until ready to assemble the pitas."
+      ]
+    },
+    {
+      "title": "Assemble and Serve",
+      "steps": [
+        "Warm the pita breads briefly on the grill or in the oven.",
+        "Spread the garlic yogurt sauce inside each pita, then add the grilled vegetables.",
+        "Finish with the chopped fresh herbs and optional pickled turnips or cucumbers. Fold or wrap and serve immediately."
       ]
     }
   ],
