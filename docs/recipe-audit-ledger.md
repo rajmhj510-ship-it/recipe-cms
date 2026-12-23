@@ -874,3 +874,8 @@ A fresh read-only comparison of all 15 GitHub cuisine indexes with production Ne
 ## Remaining cuisine editorial review (2026-12-23)
 
 A direct source review covered the remaining 15 records in Indo-Chinese (5), Malaysian (1), Spanish (1), Tibetan (1), Turkish (6), and Vietnamese (1). Raw-protein temperature/rest guidance, raw-sprout handling, ingredient-to-method alignment, and hot-oil handling were checked. No change to recipe content was justified without kitchen testing or stronger evidence. See [Remaining cuisine editorial consistency audit](remaining-cuisines-editorial-audit-2026-12-23.md).
+
+
+## American recipe review and full-catalogue coverage (2026-12-23)
+
+The sole American record, Baked Macaroni and Cheese (ID 1401), was individually reviewed for ingredient quantities, yield, sauce sequence, pasta doneness, topping assembly, and vegetarian labeling. No source-backed correction was justified without kitchen testing. Together with the cuisine audit batches recorded above and the 10-record Nepali review, the editorial review inventory now accounts for all 365 individual recipe JSON files across the 15 cuisine folders. Practical kitchen validation and unresolved editorial identity decisions remain separate from file-review coverage.
