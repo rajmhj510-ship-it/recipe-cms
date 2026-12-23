@@ -5,90 +5,20 @@
   "category": "Nepali",
   "time": "30 min for the jhol, using prepared steamed momos",
   "difficulty": "Easy",
-  "servings": "4 servings (40 momos; 10 pieces per serving)",
+  "servings": "4 servings",
   "image": "/cookbook/images/nepali/jhol-momo.jpg",
   "ingredients": [
-    {
-      "title": "For the Jhol (Soup Broth)",
-      "items": [
-        "3 large tomatoes, roasted or boiled",
-        "1 medium onion, chopped",
-        "5 garlic cloves",
-        "1-inch piece of ginger",
-        "3–5 dried red chilies (adjust to taste)",
-        "3 tbsp roasted sesame seeds",
-        "2 tbsp roasted peanuts (optional)",
-        "1 tbsp mustard oil (for authentic Nepali flavor)",
-        "Salt, to taste",
-        "½ tsp ground timur (Sichuan pepper)",
-        "½ tsp soy sauce (optional)",
-        "1 tsp lemon juice",
-        "Fresh coriander, for garnish",
-        "2 cups warm water or light chicken stock"
-      ]
-    },
-    {
-      "title": "For Serving",
-      "items": [
-        "40 prepared regular-size steamed momos (10 per serving; prepare separately using your preferred filling)"
-      ]
-    }
+    {"title": "For the Jhol (Soup Broth)", "items": ["3 large tomatoes, roasted or boiled", "1 medium onion, chopped", "5 garlic cloves", "1-inch piece of ginger", "3–5 dried red chilies (adjust to taste)", "3 tbsp roasted sesame seeds", "2 tbsp roasted peanuts (optional)", "1 tbsp mustard oil (for authentic Nepali flavor)", "Salt, to taste", "½ tsp ground timur (Sichuan pepper)", "½ tsp soy sauce (optional)", "1 tsp lemon juice", "Fresh coriander, for garnish", "2 cups warm water or light chicken stock"]},
+    {"title": "For Serving", "items": ["40 prepared regular-size steamed momos (10 per serving; prepare separately using your preferred filling)"]}
   ],
   "instruction": [
-    {
-      "title": "Roast Base Ingredients",
-      "steps": [
-        "Reserve a little of the listed sesame seeds for garnish. Briefly toast the remaining sesame seeds, the optional peanuts if using, and the dried chilies until aromatic."
-      ]
-    },
-    {
-      "title": "Blend",
-      "steps": [
-        "In a blender, combine the toasted ingredients with tomatoes, onion, garlic, ginger, salt, and water or stock. Blend into a smooth soup-like texture."
-      ]
-    },
-    {
-      "title": "Cook Jhol",
-      "steps": [
-        "Heat mustard oil in a pan, pour in the blended mixture, and simmer for 10–15 minutes on low heat until aroma deepens.",
-        "Let the oil slightly separate and adjust consistency to a thick but pourable broth."
-      ]
-    },
-    {
-      "title": "Season",
-      "steps": [
-        "Add ground timur, optional soy sauce if using, and lemon juice.",
-        "Taste and adjust salt and spice as needed."
-      ]
-    },
-    {
-      "title": "Assemble Jhol Mo:Mo",
-      "steps": [
-        "Place 10 prepared steamed momos in each of 4 deep bowls.",
-        "Pour hot jhol (broth) over them generously.",
-        "Garnish with fresh coriander and the reserved sesame seeds."
-      ]
-    },
-    {
-      "title": "Presentation Tips",
-      "steps": [
-        "Use a deep stone or wooden bowl for a rustic appeal.",
-        "Serve immediately so momos remain juicy and not over-soaked."
-      ]
-    }
+    {"title": "Roast Base Ingredients", "steps": ["Reserve a little of the listed sesame seeds for garnish. Briefly toast the remaining sesame seeds, the optional peanuts if using, and the dried chilies until aromatic."]},
+    {"title": "Blend", "steps": ["In a blender, combine the toasted ingredients with tomatoes, onion, garlic, ginger, salt, and water or stock. Blend into a smooth soup-like texture."]},
+    {"title": "Cook Jhol", "steps": ["Heat mustard oil in a pan, pour in the blended mixture, and simmer for 10–15 minutes on low heat until aroma deepens.", "Let the oil slightly separate and adjust consistency to a thick but pourable broth."]},
+    {"title": "Season", "steps": ["Add ground timur, optional soy sauce if using, and lemon juice.", "Taste and adjust salt and spice as needed."]},
+    {"title": "Assemble Jhol Mo:Mo", "steps": ["Place 10 prepared steamed momos in each of 4 deep bowls.", "Pour hot jhol (broth) over them generously.", "Garnish with fresh coriander and the reserved sesame seeds."]},
+    {"title": "Presentation Tips", "steps": ["Use a deep stone or wooden bowl for a rustic appeal.", "Serve immediately so momos remain juicy and not over-soaked."]}
   ],
-  "chefTips": [
-    "Roasting sesame seeds and chilies deeply enhances flavor.",
-    "Mustard oil gives authentic Nepali aroma—don't skip if possible.",
-    "Adjust thickness: jhol should coat momos but still be drinkable.",
-    "Fresh timur is key for authentic tingling spice flavor.",
-    "Regular-size reference: approximately 30 g per assembled momo, with 10 pieces as one standard serving."
-  ],
-  "servingSuggestions": {
-    "title": "Serving Suggestions",
-    "items": [
-      "Serve 10 steamed momos per person in warm sesame-tomato jhol, with extra chopped coriander and spring onion.",
-      "Offer timmur-chilli achar or fresh green chilli on the side for diners who want more heat."
-    ]
-  }
+  "chefTips": ["Roasting sesame seeds and chilies deeply enhances flavor.", "Mustard oil gives authentic Nepali aroma—don't skip if possible.", "Adjust thickness: jhol should coat momos but still be drinkable.", "Fresh timur is key for authentic tingling spice flavor.", "Regular-size reference: approximately 30 g per assembled momo, with 10 pieces as one standard serving."],
+  "servingSuggestions": {"title": "Serving Suggestions", "items": ["Serve 10 steamed momos per person in warm sesame-tomato jhol, with extra chopped coriander and spring onion.", "Offer timmur-chilli achar or fresh green chilli on the side for diners who want more heat."]}
 }
