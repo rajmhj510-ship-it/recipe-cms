@@ -5,7 +5,7 @@
     "category": "Nepali",
     "file": "data/nepali/jhol-momo.json",
     "image": "/cookbook/images/nepali/jhol-momo.jpg",
-    "description": "Jhol Mo:Mo is a Nepali favorite of steamed dumplings served in a warm, tangy and gently spicy sesame-tomato broth. Roasted sesame, chilies, garlic, ginger and timur give the jhol its nutty depth and distinctive Himalayan aroma.",
+    "description": "Jhol Mo:Mo is a Nepali favorite of steamed dumplings served in a warm, tangy and gently spicy sesame-tomato broth. Roasted sesame, chilies, garlic, ginger and timur give its jhol a nutty depth and distinctive Himalayan aroma. This recipe serves 4 with 10 regular-size momos per person.",
     "time": "30 min for the jhol, using prepared steamed momos",
     "difficulty": "Easy",
     "servings": "4 servings"
@@ -16,10 +16,10 @@
     "category": "Nepali",
     "file": "data/nepali/buff-steamed-momo.json",
     "image": "/cookbook/images/nepali/buff-steamed-momo.jpg",
-    "description": "Buff Steamed Mo:Mo are classic Nepali dumplings filled with finely minced water buffalo, onion, spring onion, ginger, garlic and warming spices. The soft flour wrappers are pleated around the juicy filling and steamed until tender; serve hot with tomato-sesame achar or a spicy jhol.",
+    "description": "Buff Steamed Mo:Mo are classic Nepali dumplings filled with finely minced water buffalo, onion, spring onion, ginger, garlic and warming spices. Soft flour wrappers are pleated around the juicy filling and steamed until tender; serve hot with tomato-sesame achar or spicy jhol. This batch makes approximately 30 regular-size momos, or 3 servings of 10 pieces.",
     "time": "1 hr 15 min",
     "difficulty": "Medium",
-    "servings": "6 servings"
+    "servings": "3 servings"
   },
   {
     "id": 703,
@@ -82,7 +82,7 @@
     "category": "Nepali",
     "file": "data/nepali/mustang-aloo.json",
     "image": "/cookbook/images/nepali/mustang-aloo.jpg",
-    "description": "A simple Thakali potato preparation: firm Mustang potatoes are boiled, sliced and pan-grilled in ghee with dried jimbu until golden and crisp at the edges. Serve with timmur chop or chili sauce on the side.",
+    "description": "A simple Thakali potato preparation: firm Mustang potatoes are boiled, sliced and pan-grilled in ghee with dried jimbu until golden and crisp at the edges. Serve with timmur chop or chili sauce. The 800 g raw potato quantity makes 4 side-dish portions of approximately 200 g raw potato per person.",
     "time": "40 min",
     "difficulty": "Easy",
     "servings": "4 servings"
