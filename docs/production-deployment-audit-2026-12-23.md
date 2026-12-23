@@ -58,3 +58,10 @@ Recommended guarded correction, after explicit authorization:
 - Current production recipe table: 365 rows, 365 unique GitHub source IDs, 0 unlinked rows, and 0 duplicate source IDs.
 - Production image paths: 12 differences are URL-encoding only, 13 point to byte-identical alternate files, and 6 point to missing tracked files. The Vietnamese spring-roll path is a byte-identical alternate, not a wrong displayed image.
 - Production database synchronization is substantially reconciled by source ID, but the six missing image paths and one minor title spelling difference remain. No production database write was performed. See [Production recipe source-sync audit](production-recipe-sync-audit-2026-12-23.md).
+
+
+## Post-audit production correction record (2026-12-23)
+
+The user subsequently authorized narrow production corrections. The Vietnamese Fresh Spring Rolls row (ID 798, GitHub ID 1403) now stores the canonical Vietnamese image path in both `image` and `imagePath`; the Thai/Vietnamese source image bytes were identical, and no image asset was replaced. The same authorized correction batch also repaired six broken image-path pairs, aligned the Lebanese Tabbouleh title spelling, and set Mustang Aloo's numeric serving count to 4. All affected rows were re-read and verified. The current aggregate remains 365 recipe rows, with no missing yield fields or empty image URLs. See [Production recipe source-sync audit](production-recipe-sync-audit-2026-12-23.md) for exact guarded statements and verification results.
+
+The earlier “no production writes” statements above describe the read-only checks at the time they were performed; they are historical and do not describe the later authorized correction batch. No bulk importer was run and no physical image was modified.
