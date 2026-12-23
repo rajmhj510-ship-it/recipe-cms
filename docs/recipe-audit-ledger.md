@@ -829,3 +829,10 @@ Read all 126 individual Indian recipe JSON files. In addition to removing a dupl
 ### Additional Indian corrections verified (2026-12-23)
 
 A further four corrections were committed after the initial 126-file review: Fish Amritsari (ID 494) now keeps the raw-fish marinade and coated-fish rest refrigerated; Paya Shorba (ID 428) has a corrected dish-name typo; Poriyal (Michelin-Style) (ID 466) no longer describes oil-based sautéing as a dry-pan step; and Tandoori Chicken (ID 492) now explicitly applies the prepared second marinade to the chicken. The Indian audit document records these follow-up corrections and the outstanding generic filename for Restaurant-Style Mushroom Masala with Matar (ID 524).
+
+
+## Post-correction validation (2026-12-23)
+
+GitHub Actions **Project quality checks run #3198** completed successfully on recipe-content commit `c91eab8ea5ba4137189c2ebe1ac4119b477703a9`. All workflow steps succeeded, including dependency audit, security tests, importer tests, recipe timing tests, image audit, lint, typecheck, cookbook JSON/image validation, index audit, editorial audit, validator failure tests, image-manifest generation, Next.js build, and social-image smoke test. Subsequent commits in this audit sequence changed documentation only.
+
+The individual recipe review covers all 365 files. Publication approval remains separate from coverage: source-backed authenticity and kitchen-tested yields are not certified for every recipe. The 13 byte-identical duplicate-image groups and 20 unresolved unreferenced cuisine images remain preserved pending visual/content decisions; no image was deleted, replaced, or reassigned.
