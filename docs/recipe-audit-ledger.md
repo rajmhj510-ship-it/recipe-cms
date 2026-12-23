@@ -765,3 +765,15 @@ A second read-only query compared each row's ordered ingredient text and ordered
 - The seven groups with identical ingredient and instruction text are the same seven already identified in the repeated-title review: Fish-Flavored Eggplant (31/167), Hot Chili Sauce (33/173), White Gravy (135/311), Buff Steamed Mo:Mo (143/356), Jhol Mo:Mo (146/357), İskender Kebab (157/372), and Künefe (158/373).
 
 Comparison is text-exact after whitespace/case normalization, not semantic recipe equivalence. No database rows were changed.
+
+## Latest verified repository state (2026-12-23)
+
+This section supersedes earlier yield totals and local-validation notes above. The checkout was fast-forwarded to `ce5c2269016cdeca4d3c981fec923183dec1336c` and the following checks were run against that revision:
+
+- `npm run cookbook:validate`: passed; 365 recipe records and 16 non-recipe/index JSON files reviewed.
+- `npm run cookbook:audit-index`: passed; 365 recipe files and 365 index references across 15 cuisines, with 365 unique IDs on each side and no file/ID/cuisine/reference mismatches.
+- `npm run cookbook:audit-editorial`: passed; complete core metadata 365/365; non-empty text yield labels 365/365; no recipe missing serving/yield metadata; zero exact repeated ingredient entries and zero exact repeated instruction steps; non-Nepali serving suggestions 355/355 and chef tips 355/355.
+- Numeric servings are 0/365 because the current records express yields as text labels (for example, servings or piece counts). This is not a missing-yield result; the audit reports 0 records without supplied serving/yield metadata.
+- GitHub Actions Project quality checks run #3174 (run ID `51240261002`) passed on this exact commit.
+
+The earlier unresolved-yield totals and references to the prior local checkout are historical snapshots and must not be used as the current status. This automated result confirms structural/editorial completeness checks, not tested yields or source-backed authenticity for every recipe. Focused consistency review and final publication approval remain distinct review standards.

@@ -122,3 +122,9 @@ Nine of the ten Nepali recipes now have serving or piece-yield metadata. `mustan
 - **Mustang Aloo:** Replaced the contemporary mustard-oil and broad-spice variation with the simpler Thakali preparation described by Jimbu Thakali by Capital Grill: boil firm Mustang potatoes, slice, pan-grill with salt, then finish with ghee and jimbu until golden. Timmur chop and hot chilli sauce are served separately. The source does not publish exact ingredient weights or a serving yield. For a reproducible CMS home batch, the recipe uses 800 g potatoes, 2 tbsp ghee and 1 tsp dried jimbu; these are editorially standardized measures, not source-published amounts. The yield remains blank rather than being guessed. Sources: https://jimbuthakali.com/blog/mustang-aloo and https://jimbuthakali.com/blog/authentic-thakali-cuisine .
 
 This supersedes the earlier broad-spice variation and its authenticity disclaimer. The updated record now follows the source's core ingredient identity and cooking method, while clearly separating standardized home-batch measures from the restaurant's unquantified chef method.
+
+## Latest verified yield status (2026-12-23)
+
+The earlier section stating that Mustang Aloo was the only Nepali recipe without serving metadata is superseded by the current recipe record. `content/cookbook/data/nepali/mustang-aloo.json` now supplies `servings: "4 servings"`, and the Nepali index entry matches it.
+
+The current repository-wide editorial audit reports non-empty text yield labels for all 365 recipe JSON files, including all 10 Nepali recipes, and zero records without supplied serving/yield metadata. This does not convert the recipe's yield into a tested result; the value remains an editorial serving label. The source-backed adaptation notes above remain unchanged.
