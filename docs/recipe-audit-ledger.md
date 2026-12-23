@@ -809,3 +809,8 @@ Read all 89 individual Continental recipe JSON files. Three egg recipes were cor
 ## Small-cuisine editorial consistency audit (2026-12-23)
 
 Reviewed all 16 recipe records across American (1), Malaysian (1), Spanish (1), Tibetan (1), Vietnamese (1), Indo-Chinese (5), and Turkish (6) directories. One food-safety wording correction was committed to Vietnamese Fresh Spring Rolls (ID 1403): raw bean-sprout handling now includes an explicit warning and safer options for people at higher risk. See [Small-cuisine editorial consistency audit](small-cuisines-editorial-audit-2026-12-23.md) for the complete file inventory and FDA evidence.
+
+
+## Mexican cuisine editorial consistency audit (2026-12-23)
+
+Reviewed all 25 individual Mexican recipe JSON files. Four vegetarian recipes received ingredient clarifications so vegetarian labels are not undermined by lard-containing refried beans or cheeses made with animal rennet: Vegetarian Loaded Nachos (ID 611), Mushroom Burrito (ID 622), Mushroom Tostadas (ID 624), and Paneer Enchiladas (ID 621). See [Mexican cookbook editorial consistency audit](mexican-cookbook-editorial-audit-2026-12-23.md) for the complete file inventory and corrections.
