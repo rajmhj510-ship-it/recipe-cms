@@ -814,3 +814,8 @@ Reviewed all 16 recipe records across American (1), Malaysian (1), Spanish (1), 
 ## Mexican cuisine editorial consistency audit (2026-12-23)
 
 Reviewed all 25 individual Mexican recipe JSON files. Four vegetarian recipes received ingredient clarifications so vegetarian labels are not undermined by lard-containing refried beans or cheeses made with animal rennet: Vegetarian Loaded Nachos (ID 611), Mushroom Burrito (ID 622), Mushroom Tostadas (ID 624), and Paneer Enchiladas (ID 621). See [Mexican cookbook editorial consistency audit](mexican-cookbook-editorial-audit-2026-12-23.md) for the complete file inventory and corrections.
+
+
+## Thai cuisine editorial consistency audit (2026-12-23)
+
+Reviewed all 14 individual Thai recipe JSON files. Two bean-sprout handling corrections were committed: Pad Thai now distinguishes thoroughly cooked sprouts from crisp/lightly cooked sprouts for higher-risk diners, and Por Pia Tod cooks its sprouts through as part of the filling. See [Thai cookbook editorial consistency audit](thai-cookbook-editorial-audit-2026-12-23.md) for the file inventory and FDA evidence.
