@@ -859,3 +859,8 @@ GitHub Actions **Project quality checks run #3199** passed on manifest commit `5
 ### Visual image-reference follow-up (2026-12-23)
 
 All 20 non-duplicate unreferenced cuisine images were visually inspected. Seven depict subjects already represented by active recipe records whose current image mappings are also appropriate; they remain unused alternates. The other 13 depict legacy/future-catalogue subjects with no active recipe record. No new recipes were added and no image was reassigned or deleted. The 13 byte-identical duplicate groups also remain unchanged. See [Cookbook image asset and reference audit](cookbook-image-audit-2026-12-23.md) for the visual findings.
+
+
+## Production deployment and live content verification (2026-12-23)
+
+The latest `main` commit `81d48150f7952f828753c9ab2213bf5b1e10b813` is deployed to Vercel production as `dpl_77L99F4KMiDiQuczkHSep7gMoziA` (`READY`); `https://rcms26.vercel.app` and `/recipes` both returned HTTP 200. A live check exposed a pre-existing production database image mismatch for Vietnamese Fresh Spring Rolls (DB row 798, GitHub ID 1403): production still points to the Thai spring-roll image while both GitHub source JSON and index specify the Vietnamese image. A read-only query confirmed the mismatch also exists in the 2026-12-21 snapshot branch. No production database writes were performed; the importer remains disabled because wider source-ID conflicts still require reconciliation. See [Production deployment and source-data verification](production-deployment-audit-2026-12-23.md).
