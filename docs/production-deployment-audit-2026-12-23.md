@@ -55,4 +55,6 @@ Recommended guarded correction, after explicit authorization:
 
 - GitHub cookbook content and image manifest: validated by Project quality checks run #3199.
 - Vercel production deployment: `READY`, HTTP 200.
-- Production recipe database synchronization: **not complete**; the Vietnamese spring-roll image mismatch is verified, and the wider identity reconciliation remains a separate safety-gated task.
+- Current production recipe table: 365 rows, 365 unique GitHub source IDs, 0 unlinked rows, and 0 duplicate source IDs.
+- Production image paths: 12 differences are URL-encoding only, 13 point to byte-identical alternate files, and 6 point to missing tracked files. The Vietnamese spring-roll path is a byte-identical alternate, not a wrong displayed image.
+- Production database synchronization is substantially reconciled by source ID, but the six missing image paths and one minor title spelling difference remain. No production database write was performed. See [Production recipe source-sync audit](production-recipe-sync-audit-2026-12-23.md).
