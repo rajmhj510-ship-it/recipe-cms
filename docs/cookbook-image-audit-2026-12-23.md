@@ -88,3 +88,39 @@ These are advisory only. No image was resized or regenerated.
 ## Change-control summary
 
 Only `content/cookbook/image-manifest.json` was updated to synchronize 398 tracked cuisine-folder assets. No physical image file, recipe image reference, recipe JSON, or index record was changed by this image-audit batch.
+
+
+## Visual follow-up on the 20 non-duplicate unreferenced candidates (2026-12-23)
+
+All 20 non-duplicate candidates were visually inspected directly from the tracked Git image blobs. Seven are subject-level matches or close alternatives to active records:
+
+| Candidate | Visual finding | Decision |
+| --- | --- | --- |
+| `arabic/shakshukaa.jpg` | Clearly Shakshuka; active `arabic/shakshuka.jpg` is already a matching Shakshuka image. | Retain as an unused alternate; no remap. |
+| `continental/cornflakes-coated chicken.jpg` | Cornflake-crusted chicken; active `continental/cornflakes-coated-chicken.jpg` is already a matching image. | Retain as an unused alternate; no remap. |
+| `continental/steam-fish-with-hollandaise-sauce1.jpg` | Steamed white fish with Hollandaise; active `continental/steam-fish-with-hollandaise-sauce.jpg` is already a matching image. | Retain as an unused alternate; no remap. |
+| `indian/Jalebi -Instant.jpg` | Jalebi; active `indian/jalebi.jpg` is already a matching image. | Retain as an unused alternate; no remap. |
+| `indian/yellow-gravy-ybg.jpg` | Yellow yogurt/besan-style gravy; active `indian/yellow-gravy.jpg` is already a matching image. | Retain as an unused alternate; no remap. |
+| `thai/nam-prik-gaeng-daeng.jpg` | Red curry paste; active Red Curry Paste (ID 816) already has a matching paste image. | Retain as an unused alternate; no remap. |
+| `thai/yellow-curry.jpg` | Finished yellow curry dish, not a curry paste. Active ID 802 is explicitly Thai Yellow Curry Paste and has a paste image. | Not suitable for ID 802; retain as a legacy/future-catalogue candidate. |
+
+The other 13 non-duplicate candidates visually depict subjects with no active individual recipe record in the current 365-recipe catalogue:
+
+- Two Hunan stir-fried noodle images (one standard and one vegetarian variant).
+- Five breakfast images: two American-style breakfasts, one continental breakfast, and two English/full-English breakfasts.
+- Fruit caviar.
+- Minestrone soup.
+- Green gravy base.
+- Chicken chili.
+- Khao Pad Sapparod (Thai pineapple fried rice).
+- Phat Kaphrao (Thai holy-basil stir-fry).
+
+These are recognizable food images, not corrupt or random files. They appear to be legacy/alternate assets for recipes no longer present in the active catalogue, or assets awaiting a future recipe. The existing-catalogue-first rule remains in force: no recipe was added to make use of these images.
+
+## Current image-reference disposition
+
+- 13 exact duplicate-content groups: confirmed by byte hash; one path in each group is already used by the current recipe catalogue. No duplicate file was deleted.
+- 7 visual subject matches: current active mappings already use appropriate images; no mapping was changed.
+- 13 unmatched non-duplicate images: visually identified as legacy/future-catalogue subjects; kept unchanged.
+- Total non-duplicate unreferenced images visually inspected: 20/20.
+- Total unreferenced cuisine assets: 33; all retained in the image manifest.
