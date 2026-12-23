@@ -69,6 +69,25 @@ Several filenames resemble assets associated with existing records, but their ac
 
 These are filename-level leads only. Do not silently repoint recipes to these files. In particular, the remaining Chinese, Continental breakfast/soup, Indian green-gravy, Italian chicken-chili, and Thai candidates do not have an unambiguous matching active recipe filename in the current cuisine directory inventory.
 
+
+## Current catalogue cross-check (2026-12-23)
+
+The five filename-level leads above were checked against the active individual recipe files and cuisine indexes on `main`. The following records are genuine title/subject candidates, but the image bytes have not been visually inspected, so none is approved for reassignment:
+
+| Unreferenced candidate | Active recipe record | Current configured image |
+| --- | --- | --- |
+| `arabic/shakshukaa.jpg` | ID 120, `data/arabic/shakshuka.json` — Shakshuka | `arabic/shakshuka.jpg` |
+| `continental/cornflakes-coated chicken.jpg` | ID 351, `data/continental/cornflakes-coated-chicken.json` — Cornflakes-Coated Chicken | `continental/cornflakes-coated-chicken.jpg` |
+| `continental/steam-fish-with-hollandaise-sauce1.jpg` | ID 352, `data/continental/steam-fish-with-hollandaise-sauce.json` — Steamed Fish with Hollandaise Sauce | `continental/steam-fish-with-hollandaise-sauce.jpg` |
+| `indian/Jalebi -Instant.jpg` | ID 437, `data/indian/jalebi.json` — Jalebi | `indian/jalebi.jpg` |
+| `indian/yellow-gravy-ybg.jpg` | ID 519, `data/indian/yellow-gravy.json` — Yellow Gravy (Yogurt-Besan Gravy) | `indian/yellow-gravy.jpg` |
+
+Two Thai filenames are possible subject-level leads but are not direct matches to the current image paths: `thai/nam-prik-gaeng-daeng.jpg` may relate to ID 816, Red Curry Paste (`data/thai/red-curry-paste.json`), and `thai/yellow-curry.jpg` may relate to ID 802, Thai Yellow Curry Paste (`data/thai/gaeng-garee.json`). Their identity as the same prepared dish, and their visual suitability, remain unverified.
+
+The other 13 cuisine files have no direct same-cuisine active recipe-file match in the current directory inventory: the two Hunan noodle images; the five breakfast images; fruit caviar; minestrone soup; Indian green gravy; Italian chicken chili; Khao Pad Sapparod; and Phat Kaphrao. This is evidence of no current direct filename/file match, not proof that the assets are obsolete; they may be legacy, alternate, or candidates for a future recipe record.
+
+No image mapping or recipe record was changed. The next safe action is visual inspection of the seven candidate images (five direct title matches plus two Thai subject-level leads), followed by an explicit decision on the 13 unmatched files. No new recipes should be added before the existing catalogue audit is complete.
+
 ## Decision and next steps
 
 - Keep all physical image files unchanged until visual and recipe-level matching is completed.
