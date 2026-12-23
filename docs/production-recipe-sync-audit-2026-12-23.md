@@ -74,3 +74,52 @@ No production data, recipe JSON, index, or physical image asset was modified by 
 ## `imagePath` field convention
 
 The current `scripts/import-recipes.ts` importer stores the source recipe's `image` value in `imagePath` as well as storing the normalized `image` URL. For canonical cookbook records, both fields should therefore contain the same `/cookbook/images/<cuisine>/<filename>` path. Older production rows may still contain legacy `assets/images/...` or bare relative values in `imagePath`; those legacy values were not included in the 12/13/6 classification above, which compares only the user-facing `image` field. A guarded repair of the six missing image records should set both columns to the exact canonical source path.
+
+
+## Exact guarded SQL plan (prepared, not executed)
+
+The six current production values were re-read on 2026-12-23 and match the old values in the table above. The following statement is a dry-run artifact only. It is deliberately guarded by the row ID, source ID, title, slug, and both previously observed path values. It will update only rows that still match this exact snapshot and returns the affected rows for verification.
+
+```sql
+WITH expected(id, github_id, title, slug, old_image, old_image_path, new_path) AS (
+  VALUES
+    (555, 346, 'Mini Chicken Shashliks', 'mini-chicken-shashliks',
+     '/cookbook/images/continental/mini-chicken-shashlics.jpg',
+     'assets/images/continental/mini-chicken-shashlics.jpg',
+     '/cookbook/images/continental/mini-chicken-shashliks.jpg'),
+    (613, 427, 'Chicken Shorba', 'chicken-shorba',
+     '/cookbook/images/indian/chicken-sorba.jpg',
+     'assets/images/indian/chicken-sorba.jpg',
+     '/cookbook/images/indian/chicken-shorba.jpg'),
+    (619, 449, 'Churma Ladoo', 'churma-ladoo',
+     '/cookbook/images/indian/churmaladoo.jpg',
+     'assets/images/indian/churmaladoo.jpg',
+     '/cookbook/images/indian/churma-ladoo.jpg'),
+    (674, 428, 'Paya Shorba', 'paya-shorba',
+     '/cookbook/images/indian/paya-sorba.jpg',
+     'assets/images/indian/paya-sorba.jpg',
+     '/cookbook/images/indian/paya-shorba.jpg'),
+    (697, 520, 'South Indian Coconut-Based Gravy', 'south-indian-coconut-based-gravy',
+     '/cookbook/images/indian/south-indian-cbg.jpg',
+     'assets/images/indian/south-indian-cbg.jpg',
+     '/cookbook/images/indian/south-indian-coconut-based-gravy.jpg'),
+    (711, 521, 'White Gravy for Paneer or Chicken', 'white-gravy-for-paneer-or-chicken',
+     '/cookbook/images/indian/white-gravy-cc.jpg',
+     'assets/images/indian/white-gravy-cc.jpg',
+     '/cookbook/images/indian/white-gravy-for-paneer-or-chicken.jpg')
+)
+UPDATE public."Recipe" AS r
+SET image = e.new_path,
+    "imagePath" = e.new_path,
+    "updatedAt" = NOW()
+FROM expected AS e
+WHERE r.id = e.id
+  AND r."githubId" = e.github_id
+  AND r.title = e.title
+  AND r.slug = e.slug
+  AND r.image = e.old_image
+  AND r."imagePath" = e.old_image_path
+RETURNING r.id, r."githubId", r.title, r.image, r."imagePath";
+```
+
+Expected affected-row count is exactly 6. If fewer than six rows are returned, stop and re-audit the changed rows; do not broaden the WHERE clause. This statement has not been run because it writes to the live production database.
