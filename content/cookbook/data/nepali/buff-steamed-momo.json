@@ -1,7 +1,7 @@
 {
   "id": 702,
   "title": "Buff Steamed Mo:Mo",
-  "description": "Buff Steamed Mo:Mo are classic Nepali dumplings filled with finely minced water buffalo, onion, spring onion, ginger, garlic and warming spices. The soft flour wrappers are pleated around the juicy filling and steamed until tender; serve hot with tomato-sesame achar or a spicy jhol.",
+  "description": "Buff Steamed Mo:Mo are classic Nepali dumplings filled with finely minced water buffalo, onion, spring onion, ginger, garlic and warming spices. The soft flour wrappers are pleated around the juicy filling and steamed until tender; serve hot with tomato-sesame achar or a spicy jhol. This batch makes approximately 30 regular-size momos, or 3 servings of 10 pieces.",
   "category": "Nepali",
   "time": "1 hr 15 min",
   "difficulty": "Medium",
@@ -51,7 +51,7 @@
       "title": "Dough",
       "steps": [
         "Combine the flour, salt and 1 tsp oil in a mixing bowl.",
-        "Add water slowly and knead into a smooth, tight dough.",
+        "Add water slowly and knead into a smooth, firm dough.",
         "Cover and rest for 20–25 minutes.",
         "Resting helps gluten form and makes wrappers stretch without tearing."
       ]
@@ -60,19 +60,19 @@
       "title": "Filling",
       "steps": [
         "Combine minced buff with all filling ingredients.",
-        "Mix well by hand to activate proteins.",
+        "Mix well by hand until evenly combined.",
         "Keep cold until shaping.",
-        "Cold filling prevents fat from melting early and keeps momos juicy."
+        "Cold filling prevents fat from melting early and helps keep momos juicy."
       ]
     },
     {
       "title": "Shaping",
       "steps": [
-        "Divide dough into small balls (approx. 10–12 g each).",
-        "Roll into thin edges with slightly thicker center wrappers.",
-        "Place about 1 tbsp of the meat filling in the centre of each wrapper.",
-        "Fold into pleat style (round or half-moon).",
-        "Thin edges give elegant restaurant-style finish."
+        "Divide the dough into approximately 30 small balls, about 8–10 g each.",
+        "Roll each ball into a thin wrapper, keeping the centre slightly thicker than the edges.",
+        "Place about 20–22 g of filling in the centre of each wrapper; aim for approximately 30 g total weight per assembled momo.",
+        "Fold into pleats and seal securely (round or half-moon style).",
+        "Keep the wrapper edges thin enough to seal neatly without tearing."
       ]
     },
     {
@@ -85,16 +85,17 @@
     }
   ],
   "chefTips": [
-    "Keep dough stiff and roll wrappers fresh for best texture.",
-    "Add a little water or stock in filling for juiciness.",
-    "Use Timur for authentic Nepali flavor.",
-    "Never over-steam — momos should be glossy, not wrinkled."
+    "Keep dough firm and roll wrappers fresh for the best texture.",
+    "Add a little water or stock to the filling for juiciness.",
+    "Use timur for authentic Nepali flavor.",
+    "Never over-steam — momos should be glossy, not wrinkled.",
+    "Regular-size reference: approximately 30 g per assembled momo and 10 pieces per person; actual count depends on how evenly the dough and filling are portioned."
   ],
-  "servings": "6 servings",
+  "servings": "3 servings (approximately 30 momos; 10 pieces per serving)",
   "servingSuggestions": {
     "title": "Serving Suggestions",
     "items": [
-      "Serve immediately with a freshly made tomato-sesame achar and a little timmur.",
+      "Serve 10 regular-size momos per person with freshly made tomato-sesame achar and a little timmur.",
       "Offer chopped coriander, sliced green chilli and a light drizzle of mustard oil at the table."
     ]
   }
