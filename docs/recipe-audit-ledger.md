@@ -850,3 +850,12 @@ GitHub Actions **Project quality checks run #3198** passed on recipe-content com
 ## Image-manifest synchronization validation (2026-12-23)
 
 The image manifest synchronization commit `5d1dff58a721956190c20d6a5b24c1c5eb2a768f` was validated by GitHub Actions **Project quality checks run #3199** (run ID `51245006177`), which completed successfully. All workflow steps passed, including dependency audit, security and importer tests, recipe-time tests, image audit (398 assets, 0 unreadable/invalid), lint, typecheck, cookbook JSON/image validation, index audit, editorial audit, manifest regeneration, Next.js build, and social-image smoke test. The current main branch documentation commits after this validation do not change application or recipe data.
+
+
+### Manifest synchronization validation (2026-12-23)
+
+GitHub Actions **Project quality checks run #3199** passed on manifest commit `5d1dff58a721956190c20d6a5b24c1c5eb2a768f`. This re-ran dependency audit, tests, lint, typecheck, cookbook JSON/image validation, all 365 index and editorial checks, manifest generation, and the Next.js production build plus social-image smoke test after the image manifest was synchronized. No workflow failure remains for the current cookbook/manifest changes.
+
+### Visual image-reference follow-up (2026-12-23)
+
+All 20 non-duplicate unreferenced cuisine images were visually inspected. Seven depict subjects already represented by active recipe records whose current image mappings are also appropriate; they remain unused alternates. The other 13 depict legacy/future-catalogue subjects with no active recipe record. No new recipes were added and no image was reassigned or deleted. The 13 byte-identical duplicate groups also remain unchanged. See [Cookbook image asset and reference audit](cookbook-image-audit-2026-12-23.md) for the visual findings.
