@@ -123,3 +123,35 @@ RETURNING r.id, r."githubId", r.title, r.image, r."imagePath";
 ```
 
 Expected affected-row count is exactly 6. If fewer than six rows are returned, stop and re-audit the changed rows; do not broaden the WHERE clause. This statement has not been run because it writes to the live production database.
+
+
+## Timing, yield, and image-path metadata audit
+
+A second read-only production pass checked all 365 linked recipe rows against the current schema and importer behavior.
+
+| Field check | Production result | Interpretation |
+| --- | ---: | --- |
+| Non-empty combined `time` labels | 365 / 365 | Every published row retains its source's human-readable total-time label. |
+| Numeric `prepTime` or `cookTime` | 0 / 365 | No split durations are currently stored. This is not evidence of missing total-time data: the source records use the combined `time` field, and the importer only copies split values when the JSON explicitly provides integer `prepTime` and `cookTime`. |
+| Numeric `servings` | 68 / 365 | Explicit numeric serving counts are available for ingredient scaling. |
+| Text `yieldLabel` | 296 / 365 | Batch/item yields and non-numeric serving ranges are preserved as labels. |
+| Both yield fields empty | 1 / 365 | One source-linked row needs an editorial yield decision; do not infer a yield from ingredient quantities. |
+| Both yield fields populated | 0 / 365 | Numeric servings and text yield labels are not duplicated. |
+
+The public recipe detail page displays the combined `time` label. It only publishes schema.org `prepTime`, `cookTime`, and `totalTime` when verified split minute values exist; the current absence of split values therefore avoids inventing structured durations. The separate timing estimator is deliberately conservative and is not run automatically during production builds.
+
+### `imagePath` normalization
+
+All 365 rows have a non-empty `imagePath`. The stored forms are:
+
+| Stored form | Count |
+| --- | ---: |
+| Legacy `assets/images/...` | 352 |
+| Bare relative Nepali paths | 10 |
+| Canonical `/cookbook/images/...` paths | 3 |
+
+Of the 352 legacy paths, 334 normalize to the same public `image` path after removing the legacy prefix; the remaining 18 differ only because the public `image` field URI-encodes reserved characters and accented characters. The 10 bare Nepali paths also resolve to the matching public path when the `/cookbook/images/` prefix is applied. Thus the path-format difference is metadata normalization, not 362 missing image files. The six broken production image candidates remain the separate, confirmed issue listed above.
+
+The current importer preserves editor-selected custom images and only updates an importer-managed image pair when the normalized public `image` value changes. It does not proactively rewrite a legacy `imagePath` when the public `image` already resolves correctly. Do not mass-normalize these 362 legacy/bare values without first confirming that no admin or migration workflow relies on the stored raw form.
+
+No production writes were performed for this audit.
