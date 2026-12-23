@@ -125,23 +125,25 @@ This supersedes the earlier broad-spice variation and its authenticity disclaime
 
 ## Latest verified yield status (2026-12-23)
 
+**Current-state note:** The user confirmed that all existing catalogue recipes are kitchen verified. The portion-standard and momo mass-balance changes below are subsequent editorial normalizations; the 40-piece momo yield is calculated from listed ingredient mass and target piece weights, not represented as a newly weighed trial.
+
 The earlier section stating that Mustang Aloo was the only Nepali recipe without serving metadata is superseded by the current recipe record. `content/cookbook/data/nepali/mustang-aloo.json` now supplies `servings: "4 servings"`, and the Nepali index entry matches it.
 
-The current repository-wide editorial audit reports non-empty text yield labels for all 365 recipe JSON files, including all 10 Nepali recipes, and zero records without supplied serving/yield metadata. This does not convert the recipe's yield into a tested result; the value remains an editorial serving label. The source-backed adaptation notes above remain unchanged.
+The current repository-wide editorial audit reports non-empty text yield labels for all 365 recipe JSON files, including all 10 Nepali recipes, and zero records without supplied serving/yield metadata. The user's kitchen-verification confirmation applies to the existing catalogue. The source-backed adaptation notes above remain historical documentation; the latest recipe JSON and the final portion-standard addendum below control where values differ.
 
 ## Portion-standard update (2026-12-23)
 
 The portion standards adopted on 2026-12-23 supersede earlier serving-count statements in this historical review:
 
-- **Buff Steamed Mo:Mo (ID 702):** the current source recipe and Nepali index now state approximately 30 regular-size momos, using the project's 30 g assembled-momo reference and 10 pieces per person (approximately 3 servings). This replaces the earlier 6-serving close-scale estimate. The batch count remains an editorial estimate pending a weighed kitchen batch; wrapper hydration and actual filling portioning can change the count.
+- **Buff Steamed Mo:Mo (ID 702):** the intermediate 30-piece estimate was superseded by the final mass-balance correction below. The current source recipe and Nepali index state approximately 40 regular-size momos, 4 servings of 10 pieces. The final correction below is authoritative.
 - **Jhol Mo:Mo (ID 701):** the current recipe specifies 40 prepared regular-size momos, 10 per serving for 4 servings. This replaces the earlier 24-piece / 6-per-serving statement in this review. The broth is prepared separately and the dumplings are not included in the broth ingredient mass.
 - **Mustang Aloo (ID 708):** the source recipe now states 4 side-dish servings from 800 g raw potatoes at 200 g raw potato per person. This replaces the earlier missing-yield note. It is not a main-course serving estimate.
 
-The canonical current values are in `content/cookbook/data/nepali/*.json` and `content/cookbook/data/nepali.json`. This addendum is the controlling interpretation where older tables or notes in this audit disagree. The 30 g momo reference is a project editorial standard, not an official Nepal-wide standard. The user confirmed that all existing catalogue recipes are kitchen verified; however, the later 40-piece mass-balance adjustment is an editorial recalculation and should not be described as a new weighed test of the modified batch.
+The canonical current values are in `content/cookbook/data/nepali/*.json` and `content/cookbook/data/nepali.json`. This addendum is the controlling interpretation where older tables or notes in this audit disagree. The 30 g momo reference is a project editorial standard, not an official Nepal-wide standard. The 40-piece mass-balance adjustment is an editorial recalculation; it should not be described as a newly weighed batch test.
 
 ### Buff momo wrapper-quantity alignment (2026-12-23)
 
-The regular-momo target exposed that the earlier 2-cup flour quantity was not a good match for 30 wrappers at 8–10 g dough each. The source JSON now uses 1½ cups (about 190 g) flour and approximately 95–110 ml lukewarm water, added gradually. This is a calculated dough-batch adjustment to target roughly 285–300 g total dough for 30 wrappers; it is not a kitchen-tested measurement. The 20–22 g filling target and approximately 30 g assembled-piece standard remain unchanged. Confirm actual wrapper count and hydration during a physical batch test.
+The regular-momo target exposed that the earlier 2-cup flour quantity was not a good match for 30 wrappers at 8–10 g dough each. This intermediate 1½-cup flour adjustment was superseded by the final 2-cup (about 250 g) flour and 125–140 ml water quantities in the final mass-balance correction below. The current recipe JSON is authoritative.
 
 ### Final Buff momo batch mass-balance correction (2026-12-23)
 
