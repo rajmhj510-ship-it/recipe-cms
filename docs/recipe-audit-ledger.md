@@ -799,3 +799,8 @@ Read and parsed all 21 individual Italian recipe JSON files. The review covered 
 ## Arabic cuisine editorial consistency audit (2026-12-23)
 
 Read all 22 individual Arabic recipe JSON files. Three corrections were committed: clarified Pita Bread portion weights, split Grilled Vegetable Pita into descriptive method sections, and renamed the generic Tahini Paste method heading. The review also identified two recipe-pair identity questions (Khubz/Pita Bread and Chicken Kabsa/Kabsa) and test-required yield/seasoning notes for Labneh and Tabbouleh. No records were deleted or merged. See [Arabic cookbook editorial consistency audit](arabic-cookbook-editorial-audit-2026-12-23.md) for details and the complete file inventory.
+
+
+## Continental cuisine editorial consistency audit (2026-12-23)
+
+Read all 89 individual Continental recipe JSON files. Three egg recipes were corrected to distinguish soft/jammy centres made with pasteurized eggs from fully cooked eggs: Boiled Eggs (ID 309), Omelet (ID 305), and Scrambled Eggs (ID 304). The review also flagged a file-slug/title mismatch for Roasted White Fish with Orange-Ginger Butter Sauce (ID 319) and a possible variant overlap between Hamburger and Classic Hamburger. Hot Potage Parmentier and chilled Vichyssoise remain distinct preparations. See [Continental cookbook editorial consistency audit](continental-cookbook-editorial-audit-2026-12-23.md) for the full 89-file inventory and details.
