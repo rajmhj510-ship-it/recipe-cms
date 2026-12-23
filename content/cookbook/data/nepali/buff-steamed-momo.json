@@ -7,96 +7,17 @@
   "difficulty": "Medium",
   "image": "/cookbook/images/nepali/buff-steamed-momo.jpg",
   "ingredients": [
-    {
-      "title": "Buff Filling",
-      "items": [
-        "500 g finely ground buff mince (water buffalo)",
-        "1 medium onion, very finely chopped",
-        "1 cup chopped spring onion greens",
-        "1 tbsp minced fresh ginger",
-        "1 tbsp minced fresh garlic",
-        "1–2 minced green chilies (optional)",
-        "2 tbsp chopped fresh coriander",
-        "1 tsp salt (adjust to taste)",
-        "½ tsp crushed timur (Sichuan pepper)",
-        "½ tsp cumin powder",
-        "1 tsp coriander powder",
-        "½ tsp garam masala",
-        "1 tsp Nepalese momo masala (optional)",
-        "½ small tomato, grated or finely minced",
-        "3 tbsp mustard or neutral oil",
-        "1 tsp soy sauce (optional)",
-        "2–3 tbsp cold water or stock"
-      ]
-    },
-    {
-      "title": "Dough (Wrapper)",
-      "items": [
-        "2 cups all-purpose flour",
-        "½ tsp salt",
-        "Lukewarm water, as needed",
-        "1 tsp oil"
-      ]
-    },
-    {
-      "title": "For Steaming",
-      "items": [
-        "Oil, as needed for greasing the steamer tray",
-        "Cabbage leaves, as needed for lining the steamer (optional)"
-      ]
-    }
+    {"title": "Buff Filling", "items": ["500 g finely ground buff mince (water buffalo)", "1 medium onion, very finely chopped", "1 cup chopped spring onion greens", "1 tbsp minced fresh ginger", "1 tbsp minced fresh garlic", "1–2 minced green chilies (optional)", "2 tbsp chopped fresh coriander", "1 tsp salt (adjust to taste)", "½ tsp crushed timur (Sichuan pepper)", "½ tsp cumin powder", "1 tsp coriander powder", "½ tsp garam masala", "1 tsp Nepalese momo masala (optional)", "½ small tomato, grated or finely minced", "3 tbsp mustard or neutral oil", "1 tsp soy sauce (optional)", "2–3 tbsp cold water or stock"]},
+    {"title": "Dough (Wrapper)", "items": ["2 cups all-purpose flour", "½ tsp salt", "Lukewarm water, as needed", "1 tsp oil"]},
+    {"title": "For Steaming", "items": ["Oil, as needed for greasing the steamer tray", "Cabbage leaves, as needed for lining the steamer (optional)"]}
   ],
   "instruction": [
-    {
-      "title": "Dough",
-      "steps": [
-        "Combine the flour, salt and 1 tsp oil in a mixing bowl.",
-        "Add water slowly and knead into a smooth, firm dough.",
-        "Cover and rest for 20–25 minutes.",
-        "Resting helps gluten form and makes wrappers stretch without tearing."
-      ]
-    },
-    {
-      "title": "Filling",
-      "steps": [
-        "Combine minced buff with all filling ingredients.",
-        "Mix well by hand until evenly combined.",
-        "Keep cold until shaping.",
-        "Cold filling prevents fat from melting early and helps keep momos juicy."
-      ]
-    },
-    {
-      "title": "Shaping",
-      "steps": [
-        "Divide the dough into approximately 30 small balls, about 8–10 g each.",
-        "Roll each ball into a thin wrapper, keeping the centre slightly thicker than the edges.",
-        "Place about 20–22 g of filling in the centre of each wrapper; aim for approximately 30 g total weight per assembled momo.",
-        "Fold into pleats and seal securely (round or half-moon style).",
-        "Keep the wrapper edges thin enough to seal neatly without tearing."
-      ]
-    },
-    {
-      "title": "Steaming",
-      "steps": [
-        "Lightly grease the steamer tray with oil, or line it with the optional cabbage leaves.",
-        "Arrange momos leaving space between each.",
-        "Steam over steadily boiling water for about 10–12 minutes, depending on momo size. Check the centre of a large momo; ground buffalo filling must reach 71°C (160°F). Continue steaming and recheck if needed."
-      ]
-    }
+    {"title": "Dough", "steps": ["Combine the flour, salt and 1 tsp oil in a mixing bowl.", "Add water slowly and knead into a smooth, firm dough.", "Cover and rest for 20–25 minutes.", "Resting helps gluten form and makes wrappers stretch without tearing."]},
+    {"title": "Filling", "steps": ["Combine minced buff with all filling ingredients.", "Mix well by hand until evenly combined.", "Keep cold until shaping.", "Cold filling prevents fat from melting early and helps keep momos juicy."]},
+    {"title": "Shaping", "steps": ["Divide the dough into approximately 30 small balls, about 8–10 g each.", "Roll each ball into a thin wrapper, keeping the centre slightly thicker than the edges.", "Place about 20–22 g of filling in the centre of each wrapper; aim for approximately 30 g total weight per assembled momo.", "Fold into pleats and seal securely (round or half-moon style).", "Keep the wrapper edges thin enough to seal neatly without tearing."]},
+    {"title": "Steaming", "steps": ["Lightly grease the steamer tray with oil, or line it with the optional cabbage leaves.", "Arrange momos leaving space between each.", "Steam over steadily boiling water for about 10–12 minutes, depending on momo size. Check the centre of a large momo; ground buffalo filling must reach 71°C (160°F). Continue steaming and recheck if needed."]}
   ],
-  "chefTips": [
-    "Keep dough firm and roll wrappers fresh for the best texture.",
-    "Add a little water or stock to the filling for juiciness.",
-    "Use timur for authentic Nepali flavor.",
-    "Never over-steam — momos should be glossy, not wrinkled.",
-    "Regular-size reference: approximately 30 g per assembled momo and 10 pieces per person; actual count depends on how evenly the dough and filling are portioned."
-  ],
-  "servings": "3 servings (approximately 30 momos; 10 pieces per serving)",
-  "servingSuggestions": {
-    "title": "Serving Suggestions",
-    "items": [
-      "Serve 10 regular-size momos per person with freshly made tomato-sesame achar and a little timmur.",
-      "Offer chopped coriander, sliced green chilli and a light drizzle of mustard oil at the table."
-    ]
-  }
+  "chefTips": ["Keep dough firm and roll wrappers fresh for the best texture.", "Add a little water or stock to the filling for juiciness.", "Use timur for authentic Nepali flavor.", "Never over-steam — momos should be glossy, not wrinkled.", "Regular-size reference: approximately 30 g per assembled momo and 10 pieces per person; actual count depends on how evenly the dough and filling are portioned."],
+  "servings": "3 servings",
+  "servingSuggestions": {"title": "Serving Suggestions", "items": ["Serve 10 regular-size momos per person with freshly made tomato-sesame achar and a little timmur.", "Offer chopped coriander, sliced green chilli and a light drizzle of mustard oil at the table."]}
 }
