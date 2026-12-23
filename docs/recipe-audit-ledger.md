@@ -804,3 +804,8 @@ Read all 22 individual Arabic recipe JSON files. Three corrections were committe
 ## Continental cuisine editorial consistency audit (2026-12-23)
 
 Read all 89 individual Continental recipe JSON files. Three egg recipes were corrected to distinguish soft/jammy centres made with pasteurized eggs from fully cooked eggs: Boiled Eggs (ID 309), Omelet (ID 305), and Scrambled Eggs (ID 304). The review also flagged a file-slug/title mismatch for Roasted White Fish with Orange-Ginger Butter Sauce (ID 319) and a possible variant overlap between Hamburger and Classic Hamburger. Hot Potage Parmentier and chilled Vichyssoise remain distinct preparations. See [Continental cookbook editorial consistency audit](continental-cookbook-editorial-audit-2026-12-23.md) for the full 89-file inventory and details.
+
+
+## Small-cuisine editorial consistency audit (2026-12-23)
+
+Reviewed all 16 recipe records across American (1), Malaysian (1), Spanish (1), Tibetan (1), Vietnamese (1), Indo-Chinese (5), and Turkish (6) directories. One food-safety wording correction was committed to Vietnamese Fresh Spring Rolls (ID 1403): raw bean-sprout handling now includes an explicit warning and safer options for people at higher risk. See [Small-cuisine editorial consistency audit](small-cuisines-editorial-audit-2026-12-23.md) for the complete file inventory and FDA evidence.
