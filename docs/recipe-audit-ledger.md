@@ -879,3 +879,15 @@ A direct source review covered the remaining 15 records in Indo-Chinese (5), Mal
 ## American recipe review and full-catalogue coverage (2026-12-23)
 
 The sole American record, Baked Macaroni and Cheese (ID 1401), was individually reviewed for ingredient quantities, yield, sauce sequence, pasta doneness, topping assembly, and vegetarian labeling. No source-backed correction was justified without kitchen testing. Together with the cuisine audit batches recorded above and the 10-record Nepali review, the editorial review inventory now accounts for all 365 individual recipe JSON files across the 15 cuisine folders. Practical kitchen validation and unresolved editorial identity decisions remain separate from file-review coverage.
+
+
+## Portion and yield standardization (2026-12-23)
+
+Adopted the [recipe portion and yield guidelines](recipe-portion-and-yield-guidelines.md) as the editorial reference for existing recipes. The standard explicitly distinguishes raw ingredient weights, cooked serving weights, countable batch yields, and per-person portions; it also prohibits unsupported yield inference.
+
+Applied to the existing Nepali momo records:
+- **Buff Steamed Mo:Mo:** standardized to approximately 30 g assembled per regular momo, with 10 pieces per serving; the documented batch is approximately 30 pieces / 3 servings. The 30-piece count is an editorial estimate based on the listed filling and dough quantities and should be confirmed by weighing/portioning in a kitchen.
+- **Jhol Mo:Mo:** updated the broth recipe to specify 40 prepared regular-size momos, 10 per serving for 4 servings. The dumplings are prepared separately, as the recipe states.
+- **Mustang Aloo:** confirmed 4 side-dish servings from 800 g raw potatoes at 200 g per person. This is a side-dish portion calculation, not a main-course yield.
+
+The two momo source records were rechecked against the importer's current explicit-serving parser; their `"3 servings"` and `"4 servings"` strings parse as numeric servings. Mustang Aloo remains `"4 servings"`. No production database synchronization was performed. No recipes were added and no images were changed.
