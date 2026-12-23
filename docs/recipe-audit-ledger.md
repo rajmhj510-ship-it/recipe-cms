@@ -911,3 +911,19 @@ These editorial checks do not replace the user's confirmation that all existing 
 The Buff Steamed Mo:Mo dough quantity was further aligned to the regular-piece target: 2 cups (about 250 g) flour with approximately 125–140 ml water for an estimated 40 wrappers at 8–10 g dough each. This is a calculated target only; actual hydration and piece count require a weighed kitchen test. See the Nepali audit addendum for the rationale.
 
 The final Buff momo mass-balance review supersedes the earlier 30-piece estimate: the current recipe targets about 40 pieces / 4 servings. Approximately 800 g of filling portions at 20–22 g each and about 380 g of wrapper dough portions at 8–10 g each align with the project's approximately 30 g assembled-momo standard. This remains an estimate until confirmed by weighing a kitchen batch.
+
+## Final Continental and Indian manual content pass (2026-12-23)
+
+A fresh direct read of the current main source completed a second comprehensive manual pass over all **89 Continental** and **126 Indian** recipe JSON files. The pass checked complete recipe content rather than relying only on automated schema/index audits: ingredient amount/order/unit presentation, ingredient-to-method alignment, optional ingredient handling, portion/yield plausibility, timing, cooking temperatures, food safety, and consistency between titles, descriptions, and methods. This extends the earlier focused reviews; it does not constitute a new cooking trial or regional-authenticity certification.
+
+Corrections made during this pass:
+- Continental Grilled Chicken Breast with Hasselback Potato: corrected the malformed chicken-marinade sentence without changing quantities.
+- Continental Mayonnaise: revised the batch yield estimate from about 150 ml to about 180 ml to account for the yolk and acid added to 150 ml oil. This is an editorial yield estimate, not a separately measured batch.
+- Indian Fish Curry: 600 g raw fish for 4 servings (150 g/person).
+- Indian Hyderabadi Dum Biryani: standardized to 4 servings with 1 kg bone-in chicken (250 g/person).
+- Indian Reshmi Kabab: standardized to 4 servings with 700 g boneless chicken (175 g/person).
+- Indian Pork Vindaloo: standardized to 5–6 servings with 1 kg boneless pork (about 167–200 g/person).
+- Indian Seekh Kebab: standardized to 6 servings with 1 kg minced meat (about 167 g/person).
+- Indian Tandoori Chicken: standardized to a 1.2 kg whole chicken and 4 servings (300 g raw bone-in chicken/person).
+
+These yield changes apply the project's portion reference to the stated dish role; they do not claim that the revised quantities were re-weighed or re-tested after editing. All other records reviewed in this pass were left unchanged where a correction would have been subjective or unsupported. No recipe was added, deleted, merged, or assigned a new ID. No image path or image asset was changed. Automated validation is running on the latest source commit; its result will be recorded separately.
