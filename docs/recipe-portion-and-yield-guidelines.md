@@ -3,6 +3,8 @@
 Status: editorial reference standard for the existing cookbook  
 Applies to: recipe yield labels and serving guidance in `content/cookbook/data/<cuisine>/<recipe>.json`
 
+**Kitchen-verification status:** The user confirmed on 2026-12-23 that all existing catalogue recipes are kitchen verified. This document defines consistent editorial portion/yield references for reviewing and presenting those recipes; it does not revoke that confirmation. Any later material formula change should be tracked separately from the original kitchen verification.
+
 These values are practical editorial starting points, not legal, regulatory, or universally fixed serving sizes. Actual portions vary by meal composition, appetite, recipe style, trimming/cooking loss, and whether the dish is a main, side, snack, or accompaniment. Do not silently change a documented author/source yield merely to match a default.
 
 ## Core rules
