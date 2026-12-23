@@ -927,3 +927,5 @@ Corrections made during this pass:
 - Indian Tandoori Chicken: standardized to a 1.2 kg whole chicken and 4 servings (300 g raw bone-in chicken/person).
 
 These yield changes apply the project's portion reference to the stated dish role; they do not claim that the revised quantities were re-weighed or re-tested after editing. All other records reviewed in this pass were left unchanged where a correction would have been subjective or unsupported. No recipe was added, deleted, merged, or assigned a new ID. No image path or image asset was changed. Automated validation is running on the latest source commit; its result will be recorded separately.
+
+The Continental and Indian cuisine index files were also synchronized for the changed yield labels (Mayonnaise and the five Indian recipes with revised serving ranges). Each changed recipe JSON and its corresponding index entry was re-read; all eight edited recipe JSON files parsed successfully and all six changed index yield values matched their source records. The full GitHub Actions quality workflow is running against the final source/index commit.
