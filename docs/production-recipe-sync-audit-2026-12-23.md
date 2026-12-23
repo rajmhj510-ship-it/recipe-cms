@@ -69,3 +69,8 @@ No production SQL writes were performed. The Neon connector explicitly requires 
 - Historical snapshot branch `pre-import-snapshot-2026-12-21`: read-only count comparison only.
 
 No production data, recipe JSON, index, or physical image asset was modified by this audit.
+
+
+## `imagePath` field convention
+
+The current `scripts/import-recipes.ts` importer stores the source recipe's `image` value in `imagePath` as well as storing the normalized `image` URL. For canonical cookbook records, both fields should therefore contain the same `/cookbook/images/<cuisine>/<filename>` path. Older production rows may still contain legacy `assets/images/...` or bare relative values in `imagePath`; those legacy values were not included in the 12/13/6 classification above, which compares only the user-facing `image` field. A guarded repair of the six missing image records should set both columns to the exact canonical source path.
