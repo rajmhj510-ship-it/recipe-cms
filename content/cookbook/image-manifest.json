@@ -1,5 +1,10 @@
 [
   {
+    "src": "/cookbook/images/american/mac-and-cheese.jpg",
+    "name": "mac and cheese",
+    "category": "american"
+  },
+  {
     "src": "/cookbook/images/arabic/baba-ghanoush.jpg",
     "name": "baba ghanoush",
     "category": "arabic"
@@ -385,6 +390,11 @@
     "category": "continental"
   },
   {
+    "src": "/cookbook/images/continental/chicken-a-la-king.jpg",
+    "name": "chicken a la king",
+    "category": "continental"
+  },
+  {
     "src": "/cookbook/images/continental/chicken-à-la-king.jpg",
     "name": "chicken à la king",
     "category": "continental"
@@ -430,8 +440,18 @@
     "category": "continental"
   },
   {
+    "src": "/cookbook/images/continental/chilled-watermelon-feta-soup.jpg",
+    "name": "chilled watermelon feta soup",
+    "category": "continental"
+  },
+  {
     "src": "/cookbook/images/continental/cilantro-yogurt-chicken.jpg",
     "name": "cilantro yogurt chicken",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/classic-caesar-salad.jpg",
+    "name": "classic caesar salad",
     "category": "continental"
   },
   {
@@ -580,6 +600,11 @@
     "category": "continental"
   },
   {
+    "src": "/cookbook/images/continental/grilled-chicken-breast-hasselback-potato-glazed-carrot-beetroot-puree.jpg",
+    "name": "grilled chicken breast hasselback potato glazed carrot beetroot puree",
+    "category": "continental"
+  },
+  {
     "src": "/cookbook/images/continental/grilled-chicken-breast-with-hasselback-potato-glazed-carrot-&-savoury-beetroot-purée.jpg",
     "name": "grilled chicken breast with hasselback potato glazed carrot & savoury beetroot purée",
     "category": "continental"
@@ -587,6 +612,11 @@
   {
     "src": "/cookbook/images/continental/grilled-chicken-sizzler.jpg",
     "name": "grilled chicken sizzler",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/grilled-chicken-tuscan-potatoes-buttered-vegetables-chicken-jus.jpg",
+    "name": "grilled chicken tuscan potatoes buttered vegetables chicken jus",
     "category": "continental"
   },
   {
@@ -660,8 +690,8 @@
     "category": "continental"
   },
   {
-    "src": "/cookbook/images/continental/mini-chicken-sashlics.jpg",
-    "name": "mini chicken sashlics",
+    "src": "/cookbook/images/continental/mini-chicken-shashliks.jpg",
+    "name": "mini chicken shashliks",
     "category": "continental"
   },
   {
@@ -677,6 +707,11 @@
   {
     "src": "/cookbook/images/continental/mutton-broth.jpg",
     "name": "mutton broth",
+    "category": "continental"
+  },
+  {
+    "src": "/cookbook/images/continental/nicoise-salad.jpg",
+    "name": "nicoise salad",
     "category": "continental"
   },
   {
@@ -960,8 +995,8 @@
     "category": "indian"
   },
   {
-    "src": "/cookbook/images/indian/chicken-sorba.jpg",
-    "name": "chicken sorba",
+    "src": "/cookbook/images/indian/chicken-shorba.jpg",
+    "name": "chicken shorba",
     "category": "indian"
   },
   {
@@ -990,8 +1025,8 @@
     "category": "indian"
   },
   {
-    "src": "/cookbook/images/indian/churmaladoo.jpg",
-    "name": "churmaladoo",
+    "src": "/cookbook/images/indian/churma-ladoo.jpg",
+    "name": "churma ladoo",
     "category": "indian"
   },
   {
@@ -1275,8 +1310,8 @@
     "category": "indian"
   },
   {
-    "src": "/cookbook/images/indian/paya-sorba.jpg",
-    "name": "paya sorba",
+    "src": "/cookbook/images/indian/paya-shorba.jpg",
+    "name": "paya shorba",
     "category": "indian"
   },
   {
@@ -1390,8 +1425,8 @@
     "category": "indian"
   },
   {
-    "src": "/cookbook/images/indian/south-indian-cbg.jpg",
-    "name": "south indian cbg",
+    "src": "/cookbook/images/indian/south-indian-coconut-based-gravy.jpg",
+    "name": "south indian coconut based gravy",
     "category": "indian"
   },
   {
@@ -1430,6 +1465,11 @@
     "category": "indian"
   },
   {
+    "src": "/cookbook/images/indian/vegetable-jalfrezi.jpg",
+    "name": "vegetable jalfrezi",
+    "category": "indian"
+  },
+  {
     "src": "/cookbook/images/indian/vegetable-jhalfrezi.jpg",
     "name": "vegetable jhalfrezi",
     "category": "indian"
@@ -1462,11 +1502,6 @@
   {
     "src": "/cookbook/images/indian/white-gravy.jpg",
     "name": "white gravy",
-    "category": "indian"
-  },
-  {
-    "src": "/cookbook/images/indian/white-gravy-cc.jpg",
-    "name": "white gravy cc",
     "category": "indian"
   },
   {
@@ -1545,6 +1580,11 @@
     "category": "italian"
   },
   {
+    "src": "/cookbook/images/italian/fettuccine-alfredo-sauce.jpg",
+    "name": "fettuccine alfredo sauce",
+    "category": "italian"
+  },
+  {
     "src": "/cookbook/images/italian/fettuccine-with-basil-pesto.jpg",
     "name": "fettuccine with basil pesto",
     "category": "italian"
@@ -1607,6 +1647,11 @@
   {
     "src": "/cookbook/images/italian/spaghetti-aglio-e-olio.jpg",
     "name": "spaghetti aglio e olio",
+    "category": "italian"
+  },
+  {
+    "src": "/cookbook/images/italian/spaghetti-bolognese.jpg",
+    "name": "spaghetti bolognese",
     "category": "italian"
   },
   {
@@ -1690,6 +1735,11 @@
     "category": "mexican"
   },
   {
+    "src": "/cookbook/images/mexican/mexican-corn-salad-esquites-style.jpg",
+    "name": "mexican corn salad esquites style",
+    "category": "mexican"
+  },
+  {
     "src": "/cookbook/images/mexican/mexican-rice.jpg",
     "name": "mexican rice",
     "category": "mexican"
@@ -1712,6 +1762,11 @@
   {
     "src": "/cookbook/images/mexican/nachos-with-Fresh-tomato-salsa.jpg",
     "name": "nachos with Fresh tomato salsa",
+    "category": "mexican"
+  },
+  {
+    "src": "/cookbook/images/mexican/nachos-with-roasted-tomato-salsa.jpg",
+    "name": "nachos with roasted tomato salsa",
     "category": "mexican"
   },
   {
@@ -1928,5 +1983,10 @@
     "src": "/cookbook/images/turkish/tulumba.jpg",
     "name": "tulumba",
     "category": "turkish"
+  },
+  {
+    "src": "/cookbook/images/vietnamese/fresh-vietnamese-spring-rolls.jpg",
+    "name": "fresh vietnamese spring rolls",
+    "category": "vietnamese"
   }
 ]
