@@ -57,3 +57,7 @@ For Mustang Aloo served as a side dish, use **200 g raw potatoes per person** as
 - Preserve explicit batch counts and source-backed author yields when reasonable.
 - Where a recipe is missing yield information and the estimate is uncertain, add it to a manual review list rather than writing a guessed number.
 - After source edits, run cookbook JSON validation, index audit, and editorial audit. Production database synchronization is a separate operation and must not be inferred from source-file commits.
+
+## 2026-12-23 application note
+
+A further manual pass applied the meat and fish references to main-course recipes where the listed serving range materially diluted the per-person quantity. The following current source yields were normalized: Fish Curry (600 g fish / 4), Hyderabadi Dum Biryani (1 kg bone-in chicken / 4), Reshmi Kabab (700 g boneless chicken / 4), Pork Vindaloo (1 kg boneless pork / 5–6), Seekh Kebab (1 kg minced meat / 6), and Tandoori Chicken (1.2 kg bone-in chicken / 4). These are editorial portion calculations based on raw ingredient weights; the edits are not represented as new weighed kitchen trials. Starter-size kebabs, mixed dishes with substantial egg/dal/vegetable components, and count-based snack yields were retained where a direct meat-per-person comparison would misrepresent the dish.
