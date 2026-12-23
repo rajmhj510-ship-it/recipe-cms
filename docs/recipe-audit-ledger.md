@@ -891,3 +891,20 @@ Applied to the existing Nepali momo records:
 - **Mustang Aloo:** confirmed 4 side-dish servings from 800 g raw potatoes at 200 g per person. This is a side-dish portion calculation, not a main-course yield.
 
 The two momo source records were rechecked against the importer's current explicit-serving parser; their `"3 servings"` and `"4 servings"` strings parse as numeric servings. Mustang Aloo remains `"4 servings"`. No production database synchronization was performed. No recipes were added and no images were changed.
+
+## Portion/yield review expansion (2026-12-23)
+
+Applied the portion guidance to additional existing-catalogue yield checks. These reviews preserve explicit source yields where plausible and record lighter meal portions, starter sizes, batch volumes, and count-based outputs without converting them into unsupported person-servings.
+
+- [Chinese cookbook yield review](chinese-cookbook-yield-review-2026-12-23.md): all 42 Chinese records.
+- [Continental cookbook yield review](continental-cookbook-yield-review-2026-12-23.md): all 89 Continental records.
+- [Italian cookbook yield review](italian-cookbook-yield-review-2026-12-23.md): all 21 Italian records.
+- [Mexican cookbook yield review](mexican-cookbook-yield-review-2026-12-23.md): all 25 Mexican records.
+- [Thai cookbook yield review](thai-cookbook-yield-review-2026-12-23.md): all 14 Thai records.
+- [Turkish cookbook yield review](turkish-cookbook-yield-review-2026-12-23.md): all 6 Turkish records.
+- [Remaining cuisines yield review](remaining-cuisines-yield-review-2026-12-23.md): Indo-Chinese (5), Malaysian (1), Spanish (1), Tibetan (1), Vietnamese (1).
+- [American cookbook editorial audit](american-cookbook-editorial-audit-2026-12-23.md): the single American record, including its 4–6 serving check.
+- The Nepali review's portion-standard addendum supersedes older momo and Mustang Aloo yield statements; see [Nepali cookbook editorial audit](nepali-cookbook-editorial-audit-2026-12-21.md).
+- Earlier targeted yield-source reviews remain recorded for Arabic and Indian recipes: [Arabic yield review](arabic-cookbook-yield-review-2026-12-21.md) and [Indian yield review](indian-cookbook-yield-review-2026-12-21.md). Those two reviews focus on records originally flagged for missing yields, not every recipe in those cuisines.
+
+These checks do not replace kitchen validation. The complete 365-file editorial review remains the catalogue-wide file-content coverage record; the yield-review documents state their narrower scopes explicitly. No production database writes, recipe additions, or image replacements were performed.
