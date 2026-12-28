@@ -106,13 +106,8 @@ export default async function Home() {
 
           {homepageRecipes.length === 0 ? (
             <div className="rounded-2xl border border-dashed border-gray-300 bg-gray-50 p-6 text-center sm:p-12">
-              <h3 className="text-lg font-bold sm:text-xl">No featured recipes yet</h3>
-              <p className="mt-2 text-sm text-gray-600 sm:text-base">
-                Add a recipe from the admin dashboard and mark it as featured.
-              </p>
-              <Link href="/admin/recipes/new" className="mt-5 inline-block rounded-full bg-orange-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-orange-700 sm:px-6 sm:py-3 sm:text-base">
-                Add Recipe
-              </Link>
+              <h3 className="text-lg font-bold sm:text-xl">Recipes are being prepared</h3>
+              <p className="mt-2 text-sm text-gray-600 sm:text-base">Please check back soon.</p>
             </div>
           ) : (
             <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-5">
