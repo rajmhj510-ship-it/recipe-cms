@@ -117,3 +117,8 @@ This is CI validation only. The runner has not been executed against production;
 - The previous 10-row/28-field production sync plan is stale. A read-only incremental comparison of nine edited Indian recipes found 15 field differences; Kadai Mushroom (ID 527) needs a manual method-identity decision. Generate a new full sync plan after local pull/validation and do not reuse the old allowlist.
 - The section-only sync timestamp fix is included in main and covered by CI; it updates Recipe.updatedAt when only ingredient/instruction sections change.
 - The final production data sync and Vercel deployment remain separate approval-gated operations. No production write or import was performed.
+
+
+## Guarded sync timestamp verification (2026-12-28)
+
+The section-only timestamp update was exposed for isolated tests and its SQL behavior is now covered for four update shapes: ingredient-section-only, instruction-section-only, mixed scalar-plus-section, and scalar-only. GitHub Actions run #3508 passed all steps on code/test commit `42253ff15cc178925a3320be807a3ff15c55af6e`. This validates the runner logic in CI; it does not approve or perform a production sync.
