@@ -282,3 +282,23 @@ Until that review and approval happen, keep the importer disabled and deploy app
 ## Conclusion
 
 Production identity is now clean: **365/365 rows are linked to the correct current source IDs**. The remaining issue is not the old 42-row identity collision chain; that report is historical. The current pre-release concern is source-content drift in titles, descriptions, time labels, and yields. The 12 image-path differences are byte-identical aliases. No production writes were performed in this audit.
+
+## Production recipe-structure integrity check (2026-12-28)
+
+A separate read-only structural check was run against the current production Neon branch using SELECT-only SQL. It covered all 365 recipe rows and their relational ingredient/instruction section tables.
+
+| Check | Result |
+| --- | ---: |
+| Production recipes | 365 |
+| Recipes without ingredient sections | 0 |
+| Recipes without instruction sections | 0 |
+| Ingredient sections with no nonblank items | 0 |
+| Instruction sections with no nonblank steps | 0 |
+| Duplicate ingredient positions within a section | 0 |
+| Duplicate instruction positions within a section | 0 |
+| Null source IDs | 0 |
+| Blank yield labels | 0 |
+
+This confirms that every production recipe has at least one populated ingredient section and instruction section, with no empty sections or duplicate item/step ordering positions detected by these checks. It does **not** establish that the production ingredient text, section titles, or instruction wording matches the current source JSON; the exact-ID full-content comparison remains outstanding. No data was changed.
+
+The repository sync-plan test currently exercises field-level ingredient and instruction differences, section ordering, exact-ID matching, duplicate IDs, and safety exclusions. It does not replace running the plan against the complete production dataset.
