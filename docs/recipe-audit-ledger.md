@@ -1506,3 +1506,6 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 
 - **Indian ID 408 Aloo Tikki source check (2026-12-28):** Compared boiled/cooled potato base, cornflour/breadcrumb binder, optional pea filling, shallow tawa frying and chutney/chaat service with Dassana's Veg Recipes, Your Food Lab and Harpal Singh. Optional fillings and binder choices are valid variations; no recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
+
+
+- **Indian ID 468 Classic Indian Chole ingredient-equivalence correction (2026-12-28):** Corrected the canned chickpea substitute from 2 cups to 2½–3 cups for 1 cup dried chickpeas, drained and rinsed, following Swasthi's dried-to-cooked conversion. Masala and cooking method remain unchanged; no image/index change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
