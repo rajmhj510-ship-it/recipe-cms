@@ -166,6 +166,23 @@ These are catalogue clarity notes, not proven duplicates or defects. No recipe w
 Only the duplicate instruction removal in Fish Amritsari (ID 494) and this audit record are part of this Indian batch. No recipes were added, deleted, merged, or assigned new IDs.
 
 
+## Source-backed regional technique follow-up (2026-12-28)
+
+**Fish Amritsari (ID 494):** Rechecked the current recipe against the Food Safety and Standards Authority of India's *Eat Right India Thali* food vocabulary, Sanjeev Kapoor's Punjabi Amritsari Fish recipe, and Chef Kunal Kapur's Amritsari Fish Fry method.
+
+- The FSSAI reference identifies Amritsari Machali as batter-fried fish seasoned with ajwain and served with chutney and lemon.
+- Sanjeev Kapoor's recipe uses fish, gram flour, ajwain, ginger-garlic, chilli, yogurt, and egg in a coating, followed by deep-frying.
+- Chef Kunal Kapur describes a notably light besan coating with ajwain, hing, and chilli, and a two-stage fry for a crisp exterior and juicy fish.
+- The current catalogue recipe includes fish, besan, ajwain, ginger-garlic, chilli, and deep-frying, plus coriander, garam masala, cornflour, and baking soda. It uses a thicker batter and single fry, and omits hing/yogurt/egg. These are formulation differences, not evidence that the recipe method is internally broken; multiple documented formulations exist.
+- The existing 15-minute first marinade is refrigerated, the optional coated-fish rest is refrigerated, and the method specifies a 63°C internal endpoint. No recipe edit is justified by this comparison. Keep the existing variant rather than copying one chef's formula as the only authentic version.
+
+Sources:
+- FSSAI, *Eat Right India Thali*, “Food Vocabulary of Punjab”: https://fssai.gov.in/docs/knowledge-hub/books/Eat-Right-India-Thali-English.pdf
+- Sanjeev Kapoor, “Amritsari Fish”: https://www.sanjeevkapoor.com/Recipe/Amritsari-Fish.html
+- Chef Kunal Kapur, “Amritsari Fish Fry”: https://www.chefkunalkapur.com/recipe/amritsari-fish-fry/
+
+No recipe data, index, image, or image path was changed in this follow-up.
+
 ## Additional corrections committed (2026-12-23)
 
 The following four corrections were made after the initial review notes above:
