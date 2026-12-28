@@ -7,16 +7,15 @@ Validated source commit: `1e8fdbfe7e068c6998fa4784cdae8f52c4bc1177`
 
 ## Local validation
 
-The user pulled the latest `main` commit and ran a fresh local production build from `~/Projects/recipe-cms`.
+The last user-reported local production build was run from `~/Projects/recipe-cms` on the earlier application commit `0a1cd1554cb94a9289b21cd64c6371489e228192`. It passed the checks below, but it predates the later strict manifest-shape validator/test commits. Do not treat the current source commit as locally revalidated until the user pulls current `main` and repeats the sequence in the deployment plan.
 
 - Prisma Client 7.10.1 generation: passed.
 - Generated Prisma whitespace normalization: passed; 16 generated TypeScript files normalized.
 - Cookbook image manifest: generated successfully with 398 images.
 - Next.js production build: passed, including TypeScript and all 16 static pages.
 - Non-production build correctly skipped production database migrations.
-- Final `git status -sb`: `## main...origin/main`.
-- `git diff --check`: no output; no whitespace errors.
-- Repeated build did not dirty the working tree. This confirms the generated Prisma whitespace fix is reproducible.
+- At that earlier checkpoint, `git status -sb` was clean and `git diff --check` had no output.
+- Repeated build did not dirty the working tree at that earlier commit.
 
 ## GitHub Actions
 
@@ -51,4 +50,4 @@ No open GitHub issues were returned for this repository at the time of this chec
 
 ## Current disposition
 
-The current source commit has passed both the user's local reproducible production build and the complete GitHub quality workflow. Application-code validation is complete for this checkpoint. Remaining release decisions are the explicitly reviewed production content-sync approval (with Churros excluded pending an editorial identity decision) and the user's authorization for the single consolidated deployment.
+The current application/test source commit has passed the complete GitHub quality workflow, but the latest strict-manifest changes have not yet been revalidated in the user's local checkout. The earlier local production build applies to commit `0a1cd1554cb94a9289b21cd64c6371489e228192` only. Remaining release gates are: pull current `main` and repeat local validation; separately review and explicitly approve any production content-sync operation (Churros remains excluded pending an editorial identity decision); and obtain the user's authorization for the single consolidated deployment.
