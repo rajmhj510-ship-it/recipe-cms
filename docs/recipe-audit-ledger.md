@@ -1411,3 +1411,15 @@ This completes the inventory of the supplied sync-plan output, not the authoriza
 
 
 Churros identity follow-up: the supplied sync-plan paste began midway through source ID 2001's record, obscuring its database ID. A separate SELECT-only query against the production `main` branch resolved the exact match as database row 776 (`githubId = 2001`, title `Churros`). This was read-only and made no database changes. See the detailed drift audit for the unresolved method-identity decision.
+
+## Post-audit repository cleanup review (2026-12-28)
+
+After the current 365-record editorial and source-to-production drift reviews were closed, the complete recursive Git tree on `main` was inspected before considering deletions.
+
+- Tree inventory: 1,139 entries (1,046 files and 93 directories), including 365 recipe JSON records.
+- No tracked temporary, editor-swap, backup, dump, or obvious generated-log files matched the cleanup scan.
+- The previously requested `public/sw.js` is already absent from the current tree. No tracked `sw.js`, ShareHub, or separate `recipe-cookbook` content path was found.
+- The member-auth page/API stubs were retained: they intentionally return 404 after the product decision to remove public member authentication. Removing them would not provide a clear maintenance benefit and could weaken the explicit disabled-route behavior.
+- Audit batch documents, historical migration/deployment evidence, recipe templates, migrations, generated Prisma client files, and cookbook image assets were retained because they preserve source evidence or are required by the application/workflow.
+
+**Cleanup disposition: no files deleted.** The repository scan did not identify a file that was demonstrably obsolete, unreferenced, and safe to remove. This honors the cleanup request without risking recipe data, generated images, operational history, or intentional 404 routes. Revisit only if a concrete unused-file reference or removal target is established.
