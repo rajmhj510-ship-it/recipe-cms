@@ -1515,3 +1515,6 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 
 - **Indian ID 511 Sambar source check (2026-12-28):** Compared separately cooked toor dal, tamarind/vegetable simmer, freshly roasted spice blend and mustard/curry-leaf/hing tempering with Tarla Dalal, Pankaj Bhadouria and South Indian home-style references. The simpler no-roasted-dal masala is a valid variation; no recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
+
+
+- **Indian ID 455 Medu Vada source check (2026-12-28):** Compared thick aerated urad-dal batter, minimal grinding water, ginger/chilli/curry-leaf seasoning, optional rice flour/onion, wet-hand shaping and medium-temperature deep frying with Ranveer Brar, Tarla Dalal and South Indian food-technology references. No recipe or image change; float test remains explicitly non-conclusive. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
