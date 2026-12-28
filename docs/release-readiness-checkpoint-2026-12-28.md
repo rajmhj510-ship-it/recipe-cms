@@ -20,15 +20,15 @@ The user pulled the latest `main` commit and ran a fresh local production build 
 
 ## GitHub Actions
 
-The earlier full workflow #3476 passed on `0a1cd1554cb94a9289b21cd64c6371489e228192`. After adding the separately guarded production content-sync runner, the corrected current-main commit was validated by:
+The earlier full workflow #3482 passed on `1e8fdbfe7e068c6998fa4784cdae8f52c4bc1177`. The stricter manifest-shape validation and its negative tests were added in subsequent commits and the latest application/test code was validated by:
 
-- Workflow run: [Project quality checks #3482](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52260062255)
-- Run ID: `52260062255`
-- Validated source commit: `1e8fdbfe7e068c6998fa4784cdae8f52c4bc1177`
+- Workflow run: [Project quality checks #3485](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52260617083)
+- Run ID: `52260617083`
+- Validated source commit: `4aba25193cea34c2465f3369436d4b657a7ab309`
 - Conclusion: `success`
-- All 36 substantive steps passed, including dependency audit, auth/security tests, CI database migrations, importer transaction tests, recipe time estimation, source-identity and content-sync tests (including guarded manifest validation), image audits, cookbook/index/editorial validation, lint, typecheck, Next.js production build and social-image smoke test.
+- All 36 substantive steps passed, including strict guarded-manifest validation, dependency audit, auth/security tests, CI database migrations, importer transaction tests, recipe time estimation, source-identity/content-sync tests, image audits, cookbook/index/editorial validation, lint, typecheck, Next.js production build and social-image smoke test.
 
-The first attempt (#3481) exposed a test-fixture issue: the forbidden-slug test used mismatched before/desired field sets, so validation failed before reaching the forbidden-field assertion. The fixture was corrected in `1e8fdbfe7e068c6998fa4784cdae8f52c4bc1177`; the full corrected workflow then passed.
+The earlier #3481 failure was a negative-test fixture issue; it was corrected and later strict-manifest changes were independently covered by run #3485.
 
 No open GitHub issues were returned for this repository at the time of this checkpoint.
 
