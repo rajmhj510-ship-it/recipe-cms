@@ -321,3 +321,22 @@ Sources:
 - Great British Chefs, “Chicken Tikka Masala”: https://www.greatbritishchefs.com/recipes/chicken-tikka-masala-recipe
 
 No recipe JSON, index, image, or image path was changed in this follow-up.
+
+
+## Source-backed technique follow-up — Chicken Biryani (ID 489, 2026-12-28)
+
+Compared the catalogue's chicken-and-rice layering method with Chef Sanjyot Keer's Your Food Lab dum biryani, Swasthi's documented distinction between kacchi and pakki dum methods, Ministry of Curry's sealed-pot dum method, and a culinary-hospitality journal's description of Hyderabadi biryani variants.
+
+- The catalogue follows a pakki-style approach: chicken is marinated and partly cooked first, rice is parboiled separately, then both are layered and finished under sealed dum. This is a recognized method and should not be confused with kacchi biryani, where raw marinated chicken and partially cooked rice cook together during dum.
+- Aged basmati, 30-minute soaking, whole-spice rice water, 70%-cooked grains, fried onions, mint, coriander, saffron milk, ghee, optional kewra/rose water, a sealed pot, low heat and a short rest are all consistent with published dum-biryani methods. Rice parboiling percentages and dum durations vary with the rice and vessel.
+- The chicken is intentionally not fully cooked during the initial masala stage, but the recipe explicitly requires the thickest pieces to reach 74°C/165°F during final dum before serving. This is the correct control point; the estimate is not presented as a substitute for temperature verification.
+- The method uses the same pot for chicken masala and layering, while the rice is boiled separately. It warns not to taste rice after contact with raw-chicken utensils and keeps chicken refrigerated during marination. No unsafe handling instruction was found.
+- The 25–30 minute dum estimate is appropriately conditional on checking both chicken temperature and rice tenderness, with instructions to continue covered if needed. No source-backed defect requiring a recipe edit was found. Preserve the recipe and image.
+
+Sources:
+- Chef Sanjyot Keer / Your Food Lab, “Chicken Dum Biryani”: https://www.youtube.com/watch?v=rtR9T850vfU
+- Swasthi's Recipes, “Chicken Dum Biryani”: https://www.indianhealthyrecipes.com/chicken-dum-biryani/
+- Ministry of Curry, “Chicken Dum Biryani”: https://ministryofcurry.com/chicken-biryani/comment-page-1/
+- Indian Journal of Hospitality Management, “Types of Hyderabadi Chicken Dum Biryani”: https://www.ihmahmedabad.com/downloads/ihmaJournals/2022_vol4_issue1_Dekho%20Apna%20Desh%20Campaign%2C%20IHMA%20Golden%20Jubilee.pdf#page=59
+
+No recipe JSON, index, image, or image path was changed in this follow-up.
