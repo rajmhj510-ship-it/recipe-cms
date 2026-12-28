@@ -1071,3 +1071,8 @@ A source-backed review covered Paneer Shami Kebab, Tomato Shorba, Chicken Shorba
 ## Indian regional identity source review — batch 23 (2026-12-28)
 
 A source-backed review covered Suji Halwa, Churma Ladoo, Rava Coconut Laddu, Poriyal, and Chicken Tandoori (Simple Yogurt Marinade). Suji Halawa's title was standardized to Suji Halwa; Churma Ladoo and Rava Coconut Laddu align with documented Rajasthani and South Indian sweet techniques. Poriyal's unsupported “Michelin-Style” title was replaced with “Restaurant-Style Presentation” and its index synchronized; image path/asset remains unchanged. Chicken Tandoori's marinade/finishing spice quantities were clarified. No image or production data changes were made. See [Indian regional identity source review — batch 23](indian-regional-identity-source-review-batch-23-2026-12-28.md).
+
+
+## Indian regional identity source review — batch 24 (2026-12-28)
+
+A source-backed review covered Tandoori Chicken (Two-Stage Marinade), Fish Curry, Special Masala Fish Curry, Dosa and Bhature. Tandoori Chicken's ¾ tsp second-marinade/¼ tsp finishing chaat-masala quantities are now explicit. Fish Curry remains a broadly described home-style coconut-milk/tomato variant rather than a single regional canonical recipe. Special Masala Fish Curry is now identified as Bengali-inspired based on its mustard oil, panch-phoron-like five-seed tempering, poppy paste and fried-fish method; the Indian index was synchronized. Dosa and Bhature align with documented South Indian fermentation and Punjabi leavened-bread methods. No images or production data changed. See [Indian regional identity source review — batch 24](indian-regional-identity-source-review-batch-24-2026-12-28.md).
