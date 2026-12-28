@@ -1,7 +1,7 @@
 {
   "id": 337,
-  "title": "Lamb Stew Printanière",
-  "description": "A spring-style lamb stew of slowly braised shoulder or neck in white wine and stock, finished with tender seasonal vegetables, parsley, and a light touch of lemon. The vegetables are cooked separately and folded in at the end to retain their colour and texture.",
+  "title": "Navarin d'Agneau Printanier (French Spring Lamb Stew)",
+  "description": "A French navarin d'agneau printanier: lamb shoulder or neck is slowly braised with wine, stock, tomato and bouquet garni, then finished with spring vegetables including new potatoes, carrots, turnips, peas and green beans. This home-style version cooks the vegetables separately and folds them in at the end to preserve colour and texture.",
   "category": "Continental",
   "time": "2 hr 30 min",
   "difficulty": "Medium",
@@ -27,6 +27,7 @@
     {
       "title": "For the Spring Vegetables",
       "items": [
+        "500 g small new potatoes, scrubbed and halved if large",
         "150 g baby carrots, peeled",
         "150 g baby turnips, quartered if large",
         "150 g green peas, fresh or frozen",
@@ -73,7 +74,7 @@
     {
       "title": "Cook the Spring Vegetables",
       "steps": [
-        "While the lamb braises, cook the vegetables separately in lightly salted boiling water until just tender: baby carrots and turnips usually take 5–7 minutes, beans 3–4 minutes, and peas 1–2 minutes.",
+        "While the lamb braises, cook the vegetables separately in lightly salted boiling water until just tender: new potatoes usually take 12–15 minutes, baby carrots and turnips 5–7 minutes, beans 3–4 minutes, and peas 1–2 minutes.",
         "Drain the vegetables and refresh briefly in ice water to preserve their colour. Drain thoroughly.",
         "Cook the pearl onions gently in the butter with a splash of water until tender and lightly glazed."
       ]
