@@ -1461,3 +1461,6 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 
 - **Indian ID 401 Chicken Chettinad regional identity check (2026-12-28):** Confirmed the roasted coriander/cumin/fennel/chilli/pepper and coconut masala paste, curry leaves and bone-in chicken technique against Alfred Prasad, Chef Varun Inamdar and Chettinad-focused references. Current 5–6 peppercorns and 2 tbsp coconut are notably restrained compared with stronger regional formulations; retained as a mild house variation rather than silently changing the recipe. No image or recipe edit. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
+
+
+- **Indian ID 480 Paneer Butter Masala source check (2026-12-28):** Compared the tomato-cashew butter/cream gravy, blended/strained texture, paneer handling and kasuri methi finish with Your Food Lab, Chef Neha Deepak Shah, Dassana's Veg Recipes and Sandhya's Kitchen. The current method is coherent; optional paneer sauté and hot-water softening cover common preparation variations. No recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
