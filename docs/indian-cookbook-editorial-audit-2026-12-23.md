@@ -220,3 +220,21 @@ Sources:
 - Swasthi's Recipes, “Aloo Paratha Recipe”: https://www.indianhealthyrecipes.com/aloo-paratha/
 
 No recipe JSON, index, image, or image path was changed in this follow-up.
+
+
+## Source-backed technique follow-up — Chana Masala (ID 472, 2026-12-28)
+
+Compared the current recipe with Food Network Kitchen's Nidhi Jalan recipe, Dassana's Punjabi-style Chana Masala, and Chef Sanjyot Keer's dhaba-style Chana Masala.
+
+- Overnight-soaked dried kabuli chana, cooking until fully tender, an onion/ginger/garlic/tomato masala, simmering with reserved chickpea liquid, and finishing with tangy amchur or citrus are all supported by the references.
+- Tea and black cardamom both appear in documented chickpea preparations, but they are not interchangeable for the same purpose: tea is used to deepen colour, while black cardamom contributes a smoky, aromatic note.
+- Corrected the ingredient wording to distinguish the optional tea bag (for deeper colour) from optional black cardamom (for aroma). The recipe structure and quantities otherwise remain unchanged.
+- Pressure-cooker timing is intentionally described as variable by chickpea age and cooker; the stovetop method gives a longer fallback. The recipe's slow onion-tomato bhunao and final simmer are consistent with the references.
+- The selected ground-spice blend is one of several valid formulations; other documented versions add anardana, hing, kasuri methi, or whole spices. No need to replace the current blend.
+
+Sources:
+- Food Network Kitchen, Nidhi Jalan, “Chana Masala”: https://www.foodnetwork.com/recipes/food-network-kitchen/chana-masala-9614666
+- Dassana's Veg Recipes, “Chana Masala Recipe (Authentic North Indian Style)”: https://www.vegrecipesofindia.com/chana-masala-recipe/
+- Chef Sanjyot Keer / Your Food Lab, “Dhaba Style Chana Masala”: https://www.youtube.com/watch?v=RXZsDHKlVGw
+
+No image, image path, recipe identity, yield, or cooking sequence was changed.
