@@ -961,3 +961,8 @@ A source-backed review covered Chicken Chettinad, Ven Pongal, Bengali Aloo Chop,
 ## Indian regional identity source review — batch 2 (2026-12-28)
 
 A source-backed review covered Idli, Neer Dosa, Goan Sannas, Masala Dosa, and Chole Bhature. Idli, Neer Dosa, and Masala Dosa were retained; their rice/urad fermentation or thin unfermented rice-batter techniques and accompaniments align with regional references. Goan Sannas were clarified to specify Goan parboiled red rice (ukda) and source-supported Goan curry pairings. Chole Bhature's method was corrected so garam masala and amchur are not wrongly labelled optional. No images or production database records changed; no new recipes were added. See [Indian regional identity source review — batch 2](indian-regional-identity-source-review-batch-2-2026-12-28.md).
+
+
+## Indian regional identity source review — batch 3 (2026-12-28)
+
+A source-backed review covered Ragi Mudde, Kori Gassi, Pork Vindaloo, Kashmiri Rogan Josh (Pandit Style), and Fish Amritsari. Ragi Mudde's misleading “Steam” heading was corrected to “Cook” and its serving suggestions now emphasize Karnataka's saaru/bassaru and sambar. Kori Gassi's description now says “freshly ground coconut-and-spice paste,” reflecting the current method, which roasts the spices but not the coconut. Pork Vindaloo was qualified as a Goan-style home variation and Goan toddy/palm vinegar is now preferred over generic vinegar substitutes; the current onion/tomato version is retained as a regional variation. Rogan Josh and Fish Amritsari required no changes. Two Indian index descriptions were synchronized. No images or production data changed. See [Indian regional identity source review — batch 3](indian-regional-identity-source-review-batch-3-2026-12-28.md).
