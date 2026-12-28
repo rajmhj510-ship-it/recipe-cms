@@ -381,3 +381,25 @@ Visible yield differences that are primarily representation rather than a proven
 The supplied excerpt also shows a final Tibetan Thenthuk record (source ID 208) with no differences.
 
 This run provides direct evidence that the full sync-plan compares ingredients and instruction sections, not just metadata. It also exposes content changes that require recipe-level editorial judgement. It is not approval to import. No production rows, recipe assets, or source JSON files were changed by this run.
+
+
+## Full recipe-JSON review — additional source-content batch (2026-12-28)
+
+The following current-main JSON files were fetched and reviewed directly, including ingredient sections, quantities, instructions, yields, adaptation framing, and food-safety wording. This batch follows the full sync-plan differences supplied by the user. It is a focused review of the listed records, not a claim that every one of the 365 production JSON files has now been compared line-by-line.
+
+| Source ID | Recipe | Review findings | Disposition |
+| ---: | --- | --- | --- |
+| 3001 | Tulumba | Ingredient groups include semolina and cornstarch; the method cooks the flour/semolina panade, incorporates eggs, pipes ridged pieces, fries in stages, and transfers hot pastry to chilled lemon syrup. The title/description accurately frame a home-style variant and explain the hot-pastry/cold-syrup contrast. | No source correction identified in this pass. |
+| 3003 | İskender Kebab | The description explicitly distinguishes the home-style pan-seared meat method from the traditional Bursa vertical-spit preparation. Ingredient groups and steps align with the adaptation framing; the 4-serving label is explicit. | No source correction identified. Keep the adaptation distinction. |
+| 3004 | Adana-Style Lamb Kebab (Home Variation) | The title and description avoid presenting the recipe as the protected Adana kebabı formula. The 700 g lamb plus 100 g tail fat is divided into four kebabs; the method includes chilling, shaping, charcoal grilling and a stated internal-temperature check. | No source correction identified. Preserve the home-variation wording and the 4-kebab yield. |
+| 3006 | Künefe | Ingredients identify fresh unsalted Antakya cheese as traditional and low-moisture mozzarella as a substitute; rosewater is explicitly optional. Instructions consistently treat rosewater as optional and the yield is 6 servings. | No source correction identified. Preserve ingredient distinction and optionality. |
+| 1402 | Malaysian Hokkien Mee (KL-Inspired) | The description distinguishes a lighter home variation from KL-style characteristics and says squid is optional. The ingredient list and method both mark squid optional; pork, prawns, vegetables and sauce are used consistently. Pork and seafood cooking steps include temperature guidance. | No source correction identified. Keep the KL-inspired/lighter-variation framing. |
+| 1403 | Vietnamese Fresh Spring Rolls (Gỏi Cuốn) | The ingredient list includes raw bean sprouts; the method adds a specific raw-sprout food-safety warning for higher-risk diners and offers omission or thorough-cooking alternatives. Cooked shrimp, chilled noodles, assembly and refrigeration guidance are consistent with the recipe. Yield is explicitly 8 rolls, not 8 meal servings. | No source correction identified. Preserve the safety warning and descriptive roll yield. |
+
+### Outstanding method-identity decision: Churros
+
+The production/source comparison shows two materially different dough formulas: the production record is an enriched egg-and-milk choux-style preparation, while the current source JSON describes a traditional flour-and-water preparation. These are distinct recipe methods, not formatting variants. The current source record is internally consistent with its own traditional-style description and method. Do not rewrite it to match production or overwrite production automatically. Keep this as an explicit editorial/catalogue identity decision for the release review.
+
+### Review boundary
+
+This batch made no source JSON edits, production database writes, image changes, or deletions. The sync-plan remains read-only and production import remains disabled. The additional records above passed this focused internal-consistency review; the remaining work is to finish the complete per-record source/production difference inventory and classify each difference before any approved data synchronization.
