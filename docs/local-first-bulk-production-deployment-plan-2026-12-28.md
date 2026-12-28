@@ -90,3 +90,12 @@ The production Vercel alias was inspected again: `https://rcms26.vercel.app` res
 A fresh read-only Neon query against production branch `main` returned the ten candidate/held rows documented in the drift audit, with exact expected `githubId` identity matches. This confirms the prior allowlist target IDs and current yield representations remain present. It does not authorize a write.
 
 The code-only release and production recipe-content update are separate operations. A future code deployment must keep cookbook import disabled. A future content update must be a dedicated, guarded transaction with exact before-state checks, an explicit field allowlist, Churros excluded, and after-state verification. No production write or deployment occurred during this checkpoint.
+
+
+## Guarded recipe-content reconciliation tooling (2026-12-28)
+
+A dedicated manifest-driven runner has been added at `scripts/apply-approved-recipe-content-sync.mjs`, separate from the general importer. It enforces an explicit manifest approval record, exact database/source IDs, exact before-state checks, a strict content-field allowlist, deterministic row locks, a single transaction, post-write verification and full rollback on any mismatch. Without `--apply`, it validates the manifest without connecting to the database; write mode also requires `RECIPE_CONTENT_SYNC_APPROVED=true`.
+
+The validator tests are exposed as `npm run test:approved-recipe-content-sync` and are part of the quality workflow. The GitHub quality run triggered by workflow commit `67966b6e16aba03128c7588235f066ca88468a41` is run #3481 (ID `52259726728`); its result must be checked before considering this implementation validated.
+
+No production manifest has been created or approved. No production database writes or deployments were performed. The runner is infrastructure for a future reviewed operation, not an instruction to apply the nine-record proposal.
