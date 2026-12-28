@@ -492,3 +492,22 @@ Sources:
 - BonG Eats, “Mughlai Chicken Korma”: https://www.bongeats.com/recipe/mughlai-chicken-korma/
 
 No recipe JSON, index, image, or image path was changed.
+
+
+## Source-backed technique follow-up — Chicken Shorba (ID 427, 2026-12-28)
+
+Compared the catalogue's bone-in chicken broth with Sanjeev Kapoor's Chicken Shorba, Nish Kitchen's spiced Chicken Shorba, Murgh Ka Shorba references and additional Indian soup preparations.
+
+- Bone-in chicken, water/broth, onion, ginger, garlic, cumin, pepper, coriander and a bright lemon finish are consistent with published chicken shorba preparations. Tomato and optional green chilli are also used in several home-style versions.
+- The catalogue's method builds flavour by searing the chicken and aromatics first, then simmering in water and shredding the cooked meat back into the broth. Other versions make a separate strained bone stock or use a coriander-herb paste; these are different but compatible shorba approaches.
+- The 6 cups water for 500 g bone-in chicken creates a relatively light broth, consistent with the description's instruction to adjust water for a lighter or more concentrated soup. The recipe does not thicken the soup with flour or dairy, so its clear, light style is distinct from richer restaurant shorba formulations.
+- The simmer is time-estimated but subordinated to a 74°C thickest-piece endpoint and tenderness; chicken is removed only after it is cooked. Cooling enough to handle before shredding and returning to the broth is practical. Lemon is added at the end to preserve brightness.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Sanjeev Kapoor, “Chicken Shorba”: https://www.sanjeevkapoor.com/Recipe/chicken-shorba-8714918
+- Nish Kitchen, “Chicken Shorba | Spiced Chicken Soup”: https://nishkitchen.com/chicken-shorba-spiced-chicken-soup/
+- Tina's Kitchen Diaries, “Chicken Shorba”: https://tinaskitchendiaries.com/chicken-shorba/
+- Hindustan Times, “Murgh Ka Shorba”: https://www.hindustantimes.com/lifestyle/recipe/murgh-ka-shorba-recipe-a-protein-rich-indian-bone-broth-chicken-soup-for-winter-days-101765520444078.html
+
+No recipe JSON, index, image, or image path was changed.
