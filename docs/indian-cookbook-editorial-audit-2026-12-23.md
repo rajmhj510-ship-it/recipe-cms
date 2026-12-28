@@ -1874,3 +1874,65 @@ Sources:
 - Utah State University Extension, “Killer Kidney Beans”: https://extension.usu.edu/nutrition/research/killer-kidney-beans
 
 No recipe JSON, index, image, or image path was changed for these four reviews.
+
+## Regional technique follow-up — Rasam (ID 429, 2026-12-28)
+
+Compared the catalogue's tamarind-tomato-toor-dal rasam with Jeyashri's Kitchen, Kannamma Cooks, Subbus Kitchen, Kunal Kapur and other South Indian rasam methods.
+
+- Tamarind extract, tomato, a small amount of cooked/mashed toor dal, rasam powder, turmeric and a mustard/cumin/chilli/curry-leaf tempering are a standard paruppu/thakkali rasam structure. Optional garlic and a small amount of jaggery are common variations.
+- The catalogue's ¼ cup cooked dal, 3 cups water and 2 tbsp tamarind pulp create a lightly thick, tangy soup; published versions vary in dal and tamarind strength. The instruction to simmer tamarind/tomato first and avoid prolonged boiling after adding dal preserves the light rasam texture.
+- The optional homemade rasam powder is clearly separated from the measured 2 tsp required for the recipe. Its coriander, cumin, pepper, chilli and toor dal profile is a plausible home blend.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Jeyashri's Kitchen, “Tomato Rasam”: https://www.jeyashriskitchen.com/tomato-rasam-recipe/
+- Kannamma Cooks, “Tomato Rasam”: https://www.kannammacooks.com/tomato-rasam/
+- Chef Kunal Kapur, “Rasam”: https://www.chefkunalkapur.com/recipe/rasam/
+- Subbus Kitchen, “Tomato Rasam”: https://www.subbuskitchen.com/tomato-rasam-recipe-thakkali-rasam-recipe/
+
+## Technique and dairy-storage follow-up — Rasmalai (ID 447, 2026-12-28)
+
+Compared the catalogue's fresh chenna discs, light sugar syrup and rabri with Swasthi's Recipes, Madhur Sugar, Nams Corner and established Bengali rasmalai methods.
+
+- Freshly curdled full-fat milk, rinsed and drained moist chenna, kneading until smooth, shaping discs and cooking them in a light sugar syrup are standard rasmalai techniques. One cup sugar to 3½–4 cups water and a covered 12–15-minute cook are supported by published methods.
+- A separate 1 L milk rabri, reduced until creamy but pourable, with cardamom, saffron and nuts is appropriate. The 2 L chenna milk plus 1 L rabri milk gives a generous batch for six servings.
+- The recipe correctly avoids pressing chenna completely dry and warns against over-kneading. It also requires prompt refrigeration and a 2–3-hour chill before service because the finished sweet contains fresh chenna and milk.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Swasthi's Recipes, “Rasmalai”: https://www.indianhealthyrecipes.com/rasmalai-recipe-easy-rasmalai-in-10-mins-diwali-recipes/
+- Madhur Sugar, “Rasmalai”: https://www.madhursugar.com/recipe-detail/rasmalai-8
+- Nams Corner, “Rasmalai Recipe”: https://www.namscorner.com/rasmalai-recipe-how-to-make-rasmalai/
+- Hallmark, “Rasmalai Recipe”: https://corporate.hallmark.com/wp-content/uploads/2021/10/2021_Diwali_RecipeCard.pdf
+
+## Technique and food-storage follow-up — Rava Coconut Laddu (ID 450, 2026-12-28)
+
+Compared the catalogue's milk-bound semolina-coconut laddus with Ammini Aunty's A Pinch of Kerala, Sang's Kitchen, Indian Curry Trail, Aarti Madan and Maharashtrian rava-naral laddoo methods.
+
+- Semolina, fresh coconut, sugar, ghee, cardamom, cashews and raisins are established rava-coconut laddu ingredients. Milk is a recognized binding method in softer household versions; some traditional versions use sugar syrup instead. The catalogue accurately describes its milk-bound version.
+- The 1 cup rava, ¾ cup coconut, ¾ cup sugar and ½ cup milk are within the range of published small-batch recipes. The method roasts the semolina, reduces some moisture from fresh coconut and cooks the milk/sugar mixture only until it binds, rather than making a hard thread syrup.
+- **Food-safety strength:** The recipe identifies fresh coconut and milk as perishable, requires prompt refrigeration and gives a short three-day use window. This is more cautious than shelf-life claims for dry, syrup-bound versions.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Ammini Aunty's A Pinch of Kerala, “Rava Laddu with Coconut”: https://aaapinchofkerala.com/rava-laddu-with-coconut/
+- Sang's Kitchen, “Rava Laddu with Coconut and Milk”: https://sangskitchen.com/rava-laddu/
+- Indian Curry Trail, “Rava Coconut Laddu”: https://indiancurrytrail.com/rava-laddu/
+- Aarti Madan, “Rava Laddu”: https://aartimadan.com/rava-laddu-recipe/
+
+## Technique and ratio follow-up — Rava Kesari (ID 432, 2026-12-28)
+
+Compared the catalogue's saffron-cardamom semolina kesari with Cooking Curries, Chitra's Food Book, ISKCON Desire Tree and other South Indian kesari-bath methods.
+
+- One cup rava to approximately 2½–3 cups hot liquid, sugar added after the semolina has cooked, and ghee incorporated in stages are established kesari techniques. The catalogue's optional milk and separate saffron milk are both clearly distinguished in the ingredient list and method.
+- The 1–1¼ cups sugar and ½ cup ghee make a rich, sweet version; published ratios range from less-sweet ¾-cup sugar/¼-cup ghee to richer 1½-cup sugar/½-cup ghee versions. The current amounts are within that variation.
+- Roasting rava until aromatic without browning, adding hot liquid carefully while stirring, and allowing the mixture to loosen after sugar before thickening again are correct process controls.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Cooking Curries, “Rava Kesari”: https://www.cookingcurries.com/rava-kesari/
+- Chitra's Food Book, “Rava Kesari”: https://chitrasfoodbook.com/rava-kesari-recipe-easy-sweet-recipes/
+- ISKCON Desire Tree, “Rava Kesari”: https://food.iskcondesiretree.com/rava-kesari/
+- Ammini Aunty's A Pinch of Kerala, “Rava Kesari”: https://aaapinchofkerala.com/rava-kesari/
+
+No recipe JSON, index, image, or image path was changed for these four reviews.
