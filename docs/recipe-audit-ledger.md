@@ -1081,3 +1081,8 @@ A source-backed review covered Tandoori Chicken (Two-Stage Marinade), Fish Curry
 ## Indian regional identity source review — batch 25 (2026-12-28)
 
 A source-backed review covered Aloo Paratha, Puri Bhaji, Curd Rice, Tomato Rice and Lemon Rice. Curd Rice now specifies Ponni/short-medium grain as preferred, with basmati as a substitute. Tomato Rice's description now distinguishes its richer restaurant-style basmati pulao method from traditional South Indian thakkali sadam, and the index was synchronized. Lemon Rice water is specified by rice variety (about 1½ cups for aged basmati, up to 2 cups for Sona Masoori). Aloo Paratha and Puri Bhaji align with North Indian breakfast forms. No images or production data changed. See [Indian regional identity source review — batch 25](indian-regional-identity-source-review-batch-25-2026-12-28.md).
+
+
+## Indian regional identity source review — batch 26 (2026-12-28)
+
+The final Indian catalogue source review covered Kashmiri Pulao. Basmati, saffron, ghee, whole spices, nuts, raisins and fresh/dried fruit align with Kashmiri pulao references. The garnish section was renamed from “Traditional Garnish” to “Garnish” and pineapple was labelled an optional restaurant-style variation, while pomegranate and apple remain fresh garnish options. No quantities, cooking method, image or production data changed. This completes the source-backed identity pass across all 126 Indian catalogue recipes, in addition to the 10 Nepali recipes. See [Indian regional identity source review — batch 26](indian-regional-identity-source-review-batch-26-2026-12-28.md).
