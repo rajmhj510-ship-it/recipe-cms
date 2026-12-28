@@ -1,7 +1,7 @@
 {
   "id": 527,
   "title": "Kadai Mushroom",
-  "description": "Kadai Mushroom is a North Indian curry of tender button mushrooms and capsicum simmered in a freshly blended onion-tomato masala with ginger, garlic, chilies and warming spices. Kasuri methi and coriander finish the dish; serve with naan, roti or rice.",
+  "description": "Kadai Mushroom is a North Indian curry of mushrooms and capsicum cooked in an onion-tomato masala and freshly roasted, coarsely ground kadai masala made with coriander seeds, cumin and dried red chilies. Kasuri methi and coriander finish the dish; serve with naan, roti or rice.",
   "category": "Indian",
   "time": "40 min (prep: about 15 min; cooking: about 25 min)",
   "difficulty": "Easy",
@@ -9,29 +9,39 @@
   "image": "/cookbook/images/indian/kadai-mushroom.jpg",
   "ingredients": [
     {
-      "title": "For the Masala Paste",
+      "title": "For the Fresh Kadai Masala",
       "items": [
-        "2 medium onions, roughly chopped",
+        "1 tbsp coriander seeds",
+        "½ tsp cumin seeds",
+        "3–4 dried red chilies, broken (adjust to taste)",
+        "2 cloves",
+        "½-inch cinnamon stick",
+        "1 green cardamom pod",
+        "3–4 black peppercorns"
+      ]
+    },
+    {
+      "title": "For the Onion-Tomato Base",
+      "items": [
+        "2 medium onions, finely chopped",
         "2 medium tomatoes, chopped",
-        "2–3 green chilies",
-        "1-inch ginger piece",
-        "4–5 garlic cloves",
-        "1 tsp red chili powder",
-        "1 tsp coriander powder",
-        "½ tsp turmeric powder",
+        "2–3 green chilies, slit or chopped",
+        "1-inch piece fresh ginger, finely chopped or grated",
+        "4–5 garlic cloves, finely chopped",
+        "¼ tsp turmeric powder",
         "Salt, to taste"
       ]
     },
     {
       "title": "For the Curry",
       "items": [
-        "300–350 g button mushrooms, cleaned & halved",
+        "300–350 g button mushrooms, cleaned and halved or quartered",
         "2–3 tbsp oil (vegetable or mustard)",
-        "1 tsp cumin seeds",
         "1 large onion, finely chopped",
         "1 large capsicum (bell pepper), chopped",
-        "1 tsp garam masala",
+        "½ tsp garam masala",
         "1 tsp dried fenugreek leaves (kasuri methi)",
+        "¼ cup water, or as needed",
         "Fresh coriander leaves, chopped (for garnish)",
         "1 tbsp butter (optional, for a richer finish)"
       ]
@@ -39,34 +49,35 @@
   ],
   "instruction": [
     {
-      "title": "Prepare the Masala Paste",
+      "title": "Prepare the Kadai Masala",
       "steps": [
-        "In a blender, combine onions, tomatoes, green chilies, ginger, garlic, red chili, coriander, turmeric, and salt.",
-        "Blend into a smooth paste and set aside."
+        "Dry roast the coriander seeds, cumin seeds, dried red chilies, cloves, cinnamon, cardamom and black pepper in a dry kadai or pan over low heat for 1–2 minutes, until fragrant. Do not burn them.",
+        "Cool completely, then grind to a coarse or semi-fine powder. Set aside."
       ]
     },
     {
-      "title": "Cook Mushrooms",
+      "title": "Sauté the Mushrooms",
       "steps": [
-        "Heat 2–3 tbsp of the listed oil in a kadai or deep pan over medium-high heat.",
-        "Add cumin seeds and let them splutter.",
-        "Add the chopped onions and sauté until golden brown.",
-        "Add the blended masala paste carefully; it may splutter. Cook over medium heat, stirring regularly, until it thickens and the raw onion and tomato aroma fades, about 8–10 minutes."
+        "Clean the mushrooms and halve or quarter them, keeping the pieces fairly large because they shrink as they cook.",
+        "Heat about 1 tsp of the listed oil in a kadai over medium-high heat. Sauté the mushrooms in batches until their released moisture evaporates and the edges begin to brown. Remove and set aside."
       ]
     },
     {
-      "title": "Combine Mushrooms and Vegetables",
+      "title": "Build the Onion-Tomato Masala",
       "steps": [
-        "Add mushrooms and capsicum to the masala.",
-        "Cook for about 5–7 minutes, stirring occasionally, until the mushrooms release moisture and become tender. Avoid overcooking them until limp.",
-        "Add garam masala and crushed kasuri methi. Stir in the optional butter, if using. Adjust salt and chili as needed."
+        "Add the remaining listed oil to the same kadai. Add the finely chopped onion and sauté until light golden.",
+        "Add the ginger, garlic and green chilies; cook until fragrant.",
+        "Add the tomatoes, turmeric and salt. Cook, stirring regularly, until the tomatoes soften and the masala thickens and begins to release oil.",
+        "Stir in about two-thirds of the freshly ground kadai masala and cook for 30–60 seconds."
       ]
     },
     {
-      "title": "Finishing Touch",
+      "title": "Finish the Curry",
       "steps": [
-        "Garnish with fresh coriander.",
-        "Serve hot in a kadai or serving bowl with naan, roti, or steamed rice."
+        "Add the capsicum and stir-fry for 3–4 minutes, keeping it slightly crisp.",
+        "Return the sautéed mushrooms to the kadai. Add the water as needed and simmer for 2–3 minutes so the mushrooms absorb the masala.",
+        "Add the remaining kadai masala, garam masala and crushed kasuri methi. Stir in the optional butter, if using. Adjust salt and consistency.",
+        "Garnish with fresh coriander and serve hot with naan, roti, paratha or steamed rice."
       ]
     }
   ],
