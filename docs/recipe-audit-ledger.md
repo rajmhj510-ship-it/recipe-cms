@@ -1209,3 +1209,8 @@ A source-backed review covered Entomatado de Pollo, Salsa Roja, Salsa Verde, Cor
 ## Mexican regional identity source review — batch 2 (2026-12-28)
 
 A source-backed review covered Chicken Enchiladas, Chicken Fajitas, Chicken Quesadillas, Chicken Tacos and Chimichangas. Chicken Fajitas are correctly labelled Tex-Mex with Mexican ranch-worker roots. Chicken Quesadillas are now qualified as a Northern Mexican/Tex-Mex flour-tortilla restaurant style rather than a universal Mexican form; chicken increased to 600 g for 4 servings. Chicken Tacos increased to 600 g for 4 servings. Chimichangas are now identified as a Southwestern/Tex-Mex deep-fried burrito with disputed Arizona/Southwest origin, and cooked meat filling increased to 500 g for 4 large parcels. Enchiladas remain a source-consistent rolled corn-tortilla/chile-sauce preparation. No images or production data changed. See [Mexican regional identity source review — batch 2](mexican-regional-identity-source-review-batch-2-2026-12-28.md).
+
+
+## Mexican regional identity source review — batch 3 (nachos and totopos) (2026-12-28)
+
+A source-backed review covered Classic Loaded Nachos, Vegetarian Loaded Nachos, Nachos with Roasted Corn Salsa, Nachos with Roasted Tomato Salsa Roja and Homemade Tortilla Chips. The four loaded nachos descriptions now distinguish the Piedras Negras, Coahuila origin of the original cheese-and-jalapeño snack from later U.S./Tex-Mex loaded restaurant/party variations. Homemade Tortilla Chips are correctly identified as Mexican totopos. No images or production data changed. See [Mexican regional identity source review — batch 3](mexican-regional-identity-source-review-batch-3-2026-12-28.md).
