@@ -1479,3 +1479,6 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 
 - **Indian ID 484 Chicken Shahi Korma source check (2026-12-28):** Compared yogurt-marinated bone-in chicken, browned onion, cashew/melon-seed paste, cream, whole spices, saffron and rose water with Sanjeev Kapoor, Swasthi's Recipes, Kaiser Lashkari's restaurant recipe and BonG Eats. Nut choices and onion-paste sequencing vary; current Mughlai-style method is coherent and checks chicken to 74°C. No recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
+
+
+- **Indian ID 427 Chicken Shorba source check (2026-12-28):** Compared the bone-in chicken broth, onion/ginger/garlic, cumin/pepper, coriander and lemon finish with Sanjeev Kapoor, Nish Kitchen and other Murgh Shorba references. The catalogue's sear-then-simmer/shred method is a valid light-broth variation; 74°C chicken endpoint is explicit. No recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
