@@ -110,6 +110,20 @@ The following four Nepali records were opened and checked directly in the curren
 
 No source recipe was changed and no production data was written during this review.
 
+## Indian cuisine yield-candidate review — batch 1
+
+Five high-impact Indian candidates were opened at the full recipe-JSON level. Ingredients and method steps were checked against the source-index yield and time labels. The production values below come from the existing 39-row drift table; source values come from the current recipe JSON/index records.
+
+| Source ID | Recipe | Source evidence | Assessment |
+| ---: | --- | --- | --- |
+| 506 | Dosa | The batter uses 4 cups combined rice, 1 cup urad dal, chana dal and poha; the index says about 20–24 medium dosas. The method includes 4–6 hours soaking and 8–12 hours fermentation. | The source's 20–24 dosa count and 14–18-hour elapsed-time label are internally consistent. Production's 10–12 dosas is a substantive yield mismatch; do not infer a new count from batter volume alone. |
+| 488 | Hyderabadi Dum Biryani (Chicken) | The JSON specifies 1 kg chicken and 2 cups basmati rice, with a 2-hour-or-overnight marinade and staged cooking. The index says 4 servings. | Source quantity/time guidance is internally coherent. Production's 4–5 servings is a modest difference requiring editorial choice, not a clear source error. |
+| 524 | Restaurant-Style Mushroom Masala with Matar | The recipe uses 200 g mushrooms and ½ cup peas with a 30-minute method; source yield is 3–4 servings. | Production's 6 servings is not supported by the source's stated yield. Keep the 3–4-serving source value as the review reference. |
+| 493 | Pork Vindaloo | The JSON uses 1 kg pork and states 5–6 servings; the method includes at least 4 hours marination and 60–90 minutes gentle cooking. | The source's 5–6 servings and prep/cook time are internally consistent. Production's 4–6 servings is a range mismatch; review before any write. |
+| 430 | Pani Puri (Golgappa) | The source yield is 4 servings (about 20–24 puris). The dough is rolled into small 3–4 cm rounds and the finished puris are filled immediately before serving. | Keep the piece count alongside servings. Do not collapse 20–24 puris into a numeric 20–24 serving count. The recipe time includes dough resting, frying and chutney/filling preparation. |
+
+No source recipe or production row was changed in this batch. These findings are evidence for the controlled content-sync review, not authorization to synchronize the production database.
+
 ### Yield/serving differences
 
 The source and database differ in 151 parsed yield-field comparisons. Normalizing straightforward numeric labels such as `4 servings` distinguishes **112 representation-only differences** from **39 remaining review candidates**. The latter bucket includes true quantity/count differences as well as cases where one side adds context or piece-count detail; it is not a claim that all 39 are incorrect.
