@@ -342,3 +342,42 @@ A separate read-only structural check was run against the current production Neo
 This confirms that every production recipe has at least one populated ingredient section and instruction section, with no empty sections or duplicate item/step ordering positions detected by these checks. It does **not** establish that the production ingredient text, section titles, or instruction wording matches the current source JSON; the exact-ID full-content comparison remains outstanding. No data was changed.
 
 The repository sync-plan test currently exercises field-level ingredient and instruction differences, section ordering, exact-ID matching, duplicate IDs, and safety exclusions. It does not replace running the plan against the complete production dataset.
+
+
+## Full production sync-plan run — additional content-drift evidence (2026-12-28)
+
+The user successfully ran `npm run cookbook:sync-plan -- --json` from `~/Projects/recipe-cms` against the production read-only database configuration. The supplied output confirms the safety block: `writesPerformed: false`, `automaticApply: false`, exact `githubId` matching, and manual review required for unlinked rows and identity conflicts. The output reports empty arrays for `missingDatabase`, `unmatchedDatabase`, `unlinkedDatabase`, `unlinkedSlugCandidates`, `ambiguousUnlinkedDatabase`, and `identityConflicts`.
+
+The supplied output excerpt begins partway through a record, so the Churros record's database ID, source ID, and path are not visible in the captured text. Its visible differences are nevertheless significant and must not be auto-applied:
+
+- Production currently describes and implements an egg-enriched choux-style dough with milk, butter, oil, sugar, eggs, vanilla and optional orange zest; the current source describes traditional flour-and-water dough with salt only.
+- Production ingredient groups include a richer cinnamon-sugar coating and the same chocolate sauce; the source has a simpler sugar coating and the same chocolate sauce.
+- Production instructions include stovetop dough drying, egg incorporation, and restaurant-style finishing; the source method is a simple flour-and-water dough, piping, frying, coating and serving.
+- Production chef tips reinforce the choux-style method; source tips explicitly state that traditional Spanish churros do not need eggs or milk.
+
+This is a recipe-method identity divergence, not cosmetic wording drift. Preserve it as a high-priority editorial decision; do not synchronize either version over the other until the intended catalogue recipe is confirmed.
+
+Other visible source-content differences in the supplied excerpt:
+
+| Recipe | Visible production/source difference | Review disposition |
+| --- | --- | --- |
+| Tulumba (source ID 3001) | Description differs in framing and method detail; source explicitly describes semolina/starch variation and hot-pastry/cold-syrup contrast. | Editorial description review; no automatic overwrite. |
+| İskender Kebab (source ID 3003) | Source clarifies this is a home-style adaptation and distinguishes it from the traditional vertical-spit Bursa method. | Prefer transparent adaptation framing after editorial review. |
+| Adana-style Lamb Kebab (source ID 3004) | Source title and description clarify this is a home variation, not the protected Adana kebabı formula. | Important regional-authenticity clarification; review title/description together. |
+| Pistachio Baklava (source ID 3005) | Source clarifies ready-made filo is a home shortcut and rosewater is optional, not required for Antep Baklava. Ingredient and instruction differences are limited to those clarifications. | Preserve optionality and home-adaptation context; no quantity change shown. |
+| Künefe (source ID 3006) | Source distinguishes traditional fresh unsalted Antakya künefe cheese from low-moisture mozzarella as a substitute, and marks rosewater optional. | Ingredient choice and optionality clarification; review before sync. |
+| Malaysian Hokkien Mee (source ID 1402) | Source clarifies KL-inspired home-style preparation, describes the lighter variation, and marks squid optional. | Editorial accuracy review; do not overwrite blindly. |
+| Vietnamese Fresh Spring Rolls (source ID 1403) | Source adds a raw-sprout food-safety warning and vulnerable-diner advice that are absent from production instructions. | Safety-relevant source improvement; review for a narrowly scoped production update if/when a separately approved sync is prepared. |
+
+Visible yield differences that are primarily representation rather than a proven quantity change:
+
+- Hünkar Beğendi (source ID 3002): production has `yieldLabel: "4 servings"` and null numeric servings; source has numeric servings 4 and no yield label.
+- İskender Kebab (source ID 3003): same 4-serving representation difference.
+- Künefe (source ID 3006): production has `yieldLabel: "6 servings"` and null numeric servings; source has numeric servings 6 and no yield label.
+- Baked Macaroni and Cheese (source ID 1401): production label `"4–6"`; source label `"4–6 servings"`.
+- Malaysian Hokkien Mee (source ID 1402): production has `"2 servings"` as a label and null numeric servings; source has numeric servings 2.
+- Vietnamese Fresh Spring Rolls (source ID 1403): production has numeric servings 8; source has descriptive yield `"8 rolls"`. Preserve the unit “rolls”; do not silently treat eight rolls as eight full meal servings.
+
+The supplied excerpt also shows a final Tibetan Thenthuk record (source ID 208) with no differences.
+
+This run provides direct evidence that the full sync-plan compares ingredients and instruction sections, not just metadata. It also exposes content changes that require recipe-level editorial judgement. It is not approval to import. No production rows, recipe assets, or source JSON files were changed by this run.
