@@ -672,3 +672,10 @@ Sources:
 - Chef Kunal Kapur, “Amritsari Pindi Chole”: https://www.youtube.com/watch?v=j-ucNH4rGC0
 
 No index, image, or image path was changed.
+
+
+## Food-safety follow-up — Masala Dosa (ID 505, 2026-12-28)
+
+Extended the batter-handling correction to the Masala Dosa record after reviewing its separate batter method. The prior recipe specified a 4–6 hour rice/dal soak without a temperature control and added salt only after fermentation. It now follows the BC Centre for Disease Control / Public Health Ontario fermented-food guidance: use fresh potable water, refrigerate soaking longer than four hours at 4°C or below (room-temperature soaking maximum four hours), add salt before fermentation, and refrigerate fermented batter promptly if it will not be cooked within 24 hours (use within 5–7 days at 4°C or below). The dosa cooking instruction now includes the 74°C for 15 seconds food-safety endpoint. Potato filling, batter ratios, yield and image remain unchanged.
+
+Source: BC Centre for Disease Control / Public Health Ontario, *Safety of Fermented Foods — Section 3.4 Dosa & Idli* (updated December 2024): https://www.bccdc.ca/resource-gallery/Documents/Educational%20Materials/EH/FPS/Food/Fermented/Fermented%20Foods%20Guideline%20-%203.4%20Dosa%20and%20Idli.pdf
