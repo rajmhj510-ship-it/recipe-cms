@@ -218,6 +218,13 @@ async function replaceSections(client, databaseId, sections, table, childTable, 
   }
 }
 
+export function hasSectionOnlyChanges(entry) {
+  const hasSectionChanges = Object.hasOwn(entry.desired, "ingredientSections")
+    || Object.hasOwn(entry.desired, "instructionSections");
+  const hasRecipeColumnChanges = Object.keys(entry.desired).some((field) => RECIPE_COLUMNS.has(field));
+  return hasSectionChanges && !hasRecipeColumnChanges;
+}
+
 async function applyEntry(client, entry) {
   const columns = Object.keys(entry.desired).filter((field) => RECIPE_COLUMNS.has(field));
   if (columns.length) {
@@ -246,6 +253,12 @@ async function applyEntry(client, entry) {
   if (Object.hasOwn(entry.desired, "instructionSections")) {
     await replaceSections(client, entry.databaseId, entry.desired.instructionSections,
       "InstructionSection", "InstructionStep", "steps");
+  }
+  if (hasSectionOnlyChanges(entry)) {
+    await client.query(
+      'UPDATE public."Recipe" SET "updatedAt" = NOW() WHERE id = $1',
+      [entry.databaseId],
+    );
   }
 }
 
