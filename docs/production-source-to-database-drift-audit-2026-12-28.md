@@ -110,6 +110,20 @@ The following four Nepali records were opened and checked directly in the curren
 
 No source recipe was changed and no production data was written during this review.
 
+## Arabic cuisine yield-candidate review
+
+All five Arabic candidates were checked against their full recipe JSON, including quantities, yield labels and method steps.
+
+| Source ID | Recipe | Source JSON evidence | Assessment |
+| ---: | --- | --- | --- |
+| 115 | Chicken Kabsa | One 1.5–2 kg chicken and 2 cups basmati rice; source yield 6 servings. Method marinates, poaches and roasts the chicken, then cooks rice in reserved stock. | Production's 8 versus source 6 is a meaningful serving-range mismatch; the source recipe's 6-serving label is the review reference. |
+| 110 | Khubz (Arabic Flatbread) | 500 g bread flour; method divides dough into 8 equal balls and explicitly makes 8 flatbreads. | Production's bare 8 loses the flatbread unit. This is not 8 servings. |
+| 119 | Kofta | 500 g minced lamb (or lamb/beef mix); source yield 3 servings. | Production's 4 versus source 3 is a substantive yield difference. The 500 g meat quantity supports reviewing the source's 3-serving label, but do not infer a correction from quantity alone. |
+| 116 | Maklouba | 1.5 kg lamb or bone-in chicken, 3 cups rice and vegetables; source yield 8 servings. Method explicitly allows either meat version. | Production and source both say 8 servings; no yield drift remains for this candidate. |
+| 118 | Mandi | 1.5–2 kg chicken or lamb and 3 cups basmati rice; source yield 6–8 servings. The time label distinguishes chicken and lamb. | Production and source both say 6–8 servings; retain the source's meat-dependent time label. |
+
+No recipe or production row was changed in this batch.
+
 ## Indian cuisine yield-candidate review — batch 5
 
 The final two Indian records in the current 39-row candidate set were checked at full JSON level.
