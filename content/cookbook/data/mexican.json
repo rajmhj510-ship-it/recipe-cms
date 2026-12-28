@@ -93,7 +93,7 @@
     "category": "Mexican",
     "file": "data/mexican/nachos-with-roasted-tomato-salsa.json",
     "image": "/cookbook/images/mexican/nachos-with-roasted-tomato-salsa.jpg",
-    "description": "Crisp tortilla chips are baked with melted Oaxaca and Monterey Jack, then topped with a smoky roasted tomato salsa, black beans, jalapeños, and fresh cilantro. Serve immediately with crema or guacamole for a simple shareable snack.",
+    "description": "A modern loaded-nachos variation using Mexican totopos, melted cheese, black beans and roasted tomato salsa roja. The original Piedras Negras nachos were simpler chips with melted cheese and pickled jalapeños; this shareable version adds beans, salsa and fresh toppings.",
     "time": "30 min",
     "difficulty": "Easy",
     "servings": "4–6 appetizer servings"
@@ -104,7 +104,7 @@
     "category": "Mexican",
     "file": "data/mexican/classic-loaded-nachos.json",
     "image": "/cookbook/images/mexican/classic-loaded-nachos.jpg",
-    "description": "Crisp tortilla chips are layered with seasoned ground beef, black beans, and melting cheddar and Monterey Jack, then finished with fresh tomato, jalapeño, avocado, cilantro, and crema. Build the nachos in layers so every chip gets toppings.",
+    "description": "Modern loaded nachos built on Mexican totopos and inspired by the original Piedras Negras snack. This later U.S./Tex-Mex restaurant-style version adds seasoned ground beef, black beans, cheddar and Monterey Jack, then fresh tomato, jalapeño, avocado, cilantro and crema.",
     "time": "35 min",
     "difficulty": "Easy",
     "servings": "4–6 appetizer servings or 2–3 main-course servings"
@@ -115,7 +115,7 @@
     "category": "Mexican",
     "file": "data/mexican/fully-loaded-nachos.json",
     "image": "/cookbook/images/mexican/loaded-nachos.jpg",
-    "description": "Crisp tortilla chips are layered with black beans, refried beans, sweet corn, peppers, and melted cheddar and Monterey Jack, then finished with salsa, avocado, jalapeños, and crema. This hearty meat-free version is ideal for sharing.",
+    "description": "A vegetarian loaded-nachos variation built on Mexican totopos. Black beans, refried beans, corn, peppers and melted cheddar/Monterey Jack make this a modern U.S./Tex-Mex restaurant-style expansion of the simpler original nachos; finish with salsa, avocado, jalapeños and crema.",
     "time": "30 min",
     "difficulty": "Easy",
     "servings": "4–6 appetizer servings or 2–3 main-course servings"
@@ -126,7 +126,7 @@
     "category": "Mexican",
     "file": "data/mexican/nachos-with-corn-salsa.json",
     "image": "/cookbook/images/mexican/nachos-with-corn-salsa.jpg",
-    "description": "Crisp tortilla chips are topped with melted Oaxaca, Monterey Jack, and cheddar, then finished with a bright roasted-corn salsa of bell pepper, red onion, jalapeño, lime, and cilantro. This meat-free version is best served straight from the oven.",
+    "description": "A modern Mexican-American party-style nacho variation: corn tortilla chips are baked with melting cheese and topped with roasted corn salsa, bell pepper, onion, jalapeño, lime and cilantro. It builds on the original Piedras Negras nacho idea with a later fresh-salsa topping.",
     "time": "30 min",
     "difficulty": "Easy",
     "servings": "4–6 appetizer servings"
