@@ -1343,3 +1343,8 @@ The final single-recipe cuisine review covered Baked Macaroni and Cheese. Its Am
 ## Continental culinary-method source review — batch 6 (five cream and purée soups) (2026-12-28)
 
 A source-backed technique review covered Cream of Green Peas, Cream of Mushroom, Cream of Spinach, Cream of Tomato and Creamy Cauliflower soups. All five follow sound cream/purée soup methods: controlled vegetable cooking, puréeing, optional straining and dairy finishing without boiling. Spinach blanching and the tomato soup's pale roux are supported by professional culinary references. No recipe/index edits were justified; no images or production data changed. See [Continental culinary-method source review — batch 6](continental-culinary-method-source-review-batch-6-2026-12-28.md).
+
+
+## Continental regional identity source review — batch 7 (egg dishes, espagnole and British fish fingers) (2026-12-28)
+
+A source-backed review covered Crispy Chicken Strips with Garlic-Herb Aioli, Egg Mayonnaise, Eggs Benedict, Espagnole Sauce and Fish Fingers. Eggs Benedict's competing New York origin stories remain qualified; fish fingers are correctly identified as a British convenience-food form introduced in 1955, with this recipe a fresh-fish home version. Espagnole's description now identifies the current preparation as a simplified home-scale version of the classical French brown mother sauce. The aioli-style mayonnaise terminology and egg safety controls were retained. No images or production data changed. See [Continental regional identity source review — batch 7](continental-regional-identity-source-review-batch-7-2026-12-28.md).
