@@ -127,6 +127,9 @@ jobs:
         if: always()
         run: npm run cookbook:audit-editorial
 
+      - name: Test editorial audit cross-section duplicate detection
+        run: npm run test:cookbook-editorial-audit
+
       - name: Test cookbook validator failure cases
         run: node scripts/test-validate-cookbook.mjs
 
