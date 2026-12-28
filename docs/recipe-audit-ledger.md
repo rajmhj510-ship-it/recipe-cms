@@ -1328,3 +1328,8 @@ The final Indo-Chinese source-review batch covered Butter Garlic Chicken, Chicke
 - Source-backed reviews are recorded in cuisine/batch documents and consolidated in [Recipe Catalogue Regional Identity Review Index](recipe-regional-identity-review-index-2026-12-28.md).
 - The pass distinguishes traditional regional dishes from modern restaurant versions, diaspora adaptations, fusion dishes and recipes with disputed origins. It is an editorial/source review, not a claim that all 365 recipes were physically retested.
 - No new recipes were added, no generated cookbook images were replaced or deleted, and no production database records were changed.
+
+
+## Continental regional identity source review — batch 5 (pain perdu, American sandwiches and poaching liquid) (2026-12-28)
+
+A source-backed review covered Classic French Toast (Pain Perdu), Classic Hamburger, Club Sandwich, Cornflakes-Coated Chicken and Court Bouillon. Their current descriptions already distinguish the French stale-bread preparation, American burger and club sandwich histories, modern American cornflake-crusted chicken, and French fish-poaching liquid. The club sandwich's disputed origin and later triple-decker form are accurately qualified. No recipe/index edits were justified; no images or production data changed. See [Continental regional identity source review — batch 5](continental-regional-identity-source-review-batch-5-2026-12-28.md).
