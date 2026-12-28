@@ -717,3 +717,21 @@ Sources:
 - Bharathidasan University, “Pulse Based Fermented Foods,” Vadai: https://www.bdu.ac.in/schools/biotechnology-and-genetic-engineering/biotechnology/sekardb/pdf/food/3.pdf
 
 No recipe JSON, index, image, or image path was changed.
+
+
+## Source-backed technique follow-up — Aloo Gobi (ID 477, 2026-12-28)
+
+Compared the catalogue's onion-tomato Aloo Gobi with Cook With Manali, Vahchef, Chef Sanjyot Keer's homestyle version, Hebbars Kitchen and additional North Indian preparations.
+
+- Potato and cauliflower are cut into bite-sized pieces, seasoned with cumin, turmeric, coriander and chilli, then cooked until the potatoes are fully tender while the cauliflower retains shape. This is the core of Aloo Gobi across the references.
+- Onion-tomato masala is a documented restaurant/home-style variation; other versions omit onion/garlic/tomato or cook the vegetables directly with dry spices. The catalogue's North Indian masala version is internally consistent.
+- The optional parboil step is sensible: cauliflower is blanched briefly and potatoes are parboiled separately for longer because they need more time. The recipe then gives the vegetables a head start and uses a small measured amount of water to finish them covered; this is compatible with dry-sabzi methods that use steam to cook through.
+- The 1-inch potato cubes and medium cauliflower florets, gentle stirring and final garam masala addition support even cooking without breaking the florets. No source-backed defect requiring a recipe edit was found.
+- No recipe JSON, index, image, or image path was changed.
+
+Sources:
+- Cook With Manali, “Aloo Gobi”: https://www.cookwithmanali.com/aloo-gobi/
+- Vahchef, “Aloo Gobi”: https://www.youtube.com/watch?v=IQ7jerp2S80
+- Chef Sanjyot Keer / Your Food Lab, “Homestyle Aloo Gobi”: https://www.youtube.com/watch?v=lqcAEuwtm0A
+- Hebbars Kitchen, “Aloo Gobi Dry”: https://hebbarskitchen.com/aloo-gobi-dry-recipe-aloo-gobhi-ki-sabji/
+- British Dietetic Association, “Aloo Gobi”: https://www.bda.uk.com/static/a3ed6145-5f4c-44f1-aea04949bc61318b/BDA303AlooGobi.pdf
