@@ -1006,3 +1006,8 @@ A source-backed review covered Gulab Jamun, Gajar Ka Halwa, Kheer, Shahi Tukda, 
 ## Indian regional identity source review — batch 11 (mithai) (2026-12-28)
 
 A source-backed review covered Peda, Badam Barfi, Doodh Barfi, Kaju Katli, and Kalakand. Peda is clearly a modern milk-powder/condensed-milk shortcut rather than traditional khoya-based Mathura peda; Kalakand is a paneer/condensed-milk home-style variant. Both are described accurately as written. Badam Barfi, Doodh Barfi and Kaju Katli align with their documented milk/almond/cashew confection techniques. No recipe or index changes were justified; no images or production data changed. See [Indian regional identity source review — batch 11](indian-regional-identity-source-review-batch-11-2026-12-28.md).
+
+
+## Indian regional identity source review — batch 12 (chutneys and salads) (2026-12-28)
+
+A source-backed review covered Mint Chutney, Dhaniya Chutney, Tomato Chutney, Kachumber Salad, and Mixed Vegetable Salad. The herb chutneys match common mint/coriander preparations; tomato chutney is retained as one of several South Indian cooked variations; kachumber and mixed salad match raw chopped vegetable side-dish patterns. Their descriptions and methods were retained. No images or production data changed. See [Indian regional identity source review — batch 12](indian-regional-identity-source-review-batch-12-2026-12-28.md).
