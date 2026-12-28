@@ -1204,3 +1204,8 @@ A source-backed review covered Adana Kebab, Pistachio Baklava, Hünkar Beğendi,
 ## Mexican regional identity source review — batch 1 (2026-12-28)
 
 A source-backed review covered Entomatado de Pollo, Salsa Roja, Salsa Verde, Corn Tortillas and Flour Tortillas. Entomatado de Pollo is now identified as a roasted-tomato/poblano home variation within a broader Mexican dish family. Flour Tortillas are identified as Northern Mexican-style, with baking powder optional. Salsa Roja and Salsa Verde reflect documented Mexican regional/home variations; corn tortillas correctly use nixtamalized masa harina. No images or production data changed. See [Mexican regional identity source review — batch 1](mexican-regional-identity-source-review-batch-1-2026-12-28.md).
+
+
+## Mexican regional identity source review — batch 2 (2026-12-28)
+
+A source-backed review covered Chicken Enchiladas, Chicken Fajitas, Chicken Quesadillas, Chicken Tacos and Chimichangas. Chicken Fajitas are correctly labelled Tex-Mex with Mexican ranch-worker roots. Chicken Quesadillas are now qualified as a Northern Mexican/Tex-Mex flour-tortilla restaurant style rather than a universal Mexican form; chicken increased to 600 g for 4 servings. Chicken Tacos increased to 600 g for 4 servings. Chimichangas are now identified as a Southwestern/Tex-Mex deep-fried burrito with disputed Arizona/Southwest origin, and cooked meat filling increased to 500 g for 4 large parcels. Enchiladas remain a source-consistent rolled corn-tortilla/chile-sauce preparation. No images or production data changed. See [Mexican regional identity source review — batch 2](mexican-regional-identity-source-review-batch-2-2026-12-28.md).
