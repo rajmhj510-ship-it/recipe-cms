@@ -3,7 +3,7 @@
 Date: 2026-12-28  
 Repository: `rajmhj510-ship-it/recipe-cms`  
 Branch: `main`  
-Validated source commit: `0a1cd1554cb94a9289b21cd64c6371489e228192`
+Validated source commit: `1e8fdbfe7e068c6998fa4784cdae8f52c4bc1177`
 
 ## Local validation
 
@@ -20,12 +20,15 @@ The user pulled the latest `main` commit and ran a fresh local production build 
 
 ## GitHub Actions
 
-The push workflow for commit `0a1cd1554cb94a9289b21cd64c6371489e228192` completed successfully:
+The earlier full workflow #3476 passed on `0a1cd1554cb94a9289b21cd64c6371489e228192`. After adding the separately guarded production content-sync runner, the corrected current-main commit was validated by:
 
-- Workflow run: [Project quality checks #3476](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52258818900)
-- Run ID: `52258818900`
+- Workflow run: [Project quality checks #3482](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52260062255)
+- Run ID: `52260062255`
+- Validated source commit: `1e8fdbfe7e068c6998fa4784cdae8f52c4bc1177`
 - Conclusion: `success`
-- All 35 substantive steps passed, including dependency audit, auth/security tests, CI database migrations, importer transaction tests, source-identity and content-sync tests, image audits, cookbook/index/editorial validation, lint, typecheck, Next.js build and social-image smoke test.
+- All 36 substantive steps passed, including dependency audit, auth/security tests, CI database migrations, importer transaction tests, recipe time estimation, source-identity and content-sync tests (including guarded manifest validation), image audits, cookbook/index/editorial validation, lint, typecheck, Next.js production build and social-image smoke test.
+
+The first attempt (#3481) exposed a test-fixture issue: the forbidden-slug test used mismatched before/desired field sets, so validation failed before reaching the forbidden-field assertion. The fixture was corrected in `1e8fdbfe7e068c6998fa4784cdae8f52c4bc1177`; the full corrected workflow then passed.
 
 No open GitHub issues were returned for this repository at the time of this checkpoint.
 
