@@ -972,3 +972,21 @@ Sources:
 - Goan Association of Victoria, “Goan Cooking Recipe Book”: https://www.goav.org.au/documents/Goan%20Cooking%20Recipe%20Book-%202010.pdf
 
 No recipe JSON, index, image, or image path was changed for these reviews.
+
+
+## Source-backed technique follow-up — Bhature (ID 507, 2026-12-28)
+
+Compared the catalogue's no-yeast Punjabi bhature with WhiskAffair, Cook With Manali, Dassana's Veg Recipes, Hebbars Kitchen and other Punjabi home methods.
+
+- Maida, a little semolina, yogurt, sugar, salt, baking powder and baking soda are established ingredients for a no-yeast bhatura dough. Ratios of yogurt and water vary considerably; the catalogue's ¼ cup yogurt plus approximately ½ cup warm water for 2 cups flour is plausible and explicitly adjustable by feel.
+- A soft, slightly sticky dough, covered 2-hour rest, division into 8–10 portions, rolling and deep-frying with gentle spoon pressure to encourage puffing are all consistent with documented methods. Some sources rest for 30–45 minutes, while others use 2–6 hours or overnight; the catalogue's 2-hour rest is within the range.
+- The recipe correctly distinguishes resting from proofing: with chemical leavening and yogurt, the dough need not double. It also cautions against treating visible rise as a requirement. This is technically helpful.
+- The oil test and batch temperature adjustments are practical; the instruction to avoid smoking oil and to turn the bhatura after puffing helps prevent burning. No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- WhiskAffair, “Bhatura Recipe”: https://www.whiskaffair.com/bhatura-recipe/
+- Cook With Manali, “How to make Bhatura”: https://www.cookwithmanali.com/how-to-make-bhatura/
+- Dassana's Veg Recipes, “Bhatura Recipe (Easy Bhature)”: https://www.vegrecipesofindia.com/bhatura-recipe-bhature-bhatura/
+- Hebbars Kitchen, “Punjabi Bhatura”: https://hebbarskitchen.com/bhatura-bhature-recipe-restaurant-style/
+
+No recipe JSON, index, image, or image path was changed.
