@@ -1995,3 +1995,61 @@ Sources:
 - Subbus Kitchen, “Shahi Tukda”: https://www.subbuskitchen.com/shahi-tukda-recipe/
 
 No recipe JSON, index, image, or image path was changed for these four reviews.
+
+## Technique and regional follow-up — Samosa (ID 410, 2026-12-28)
+
+Compared the catalogue's Punjabi-style potato-pea samosa with Chef Sanjyot Keer's Your Food Lab method, Dassana's Veg Recipes, Swasthi's Recipes and established North Indian samosa methods.
+
+- The flour-to-fat ratio, ajwain, firm dough, 30-minute rest, cone shaping and cooled potato-pea filling are consistent with flaky Punjabi samosa methods. The listed 80–88 ml water for 200 g flour is a plausible firm-dough range; water is added gradually.
+- Coriander, fennel and cumin seeds with ginger, green chilli, amchur and garam masala form a coherent potato filling. The 320 g potato and 60 g peas quantity is plausible for 8–10 medium pieces.
+- The staged fry—moderate initial heat to cook the pastry through, followed by a hotter finish for colour and crispness—is a recognized low-and-slow approach. The exact temperature varies among recipes; the catalogue includes thermometer monitoring and safe pot-fill instructions.
+- Freezing advice correctly calls for cooling completely, sealing and frying from frozen rather than thawing at room temperature. No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Chef Sanjyot Keer / Your Food Lab, “Punjabi Samosa”: https://www.youtube.com/watch?v=HCyalu9KMIs
+- Dassana's Veg Recipes, “Punjabi Samosa”: https://www.vegrecipesofindia.com/samosa-recipe-punjabi-samosa/
+- Swasthi's Recipes, “Samosa Recipe”: https://www.indianhealthyrecipes.com/samosa-recipe/
+
+## Fermentation and technique follow-up — Dosa (ID 506, 2026-12-28)
+
+Compared the catalogue's multi-rice/urad batter with Dassana's classic dosa batter, IFB's regional dosa guide and South Indian fermentation methods.
+
+- A blend of parboiled and raw rice with urad dal, optional chana dal, poha and fenugreek is an established dosa-batter formulation. Rice and dal are soaked and ground separately; poha supports softness, while fenugreek contributes to fermentation.
+- The catalogue's 3 cups rice to 1 cup urad ratio is a recognized 3:1 style. The 8–12-hour fermentation range and visual cues (rise, aeration and mild tang) are appropriate.
+- The method correctly distinguishes fermented dosa batter from instant batter and requires refrigeration for longer soaking. Its 74°C check is more conservative than ordinary dosa recipes require, but it does not create a defect.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Dassana's Veg Recipes, “Classic Dosa Recipe”: https://www.vegrecipesofindia.com/dosa-recipe-dosa-batter-recipe/
+- IFB, “12 Regional Table — Dosa”: https://www.ifbappliances.com/content/dam/ifbappliancesspicesecret/in/en/testing/testing-pdf/breads-of-bombay.pdf
+
+## Regional method and food-safety follow-up — Hyderabadi Dum Biryani (Chicken) (ID 488, 2026-12-28)
+
+Compared the catalogue's raw-marinated-chicken/partially-cooked-rice layering with Hyderabadi kacchi dum biryani references and food-safety guidance.
+
+- Layering raw yogurt-marinated chicken under 70%-cooked basmati rice, adding fried onions, mint/coriander and saffron milk, sealing the pot and finishing over low heat is the defining kacchi-dum approach. The description accurately explains this method rather than confusing it with pakki biryani, where meat is cooked before layering.
+- Two cups rice to 1 kg chicken is meat-forward but plausible for four servings. Rice is boiled separately and drained at the 70% stage; the chicken is cooked from raw under the rice during dum.
+- **Food-safety strength:** The dum time is explicitly an estimate, and the recipe requires the thickest chicken pieces to reach 74°C and the rice to be fully tender before serving. It directs continued cooking if either is underdone, rather than treating the timer as proof of doneness.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Cook with Kushi, “Hyderabadi Chicken Dum Biryani”: https://www.cookwithkushi.com/hyderabadi-chicken-dum-biryani-recipe/
+- FoodSafety.gov, “Safe Minimum Internal Temperatures”: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+- Your Food Lab / Chef Sanjyot Keer, “Hyderabadi Chicken Dum Biryani”: https://www.youtube.com/watch?v=J7m4f4kG4Ew
+
+## Regional identity and technique follow-up — Kashmiri Pulao (ID 515, 2026-12-28)
+
+Compared the catalogue's saffron basmati pulao with FSSAI's Kashmiri millet pulao, Tilda, Dassana's Veg Recipes, Subbus Kitchen and Kashmiri home-style fruit-and-nut pulao methods.
+
+- Saffron, aged basmati, ghee, whole spices, dried ginger, fennel, nuts, raisins and fresh fruit are supported Kashmiri-pulao markers. Apple, pineapple and pomegranate are all found in published versions; pineapple is correctly marked as an optional restaurant-style variation.
+- The catalogue uses a parboil-and-drain rice method, then gently folds rice into a spiced saffron base and finishes covered over very low heat. Other recipes cook the rice directly in milk/water with the spices; both methods are documented.
+- The 1½ cups rice to 6 cups boiling water is a drain-cooking method, not an absorption ratio. The 45-minute estimate includes a 20-minute soak and is plausible.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- FSSAI, “Eat Right India Thali — Kashmiri Millet Pulao”: https://fssai.gov.in/docs/knowledge-hub/books/Eat-Right-India-Thali-English.pdf
+- Tilda, “Kashmiri Pulao”: https://www.tilda.com/en-us/recipes/kashmiri-pulao/
+- Dassana's Veg Recipes, “Kashmiri Pulao”: https://www.vegrecipesofindia.com/kashmiri-pulao/
+- Subbus Kitchen, “Kashmiri Pulao”: https://www.subbuskitchen.com/kashmiri-pulao/
+
+No recipe JSON, index, image, or image path was changed for these four reviews.
