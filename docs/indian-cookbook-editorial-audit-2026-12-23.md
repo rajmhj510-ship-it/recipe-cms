@@ -2284,3 +2284,64 @@ Sources:
 - RSSB, “Pakoras (Deep-Fried Vegetables in Batter)”: https://rssb.org/pdfs/Greenway%20to%20Healthy%20Living.pdf
 
 No recipe JSON, index, image, or image path was changed for these four reviews.
+
+## Regional technique follow-up — Vegetable Pulao (ID 516, 2026-12-28)
+
+Compared the catalogue's separately parboiled basmati and vegetable masala with Tarla Dalal, Dassana's Veg Recipes, Mamta's Kitchen and other vegetable-pulao methods.
+
+- Basmati, whole spices, mixed vegetables, onion, ginger-garlic and ghee are a standard pulao base. Some recipes cook rice and vegetables together; others use separately cooked rice folded into the vegetable masala and finished covered. The catalogue clearly describes and follows the latter method.
+- The 1½ cups rice to 3 cups boiling water is used for open-pot parboiling and draining, not absorption cooking. The recipe correctly stops at 80–90% doneness and drains promptly before the final 5–8-minute steam.
+- The one-cup vegetable amount is modest for four servings but plausible for a rice-led side; seasonal vegetables and optional cashews are listed. No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Tarla Dalal, “Vegetable Pulao”: https://www.youtube.com/watch?v=ReoIMpSvLiM
+- Dassana's Veg Recipes, “Vegetable Pulao”: https://www.vegrecipesofindia.com/vegetable-pulao-recipe-veg-pulao/
+- Mamta's Kitchen, “Mixed Vegetable Pulao/Pilaf Rice”: https://www.mamtaskitchen.com/recipe_display.php?id=10147
+- Indian Food Recipes, “Vegetable Pulao” (separately boiled rice method): https://floritaindia.com/wp-content/uploads/2020/09/Indian-Recipes.pdf
+
+## Regional technique follow-up — Ven Pongal (ID 402, 2026-12-28)
+
+Compared the catalogue's rice/moong-dal porridge with Kannamma Cooks, Subbus Kitchen, Lathi's Kitchen, Authentic Royal and ISKCON Bangalore's ven pongal methods.
+
+- Rice and yellow moong dal cooked with about four cups water until very soft, then finished with ghee, cumin, crushed black pepper, ginger, curry leaves and cashews are well-established Tamil ven pongal elements.
+- The catalogue's 1 cup rice to ¼ cup dal is at the lower end of dal-rich formulations, but published versions range from ¼ cup to 1 cup dal per cup rice. Four cups water is directly supported for the lighter 1:¼ version.
+- The recipe correctly separates ghee mixed into the cooked pongal from the smaller amount used for tempering. Its stovetop method gives a longer 25–35-minute cook for a soft porridge; pressure-cooker timing is appliance-dependent.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Kannamma Cooks, “Ven Pongal / Khara Pongal”: https://www.kannammacooks.com/ven-pongal-khara-pongal/
+- Subbus Kitchen, “Ven Pongal”: https://www.subbuskitchen.com/ven-pongal/
+- Lathi's Kitchen, “Ven Pongal”: https://www.lathiskitchen.org/ven-pongal-recipe/
+- ISKCON Bangalore, “Ven Pongal”: https://www.youtube.com/watch?v=v7yIDVBvdmo
+
+## Technical and regional follow-up — White Gravy (Shahi/Korma Base) (ID 407, 2026-12-28)
+
+Compared the catalogue's pale onion-cashew-melon-seed base with CBSE Food Production XII, Uttarakhand Open University's Indian cookery material, Dassana's Shahi Paneer and Spice Up The Curry's Mughlai white gravy.
+
+- Boiled or gently cooked pale onions, cashew and melon-seed/poppy paste, whole spices, milk and cream/curd are directly documented components of professional white gravy. CBSE's food-production material describes the same base and specifically warns that onions must not colour.
+- The catalogue's 250 g onion, 75 g cashew and 25 g melon-seed ratio is consistent with the institutional formula. Its low-heat onion cooking, safe cooling before blending, milk incorporation and cream finish follow the expected technique.
+- The 750 ml yield is plausible for the listed milk, cream, nuts and adjustable water. The recipe is clearly a base gravy, not a complete dish; main ingredients are simmered separately until cooked through.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- CBSE Skill Education, “Food Production XII,” White Gravy: https://skilleducation.cbseit.in/web_material/publications/2020-2021/srsec/809_FOOD_PRODUCTION-XII.pdf
+- Dassana's Veg Recipes, “Shahi Paneer (Mughlai Restaurant Style)”: https://www.vegrecipesofindia.com/shahi-paneer/
+- Spice Up The Curry, “Mughlai Shahi Paneer (In White Gravy)”: https://www.spiceupthecurry.com/shahi-paneer-recipe/
+- Uttarakhand Open University, “Introduction to Indian Cookery”: https://www.uou.ac.in/sites/default/files/slm/BHM-401T.pdf
+
+## Variant and technique follow-up — White Gravy for Paneer or Chicken (ID 521, 2026-12-28)
+
+Compared this simpler cashew-onion milk-and-cream gravy with Sang's Kitchen's white shahi paneer, Minal's Spice World, CBSE Food Production XII and Mughlai white-chicken methods.
+
+- Cashew-onion paste, milk, cream, white pepper, mild cardamom/nutmeg and a pale, unbrowned base are coherent white-gravy components. The optional cumin/cardamom tempering and small lemon finish make this a different, simpler house variant from ID 407's whole-spice/melon-seed Shahi-Korma base.
+- The ½ cup cashews, 1 cup milk and ½ cup cream produce a rich sauce; 700–800 ml yield is plausible once the onion paste and optional water are included. The recipe correctly keeps the onion paste pale and adds cream at low heat.
+- The two white-gravy catalogue entries overlap in purpose but use distinct formulations and finishing profiles. They are retained as variants; no merge or deletion was made.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Sang's Kitchen, “Shahi Paneer | Mughlai Paneer White Gravy”: https://southerneatsandgoodies.com/shahi-paneer-white-gravy/
+- Minal's Spice World, “Indian Basic Gravy (White Gravy)”: https://minalspiceworld.com/indian-gravywhite-gravy/
+- CBSE Skill Education, “Food Production XII,” White Gravy: https://skilleducation.cbseit.in/web_material/publications/2020-2021/srsec/809_FOOD_PRODUCTION-XII.pdf
+- AmateurProChef, “Mughlai White Chicken Curry”: https://amateurprochef.com/2025/12/15/mughlai-white-chicken-curry-royal/
+
+No recipe JSON, index, image, or image path was changed for these four reviews.
