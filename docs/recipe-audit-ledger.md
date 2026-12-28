@@ -1470,3 +1470,6 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 
 - **Indian ID 495 Chicken 65 source check (2026-12-28):** Compared boneless thigh, yogurt-spice coating, rice flour/cornflour, deep-frying and garlic/chilli/curry-leaf tempering with Ranveer Brar, Sanjyot Keer, Atul Kochhar, SBS Food and Swasthi's Recipes. Egg, flour and marinade variations are normal; the 74°C endpoint and refrigerated marination are sound. No recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
+
+
+- **Indian ID 496 Fish Curry source check (2026-12-28):** Compared the general coconut-milk fish curry with Kerala Tourism, Kannamma Cooks, Nigella Lawson and Onmanorama. The technique is coherent and 63°C is the finfish endpoint; regional Kerala/Malabar variants more often include coconut oil, curry leaves and kodampuli/tamarind. Since the catalogue correctly uses a broad “Indian-style” label rather than claiming a specific region, retained as a general house-style curry. No recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
