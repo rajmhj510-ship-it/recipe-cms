@@ -101,24 +101,32 @@ for (const file of walk(dataRoot)) {
 
   for (const [field, childField] of [["ingredients", "items"], ["instruction", "steps"]]) {
     if (!Array.isArray(recipe[field])) continue;
+    // Ingredient names may legitimately recur in separate component sections,
+    // but an identical method step repeated anywhere in one recipe is worth review.
+    const recipeInstructionSeen = new Map();
     recipe[field].forEach((section, sectionIndex) => {
       if (!section || !Array.isArray(section[childField])) return;
-      const seen = new Map();
+      const sectionSeen = new Map();
+      const seen = field === "instruction" ? recipeInstructionSeen : sectionSeen;
       for (let itemIndex = 0; itemIndex < section[childField].length; itemIndex++) {
         const raw = section[childField][itemIndex];
         if (typeof raw !== "string" || !raw.trim()) continue;
         const key = normalize(raw);
         if (!key) continue;
+        const currentSection = section.title ?? sectionIndex + 1;
         if (seen.has(key)) {
+          const previous = seen.get(key);
           if (field === "instruction") {
             duplicateStepCount++;
-            warnings.push(`${label}: repeated instruction in section "${section.title ?? sectionIndex + 1}" (steps ${seen.get(key) + 1} and ${itemIndex + 1}).`);
+            warnings.push(
+              `${label}: repeated instruction across recipe sections "${previous.section}" and "${currentSection}" (steps ${previous.step} and ${itemIndex + 1}).`,
+            );
           } else {
             duplicateIngredientCount++;
-            warnings.push(`${label}: repeated ingredient in section "${section.title ?? sectionIndex + 1}" (items ${seen.get(key) + 1} and ${itemIndex + 1}).`);
+            warnings.push(`${label}: repeated ingredient in section "${currentSection}" (items ${previous.step} and ${itemIndex + 1}).`);
           }
         } else {
-          seen.set(key, itemIndex);
+          seen.set(key, { section: currentSection, step: itemIndex + 1 });
         }
       }
     });
