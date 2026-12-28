@@ -418,3 +418,15 @@ Additional source files were opened directly from the current GitHub main branch
 The Turkish index record for IDs 3001–3006 was also checked against the corresponding source files fetched in this review. Titles, cuisine assignment, source paths, descriptions, timing labels, and yield labels are aligned for the reviewed records.
 
 No source JSON or index edits were needed in this batch. No production rows, images, or other assets were changed.
+
+
+## Full recipe-JSON review — American and Tibetan records (2026-12-28)
+
+The two additional records visible in the supplied sync-plan excerpt were fetched from their exact source paths and reviewed in full.
+
+| Source ID | Recipe | Review findings | Disposition |
+| ---: | --- | --- | --- |
+| 1401 | Baked Macaroni and Cheese | The 400 g pasta, cheese sauce and panko topping quantities align with the five method sections. The method undercooks pasta before baking, removes the sauce from heat before adding cheese, and rests the baked dish before serving. Source yield is explicitly 4–6 servings. | No source correction identified. Production's abbreviated label `4–6` is a representation-only difference. |
+| 208 | Chicken Thenthuk (Tibetan Hand-Pulled Noodle Soup) | The source clearly identifies chicken as a lighter home-style variation and notes traditional mutton/yak versions. Dough is rested before hand-pulling directly into simmering broth; chicken is cooked to 74°C (165°F), then noodles cook until no longer floury. Source yield is 4–6 servings. | No source correction identified in this pass. Preserve the chicken-variation framing and hand-pulled method. |
+
+No source JSON, production data, images, or other assets were changed in this batch.
