@@ -1294,3 +1294,8 @@ A source-backed review covered Niçoise Salad, Omelet, Onion Rings, Pan-Seared P
 ## Continental regional identity source review — batch 14 (modern brunch, salads and chilled soups) (2026-12-28)
 
 A source-backed review covered Pan-Seared Seabass with Lemon Butter Sauce, Buttermilk Pancakes, Mediterranean Pasta Salad, Pineapple/Cheese/Cherry Sticks and Pineapple Gazpacho. All five are already accurately scoped: quick lemon-caper pan sauce distinct from beurre blanc, American buttermilk pancakes, modern Mediterranean pasta salad, retro Western canapé and fruit variation inspired by Andalusian gazpacho. No recipe or index changes were justified. See [Continental regional identity source review — batch 14](continental-regional-identity-source-review-batch-14-2026-12-28.md).
+
+
+## Continental regional identity source review — batch 15 (poached dishes and French potato preparations) (2026-12-28)
+
+A source-backed review covered Poached Eggs, Poached Fish Florentine, Pomme Purée, Potage Parmentier and Potato Croquettes. Poached Fish Florentine now clarifies that à la Florentine is a French spinach preparation term, not necessarily a Florence origin. Pomme Purée and Potage Parmentier follow classical French methods; potato croquettes are correctly treated as a flexible international preparation. Poached Eggs is a general technique with appropriate food-safety guidance. No other changes were justified. See [Continental regional identity source review — batch 15](continental-regional-identity-source-review-batch-15-2026-12-28.md).
