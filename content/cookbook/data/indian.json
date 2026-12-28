@@ -496,7 +496,7 @@
   },
   {
     "id": 446,
-    "title": "Suji Halawa (Semolina Dessert)",
+    "title": "Suji Halwa (Semolina Dessert)",
     "category": "Indian",
     "file": "data/indian/suji-halawa.json",
     "image": "/cookbook/images/indian/suji-halawa.jpg",
@@ -716,7 +716,7 @@
   },
   {
     "id": 466,
-    "title": "Poriyal (Michelin-Style)",
+    "title": "Poriyal (Restaurant-Style Presentation)",
     "category": "Indian",
     "file": "data/indian/poriyal-michelin-style.json",
     "image": "/cookbook/images/indian/poriyal-michelin-style.jpg",
