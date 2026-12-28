@@ -1,7 +1,7 @@
 {
   "id": 3005,
   "title": "Pistachio Baklava",
-  "description": "An exquisite Turkish pastry made with delicate layers of filo, premium pistachios, clarified butter, and fragrant syrup, baked until deeply golden and irresistibly crisp.",
+  "description": "A home-style Turkish pistachio baklava made with thin filo sheets, clarified butter, ground pistachios and sugar syrup. Traditional Gaziantep Antep Baklava uses exceptionally thin yufka, local Antep pistachios and a tightly specified method; this kitchen version uses ready-made filo for convenience, with optional rosewater as a fragrant variation.",
   "category": "Turkish",
   "time": "5 hr 45 min (includes at least 4 hr resting)",
   "difficulty": "Medium",
@@ -11,7 +11,7 @@
     {
       "title": "Baklava",
       "items": [
-        "400 g premium filo pastry",
+        "400 g store-bought filo pastry sheets (home shortcut; very thin yufka is traditional)",
         "300 g unsalted pistachios, finely chopped",
         "250 g clarified butter or ghee"
       ]
@@ -22,7 +22,7 @@
         "300 g granulated sugar",
         "250 ml water",
         "1 tablespoon lemon juice",
-        "1 teaspoon rose water"
+        "1 teaspoon rose water (optional home-style variation; not required for Antep Baklava)"
       ]
     }
   ],
