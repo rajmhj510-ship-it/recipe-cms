@@ -951,3 +951,8 @@ A source-backed review covered Yomari, Jeri, Malpuwa, and Lal Mohan. Yomari's cu
 ## Nepali contemporary restaurant-snack review (2026-12-28)
 
 The two Chicken Kurkure records (cornflake- and breadcrumb-crusted) were assessed separately from heritage Nepali recipes. A Nepal-based cooking channel and Kathmandu restaurant menus confirm Chicken Kurkure as a contemporary local restaurant/snack offering; a comparable published crispy-chicken method supports the general technique. Both existing descriptions already frame them as restaurant-style appetizers, not uniquely traditional Nepali dishes, and distinguish the coating variants. No source-backed recipe change was justified. See [Nepali Chicken Kurkure source review](nepali-chicken-kurkure-source-review-2026-12-28.md).
+
+
+## Indian regional identity source review — batch 1 (2026-12-28)
+
+A source-backed review covered Chicken Chettinad, Ven Pongal, Bengali Aloo Chop, Mulligatawny Soup, and Puri. Their regional descriptions and defining preparation patterns were consistent with the cited sources; Mulligatawny is retained as an explicitly Anglo-Indian variant with multiple documented ingredient styles. No recipe JSON, index, ingredient, method, yield, image, or production data changes were justified. See [Indian regional identity source review — batch 1](indian-regional-identity-source-review-batch-1-2026-12-28.md).
