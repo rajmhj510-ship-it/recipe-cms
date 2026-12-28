@@ -21,6 +21,10 @@ export default async function Home() {
     orderBy: { createdAt: "desc" },
   });
 
+  // If no recipes are explicitly featured, keep the homepage useful by
+  // presenting the latest published recipes instead of an empty carousel.
+  const homepageRecipes = featuredRecipes.length > 0 ? featuredRecipes : latestRecipes;
+
   const searchRecipes = await prisma.recipe.findMany({
     select: {
       id: true,
@@ -35,7 +39,9 @@ export default async function Home() {
     orderBy: { title: "asc" },
   });
 
+  // Do not advertise categories that currently have no published recipes.
   const categories = await prisma.category.findMany({
+    where: { recipes: { some: {} } },
     orderBy: { name: "asc" },
   });
 
@@ -71,7 +77,7 @@ export default async function Home() {
         <div className="mb-7 flex items-end justify-between sm:mb-10">
           <div>
             <p className="text-xs font-bold uppercase tracking-widest text-orange-600 sm:text-sm">Our picks</p>
-            <h2 className="mt-1 text-3xl font-black tracking-[-0.04em] sm:mt-2 sm:text-4xl">Featured Recipes</h2>
+            <h2 className="mt-1 text-3xl font-black tracking-[-0.04em] sm:mt-2 sm:text-4xl">{featuredRecipes.length > 0 ? "Featured Recipes" : "Latest Recipes"}</h2>
           </div>
           <Link href="/recipes" className="hidden font-semibold text-orange-600 transition hover:text-orange-700 sm:block">
             View all →
@@ -80,7 +86,7 @@ export default async function Home() {
 
         <div className="w-full min-w-0 overflow-hidden">
           <FeaturedCarousel
-            recipes={featuredRecipes.map((recipe) => ({
+            recipes={homepageRecipes.map((recipe) => ({
               id: recipe.id,
               title: recipe.title,
               slug: recipe.slug,
@@ -94,11 +100,11 @@ export default async function Home() {
 
         <div className="mt-10 sm:mt-16">
           <div className="mb-6 sm:mb-10">
-            <p className="text-xs font-bold uppercase tracking-widest text-orange-600 sm:text-sm">Our favorites</p>
-            <h2 className="mt-1 text-2xl font-bold tracking-tight sm:mt-2 sm:text-4xl">Top-Rated & Most Loved</h2>
+            <p className="text-xs font-bold uppercase tracking-widest text-orange-600 sm:text-sm">Explore the collection</p>
+            <h2 className="mt-1 text-2xl font-bold tracking-tight sm:mt-2 sm:text-4xl">{featuredRecipes.length > 0 ? "More Featured Recipes" : "Explore Recipes"}</h2>
           </div>
 
-          {featuredRecipes.length === 0 ? (
+          {homepageRecipes.length === 0 ? (
             <div className="rounded-2xl border border-dashed border-gray-300 bg-gray-50 p-6 text-center sm:p-12">
               <h3 className="text-lg font-bold sm:text-xl">No featured recipes yet</h3>
               <p className="mt-2 text-sm text-gray-600 sm:text-base">
@@ -110,7 +116,7 @@ export default async function Home() {
             </div>
           ) : (
             <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-5">
-              {featuredRecipes.map((recipe) => (
+              {homepageRecipes.map((recipe) => (
                 <Link href={`/recipes/${recipe.slug}`} key={recipe.id} className="group overflow-hidden rounded-2xl border border-gray-200/80 bg-white shadow-[0_8px_30px_rgba(17,24,39,0.06)] transition duration-300 hover:-translate-y-1 hover:shadow-xl">
                   <div className="aspect-[4/3] overflow-hidden bg-gray-100">
                     <RecipeImage src={recipe.image} alt={recipe.title} width={800} height={600} className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
