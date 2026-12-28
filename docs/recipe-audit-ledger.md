@@ -981,3 +981,8 @@ A source-backed review covered Sandesh, Bengali Chenna Rasgulla (Angoor), Mysore
 ## Indian regional identity source review — batch 6 (2026-12-28)
 
 A source-backed review covered Jodhpuri Mirchi Vada, Baingan Bharta, Dal Makhani, Hyderabadi Dum Biryani (Chicken), and Nargisi Kofta. Jodhpuri Mirchi Vada's pepper description now identifies large mild green chillies as the regional ingredient and Bhavnagri/banana peppers as substitutes. Nargisi Kofta's description now identifies its Awadhi/Mughlai context and Persian lineage. Baingan Bharta, Dal Makhani and the kacchi-style Hyderabadi dum layering method were consistent with sources and retained. The Indian index was synchronized. No images or production data changed; no new recipes were added. See [Indian regional identity source review — batch 6](indian-regional-identity-source-review-batch-6-2026-12-28.md).
+
+
+## Indian regional identity source review — batch 7 (2026-12-28)
+
+A source-backed review covered Classic Chole, Rajma Masala, Dal Tadka, Palak Paneer, and Chicken Tikka Masala. All five existing formulas align with documented home/restaurant variations: chole with chickpeas and tangy masala, North Indian onion-tomato rajma, layered dal tadka, spinach-paneer gravy, and curry-house chicken tikka masala. The review notes regional variation in rajma and the debated origins of Chicken Tikka Masala without imposing a false single canonical formula. No recipe or index changes were justified; no images or production data changed. See [Indian regional identity source review — batch 7](indian-regional-identity-source-review-batch-7-2026-12-28.md).
