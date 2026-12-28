@@ -60,7 +60,7 @@
     "category": "Mexican",
     "file": "data/mexican/flour-tortillas.json",
     "image": "/cookbook/images/mexican/flour-tortillas.jpg",
-    "description": "Soft, pliable flour tortillas made with flour, lard or shortening, warm water, and a little salt. Resting the dough relaxes the gluten so each tortilla rolls thinly and cooks tender with light golden spots on a hot comal.",
+    "description": "Northern Mexican-style flour tortillas made with wheat flour, lard or shortening, warm water and salt. A little baking powder is optional in this home recipe; resting the dough relaxes the gluten so each tortilla rolls thinly and cooks tender with light golden spots on a hot comal.",
     "time": "70 min",
     "difficulty": "Easy",
     "servings": "12 tortillas, about 20–23 cm each"
@@ -247,7 +247,7 @@
     "category": "Mexican",
     "file": "data/mexican/entomatado-de-pollo.json",
     "image": "/cookbook/images/mexican/entomatado-de-pollo.jpg",
-    "description": "Bone-in chicken thighs and drumsticks are browned and simmered in a smooth roasted tomato sauce with garlic, onion, poblano, oregano, and cumin. Finish with cilantro and optional Mexican crema, and serve with rice or warm tortillas.",
+    "description": "A home-style entomatado de pollo variation: bone-in chicken thighs and drumsticks are browned and simmered in a roasted tomato and poblano sauce with garlic, onion, oregano and cumin. Mexican entomatado recipes vary by region and household; this version uses charred poblano and a smooth red tomato base. Finish with cilantro and optional Mexican crema.",
     "time": "1 hr",
     "difficulty": "Medium",
     "servings": "4 servings (2 chicken pieces per serving)"
