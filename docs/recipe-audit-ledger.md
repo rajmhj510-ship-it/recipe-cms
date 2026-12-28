@@ -946,3 +946,8 @@ A source-backed review covered Buff Steamed Mo:Mo, Jhol Mo:Mo, Mustang Aloo, and
 ## Nepali sweets source review (2026-12-28)
 
 A source-backed review covered Yomari, Jeri, Malpuwa, and Lal Mohan. Yomari's current rice-flour dough, chaku/sesame/coconut/khuwa filling and 15–20 minute steaming align with the Nepal Tourism Board heritage recipe; its approximate 21-piece yield is proportionally consistent with a Nepali published recipe yielding 35 pieces from 1 kg rice flour. Jeri's description was qualified as a Nepali sweet in the wider South Asian jalebi family, and unsupported flower-pattern wording was replaced with connected circular coils, consistent with local descriptions of fermented-batter jeri. Malpuwa and Lal Mohan remain clearly labelled home-style variants; no canonical identity claim or formula rewrite was added. No images or production data changed. See [Nepali sweets source review](nepali-sweets-source-review-2026-12-28.md).
+
+
+## Nepali contemporary restaurant-snack review (2026-12-28)
+
+The two Chicken Kurkure records (cornflake- and breadcrumb-crusted) were assessed separately from heritage Nepali recipes. A Nepal-based cooking channel and Kathmandu restaurant menus confirm Chicken Kurkure as a contemporary local restaurant/snack offering; a comparable published crispy-chicken method supports the general technique. Both existing descriptions already frame them as restaurant-style appetizers, not uniquely traditional Nepali dishes, and distinguish the coating variants. No source-backed recipe change was justified. See [Nepali Chicken Kurkure source review](nepali-chicken-kurkure-source-review-2026-12-28.md).
