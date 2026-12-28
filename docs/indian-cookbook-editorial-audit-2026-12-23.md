@@ -238,3 +238,17 @@ Sources:
 - Chef Sanjyot Keer / Your Food Lab, “Dhaba Style Chana Masala”: https://www.youtube.com/watch?v=RXZsDHKlVGw
 
 No image, image path, recipe identity, yield, or cooking sequence was changed.
+
+
+## Food-safety correction — Dal Makhani (ID 471, 2026-12-28)
+
+A source-backed safety review found that the stovetop fallback previously instructed readers to simmer dried kidney beans without explicitly requiring the vigorous initial boil recommended for red kidney beans. Health Canada advises soaking dried red kidney beans, discarding the soak water, and boiling vigorously in fresh water for at least 10 minutes; the Hong Kong Centre for Food Safety likewise warns that low-temperature cooking may not destroy phytohaemagglutinin and specifically notes additional care at high altitude, where the boiling point is lower.
+
+The method now separates pressure-cooker and stovetop paths. The stovetop path explicitly requires a vigorous rolling boil for at least 10 minutes before the long simmer; the recipe also directs high-elevation cooks to use a pressure cooker according to its manufacturer's instructions rather than relying on a lower-temperature stovetop boil. It reiterates that kidney beans must be fully tender and must not be cooked solely in a low-temperature slow cooker. The pressure-cooker path remains governed by the appliance instructions and a full-tenderness check.
+
+Sources:
+- Health Canada, “Lectins in Dry Legumes”: https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html
+- Hong Kong Centre for Food Safety, “Phytohaemagglutinin Poisoning”: https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fsf_208_01.html
+- Hong Kong Centre for Food Safety, “Low-temperature Slow-cooking Not for Beans” (2026): https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fse_202602.html
+
+The recipe identity, ingredients, yield, and image are unchanged; only the kidney-bean cooking safety instructions were clarified.
