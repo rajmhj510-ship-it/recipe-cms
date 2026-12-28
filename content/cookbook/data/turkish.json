@@ -7,7 +7,7 @@
     "image": "/cookbook/images/turkish/tulumba.jpg",
     "time": "About 1 hr 30 min active, plus time to chill the syrup",
     "difficulty": "Professional",
-    "description": "Traditional Turkish Tulumba is a classic syrup-soaked fried pastry celebrated for its deeply golden, crisp ridges and light, slightly chewy center. Hot, freshly fried tulumba are soaked briefly in cold syrup, creating the characteristic contrast of crisp exterior and sweet, well-absorbed syrup.",
+    "description": "A home-style Turkish tulumba: ridged choux-like dough enriched with semolina and starch is piped into oil, fried until deeply golden and briefly soaked in cold lemon syrup. The hot-pastry/cold-syrup contrast gives the characteristic crisp outside and syrupy interior; recipes vary in the use of semolina and starch.",
     "servings": "About 30–35 small pastries"
   },
   {
@@ -29,18 +29,18 @@
     "image": "/cookbook/images/turkish/iskender-kebab.webp",
     "time": "About 2 hr 45 min, including at least 2 hr marination",
     "difficulty": "Medium",
-    "description": "A legendary Bursa specialty featuring thinly sliced seasoned lamb and beef over toasted pide, rich tomato sauce, silky garlic yogurt, and sizzling browned butter.",
+    "description": "A home-style adaptation of Bursa's famous İskender kebap: thinly sliced seasoned lamb and beef are pan-seared, then served over toasted pide with tomato sauce, garlic yogurt and sizzling browned butter. The original Bursa method cooks layered lamb on a vertical rotating spit and shaves the browned meat thinly; this version recreates the platter at home.",
     "servings": "4 servings"
   },
   {
     "id": 3004,
-    "title": "Adana Kebab",
+    "title": "Adana-Style Lamb Kebab (Home Variation)",
     "category": "Turkish",
     "file": "data/turkish/adana-kebab.json",
     "image": "/cookbook/images/turkish/adana-kebab.webp",
     "time": "1 hr 30 min",
     "difficulty": "Medium",
-    "description": "A legendary charcoal-grilled kebab from southern Turkey made with finely minced lamb, traditional pepper, paprika, and tail fat for an intensely juicy and smoky finish.",
+    "description": "A home-style kebab inspired by Adana kebabı from southern Turkey. Finely minced lamb and tail fat are shaped onto wide skewers and grilled over charcoal; this version adds red pepper paste, paprika and cumin, so it is an Adana-style adaptation rather than the protected Adana kebabı formula.",
     "servings": "4 kebabs (4 servings)"
   },
   {
@@ -51,7 +51,7 @@
     "image": "/cookbook/images/turkish/baklava.jpg",
     "time": "5 hr 45 min (includes at least 4 hr resting)",
     "difficulty": "Medium",
-    "description": "An exquisite Turkish pastry made with delicate layers of filo, premium pistachios, clarified butter, and fragrant syrup, baked until deeply golden and irresistibly crisp.",
+    "description": "A home-style Turkish pistachio baklava made with thin filo sheets, clarified butter, ground pistachios and sugar syrup. Traditional Gaziantep Antep Baklava uses exceptionally thin yufka, local Antep pistachios and a tightly specified method; this kitchen version uses ready-made filo for convenience, with optional rosewater as a fragrant variation.",
     "servings": "About 24 pieces"
   },
   {
@@ -62,7 +62,7 @@
     "image": "/cookbook/images/turkish/kunefe.webp",
     "time": "About 40 min",
     "difficulty": "Medium",
-    "description": "A spectacular Turkish dessert of crisp golden kadayıf pastry surrounding stretchy melted cheese, finished with fragrant syrup and premium pistachios.",
+    "description": "A home-style Antakya künefe of crisp buttered kadayıf surrounding stretchy cheese, baked or griddled until golden and soaked with sugar syrup. Fresh unsalted Antakya künefe cheese is traditional; low-moisture mozzarella is a convenient substitute. Pistachios are a common garnish, and rosewater is an optional variation.",
     "servings": "6 servings"
   }
 ]
