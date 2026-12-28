@@ -74,6 +74,29 @@ These are source/database differences, not an automatic instruction to rename pr
 
 The Jeri and Bara differences materially affect planning time. The source labels include fermentation/soaking detail that is not present in the production labels.
 
+## Nepali recipe-JSON inspection batch
+
+All 10 recipe JSON files referenced by `content/cookbook/data/nepali.json` were opened and their ingredient lists and instruction steps reviewed directly on GitHub main. This batch focused on internal consistency, yield wording, timing context, and duplicate method steps; it is not a claim that the other 355 recipes have received a new line-by-line review in this batch.
+
+| Source ID | Recipe | Review result |
+| ---: | --- | --- |
+| 701 | Jhol Mo:Mo (Soup Mo:Mo) | 40 prepared momos are explicitly listed and portioned as 10 per serving across 4 bowls. The 30-minute time correctly scopes itself to making the jhol with prepared momos. |
+| 702 | Buff Steamed Mo:Mo | Index yield, description, and method agree on about 40 momos / 4 servings. The 6-serving production value remains a source/database drift candidate; no production write was made. |
+| 703 | Chicken Kurkure (Cornflake-Crusted) | The 90-minute label excludes optional overnight marination; the method gives a minimum one-hour refrigerated marination and an overnight option. The label should remain qualified as it is. |
+| 704 | Chicken Kurkure (Breadcrumb-Crusted) | The 90-minute label is compatible with the stated 30–60-minute marination plus preparation and frying. |
+| 705 | Lal Mohan | The source yield is 12 pieces and the method divides the dough into 12 portions. A repeated serving instruction was removed in a separate correction commit (details below). |
+| 706 | Malpuwa | The recipe has a 30-minute batter rest and a separate syrup/frying process. The six-serving yield has no explicit pancake count; do not infer one. |
+| 707 | Jeri | The source timing and fermentation method agree: 8–12 hours at 22–26°C, with conditional adjustments for cooler/warmer rooms. |
+| 708 | Mustang Aloo (Thakali Ghee & Jimbu Potatoes) | The 800 g potato quantity and serving guidance explicitly state 4 side portions of about 200 g raw potato each. |
+| 709 | Traditional Newari Yomari | The descriptive yield is about 21 yomari, while the method does not state a fixed portion count. Preserve the descriptive yield; do not coerce it to servings. |
+| 710 | Newari Bara (Wo) | The 6–8-hour soak and 30–60-minute batter rest support the 7–9-hour total time label. The about-13-bara yield remains descriptive. |
+
+### Confirmed duplicate-step correction
+
+In `content/cookbook/data/nepali/lal-mohan.json`, “Serve warm or at room temperature.” appeared once at the end of the syrup-soaking instructions and again in the following “Serve” section. The latter duplicate was removed; the serving guidance remains in the syrup-soaking section and serving suggestions. No ingredient, quantity, timing, yield, image, or other instruction was changed.
+
+Correction commit: `6226a4c31c20cfb666f1966cdf86792a2c5a008e`.
+
 ## Nepali-first evidence review of source JSON
 
 The following four Nepali records were opened and checked directly in the current recipe JSON files, including their ingredient lists and method steps. This is a focused review of the candidates most relevant to the Nepali-first editorial priority; it is not a substitute for the full 365-record field-level sync plan.
