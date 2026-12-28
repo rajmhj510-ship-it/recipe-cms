@@ -1159,3 +1159,8 @@ A source-backed review covered Chinese Chicken Salad, Honey Glazed Mushrooms, Ho
 ## Chinese regional identity source review — batch 9 (completion) (2026-12-28)
 
 The final Chinese source-review batch covered Soft Fried Chicken with Hot Bean Sauce and Vegetable Manchurian. The doubanjiang chicken description now identifies it as a Sichuan-inspired home/restaurant preparation and its chicken quantity increased from 500 g to 600 g for 4 servings. Vegetable Manchurian is explicitly identified as an Indo-Chinese creation, not a Chinese regional dish. This completes the source-backed regional identity pass across all 42 Chinese-directory recipes (9 documented batches). No images or production data changed. See [Chinese regional identity source review — batch 9](chinese-regional-identity-source-review-batch-9-2026-12-28.md).
+
+
+## Italian regional identity source review — batch 1 (2026-12-28)
+
+A source-backed review covered Caprese Salad, Chicken Cacciatore, Chicken Parmigiana, Chicken Piccata and Creamy Fettuccine Alfredo. Caprese is correctly built around tomato, fresh mozzarella/fiordilatte, basil and olive oil, with balsamic already qualified as nontraditional. Chicken Cacciatore's description now identifies its tomato-based regional variation and notes that Roman cacciatora may be made without tomatoes. Chicken Piccata is now explicitly labelled an Italian-American adaptation of Italian piccata/scaloppine. Chicken Parmigiana and cream-enriched Fettuccine Alfredo already correctly identify their Italian-American style. No images or production data changed. See [Italian regional identity source review — batch 1](italian-regional-identity-source-review-batch-1-2026-12-28.md).
