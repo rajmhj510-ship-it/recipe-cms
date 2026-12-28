@@ -201,3 +201,22 @@ FoodSafety.gov guidance says seafood and other perishable foods should be marina
 ## Additional catalogue naming note
 
 - **Restaurant-Style Mushroom Masala with Matar (ID 524), rechecked 2026-12-28:** The recipe title, description, ingredients, and method consistently describe a mushroom-and-pea curry; the Indian cuisine index correctly mirrors the title and points to `data/indian/signature-curry-formula.json` and `/cookbook/images/indian/signature-curry-formula.jpg`. The generic filename/image basename is stale naming, not a content mismatch. The cooking sequence is internally aligned: cook the onion-tomato masala, incorporate curd/cashew, simmer peas, then add mushrooms briefly. Keep the existing source path and image unchanged pending a deliberate slug/asset migration that updates all references together.
+
+
+## Source-backed technique follow-up — Aloo Paratha (ID 509, 2026-12-28)
+
+Compared the current Aloo Paratha record with documented methods from Rohit Ghai (Great British Chefs), Tarla Dalal, Ranveer Brar, and additional Indian recipe references.
+
+- The catalogue's whole-wheat dough, 20–30 minute rest, boiled and mashed potato filling, sealed-stuffing method, gentle rolling to a 6–7 inch round, and tawa cooking with ghee/oil until golden spots appear are consistent with the established technique.
+- The current recipe's cumin, garam masala, turmeric, chilli, ginger, coriander, and optional onion form a plausible variation. Published versions differ: some include amchur, ajwain, anardana, coriander seed, kasuri methi, or mint; some cook the onion/spice filling before stuffing, while others mix it raw. These variations do not establish an error in this recipe.
+- The current instruction to use only 1–2 tbsp filling is conservative compared with references using 2–3 tbsp or a larger potato portion, but the catalogue also specifies medium parathas and warns against tearing during rolling. Without a tested target diameter/filling weight, do not arbitrarily increase the quantity.
+- The recipe's dry-tawa first cook followed by fat application to both sides and continued turning is consistent with documented approaches. Its advice to moderate heat so the centre cooks before the exterior scorches is useful.
+- No source-backed contradiction requiring a recipe edit was found. Keep the recipe and image unchanged.
+
+Sources:
+- Rohit Ghai, Great British Chefs, “Aloo Paratha”: https://www.greatbritishchefs.com/recipes/aloo-paratha-recipe
+- Tarla Dalal, “Aloo Paratha” (verified channel recipe description): https://www.youtube.com/watch?v=7jGvl1lXJMg
+- Ranveer Brar, “Easy Aloo Paratha”: https://ranveerbrar.com/recipes/aloo-paratha/
+- Swasthi's Recipes, “Aloo Paratha Recipe”: https://www.indianhealthyrecipes.com/aloo-paratha/
+
+No recipe JSON, index, image, or image path was changed in this follow-up.
