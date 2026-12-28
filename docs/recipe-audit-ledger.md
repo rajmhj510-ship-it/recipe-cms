@@ -1051,3 +1051,8 @@ A source-backed review covered Homemade Kitchen King Masala, Restaurant-Style Mu
 ## Indian regional identity source review — batch 19 (rice and gravies) (2026-12-28)
 
 A source-backed review covered Vegetable Pulao, Jeera Rice, Plain Rice, South Indian Coconut-Based Gravy, and White Gravy for Paneer or Chicken. Vegetable Pulao's description was corrected to reflect its actual separate-parboil/final-steam method rather than calling it one-pot. Jeera Rice and Plain Rice absorption ratios and resting methods align with basmati references. South Indian Coconut-Based Gravy was qualified as a coastal South Indian style and its oil tip now acknowledges regional variation. White Gravy's pale onion/cashew/milk/cream method aligns with hotel-management gravy references. The Indian index was synchronized. No images or production data changed. See [Indian regional identity source review — batch 19](indian-regional-identity-source-review-batch-19-2026-12-28.md).
+
+
+## Indian regional identity source review — batch 20 (vegetarian snacks) (2026-12-28)
+
+A source-backed review covered Vegetable Pakoda (Cabbage, Cauliflower & Carrot), Bread Pakoda, Vegetable Cutlets, Hara Bhara Kebab, and Paneer Tikka. Their besan/rice-flour vegetable fritter, potato-stuffed bread fritter, breadcrumb-coated vegetable patties, spinach/pea/potato kebab and yogurt-marinated grilled paneer formats match North Indian street-food and restaurant references. No recipe or index changes were justified; no images or production data changed. See [Indian regional identity source review — batch 20](indian-regional-identity-source-review-batch-20-2026-12-28.md).
