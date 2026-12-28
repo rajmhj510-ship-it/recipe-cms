@@ -1423,3 +1423,8 @@ After the current 365-record editorial and source-to-production drift reviews we
 - Audit batch documents, historical migration/deployment evidence, recipe templates, migrations, generated Prisma client files, and cookbook image assets were retained because they preserve source evidence or are required by the application/workflow.
 
 **Cleanup disposition: no files deleted.** The repository scan did not identify a file that was demonstrably obsolete, unreferenced, and safe to remove. This honors the cleanup request without risking recipe data, generated images, operational history, or intentional 404 routes. Revisit only if a concrete unused-file reference or removal target is established.
+
+## Additional Continental follow-up (2026-12-28)
+
+- **ID 319 / ID 318 orange-ginger fish pair:** confirmed distinct preparations. ID 318 is the agar-set orange-ginger gel with optional beurre blanc; ID 319 is the orange-ginger butter pan sauce. ID 319's title and full method are internally consistent; only its historical filename/image basename still says `gel`. No path, image, title, or recipe data was changed. See [Continental editorial audit](continental-cookbook-editorial-audit-2026-12-23.md).
+- **IDs 314–315 hamburger pair:** confirmed distinct topping and sauce variants (herb mayonnaise with optional caramelized onions versus bacon, caramelized onions, and garlic-Dijon mayonnaise). Both specify a 71°C/160°F ground-beef endpoint. No merge or rename was made.
