@@ -450,7 +450,7 @@ A fresh line-by-line inventory of the user's complete 42,629-byte pasted sync-pl
 | 1403 | Vietnamese Fresh Spring Rolls (Gỏi Cuốn) | instructions, servings, yieldLabel |
 | 208 | Chicken Thenthuk (Tibetan Hand-Pulled Noodle Soup) | none |
 
-The 10 changed records account for 27 field-level differences in the pasted output (including Churros' four fields); the unchanged Thenthuk record is included in the plan's record list but has an empty `changes` array. The supplied output also confirms zero missing database rows, unmatched database rows, unlinked database rows, slug candidates, ambiguous unlinked rows, and identity conflicts. The plan's safety block confirms no writes and no automatic apply.
+The 10 changed records account for 28 field-level differences in the pasted output (including Churros' four fields); the unchanged Thenthuk record is included in the plan's record list but has an empty `changes` array. The supplied output also confirms zero missing database rows, unmatched database rows, unlinked database rows, slug candidates, ambiguous unlinked rows, and identity conflicts. The plan's safety block confirms no writes and no automatic apply.
 
 ### Churros identity clarification
 
