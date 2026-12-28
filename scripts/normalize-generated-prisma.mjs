@@ -15,10 +15,10 @@ async function normalizeDirectory(directory) {
       continue;
     }
 
-    if (!entry.isFile() || !/\\.tsx?$/.test(entry.name)) continue;
+    if (!entry.isFile() || !/\.tsx?$/.test(entry.name)) continue;
 
     const original = await readFile(filePath, "utf8");
-    const cleaned = original.replace(/[ \\t]+(?=\\r?$)/gm, "");
+    const cleaned = original.replace(/[ \t]+(?=\r?$)/gm, "");
 
     if (cleaned !== original) {
       await writeFile(filePath, cleaned, "utf8");
@@ -33,5 +33,5 @@ const count = await normalizeDirectory(root);
 console.log(
   count === 0
     ? "Generated Prisma TypeScript files already have clean line endings."
-    : `Normalized trailing whitespace in ${count} generated Prisma TypeScript files.`,
+    : \`Normalized trailing whitespace in \${count} generated Prisma TypeScript files.\`,
 );
