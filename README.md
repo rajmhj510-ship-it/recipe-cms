@@ -15,13 +15,13 @@ npm run dev
 
 Open http://localhost:3000.
 
-The production build runs Prisma migrations before building:
+The production build generates Prisma Client and the cookbook image manifest. When Vercel sets `VERCEL_ENV=production`, the build also runs the guarded production migration script before the Next.js build. A local non-production build skips production migrations:
 
 ```bash
 npm run build
 ```
 
-Only run the build against a database whose migration target is configured intentionally.
+Only run a production deployment against the intentionally configured production database. Before a release that introduces migrations, verify the intended production connection with `npx prisma migrate status`.
 
 ## Cookbook content
 
@@ -59,22 +59,18 @@ Recipes that still lack usable ingredients or instructions remain flagged for ed
 
 ## Importing cookbook recipes
 
-After setting `DATABASE_URL`, generate the Prisma client and use the repository's importer scripts:
+The importer reads local JSON files from `content/cookbook/data/`. Category index arrays are skipped; individual recipe records are imported. Each new recipe, its category upsert, ingredient sections/items, and instruction sections/steps are committed in one transaction. Existing records are not blanket-overwritten by the normal importer. A failed recipe is rolled back, counted separately, and causes a non-zero process exit. Imported image URLs are local paths under `/cookbook/images/`.
+
+For an explicitly targeted database, first verify `DATABASE_URL` and use the read-only dry run:
 
 ```bash
 npx prisma generate
 npm run cookbook:import:dry-run
 ```
 
-The importer is **read-only by default**: it checks the source files against the configured database and reports how many recipes and legacy image URLs it would change, without writing anything. Review this dry-run output first. To explicitly apply the import and image URL migrations, run:
+The manual `npm run cookbook:import` command applies the importer to the configured database. Treat that as a database write and do not use it against production as a routine deployment step.
 
-```bash
-npm run cookbook:import
-```
-
-The importer reads only local JSON files from `content/cookbook/data/`. Category index arrays are skipped; individual recipe records are imported. Existing records are skipped rather than overwritten. Each new recipe, its category upsert, ingredient sections/items, and instruction sections/steps are committed in one transaction. A failed recipe is rolled back, counted separately, and causes a non-zero process exit. Imported image URLs are local paths under `/cookbook/images/`.
-
-Always verify that `DATABASE_URL` points to the intended database before running either mode. Review the dry-run output before using `--apply`. Production builds run the guarded migration-and-import script after migrations succeed. The local `--apply` command is for manual synchronization only.
+Production builds run `scripts/deploy-production-migrations.mjs` after Prisma Client and the image manifest are generated. That script deploys Prisma migrations, then skips cookbook import unless `ENABLE_PRODUCTION_COOKBOOK_IMPORT=true` is explicitly configured. The production import remains opt-in and must not be enabled for a broad content overwrite. Review exact source-ID matches and field-level differences first; use a separately approved, narrowly scoped operation for existing production recipes.
 
 ## Deployment
 
@@ -114,6 +110,6 @@ The only login is the protected admin login at `/admin/login`. Set `ADMIN_PASSWO
 
 ## GitHub cookbook publishing
 
-Production deployments apply Prisma migrations and then run the cookbook importer against `content/cookbook/data`. New GitHub-managed recipes are created in the database automatically. For existing recipes, the importer only fills missing timing, serving, text-yield, and legacy image fields; it does not overwrite editor-maintained titles, descriptions, ingredients, or instructions.
+Production deployments apply Prisma migrations through the guarded deployment script. Cookbook import is skipped by default and is not required for a code/assets deployment. New or changed GitHub-managed recipe content does not become live in PostgreSQL merely because the application is deployed. Any production content synchronization must be reviewed separately, matched by stable source ID, and explicitly approved; do not enable `ENABLE_PRODUCTION_COOKBOOK_IMPORT` as a routine deployment setting.
 
 Run `npm run cookbook:import:dry-run` to preview changes locally, or `npm run cookbook:import` to apply them against the configured database.
