@@ -143,3 +143,18 @@ After the single deployment reaches READY, verify the production alias, homepage
 - No production database import/sync is included.
 - No new recipes are added during the existing-catalogue audit.
 - Existing generated images are preserved; no image is regenerated, replaced or deleted.
+
+
+## Production Prisma migration-ledger inspection (2026-12-28)
+
+A read-only SELECT against the production branch's public."_prisma_migrations" table returned 10 ledger rows for 7 distinct migration names. All 10 rows have finished_at populated and rolled_back_at IS NULL. The seven migration names currently present under prisma/migrations/ are represented in the ledger.
+
+The inspection also found historical ledger irregularities that should be understood before any future migration-history repair:
+
+- 20260911105149_init appears twice, with the same checksum and one applied step in each row.
+- 20260914121423_add_github_recipe_structure appears twice, with the same checksum and one applied step in each row.
+- 20261210130000_add_recipe_time_estimate_flag appears once in production but is absent from current GitHub main. Its checksum is identical to the current 20261211130000_add_recipe_time_estimate_provenance migration SQL; its ledger row reports zero applied steps and a finished timestamp. The current migration SQL hash was independently calculated and matches that checksum.
+
+These facts establish duplicate historical entries and one orphaned historical migration name; they do not establish why those rows were recorded. Do not delete or edit rows in _prisma_migrations, recreate migrations, or use migrate resolve as a cleanup shortcut. No production schema or ledger writes were made during this inspection.
+
+**Release gate:** before a future production deployment that introduces a new migration, run npx prisma migrate status from the user's validated local checkout against the intended production connection and capture the exact result. If Prisma reports failed, divergent, or unapplied history, stop and review the migration history with the user before deploying. The current audit has not established a migration failure, and this historical anomaly alone is not evidence that the schema is incorrect.
