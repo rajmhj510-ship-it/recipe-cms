@@ -1458,3 +1458,6 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 
 - **Indian ID 485 Chicken Curry source check (2026-12-28):** Compared bone-in yogurt-marinated curry and onion-tomato masala sequence with Sanjeev Kapoor, Swasthi's Recipes, Khin's Kitchen and BBC Radio Scotland references. Duplicate spice use is intentional across the separate marinade/base sections; chicken is simmered until the thickest pieces reach 74°C rather than relying on a fixed time. No recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
+
+
+- **Indian ID 401 Chicken Chettinad regional identity check (2026-12-28):** Confirmed the roasted coriander/cumin/fennel/chilli/pepper and coconut masala paste, curry leaves and bone-in chicken technique against Alfred Prasad, Chef Varun Inamdar and Chettinad-focused references. Current 5–6 peppercorns and 2 tbsp coconut are notably restrained compared with stronger regional formulations; retained as a mild house variation rather than silently changing the recipe. No image or recipe edit. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
