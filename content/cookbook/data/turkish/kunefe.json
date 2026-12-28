@@ -1,7 +1,7 @@
 {
   "id": 3006,
   "title": "Künefe",
-  "description": "A spectacular Turkish dessert of crisp golden kadayıf pastry surrounding stretchy melted cheese, finished with fragrant syrup and premium pistachios.",
+  "description": "A home-style Antakya künefe of crisp buttered kadayıf surrounding stretchy cheese, baked or griddled until golden and soaked with sugar syrup. Fresh unsalted Antakya künefe cheese is traditional; low-moisture mozzarella is a convenient substitute. Pistachios are a common garnish, and rosewater is an optional variation.",
   "category": "Turkish",
   "time": "About 40 min",
   "difficulty": "Medium",
@@ -12,7 +12,7 @@
       "title": "Künefe",
       "items": [
         "400 g fresh kadayıf pastry",
-        "250 g unsalted mozzarella or künefe cheese",
+        "250 g fresh unsalted Antakya künefe cheese (traditional) or low-moisture mozzarella (substitute)",
         "150 g clarified butter",
         "50 g pistachios, finely ground"
       ]
@@ -23,7 +23,7 @@
         "250 g granulated sugar",
         "200 ml water",
         "1 tablespoon lemon juice",
-        "1 teaspoon rose water"
+        "1 teaspoon rose water (optional variation)"
       ]
     }
   ],
