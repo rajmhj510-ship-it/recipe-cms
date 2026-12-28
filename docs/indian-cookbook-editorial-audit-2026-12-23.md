@@ -1047,3 +1047,62 @@ Sources:
 - Hari Ghotra, “Brown Masala Sauce” (recipe method): https://www.harighotra.co.uk/brown-masala-sauce-recipe/amp
 
 No recipe JSON, index, image, or image path was changed for these four reviews.
+
+## Source-backed technique follow-up — Gobi Masala (ID 476, 2026-12-28)
+
+Compared the catalogue's sautéed-cauliflower curry with established North Indian gobi masala and cauliflower-gravy methods.
+
+- Lightly sautéing or briefly blanching florets before simmering them in onion-tomato masala is a recognized way to keep the cauliflower intact. The catalogue's separate 2 tbsp cauliflower oil and 3 tbsp gravy oil are explicitly assigned to separate stages, so the quantities are not an accidental duplicate.
+- The two-stage seasoning (turmeric/chilli on the florets, then a separate measured masala for the gravy) is coherent. Amchur or lemon at the finish provides the stated tang; the recipe lists both alternatives.
+- The 8–12-minute covered finish is plausible for lightly pre-cooked, bite-sized florets. The instruction to judge tenderness by piercing and add water only if the gravy catches is preferable to relying on time alone.
+- The chef tip about blanching is optional and does not contradict the main method. No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Yummy Indian Kitchen, “Cauliflower Curry / Gobi Masala”: https://yummyindiankitchen.com/cauliflower-curry-recipe-cauliflower-gravy-gobi-curry/
+- From Sushma's Kitchen, “Cauliflower Curry / Gobi Masala”: https://www.fromsushmaskitchen.com/2020/04/cauliflower-curry-gobi-masala.html
+
+## Source-backed technique follow-up — Chole Bhature (ID 508, 2026-12-28)
+
+Compared the catalogue's complete North Indian chole-bhature meal with Punjabi chole and bhatura methods, including the Uttarakhand Open University Indian cookery material and established recipe references.
+
+- The overnight soak, pressure-cooking chickpeas until fully tender, separate onion-tomato masala, whole-spice tempering, amchur/chole masala finish and 20–25-minute curry simmer are coherent. The method correctly treats cooker time as variable with chickpea age and equipment.
+- Tea bag use is explicitly optional and removed after cooking; it is a colour aid, not a required flavour ingredient. The separate salt additions are assigned to chickpea cooking and final curry seasoning.
+- The bhatura formula (maida, semolina, yogurt, chemical leavening, covered rest) is consistent with no-yeast Punjabi methods. The 175–185°C frying target, small batches and adjustment between batches are practical. The 2-hour dough rest is compatible with the time estimate.
+- The recipe clearly separates overnight soaking and dough resting in its approximately 11-hour total. No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- WhiskAffair, “Chole Bhature”: https://www.whiskaffair.com/chole-bhature/
+- Cook With Manali, “Chole Bhature”: https://www.cookwithmanali.com/chole-bhature/
+- Cook With Manali, “How to make Bhatura”: https://www.cookwithmanali.com/how-to-make-bhatura/
+- Uttarakhand Open University, “Introduction to Indian Cookery”: https://uou.ac.in/sites/default/files/slm/BHM-401T.pdf
+
+## Source-backed technique follow-up — Churma Ladoo (ID 449, 2026-12-28)
+
+Compared the catalogue's Rajasthani fried-wheat churma ladoo with Sanjeev Kapoor Khazana's Churma Laddoo and AskNestlé's churma ladoo method.
+
+- Whole-wheat flour rubbed with ghee, formed into firm dough pieces, slowly fried until cooked through, cooled, coarsely ground and bound with melted jaggery and ghee is a well-established Rajasthani churma-ladoo process. The catalogue's use of milk for kneading and semolina for texture is a household variation.
+- Jaggery should be melted gently and not taken to a hard caramel stage; the recipe explicitly removes it from heat once fluid. Nuts, poppy seeds, cardamom and nutmeg are plausible flavour and texture additions.
+- The ¾ cup binding ghee is generous compared with some published formulas. Published fat quantities vary, and the method gives no fixed absorption endpoint; record this as a scale-sensitive richness point rather than a proven error. A future kitchen test could determine whether the full amount is needed for the listed 2 cups of flour. No speculative quantity change made.
+- No other source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Sanjeev Kapoor Khazana, “Churma Laddoo”: https://www.sanjeevkapoor.com/Recipe/Churma-Laddoo---SK-Khazana.html
+- Sanjeev Kapoor Khazana, “Churma Laddoo - SK Khazana”: https://www.sanjeevkapoor.com/Recipe/Churma-Laddoo---SK-Khazana.html
+- AskNestlé, “Churma Ladoo (Wheat Flour Ladoo)”: https://www.asknestle.in/recipes/churma-ladoo-wheat-flour-ladoo
+
+## Source-backed technique follow-up — Classic Bengali Sandesh (ID 442, 2026-12-28)
+
+Compared the catalogue's fresh-chenna sandesh with Dassana's Veg Recipes, Cook With Manali, Spice Up The Curry, Sanjeev Kapoor Khazana and Uttarakhand Open University's regional-cuisine teaching material.
+
+- Freshly split milk, rinsed and drained chenna, kneading until smooth, adding fine sugar and gently cooking the mixture on low heat until it just thickens are all documented sandesh methods. Published cooking times vary from about 4–5 to 8–9 minutes with pan and batch size; the catalogue's 5–7-minute range is within that practical spread.
+- The recipe correctly warns that overcooking makes the chenna dry and crumbly. Its instruction to keep the finished mixture moist and pliable is central to the desired texture.
+- Cardamom, saffron, optional rose/kewra water and nut garnish are reasonable flavour variants. Chilling promptly and keeping fresh chenna sweets refrigerated is appropriate.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Dassana's Veg Recipes, “Sandesh Recipe (Traditional Bengali Sweet)”: https://www.vegrecipesofindia.com/sandesh-recipe-for-durga-pooja/
+- Cook With Manali, “Sandesh - Bengali Sweet”: https://www.cookwithmanali.com/sandesh-bengali-sweet/
+- Spice Up The Curry, “Sandesh Recipe (Bengali Sweet Sondesh)”: https://www.spiceupthecurry.com/sandesh-recipe/
+- Uttarakhand Open University, “Regional Cuisines of India-II,” Sandesh: https://uou.ac.in/sites/default/files/slm/BHM-602AT.pdf
+
+No recipe JSON, index, image, or image path was changed for these four reviews.
