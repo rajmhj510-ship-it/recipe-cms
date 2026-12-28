@@ -569,3 +569,22 @@ Sources:
 - IGNOU eGyanKosh, “Poultry Meat Products” (reshmi kebab method): https://egyankosh.ac.in/bitstream/123456789/10748/1/Unit-10.pdf
 
 No recipe JSON, index, image, or image path was changed.
+
+
+## Regional identity follow-up — Kashmiri Rogan Josh (Pandit Style, ID 498, 2026-12-28)
+
+Compared the catalogue's explicitly Pandit-style rogan josh with FSSAI's Jammu and Kashmir culinary guidance, Uttarakhand Open University's regional cuisine teaching material, Shanaz Rafiq's Pandit-style recipe, Headbanger's Kitchen's traditional Kashmiri version, and recent reporting on the distinction between Pandit and Muslim preparations.
+
+- The recipe's defining Pandit profile is accurate: mustard oil, yogurt, Kashmiri chilli, fennel, dry ginger, hing, cardamom and slow-braised bone-in mutton; onion, garlic and tomato are deliberately omitted. FSSAI specifically notes the Pandit use of hing, yogurt, mustard oil, dry ginger and fennel, contrasted with the Muslim use of onion/garlic.
+- The gradual addition of whisked yogurt over low heat with continuous stirring, followed by a long gentle braise, is consistent with published Pandit-style methods. The relatively fluid gravy and red spiced-oil finish are more appropriate than a thick cream-based restaurant gravy.
+- The recipe's additional cumin, black cardamom, cinnamon, cloves and bay leaf are within documented formulations, though whole-spice combinations vary. Ratan jot/alkanet or mawal/cockscomb may be used for colour in some versions, but their absence does not make this formulation invalid because Kashmiri chilli also contributes colour.
+- No source-backed defect requiring a recipe edit was found. The title and description are unusually precise about the Pandit identity and explicitly distinguish restaurant adaptations; retain this specificity. Preserve recipe and image.
+
+Sources:
+- FSSAI, “Culinary classification of Jammu and Kashmir” and “Suggestive Thalis of Jammu and Kashmir”: https://fssai.gov.in/docs/knowledge-hub/books/Eat-Right-India-Thali-English.pdf
+- Uttarakhand Open University, “Regional Cuisines of India-I,” Roganjosh: https://uou.ac.in/sites/default/files/slm/BHM-502AT.pdf
+- Shanaz Rafiq, “Mutton Rogan Josh Kashmiri Pandit Style”: https://www.shanazrafiq.com/2020/09/mutton-rogan-josh/
+- Headbanger's Kitchen, “Traditional Rogan Josh”: https://headbangerskitchen.com/rogan-josh/
+- Indian Express, “Kashmiri Muslim vs Pandit-style Rogan Josh: What's the difference?”: https://indianexpress.com/article/lifestyle/food-wine/kashmiri-rogan-josh-history-persian-origins-variations-taste-atlas-11004795/
+
+No recipe JSON, index, image, or image path was changed.
