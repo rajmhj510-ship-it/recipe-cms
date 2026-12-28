@@ -1220,3 +1220,59 @@ Sources:
 - King Arthur Baking, “Jalebi: A South Asian sweet worth breaking out the fryer for”: https://www.kingarthurbaking.com/blog/2021/09/13/homemade-jalebi-south-asian-fried-sweet
 
 No recipe JSON, index, image, or image path was changed for these four reviews.
+
+## Source-backed technique follow-up — Classic Indian Chole (ID 468, 2026-12-28)
+
+Compared the catalogue's North Indian chickpea curry with Cook With Manali's Punjabi chole, Custer Dhaba, Indian Ambrosia and additional Punjabi preparations.
+
+- Overnight soaking, pressure-cooking dried chickpeas until fully tender, reserving cooking liquid and simmering the chickpeas in an onion-tomato masala are established methods. The recipe correctly makes cooker timing dependent on chickpea age and appliance, and offers a longer stovetop option.
+- The 2 large onions, 2 large tomatoes, 2 tbsp oil and measured ginger-garlic/spice quantities are plausible for 1 cup dried chickpeas or 2½–3 cups canned chickpeas. Published versions vary in oil, whole spices and whether tea is used for colour; none establishes a clear defect in this simpler home-style formula.
+- Amchur or lemon is an appropriate tangy finish; reserved chickpea cooking liquid is used to build body. The recipe does not make a strict Amritsari/Pindi claim and its onion-tomato base is accurately described as a general North Indian chole.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Cook With Manali, “Punjabi Chole (Chickpeas Curry)”: https://www.cookwithmanali.com/punjabi-chole-chickpeas-curry/
+- Custer Dhaba, “Punjabi Chole Recipe”: https://custerdhaba.com/punjabi-chole.html
+- Indian Ambrosia, “Punjabi Chole Recipe”: https://indianambrosia.com/punjabi-chole-recipe/
+
+## Regional identity and technique follow-up — Coconut-Based Gravy (Thengai Kuzhambu Style) (ID 526, 2026-12-28)
+
+Compared the catalogue's roasted-coconut and tamarind gravy with Tamil Nadu/Nanjil Nadu thengai aracha kuzhambu and related coconut kuzhambu preparations.
+
+- Roasting coriander, cumin, pepper and dried chillies; sautéing shallots and aromatics; browning fresh coconut; grinding with tamarind; and simmering the paste in a mustard/curry-leaf tempering are documented South Tamil Nadu coconut-kuzhambu techniques.
+- The source recipes differ in the precise spice mix, use of dal, oil and vegetables. The catalogue's optional fennel, ginger-garlic and mixed-vegetable pathway is a house-style variation; the broad “Thengai Kuzhambu Style” label is appropriately qualified rather than claiming one canonical recipe.
+- The 1–1½ cups water is an adjustable starting point for 1 cup coconut and the recipe explicitly directs a gentle 10–15-minute simmer with stirring to prevent the paste catching. The caution against a hard boil is reasonable for a concentrated coconut emulsion.
+- Rice is the strongest regional serving match; idli and dosa are plausible alternatives. No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Subbus Kitchen, “Thengai Varuthu Aracha Kuzhambu”: https://www.subbuskitchen.com/thengai-varuthuaraitha-kuzhambu/
+- Subbus Kitchen, “Ulli Thengai Aracha Kuzhambu”: https://www.subbuskitchen.com/ulli-thengai-araitha-kozhambu/
+- Subbus Kitchen, “Coconut Garlic Kuzhambu”: https://www.subbuskitchen.com/coconut-garlic-kuzhambu-recipe-thengai/
+
+## Technique and food-storage follow-up — Dhaniya Chutney (ID 457, 2026-12-28)
+
+Compared the catalogue's fresh coriander chutney with Dassana's Veg Recipes coriander chutney and other hari-chutney preparations, plus food-science guidance on fresh herb dips.
+
+- Fresh coriander leaves and tender stems, green chilli, ginger, lemon and roasted cumin form a well-established dhania chutney base. The 2 tightly packed cups coriander with only 2–3 tbsp water is plausible for a thick one-cup condiment; water is correctly added gradually.
+- Optional garlic and yogurt are common household variations. The yogurt is incorporated after the base is blended, and the recipe correctly recommends adding it close to serving and keeping the finished condiment chilled.
+- The 1–2-day refrigerated use guidance is appropriately conservative for a fresh, unpreserved herb dip. BARC describes mint-coriander dip as highly perishable under ambient storage, supporting the recipe's prompt refrigeration rather than any room-temperature shelf-life claim.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Dassana's Veg Recipes, “Coriander Chutney (Cilantro Chutney)”: https://www.vegrecipesofindia.com/coriander-chutney/
+- Bhabha Atomic Research Centre, “Preservative-free Shelf Stable Ready-to-Eat Blended Mint Coriander Spice Dip”: https://www.barc.gov.in/technologies/ab66ftd/index.html
+
+## Technique and dairy-storage follow-up — Doodh Barfi (ID 440, 2026-12-28)
+
+Compared the catalogue's scratch-made milk-solid barfi with milk-reduction methods and traditional khoya-based barfi techniques.
+
+- Starting with 1 L full-fat milk and reducing it in a heavy pan to thick, grainy milk solids before adding sugar, ghee and cardamom is a valid from-scratch method. It is distinct from quicker recipes that start with milk powder or purchased khoya; those shortcuts are not directly comparable.
+- The instructions correctly emphasize frequent stirring and scraping, since milk solids can scorch as moisture falls. Adding sugar only after reduction and cooking until the mixture leaves the pan sides is a practical setting cue.
+- Two teaspoons ghee for 1 L milk is a restrained enrichment rather than a rich commercial mithai formula; the recipe does not claim a soft, high-fat mawa burfi. The 2–3-hour estimate is explicitly variable with pan width and heat. The 20-piece yield depends on tray size and cut size but is plausible as small mithai portions.
+- Prompt cooling and refrigeration are appropriate for a sweet made from fresh milk solids. No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Mildly Indian, “Doodh Barfi”: https://mildlyindian.com/doodh-barfi-milkpowder-fudge/ (the article distinguishes the quick milk-powder method from starting with whole milk and reducing it to mawa)
+- General milk-solid reduction technique cross-check: https://www.vegrecipesofindia.com/khoya-recipe-mawa-recipe/
+
+No recipe JSON, index, image, or image path was changed for these four reviews.
