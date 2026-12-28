@@ -1488,3 +1488,6 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 
 - **Indian ID 421 Chicken Seekh Kabab source check (2026-12-28):** Compared minced chicken, egg/besan binding, squeezed onion, kneading/chilling and skewer cooking with Smita Deo/Get Curried, NDTV Food and poultry technology references. The 74°C minced-poultry endpoint and outdoor-only charcoal-smoke restriction are sound. No recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
+
+
+- **Indian ID 422 Reshmi Kabab source check (2026-12-28):** Compared the two-stage lemon/salt and yogurt/cream/cashew marinades, mild spice profile and tandoor/oven/stovetop cooking with Smita Deo, Salma the Chef, Awesome Cuisine and poultry technology material. The 74°C endpoint and refrigerated marination are sound. No recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
