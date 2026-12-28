@@ -1276,3 +1276,63 @@ Sources:
 - General milk-solid reduction technique cross-check: https://www.vegrecipesofindia.com/khoya-recipe-mawa-recipe/
 
 No recipe JSON, index, image, or image path was changed for these four reviews.
+
+## Regional technique follow-up — Jodhpuri Mirchi Vada (ID 463, 2026-12-28)
+
+Compared the catalogue's stuffed Rajasthani chilli fritters with Chef Ranveer Brar's Jodhpuri method, Mamta's Kitchen's two Jodhpur variants and other regional preparations.
+
+- Large, thick-walled Bhavnagri-type chillies slit lengthwise, optionally deseeded, filled with spiced mashed potato, coated in besan batter and deep-fried over steady medium heat are the defining Jodhpur-style method. The catalogue's potato filling uses cumin, fennel, coriander, amchur and ginger; these are consistent with documented versions.
+- Rice flour in the besan coating is a plausible crispness variation. Batter thickness, pepper size and frying time vary; the catalogue's 170–175°C target and 5–7-minute range are reasonable for large stuffed peppers and include a tenderness check.
+- The yield of 8–10 pieces is consistent with the stated pepper count. Cooling the filling before stuffing and drying the washed peppers are sound practical controls.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Chef Ranveer Brar, “Jodhpuri Mirchi Vada”: https://www.youtube.com/watch?v=Bq13NfBy_0Q
+- Mamta's Kitchen, “Mirchi Vada Stuffed Green Chillies Jodhpur Style”: https://www.mamtaskitchen.com/recipe_display.php?id=10277
+- Cubes N Juliennes, “Jodhpuri Mirchi Vada”: https://www.cubesnjuliennes.com/jodhpuri-mirchi-vada-html/
+
+## Regional fermentation and steaming follow-up — Goan Sannas (ID 503, 2026-12-28)
+
+Compared the catalogue's rice-and-coconut steamed cakes with Goan sannas recipes from Celebration in My Kitchen, NDTV Food and Aromatic Essence.
+
+- Goan sannas are characterized by a fermented rice batter with coconut, traditionally leavened with toddy; yeast is a recognized substitute when toddy is unavailable. The recipe clearly separates the toddy and yeast alternatives and explicitly avoids combining both starters.
+- Parboiled/red rice, coconut and a small amount of cooked rice for softness are plausible. The listed ½ cup toddy for 1 cup rice is lower than some published ratios, but the recipe allows warm water as needed during grinding; batter consistency and a visible rise are the controlling cues. No proven liquid shortfall can be established from the written method.
+- Fermentation duration varies by starter and ambient temperature. The recipe uses 6–8 hours and directs the cook to wait for a noticeable rise and bubbles rather than relying on time alone. Published toddy methods can ferment faster in warm conditions.
+- A 12–15-minute steam and skewer/centre-set check are consistent with published sannas methods. The description appropriately identifies both Goan and Mangalorean traditions and does not claim exclusive origin.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Celebration in My Kitchen, “Sannas”: https://www.celebrationinmykitchen.com/sannas/sannas
+- NDTV Food, “Sannas Recipe”: https://food.ndtv.com/recipe-sannas-218364
+- Aromatic Essence, “Sanna | Sannas | Goan Steamed Rice Cakes”: https://aromaticessence.co/sanna-sannas-goan-steamed-rice-cakes/
+
+## Technique and yield follow-up — Hara Bhara Kebab (ID 416, 2026-12-28)
+
+Compared the catalogue's spinach, peas and potato patties with Cook With Manali, Dassana's Veg Recipes, Patak's, SBS Hindi and other North Indian restaurant-style methods.
+
+- Blanching spinach, squeezing it very dry, combining with peas and potato, then binding with breadcrumbs and cornflour/besan before shaping and shallow-frying is a well-established hara bhara kebab technique. The recipe correctly treats moisture removal as the key to shape retention.
+- The 2 cups spinach, ½ cup peas and one potato form a relatively green-forward mixture. Paneer and garlic are explicitly optional; cashews are used as a topping, consistent with restaurant-style versions.
+- Yield of 12–15 medium kebabs is more dependent on actual drained spinach weight and portion size than the source recipes' differing yields. Flagged as portion-sensitive, not a demonstrated error: the recipe defines 2–3-inch patties and the binder is added only until the mixture holds together.
+- Shallow-frying 3–4 minutes per side and the alternative 190°C oven method are plausible; the recipe correctly makes baking time depend on thickness and browning.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Cook With Manali, “Hara Bhara Kebab”: https://www.cookwithmanali.com/hara-bhara-kebab/
+- Dassana's Veg Recipes, “Hara Bhara Kabab”: https://www.vegrecipesofindia.com/hara-bhara-kabab/
+- Patak's, “Hara Bhara Kebab”: https://www.pataks.co.uk/recipes/hara-bhara-kebab
+- SBS Hindi, “Hara bhara kebab”: https://www.sbs.com.au/language/hindi/en/article/perfect-for-australian-winter-parties-hara-bhara-kebab/4zl408v6f
+
+## Technique follow-up — Idiyappam (String Hoppers) (ID 502, 2026-12-28)
+
+Compared the catalogue's hot-water rice-flour dough and press-steamed nests with ICAR–Central Rice Research Institute's Kerala idiyappam recipe and established Kerala string-hopper methods.
+
+- Finely roasted rice flour mixed with salt, boiling water added gradually, brief kneading into a soft non-cracking dough, pressing through a fine idiyappam mould and steaming on greased plates are directly supported by ICAR's Kerala recipe.
+- The catalogue's 1½–2 cups hot water for 2 cups flour corresponds to 0.75–1 cup water per cup flour, within the range of the ICAR recipe (1¼–1½ cups for 1½ cups flour). The instruction correctly prioritizes dough texture over forcing all the water into the flour.
+- An 8–10-minute steam is close to ICAR's 7–9-minute method; the recipe also checks that the strands are cooked through rather than floury. Coconut garnish and coconut-milk/curry accompaniments are appropriate.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- ICAR–Central Rice Research Institute, “Idiyappam” (Kerala recipe): https://icar-crri.in/wp-content/uploads/2023/05/final_book_ldas.pdf
+- Jinoo's Kitchen, “Idiyappam recipe, Kerala Nool puttu”: https://www.jinooskitchen.com/idiyappam-recipe-with-rice-flour/
+
+No recipe JSON, index, image, or image path was changed for these four reviews.
