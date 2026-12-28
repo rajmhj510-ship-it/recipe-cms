@@ -1391,3 +1391,65 @@ Sources:
 - Foodies Terminal, “Kadai Mushroom”: https://foodiesterminal.com/kadai-mushroom/
 
 No image files or paths were changed in this review group.
+
+## Source-backed technique follow-up — Kaju Katli (ID 441, 2026-12-28)
+
+Compared the catalogue's cashew-to-sugar ratio, syrup stage, dough handling and rolling with Swasthi's Recipes, Hebbars Kitchen, Dassana's Veg Recipes and Subbus Kitchen.
+
+- 250 g cashews to 125 g sugar is a 2:1 nut-to-sugar ratio, a recognized less-sweet kaju katli formulation. The 60 ml water is consistent with recipes using a light one-thread syrup; the cashew powder is cooked until it comes together rather than being dried into a brittle mass.
+- Pulsing/grinding in short bursts and sifting are important to avoid releasing too much cashew oil and to keep the finished texture smooth. Published advice differs on whether to chill or use room-temperature cashews; this is a technique variation, not a proven defect in the current recipe.
+- Cooling until safe to handle before kneading, rolling between parchment and cutting while the dough remains pliable are sensible handling steps. The optional rose/kewra water and silver leaf are appropriate finishing variations.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Swasthi's Recipes, “Kaju Katli Recipe”: https://www.indianhealthyrecipes.com/kaju-katli-kaju-barfi/
+- Hebbars Kitchen, “Kaju Katli Recipe”: https://hebbarskitchen.com/kaju-katli-recipe-kaju-barfi-recipe-2/
+- Dassana's Veg Recipes, “Kaju Katli”: https://www.vegrecipesofindia.com/kaju-katli-recipe-kaju-katli/
+- Subbus Kitchen, “Kaju Katli”: https://www.subbuskitchen.com/kaju-katli-cashew-burfi/
+
+## Technique and dairy-handling follow-up — Kalakand (ID 443, 2026-12-28)
+
+Compared the catalogue's milk-reduced paneer kalakand with traditional milk-curdling and paneer/condensed-milk shortcut variants.
+
+- Reducing full-fat milk, adding fresh paneer/chenna, then cooking with condensed milk and sugar until the mass leaves the pan is a recognized grainy kalakand method. Published versions vary from traditional milk-only reduction/curdling to quicker paneer-condensed-milk versions; the catalogue deliberately combines milk reduction with fresh or purchased paneer.
+- The extra litre of milk is clearly reserved only for making paneer from scratch; the litre for reduction remains separate. The acid is only used in the scratch-paneer path, and the method explicitly skips it when purchased paneer is used.
+- The 2–2½-hour estimate is plausible for milk reduction and setting, with extra time noted for paneer preparation. Prompt cooling and refrigeration are appropriate for this fresh-dairy sweet.
+- **Correction:** Marked edible silver leaf as optional in the ingredient list and made the method conditional, matching the description's existing “optional” wording.
+- No other source-backed defect requiring a recipe edit was found. Preserve image and image path.
+
+Sources:
+- Dassana's Veg Recipes, “Quick Kalakand”: https://www.vegrecipesofindia.com/kalakand-recipe-quick-kalakand-recipe/
+- Sandhiya's Cookbook, “Kalakand Recipe”: https://www.sandhiyascookbook.com/2024/10/kalakand-recipe-indian-milk-cake.html
+- Zerotherapy, traditional milk-curdled kalakand preparation: https://zerotherapy.com/books/Recipes%20Book.pdf
+
+## Regional identity and technique follow-up — Kopra Paak (ID 445, 2026-12-28)
+
+Compared the catalogue's fresh-coconut/khoya burfi with Gujarati kopra paak methods from Spice Up The Curry, Neha's Cook Book, Mayuri's Jikoni and Times of India.
+
+- Fresh grated coconut, khoya/mawa, sugar, milk, ghee, saffron and cardamom are all established kopra paak ingredients. Some recipes combine coconut, sugar and milk directly and reduce; others prepare sugar syrup before adding mawa and coconut. The catalogue uses the latter approach.
+- The 4 tbsp ghee is allocated across coconut sauté (2 tbsp), khoya cooking (1 tbsp) and final cooking (1 tbsp), so the full quantity is accounted for. A 1½-cup sugar quantity is sweet relative to some formulations, but published ratios vary with fresh versus desiccated coconut, khoya amount and desired mithai firmness; no clear quantity error is established.
+- A light one-string syrup and cooking the combined mixture until it leaves the pan are consistent setting cues. Cooling completely before cutting is important to avoid a soft, collapsing slab.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Spice Up The Curry, “Kopra Pak Recipe (Gujarati Topra Pak)”: https://www.spiceupthecurry.com/kopra-pak-coconut-burfi-recipe/
+- Neha's Cook Book, “Kopra Pak Recipe”: https://www.nehascookbook.com/kopra-pak-recipe-gujarati-topra-pak-nariyal-ki-barfi-coconut-barfi/
+- Mayuri's Jikoni, “Fresh Coconut Barfi”: https://mayuris-jikoni.com/2015/11/04/coconut-barfi/
+- Times of India, “Kopra Pak”: https://recipes.timesofindia.com/recipes/kopra-pak/amp_recipeshow/60119187.cms
+
+## Regional identity and food-safety follow-up — Kori Gassi (ID 487, 2026-12-28)
+
+Compared the catalogue's Mangalorean chicken curry with Karnataka Tourism's regional cuisine material, Kannamma Cooks, Maunika Gowardhan and Archana's Kitchen.
+
+- Kori gassi is a Mangalorean coastal chicken curry built around coconut, dried red chillies, coriander, cumin, pepper, fenugreek and tamarind. Freshly ground coconut-spice paste and curry leaves are appropriate regional markers.
+- The catalogue's onion-tomato base and optional poppy seeds are house-style variations; it does not claim to be the only canonical Bunt/Mangalorean formulation. Other sources use coconut milk, roasted coconut or a different onion/tempering sequence.
+- The 1 kg bone-in chicken to 1 cup coconut and 8–10 dried chillies is a generous, spicy family-style batch. The method accounts for all listed ingredients and the 25–30-minute covered simmer is controlled by the explicit 74°C internal chicken endpoint, not time alone.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Karnataka Tourism, “Karnataka Cuisine” (Mangalore Chicken Curry/Kori Ghassi): https://karnatakatourism.org/wp-content/uploads/2020/05/Karnataka-Cuisine.pdf
+- Kannamma Cooks, “Kori Gassi – Mangalorean Chicken Curry”: https://www.kannammacooks.com/kori-gassi/
+- Maunika Gowardhan, “Kori Ghassi”: https://maunikagowardhan.co.uk/cook-in-a-curry/kori-ghassi-mangalorean-chicken-curry-with-curry-leaves-chillies-and-coconut-milk/
+- Archana's Kitchen, “Kori Gassi Recipe”: https://www.archanaskitchen.com/recipe/kori-gassi-mangalorean-style-chicken-curry-in-coconut-gravy
+
+No recipe images or image paths were changed in this review group.
