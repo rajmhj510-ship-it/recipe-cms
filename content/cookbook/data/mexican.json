@@ -137,7 +137,7 @@
     "category": "Mexican",
     "file": "data/mexican/mexican-chopped-salad.json",
     "image": "/cookbook/images/mexican/mexican-chopped-salad.jpg",
-    "description": "A colourful chopped salad of romaine, cabbage, roasted corn, black beans, peppers, cucumber, tomatoes, and Cotija, tossed with a zesty lime vinaigrette. Serve as a crisp side for tacos and enchiladas or add grilled protein for a main course.",
+    "description": "A modern Mexican-American restaurant-style chopped salad of romaine, cabbage, roasted corn, black beans, peppers, cucumber, tomatoes and Cotija, tossed with a zesty lime vinaigrette. Serve as a crisp side for tacos and enchiladas or add grilled protein for a main course.",
     "time": "30 min",
     "difficulty": "Easy",
     "servings": "4–6 side servings"
@@ -148,7 +148,7 @@
     "category": "Mexican",
     "file": "data/mexican/mexican-chicken-salad.json",
     "image": "/cookbook/images/mexican/mexican-chicken-salad.jpg",
-    "description": "A satisfying salad of seasoned grilled chicken, crisp greens, black beans, sweet corn, tomatoes, avocado, and peppers, finished with a smoky lime-yogurt dressing and crunchy tortilla strips. Serve as a fresh lunch or light main course.",
+    "description": "A Mexican-American/Southwestern-inspired main-course salad with seasoned grilled chicken, crisp greens, black beans, sweet corn, tomatoes, avocado and peppers. A smoky lime-yogurt dressing, optional cheese and crunchy tortilla strips give it a restaurant-style Tex-Mex profile.",
     "time": "35 min",
     "difficulty": "Easy",
     "servings": "4 servings"
@@ -269,7 +269,7 @@
     "category": "Mexican",
     "file": "data/mexican/mexican-corn-salad.json",
     "image": "/cookbook/images/mexican/mexican-corn-salad-esquites-style.jpg",
-    "description": "A warm Mexican street-corn salad made with charred sweet corn, a creamy lime dressing, Cotija cheese, chilli, and fresh cilantro. It brings the flavours of elote to an easy-to-serve bowl.",
+    "description": "A charred-corn version of Mexican esquites, inspired by the street snack of corn kernels served in a cup with creamy lime dressing, Cotija, chilli and cilantro. This home-style variation grills the corn for smoky flavour before folding it into mayonnaise and crema.",
     "time": "30 min",
     "difficulty": "Easy",
     "servings": "4–6 side servings"
