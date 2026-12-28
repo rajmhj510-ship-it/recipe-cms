@@ -1106,3 +1106,60 @@ Sources:
 - Uttarakhand Open University, “Regional Cuisines of India-II,” Sandesh: https://uou.ac.in/sites/default/files/slm/BHM-602AT.pdf
 
 No recipe JSON, index, image, or image path was changed for these four reviews.
+
+## Source-backed technique follow-up — Coconut Chutney (ID 464, 2026-12-28)
+
+Compared the catalogue's South Indian fresh-coconut chutney with recipes from Madhavi's Everyday Indian, Vidhya's Home Cooking, Achala Food and other South Indian home methods.
+
+- Fresh or thawed coconut, roasted chana dal, green chilli, ginger and water blended to a thick/pourable consistency are a standard chutney base. The catalogue's 1 cup coconut and 2 tbsp roasted gram ratio is directly represented in published versions.
+- Mustard seeds, urad dal, dried red chilli, curry leaves and hing form a conventional tempering. The 1 tbsp oil is somewhat generous relative to some small-batch references but within the variation seen in household recipes; no definite quantity defect is established.
+- The recipe correctly distinguishes roasted chana dal in the blend from raw urad dal in the tempering. Chilling promptly and preparing close to service are appropriate for fresh coconut chutney.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Madhavi's Everyday Indian, “South Indian Coconut Chutney”: https://www.madhuseverydayindian.com/coconut-chutney/
+- Vidhya's Home Cooking, “Coconut Chutney”: https://www.vidhyashomecooking.com/coconut-chutney-for-tiffins/
+- Achala Food, “Coconut Chutney Recipe”: https://www.achalafood.com/coconut-chutney-recipe/
+
+## Food-safety and technique follow-up — Curd Rice (Thayir Sadam) (ID 512, 2026-12-28)
+
+Compared the catalogue's South Indian curd rice with established thayir sadam preparations and public food-safety guidance for cooked rice.
+
+- Soft, slightly overcooked short/medium-grain rice folded into fresh yogurt, then finished with mustard, urad dal, curry leaves, chilli and ginger is consistent with South Indian thayir sadam. Milk, carrot and pomegranate are optional household variations.
+- The recipe explicitly spreads the rice in a shallow dish, refrigerates it within one hour if not serving promptly, and keeps the finished curd rice chilled. This is a strong, clear control for the Bacillus cereus risk associated with slowly cooled cooked rice.
+- New Zealand Ministry for Primary Industries and UK government guidance both advise eating rice immediately or cooling it rapidly and refrigerating it within one hour; reheating does not reliably destroy heat-stable toxin already produced. The catalogue's more conservative wording is appropriate.
+- The 1 cup rice to 2 cups water and 2 cups yogurt produces a soft, generous curd-rice texture; the recipe correctly allows milk and final liquid adjustment. No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- New Zealand Ministry for Primary Industries, “Bacillus cereus bacteria in rice and other starchy food”: https://www.mpi.govt.nz/food-safety-home/food-poisoning-symptoms-causes/bacillus-cereus-bacteria-rice-starchy-food
+- GOV.UK, “Home food fact checker”: https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker
+- Sharmis Passions, “Curd Rice”: https://www.sharmispassions.com/curd-rice-thayir-sadam/
+
+## Source-backed technique follow-up — Dahi Aloo (ID 474, 2026-12-28)
+
+Compared the catalogue's North Indian yogurt-based potato curry with established dahi aloo preparations and yogurt-curry technique.
+
+- Boiled and lightly fried potatoes in a spiced yogurt gravy are a recognized North Indian preparation. Cumin, ginger, green chilli, turmeric, coriander, fennel and garam masala provide a coherent flavour profile; kasuri methi is an optional house-style finish.
+- Whisking full-fat yogurt, lowering the heat before adding it, and maintaining only a gentle simmer are sound controls against splitting. The small besan slurry provides additional stabilization and is explicitly measured in the ingredients.
+- The two 1 tbsp cooking-fat stages correctly account for the listed 2 tbsp total. The alternative oil-plus-butter wording is carried through the method without accidentally adding butter to the ghee version.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Dassana's Veg Recipes, “Dahi Aloo”: https://www.vegrecipesofindia.com/dahi-aloo-recipe/
+- Swasthi's Recipes, “Dahi Aloo”: https://www.indianhealthyrecipes.com/dahi-aloo-recipe/
+
+## Source-backed technique follow-up — Dal Tadka (ID 470, 2026-12-28)
+
+Compared the catalogue's toor/optional masoor dal with Your Food Lab's double-tempering dal tadka, Foodie Trail's dhaba-style double tadka and additional home-style methods.
+
+- Toor dal with optional masoor, pressure-cooked until fully soft and lightly mashed, then simmered in an onion-tomato-spice base is a coherent dal tadka formulation. Pressure-cooker time is correctly left variable and the recipe directs users to follow the appliance's operating and release instructions.
+- A first tempering incorporated into the masala followed by a separate hot ghee/garlic/Kashmiri-chilli finish is an established double-tadka style. The listed 3 tbsp first-stage fat and 1 tbsp finishing fat are accounted for in separate steps.
+- Kasuri methi is listed as a finishing ingredient and added after the second tadka; this is a sequencing choice, not a missing ingredient. The recipe does not require charcoal smoking and offers a safe stovetop preparation.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Chef Sanjyot Keer / Your Food Lab, “Restaurant Style Double Dal Tadka”: https://www.youtube.com/watch?v=yHLSvkxrKg0
+- Foodie Trail, “Tadka Dal / Dal Tadka (Dhaba Style / Restaurant Style)”: https://www.foodie-trail.com/recipe_recipe/tarka-dal-dal-tarka-dhaba-style-restaurant-style/
+- Food Of Interest, “Dal Tadka”: https://foodofinterest.com/dal-tadka/
+
+No recipe JSON, index, image, or image path was changed for these four reviews.
