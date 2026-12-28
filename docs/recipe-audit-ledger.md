@@ -1494,3 +1494,6 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 
 - **Indian ID 498 Kashmiri Rogan Josh (Pandit Style) regional identity check (2026-12-28):** Confirmed mustard oil, yogurt, Kashmiri chilli, fennel, dry ginger and hing with FSSAI and regional references; onion, garlic and tomato are intentionally absent in the Pandit tradition. The gradual yogurt incorporation and fluid slow-braised gravy are coherent. No recipe or image change. Preserve this explicit regional distinction from Muslim/restaurant styles. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
+
+
+- **Indian ID 493 Pork Vindaloo regional identity check (2026-12-28):** Confirmed the vinegar/garlic/chilli/whole-spice profile and Goan toddy-vinegar preference against Maunika Gowardhan, Goan Association of Victoria and Goan culinary references. Onion/tomato appear in some family adaptations; catalogue accurately labels its version as a fuller home-style base. Long braise is for tenderness; 63°C plus rest is the intact-pork safety minimum. No recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
