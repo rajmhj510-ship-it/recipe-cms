@@ -11,7 +11,7 @@ This was a read-only comparison. All database statements were `SELECT` statement
 
 The comparison covered the current source-index fields available in all 365 cuisine-index records: source ID, title, category, description, combined time label, difficulty, serving/yield value, and image path. Production rows were matched by their stable `githubId`, not by title or filename. Image-path differences were checked against the recursive Git tree and exact blob SHA.
 
-This is an index-level source drift audit. It does **not** compare all ingredient sections and instruction steps against the 365 individual recipe JSON files. Use the existing read-only `npm run cookbook:sync-plan -- --json` command from the linked local checkout for that complete field-level comparison before considering any data synchronization.
+The initial section below records the source-index comparison. A subsequent full read-only sync-plan run is documented later in this report: the script loads every recipe JSON referenced by the master index, reads all production recipe rows and their ingredient/instruction sections inside a `BEGIN READ ONLY` transaction, and matches records by exact `githubId`. It compares title, description, category, ingredient sections/items, instruction sections/steps, serving suggestions, chef tips, numeric servings and descriptive yield labels. Timing, difficulty, image references, slugs and other excluded fields remain covered by the separate index/image audit or are intentionally excluded from the content plan.
 
 ## Current source identity
 
@@ -483,3 +483,17 @@ The field inventory is classified below to separate genuine recipe-content decis
 The supplied production sync-plan is a full-dataset, exact-`githubId` comparison for the 365-recipe production catalogue. Its identity exception arrays are empty; the reported diff inventory contains 10 changed records (28 fields) and one no-difference record (Thenthuk, source ID 208). All other records have no field differences reported by this plan. The 10 changed source JSON records have been fetched and reviewed internally. This closes the current source-to-production difference inventory; it does not approve a production sync or remove the Churros editorial hold.
 
 No source data or production rows were changed during this comparison. Production importer remains disabled. The next release decision is whether to authorize a narrowly scoped update for the accepted source clarifications and safety wording, while excluding Churros pending a decision and preserving the yield semantics above.
+
+
+## Sync-plan implementation and test review (2026-12-28)
+
+The implementation at `scripts/plan-cookbook-content-sync.mjs` was opened and reviewed on current `main`, together with `lib/cookbook-content-sync-plan.mjs` and `scripts/test-cookbook-content-sync-plan.mjs`.
+
+- The script loads the master cookbook index, every cuisine index, and each recipe JSON referenced by those indexes; it does not select a subset of cuisines or recipes for the normal full run.
+- The production query is a `SELECT` of recipe rows plus ordered ingredient sections/items and instruction sections/steps. It starts a PostgreSQL `BEGIN READ ONLY` transaction, commits the read-only transaction, and has rollback handling on error.
+- Matching uses exact `githubId`; title/slug are not used to choose a source record. Slug is only inspected afterward to report manual-review candidates or identity conflicts.
+- The comparison covers title, description, category, ingredients, instructions, serving suggestions, chef tips, numeric servings and yield labels. It deliberately excludes image/imagePath, prep/cook time, time-estimation provenance, difficulty, combined time, featured/favorite flags and slug; the separate index and image audits cover relevant source-index fields.
+- The library declares `mode: read-only-dry-run`, `writesPerformed: false` and `automaticApply: false`; it exposes no apply operation.
+- The focused test covers exact-ID matching, differences in ingredient and instruction sections, serving-yield conversion, unchanged records, missing/unlinked rows, duplicate IDs, slug candidates, identity conflicts and excluded image/featured fields.
+
+This implementation review supports the safety and scope statements for the full comparison. It does not replace CI execution; the current code commit's latest successful quality workflow is recorded earlier in the project status, while the commits in this audit section are documentation-only and the workflow ignores Markdown-only changes.
