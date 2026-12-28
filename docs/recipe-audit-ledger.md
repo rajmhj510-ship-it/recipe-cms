@@ -1056,3 +1056,8 @@ A source-backed review covered Vegetable Pulao, Jeera Rice, Plain Rice, South In
 ## Indian regional identity source review — batch 20 (vegetarian snacks) (2026-12-28)
 
 A source-backed review covered Vegetable Pakoda (Cabbage, Cauliflower & Carrot), Bread Pakoda, Vegetable Cutlets, Hara Bhara Kebab, and Paneer Tikka. Their besan/rice-flour vegetable fritter, potato-stuffed bread fritter, breadcrumb-coated vegetable patties, spinach/pea/potato kebab and yogurt-marinated grilled paneer formats match North Indian street-food and restaurant references. No recipe or index changes were justified; no images or production data changed. See [Indian regional identity source review — batch 20](indian-regional-identity-source-review-batch-20-2026-12-28.md).
+
+
+## Indian regional identity source review — batch 21 (kebabs) (2026-12-28)
+
+A source-backed review covered Chicken Tikka, Seekh Kebab, Chicken Seekh Kabab, Reshmi Kabab, and Chicken Boti Kabab. Their yogurt-spiced chicken tikka, minced-meat seekh, chicken seekh with binders, creamy Mughlai reshmi marinade and yogurt/cream-marinated boti techniques align with documented kebab forms. Chicken Boti Kabab's instruction now implements the two-stage lemon/chilli/salt then yogurt/cream/spice marinade already described in its chef tip. No index changes or image/production data changes were made. See [Indian regional identity source review — batch 21](indian-regional-identity-source-review-batch-21-2026-12-28.md).
