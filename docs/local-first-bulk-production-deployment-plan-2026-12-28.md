@@ -17,10 +17,11 @@ This supersedes earlier deployment notes that suggested retrying a Vercel deploy
 - Catalogue source-backed regional identity review: 365/365 existing recipes across 15 cuisine groups.
 - Focused recipe JSON/ingredient-formatting consistency audit: 365/365.
 - Cookbook validation and index/editorial audits: passed in GitHub Actions.
-- Latest full quality workflow: run #3476, [GitHub Actions run 52258818900](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52258818900), completed successfully on code commit `0a1cd1554cb94a9289b21cd64c6371489e228192`.
-- The user pulled that commit, reran `npm run build`, and confirmed `git status -sb` was clean and `git diff --check` had no output. The generated Prisma whitespace normalizer is therefore reproducible.
-- Current `main` includes subsequent documentation-only commits, most recently `f2742a7607f65e7a8bce2a76947e304d7cce27be`; these clarify production importer behavior and record a fresh read-only verification of all ten candidate/held production recipe rows. No application code, recipe JSON, image assets, Prisma schema, or migrations changed after the validated code commit.
-- CI includes dependency audit, auth/security tests, Prisma generation and CI migrations, importer/timing tests, duplicate/source-identity checks, image audit, JSON/image validation, index/ID/cuisine audit, editorial audit, lint, typecheck, Next.js production build and social-image smoke test.
+- The latest full quality workflow is run #3482, [GitHub Actions run 52260062255](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52260062255), completed successfully on current code commit `1e8fdbfe7e068c6998fa4784cdae8f52c4bc1177`.
+- All 36 substantive CI steps passed, including the guarded content-sync manifest test, dependency audit, auth/security tests, Prisma generation and CI migrations, importer/timing tests, duplicate/source-identity checks, image audit, JSON/image validation, index/ID/cuisine audit, editorial audit, lint, typecheck, Next.js production build and social-image smoke test.
+- The user's earlier local production build on `0a1cd1554cb94a9289b21cd64c6371489e228192` passed; the newly added guarded sync runner and its test were subsequently validated in GitHub Actions. The user should pull current main and repeat local validation before any release.
+- The failed first attempt (#3481) was traced to an incorrectly constructed negative-test fixture, corrected in `1e8fdbfe7e068c6998fa4784cdae8f52c4bc1177`; the corrected full workflow passed.
+- Current main includes the guarded manifest-driven production content-sync runner and test. This runner has not been used against production.
 
 ## Local validation sequence
 
@@ -96,6 +97,6 @@ The code-only release and production recipe-content update are separate operatio
 
 A dedicated manifest-driven runner has been added at `scripts/apply-approved-recipe-content-sync.mjs`, separate from the general importer. It enforces an explicit manifest approval record, exact database/source IDs, exact before-state checks, a strict content-field allowlist, deterministic row locks, a single transaction, post-write verification and full rollback on any mismatch. Without `--apply`, it validates the manifest without connecting to the database; write mode also requires `RECIPE_CONTENT_SYNC_APPROVED=true`.
 
-The validator tests are exposed as `npm run test:approved-recipe-content-sync` and are part of the quality workflow. The GitHub quality run triggered by workflow commit `67966b6e16aba03128c7588235f066ca88468a41` is run #3481 (ID `52259726728`); its result must be checked before considering this implementation validated.
+The validator tests are exposed as `npm run test:approved-recipe-content-sync` and are part of the quality workflow. The first GitHub quality run #3481 (ID `52259726728`) exposed a negative-test fixture error. The test fixture was corrected in commit `1e8fdbfe7e068c6998fa4784cdae8f52c4bc1177`; full quality run #3482 (ID `52260062255`) completed successfully with all 36 substantive steps passing.
 
 No production manifest has been created or approved. No production database writes or deployments were performed. The runner is infrastructure for a future reviewed operation, not an instruction to apply the nine-record proposal.
