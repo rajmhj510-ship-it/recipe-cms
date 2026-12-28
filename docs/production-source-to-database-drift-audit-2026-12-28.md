@@ -620,3 +620,7 @@ This was a read-only SELECT-only comparison against production main. No producti
 A focused read-only review compared source ID `527` with production Recipe row `645`. The source recipe uses freshly roasted kadai masala, sautés mushrooms separately, then combines them with a more detailed onion-tomato base. The production recipe uses a blended onion-tomato-spice paste, cumin tempering, and cooks mushrooms directly in the curry. Both methods are internally coherent, but they are materially different approaches rather than a simple wording or duplicate-step correction.
 
 **Disposition:** retain both records unchanged pending an explicit editorial choice. Do not use the guarded sync manifest to overwrite production ingredients or instructions for this record without a separately reviewed variant decision. No source file or production row was changed during this focused comparison; the query was read-only.
+
+## Production identity inventory recheck (2026-12-28)
+
+A fresh read-only aggregate SELECT against production main confirms 365 recipe rows, 365 non-null githubId values and 365 distinct githubId values. There are zero null source IDs, zero duplicate source IDs, zero blank titles and zero blank image references. A separate duplicate-group SELECT returned no rows. This confirms production catalogue cardinality and source-ID uniqueness remain intact after the editorial work; it does not imply that all recipe text fields match current GitHub source. No writes were performed.
