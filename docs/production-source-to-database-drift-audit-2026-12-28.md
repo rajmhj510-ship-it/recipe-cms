@@ -403,3 +403,18 @@ The production/source comparison shows two materially different dough formulas: 
 ### Review boundary
 
 This batch made no source JSON edits, production database writes, image changes, or deletions. The sync-plan remains read-only and production import remains disabled. The additional records above passed this focused internal-consistency review; the remaining work is to finish the complete per-record source/production difference inventory and classify each difference before any approved data synchronization.
+
+
+## Full recipe-JSON review — Turkish catalogue and Churros (2026-12-28)
+
+Additional source files were opened directly from the current GitHub main branch and checked through their ingredient groups, quantities, method steps, yields, and index references.
+
+| Source ID | Recipe | Review findings | Disposition |
+| ---: | --- | --- | --- |
+| 2001 | Churros | The source JSON is internally coherent as a traditional flour-and-water recipe: 250 ml water, 250 g flour and salt; no egg or milk; star-nozzle shaping; controlled frying; sugar coating; chocolate sauce. Its yield explicitly says 20–24 medium churros (about 5–6 servings), and serving suggestions state 3–4 churros per person. | Keep the current source version. The production choux-style recipe is a distinct method variant; do not overwrite either version without an explicit catalogue decision. |
+| 3002 | Hünkar Beğendi | Source yield is 4 servings. The lamb stew and smoky eggplant purée have separate ingredient groups and method sections; the method uses the listed stock, cheese, milk and butter. | No source correction identified. The production/source yield difference is representation-only (label versus numeric servings), not a different quantity. |
+| 3005 | Pistachio Baklava | The source explicitly frames this as a home-style filo shortcut rather than traditional Gaziantep Antep Baklava. The ingredient and instruction wording consistently marks rosewater optional and says it is not required for Antep Baklava. Yield is about 24 pieces. | No source correction identified. Preserve the home-style and optional-rosewater distinctions. |
+
+The Turkish index record for IDs 3001–3006 was also checked against the corresponding source files fetched in this review. Titles, cuisine assignment, source paths, descriptions, timing labels, and yield labels are aligned for the reviewed records.
+
+No source JSON or index edits were needed in this batch. No production rows, images, or other assets were changed.
