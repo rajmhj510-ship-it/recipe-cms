@@ -108,3 +108,12 @@ The runner now refreshes the parent Recipe `updatedAt` timestamp when an approve
 The latest full GitHub quality workflow is [#3506](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52269653970), run ID `52269653970`, validated commit `28af2aa5c5fa866f8a53ea1fba5554ccf3b00506`. All 36 substantive steps passed, including strict manifest tests, lint, typecheck, complete cookbook audits, production build and social-image smoke test.
 
 This is CI validation only. The runner has not been executed against production; no manifest has been approved; no production rows, migrations, or deployment were changed. The user must still pull current main and repeat local validation before the final deployment gate.
+
+
+## Post-audit refresh (2026-12-28)
+
+- Current GitHub main source/test commit `28af2aa5c5fa866f8a53ea1fba5554ccf3b00506` passed quality workflow #3506 in full.
+- Production alias `rcms26.vercel.app` remains on READY deployment `dpl_EDowJjfv4tnc8UG2nvA8zJJ9qiH9`, source commit `a0998a93af6094f800e05f20ca92aa75adace699`. No deployment or alias change was made.
+- The previous 10-row/28-field production sync plan is stale. A read-only incremental comparison of nine edited Indian recipes found 15 field differences; Kadai Mushroom (ID 527) needs a manual method-identity decision. Generate a new full sync plan after local pull/validation and do not reuse the old allowlist.
+- The section-only sync timestamp fix is included in main and covered by CI; it updates Recipe.updatedAt when only ingredient/instruction sections change.
+- The final production data sync and Vercel deployment remain separate approval-gated operations. No production write or import was performed.
