@@ -1553,3 +1553,6 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 
 - **CI verification (2026-12-28):** GitHub Actions run [#3494](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52262969662) completed successfully for the recipe-code commit containing the Baingan Bharta roasting safety correction. Subsequent work in this continuation has been documentation-only; no recipe JSON changes since that validated recipe commit.
+
+
+- **Indian ID 507 Bhature source check (2026-12-28):** Compared no-yeast maida/semolina/yogurt dough, chemical leavening, soft dough, 2-hour rest, puffing and deep-frying with WhiskAffair, Cook With Manali, Dassana and Hebbars Kitchen. Resting durations and yogurt/water ratios vary; current formulation is plausible and explicitly does not require doubling. No recipe or image change.
