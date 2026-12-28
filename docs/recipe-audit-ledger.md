@@ -1061,3 +1061,8 @@ A source-backed review covered Vegetable Pakoda (Cabbage, Cauliflower & Carrot),
 ## Indian regional identity source review — batch 21 (kebabs) (2026-12-28)
 
 A source-backed review covered Chicken Tikka, Seekh Kebab, Chicken Seekh Kabab, Reshmi Kabab, and Chicken Boti Kabab. Their yogurt-spiced chicken tikka, minced-meat seekh, chicken seekh with binders, creamy Mughlai reshmi marinade and yogurt/cream-marinated boti techniques align with documented kebab forms. Chicken Boti Kabab's instruction now implements the two-stage lemon/chilli/salt then yogurt/cream/spice marinade already described in its chef tip. No index changes or image/production data changes were made. See [Indian regional identity source review — batch 21](indian-regional-identity-source-review-batch-21-2026-12-28.md).
+
+
+## Indian regional identity source review — batch 22 (2026-12-28)
+
+A source-backed review covered Paneer Shami Kebab, Tomato Shorba, Chicken Shorba, Paya Shorba, and Classic Bengali Sandesh. Paneer Shami is explicitly a vegetarian adaptation of the Awadhi meat-and-chana-dal shami family; its missing lemon-juice instruction was corrected. Tomato and chicken shorba match documented light Indian broth variations; one “sorba” typo was corrected to “shorba.” Paya's slow-cooked gelatinous trotter broth and Bengali sandesh's gently cooked chhana/sugar method are source-supported. No cuisine index changes or image/production data changes were made. See [Indian regional identity source review — batch 22](indian-regional-identity-source-review-batch-22-2026-12-28.md).
