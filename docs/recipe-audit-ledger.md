@@ -1214,3 +1214,8 @@ A source-backed review covered Chicken Enchiladas, Chicken Fajitas, Chicken Ques
 ## Mexican regional identity source review — batch 3 (nachos and totopos) (2026-12-28)
 
 A source-backed review covered Classic Loaded Nachos, Vegetarian Loaded Nachos, Nachos with Roasted Corn Salsa, Nachos with Roasted Tomato Salsa Roja and Homemade Tortilla Chips. The four loaded nachos descriptions now distinguish the Piedras Negras, Coahuila origin of the original cheese-and-jalapeño snack from later U.S./Tex-Mex loaded restaurant/party variations. Homemade Tortilla Chips are correctly identified as Mexican totopos. No images or production data changed. See [Mexican regional identity source review — batch 3](mexican-regional-identity-source-review-batch-3-2026-12-28.md).
+
+
+## Mexican regional identity source review — batch 4 (guacamole, salads and arroz rojo) (2026-12-28)
+
+A source-backed review covered Guacamole, Mexican Chicken Salad, Mexican Chopped Salad, Mexican Street Corn Salad/Esquites and Mexican Rice. Guacamole's optional tomato and cumin are retained because Mexican regional versions vary. Mexican Chicken Salad and Mexican Chopped Salad are now described as modern Mexican-American/Southwestern restaurant-style salads; chicken increased to 600 g for 4 servings. Mexican Street Corn Salad is qualified as a charred-corn home variation of esquites. Arroz Rojo follows the documented rinse/toast/tomato-base method. No images or production data changed. See [Mexican regional identity source review — batch 4](mexican-regional-identity-source-review-batch-4-2026-12-28.md).
