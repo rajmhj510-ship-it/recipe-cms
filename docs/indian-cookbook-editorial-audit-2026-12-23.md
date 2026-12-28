@@ -1336,3 +1336,58 @@ Sources:
 - Jinoo's Kitchen, “Idiyappam recipe, Kerala Nool puttu”: https://www.jinooskitchen.com/idiyappam-recipe-with-rice-flour/
 
 No recipe JSON, index, image, or image path was changed for these four reviews.
+
+## Source-backed follow-up — Idli (ID 501, 2026-12-28)
+
+Compared the catalogue's parboiled-rice/urad batter, soaking, fermentation and steaming with ICAR/food-industry and appliance idli methods.
+
+- The 3:1 rice-to-urad ratio, optional poha, separately ground fluffy urad batter, coarser rice batter and warm fermentation are established approaches. Published ratios and fermentation times vary with rice, dal and room temperature.
+- The recipe's refrigeration during longer soaking is a conservative handling choice. Fermentation is correctly judged by visible rise and an airy batter rather than time alone.
+- **Correction:** Removed a verbatim duplicated “stir batter gently / fill moulds” instruction from the steaming stage. The steaming method, 10–12-minute range and doneness check remain unchanged.
+- No other source-backed defect requiring a recipe edit was found. Preserve image and image path.
+
+Sources:
+- Hawkins Cookers, “Idli”: https://www.hawkinscookers.com/Cookbooks/IM%20153%20-%20HAWKINS%20IDLI%20STAND.pdf
+- Bosch Home, “Recipe Book — Idli”: https://media3.bosch-home.com/Documents/24883530_Recipe_book_A4.pdf
+
+## Source-backed technique follow-up — Jeera Rice (ID 517, 2026-12-28)
+
+Compared the catalogue's absorption-cooked basmati jeera rice with standard basmati absorption methods and Indian cumin-rice formulations.
+
+- Rinsing and soaking basmati, draining it, blooming cumin and whole spices in ghee, coating the rice, then simmering covered and resting before fluffing are coherent absorption-cooking steps.
+- The stated 1½–1¾ cups water per cup of soaked rice is within the range used by home-cooking methods, but the exact amount varies with rice age, soaking/draining, pan width and lid seal. The recipe explicitly allows adjustment and a small hot-water correction near the end.
+- The time estimate correctly includes the 20–30-minute soak and the covered cook/rest. No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Dassana's Veg Recipes, “Jeera Rice”: https://www.vegrecipesofindia.com/jeera-rice-recipe/
+- Cook With Manali, “Jeera Rice”: https://www.cookwithmanali.com/jeera-rice/
+
+## Source-backed technique follow-up — Kachumber Salad (ID 459, 2026-12-28)
+
+Compared the catalogue's cucumber-tomato-onion salad with The Steaming Pot, Tea for Turmeric, Tesco and a university international recipe collection.
+
+- Cucumber, tomato, onion, coriander, lemon/lime, roasted cumin and optional chilli/black salt are a well-established kachumber combination. The catalogue's 1 cup each cucumber and tomato with ½ cup onion is a plausible balanced four-serving batch.
+- Deseeding watery vegetables, uniform small dice and dressing immediately before serving all support the stated crisp texture. Sources vary between immediate tossing and dressing shortly before service; the recipe's make-ahead separation is practical.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- The Steaming Pot, “Kachumber Salad”: https://www.steamingpot.com/kachumber-salad/
+- Tea for Turmeric, “Super Simple Kachumber Salad”: https://www.teaforturmeric.com/kachumber-salad/
+- Tesco, “Make-ahead Kachumber”: https://www.tesco.com/recipes/en-GB/recipe/make-ahead-kachumber
+
+## Source-backed method reconciliation — Kadai Mushroom (ID 527, 2026-12-28)
+
+Compared the catalogue's freshly ground kadai masala, sautéed mushrooms and onion-tomato gravy with Dassana's Veg Recipes, NDTV Food, Chef Nilesh Limaye and other kadai mushroom methods.
+
+- Freshly roasting coriander, cumin, dried chillies, cloves, cinnamon, cardamom and pepper; sautéing mushrooms separately; cooking an onion-tomato base; then finishing with capsicum and kasuri methi are all established kadai mushroom techniques.
+- **Correction:** The ingredient list contained a separate large onion under “For the Curry” that the original method never used. Changed it to onion petals/squares and added them with the capsicum for a brief stir-fry. This uses the listed ingredient and matches documented kadai-style use of onion squares while retaining bite.
+- The two medium onions remain assigned to the onion-tomato base. The listed 2–3 tbsp oil covers mushroom searing and the gravy stage; no duplicate fat addition was introduced.
+- No image, image path, recipe identity or index entry was changed.
+
+Sources:
+- Dassana's Veg Recipes, “Kadai Mushroom”: https://www.vegrecipesofindia.com/kadai-mushroom-recipe/
+- NDTV Food, “Kadai Mushroom Recipe”: https://food.ndtv.com/food-drinks/kadai-mushroom-recipe-how-to-make-this-lip-smacking-delicacy-at-home-1773834
+- Chef Nilesh Limaye, “Kadai Mushroom”: https://www.kalnirnay.com/blog/october-2022/the-most-incredible-recipe-about-kadai-mushroom-youll-ever-read/
+- Foodies Terminal, “Kadai Mushroom”: https://foodiesterminal.com/kadai-mushroom/
+
+No image files or paths were changed in this review group.
