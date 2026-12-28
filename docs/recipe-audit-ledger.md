@@ -1497,3 +1497,6 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 
 - **Indian ID 493 Pork Vindaloo regional identity check (2026-12-28):** Confirmed the vinegar/garlic/chilli/whole-spice profile and Goan toddy-vinegar preference against Maunika Gowardhan, Goan Association of Victoria and Goan culinary references. Onion/tomato appear in some family adaptations; catalogue accurately labels its version as a fuller home-style base. Long braise is for tenderness; 63°C plus rest is the intact-pork safety minimum. No recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
+
+
+- **Indian ID 506 Dosa source check (2026-12-28):** Compared 3:1 rice-to-urad batter, chana dal/poha/fenugreek additions, separate grinding, 4–6 hour soak, temperature-dependent 8–12 hour fermentation and tawa technique with Tarla Dalal, Dassana's Veg Recipes and Hawkins Cookers. Method is coherent; no recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
