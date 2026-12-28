@@ -1,7 +1,7 @@
 {
   "id": 225,
   "title": "Glass Noodle Salad",
-  "description": "A refreshing Chinese glass noodle salad combining mung bean noodles with cucumber, carrot, bell pepper and spring onion. A sesame-soy dressing with rice vinegar, garlic and ginger brings the ingredients together; add fully cooked shrimp, chicken or tofu if desired.",
+  "description": "A Chinese-style cold mung-bean glass noodle salad (liang ban fen si-inspired) with cucumber, carrot, bell pepper and spring onion. A sesame-soy dressing with rice vinegar, garlic and ginger brings the ingredients together; add fully cooked shrimp, chicken or tofu if desired.",
   "category": "Chinese",
   "time": "30 min",
   "difficulty": "Easy",
@@ -48,7 +48,7 @@
     {
       "title": "Garnish",
       "items": [
-        "Fresh cilantro or Thai basil",
+        "Fresh cilantro, or Thai basil for a Southeast Asian-inspired variation",
         "Extra sesame seeds",
         "Crushed roasted peanuts (optional)"
       ]
