@@ -130,7 +130,7 @@ This is CI validation only. The runner has not been executed against production;
 
 - Current GitHub main source/test commit `28af2aa5c5fa866f8a53ea1fba5554ccf3b00506` passed quality workflow #3506 in full.
 - Production alias `rcms26.vercel.app` remains on READY deployment `dpl_EDowJjfv4tnc8UG2nvA8zJJ9qiH9`, source commit `a0998a93af6094f800e05f20ca92aa75adace699`. No deployment or alias change was made.
-- The previous 10-row/28-field production sync plan is stale. A read-only incremental comparison of nine edited Indian recipes found 15 field differences; Kadai Mushroom (ID 527) needs a manual method-identity decision. Generate a new full sync plan after local pull/validation and do not reuse the old allowlist.
+- The previous 10-row/28-field production sync plan is stale. A read-only incremental comparison of nine edited Indian recipes found 19 field differences; Kalakand and Mushroom Masala with Matar also need yield-unit/range review, while Kadai Mushroom (ID 527) needs a manual method-identity decision. Generate a new full sync plan after local pull/validation and do not reuse the old allowlist.
 - The section-only sync timestamp fix is included in main and covered by CI; it updates Recipe.updatedAt when only ingredient/instruction sections change.
 - The final production data sync and Vercel deployment remain separate approval-gated operations. No production write or import was performed.
 
