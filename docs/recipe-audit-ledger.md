@@ -986,3 +986,8 @@ A source-backed review covered Jodhpuri Mirchi Vada, Baingan Bharta, Dal Makhani
 ## Indian regional identity source review — batch 7 (2026-12-28)
 
 A source-backed review covered Classic Chole, Rajma Masala, Dal Tadka, Palak Paneer, and Chicken Tikka Masala. All five existing formulas align with documented home/restaurant variations: chole with chickpeas and tangy masala, North Indian onion-tomato rajma, layered dal tadka, spinach-paneer gravy, and curry-house chicken tikka masala. The review notes regional variation in rajma and the debated origins of Chicken Tikka Masala without imposing a false single canonical formula. No recipe or index changes were justified; no images or production data changed. See [Indian regional identity source review — batch 7](indian-regional-identity-source-review-batch-7-2026-12-28.md).
+
+
+## Indian regional identity source review — batch 8 (2026-12-28)
+
+A source-backed review covered Paneer Butter Masala, Chicken Shahi Korma, Vegetable Korma, Vegetable Jalfrezi, and Aloo Dum. Paneer Butter Masala and Shahi Korma match their restaurant/Mughlai profiles; Vegetable Korma and Jalfrezi are retained as broadly titled variants without unsupported single-origin claims. Aloo Dum's generic home-style recipe had an unsupported “Bengali-style meal” serving label; this was removed and broad pairings retained. No other recipe or index changes were justified. No images or production data changed. See [Indian regional identity source review — batch 8](indian-regional-identity-source-review-batch-8-2026-12-28.md).
