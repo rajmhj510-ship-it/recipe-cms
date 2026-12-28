@@ -50,7 +50,15 @@ No open GitHub issues were returned for this repository at the time of this chec
 
 ## Current disposition
 
-The current application/test source commit has passed the complete GitHub quality workflow, but the latest strict-manifest changes have not yet been revalidated in the user's local checkout. The earlier local production build applies to commit `0a1cd1554cb94a9289b21cd64c6371489e228192` only. Remaining release gates are: pull current `main` and repeat local validation; separately review and explicitly approve any production content-sync operation (Churros remains excluded pending an editorial identity decision); and obtain the user's authorization for the single consolidated deployment.
+GitHub main's latest source/test commit `28af2aa5c5fa866f8a53ea1fba5554ccf3b00506` passed complete quality run [#3506](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52269653970), including dependency/security gates, importer transaction/timing tests, duplicate/canonical selection, source identity and sync-plan tests, guarded-sync manifest tests, image audits, lint, typecheck, JSON/image validation, all 365 index/ID/cuisine checks, editorial completeness, Prisma migration tests, Next.js build and social-image smoke test. The follow-up runner change also refreshes the parent recipe updatedAt timestamp when a sync changes only ingredient/instruction sections.
+
+The earlier local production build applies to commit `0a1cd1554cb94a9289b21cd64c6371489e228192` only; current `main` has not yet been validated in the user's local checkout. Remaining release gates are: pull current `main` and repeat local validation; regenerate the full read-only production content-sync plan because nine Indian source records have changed since the earlier plan; resolve the Kadai Mushroom (ID 527) method divergence and Churros identity decision before preparing any manifest; separately approve any exact production content-sync operation; and obtain explicit authorization for the single consolidated Vercel deployment.
+
+### Follow-up production status (2026-12-28)
+
+- The production alias `rcms26.vercel.app` still points to READY deployment `dpl_EDowJjfv4tnc8UG2nvA8zJJ9qiH9` built from `a0998a93af6094f800e05f20ca92aa75adace699`, older than current validated main. No alias was moved and no deployment was triggered during this work.
+- A fresh read-only subset comparison found 9 Indian production rows with 15 field-level source differences. The prior 10-row/28-field sync-plan snapshot is stale; see the incremental drift report for exact IDs and fields.
+- No production recipe write, cookbook import, migration, image change or Vercel deployment occurred. The importer remains disabled by default.
 
 ## Latest full quality validation — workflow #3506 (2026-12-28)
 
