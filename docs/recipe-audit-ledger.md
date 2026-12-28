@@ -1358,3 +1358,14 @@ A source-backed review covered Fish Florentine, French Onion Soup, Fried Eggs, F
 ## Continental regional identity source review — batch 9 (Greek salad and restaurant-style chicken plates) (2026-12-28)
 
 A source-backed review covered Greek Salad (Horiatiki), Grilled Chicken & Avocado Club Sandwich, the Hasselback chicken plate, Grilled Chicken Sizzler and the Tuscan-inspired chicken plate. Horiatiki matches traditional Greek salad structure; Hasselback is correctly identified as Swedish; the other plated combinations are modern restaurant/café variations. Grilled Chicken Sizzler's description now explains the Indian adaptation of the California sizzling-platter concept and clarifies that this home version is not a traditional regional Indian preparation. No images or production data changed. See [Continental regional identity source review — batch 9](continental-regional-identity-source-review-batch-9-2026-12-28.md).
+
+
+## Final catalogue review validation and production deployment checkpoint (2026-12-28)
+
+- Regional identity/source review: **365/365** existing recipe records across 15 cuisine folders; consolidated index: [Recipe Catalogue Regional Identity Review Index](recipe-regional-identity-review-index-2026-12-28.md).
+- Focused JSON/formatting/content consistency audit: **365/365** recipe files previously completed; cookbook validator/index/editorial audits are included in CI.
+- Latest full GitHub Actions run: [52229880419](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52229880419) — **success** on code commit `81bbfae5998b4da58b9dc07c39a4802daa218d85`. Dependency/security checks, Prisma migrations, importer/timing tests, duplicate/source identity audits, image audit, JSON/index/editorial validation, lint, typecheck, Next.js production build and social-image smoke test all passed. Commits after this code SHA are documentation-only; latest `main` at this checkpoint: `a8821c75020355597da26900faf2cb3aa7f37351`.
+- Production alias `https://rcms26.vercel.app` currently resolves to READY deployment `dpl_DdEFmfnwtVbpHUDUUM1z4AG5VhYu`, source commit `6b4b4fbea0d9ba5c80e5eec07d9d20a1d326099a`. The deployment predates the latest recipe corrections.
+- A production deployment of latest `main` was attempted after CI success. Vercel returned HTTP 402 `api-deployments-free-per-day` with `retryAfter=86400` (more than 100 deployments in the daily allowance). The CLI fallback is not usable here because no linked local checkout/CLI session is available. No billing, plan, team, project or deployment settings were changed.
+- Therefore the latest recipe corrections are validated and committed to GitHub `main`, but **not yet confirmed live in production**. Do not claim the production site includes them until a new deployment reaches READY and post-deployment smoke tests pass.
+- No new recipes were added, no generated images were replaced/deleted, and no production database records were changed by this review.
