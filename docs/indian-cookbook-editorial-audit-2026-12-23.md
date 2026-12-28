@@ -588,3 +588,23 @@ Sources:
 - Indian Express, “Kashmiri Muslim vs Pandit-style Rogan Josh: What's the difference?”: https://indianexpress.com/article/lifestyle/food-wine/kashmiri-rogan-josh-history-persian-origins-variations-taste-atlas-11004795/
 
 No recipe JSON, index, image, or image path was changed.
+
+
+## Regional identity follow-up — Pork Vindaloo (ID 493, 2026-12-28)
+
+Compared the catalogue's Goan-style pork vindaloo with Maunika Gowardhan's Goan recipe, the Goan Association of Victoria recipe book, ItsGoa's Goan pork vindaloo, America's Test Kitchen's historical/technique account, and recent Goan culinary reporting.
+
+- The defining profile is present: pork shoulder/belly, garlic, ginger, dried/fresh chilli, cumin, coriander, Kashmiri chilli, vinegar and a slow braise. Goan toddy/palm vinegar is explicitly preferred, with a practical white-wine-vinegar substitute; the recipe correctly notes vinegar strength varies.
+- Onion and tomato are used in several documented Goan family and contemporary versions, although some older/traditional preparations rely more directly on the vinegar-spice paste and may omit tomato. The catalogue explicitly calls this a “home version” with a fuller onion-tomato base, so it does not falsely present one formulation as the only canonical version.
+- The 4-hour/overnight refrigerated marinade, browning of the onion base, searing the marinated pork, low covered braise, and late balancing of acidity/sweetness are coherent. Jaggery is optional and used to balance rather than erase vinegar tang.
+- The temperature instruction is conservative for the braise: it checks the largest pork pieces against the 63°C minimum for intact pork cuts and then rests the curry for 3 minutes. The long simmer is primarily for shoulder/belly tenderness, not merely reaching the minimum temperature.
+- No source-backed defect requiring a recipe edit was found. Preserve the recipe and image.
+
+Sources:
+- Maunika Gowardhan, “Goan Pork Vindaloo”: https://maunikagowardhan.co.uk/cook-in-a-curry/curry-trail-of-a-goan-pork-vindaloo/
+- Goan Association of Victoria, “Goan Cooking Recipe Book,” Pork Vindalho: https://www.goav.org.au/documents/Goan%20Cooking%20Recipe%20Book-%202010.pdf
+- ItsGoa, “Goan Pork Vindaloo”: https://itsgoa.com/food/goan-pork-vindaloo-hildastouchofspice
+- America's Test Kitchen, “The Original Vindaloo”: https://www.americastestkitchen.com/articles/2188-the-original-vindaloo
+- The Locavore, Chef Gresham Fernandes, “Pork Vindaloo”: https://thelocavore.in/2026/06/24/pork-vindaloo/
+
+No recipe JSON, index, image, or image path was changed.
