@@ -613,3 +613,10 @@ After the source-backed Indian review, a second read-only comparison was run aga
 ### Disposition and safety
 
 This was a read-only SELECT-only comparison against production main. No production row, ingredient, instruction, category, image reference or migration record was modified. No importer was run. The earlier 9-record proposed allowlist must not be reused as a current manifest; it covers a different source-diff snapshot. The guarded sync runner still requires a new exact before/after manifest and explicit approval of the exact production operation. Churros remains separately excluded pending its method-identity decision.
+
+
+## Kadai Mushroom editorial hold — method comparison (2026-12-28)
+
+A focused read-only review compared source ID `527` with production Recipe row `645`. The source recipe uses freshly roasted kadai masala, sautés mushrooms separately, then combines them with a more detailed onion-tomato base. The production recipe uses a blended onion-tomato-spice paste, cumin tempering, and cooks mushrooms directly in the curry. Both methods are internally coherent, but they are materially different approaches rather than a simple wording or duplicate-step correction.
+
+**Disposition:** retain both records unchanged pending an explicit editorial choice. Do not use the guarded sync manifest to overwrite production ingredients or instructions for this record without a separately reviewed variant decision. No source file or production row was changed during this focused comparison; the query was read-only.
