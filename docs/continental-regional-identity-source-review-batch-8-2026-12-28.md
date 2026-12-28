@@ -1,32 +1,29 @@
-# Continental regional identity source review — batch 8 (Florentine, French onion soup and fried foods)
+# Continental regional identity source review — batch 8 (Florentine fish, onion soup and fried preparations)
 
 Review date: 2026-12-28  
-Scope: Fish Florentine (ID 355), French Onion Soup (ID 354), Fried Eggs (ID 307), Fried Fish with Tartar Sauce (ID 301), and Fried Ravioli (ID 358). This is a source-backed editorial review, not a new kitchen trial.
+Scope: Fish Florentine (ID 355), French Onion Soup (ID 354), Fried Eggs (ID 307), Fried Fish with Tartar Sauce (ID 301), and St. Louis-Style Toasted Ravioli (ID 358). This is a source-backed editorial review, not a new kitchen trial.
 
-## Findings and changes
+## Findings
 
 | Recipe | Result | Assessment |
 |---|---|---|
-| Fish Florentine (ID 355) | PASS WITH CULINARY-TERM QUALIFICATION | “À la Florentine” is a classical French culinary term for a dish served with spinach, usually with Mornay sauce; it does not mean the dish necessarily comes from Florence. The fish/spinach/Mornay combination is a documented French preparation. Updated the description to explain the term and avoid implying a Tuscan origin. |
-| French Onion Soup (Soupe à l’Oignon Gratinée) (ID 354) | PASS | French onion soup is a French bistro classic: slowly caramelized onions in stock, served with toasted bread and melted/gratinated cheese. The recipe's slow onion cook, white wine, beef stock, baguette and Gruyère/Comté topping match the modern gratinée form. No change justified. |
-| Fried Eggs (ID 307) | PASS | This is a general cooking-method recipe rather than a regional dish. Gentle butter/olive-oil frying, sunny-side-up or over-easy options, and the food-safety guidance for runny yolks are clear. No change justified. |
-| Fried Fish with Tartar Sauce (ID 301) | PASS WITH PUB-STYLE QUALIFICATION | Light battered fish with tartar sauce and fries is a Western pub/fish-and-chip-inspired preparation. British fish-and-chip traditions have a complex history involving Jewish fried-fish sellers in London and later fried potatoes; this recipe is a home battered-fish version, not a claim to one regional fish-and-chip formula. Updated the description to identify the pub-style influence. |
-| Fried Ravioli (ID 358) | PASS WITH ST. LOUIS IDENTITY CORRECTION | “Toasted ravioli” is a signature Italian-American appetizer created/popularized in St. Louis, Missouri, in the 1940s. It is breaded and deep-fried, despite the name “toasted”; competing restaurant origin stories remain. The recipe's ricotta-spinach filling is a common Italian-American variation. Renamed it “St. Louis-Style Toasted Ravioli (Fried Ravioli)” and updated the description to clarify its origin and technique. |
+| Fish Florentine (ID 355) | PASS | In classical French culinary usage, à la Florentine denotes a preparation featuring spinach, commonly with Mornay sauce and gratinated cheese; it does not mean the dish necessarily originated in Florence. The fish, blanched spinach, béchamel-derived cheese sauce and oven finish match the documented sole Florentine pattern. The description already explains this distinction. |
+| French Onion Soup (ID 354) | PASS | The recipe follows the familiar soupe à l’oignon gratinée form: slowly softened/caramelized onions, stock, wine and herbs, toasted bread and melted Gruyère/Comté under a grill. Beef stock is traditional/common; wine and cheese varieties vary by recipe. The 35–45 minute onion stage is a practical home method and is not presented as the only authentic timing. |
+| Fried Eggs (ID 307) | PASS | Low-to-medium-low heat, butter or oil, cracking into a small bowl, and cooking to the requested doneness are consistent with professional egg cookery. The recipe explicitly distinguishes runny-yolk preference from food-safety guidance and recommends pasteurized shell eggs for runny preparations. |
+| Fried Fish with Tartar Sauce (ID 301) | PASS WITH STYLE QUALIFICATION RETAINED | The recipe is explicitly “Western pub-style” and inspired by British fish-and-chip traditions rather than presented as a definitive regional formula. Cold sparkling-water batter, deep-frying, white fish and tartar sauce form a plausible crisp pub-style preparation; 63°C/145°F fish doneness is stated. |
+| St. Louis-Style Toasted Ravioli (ID 358) | PASS | Toasted ravioli is an Italian-American appetizer associated with St. Louis in the 1940s. Its name is historical: the ravioli are breaded and fried, not toasted. The record clearly explains this, acknowledges competing restaurant origin claims and uses a ricotta-spinach filling as a home variation. |
 
 ## Sources
 
-- Emiko Davies, Food52, “What Does ‘à la Florentine’ Actually Mean?” (2017-05-23): explains that à la Florentine is a French culinary term for dishes served with spinach, often Mornay sauce, and does not imply the dish originates in Florence. https://food52.com/story/19724-why-italians-puzzle-over-dishes-marked-a-la-florentine
-- Auguste Escoffier, *Le Guide Culinaire* (1903), “Sole Florentine” (recipe 831): poached sole served with spinach and Mornay sauce, then gratinated. https://archive.org/details/guideculinaire00esco
-- Le Cordon Bleu, “French Onion Soup”: describes slowly caramelized onions, stock, toasted baguette and Gruyère gratinée as the classic French preparation. https://www.cordonbleu.edu/news/french-onion-soup/en
-- Robert Moss, Epicurious, “Everything You've Heard About Toasted Ravioli Is Wrong” (2023-03-24): documents St. Louis toasted ravioli, the 1940s/1943 printed references, its Italian-American restaurant origins and disputed invention stories; explains that the ravioli are breaded and deep-fried. https://www.epicurious.com/expert-advice/history-of-st-louis-toasted-ravioli
-- Patricia Brooks, The New York Times, “Toasted Ravioli, the Secret of St. Louis” (1987-02-25): describes the St. Louis appetizer and its fried preparation. https://www.nytimes.com/1987/02/25/garden/toasted-ravioli-the-secret-of-st-louis.html
-- Nick Schuima, Temple University, “The Development of Fish and Chips: The Powerhouse of the Victorian Working Class”: traces Jewish fried-fish traditions in London's East End and the later pairing with fried potatoes. https://tuljournals.temple.edu/index.php/perceptions/article/download/576/396
-- Felicity Cloake, The Guardian, “Fish and chips: a history” (2015): discusses the history of battered fried fish in Britain and the role of Jewish immigrants. https://www.theguardian.com/lifeandstyle/2015/jun/05/how-to-make-perfect-fish-and-chips-recipe
+- Danilo Alfaro, The Spruce Eats, “Introduction to the Florentine Culinary Method” (2011-03-27): explains that à la Florentine commonly means a main ingredient served over spinach, often with Mornay sauce and cheese, then gratinated. https://www.thespruceeats.com/what-does-florentine-mean-995678
+- Food52, “What Does ‘à la Florentine’ Actually Mean?” (2017-05-23): cites Larousse Gastronomique's definition of spinach, usually with Mornay sauce, for fish, white meat or eggs; notes that the Catherine de' Medici origin legend is uncertain. https://food52.com/story/19724-why-italians-puzzle-over-dishes-marked-a-la-florentine
+- Daniel Gritzer, Serious Eats, “French Onion Soup (Soupe à l'Oignon Gratinée)” (2015-01-20): describes low-and-slow onion cooking, beef stock as the traditional choice, wine variation, bread and Gruyère gratination. https://www.seriouseats.com/french-onion-soup-recipe
+- Rhoda Boone, Epicurious, “Our Favorite French Onion Soup Recipe” (2015-02-19): discusses the dish's complex history and modern low-and-slow onion, stock, wine and gratin method. https://www.epicurious.com/recipes/food/views/french-onion-soup
+- Wayne Gisslen, *Professional Cooking*, “Frying Eggs to Order”: outlines pan/fat choice, cracking eggs into a dish first, low heat and doneness styles. https://resources.escoffier.edu/textbooks/gisslen/professional_cooking_25.pdf
+- Felicity Cloake, The Guardian, “Fish fingers turn 60” (2015-09-15): provides context for British fish convenience-food history; the current recipe is separately labelled a pub-style battered-fish variation. https://www.theguardian.com/lifeandstyle/wordofmouth/2015/sep/15/fish-fingers-60-britain-taste-of-childhood
+- Grant Ozark, Fast Food Club, “Since Prohibition, This St. Louis Restaurant Has Claimed Toasted Ravioli Started In Its Kitchen” (2026-12-24): describes the 1940s St. Louis association and competing restaurant origin claims. https://fastfoodclub.com/p/since-prohibition-this-st-louis-restaurant-has-claimed-toasted-ravioli-started-in-its-kitchen/
 
 ## Change control
 
-- Fish Florentine: description now clarifies that à la Florentine is a French spinach preparation term, not a claim of origin in Florence; synchronized the Continental index.
-- Fried Fish with Tartar Sauce: description now identifies it as a Western pub-style battered-fish preparation inspired by British fish-and-chip traditions; synchronized the index.
-- Fried Ravioli: title and description now identify St. Louis-style toasted ravioli, an Italian-American deep-fried appetizer; synchronized the index.
-- French Onion Soup and Fried Eggs: retained; no changes justified.
+- All five records already describe their style and technique accurately; no recipe or cuisine-index edits were justified.
 - No image assets or production database records changed. No recipes were added, deleted or merged.

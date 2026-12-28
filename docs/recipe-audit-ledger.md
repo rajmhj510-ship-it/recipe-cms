@@ -1348,3 +1348,8 @@ A source-backed technique review covered Cream of Green Peas, Cream of Mushroom,
 ## Continental regional identity source review — batch 7 (egg dishes, espagnole and British fish fingers) (2026-12-28)
 
 A source-backed review covered Crispy Chicken Strips with Garlic-Herb Aioli, Egg Mayonnaise, Eggs Benedict, Espagnole Sauce and Fish Fingers. Eggs Benedict's competing New York origin stories remain qualified; fish fingers are correctly identified as a British convenience-food form introduced in 1955, with this recipe a fresh-fish home version. Espagnole's description now identifies the current preparation as a simplified home-scale version of the classical French brown mother sauce. The aioli-style mayonnaise terminology and egg safety controls were retained. No images or production data changed. See [Continental regional identity source review — batch 7](continental-regional-identity-source-review-batch-7-2026-12-28.md).
+
+
+## Continental regional identity source review — batch 8 (Florentine fish, onion soup and fried preparations) (2026-12-28)
+
+A source-backed review covered Fish Florentine, French Onion Soup, Fried Eggs, Fried Fish with Tartar Sauce and St. Louis-Style Toasted Ravioli. Fish Florentine correctly uses the French culinary meaning of à la Florentine (spinach, often Mornay), not a claim of Florentine origin. French onion soup, fried-egg technique and British-inspired pub fish are sound; the ravioli record correctly explains that “toasted” ravioli are breaded and fried and acknowledges St. Louis origin disputes. No recipe/index edits were justified; no images or production data changed. See [Continental regional identity source review — batch 8](continental-regional-identity-source-review-batch-8-2026-12-28.md).
