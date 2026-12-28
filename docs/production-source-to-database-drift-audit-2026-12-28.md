@@ -502,3 +502,24 @@ This implementation review supports the safety and scope statements for the full
 ### Churros production row identity resolved (read-only)
 
 A separate SELECT-only query against the production `main` branch returned exactly one row for `githubId = 2001`: database ID `776`, `githubId` `2001`, title `Churros`. This resolves the missing identifier from the truncated terminal excerpt without relying on slug or title matching. No data was changed.
+
+
+## Proposed narrowly scoped production content-sync allowlist (not applied)
+
+For a future explicitly approved production operation, the candidate allowlist below excludes the unresolved Churros record entirely. It is a review proposal, not an authorization or an executable import command.
+
+| Production row | Source ID | Candidate fields | Rationale |
+| ---: | ---: | --- | --- |
+| 797 | 3001 | description | Clarify the semolina/starch home-style variant and cold-syrup method. |
+| 794 | 3002 | servings, yieldLabel | Normalize the existing 4-serving meaning into numeric `servings: 4`, with no descriptive label. |
+| 795 | 3003 | description, servings, yieldLabel | Preserve the home-style pan-seared adaptation distinction; normalize the existing 4-serving meaning. |
+| 792 | 3004 | title, description | Clearly identify the home variation and avoid presenting it as the protected Adana kebabı formula. |
+| 793 | 3005 | description, ingredients, instructions | Retain store-bought filo as a home shortcut and rosewater as optional; no quantity change. |
+| 796 | 3006 | description, ingredients, instructions, servings, yieldLabel | Preserve traditional cheese versus mozzarella substitute and optional rosewater; normalize 6 servings. |
+| 434 | 1401 | yieldLabel | Expand `4–6` to `4–6 servings` without changing quantity. |
+| 740 | 1402 | title, description, servings, yieldLabel | Preserve KL-inspired lighter-variation framing and optional squid; normalize 2 servings. |
+| 798 | 1403 | instructions, servings, yieldLabel | Add raw-sprout safety advice and preserve “8 rolls” rather than “8 servings.” |
+
+This proposal covers 24 of the 28 reported fields across 9 production rows. The four excluded fields are all Churros (row 776 / source ID 2001): description, ingredients, instructions and chefTips. Do not synchronize those fields until the recipe-method identity is explicitly decided. The unchanged Thenthuk row (source ID 208) requires no action.
+
+Any implementation must update only the listed fields, retain production-owned image paths and other excluded fields, and be tested against a fresh read-only plan before and after the write. It must not use the general importer as a blanket overwrite. The exact SQL/data operation, target production branch and expected before/after values must be presented for explicit approval before any production write. No part of this proposal has been applied.
