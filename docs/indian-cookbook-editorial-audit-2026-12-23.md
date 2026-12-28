@@ -340,3 +340,22 @@ Sources:
 - Indian Journal of Hospitality Management, “Types of Hyderabadi Chicken Dum Biryani”: https://www.ihmahmedabad.com/downloads/ihmaJournals/2022_vol4_issue1_Dekho%20Apna%20Desh%20Campaign%2C%20IHMA%20Golden%20Jubilee.pdf#page=59
 
 No recipe JSON, index, image, or image path was changed in this follow-up.
+
+
+## Source-backed technique follow-up — Chicken Curry (ID 485, 2026-12-28)
+
+Compared the catalogue's home-style bone-in chicken curry with Sanjeev Kapoor Khazana's home-style chicken curry, Swasthi's Recipes, Khin's Kitchen's murgh masala, and BBC Radio Scotland's North Indian home-style chicken curry.
+
+- Yogurt/spice marination, bone-in chicken, browned onion, ginger-garlic, tomato, turmeric, chilli, coriander, cumin and garam masala are all represented in the reference preparations. The catalogue's separate marinade and curry-base seasoning is a valid layered seasoning approach, not an accidental duplicate.
+- The sequence of deeply browning onions, cooking ginger-garlic, reducing tomato, briefly blooming ground spices, then simmering the marinated chicken in stock/water is coherent and consistent with home-style curry techniques. References differ on whether spices go into the onion base before tomato or after it, and whether yogurt is used in the marinade or gravy.
+- The instruction to add enough liquid for a simmering gravy rather than automatically covering the chicken helps avoid a thin sauce; turning the pieces and checking the thickest part at 74°C gives a clear safety endpoint. The method does not rely on a fixed 20-minute time for bone-in pieces.
+- Garam masala and ginger-garlic each appear in both marinade and curry base, and each use is explicitly represented in the ingredient groups. Kasuri methi and optional cream/coconut milk are clearly finishing choices.
+- No source-backed defect requiring a recipe edit was found. Preserve the recipe and image.
+
+Sources:
+- Sanjeev Kapoor Khazana, “Home Style Chicken Curry”: https://www.youtube.com/watch?v=C7ESrvWtevs
+- Swasthi's Recipes, “Chicken Curry”: https://www.indianhealthyrecipes.com/chicken-curry/
+- Khin's Kitchen, “Murgh Masala (Chicken Masala)”: https://khinskitchen.com/murgh-masala-chicken-masala/
+- BBC Radio Scotland, “North Indian home style Chicken curry”: https://downloads.bbc.co.uk/radioscotland/recipes/wk04indian_curry.pdf
+
+No recipe JSON, index, image, or image path was changed in this follow-up.
