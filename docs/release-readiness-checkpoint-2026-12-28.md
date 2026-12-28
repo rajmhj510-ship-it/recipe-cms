@@ -86,3 +86,19 @@ The follow-up GitHub quality workflow completed successfully after the guarded-s
 A further SELECT-only review of Plain Rice (source ID 518 / production row 676) confirmed the only current field difference in that row is `chefTips`. The source specifies rapid cooling in a shallow container, refrigeration within one hour at 4°C or below, use within 24 hours, and one thorough reheating. Production has less specific two-hour refrigeration wording. This is recorded in the drift audit as a food-safety editorial discrepancy; it has not been written to production.
 
 This CI result does not complete the Recipe CMS project. Full editorial reconciliation and the current full 365-row sync-plan refresh remain outstanding; the user's local checkout still needs current-main validation; any exact production content sync remains separately gated; and the consolidated Vercel deployment has not been authorized or triggered. No production recipe write, import, migration, image deletion or deployment occurred.
+
+
+## Admin source-identity quality check (2026-12-28)
+
+The admin Recipe Quality page now includes GitHub source identity in its read-only quality checks. It flags recipes with a null githubId as “Missing GitHub source ID”, includes a source-ID filter/count, and displays the source ID beside each recipe. This helps identify database-only records before any source synchronization and complements the dedicated exact-ID audit; it does not modify recipe data.
+
+- Code commit: dcdd13013280742fc32cb59c8660d7c43de1ca87
+- Quality workflow: [#3509](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52271110644)
+- Run ID: 52271110644
+- Conclusion: success; all 36 substantive steps passed, including lint, typecheck, full cookbook/index/editorial audits, dependency audit, database integration tests, Next.js build and social-image smoke test.
+
+A fresh read-only production aggregate query returned 365 recipes, 365 non-null GitHub source IDs, 365 distinct source IDs and zero unlinked recipes. The new admin issue should therefore show zero source-identity gaps against the currently inspected production database. No production rows were changed.
+
+The audit-ledger filename reconciliation also corrected six stale/misspelled checklist slugs. A section-aware comparison against all 15 cuisine indexes now confirms 365 checked ledger entries, zero unchecked entries and zero filename mismatches. The two repeated basenames (potato-chili and tomato-sauce) are valid records in different cuisine folders. No recipe JSON, index or image changed during this ledger correction.
+
+This does not close the remaining production release gates: current full source-to-production sync plan refresh, Kadai Mushroom and Churros identity decisions, local checkout validation, separately approved production content synchronization, and the final consolidated Vercel deployment.
