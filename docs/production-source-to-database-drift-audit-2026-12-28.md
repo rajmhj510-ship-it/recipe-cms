@@ -280,6 +280,16 @@ Correction commit: `d67dbc9f8ea8e35dc6b98318a00b26b740340d1b`.
 
 No production database records were changed in this review.
 
+## Italian cuisine yield-candidate review
+
+The remaining source ID 921 was checked directly in `content/cookbook/data/italian/italian-seasoning.json`.
+
+| Source ID | Recipe | Source JSON evidence | Assessment |
+| ---: | --- | --- | --- |
+| 921 | Italian Herb Seasoning | The source yield is about 1 cup. The JSON lists measured weights for oregano, basil, thyme, marjoram, rosemary and sage, with savory, chilli and garlic optional. The method mixes the dried herbs and stores them in an airtight jar. | Production's about ½ cup differs from the source's about 1 cup. Since dried-herb density and cut size affect volume, the source yield should be measured after mixing rather than inferred from ingredient weights. Keep this as an unresolved editorial check; do not halve or double ingredients automatically. |
+
+No source recipe or production row was changed for this candidate.
+
 ### Twelve alternate image paths
 
 Twelve production `image` paths differ from their source-index paths. For every one of the 12 pairs:
