@@ -1163,3 +1163,60 @@ Sources:
 - Food Of Interest, “Dal Tadka”: https://foodofinterest.com/dal-tadka/
 
 No recipe JSON, index, image, or image path was changed for these four reviews.
+
+## Source-backed technique follow-up — Gajar Ka Halwa (ID 452, 2026-12-28)
+
+Compared the catalogue's slow-cooked carrot halwa with Your Food Lab, Dassana's Veg Recipes, Sinfully Spicy and additional traditional milk-and-khoya formulations.
+
+- Grated winter carrots simmered in full-fat milk until tender and the liquid evaporates, followed by khoya, ghee, sugar and cardamom, is a well-established North Indian method. Milk-to-carrot and ghee ratios vary widely; the catalogue's 500 g carrots, 500 ml milk, 100 g khoya and 60 g ghee are a plausible moderate-rich batch.
+- The method accounts for all 60 g ghee: most is used for the late sauté and 1 tsp is reserved for the nuts/raisins. The optional cream is listed and added at the correct stage.
+- Adding sugar after milk reduction and continuing to cook as the sugar releases moisture is technically sound. The recipe correctly avoids relying on a fixed evaporation percentage and prioritizes tenderness and final consistency.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Your Food Lab / Chef Sanjyot Keer, “Gajar Ka Halwa”: https://www.youtube.com/watch?v=amRCZK34HG0
+- Dassana's Veg Recipes, “Carrot Halwa (Gajar Ka Halwa) – 4 Ways”: https://www.vegrecipesofindia.com/gajar-halwa-recipe-gajar-ka-halwa/
+- Sinfully Spicy, “Gajar Halwa With Khoya”: https://sinfullyspicy.com/gajar-halwa/
+
+## Source-backed technique follow-up — Gulab Jamun (ID 448, 2026-12-28)
+
+Compared the catalogue's khoya-based gulab jamun with Swasthi's Recipes, J Cooking Odyssey, MadhurasRecipe and Kerala SCERT dairy-technology teaching material.
+
+- Khoya with a small flour binder, optional chemical leavening and only enough milk to form a soft dough is a standard formulation. The recipe's instruction to avoid kneading, shape crack-free balls and keep the dough soft is technically important.
+- The 140–150°C frying target is directly consistent with dairy-technology guidance for khoa-based gulab jamun. Gentle movement and small batches help produce an evenly browned outside without a raw centre.
+- The syrup is deliberately kept sticky and pourable rather than cooked to a thick thread; this is supported by khoya-jamun references because overly concentrated syrup is absorbed poorly. Warm syrup and a 1–2-hour soak are reasonable, though some recipes allow longer soaking for larger pieces.
+- Refrigerating leftovers promptly is appropriate because fresh khoya is used. No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Swasthi's Recipes, “Khoya Gulab Jamun”: https://www.indianhealthyrecipes.com/khoya-gulab-jamun-recipe/
+- J Cooking Odyssey, “Gulab Jamun with Khoya”: https://www.jcookingodyssey.com/gulab-jamun-khoya/
+- Kerala SCERT, “Dairy Technology,” khoa-based products: https://scert.kerala.gov.in/wp-content/uploads/2020/06/10-diary%20technology.pdf
+
+## Food-safety and technique follow-up — Kheer (ID 453, 2026-12-28)
+
+Compared the catalogue's milk-and-rice kheer with Nepal Tourism Board's Nepalese heritage-cuisine recipe, Tilda's rice kheer and Indian rice-pudding methods.
+
+- The catalogue's 2 L milk to 80 g rice makes a creamy, milk-forward kheer; published rice quantities vary considerably by region and desired thickness. Slow simmering, stirring to prevent scorching, and adding sugar after the rice softens are all established methods.
+- The 1 tbsp ghee is accounted for between sautéing the rice and frying the nuts. Cardamom, saffron, cashews, almonds, pistachios and optional raisins are coherent additions; rose water is added off heat.
+- The recipe instructs prompt cooling in shallow containers and refrigeration within two hours. This is a sensible conservative handling instruction for a milk dessert. The stated 3–4-day refrigerated use window is consistent with general cooked-leftover guidance, provided the kheer is cooled and stored promptly at safe refrigerator temperature.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Nepal Tourism Board, “Experience Nepal: Globalizing Nepalese Heritage Cuisine,” Kheer: https://trade.ntb.gov.np/wp-content/uploads/2018/05/Experience_Nepal_Globalizing_Nepalese_Heritage_Cuisine_Recipe_Book.pdf
+- Tilda, “Rice Kheer with Jasmine Rice”: https://www.tilda.com/recipes/rice-kheer-with-jasmine-rice/
+- New Zealand Ministry for Primary Industries, “Bacillus cereus bacteria in rice and other starchy food”: https://www.mpi.govt.nz/food-safety-home/food-poisoning-symptoms-causes/bacillus-cereus-bacteria-rice-starchy-food
+
+## Source-backed technique follow-up — Jalebi (ID 437, 2026-12-28)
+
+Compared the catalogue's yogurt-fermented jalebi batter with King Arthur Baking's jalebi recipe and additional South Asian jalebi methods.
+
+- A flour-and-yogurt batter fermented at room temperature, piped into hot oil, then dipped in warm saffron/cardamom syrup is a documented jalebi process. King Arthur's recipe also uses a long room-temperature fermentation and a syrup in the same approximate temperature region.
+- The catalogue's 8–12-hour room-temperature rest (or 4–5 hours in a warm place) matches its 5–13-hour overall estimate once preparation and frying are included. Baking powder is an additional leavening aid and does not negate the fermentation step.
+- A 170–175°C frying target, thick but flowing batter, short syrup dip and service while fresh are sensible controls for a crisp exterior. The syrup's light one-string target is a recognized home-style approach; the recipe warns against testing hot syrup with fingers.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- King Arthur Baking, “Jalebi”: https://www.kingarthurbaking.com/recipes/jalebi-recipe
+- King Arthur Baking, “Jalebi: A South Asian sweet worth breaking out the fryer for”: https://www.kingarthurbaking.com/blog/2021/09/13/homemade-jalebi-south-asian-fried-sweet
+
+No recipe JSON, index, image, or image path was changed for these four reviews.
