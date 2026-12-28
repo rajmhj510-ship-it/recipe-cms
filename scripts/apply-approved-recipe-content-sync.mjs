@@ -75,6 +75,7 @@ export function validateSyncManifest(manifest) {
 
   const databaseIds = new Set();
   const sourceIds = new Set();
+  let previousDatabaseId = 0;
   for (const [index, entry] of manifest.entries.entries()) {
     const label = `entries[${index}]`;
     if (!Number.isInteger(entry.databaseId) || entry.databaseId <= 0
@@ -84,6 +85,10 @@ export function validateSyncManifest(manifest) {
     if (databaseIds.has(entry.databaseId) || sourceIds.has(entry.sourceId)) {
       throw new Error(`${label} duplicates a databaseId or sourceId.`);
     }
+    if (entry.databaseId <= previousDatabaseId) {
+      throw new Error("Manifest entries must be ordered by ascending databaseId to keep lock order deterministic.");
+    }
+    previousDatabaseId = entry.databaseId;
     databaseIds.add(entry.databaseId);
     sourceIds.add(entry.sourceId);
 
@@ -131,6 +136,25 @@ async function readRecipeSnapshot(client, databaseId) {
   `, [databaseId]);
   const row = recipeResult.rows[0];
   if (!row) return null;
+
+  // Lock existing section/item rows as well as the parent recipe. The parent
+  // FOR UPDATE lock blocks new child inserts through their foreign-key check.
+  await client.query(
+    'SELECT id FROM public."IngredientSection" WHERE "recipeId" = $1 ORDER BY id FOR UPDATE',
+    [databaseId],
+  );
+  await client.query(
+    'SELECT i.id FROM public."IngredientItem" i JOIN public."IngredientSection" s ON s.id = i."sectionId" WHERE s."recipeId" = $1 ORDER BY i.id FOR UPDATE OF i',
+    [databaseId],
+  );
+  await client.query(
+    'SELECT id FROM public."InstructionSection" WHERE "recipeId" = $1 ORDER BY id FOR UPDATE',
+    [databaseId],
+  );
+  await client.query(
+    'SELECT i.id FROM public."InstructionStep" i JOIN public."InstructionSection" s ON s.id = i."sectionId" WHERE s."recipeId" = $1 ORDER BY i.id FOR UPDATE OF i',
+    [databaseId],
+  );
 
   const [ingredientResult, instructionResult] = await Promise.all([
     client.query(`
