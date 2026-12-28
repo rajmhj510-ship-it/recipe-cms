@@ -5,9 +5,10 @@ import { auditRecipeDuplicates } from "@/lib/recipe-duplicate-audit";
 
 export const dynamic = "force-dynamic";
 
-type QualityIssue = "description" | "category" | "image" | "ingredients" | "instructions";
+type QualityIssue = "source" | "description" | "category" | "image" | "ingredients" | "instructions";
 
 const issueLabels: Record<QualityIssue, string> = {
+  source: "Missing GitHub source ID",
   description: "Missing description",
   category: "Missing category",
   image: "Missing image reference",
@@ -38,6 +39,7 @@ export default async function RecipeQualityPage({ searchParams }: QualityPagePro
   const recipes = await prisma.recipe.findMany({
     select: {
       id: true,
+      githubId: true,
       title: true,
       slug: true,
       description: true,
@@ -65,6 +67,7 @@ export default async function RecipeQualityPage({ searchParams }: QualityPagePro
     );
     const issues: QualityIssue[] = [];
 
+    if (recipe.githubId === null) issues.push("source");
     if (!recipe.description?.trim()) issues.push("description");
     if (!recipe.category) issues.push("category");
     if (!recipe.image?.trim() && !recipe.imagePath?.trim()) issues.push("image");
@@ -73,6 +76,7 @@ export default async function RecipeQualityPage({ searchParams }: QualityPagePro
 
     return {
       id: recipe.id,
+      sourceId: recipe.githubId,
       title: recipe.title,
       slug: recipe.slug,
       image: recipe.image,
@@ -164,7 +168,8 @@ export default async function RecipeQualityPage({ searchParams }: QualityPagePro
 
         <section aria-label="Issue counts" className="mt-5 rounded-xl border border-gray-200 bg-white p-5">
           <h2 className="font-semibold text-gray-900">Missing information by type</h2>
-          <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+          <p className="mt-1 text-sm text-gray-600">Recipes without a GitHub source ID are not safely linked to the version-controlled cookbook record and need identity review before synchronization.</p>
+          <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
             {(Object.keys(issueLabels) as QualityIssue[]).map((issue) => (
               <div key={issue} className="rounded-lg bg-gray-50 p-3">
                 <p className="text-sm text-gray-600">{issueLabels[issue]}</p>
@@ -284,11 +289,12 @@ export default async function RecipeQualityPage({ searchParams }: QualityPagePro
         </div>
 
         <div className="mt-3 overflow-x-auto rounded-xl border border-gray-200 bg-white">
-          <table className="w-full min-w-[900px] text-left">
+          <table className="w-full min-w-[1040px] text-left">
             <thead className="border-b border-gray-200 bg-gray-50">
               <tr>
                 <th className="px-4 py-3 text-sm font-semibold text-gray-700">Recipe</th>
                 <th className="px-4 py-3 text-sm font-semibold text-gray-700">Category</th>
+                <th className="px-4 py-3 text-sm font-semibold text-gray-700">GitHub source ID</th>
                 <th className="px-4 py-3 text-sm font-semibold text-gray-700">Ingredients</th>
                 <th className="px-4 py-3 text-sm font-semibold text-gray-700">Instructions</th>
                 <th className="px-4 py-3 text-sm font-semibold text-gray-700">Quality status</th>
@@ -303,6 +309,7 @@ export default async function RecipeQualityPage({ searchParams }: QualityPagePro
                     <p className="text-sm text-gray-500">/recipes/{recipe.slug}</p>
                   </td>
                   <td className="px-4 py-3 text-sm text-gray-600">{recipe.category?.name || "Uncategorized"}</td>
+                  <td className="px-4 py-3 text-sm text-gray-700">{recipe.sourceId ?? <span className="font-medium text-amber-700">Unlinked</span>}</td>
                   <td className="px-4 py-3 text-sm text-gray-700">{recipe.ingredientCount}</td>
                   <td className="px-4 py-3 text-sm text-gray-700">{recipe.instructionCount}</td>
                   <td className="px-4 py-3">
@@ -322,7 +329,7 @@ export default async function RecipeQualityPage({ searchParams }: QualityPagePro
                 </tr>
               ))}
               {visibleRecipes.length === 0 && (
-                <tr><td colSpan={6} className="px-4 py-10 text-center text-gray-500">No recipes match these filters.</td></tr>
+                <tr><td colSpan={7} className="px-4 py-10 text-center text-gray-500">No recipes match these filters.</td></tr>
               )}
             </tbody>
           </table>
