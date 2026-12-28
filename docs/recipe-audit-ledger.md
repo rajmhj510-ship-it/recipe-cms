@@ -1353,3 +1353,8 @@ A source-backed review covered Crispy Chicken Strips with Garlic-Herb Aioli, Egg
 ## Continental regional identity source review — batch 8 (Florentine fish, onion soup and fried preparations) (2026-12-28)
 
 A source-backed review covered Fish Florentine, French Onion Soup, Fried Eggs, Fried Fish with Tartar Sauce and St. Louis-Style Toasted Ravioli. Fish Florentine correctly uses the French culinary meaning of à la Florentine (spinach, often Mornay), not a claim of Florentine origin. French onion soup, fried-egg technique and British-inspired pub fish are sound; the ravioli record correctly explains that “toasted” ravioli are breaded and fried and acknowledges St. Louis origin disputes. No recipe/index edits were justified; no images or production data changed. See [Continental regional identity source review — batch 8](continental-regional-identity-source-review-batch-8-2026-12-28.md).
+
+
+## Continental regional identity source review — batch 9 (Greek salad and restaurant-style chicken plates) (2026-12-28)
+
+A source-backed review covered Greek Salad (Horiatiki), Grilled Chicken & Avocado Club Sandwich, the Hasselback chicken plate, Grilled Chicken Sizzler and the Tuscan-inspired chicken plate. Horiatiki matches traditional Greek salad structure; Hasselback is correctly identified as Swedish; the other plated combinations are modern restaurant/café variations. Grilled Chicken Sizzler's description now explains the Indian adaptation of the California sizzling-platter concept and clarifies that this home version is not a traditional regional Indian preparation. No images or production data changed. See [Continental regional identity source review — batch 9](continental-regional-identity-source-review-batch-9-2026-12-28.md).
