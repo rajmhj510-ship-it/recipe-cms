@@ -122,3 +122,10 @@ This is CI validation only. The runner has not been executed against production;
 ## Guarded sync timestamp verification (2026-12-28)
 
 The section-only timestamp update was exposed for isolated tests and its SQL behavior is now covered for four update shapes: ingredient-section-only, instruction-section-only, mixed scalar-plus-section, and scalar-only. GitHub Actions run #3508 passed all steps on code/test commit `42253ff15cc178925a3320be807a3ff15c55af6e`. This validates the runner logic in CI; it does not approve or perform a production sync.
+
+
+## Admin quality check for GitHub source identity (2026-12-28)
+
+The admin Recipe Quality page now flags records without a GitHub source ID and displays each record's ID. This is a read-only warning; it does not create or alter source IDs. The code change passed full quality workflow [#3509](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52271110644), with all 36 substantive steps successful.
+
+The audit ledger was reconciled to the current cuisine indexes: six stale/misspelled filenames were corrected, and a section-aware comparison now confirms 365 checked entries for 365 indexed recipes, zero unchecked entries and zero mismatches. A production SELECT aggregate separately confirms 365/365 recipes have distinct non-null GitHub source IDs. No production data or image was changed.
