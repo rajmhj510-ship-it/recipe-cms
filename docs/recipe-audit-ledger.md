@@ -1524,3 +1524,6 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 
 - **Indian ID 475 Baingan Bharta safety correction (2026-12-28):** Added instruction to prick or shallow-slit whole eggplants before flame/oven roasting so steam can escape; multiple established Punjabi bharta methods include this preparation. Roasting and masala technique otherwise retained; no image/index change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
+
+
+- **Indian ID 478 Matar Paneer source check (2026-12-28):** Compared onion-tomato gravy, peas cooking, optional paneer sauté, late paneer addition and cream/yogurt finish with Kunal Kapur, Your Food Lab, Swasthi's Recipes and Binjal's Veg Kitchen. Variations in cashew/besan and paneer handling are normal; no recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
