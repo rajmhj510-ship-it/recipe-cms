@@ -1289,3 +1289,8 @@ A source-backed review covered Meatballs with Tomato Sauce, Mini Chicken Shashli
 ## Continental regional identity source review — batch 13 (Niçoise, omelet and pub sides) (2026-12-28)
 
 A source-backed review covered Niçoise Salad, Omelet, Onion Rings, Pan-Seared Pork Chops with Mustard Cream Sauce and Pan-Seared Seabass with Lemon Butter Beurre Blanc. Niçoise's existing variation note is retained. Omelet is now identified as a Western diner-style stuffed version, distinct from the plain French omelette. Onion Rings are identified as an American pub/diner side with a modern buttermilk/panko crust. Pork chops and seabass remain modern restaurant preparations using French-inspired mustard cream and beurre blanc respectively. No images or production data changed. See [Continental regional identity source review — batch 13](continental-regional-identity-source-review-batch-13-2026-12-28.md).
+
+
+## Continental regional identity source review — batch 14 (modern brunch, salads and chilled soups) (2026-12-28)
+
+A source-backed review covered Pan-Seared Seabass with Lemon Butter Sauce, Buttermilk Pancakes, Mediterranean Pasta Salad, Pineapple/Cheese/Cherry Sticks and Pineapple Gazpacho. All five are already accurately scoped: quick lemon-caper pan sauce distinct from beurre blanc, American buttermilk pancakes, modern Mediterranean pasta salad, retro Western canapé and fruit variation inspired by Andalusian gazpacho. No recipe or index changes were justified. See [Continental regional identity source review — batch 14](continental-regional-identity-source-review-batch-14-2026-12-28.md).
