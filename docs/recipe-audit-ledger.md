@@ -1500,3 +1500,6 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 
 - **Indian ID 506 Dosa source check (2026-12-28):** Compared 3:1 rice-to-urad batter, chana dal/poha/fenugreek additions, separate grinding, 4–6 hour soak, temperature-dependent 8–12 hour fermentation and tawa technique with Tarla Dalal, Dassana's Veg Recipes and Hawkins Cookers. Method is coherent; no recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
+
+
+- **Indian IDs 501 Idli and 506 Dosa food-safety correction (2026-12-28):** Aligned batter handling with BC Centre for Disease Control / Public Health Ontario guidance: soak rice and black gram in potable water at ≤4°C for any soak longer than 4 hours (room-temperature soak maximum 4 hours); add salt before fermentation; cook idli/dosa to at least 74°C for 15 seconds; refrigerate fermented batter promptly if not cooked within 24 hours, hold at ≤4°C and use within 5–7 days. Recipe ratios, yields, images and image paths unchanged. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
