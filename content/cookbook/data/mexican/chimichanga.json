@@ -1,7 +1,7 @@
 {
   "id": 601,
   "title": "Chimichangas",
-  "description": "Large flour tortillas are filled with seasoned cooked chicken or beef, sautéed peppers and onions, and cheese, then folded into secure parcels and fried until crisp and golden. Serve with guacamole, crema, salsa, and lime.",
+  "description": "A Southwestern/Tex-Mex-style deep-fried burrito made by filling a large flour tortilla with seasoned cooked meat, peppers, onions and cheese, then folding it into a sealed parcel and frying until crisp. Chimichanga origin stories are disputed, but the dish is strongly associated with Arizona and the U.S. Southwest rather than traditional Mexican regional cooking.",
   "category": "Mexican",
   "time": "45 min",
   "difficulty": "Medium",
@@ -11,7 +11,7 @@
     {
       "title": "For the Filling",
       "items": [
-        "2 cups (about 300 g) cooked shredded chicken or cooked ground beef",
+        "500 g cooked shredded chicken or cooked ground beef",
         "1 cup sliced onion and mixed bell peppers, combined",
         "2 garlic cloves, minced",
         "1 tsp ground cumin",
