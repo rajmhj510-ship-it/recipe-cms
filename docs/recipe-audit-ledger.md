@@ -1482,3 +1482,6 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 
 - **Indian ID 427 Chicken Shorba source check (2026-12-28):** Compared the bone-in chicken broth, onion/ginger/garlic, cumin/pepper, coriander and lemon finish with Sanjeev Kapoor, Nish Kitchen and other Murgh Shorba references. The catalogue's sear-then-simmer/shred method is a valid light-broth variation; 74°C chicken endpoint is explicit. No recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
+
+
+- **Indian ID 423 Chicken Boti Kabab source check (2026-12-28):** Compared boneless thigh, yogurt/cream marinade, mustard oil, roasted besan, skewering and grill/oven/tandoor methods with NDTV Food, Spoons of Flavor and Epicurious. The split marinade quantities are accounted for and all cooking paths require 74°C; outdoor-only charcoal smoke restriction is retained as a safety guard. No recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
