@@ -986,7 +986,7 @@
     "image": "/cookbook/images/indian/chicken-vindaloo.jpg",
     "time": "1 hr 30 min (plus 2–3 hr marination)",
     "difficulty": "Medium",
-    "description": "Goan-style chicken vindaloo is a tangy, warmly spiced curry in which vinegar, dried chilies, garlic and whole spices create its distinctive sharp, aromatic sauce. This home-style version uses a vinegar marinade and a freshly ground masala; adjust the vinegar and chili to balance the heat and acidity.",
+    "description": "Chicken vindaloo is a Goan-inspired adaptation of the pork vindaloo tradition, using a vinegar marinade, dried chilies, garlic and whole spices to build a sharp, aromatic curry. This home-style version includes onion and tomato; adjust vinegar and chili to balance the heat and acidity.",
     "servings": "4–6 servings"
   },
   {
@@ -1035,7 +1035,7 @@
   },
   {
     "id": 495,
-    "title": "Chicken 65 (Crispy, Juicy, Authentic)",
+    "title": "Chicken 65 (Crispy, Juicy, Restaurant-Style)",
     "category": "Indian",
     "file": "data/indian/chicken-65.json",
     "image": "/cookbook/images/indian/chicken-65.jpg",
