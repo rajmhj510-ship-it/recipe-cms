@@ -500,7 +500,7 @@
     "category": "Continental",
     "file": "data/continental/potato-leek-soup.json",
     "image": "/cookbook/images/continental/potato-&-leek-soup.jpg",
-    "description": "A classic chilled French soup of gently cooked leeks, potatoes, stock, milk, and cream, blended until smooth and served cold with chives. It is a refreshing summer version of the traditional potato-and-leek soup.",
+    "description": "Vichyssoise is a chilled potato-and-leek soup created by French-born chef Louis Diat at the Ritz-Carlton in New York in 1917, inspired by the hot potato-leek soup of his childhood near Vichy, France. This smooth version blends leeks, potatoes, stock, milk and cream, then chills thoroughly and serves with chives.",
     "time": "3 hr, including chilling",
     "difficulty": "Easy",
     "servings": "4–6 servings"
@@ -632,7 +632,7 @@
     "category": "Continental",
     "file": "data/continental/prawn-shrimp-cocktail.json",
     "image": "/cookbook/images/continental/prawn-shrimp-cocktail.jpg",
-    "description": "A classic Continental seafood starter of chilled poached prawns served with crisp lettuce, cucumber, and a tangy Marie Rose sauce. Serve in chilled glasses or on appetizer plates with lemon wedges.",
+    "description": "A British-style prawn cocktail, popularized as a fashionable starter from the 1960s onward. Chilled poached prawns are served over crisp lettuce with sweet-tangy Marie Rose sauce (mayonnaise, ketchup, Worcestershire and lemon); the British version evolved from earlier American shrimp cocktail.",
     "time": "25 min, plus chilling",
     "difficulty": "Easy",
     "servings": "4 servings"
@@ -643,7 +643,7 @@
     "category": "Continental",
     "file": "data/continental/prawn-bisque.json",
     "image": "/cookbook/images/continental/prawn-bisque.jpg",
-    "description": "A rich French-style prawn bisque made with roasted prawn shells, aromatic vegetables, tomato, wine, and seafood stock. The strained soup is enriched with cream and finished with tender sautéed prawns and fresh herbs.",
+    "description": "A modern French-style prawn bisque made with roasted prawn shells, aromatic vegetables, tomato, wine and seafood stock. The strained soup is lightly thickened with a roux, enriched with cream and finished with tender sautéed prawns and fresh herbs.",
     "time": "1 hr 45 min",
     "difficulty": "Medium",
     "servings": "4–6 starter servings"
