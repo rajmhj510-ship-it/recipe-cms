@@ -709,7 +709,7 @@
     "category": "Continental",
     "file": "data/continental/chicken-cordon-bleu.json",
     "image": "/cookbook/images/continental/chicken-cordon-bleu.jpg",
-    "description": "Chicken breasts are filled with cooked ham and Swiss-style cheese, rolled, breaded, and cooked until crisp and golden. Serve with a simple creamy Mornay-style sauce, lemon, and vegetables.",
+    "description": "Chicken Cordon Bleu is an American restaurant dish popularized in the 1960s, inspired by European schnitzel/cutlet traditions and Chicken Kyiv. Chicken breast is wrapped around ham and Swiss-style cheese, breaded and cooked until crisp; serve with a light Mornay-style sauce.",
     "time": "60 min",
     "difficulty": "Medium",
     "servings": "4 servings"
@@ -775,7 +775,7 @@
     "category": "Continental",
     "file": "data/continental/chicken-a-la-king.json",
     "image": "/cookbook/images/continental/chicken-a-la-king.jpg",
-    "description": "Tender poached chicken, mushrooms, and green pepper are folded into a creamy chicken velouté enriched with cream and a little dry sherry. Serve the comforting sauce over puff-pastry shells, rice pilaf, or egg noodles.",
+    "description": "An American restaurant classic dating to the late 19th or early 20th century, Chicken à la King combines cooked chicken, mushrooms and green pepper in a rich cream sauce, often finished with sherry or Madeira. Several origin stories compete, including a Philadelphia cook named William King; this version uses a creamy chicken velouté and sherry.",
     "time": "50 min",
     "difficulty": "Medium",
     "servings": "4 servings"
@@ -830,7 +830,7 @@
     "category": "Continental",
     "file": "data/continental/chicken-a-la-kiev.json",
     "image": "/cookbook/images/continental/chicken-a-la-kiev.jpg",
-    "description": "A classic breaded chicken dish filled with chilled parsley-and-garlic butter. The chicken is sealed, crumbed, fried until golden, and finished in the oven so the centre cooks through while the herb butter melts inside.",
+    "description": "Chicken Kyiv (often called Chicken Kiev) is a butter-stuffed breaded cutlet associated with Kyiv, Ukraine, though its exact origins are disputed and its technique reflects French and Eastern European cutlet traditions. This modern international version wraps chicken breast around chilled parsley-garlic butter, then breads, fries and oven-finishes it.",
     "time": "65 min",
     "difficulty": "Medium",
     "servings": "4 servings"
