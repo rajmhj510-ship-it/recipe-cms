@@ -93,7 +93,7 @@
     "category": "Arabic",
     "file": "data/arabic/grilled-vegetable-pita.json",
     "image": "/cookbook/images/arabic/grilled-vegetable-pita.jpg",
-    "description": "Grilled Vegetable Pita is a wholesome Arabic wrap filled with smoky grilled vegetables, creamy garlic yogurt sauce, fresh herbs, and warm pita bread. It's perfect for a light lunch, dinner, or part of a mezze spread.",
+    "description": "A modern Middle Eastern-inspired vegetarian pita filled with smoky grilled vegetables, garlic-yogurt sauce and fresh herbs. Sumac and za’atar add a Levantine flavour profile; serve as a quick lunch or part of a mezze-style spread.",
     "time": "40 min",
     "difficulty": "Easy",
     "servings": "4 servings"
@@ -214,7 +214,7 @@
     "category": "Arabic",
     "file": "data/arabic/shakshuka.json",
     "image": "/cookbook/images/arabic/shakshuka.jpg",
-    "description": "Shakshuka is a traditional Arabic-inspired dish of eggs gently poached in a spiced tomato and pepper sauce. It is rich, aromatic, and commonly served for breakfast or brunch with warm bread for dipping.",
+    "description": "A North African tomato-and-pepper shakshuka, inspired by Tunisian versions and now popular across the wider Middle East. Eggs are gently poached in a spiced tomato sauce; this home-style variation includes cumin, coriander, paprika, fresh herbs and optional harissa or cheese.",
     "time": "45 min",
     "difficulty": "Easy",
     "servings": "4 servings"
