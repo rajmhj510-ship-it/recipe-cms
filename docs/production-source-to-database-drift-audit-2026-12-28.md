@@ -430,3 +430,32 @@ The two additional records visible in the supplied sync-plan excerpt were fetche
 | 208 | Chicken Thenthuk (Tibetan Hand-Pulled Noodle Soup) | The source clearly identifies chicken as a lighter home-style variation and notes traditional mutton/yak versions. Dough is rested before hand-pulling directly into simmering broth; chicken is cooked to 74°C (165°F), then noodles cook until no longer floury. Source yield is 4–6 servings. | No source correction identified in this pass. Preserve the chicken-variation framing and hand-pulled method. |
 
 No source JSON, production data, images, or other assets were changed in this batch.
+
+
+## Complete changed-record inventory from the supplied sync-plan output (2026-12-28)
+
+A fresh line-by-line inventory of the user's complete 42,629-byte pasted sync-plan output identified 11 records in its `changes` array: 10 records with one or more differences and one unchanged record (Chicken Thenthuk, source ID 208). The excerpt starts inside the first record, so Churros' production database ID is not recoverable from this copy; its source ID is 2001 and its exact source path is `content/cookbook/data/spanish/churros.json`. The remaining ten records and their IDs are visible in full.
+
+| Source ID | Recipe | Fields reported as different |
+| ---: | --- | --- |
+| 2001 | Churros | description, ingredients, instructions, chefTips |
+| 3001 | Tulumba | description |
+| 3002 | Hünkar Beğendi | servings, yieldLabel |
+| 3003 | İskender Kebab | description, servings, yieldLabel |
+| 3004 | Adana-Style Lamb Kebab (Home Variation) | title, description |
+| 3005 | Pistachio Baklava | description, ingredients, instructions |
+| 3006 | Künefe | description, ingredients, instructions, servings, yieldLabel |
+| 1401 | Baked Macaroni and Cheese | yieldLabel |
+| 1402 | Malaysian Hokkien Mee (KL-Inspired) | title, description, servings, yieldLabel |
+| 1403 | Vietnamese Fresh Spring Rolls (Gỏi Cuốn) | instructions, servings, yieldLabel |
+| 208 | Chicken Thenthuk (Tibetan Hand-Pulled Noodle Soup) | none |
+
+The 10 changed records account for 27 field-level differences in the pasted output (including Churros' four fields); the unchanged Thenthuk record is included in the plan's record list but has an empty `changes` array. The supplied output also confirms zero missing database rows, unmatched database rows, unlinked database rows, slug candidates, ambiguous unlinked rows, and identity conflicts. The plan's safety block confirms no writes and no automatic apply.
+
+### Churros identity clarification
+
+The source-side identity is confirmed: source ID 2001, Spanish cuisine index, `data/spanish/churros.json`. Only the production database row ID is absent because the pasted terminal output begins midway through the first record. The method divergence remains unresolved and is not eligible for automatic synchronization.
+
+### Completion boundary
+
+This establishes the complete difference inventory represented in the supplied sync-plan output; it does not establish that the production data should be overwritten. Source files have been opened and internally reviewed for the listed records. Recipe content changes, especially the Churros method divergence and the Vietnamese sprout safety addition, remain subject to a deliberate data-release decision. No production writes were performed.
