@@ -98,6 +98,9 @@ jobs:
       - name: Test read-only cookbook content sync planning
         run: npm run test:recipe-content-sync-plan
 
+      - name: Test guarded recipe content sync manifest validation
+        run: npm run test:approved-recipe-content-sync
+
       - name: Test cookbook image audit
         run: npm run test:cookbook-image-audit
 
