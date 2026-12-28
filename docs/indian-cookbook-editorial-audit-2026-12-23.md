@@ -415,3 +415,22 @@ Sources:
 - Swasthi's Recipes, “Palak Paneer”: https://www.indianhealthyrecipes.com/palak-paneer-recipe-easy-paneer-recipes-step-by-step-pics/
 
 No recipe JSON, index, image, or image path was changed in this follow-up.
+
+
+## Source-backed technique follow-up — Chicken 65 (ID 495, 2026-12-28)
+
+Compared the catalogue's restaurant-style boneless Chicken 65 with Chef Ranveer Brar's Buhari-inspired recipe, Chef Sanjyot Keer's Your Food Lab recipe, Atul Kochhar's 2026 recipe, SBS Food's Chennai-origin recipe and Swasthi's restaurant-style method.
+
+- The catalogue's boneless thigh pieces, yogurt, ginger-garlic, Kashmiri chilli, curry leaves, rice flour/cornflour coating and final garlic-green-chilli-curry-leaf tempering match common contemporary restaurant-style preparations. Published versions vary on egg/egg white, flour ratios, vinegar/lemon, and whether the coating is a separate dredge or mixed into the marinade; the current formulation is a legitimate variant.
+- The 175–180°C oil target is a reasonable hot-frying range. Batch frying avoids crowding and the wire-rack rest supports crispness. The final 30–40 second high-heat toss is deliberately brief so the crust is not simmered in sauce.
+- The recipe's measured 74°C endpoint is consistent with official poultry guidance. It correctly does not use golden colour or the 4–6 minute estimate as the sole doneness test. The raw chicken remains refrigerated during both short and extended marination, and cooked chicken is kept separate from raw utensils/marinade.
+- Chicken 65 is associated with Chennai and Buhari Hotel, but the recipe is explicitly a restaurant-style contemporary formulation rather than a claim to reproduce one canonical original. No source-backed defect requiring an edit was found.
+- No recipe JSON, index, image, or image path was changed.
+
+Sources:
+- Chef Ranveer Brar, “Chicken 65”: https://www.youtube.com/watch?v=DZtqRaHYsf8
+- Chef Sanjyot Keer / Your Food Lab, “Chicken 65”: https://www.youtube.com/watch?v=_c6LkHxaSec
+- Atul Kochhar, “Chicken 65”: https://atulkochhar.com/chicken-65-indian-recipe-atul-kochhar/
+- SBS Food, “Chicken 65”: https://www.sbs.com.au/food/recipe/chicken-65/ar0lkwr3s
+- Swasthi's Recipes, “Chicken 65”: https://www.indianhealthyrecipes.com/chicken-65-recipe-no-egg-restaurant-style-chicken-recipes/
+- FoodSafety.gov, “Safe Minimum Internal Temperatures”: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
