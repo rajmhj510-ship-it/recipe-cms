@@ -1513,3 +1513,64 @@ Sources:
 - Hawkins Cookers, “Idli” (rice/urad batter ratio and steaming method): https://www.hawkinscookers.com/Cookbooks/IM%20153%20-%20HAWKINS%20IDLI%20STAND.pdf
 
 No recipe JSON, index, image, or image path was changed for these four reviews.
+
+## Regional technique follow-up — Matar Paneer (ID 478, 2026-12-28)
+
+Compared the catalogue's North Indian peas-and-paneer curry with Tea for Turmeric, Kunal Kapur, Lathi's Kitchen and Binjal's Veg Kitchen.
+
+- Paneer and green peas simmered in an onion-tomato masala with cumin, coriander, turmeric, chilli, garam masala and kasuri methi are a standard matar paneer profile. Fresh and frozen peas are both suitable; the recipe distinguishes their handling.
+- The 250 g paneer and 1 cup peas for four servings are within common home-cooking proportions. Briefly sautéing paneer is optional, and warming it gently near the end avoids a rubbery texture.
+- Cream or yogurt is correctly treated as an optional enrichment; the method lowers the heat before adding yogurt to reduce splitting. The separate oil stages for paneer and gravy are clearly accounted for.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Tea for Turmeric, “Matar Paneer”: https://www.teaforturmeric.com/matar-paneer/
+- Chef Kunal Kapur, “Matar Paneer”: https://www.youtube.com/watch?v=AYpuNjgMrXQ
+- Lathi's Kitchen, “Matar Paneer”: https://www.lathiskitchen.org/matar-paneer/
+
+## Technique and portion follow-up — Medu Vada (ID 455, 2026-12-28)
+
+Compared the catalogue's whole-urad vada batter, aeration, shaping and frying with Dassana's Veg Recipes, Hebbars Kitchen, Oventales and Chef Ranveer Brar.
+
+- Whole or split skinless urad dal soaked for 4–5 hours, ground with minimal water to a thick fluffy batter, seasoned with ginger/chilli/curry leaves/pepper/cumin, shaped with a central hole and deep-fried are standard medu vada techniques.
+- The catalogue's 2 cups urad dal is a double-batch scale relative to many one-cup reference recipes; its 8-serving yield is plausible for a shared breakfast/snack. The small optional rice-flour amount is a minor crispness aid, not the primary binder.
+- The recipe appropriately describes the water-float test as only a rough clue and emphasizes visible batter structure. The 170–175°C oil target and 4–5-minute fry window are reasonable for small-to-medium vadas, with colour and cooked-through texture as the practical endpoint.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Dassana's Veg Recipes, “Medu Vada”: https://www.vegrecipesofindia.com/medu-vada-recipe-medu-vada/
+- Hebbars Kitchen, “Medu Vada”: https://hebbarskitchen.com/medu-vada-recipe-medhu-vadai/
+- Oventales, “Medu Vada”: https://oventales.com/medu-vada/
+- Chef Ranveer Brar, “Medu Vada”: https://www.youtube.com/watch?v=ng3_Q8G6KGs
+
+## Technique and food-storage follow-up — Mint Chutney (Pudina Chutney) (ID 456, 2026-12-28)
+
+Compared the catalogue's mint-coriander chutney with Dassana's Veg Recipes, Nish Kitchen, Maayeka and Indian culinary teaching material.
+
+- Equal packed cups of mint and coriander, green chilli, ginger, lemon, roasted cumin, salt and a little sugar are a well-established mint-coriander chutney combination. Tender coriander stems can be used; removing thick mint stems helps avoid bitterness.
+- Optional garlic and yogurt are common variations. The recipe blends the herb base first and folds in yogurt only for the creamy variation, which is consistent with published methods.
+- The 1–2-day refrigerated guidance is conservative and appropriate for a fresh herb condiment; the recipe explicitly calls for a clean covered container and prompt refrigeration.
+- **Correction:** Consolidated two repeated freezing instructions into one clear instruction to freeze in ice-cube trays or other small portions and thaw in the refrigerator.
+- No other source-backed defect requiring a recipe edit was found. Preserve image and image path.
+
+Sources:
+- Dassana's Veg Recipes, “Pudina Chutney”: https://www.vegrecipesofindia.com/pudina-chutney-recipe/
+- Nish Kitchen, “Coriander Mint Chutney”: https://nishkitchen.com/mint-chutney-pudina-chutney/
+- Maayeka, “Green Chutney, Mint and Coriander Chutney”: https://maayeka.com/2016/11/green-chutney-mint-and-coriander-chutney.html
+- Maharashtra State Bureau of Textbook Production, “Mint (Pudina) Chutney”: https://books.ebalbharati.in/pdfs/990903000004.pdf
+
+## Technique and food-safety follow-up — Mixed Vegetable Salad (ID 460, 2026-12-28)
+
+Compared the catalogue's mixed vegetable salad with Sanjeev Kapoor's mixed vegetable salad, Mamta's Kitchen's North Indian seasonal salad, Swasthi's vegetable salad and Indian chaat-style salad methods.
+
+- Cucumber, carrot, tomato, capsicum and onion with lemon, green chilli, coriander and roasted cumin are a conventional Indian chopped-salad base. Peas and boiled potato make this a more substantial mixed-vegetable variation; raw mango, onion and garnishes are correctly marked optional.
+- The recipe's washing-before-cutting, draining/cooling cooked vegetables promptly, keeping prepped components refrigerated and dressing shortly before serving are sensible hygiene and texture controls.
+- The 25-minute estimate is plausible for chopping and boiling/cooling a small amount of peas and potato, though it depends on whether those items are already cooked. The recipe explicitly allows omission of potato and other optional vegetables.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Sanjeev Kapoor, “Kachumber Salad” (cucumber, tomato, onion, capsicum, carrot and lemon): https://www.sanjeevkapoor.com/Recipe/Kachumber-Salad.html
+- Mamta's Kitchen, “Kachumbar Salad North Indian”: https://www.mamtaskitchen.com/recipe_display.php?id=13131
+- Swasthi's Recipes, “Vegetable Salad”: https://www.indianhealthyrecipes.com/vegetable-salad/
+
+No image files or image paths were changed in this review group.
