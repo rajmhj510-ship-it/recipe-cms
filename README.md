@@ -112,4 +112,4 @@ The only login is the protected admin login at `/admin/login`. Set `ADMIN_PASSWO
 
 Production deployments apply Prisma migrations through the guarded deployment script. Cookbook import is skipped by default and is not required for a code/assets deployment. New or changed GitHub-managed recipe content does not become live in PostgreSQL merely because the application is deployed. Any production content synchronization must be reviewed separately, matched by stable source ID, and explicitly approved; do not enable `ENABLE_PRODUCTION_COOKBOOK_IMPORT` as a routine deployment setting.
 
-Run `npm run cookbook:import:dry-run` to preview changes locally, or `npm run cookbook:import` to apply them against the configured database.
+Run `npm run cookbook:import:dry-run` only with an intentionally selected local or non-production database when previewing content. The `npm run cookbook:import` command performs database writes; do not run it against production without a separately reviewed and explicitly approved operation. Routine production deployments must leave `ENABLE_PRODUCTION_COOKBOOK_IMPORT` unset.
