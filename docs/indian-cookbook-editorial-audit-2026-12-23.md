@@ -2168,3 +2168,61 @@ Sources:
 - PM POSHAN, “Suji Ka Halwa”: https://pmposhan.education.gov.in/Files/School%20Health%20Programme/Nutrition_Support/Recipes-by-Oberio.pdf
 
 No recipe images or image paths were changed in this review group.
+
+## Regional technique and food-storage follow-up — Tomato Chutney (ID 458, 2026-12-28)
+
+Compared the catalogue's peeled-tomato, onion and spice chutney with Dassana's Veg Recipes, Kannamma Cooks, Mayuri's Jikoni and sweet-sour tomato chutney methods.
+
+- Ripe tomatoes, onion, ginger/garlic, mustard, fenugreek, dried chilli, curry leaves, jaggery and optional tamarind are a coherent South Indian-style tomato chutney profile. Published recipes vary in whether they blanch/peel tomatoes or cook them directly with onion; both are valid.
+- The 800 g tomato to 150 g onion ratio and 25 g jaggery make a large, tangy-sweet batch. Fenugreek is explicitly limited and fried briefly to avoid bitterness.
+- **Food-safety strength:** The recipe rejects room-temperature shelf-storage claims for an ordinary homemade chutney and requires prompt cooling, clean jars and refrigeration. It does not imply that an oil layer or sterilized jar alone makes the chutney shelf-stable.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Dassana's Veg Recipes, “Tomato Chutney”: https://www.vegrecipesofindia.com/tomato-chutney-recipe/
+- Kannamma Cooks, “Tomato Onion Chutney”: https://www.kannammacooks.com/tomato-onion-chutney-red-chutney/
+- Mayuri's Jikoni, “Tomato Onion Chutney”: https://mayuris-jikoni.com/2024/09/25/tomato-onion-chutney/
+- Sahaja Siri, “Sweet & Sour Tomato Onion Chutney”: https://www.sahajasiri.com/2019/10/tomato-chutney-sweet-sour-tomato-onions.html
+
+## Regional technique and food-safety follow-up — Tomato Rice (ID 513, 2026-12-28)
+
+Compared the catalogue's separately cooked basmati and rich tomato-onion masala with Sanjeev Kapoor's onion-tomato pulao, Subbus Kitchen's tomato pulao and Sang's Kitchen's tomato rice.
+
+- Cooking basmati separately and folding it into a cooked tomato-onion masala is a recognized pulao-style tomato rice variation. The description correctly distinguishes it from South Indian thakkali sadam, which often cooks rice and tomato masala together.
+- The 2 cups soaked basmati to 3 cups stock is an appropriate absorption ratio; the recipe uses a shallow-tray cool-down and does not leave cooked rice to cool in the pot. Saffron milk, whole spices, ghee and roasted cashews are optional restaurant-style enrichment.
+- **Food-safety strength:** If not combined and served immediately, rice is refrigerated within one hour. If refrigerated rice is used, the finished dish is reheated until steaming hot throughout.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Sanjeev Kapoor, “Onion Tomato Pulao”: https://www.sanjeevkapoor.com/Recipe/onion-tomato-pulao-7350031
+- Subbus Kitchen, “Tomato Pulao”: https://www.subbuskitchen.com/tomato-pulao/
+- Sang's Kitchen, “Tomato Pulao / Tomato Rice”: https://sangskitchen.com/tomato-pulao/
+
+## Technique follow-up — Tomato Shorba (ID 425, 2026-12-28)
+
+Compared the catalogue's thin spiced tomato soup with Dassana's Veg Recipes and Symbi Chef's institutional tomato-dhaniya shorba.
+
+- 300 g ripe tomatoes, 2 cups water/stock, cumin, bay leaf, ginger-garlic and small measured amounts of turmeric, chilli, coriander, garam masala and pepper closely match Dassana's tomato-shorba formulation.
+- The 8–10-minute gentle simmer after adding stock is sufficient for a light soup; the recipe correctly distinguishes shorba from creamy tomato soup and keeps cream out of the base.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Dassana's Veg Recipes, “Tomato Shorba”: https://www.vegrecipesofindia.com/tomato-shorba-recipe-tomato-soup/
+- Symbi Chef, “Tamatar Dhaniya Shorba”: https://symbichef.ssca.edu.in/tamatar-dhaniya-shorba
+
+## Technique and portion follow-up — Vegetable Cutlets (ID 415, 2026-12-28)
+
+Compared the catalogue's potato-and-mixed-vegetable patties with Cook With Manali, Spicy Indian Kitchen, MadhurasRecipe and additional Indian snack methods.
+
+- Mashed potato with cooked carrots, peas, beans and optional corn, seasoned with ginger/chilli and warm spices, then shaped, dipped in a thin flour slurry, crumb-coated and shallow-fried is a standard vegetable-cutlet structure.
+- The catalogue uses less potato and a smaller initial breadcrumb binder than some reference versions, but its vegetables are sautéed to drive off moisture and the instructions add crumbs gradually until the mixture holds. Extra breadcrumbs are also reserved for coating. The 12–15 yield depends on portion size; no definite binder shortfall is established.
+- Cooling the cooked vegetables before combining with potato is a sound texture control. Medium-heat shallow-frying for 3–4 minutes per side is plausible for evenly sized patties.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Cook With Manali, “Veg Cutlet”: https://www.cookwithmanali.com/veg-cutlet/
+- Spicy Indian Kitchen, “Vegetable Cutlet”: https://spicyindiankitchen.com/vegetable-cutlet/
+- MadhurasRecipe, “Vegetable Cutlets”: https://www.youtube.com/watch?v=DV3zH-Y1YzE
+- Rajeshree Gandhi's Kitchen, “Vegetable Cutlet”: https://rajeshreegandhi.com/2023/03/06/199vegetable-cutlet/
+
+No recipe JSON, index, image, or image path was changed for these four reviews.
