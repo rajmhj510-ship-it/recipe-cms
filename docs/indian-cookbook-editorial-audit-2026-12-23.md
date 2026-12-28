@@ -679,3 +679,22 @@ No index, image, or image path was changed.
 Extended the batter-handling correction to the Masala Dosa record after reviewing its separate batter method. The prior recipe specified a 4–6 hour rice/dal soak without a temperature control and added salt only after fermentation. It now follows the BC Centre for Disease Control / Public Health Ontario fermented-food guidance: use fresh potable water, refrigerate soaking longer than four hours at 4°C or below (room-temperature soaking maximum four hours), add salt before fermentation, and refrigerate fermented batter promptly if it will not be cooked within 24 hours (use within 5–7 days at 4°C or below). The dosa cooking instruction now includes the 74°C for 15 seconds food-safety endpoint. Potato filling, batter ratios, yield and image remain unchanged.
 
 Source: BC Centre for Disease Control / Public Health Ontario, *Safety of Fermented Foods — Section 3.4 Dosa & Idli* (updated December 2024): https://www.bccdc.ca/resource-gallery/Documents/Educational%20Materials/EH/FPS/Food/Fermented/Fermented%20Foods%20Guideline%20-%203.4%20Dosa%20and%20Idli.pdf
+
+
+## Source-backed technique follow-up — Sambar (ID 511, 2026-12-28)
+
+Compared the catalogue's toor-dal and vegetable sambar with Tarla Dalal's sambar, MasterChef Pankaj Bhadouria's family-style fresh masala method, and South Indian home-style references.
+
+- Toor dal cooked separately until soft, tamarind extract, mixed vegetables, ground sambar spices, a final simmer and a mustard-seed/curry-leaf/hing tempering are all standard sambar components and sequencing.
+- The catalogue uses a small freshly roasted spice blend of coriander, cumin, black pepper, fenugreek and dried red chillies rather than a larger commercial-style sambar powder containing roasted dals. Both approaches are documented; this is a lighter, simpler house masala, not an error.
+- Drumstick, carrot and pumpkin are compatible vegetable choices. Some regional recipes use shallots, okra, brinjal, bottle gourd, pumpkin or other seasonal vegetables; the recipe's general South Indian label does not claim one narrow regional style.
+- The method deliberately cooks vegetables separately from the dal and adds tamarind/masala for a short final simmer. The pressure-cooker instructions correctly defer to the manufacturer's directions and require safe pressure release.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Tarla Dalal, “Sambhar”: https://www.youtube.com/watch?v=laD83Y-LVFE
+- MasterChef Pankaj Bhadouria, “Sambar and Homemade Sambar Masala”: https://www.youtube.com/watch?v=G1G1roJqWmU
+- The Love of Spice, “Sambar Recipe”: https://www.theloveofspice.com/sambar-recipe/
+- SHARAN, “Sambar Masala”: https://sharan-india.org/wp-content/uploads/woocommerce_uploads/SHARAN-Recipe-Book.pdf
+
+No recipe JSON, index, image, or image path was changed.
