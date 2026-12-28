@@ -1319,3 +1319,12 @@ The final Continental source-review batch covered Vegetable Rice Salad, Velouté
 ## Indo-Chinese regional identity source review — batch 2 (completion) (2026-12-28)
 
 The final Indo-Chinese source-review batch covered Butter Garlic Chicken, Chicken Manchow Soup, Manchow Soup and Vegetable Manchow Soup; Potato Chili was reviewed in the earlier small-cuisines source-review batch. Butter Garlic Chicken increased to 600 g for 4 servings. Vegetable Manchow Soup now clarifies that optional egg makes it ovo-vegetarian and must be omitted for a fully plant-based version. All four soups/mains are correctly described as Indo-Chinese restaurant-style adaptations, not traditional Chinese regional dishes. This completes the source-backed identity review of all five Indo-Chinese records. No images or production data changed. See [Indo-Chinese regional identity source review — batch 2](indo-chinese-regional-identity-source-review-batch-2-2026-12-28.md).
+
+
+## Catalogue-wide regional identity source review completion (2026-12-28)
+
+- **365/365 existing recipe records reviewed** across 15 cuisine folders.
+- Coverage: Arabic 22; Chinese 42; Continental 89; Indian 126; Italian 21; Mexican 25; Nepali 10; Thai 14; Turkish 6; Indo-Chinese 5; Malaysian 1; Spanish 1; Tibetan 1; Vietnamese 1; American 1.
+- Source-backed reviews are recorded in cuisine/batch documents and consolidated in [Recipe Catalogue Regional Identity Review Index](recipe-regional-identity-review-index-2026-12-28.md).
+- The pass distinguishes traditional regional dishes from modern restaurant versions, diaspora adaptations, fusion dishes and recipes with disputed origins. It is an editorial/source review, not a claim that all 365 recipes were physically retested.
+- No new recipes were added, no generated cookbook images were replaced or deleted, and no production database records were changed.
