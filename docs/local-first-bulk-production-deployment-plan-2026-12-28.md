@@ -17,10 +17,9 @@ This supersedes earlier deployment notes that suggested retrying a Vercel deploy
 - Catalogue source-backed regional identity review: 365/365 existing recipes across 15 cuisine groups.
 - Focused recipe JSON/ingredient-formatting consistency audit: 365/365.
 - Cookbook validation and index/editorial audits: passed in GitHub Actions.
-- The latest full quality workflow is run #3482, [GitHub Actions run 52260062255](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52260062255), completed successfully on current code commit `1e8fdbfe7e068c6998fa4784cdae8f52c4bc1177`.
-- All 36 substantive CI steps passed, including the guarded content-sync manifest test, dependency audit, auth/security tests, Prisma generation and CI migrations, importer/timing tests, duplicate/source-identity checks, image audit, JSON/image validation, index/ID/cuisine audit, editorial audit, lint, typecheck, Next.js production build and social-image smoke test.
-- The user's earlier local production build on `0a1cd1554cb94a9289b21cd64c6371489e228192` passed; the newly added guarded sync runner and its test were subsequently validated in GitHub Actions. The user should pull current main and repeat local validation before any release.
-- The failed first attempt (#3481) was traced to an incorrectly constructed negative-test fixture, corrected in `1e8fdbfe7e068c6998fa4784cdae8f52c4bc1177`; the corrected full workflow passed.
+- The earlier full quality workflow #3482 passed on `1e8fdbfe7e068c6998fa4784cdae8f52c4bc1177`. The latest application/test code commit `4aba25193cea34c2465f3369436d4b657a7ab309` passed [Project quality checks #3485](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52260617083).
+- All 36 substantive steps in run #3485 passed, including strict guarded-manifest validation, dependency audit, auth/security tests, Prisma generation and CI migrations, importer/timing tests, duplicate/source-identity checks, image audit, JSON/image validation, index/ID/cuisine audit, editorial audit, lint, typecheck, Next.js production build and social-image smoke test.
+- The user's earlier local production build on `0a1cd1554cb94a9289b21cd64c6371489e228192` passed. The user should pull current main and repeat local validation before any release.
 - Current main includes the guarded manifest-driven production content-sync runner and test. This runner has not been used against production.
 
 ## Local validation sequence
