@@ -523,3 +523,17 @@ For a future explicitly approved production operation, the candidate allowlist b
 This proposal covers 24 of the 28 reported fields across 9 production rows. The four excluded fields are all Churros (row 776 / source ID 2001): description, ingredients, instructions and chefTips. Do not synchronize those fields until the recipe-method identity is explicitly decided. The unchanged Thenthuk row (source ID 208) requires no action.
 
 Any implementation must update only the listed fields, retain production-owned image paths and other excluded fields, and be tested against a fresh read-only plan before and after the write. It must not use the general importer as a blanket overwrite. The exact SQL/data operation, target production branch and expected before/after values must be presented for explicit approval before any production write. No part of this proposal has been applied.
+
+## Churros identity decision — exact row and source verified (2026-12-28)
+
+A follow-up SELECT-only production query and direct GitHub source fetch resolved the previously obscured identity:
+
+- Production row: `Recipe.id = 776`, `githubId = 2001`, title `Churros`.
+- Canonical source: `content/cookbook/data/spanish/churros.json`, source ID 2001.
+- Both records use the same image path and descriptive yield: `20–24 medium churros (about 5–6 servings)`.
+- The production recipe is a richer, egg-enriched choux-style dough (water, milk, butter, oil, sugar, salt, flour and about two eggs), dried on the stove and finished with a large closed-star nozzle. The source recipe is the traditional flour-and-water dough (water, flour and salt), mixed with boiling water and rested before piping.
+- Both versions include the same dark-chocolate dipping sauce concept and use controlled hot-oil frying. The source's simple dough is not an incomplete or internally contradictory record; the production method is also internally coherent as a restaurant-style variation.
+
+**Disposition:** keep both records unchanged for now. The source should remain explicitly traditional; the production record should not be overwritten by a blind sync. The safest eventual catalogue treatment is to distinguish the variants with explicit titles (for example, “Traditional Spanish Churros” for the source and “Restaurant-Style Churros (Egg-Enriched)” for the production variant) and decide whether they should be separate catalogue entries before any production write. Because that could affect public title, slug, canonical URL, and source identity, it is not safe to implement as an unattended metadata edit. The sync allowlist continues to exclude Churros.
+
+The follow-up query was SELECT-only. No production rows or source JSON were changed.
