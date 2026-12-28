@@ -283,3 +283,22 @@ Sources:
 - Singapore Health Promotion Board / Singapore Heart Foundation, “Tandoori Chicken”: https://syn-p-001.sitecorecontenthub.cloud/api/public/content/cbe0acb09ffe49abb1b3c18a9f78a195?v=cd43db29#page=15
 
 No recipe JSON, index, image, or image path was changed in this follow-up.
+
+
+## Source-backed technique follow-up — Chicken Tikka (ID 419, 2026-12-28)
+
+Compared the catalogue's boneless chicken tikka with MasterChef Pankaj Bhadouria's tandoori chicken tikka, Mrs Balbir Singh's chicken tikka skewers, Maunika Gowardhan's published tandoori chicken tikka method, and other established skewered-chicken preparations.
+
+- Boneless chicken cut into roughly 2-inch pieces, thick yogurt/hung curd, ginger-garlic, Kashmiri chilli, cumin, coriander, garam masala, mustard oil, lemon, and kasuri methi are all consistent with documented Indian tikka preparations.
+- The catalogue's two-stage salt/lemon/ginger-garlic rub followed by a yogurt-spice marinade is a deliberate variation; many references use one combined marinade or shorter marination. The catalogue keeps raw chicken refrigerated throughout and does not rely on room-temperature marination.
+- Leaving small gaps between skewered pieces supports even cooking. Oven, tandoor and grill are presented as alternatives, with an approximate time subordinated to the measurable 74°C/165°F endpoint. This is preferable to treating the clock or char as proof of doneness.
+- Thigh meat, thick yogurt, and a brief rest are sensible for juiciness. Garnishes and serving with chutney, lemon and onion are consistent with the references.
+- No source-backed defect requiring a recipe edit was found. Preserve the recipe and image.
+
+Sources:
+- MasterChef Pankaj Bhadouria, “Tandoori Chicken Tikka”: https://www.pankajbhadouria.com/tandoori-chicken-tikka
+- Mrs Balbir Singh, “Chicken Tikka Skewers”: https://mrsbalbirsingh.com/blogs/recipes/mrs-balbir-singhs-chicken-tikka-skewers
+- Maunika Gowardhan, “How to make tandoori chicken tikka”: https://www.the-independent.com/life-style/food-and-drink/chicken-tikka-recipe-tandoori-maunika-gowardhan-b2340351.html
+- Skinnytaste, “Chicken Tikka Kebab”: https://www.skinnytaste.com/chicken-tikka-kebab/
+
+No recipe JSON, index, image, or image path was changed in this follow-up.
