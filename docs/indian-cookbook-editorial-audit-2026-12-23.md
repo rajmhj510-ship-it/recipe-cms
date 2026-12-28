@@ -1695,3 +1695,62 @@ Sources:
 - Farmah's, “Palak Paneer”: https://indiensupermarkt.com/palak-paneer/
 
 No recipe JSON, index, image, or image path was changed for these four reviews.
+
+## Regional assembly and food-safety follow-up — Pani Puri (Golgappa) (ID 430, 2026-12-28)
+
+Compared the catalogue's semolina puris, potato/chickpea filling and chilled mint-tamarind pani with Chef Ranveer Brar, Chef's Pencil, Awesome Cuisine and Indian street-food preparation references.
+
+- Semolina with a small amount of maida, stiff dough, very thin rolling, small rounds and frying while gently pressing the puris to puff are established golgappa-shell techniques. The catalogue's 1 cup semolina plus 2 tbsp flour is within common formulations.
+- Potato/chickpea filling and mint-coriander-tamarind water with roasted cumin, black salt, chaat masala and optional jaggery represent a common North Indian pani-puri style. Boondi, sev and pomegranate are optional toppings, not core ingredients.
+- **Food-safety strength:** Sprouts are explicitly cooked before use because raw sprouts can carry harmful bacteria. Cooked fillings and pani are kept covered and refrigerated; puris are cooled completely before airtight storage and filled only at service.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Chef Ranveer Brar, “Pani Puri Recipe”: https://www.youtube.com/watch?v=fOu3wB0Inx8
+- Chef's Pencil, “Golgappa | Pani Puri”: https://www.chefspencil.com/golgappa-pani-puri/
+- Awesome Cuisine, “Pani Puri”: https://www.awesomecuisine.com/recipes/138/pani-puri/
+- CDC, “About Sprouts”: https://www.cdc.gov/food-safety/foods/sprouts.html
+
+## Spice-blend technique follow-up — Pani Puri Masala (ID 431, 2026-12-28)
+
+Compared the catalogue's roasted dry masala and fresh herb-tamarind pani with commercial pani-puri masala compositions and established home recipes.
+
+- Roasted cumin/coriander/fennel, pepper, dried chilli, cloves, cinnamon, black salt, dry ginger, amchur and hing form a plausible aromatic-sour spice blend. Commercial blends vary widely and often include dried mint/coriander or citric acid; the catalogue uses fresh mint/coriander separately in the pani.
+- The method correctly cools roasted spices before grinding and requires a completely dry airtight jar. It then uses a measured 2–3 tbsp blend in 1.5 L chilled water with fresh tamarind-herb paste, adjusting to taste.
+- The 1-hour chilling step is appropriate for flavour integration and safe cold service. No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Roopaks, “Pani Puri Masala” (ingredient profile and preparation): https://roopaks.com/products/pani-puri-masala
+- Chef Ranveer Brar, “Pani Puri Recipe” (mint, tamarind, jaggery, roasted cumin and black salt): https://www.youtube.com/watch?v=fOu3wB0Inx8
+- Manjula's Kitchen, “Pani Puri / Gol Gappa”: https://www.youtube.com/watch?v=OBUM86Q87HA
+
+## Technique and food-safety follow-up — Paya Shorba (ID 428, 2026-12-28)
+
+Compared the catalogue's goat/lamb trotter broth with traditional paya preparations and published pressure-cooker/slow-simmer methods.
+
+- Cleaned trotters, a brief parboil, onion/ginger/garlic masala, whole spices and a long water-based cook until the connective tissue softens and the broth becomes gelatinous are standard paya-shorba techniques.
+- Pressure-cooker times vary by animal, size of trotters and equipment; the recipe correctly requires tenderness and a gelatinous broth as the endpoint, and directs users to follow the manufacturer's fill and pressure-release instructions. The 3–4-hour stovetop method is a reasonable low-simmer alternative.
+- The instruction not to rinse raw trotters under a running tap is a sensible cross-contamination precaution. Parboiling and draining are included before the main cook; the recipe does not make unsupported health claims about collagen.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Cooking with Chef Kapil, “Paya Soup / Goat Trotters Soup”: https://www.youtube.com/watch?v=_2sGQzQeqsc
+- Mudaliars Today, “Goat Trotters Curry”: https://view.publitas.com/38310/1014267/pdfs/3b36dd60c9e6149aaea278e4e1a77e1bfb2808b1.pdf
+- USDA FSIS, “Keep Food Safe! Food Safety Basics”: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics
+
+## Technique and ingredient reconciliation — Peda (ID 435, 2026-12-28)
+
+Compared the catalogue's quick milk-powder/condensed-milk peda with Chitra's Food Book, Hebbars Kitchen, Greedy Eats and other instant doodh-peda formulations.
+
+- Milk powder, sweetened condensed milk, ghee, cardamom and optional saffron are a recognized quick peda method. This is a shortcut version of milk peda rather than a traditional slow-reduced khoya peda; the description already states the milk-powder method.
+- The 2–3 tbsp ghee and ½ cup condensed milk with 1 cup milk powder are within published variations. Cooking until the mixture leaves the pan, cooling until warm, then shaping by hand is appropriate. The 12–15-piece yield is plausible for medium pedas.
+- **Correction:** Removed a duplicate 1 tbsp warm-milk ingredient. The saffron ingredient already specifies soaking the strands in that measured tablespoon; the method uses the infused milk once.
+- The refrigeration instruction is conservative for a dairy-based sweet. Preserve image and image path.
+
+Sources:
+- Chitra's Food Book, “Instant Doodh Peda With Milk Powder and Condensed Milk”: https://chitrasfoodbook.com/instant-doodh-peda-with-milk-powder/
+- Hebbars Kitchen, “Milk Peda”: https://hebbarskitchen.com/milk-peda-recipe-doodh-peda-recipe-doodh/
+- Greedy Eats, “Peda Recipe”: https://greedyeats.com/peda-recipe/
+- Bawarchi Rasoi, “Milk Peda”: https://www.bawarchirasoi.com/recipe/recipe-milk-peda-dudh-peda/
+
+No recipe images or image paths were changed in this review group.
