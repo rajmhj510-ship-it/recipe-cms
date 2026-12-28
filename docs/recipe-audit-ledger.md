@@ -262,7 +262,7 @@ Historical yield-review documents retain their original dated findings and sourc
 - [x] `mayonnaise` — reviewed 2026-12-21
 - [x] `meat-balls-deep-fried-ketchup-glazed` — reviewed 2026-12-21
 - [x] `meatballs-with-tomato-sauce` — reviewed 2026-12-21
-- [x] `mini-chicken-sashlics` — reviewed 2026-12-21
+- [x] `mini-chicken-shashliks` — reviewed 2026-12-21
 - [x] `mirepoix` — reviewed 2026-12-21
 - [x] `mixed-green-julienne-salad` — reviewed 2026-12-21
 - [x] `mutton-broth` — reviewed 2026-12-21
@@ -323,7 +323,7 @@ Historical yield-review documents retain their original dated findings and sourc
 - [x] `chicken-curry` — reviewed 2026-12-21
 - [x] `chicken-seekh-kabab` — reviewed 2026-12-18
 - [x] `chicken-shahi-korma` — reviewed 2026-12-21
-- [x] `chicken-sorba` — reviewed 2026-12-21
+- [x] `chicken-shorba` — reviewed 2026-12-21
 - [x] `chicken-tandoori` — reviewed 2026-12-21
 - [x] `chicken-tikka-masala` — reviewed 2026-12-21
 - [x] `chicken-tikka` — reviewed 2026-12-21
@@ -384,7 +384,7 @@ Historical yield-review documents retain their original dated findings and sourc
 - [x] `paneer-tikka` — reviewed 2026-12-21
 - [x] `pani-puri-golgappa` — reviewed
 - [x] `pani-puri-masala` — reviewed
-- [x] `paya-sorba` — reviewed
+- [x] `paya-shorba` — reviewed
 - [x] `peda` — reviewed
 - [x] `plain-rice` — reviewed
 - [x] `poriyal-michelin-style` — reviewed 2026-12-21
@@ -415,13 +415,13 @@ Historical yield-review documents retain their original dated findings and sourc
 - [x] `tomato-rice` — reviewed
 - [x] `tomato-shorba` — reviewed
 - [x] `vegetable-cutlets` — reviewed 2026-12-21
-- [x] `vegetable-jhalfrezi` — reviewed 2026-12-21
+- [x] `vegetable-jalfrezi` — reviewed 2026-12-21
 - [x] `vegetable-korma` — reviewed 2026-12-21
 - [x] `vegetable-pakoda-fritters` — reviewed 2026-12-21
 - [x] `vegetable-pakoda` — reviewed 2026-12-21
 - [x] `vegetable-pulao` — reviewed 2026-12-21
 - [x] `ven-pongal` — reviewed 2026-12-21
-- [x] `white-gravy-cco` — reviewed 2026-12-21
+- [x] `white-gravy-for-paneer-or-chicken` — reviewed 2026-12-21
 - [x] `white-gravy` — reviewed 2026-12-21
 - [x] `yellow-gravy` — reviewed 2026-12-21
 
@@ -481,7 +481,7 @@ Historical yield-review documents retain their original dated findings and sourc
 - [x] `mushroom-burrito` — reviewed 2026-12-21
 - [x] `mushroom-tostadas` — reviewed 2026-12-21
 - [x] `nachos-with-corn-salsa` — reviewed 2026-12-21
-- [x] `nachos-with-fresh-tomato-salsa` — reviewed 2026-12-21
+- [x] `nachos-with-roasted-tomato-salsa` — reviewed 2026-12-21
 - [x] `paneer-enchiladas` — reviewed 2026-12-21
 - [x] `salsa-roja` — reviewed 2026-12-21
 - [x] `salsa-verde` — reviewed 2026-12-21
@@ -1714,3 +1714,17 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 - **Guarded-sync SQL behavior tests (2026-12-28):** Exported the internal apply-entry operation for isolated tests and verified parent Recipe.updatedAt SQL for ingredient-only, instruction-only, mixed scalar/section and scalar-only updates. Code/test commit `42253ff15cc178925a3320be807a3ff15c55af6e` passed full GitHub Actions run [#3508](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52270128841). No production manifest was approved or applied.
 - **Release checkpoint refresh:** Current main code/test validation is run #3508; release checkpoint and local-first deployment plan updated in commits `22f60d09da750cab754b2cedb997f0ef8317f0a9` and `272de7152819fc30450e2df98774cac7820c5045`. Production alias and content-sync approval gates remain unchanged.
+
+
+## Audit-ledger filename reconciliation (2026-12-28)
+
+A current-main reconciliation compared every checked recipe slug in this ledger with the 365 recipe file references in the 15 cuisine indexes. The checklist had 365 checked entries, but six slugs no longer matched the current source filenames after recipe renames/filename corrections. The six entries have now been corrected to the current indexed filenames:
+
+- Continental: `mini-chicken-shashliks` (source ID 346; current title “Yogurt-Marinated Chicken Skewers (Shashlik-Inspired)”).
+- Indian: `chicken-shorba` (source ID 427) and `paya-shorba` (source ID 428).
+- Indian: `vegetable-jalfrezi` (source ID 482) and `white-gravy-for-paneer-or-chicken` (source ID 521).
+- Mexican: `nachos-with-roasted-tomato-salsa` (source ID 609); the old `nachos-with-fresh-tomato-salsa` filename was replaced by the current roasted-tomato filename in the Mexican index.
+
+All six recipes already have focused ingredient/method checks and source-backed review records elsewhere in this ledger. The corrections above repair checklist-to-index references; they do not represent new recipe edits or additional kitchen tests. The repeated basename entries `potato-chili` and `tomato-sauce` are legitimate cross-cuisine pairs and remain separately listed under their respective cuisine headings.
+
+Reconciliation result: 365 indexed recipe records, 365 checked ledger entries, 0 unchecked entries, and 0 remaining filename mismatches after applying the six corrections. No recipe JSON, index, image, or production database record was changed.
