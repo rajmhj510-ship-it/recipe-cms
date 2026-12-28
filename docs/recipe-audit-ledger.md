@@ -1001,3 +1001,8 @@ A source-backed review covered Raita, Boondi Raita, Coconut Chutney, Poriyal, an
 ## Indian regional identity source review — batch 10 (desserts and tiffin) (2026-12-28)
 
 A source-backed review covered Gulab Jamun, Gajar Ka Halwa, Kheer, Shahi Tukda, and Medu Vada. Their defining ingredients and techniques align with food-production references and regional recipes: khoya dough gently fried and syrup-soaked; carrot/milk/ghee/khoya halwa; slow-simmered rice kheer; syrup-dipped fried bread with rabri; and urad-dal doughnut fritters served with sambar/chutney. Shahi Tukda's Mughal/Awadhi association and multiple origin accounts are noted without overclaiming. No recipe or index changes were justified; no images or production data changed. See [Indian regional identity source review — batch 10](indian-regional-identity-source-review-batch-10-2026-12-28.md).
+
+
+## Indian regional identity source review — batch 11 (mithai) (2026-12-28)
+
+A source-backed review covered Peda, Badam Barfi, Doodh Barfi, Kaju Katli, and Kalakand. Peda is clearly a modern milk-powder/condensed-milk shortcut rather than traditional khoya-based Mathura peda; Kalakand is a paneer/condensed-milk home-style variant. Both are described accurately as written. Badam Barfi, Doodh Barfi and Kaju Katli align with their documented milk/almond/cashew confection techniques. No recipe or index changes were justified; no images or production data changed. See [Indian regional identity source review — batch 11](indian-regional-identity-source-review-batch-11-2026-12-28.md).
