@@ -6,7 +6,7 @@ Branch: `main`
 
 ## Completion summary
 
-**365 of 365 existing recipe records received a source-backed regional identity/editorial review, documented in 75 unique review files.**
+**365 of 365 existing recipe records received a source-backed regional identity/editorial review, documented in 76 unique review files.**
 
 This review supplements the previously completed 365/365 recipe JSON consistency and focused ingredient/method audit. It does not mean that all 365 recipes are canonical traditional dishes: where a recipe is a modern home adaptation, restaurant-style interpretation, fusion dish, or dish with disputed origins, its description was qualified rather than forcing it into a false regional identity.
 
@@ -29,7 +29,7 @@ This review supplements the previously completed 365/365 recipe JSON consistency
 | American | 1 |
 | **Total** | **365** |
 
-There are 75 unique review documents: 4 Arabic, 9 Chinese, 18 Continental, 26 Indian, 4 Italian, 5 Mexican, 3 Nepali, 3 Thai, 1 Turkish, 1 combined small-cuisines review, and 1 additional Indo-Chinese completion batch. The combined small-cuisines document covers the American, Malaysian, Spanish, Tibetan and Vietnamese single-recipe entries plus the first Indo-Chinese record; the second Indo-Chinese document covers its remaining four records.
+There are 76 unique review documents: 4 Arabic, 9 Chinese, 18 Continental, 26 Indian, 4 Italian, 5 Mexican, 3 Nepali, 3 Thai, 1 Turkish, 1 combined small-cuisines review, 1 additional Indo-Chinese completion batch, and 1 dedicated American review. The combined small-cuisines document covers the American, Malaysian, Spanish, Tibetan and Vietnamese single-recipe entries plus the first Indo-Chinese record; the second Indo-Chinese document covers its remaining four records.
 
 ## Review documentation
 
@@ -113,7 +113,8 @@ There are 75 unique review documents: 4 Arabic, 9 Chinese, 18 Continental, 26 In
 - [Batch 2 (four remaining records)](indo-chinese-regional-identity-source-review-batch-2-2026-12-28.md)
 
 ### Single-recipe cuisines
-- [Malaysian, Spanish, Tibetan, Vietnamese and American review](small-cuisines-source-review-2026-12-28.md)
+- [American — Baked Macaroni and Cheese](american-regional-identity-source-review-2026-12-28.md)
+- [Malaysian, Spanish, Tibetan, Vietnamese and Indo-Chinese Potato Chili review](small-cuisines-source-review-2026-12-28.md)
 
 ## Scope and change control
 
