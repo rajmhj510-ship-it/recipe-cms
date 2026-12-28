@@ -225,7 +225,7 @@
     "category": "Continental",
     "file": "data/continental/meat-balls-deep-fried-ketchup-glazed.json",
     "image": "/cookbook/images/continental/meat-balls (deep-fried- ketchup-glazed).jpg",
-    "description": "Small seasoned meatballs are fried until browned and cooked through, then tossed in a simple warm ketchup glaze. Serve as a party appetizer or with mashed potatoes and vegetables for a main course.",
+    "description": "American-style party meatballs: small seasoned beef or beef-and-pork balls are deep-fried until browned and cooked through, then tossed in a warm ketchup-based glaze. This is a modern cocktail-appetizer variation, not a traditional Continental or Swedish meatball preparation.",
     "time": "40 min",
     "difficulty": "Medium",
     "servings": "About 16–20 meatballs"
@@ -397,11 +397,11 @@
   },
   {
     "id": 337,
-    "title": "Lamb Stew Printanière",
+    "title": "Navarin d'Agneau Printanier (French Spring Lamb Stew)",
     "category": "Continental",
     "file": "data/continental/lamb-stew-printaniere.json",
     "image": "/cookbook/images/continental/lamb-stew-printanière.jpg",
-    "description": "A spring-style lamb stew of slowly braised shoulder or neck in white wine and stock, finished with tender seasonal vegetables, parsley, and a light touch of lemon. The vegetables are cooked separately and folded in at the end to retain their colour and texture.",
+    "description": "A French navarin d'agneau printanier: lamb shoulder or neck is slowly braised with wine, stock, tomato and bouquet garni, then finished with spring vegetables including new potatoes, carrots, turnips, peas and green beans. This home-style version cooks the vegetables separately and folds them in at the end to preserve colour and texture.",
     "time": "2 hr 30 min",
     "difficulty": "Medium",
     "servings": "4–6 servings"
@@ -951,7 +951,7 @@
     "category": "Continental",
     "file": "data/continental/mayonnaise.json",
     "image": "/cookbook/images/continental/mayonnaise.jpg",
-    "description": "A classic French cold emulsion made by gradually whisking neutral oil into egg yolk, mustard, and lemon juice or vinegar. Use as a sandwich spread, dip, or base for sauces such as tartar and rémoulade.",
+    "description": "A classic European cold emulsion, strongly associated with French cuisine, made by gradually whisking neutral oil into egg yolk, mustard and lemon juice or vinegar. The name's origin is disputed and is often linked to Mahón in Menorca, though the historical evidence is not conclusive. Use as a sandwich spread, dip or base for sauces such as tartar and rémoulade.",
     "time": "10 min",
     "difficulty": "Easy",
     "servings": "About 180 ml"
