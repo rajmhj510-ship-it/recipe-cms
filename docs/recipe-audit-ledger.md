@@ -1333,3 +1333,8 @@ The final Indo-Chinese source-review batch covered Butter Garlic Chicken, Chicke
 ## Continental regional identity source review — batch 5 (pain perdu, American sandwiches and poaching liquid) (2026-12-28)
 
 A source-backed review covered Classic French Toast (Pain Perdu), Classic Hamburger, Club Sandwich, Cornflakes-Coated Chicken and Court Bouillon. Their current descriptions already distinguish the French stale-bread preparation, American burger and club sandwich histories, modern American cornflake-crusted chicken, and French fish-poaching liquid. The club sandwich's disputed origin and later triple-decker form are accurately qualified. No recipe/index edits were justified; no images or production data changed. See [Continental regional identity source review — batch 5](continental-regional-identity-source-review-batch-5-2026-12-28.md).
+
+
+## American regional identity source review (2026-12-28)
+
+The final single-recipe cuisine review covered Baked Macaroni and Cheese. Its American baked-casserole identity and current cheddar/roux/panko formula are source-consistent; the description already avoids claiming Jefferson invented the dish. Historical sources trace earlier European pasta-and-cheese antecedents, the 1802 White House macaroni pie and Mary Randolph's 1824 recipe. No recipe change was justified. See [American regional identity source review](american-regional-identity-source-review-2026-12-28.md).
