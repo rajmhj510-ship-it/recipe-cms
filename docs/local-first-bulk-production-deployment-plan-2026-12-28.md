@@ -25,6 +25,19 @@ This supersedes earlier deployment notes that suggested retrying a Vercel deploy
 - The guarded manifest-driven sync runner exists and is tested, but no production manifest has been approved or applied. Production import remains disabled.
 - See [the current release-readiness checkpoint](release-readiness-checkpoint-2026-12-28.md) and [the detailed source-to-database drift audit](production-source-to-database-drift-audit-2026-12-28.md) for the authoritative outstanding gates.
 
+## Full read-only production content comparison
+
+After the current source has been pulled, run the sync-plan command from the repository root with the intended production database connection configured in the local environment. The script prefers `DATABASE_URL_UNPOOLED` and executes its query inside an explicit `BEGIN READ ONLY` transaction. Do not paste or print the connection string.
+
+```bash
+cd ~/Projects/recipe-cms
+npm run cookbook:sync-plan -- --json > /tmp/recipe-cms-sync-plan-2026-12-28.json
+```
+
+The command only reads production recipe rows and local cookbook JSON; it does not apply changes. Review the summary and every changed record, including ingredient and instruction sections. Keep the generated JSON report local because it contains production recipe content. Confirm all identity counts (source records, database records, exact-ID matches, unmatched IDs, unlinked rows and slug conflicts) before interpreting field differences. If the report is truncated or the command fails, do not prepare a production manifest from a partial result.
+
+The comparison tool deliberately excludes image paths, slugs, time fields, difficulty, featured/favorite flags and other operational metadata. It classifies serving/yield fields separately for editorial review. A difference in the report is a review candidate, not an instruction to overwrite production.
+
 ## Local validation sequence
 
 From the user's Kali terminal:
