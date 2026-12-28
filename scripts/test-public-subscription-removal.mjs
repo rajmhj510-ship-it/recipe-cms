@@ -21,7 +21,7 @@ await assert.rejects(access(new URL("../app/admin/subscribers/page.tsx", import.
 console.log("PASS: subscriber administration UI is absent; existing database records are untouched.");
 
 assert.doesNotMatch(header, /getAuth|isMemberAuthConfigured|auth\/sign-in|SignOutButton|My Account/);
-assert.match(header, /href="\/admin"/);
+assert.doesNotMatch(header, /href=["']\/admin["']|>Admin</);
 for (const route of [
   "../app/auth/sign-in/page.tsx",
   "../app/auth/sign-up/page.tsx",
@@ -36,4 +36,4 @@ const authApi = await readFile(new URL("../app/api/auth/[...path]/route.ts", imp
 assert.match(authApi, /status: 404/);
 assert.doesNotMatch(authApi, /getAuth|createNeonAuth/);
 console.log("PASS: public member sign-in, sign-up, account, recovery, and auth API routes are disabled.");
-console.log("PASS: admin navigation remains available as the only login entry point.");
+console.log("PASS: public navigation contains no admin login CTA; the admin route remains directly protected.");
