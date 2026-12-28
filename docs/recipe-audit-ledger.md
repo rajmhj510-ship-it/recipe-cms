@@ -976,3 +976,8 @@ A source-backed review covered Chicken 65, Chicken Vindaloo, Rasam, Idiyappam, a
 ## Indian regional identity source review — batch 5 (sweets) (2026-12-28)
 
 A source-backed review covered Sandesh, Bengali Chenna Rasgulla (Angoor), Mysore Pak, Rava Kesari, and Motichoor Ladoo. Sandesh, Mysore Pak, Rava Kesari and Motichoor Ladoo matched their regional/technique references. Rasgulla's Bengal/Odisha heritage and disputed historical origin were made explicit: title and description now identify the current formula as Bengali-style rather than implying exclusive origin. The Indian index was synchronized. No images or production data changed; no new recipes were added. See [Indian regional identity source review — batch 5](indian-regional-identity-source-review-batch-5-2026-12-28.md).
+
+
+## Indian regional identity source review — batch 6 (2026-12-28)
+
+A source-backed review covered Jodhpuri Mirchi Vada, Baingan Bharta, Dal Makhani, Hyderabadi Dum Biryani (Chicken), and Nargisi Kofta. Jodhpuri Mirchi Vada's pepper description now identifies large mild green chillies as the regional ingredient and Bhavnagri/banana peppers as substitutes. Nargisi Kofta's description now identifies its Awadhi/Mughlai context and Persian lineage. Baingan Bharta, Dal Makhani and the kacchi-style Hyderabadi dum layering method were consistent with sources and retained. The Indian index was synchronized. No images or production data changed; no new recipes were added. See [Indian regional identity source review — batch 6](indian-regional-identity-source-review-batch-6-2026-12-28.md).
