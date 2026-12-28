@@ -641,3 +641,20 @@ Primary source:
 - BC Centre for Disease Control / Public Health Ontario, *Safety of Fermented Foods — Section 3.4 Dosa & Idli* (updated December 2024), especially pages 5, 7–9: https://www.bccdc.ca/resource-gallery/Documents/Educational%20Materials/EH/FPS/Food/Fermented/Fermented%20Foods%20Guideline%20-%203.4%20Dosa%20and%20Idli.pdf
 
 The two recipe JSON files were updated; their index entries, images and image paths were not changed.
+
+
+## Source-backed technique follow-up — Aloo Tikki (ID 408, 2026-12-28)
+
+Compared the catalogue's plain and optional pea-stuffed aloo tikki with Dassana's classic and 2026 updated aloo tikki recipes, Chef Sanjyot Keer's Your Food Lab method, Chef Harpal Singh's stuffed pea tikki, and other North Indian preparations.
+
+- The core method—boil potatoes until just tender, drain/dry and cool fully, mash with spices and a starch binder, shape into patties, and shallow-fry on a tawa until crisp—is well supported. Avoiding waterlogged potatoes and using cornflour/breadcrumbs only as needed is consistent with the references.
+- Optional pea filling is a common street-style variation; other versions use chana dal, paneer or no filling. The catalogue correctly labels its pea stuffing optional and cooks/cools it separately before sealing into the potato patty.
+- Amchur or lemon for acidity, cumin, chilli, ginger, coriander, chaat masala, chutneys and chole/chaat serving are all within the documented North Indian range. Exact spice blends vary by vendor and household.
+- The catalogue's advice to chill an overly soft mixture before adding more binder helps avoid dense tikkis; the instruction to turn only after a firm crust develops reduces breakage. No source-backed defect requiring a recipe edit was found.
+- No recipe JSON, index, image, or image path was changed.
+
+Sources:
+- Dassana's Veg Recipes, “Aloo Tikki Recipe (Crispy Potato Patties)”: https://www.vegrecipesofindia.com/aloo-tikki-aloo-pattice-recipe-made-from-leftover-potatoes/
+- Chef Sanjyot Keer / Your Food Lab, “Kurkuri Aloo Tikki Chaat”: https://www.youtube.com/watch?v=LeTdmIcplxI
+- Chef Harpal Singh, “Green Peas Stuffed Aloo Tikki”: https://www.youtube.com/watch?v=EVfvwop_P_ZY
+- Hebbars Kitchen, “Aloo Tikki Recipe”: https://hebbarskitchen.com/aloo-tikki-recipe-aloo-ki-tikki/
