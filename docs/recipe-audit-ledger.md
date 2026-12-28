@@ -1066,3 +1066,8 @@ A source-backed review covered Chicken Tikka, Seekh Kebab, Chicken Seekh Kabab, 
 ## Indian regional identity source review — batch 22 (2026-12-28)
 
 A source-backed review covered Paneer Shami Kebab, Tomato Shorba, Chicken Shorba, Paya Shorba, and Classic Bengali Sandesh. Paneer Shami is explicitly a vegetarian adaptation of the Awadhi meat-and-chana-dal shami family; its missing lemon-juice instruction was corrected. Tomato and chicken shorba match documented light Indian broth variations; one “sorba” typo was corrected to “shorba.” Paya's slow-cooked gelatinous trotter broth and Bengali sandesh's gently cooked chhana/sugar method are source-supported. No cuisine index changes or image/production data changes were made. See [Indian regional identity source review — batch 22](indian-regional-identity-source-review-batch-22-2026-12-28.md).
+
+
+## Indian regional identity source review — batch 23 (2026-12-28)
+
+A source-backed review covered Suji Halwa, Churma Ladoo, Rava Coconut Laddu, Poriyal, and Chicken Tandoori (Simple Yogurt Marinade). Suji Halawa's title was standardized to Suji Halwa; Churma Ladoo and Rava Coconut Laddu align with documented Rajasthani and South Indian sweet techniques. Poriyal's unsupported “Michelin-Style” title was replaced with “Restaurant-Style Presentation” and its index synchronized; image path/asset remains unchanged. Chicken Tandoori's marinade/finishing spice quantities were clarified. No image or production data changes were made. See [Indian regional identity source review — batch 23](indian-regional-identity-source-review-batch-23-2026-12-28.md).
