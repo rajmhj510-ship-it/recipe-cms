@@ -359,3 +359,21 @@ Sources:
 - BBC Radio Scotland, “North Indian home style Chicken curry”: https://downloads.bbc.co.uk/radioscotland/recipes/wk04indian_curry.pdf
 
 No recipe JSON, index, image, or image path was changed in this follow-up.
+
+
+## Regional identity follow-up — Chicken Chettinad (ID 401, 2026-12-28)
+
+Compared the catalogue's freshly roasted spice-and-coconut paste method with Alfred Prasad's Great British Chefs recipe, Chef Varun Inamdar's Get Curried preparation, Sashi Recipes' Chettinad version, and Chettinad-focused references.
+
+- The central technique is represented: dry-roast whole coriander, cumin, fennel, pepper and dried red chillies; roast coconut separately or with the spices; grind to a paste with ginger/garlic; then cook with onion, tomato, curry leaves and bone-in chicken.
+- Coconut oil, fresh coconut, curry leaves, fennel, black pepper and roasted whole spices are characteristic components across the references. The catalogue's 2 tbsp coconut and 5–6 peppercorns make this a comparatively restrained, lighter spice-paste formulation. Other published Chettinad versions use substantially more pepper, coconut, shallots, and/or additional spices such as kalpasi, star anise, poppy seed and mace. This variation does not by itself prove a defect, but the pepper quantity is notably mild relative to the dish's regional reputation.
+- The recipe explicitly labels poppy seeds optional, uses fresh coconut, and gives a clear low-heat roasting warning to prevent bitter/scorched spices. It keeps the chicken on a temperature-based endpoint of 74°C rather than relying only on the estimated 25–35 minutes.
+- No forced recipe change was made. The existing pepper level should remain a documented mild house variation unless a deliberate regional-strength revision is approved; preserve the image and recipe identity.
+
+Sources:
+- Alfred Prasad, Great British Chefs, “Chettinad Chicken Curry”: https://www.greatbritishchefs.com/recipes/chettinad-chicken-curry
+- Chef Varun Inamdar / Get Curried, “Chettinad Chicken”: https://www.youtube.com/watch?v=zVYa0abkdkE
+- Sashi Recipes, “Chettinad Chicken Curry”: https://www.sashirecipes.com/chettinad-chicken-curry.html
+- Raksha's Kitchen, “Chicken Chettinad”: https://www.rakshaskitchen.com/chicken-chettinad/
+
+No recipe JSON, index, image, or image path was changed in this follow-up.
