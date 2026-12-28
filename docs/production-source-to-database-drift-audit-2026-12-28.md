@@ -459,3 +459,27 @@ The source-side identity is confirmed: source ID 2001, Spanish cuisine index, `d
 ### Completion boundary
 
 This establishes the complete difference inventory represented in the supplied sync-plan output; it does not establish that the production data should be overwritten. Source files have been opened and internally reviewed for the listed records. Recipe content changes, especially the Churros method divergence and the Vietnamese sprout safety addition, remain subject to a deliberate data-release decision. No production writes were performed.
+
+
+## Editorial classification of the 28 reported field differences (2026-12-28)
+
+The field inventory is classified below to separate genuine recipe-content decisions from schema/display representation differences.
+
+| Classification | Fields | Treatment |
+| --- | ---: | --- |
+| Recipe-content differences | 17 | Review source wording/content as the editorial reference; do not blindly overwrite production. Includes the four-field Churros method divergence, adaptation/authenticity framing, optionality clarifications and the Vietnamese sprout-safety instruction. |
+| Yield/servings representation differences | 11 | Preserve descriptive units and distinguish numeric servings from yield labels. Four records (Hünkar Beğendi, İskender Kebab, Künefe, Malaysian Hokkien Mee) move the same numeric count between `servings` and `yieldLabel`; Baked Macaroni and Cheese only adds the word “servings”; Vietnamese Fresh Spring Rolls must preserve “8 rolls” rather than reinterpret it as eight meal servings. |
+| **Total** | **28** | 17 recipe-content fields plus 11 yield/servings fields. |
+
+### Record-level disposition
+
+- **Hold for explicit editorial decision:** Churros (2001). The production and source records describe different dough methods. Neither should be overwritten based only on sync-plan precedence.
+- **Source clarification suitable for a reviewed future update:** Tulumba (3001), İskender Kebab (3003), Adana-style Lamb Kebab (3004), Pistachio Baklava (3005), Künefe (3006), and Malaysian Hokkien Mee (1402). These clarify home adaptations, regional identity, ingredient substitutions or optionality; preserve exact ingredient quantities and method details during any future sync.
+- **Safety wording to preserve in any future update:** Vietnamese Fresh Spring Rolls (1403), whose source adds raw-sprout handling advice for higher-risk diners. Preserve the explicit descriptive yield “8 rolls.”
+- **Representation-only normalization:** Hünkar Beğendi (3002), Baked Macaroni and Cheese (1401), plus the representation component of İskender Kebab (3003), Künefe (3006), and Malaysian Hokkien Mee (1402). Do not convert pieces, rolls, or other item yields into meal servings.
+
+### Current-snapshot comparison status
+
+The supplied production sync-plan is a full-dataset, exact-`githubId` comparison for the 365-recipe production catalogue. Its identity exception arrays are empty; the reported diff inventory contains 10 changed records (28 fields) and one no-difference record (Thenthuk, source ID 208). All other records have no field differences reported by this plan. The 10 changed source JSON records have been fetched and reviewed internally. This closes the current source-to-production difference inventory; it does not approve a production sync or remove the Churros editorial hold.
+
+No source data or production rows were changed during this comparison. Production importer remains disabled. The next release decision is whether to authorize a narrowly scoped update for the accepted source clarifications and safety wording, while excluding Churros pending a decision and preserving the yield semantics above.
