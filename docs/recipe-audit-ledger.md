@@ -1229,3 +1229,8 @@ The final Mexican source-review batch covered Mushroom Burrito, Mushroom Tostada
 ## Continental regional identity source review — batch 1 (French foundations and Buffalo wings) (2026-12-28)
 
 A source-backed review covered Baked Fish with Orange-Ginger Gel, Béchamel Sauce, Boiled Eggs, Bouquet Garni and Buffalo Wings. Béchamel and bouquet garni align with French culinary references; boiled eggs are a general method and the orange-ginger fish is a contemporary plated dish. Buffalo Wings' description now identifies its Buffalo, New York origin and distinguishes the home-style sauce from the exact Anchor Bar formula. No images or production data changed. See [Continental regional identity source review — batch 1](continental-regional-identity-source-review-batch-1-2026-12-28.md).
+
+
+## Continental regional identity source review — batch 2 (chicken classics and American restaurant dishes) (2026-12-28)
+
+A source-backed review covered Cheese and Potato Balls, Chicken à la Kiev, Chicken à la King, Chicken Broth and Chicken Cordon Bleu. Chicken Kyiv/Kiev's description now acknowledges its contested origins and French/Eastern European cutlet lineage. Chicken à la King is identified as an American restaurant classic with disputed late-19th-century origins. Chicken Cordon Bleu is identified as an American chicken dish inspired by European cutlet traditions; the Swiss pork/veal version is distinct. Cheese and Potato Balls and Chicken Broth remain accurately generic/classical preparations. No images or production data changed. See [Continental regional identity source review — batch 2](continental-regional-identity-source-review-batch-2-2026-12-28.md).
