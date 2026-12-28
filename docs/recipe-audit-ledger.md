@@ -1443,3 +1443,6 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 
 - **Indian ID 469 Rajma Masala food-safety correction (2026-12-28):** Added a separate pressure-cooker path and an explicit vigorous 10-minute fresh-water boil before stovetop simmering dried kidney beans; added high-elevation and low-temperature slow-cooker cautions. Follows Health Canada and Hong Kong Centre for Food Safety lectin guidance. No ingredient, yield, identity, or image changes. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
+
+
+- **Indian ID 492 Tandoori Chicken source check (2026-12-28):** Reviewed the two-stage acid/salt then yogurt-spice marinade, tandoor/oven/grill alternatives and doneness guidance against Hari Ghotra, MasterChef Pankaj Bhadouria, Sanjeev Kapoor and Singapore Health Promotion Board references. The catalogue's refrigerated marinade, slits, hung curd, mustard oil, Kashmiri chilli, kasuri methi and measured 74°C endpoint are supported; no recipe edit was justified. Image unchanged. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
