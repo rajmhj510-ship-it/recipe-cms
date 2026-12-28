@@ -1,11 +1,11 @@
 {
   "id": 805,
   "title": "Tom Yum Gai (Thai Spicy and Sour Chicken Soup)",
-  "description": "A bold Thai chicken soup infused with lemongrass, galangal, makrut lime leaves, shallots, and fresh chillies, then seasoned with fish sauce and lime. Add Thai chilli jam and a little evaporated milk for the creamy Nam Khon variation.",
+  "description": "A bold Thai chicken soup infused with lemongrass, galangal, makrut lime leaves, shallots and fresh chillies, then seasoned with fish sauce and lime. Serve clear (Nam Sai), or add Thai chilli jam and a little evaporated milk for the creamy Nam Khon variation; coconut milk is not used in this version.",
   "category": "Thai",
   "time": "35 min",
   "difficulty": "Medium",
-  "servings": "4 servings",
+  "servings": "4 starter portions",
   "image": "/cookbook/images/thai/tom-yam-kai.jpg",
   "ingredients": [
     {
@@ -35,7 +35,7 @@
         "2 tbsp fresh lime juice, to taste",
         "1 tsp palm or brown sugar, optional",
         "1 tbsp Thai chilli paste (nam prik pao), optional for Tom Yum Nam Khon",
-        "2–3 tbsp evaporated milk or coconut milk, optional for the creamy variation"
+        "2–3 tbsp evaporated milk, optional for the creamy Nam Khon variation"
       ]
     },
     {
