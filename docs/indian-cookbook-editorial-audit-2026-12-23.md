@@ -434,3 +434,21 @@ Sources:
 - SBS Food, “Chicken 65”: https://www.sbs.com.au/food/recipe/chicken-65/ar0lkwr3s
 - Swasthi's Recipes, “Chicken 65”: https://www.indianhealthyrecipes.com/chicken-65-recipe-no-egg-restaurant-style-chicken-recipes/
 - FoodSafety.gov, “Safe Minimum Internal Temperatures”: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+
+
+## Source-backed technique and naming follow-up — Fish Curry (ID 496, 2026-12-28)
+
+Compared the catalogue's general Indian coconut-milk fish curry with Kerala Tourism's Malabar Fish Curry, Kannamma Cooks' Kerala fish curry, Nigella Lawson's Kerala fish curry, the Kerala recipe by Chef Aswini Geetha Gopalakrishnan published by Onmanorama, and other South Indian coconut-fish preparations.
+
+- The staged method—briefly seasoning the fish, cooking an onion/tomato/ginger/garlic masala, blooming ground spices, loosening with stock/water and coconut milk, then gently poaching fish in the finished gravy—is coherent. The 63°C endpoint is the accepted FDA-style minimum for finfish; the fish is not boiled vigorously and is turned minimally to keep pieces intact.
+- Coconut milk, tomato, ginger, chilli, coriander, cumin, mustard/fenugreek seasoning and a short final fish cook appear in several coastal South Indian/Kerala variants. Kerala/Malabar sources more typically use coconut oil, curry leaves and a distinct souring ingredient such as kodampuli/tamarind; the catalogue instead uses mustard oil as an option, has no curry leaves or tamarind, and finishes with lemon. These are meaningful regional-style differences.
+- The title and description deliberately say only “Indian-style” and do not claim Kerala, Malabar, Bengali, or another specific regional identity. The current formula is best treated as a general home-style coconut fish curry, not labelled as a canonical regional preparation. No change is required unless a future editorial pass intentionally assigns and reconstructs a regional style.
+- The recipe correctly identifies firm white-fish options, gives a 4 cm cut size, keeps the marinade brief and refrigerated, and uses a thickness-dependent cooking estimate subordinate to the 63°C endpoint. Its mustard-oil heating warning is sensible; vegetable oil is provided as an alternative.
+- No recipe JSON, index, image, or image path was changed.
+
+Sources:
+- Kerala Tourism, “Malabar Fish Curry,” *Chasing the Flavours of Malabar*: https://www.keralatourism.org/images/ebooks/pdf/chasingtheflavoursofmalabar.pdf#page=37
+- Kannamma Cooks, “Kerala Fish Curry Recipe”: https://www.kannammacooks.com/kerala-fish-curry-recipe/
+- Nigella Lawson, “Kerala Fish Curry”: https://www.nigella.com/recipes/kerala-fish-curry
+- Onmanorama, Chef Aswini Geetha Gopalakrishnan, “Tamarind-coconut fish curry”: https://www.onmanorama.com/food/recipe/2019/02/28/tamarind-coconut-fish-curry-recipe.amp.html
+- FDA, “Safe Food Handling”: https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling
