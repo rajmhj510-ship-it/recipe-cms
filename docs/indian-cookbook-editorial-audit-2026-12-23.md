@@ -658,3 +658,17 @@ Sources:
 - Chef Sanjyot Keer / Your Food Lab, “Kurkuri Aloo Tikki Chaat”: https://www.youtube.com/watch?v=LeTdmIcplxI
 - Chef Harpal Singh, “Green Peas Stuffed Aloo Tikki”: https://www.youtube.com/watch?v=EVfvwop_P_ZY
 - Hebbars Kitchen, “Aloo Tikki Recipe”: https://hebbarskitchen.com/aloo-tikki-recipe-aloo-ki-tikki/
+
+
+## Ingredient-equivalence correction — Classic Indian Chole (ID 468, 2026-12-28)
+
+Compared the catalogue's Punjabi-style onion-tomato chole method with Swasthi's Recipes, Chef Varun Inamdar's Amritsari Chole, Chef Kunal Kapur's Pindi Chole, and additional Punjabi chole references. The cooking sequence and flavour profile are sound: soaked chickpeas cooked until tender, onion/ginger/garlic/tomato masala, cumin/coriander/chilli/garam masala, reserved cooking liquid and a tangy amchur finish.
+
+A measurable ingredient-equivalence issue was found: the recipe listed 1 cup dried chickpeas as interchangeable with only 2 cups canned chickpeas. Swasthi's conversion gives 1 cup dried chickpeas as approximately 2½–3 cups cooked/canned chickpeas. Corrected the canned option to 2½–3 cups, drained and rinsed, so the shortcut provides a comparable chickpea quantity. The dried-chickpea quantity, masala, method, yield label and image remain unchanged.
+
+Sources:
+- Swasthi's Recipes, “Chole Recipe (Punjabi Chole Masala)”: https://www.indianhealthyrecipes.com/chole/
+- Chef Varun Inamdar / Rajshri Food, “Amritsari Chole Masala”: https://www.youtube.com/watch?v=UJCzkpCqSGI
+- Chef Kunal Kapur, “Amritsari Pindi Chole”: https://www.youtube.com/watch?v=j-ucNH4rGC0
+
+No index, image, or image path was changed.
