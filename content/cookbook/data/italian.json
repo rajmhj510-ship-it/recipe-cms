@@ -16,7 +16,7 @@
     "category": "Italian",
     "file": "data/italian/chicken-cacciatore.json",
     "image": "/cookbook/images/italian/chicken-cacciatore.jpg",
-    "description": "Bone-in chicken pieces are browned and slowly braised in a rustic tomato and white-wine sauce with onion, carrot, celery, peppers, herbs, olives, and capers. Serve with polenta, pasta, or crusty bread to enjoy the rich sauce.",
+    "description": "A tomato-based Italian chicken cacciatore variation: bone-in chicken is browned and slowly braised with onion, carrot, celery, peppers, white wine, tomatoes and herbs, with optional olives and capers. Cacciatore varies widely by region—some versions are tomato-based, while Roman preparations can be made without tomatoes. Serve with polenta, pasta or crusty bread.",
     "time": "1 hr 20 min",
     "difficulty": "Medium",
     "servings": "4 servings"
@@ -214,7 +214,7 @@
     "category": "Italian",
     "file": "data/italian/chicken-piccata.json",
     "image": "/cookbook/images/italian/chicken-piccata.jpg",
-    "description": "Thin chicken cutlets are lightly floured, pan-seared until golden, and finished in a bright lemon, white-wine, caper, and butter sauce. Serve with angel-hair pasta, risotto, or sautéed seasonal vegetables.",
+    "description": "An Italian-American adaptation of Italian piccata/scaloppine: thin chicken cutlets are lightly floured, pan-seared until golden, and finished in a bright lemon, white-wine, caper and butter sauce. Serve with angel-hair pasta, risotto or sautéed seasonal vegetables.",
     "time": "35 min",
     "difficulty": "Medium",
     "servings": "4 servings"
