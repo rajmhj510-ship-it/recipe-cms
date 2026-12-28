@@ -956,3 +956,8 @@ The two Chicken Kurkure records (cornflake- and breadcrumb-crusted) were assesse
 ## Indian regional identity source review — batch 1 (2026-12-28)
 
 A source-backed review covered Chicken Chettinad, Ven Pongal, Bengali Aloo Chop, Mulligatawny Soup, and Puri. Their regional descriptions and defining preparation patterns were consistent with the cited sources; Mulligatawny is retained as an explicitly Anglo-Indian variant with multiple documented ingredient styles. No recipe JSON, index, ingredient, method, yield, image, or production data changes were justified. See [Indian regional identity source review — batch 1](indian-regional-identity-source-review-batch-1-2026-12-28.md).
+
+
+## Indian regional identity source review — batch 2 (2026-12-28)
+
+A source-backed review covered Idli, Neer Dosa, Goan Sannas, Masala Dosa, and Chole Bhature. Idli, Neer Dosa, and Masala Dosa were retained; their rice/urad fermentation or thin unfermented rice-batter techniques and accompaniments align with regional references. Goan Sannas were clarified to specify Goan parboiled red rice (ukda) and source-supported Goan curry pairings. Chole Bhature's method was corrected so garam masala and amchur are not wrongly labelled optional. No images or production database records changed; no new recipes were added. See [Indian regional identity source review — batch 2](indian-regional-identity-source-review-batch-2-2026-12-28.md).
