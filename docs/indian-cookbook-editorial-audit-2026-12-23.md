@@ -894,3 +894,48 @@ Sources:
 - The Great Indian Taste, “Bread Pakora — Stuffed Potato”: https://thegreatindiantaste.com/bread-pakora/
 
 No recipe JSON, index, image, or image path was changed for these three reviews.
+
+
+## Source-backed technique follow-up — Fish Curry (ID 496, 2026-12-28)
+
+Compared the catalogue's white-fish coconut curry with established Indian coconut-fish curries and general fish-cooking guidance.
+
+- The onion-tomato masala, mustard oil, turmeric/chilli/coriander/cumin, coconut milk and fish stock/water form a coherent Indian home-style curry. Coconut milk and mustard oil appear together in several coastal and eastern Indian curry adaptations, although the combination is not claimed as a single narrow regional canonical style.
+- The 10-minute refrigerated marinade, gentle simmer and late addition of fish help preserve the fillet pieces. The instruction to avoid vigorous boiling and turn fish only once is technically sound.
+- The 63°C thickest-part endpoint is consistent with standard fish safety guidance; opacity/flaking is used as a visual cue but not as the sole endpoint. The recipe correctly offers vegetable oil as an alternative to mustard oil and cautions against unattended/heavy smoking.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- FDA, “Selecting and Serving Fresh and Frozen Seafood Safely”: https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely
+- FoodSafety.gov, “Safe Minimum Internal Temperature Chart”: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+- Swasthi's Recipes, “Fish Curry”: https://www.indianhealthyrecipes.com/fish-curry-recipe/
+
+## Regional and food-safety follow-up — Fish Amritsari (ID 494, 2026-12-28)
+
+Compared the catalogue's Amritsari fish pakora with Chef Kunal Kapur, Nish Kitchen, Spice Eats, and additional Punjabi fish-fry formulations.
+
+- White fish, ginger-garlic, chilli, turmeric, lemon, ajwain, besan and crisp starch (cornflour/rice flour) are all documented in Amritsari-style fish fry. Exact flour ratios vary: some recipes use only besan, while others combine besan with rice flour or cornflour. The catalogue's 4 tbsp besan plus 2 tbsp cornflour for 500 g fish is a light, crisp coating variation rather than a proven shortage.
+- Refrigerated first marination, coating immediately before frying (or keeping coated fish chilled if it rests), small batches and a 170–180°C oil target are coherent. The 63°C internal endpoint is a better doneness criterion than colour or fixed minutes.
+- The title and description identify the Punjabi/Amritsari style; ajwain is retained as the defining aroma. No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Chef Kunal Kapur, “Amritsari Fish”: https://www.chefkunalkapur.com/recipe/amritsari-fish/
+- Nish Kitchen, “Amritsari Fish”: https://nishkitchen.com/amritsari-fish-indian-fish-chips-video/
+- Spice Eats, “Amritsari Fish Fry”: https://spiceeats.com/amritsari-fish-fry/
+- FDA, “Safe Minimum Internal Cooking Temperature for Fish”: https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling
+
+## Regional identity follow-up — Special Masala Fish Curry (ID 497, 2026-12-28)
+
+Compared the catalogue's explicitly Bengali-inspired fish curry with Bengali mustard-fish preparations and general fish-curry methods.
+
+- Mustard oil, panch phoron, poppy-seed paste, tomato, green chilli and rice service provide a credible Bengali-inspired base. The recipe is not labelled as a canonical shorshe machh or one specific regional dish, so its additional ginger-garlic, kasuri methi and broader spice paste read as a house-style adaptation rather than an authenticity claim.
+- Lightly frying the marinated fish before a short, gentle curry finish is a documented Bengali home-cooking technique. Reserving a measured tablespoon of fish-frying oil for the curry is correctly accounted for in the ingredient list and method.
+- The fish is checked to 63°C at the thickest part; the method avoids vigorous stirring and keeps the pieces intact. The 10-minute rest should be served promptly while hot, rather than treated as room-temperature storage.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Bong Eats, “Machher Jhol”: https://www.bongeats.com/recipe/machher-jhol
+- Bong Eats, “Shorshe Bata Maach”: https://www.bongeats.com/recipe/shorshe-bata-maach
+- FDA, “Selecting and Serving Fresh and Frozen Seafood Safely”: https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely
+
+No recipe JSON, index, image, or image path was changed for these three reviews.
