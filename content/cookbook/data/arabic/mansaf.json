@@ -1,7 +1,7 @@
 {
   "id": 117,
   "title": "Mansaf – Lamb with Jameed Yogurt Sauce",
-  "description": "Mansaf is a traditional Jordanian Arabic dish made with tender lamb cooked in aromatic spices and served over rice with a rich fermented jameed yogurt sauce. It is a celebratory dish known for its deep flavor and communal presentation.",
+  "description": "Mansaf is Jordan's celebrated communal dish: tender lamb served with rice and a tangy sauce made from fermented dried yogurt (jameed), traditionally layered over thin shrak or markook bread. This home-style recipe offers thick Greek yogurt as a convenient substitute, but it does not reproduce jameed's distinctive flavour.",
   "category": "Arabic",
   "time": "2 hr 30 min",
   "difficulty": "Hard",
@@ -26,9 +26,9 @@
     {
       "title": "For the Jameed (Yogurt) Sauce",
       "items": [
-        "2 cups jameed (dried fermented yogurt) OR thick Greek yogurt",
-        "2 cups warm water (to dissolve jameed)",
-        "2 cups reserved lamb broth, as needed to thin the sauce",
+        "1 dried jameed disc (about 225 g), broken into pieces; OR 2 cups thick plain Greek yogurt as a home-style substitute",
+        "2 cups water for soaking the jameed (omit if using Greek yogurt)",
+        "Up to 2 cups reserved lamb broth, as needed to thin the sauce",
         "1 tsp salt (if needed)",
         "2 tbsp ghee or butter"
       ]
@@ -65,11 +65,11 @@
     {
       "title": "Prepare the Jameed/Yogurt Sauce",
       "steps": [
-        "If using dried jameed, soak it in the listed 2 cups warm water until softened, then blend until smooth. If using thick Greek yogurt, omit the soaking water.",
-        "In a saucepan, combine the blended jameed or yogurt with up to 2 cups reserved lamb broth, adding it gradually until the sauce is smooth and pourable.",
-        "Cook on low heat, stirring constantly to prevent curdling.",
-        "Add ghee and season with salt.",
-        "Simmer until thick and creamy."
+        "If using dried jameed, break the disc into pieces and soak in the listed 2 cups water, preferably overnight, until softened. Blend the jameed and soaking water until smooth. If using Greek yogurt, omit the soaking water; it is a shortcut substitute and has a milder flavour.",
+        "In a saucepan, combine the blended jameed or Greek yogurt with up to 2 cups reserved lamb broth, adding the broth gradually until the sauce is smooth and pourable.",
+        "Cook over low heat, stirring constantly to prevent curdling.",
+        "Add ghee and season with salt as needed.",
+        "Add the cooked lamb to the sauce and simmer gently for 10–15 minutes, until the meat is heated through and coated in the sauce."
       ]
     },
     {
@@ -83,9 +83,9 @@
     {
       "title": "Assemble the Mansaf",
       "steps": [
-        "Spread flatbread on a large platter (optional traditional base).",
-        "Layer rice, then lamb pieces on top.",
-        "Pour warm jameed sauce generously over everything.",
+        "Arrange the shrak or markook bread on a large platter; pita may be used as a convenient substitute.",
+        "Scatter the rice over the bread, then arrange the lamb pieces on top.",
+        "Ladle the warm jameed sauce over the rice and lamb, serving extra sauce on the side.",
         "Garnish with toasted nuts and parsley."
       ]
     }
