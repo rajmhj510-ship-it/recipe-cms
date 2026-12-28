@@ -17,7 +17,9 @@ export default async function RecipesPage({ searchParams }: RecipesPageProps) {
   const selectedCategory = params.category;
   const search = params.search?.trim() || "";
 
+  // Hide empty categories from public filters while retaining them in admin data.
   const categories = await prisma.category.findMany({
+    where: { recipes: { some: {} } },
     orderBy: { name: "asc" },
   });
 
