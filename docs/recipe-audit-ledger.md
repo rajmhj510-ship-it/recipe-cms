@@ -1169,3 +1169,8 @@ A source-backed review covered Caprese Salad, Chicken Cacciatore, Chicken Parmig
 ## Italian regional identity source review — batch 2 (2026-12-28)
 
 A source-backed review covered Enriched Pizza Dough, Fettuccine with Basil Pesto, Fresh Egg Pasta Dough, Hawaiian Pizza and Italian Herb Seasoning. Enriched Pizza Dough is now explicitly distinguished from Neapolitan TSG dough; Pesto is described as a home-style Genovese-inspired version with lemon as a modern optional addition; fresh egg dough is qualified as an Emilian-inspired home variation with salt/optional oil. Hawaiian Pizza is identified as Canadian-origin (Sam Panopoulos, Chatham, 1962), not an Italian regional classic. Italian Herb Seasoning is labelled an American-style pantry blend inspired by Italian herbs. No images or production data changed. See [Italian regional identity source review — batch 2](italian-regional-identity-source-review-batch-2-2026-12-28.md).
+
+
+## Italian regional identity source review — batch 3 (ravioli and pizza) (2026-12-28)
+
+A source-backed review covered Mushroom Ravioli with Cream Sauce, Neapolitan Pizza, Pizza alla Funghi, Classic Pizza Dough and Pizza Margherita. Neapolitan Pizza's name/description now explicitly identify it as a home-oven adaptation rather than a strict Pizza Napoletana TSG formula because its hydration, salt ratio, cold fermentation and bake differ from AVPN/TSG rules. Pizza Margherita's optional garlic is qualified as a home-style accent. Mushroom ravioli and mushroom pizza remain flexible home-style variations, while the generic Classic Pizza Dough is not labelled Neapolitan. No images or production data changed. See [Italian regional identity source review — batch 3](italian-regional-identity-source-review-batch-3-2026-12-28.md).
