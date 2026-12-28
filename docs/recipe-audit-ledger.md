@@ -1437,3 +1437,6 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 
 - **Indian ID 472 Chana Masala source check (2026-12-28):** Compared the chickpea cooking, onion-tomato bhunao, reserved cooking-liquid simmer and finishing technique with Food Network Kitchen, Dassana's Veg Recipes and Chef Sanjyot Keer. Clarified the optional black tea bag as a colour aid and black cardamom as an aromatic option; these are not interchangeable for the same purpose. No other recipe formulation or image changes. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
+
+
+- **Indian ID 471 Dal Makhani food-safety correction (2026-12-28):** Added an explicit vigorous 10-minute fresh-water boil before the stovetop simmer for dried kidney beans, a separate pressure-cooker path, a high-elevation caution, and a warning against relying solely on low-temperature slow cooking. This follows Health Canada and Hong Kong Centre for Food Safety guidance on phytohaemagglutinin. Ingredients, yield, identity, and image remain unchanged. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
