@@ -996,3 +996,8 @@ A source-backed review covered Paneer Butter Masala, Chicken Shahi Korma, Vegeta
 ## Indian regional identity source review — batch 9 (2026-12-28)
 
 A source-backed review covered Raita, Boondi Raita, Coconut Chutney, Poriyal, and Aloo Matar Bhaji. Raita, boondi raita and aloo matar were consistent with common home-style preparations. Coconut Chutney's oil-choice tip was broadened to acknowledge regional/household variation rather than assigning oils by state. Poriyal's oil ingredient/tip now allow coconut, sesame/gingelly or neutral vegetable oil rather than implying one exclusive authentic choice. No cuisine index changes were required; no images or production data changed. See [Indian regional identity source review — batch 9](indian-regional-identity-source-review-batch-9-2026-12-28.md).
+
+
+## Indian regional identity source review — batch 10 (desserts and tiffin) (2026-12-28)
+
+A source-backed review covered Gulab Jamun, Gajar Ka Halwa, Kheer, Shahi Tukda, and Medu Vada. Their defining ingredients and techniques align with food-production references and regional recipes: khoya dough gently fried and syrup-soaked; carrot/milk/ghee/khoya halwa; slow-simmered rice kheer; syrup-dipped fried bread with rabri; and urad-dal doughnut fritters served with sambar/chutney. Shahi Tukda's Mughal/Awadhi association and multiple origin accounts are noted without overclaiming. No recipe or index changes were justified; no images or production data changed. See [Indian regional identity source review — batch 10](indian-regional-identity-source-review-batch-10-2026-12-28.md).
