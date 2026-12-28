@@ -110,6 +110,17 @@ The following four Nepali records were opened and checked directly in the curren
 
 No source recipe was changed and no production data was written during this review.
 
+## Indian cuisine yield-candidate review — batch 5
+
+The final two Indian records in the current 39-row candidate set were checked at full JSON level.
+
+| Source ID | Recipe | Source JSON evidence | Assessment |
+| ---: | --- | --- | --- |
+| 492 | Tandoori Chicken (Two-Stage Marinade) | The recipe uses one approximately 1.2 kg chicken and serves 4. Its 8 hr 45 min label accounts for the 15-minute initial rest, 30-minute first marinade, and 6–8-hour second marinade; tandoor, oven and grill are separate alternatives. | Production's 3–4 versus source 4 is a small range difference. The source time is consistent with its staged marination. |
+| 449 | Churma Ladoo | Source yield is 15 ladoos. The recipe separates 4 tbsp ghee for the dough from ¾ cup binding ghee for the jaggery mixture. | Production's bare 15 loses the ladoo unit; no evidence supports 15 servings. |
+
+No recipe or production record was changed in this batch.
+
 ## Indian cuisine yield-candidate review — batch 4
 
 Five more Indian recipe JSON records were inspected, including ingredient quantities and all titled method sections.
