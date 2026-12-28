@@ -126,7 +126,7 @@
     "category": "Continental",
     "file": "data/continental/grilled-chicken-avocado-club-sandwich.json",
     "image": "/cookbook/images/continental/grilled-chicken-&-avocado-club-sandwich.jpg",
-    "description": "A toasted triple-decker sandwich layered with grilled chicken, ripe avocado, crisp lettuce, tomato, cheese, and garlic mayonnaise. Add bacon if desired and serve with fries or a fresh salad.",
+    "description": "An American-style club sandwich variation with grilled chicken and ripe avocado layered with crisp lettuce, tomato, cheese and garlic mayonnaise between toasted bread. The classic club sandwich is a triple-decker hotel/clubhouse sandwich; avocado is a modern café addition. Add bacon if desired and serve with fries or salad.",
     "time": "35 min",
     "difficulty": "Medium",
     "servings": "2 servings"
@@ -478,7 +478,7 @@
     "category": "Continental",
     "file": "data/continental/grilled-chicken-sizzler.json",
     "image": "/cookbook/images/continental/grilled-chicken-sizzler.jpg",
-    "description": "Seasoned grilled chicken is served on a very hot sizzler plate with blanched vegetables, mashed potatoes or herbed rice, and a savoury brown-stock sauce. Prepare the components ahead and assemble just before serving.",
+    "description": "An Indian restaurant-style chicken sizzler inspired by international steakhouse sizzling platters. Grilled chicken is served on a very hot iron plate with blanched vegetables, mashed potatoes or herbed rice, and savoury brown-stock sauce; assemble just before serving for the characteristic sizzle.",
     "time": "2 hr 45 min, including 2 hr marinating",
     "difficulty": "Medium",
     "servings": "2 servings"
@@ -753,7 +753,7 @@
     "category": "Continental",
     "file": "data/continental/grilled-chicken-tuscan-potatoes-buttered-vegetables-chicken-jus.json",
     "image": "/cookbook/images/continental/grilled-chicken-tuscan-potatoes-buttered-vegetables-chicken-jus.jpg",
-    "description": "Herb-seasoned grilled chicken is served with golden garlic-rosemary potatoes, buttered seasonal vegetables, and a reduced chicken jus. Prepare the potatoes and sauce while the chicken marinates for an organised main course.",
+    "description": "A contemporary Continental restaurant plate of herb-seasoned grilled chicken, golden garlic-rosemary potatoes inspired by Tuscan flavours, buttered seasonal vegetables and reduced chicken jus. The potatoes are a modern Tuscan-inspired side rather than a single traditional regional preparation.",
     "time": "2 hr 45 min, including 2 hr marinating",
     "difficulty": "Medium",
     "servings": "4 servings"
