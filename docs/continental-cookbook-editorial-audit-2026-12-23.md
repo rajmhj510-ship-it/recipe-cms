@@ -124,7 +124,7 @@ No recipes were deleted, merged, or renamed in this pass.
 
 ## Follow-up
 
-- Resolve the ID 319 filename/title mismatch only after checking the cuisine index and all references.
+- **ID 319 naming mismatch rechecked (2026-12-28):** The individual recipe is consistently a roasted white-fish dish with an orange-ginger butter sauce: its title, description, ingredient section, method, serving suggestions, and chef tips all agree. The cuisine index also exactly mirrors that title and still points to `roasted-white-fish-with-orange-ginger-gel.json` and the correspondingly named `...-gel.jpg` image. The adjacent ID 318 recipe is genuinely different: it sets orange-ginger juice with agar-agar, blends it into a gel, and optionally serves beurre blanc. Therefore ID 319's method is not a duplicate of ID 318, and the discrepancy is a stale file/image basename, not a sauce-method defect. Do not rename the recipe file, change its image path, or replace the image as part of this audit: that would require coordinated index/reference and asset review, and existing images are to be preserved. Record this as a deferred catalogue naming/asset-label decision.
 - Decide whether the two hamburger records remain distinct named variants.
 - Continue source-backed regional technique, yield, timing, and image-to-dish checks where specific questions arise.
 - Run repository-wide cookbook validation, index audit, editorial audit, and relevant tests from a clean checkout after the cuisine batches are integrated.
