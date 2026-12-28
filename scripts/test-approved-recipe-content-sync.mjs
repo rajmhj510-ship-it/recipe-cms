@@ -43,7 +43,7 @@ assert.throws(
       desired: { ...baseEntry.desired, slug: "new-slug" },
     }],
   }),
-  /forbidden field: slug/,
+  /unsupported property: slug/,
 );
 assert.throws(
   () => validateSyncManifest({
