@@ -72,10 +72,34 @@ assert.throws(
     entries: [{
       ...baseEntry,
       desired: { ...baseEntry.desired, instructionSections: [{ title: "Method", steps: [""] }] },
-      expectedBefore: { ...baseEntry.expectedBefore, instructionSections: [] },
+      expectedBefore: { ...baseEntry.expectedBefore, instructionSections: [{ title: "Method", steps: ["Valid step"] }] },
     }],
   }),
   /must be a non-empty string/,
 );
 
+assert.throws(
+  () => validateSyncManifest({ ...baseManifest, unexpected: true }),
+  /unsupported property: unexpected/,
+);
+assert.throws(
+  () => validateSyncManifest({
+    ...baseManifest,
+    entries: [{
+      ...baseEntry,
+      expectedBefore: { ...baseEntry.expectedBefore, servings: "four" },
+    }],
+  }),
+  /expectedBefore.servings must be a positive integer or null/,
+);
+assert.throws(
+  () => validateSyncManifest({
+    ...baseManifest,
+    entries: [{
+      ...baseEntry,
+      desired: { ...baseEntry.desired, ingredientSections: [{ title: "Dough", items: [] }] },
+    }],
+  }),
+  /ingredientSections\[0\].items must be an array/,
+);
 console.log("Guarded recipe content sync manifest tests passed.");
