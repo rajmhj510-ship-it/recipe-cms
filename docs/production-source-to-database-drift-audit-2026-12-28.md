@@ -537,3 +537,27 @@ A follow-up SELECT-only production query and direct GitHub source fetch resolved
 **Disposition:** keep both records unchanged for now. The source should remain explicitly traditional; the production record should not be overwritten by a blind sync. The safest eventual catalogue treatment is to distinguish the variants with explicit titles (for example, “Traditional Spanish Churros” for the source and “Restaurant-Style Churros (Egg-Enriched)” for the production variant) and decide whether they should be separate catalogue entries before any production write. Because that could affect public title, slug, canonical URL, and source identity, it is not safe to implement as an unattended metadata edit. The sync allowlist continues to exclude Churros.
 
 The follow-up query was SELECT-only. No production rows or source JSON were changed.
+
+
+## Fresh production target re-verification (2026-12-28)
+
+A second read-only query was run against the Neon production branch `main` after the allowlist proposal was documented. It selected the ten proposed/held recipe rows by their database primary keys and returned each row's `id`, `githubId`, title, description, servings, yield label, serving suggestions, chef tips, category, ingredient sections/items and instruction sections/steps. The query returned exactly 10 rows and was not truncated.
+
+| Production row | Source ID | Current production title | Current yield representation | Disposition |
+| ---: | ---: | --- | --- | --- |
+| 797 | 3001 | Tulumba | descriptive pastry count | Allowlist candidate; description only |
+| 794 | 3002 | Hünkar Beğendi | `4 servings` label; numeric servings null | Allowlist candidate; normalize to numeric 4 |
+| 795 | 3003 | İskender Kebab | `4 servings` label; numeric servings null | Allowlist candidate; description plus numeric 4 |
+| 792 | 3004 | Adana Kebab | `4 kebabs (4 servings)` label; numeric servings null | Allowlist candidate; title and description only; preserve the item yield |
+| 793 | 3005 | Pistachio Baklava | `About 24 pieces` | Allowlist candidate; description, ingredients and instructions |
+| 796 | 3006 | Künefe | `6 servings` label; numeric servings null | Allowlist candidate; description, ingredients, instructions and numeric 6 |
+| 434 | 1401 | Baked Macaroni and Cheese | `4–6` | Allowlist candidate; expand label to `4–6 servings` |
+| 740 | 1402 | Malaysian Hokkien Mee (KL-Style) | `2 servings` label; numeric servings null | Allowlist candidate; title, description and numeric 2 |
+| 798 | 1403 | Vietnamese Fresh Spring Rolls (Gỏi Cuốn) | numeric servings 8; no yield label | Allowlist candidate; add the source's raw-sprout safety wording and convert to descriptive `8 rolls` |
+| 776 | 2001 | Churros | `20–24 medium churros (about 5–6 servings)` | Explicitly excluded; preserve the production choux-style variant |
+
+All ten returned rows still carry the expected exact `githubId` values. The fresh query therefore confirms the target row identities and that the reviewed yield representation differences remain present. It also reconfirms that the Churros production record is the egg-enriched method and must not be treated as a normal content overwrite.
+
+This query is a current-state re-verification, not a write preview with optimistic-lock values. Before any future apply operation, a purpose-built guarded transaction must re-read every candidate row and compare all fields it intends to change against the approved baseline; it must abort the entire transaction if any target identity or precondition differs. It must update only the approved fields, leave image paths, slugs, timing, difficulty, featured/favorite flags, serving suggestions and chef tips untouched unless explicitly listed, and verify the post-write values in the same transaction. The general cookbook importer is not suitable for this targeted update.
+
+No production data was changed by this query. No importer was run, no source file or image was modified, and no deployment was triggered.
