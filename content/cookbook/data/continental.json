@@ -236,7 +236,7 @@
     "category": "Continental",
     "file": "data/continental/waldorf-salad.json",
     "image": "/cookbook/images/continental/waldorf-salad.jpg",
-    "description": "A classic American salad created at the Waldorf Hotel, combining crisp apples, celery, grapes, and toasted walnuts in a light mayonnaise dressing. Served on lettuce leaves, it balances sweetness, acidity, crunch, and creaminess.",
+    "description": "A classic American salad created at New York's Waldorf Hotel in 1893. The original combined apples, celery and mayonnaise; walnuts were added in later versions, and grapes became another familiar modern addition. This recipe uses the evolved apple-celery-grape-walnut combination on lettuce with a light mayonnaise dressing.",
     "time": "20 min, plus chilling",
     "difficulty": "Easy",
     "servings": "4 servings"
@@ -863,7 +863,7 @@
     "category": "Continental",
     "file": "data/continental/waffle.json",
     "image": "/cookbook/images/continental/waffle.jpg",
-    "description": "Golden homemade waffles with a crisp outside and a light, fluffy centre. The batter is enriched with melted butter and vanilla, while whipped egg whites give the waffles extra lift. Serve warm with berries, maple syrup, or whipped cream.",
+    "description": "American-style breakfast waffles made from a baking-powder-leavened batter enriched with butter and vanilla. Separately whipped egg whites add extra lift, giving a crisp outside and fluffy centre; serve warm with berries, maple syrup or whipped cream. Belgian Brussels waffles are typically larger and yeast-leavened, while Liège waffles use a rich dough with pearl sugar.",
     "time": "30 min",
     "difficulty": "Easy",
     "servings": "6–8 waffles"
