@@ -1199,3 +1199,8 @@ The final Thai source-review batch covered Sweet Eggplant and Oyster Mushroom St
 ## Turkish regional identity source review — batch 1 (2026-12-28)
 
 A source-backed review covered Adana Kebab, Pistachio Baklava, Hünkar Beğendi, İskender Kebab, Künefe and Tulumba. Adana Kebab is now titled as an Adana-style home variation because its extra pepper paste/paprika/cumin differ from the protected GI formula. Baklava now distinguishes store-bought filo from traditional yufka and makes rosewater optional. İskender Kebab is identified as a pan-seared home adaptation of Bursa's vertical-spit original. Künefe now identifies fresh Antakya künefe cheese as traditional and mozzarella as a substitute; rosewater is optional. Tulumba's semolina/starch dough is labelled a home variation. Hünkar Beğendi remains consistent with Turkish sources. No images or production data changed. See [Turkish regional identity source review — batch 1](turkish-regional-identity-source-review-batch-1-2026-12-28.md).
+
+
+## Mexican regional identity source review — batch 1 (2026-12-28)
+
+A source-backed review covered Entomatado de Pollo, Salsa Roja, Salsa Verde, Corn Tortillas and Flour Tortillas. Entomatado de Pollo is now identified as a roasted-tomato/poblano home variation within a broader Mexican dish family. Flour Tortillas are identified as Northern Mexican-style, with baking powder optional. Salsa Roja and Salsa Verde reflect documented Mexican regional/home variations; corn tortillas correctly use nixtamalized masa harina. No images or production data changed. See [Mexican regional identity source review — batch 1](mexican-regional-identity-source-review-batch-1-2026-12-28.md).
