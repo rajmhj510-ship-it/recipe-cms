@@ -939,3 +939,36 @@ Sources:
 - FDA, “Selecting and Serving Fresh and Frozen Seafood Safely”: https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely
 
 No recipe JSON, index, image, or image path was changed for these three reviews.
+
+
+## Source-backed technique follow-up — Chicken 65 (ID 495, 2026-12-28)
+
+Compared the catalogue's crispy restaurant-style Chicken 65 with Chef Sanjyot Keer's Your Food Lab, Sanjeev Kapoor Khazana, Pankaj Bhadouria, Sailu's Kitchen and other South Indian formulations.
+
+- Boneless thigh, yogurt, ginger-garlic, red/green chilli, curry leaves, rice flour and cornflour are all documented Chicken 65 ingredients. Some versions use egg, some yogurt, and some combine both; the catalogue's yogurt plus egg-white coating is a plausible crisp-texture variation.
+- The two-stage method—refrigerated marinade, separate coating/frying, then a fast garlic/green-chilli/curry-leaf tempering—is strongly supported. The recipe's quick toss after frying protects the crisp coating and is preferable to simmering it in a large sauce for this dry style.
+- The 175–180°C oil target and batch frying are practical. The 74°C thickest-piece endpoint is the correct poultry safety control; 4–6 minutes is explicitly subordinate to the thermometer check. The optional long marination is refrigerated.
+- Chicken 65's exact origin/name story is disputed; the recipe does not make a specific unsupported origin claim. No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Chef Sanjyot Keer / Your Food Lab, “Chicken 65”: https://www.youtube.com/watch?v=_c6LkHxaSec
+- Sanjeev Kapoor, “Chicken 65”: https://www.sanjeevkapoor.com/Recipe/Chicken-65---SK-Khazana.html
+- Pankaj Bhadouria, “Chicken 65”: https://www.youtube.com/watch?v=kf2k8ECkMzY
+- Sailu's Kitchen, “Chicken 65”: https://www.sailusfood.com/chicken-65-recipe
+
+## Regional identity follow-up — Chicken Vindaloo (Goan-Style) (ID 490, 2026-12-28)
+
+Compared the catalogue's Goan-style chicken vindaloo with historical and culinary accounts of Goan vindaloo, regional recipes and the Uttarakhand Open University Indian cookery material.
+
+- Vinegar-marinated meat, dried red chillies, garlic, ginger and a warm spice paste are the defining vindaloo pattern, reflecting the Goan adaptation of Portuguese carne de vinha d'alhos. The catalogue correctly describes chicken as an adaptation of the pork tradition rather than presenting it as the historical original.
+- Onion and tomato are present in documented Goan home-style variations, although other traditional formulations focus on the vinegar-chilli-garlic paste and may omit tomato. Optional coconut is a house-style enrichment and should remain explicitly optional; it is not a defining ingredient of classic vindaloo.
+- The 2–3 hour refrigerated vinegar marinade, slow onion browning, dry-roasted spice paste, gentle covered braise and late acidity adjustment are coherent. Vinegar strength varies, so the recipe's advice to adjust tang near the end is useful. The chicken is checked to 74°C at the thickest pieces.
+- The description already calls the dish “Goan-inspired” and identifies the onion-tomato base as a home-style version. No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- The Splendid Table, “Vindaloo,” historical background from Lizzie Collingham: https://www.splendidtable.org/story/2000/12/12/vindaloo
+- Uttarakhand Open University, “Introduction to Indian Cookery,” Vindaloo paste: https://uou.ac.in/sites/default/files/slm/BHM-401T.pdf
+- Maunika Gowardhan, “Goan Pork Vindaloo”: https://maunikagowardhan.co.uk/cook-in-a-curry/curry-trail-of-a-goan-pork-vindaloo/
+- Goan Association of Victoria, “Goan Cooking Recipe Book”: https://www.goav.org.au/documents/Goan%20Cooking%20Recipe%20Book-%202010.pdf
+
+No recipe JSON, index, image, or image path was changed for these reviews.
