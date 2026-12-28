@@ -27,7 +27,7 @@
     "category": "Arabic",
     "file": "data/arabic/chicken-shawarma.json",
     "image": "/cookbook/images/arabic/chicken-shawarma.jpg",
-    "description": "Chicken Shawarma is one of the Middle East's most popular street foods, featuring tender, spice-marinated chicken roasted until lightly charred and juicy. Traditionally served in warm pita bread with garlic sauce, fresh vegetables, and pickles, it delivers bold flavors in every bite.",
+    "description": "A home-style chicken shawarma inspired by Levantine street-food flavors, made with thinly sliced chicken thighs marinated in garlic, cumin, coriander, paprika, warm spices, yogurt, lemon, and olive oil. This oven or skillet adaptation develops browned, lightly charred edges without a vertical rotisserie. Serve in pita with toum or tahini, pickles, and fresh vegetables.",
     "time": "About 4 hr 30 min (includes 4 hr minimum marination; longer if overnight)",
     "difficulty": "Easy",
     "servings": "4–6 servings"
@@ -137,7 +137,7 @@
     "category": "Arabic",
     "file": "data/arabic/fattoush-salad.json",
     "image": "/cookbook/images/arabic/fattoush-salad.jpg",
-    "description": "Fattoush Salad is a traditional Arabic salad made with fresh vegetables, herbs, and crispy toasted pita bread, all tossed in a tangy sumac and pomegranate molasses dressing. It is refreshing, crunchy, and vibrant, commonly served as part of a mezze spread.",
+    "description": "A Levantine fattoush with fresh vegetables, parsley and mint, crisp toasted pita, and a tangy sumac dressing. This version adds pomegranate molasses for a sweet-tart variation; purslane, watercress, or arugula can be used as leafy additions.",
     "time": "25 min",
     "difficulty": "Easy",
     "servings": "4 servings"
@@ -162,7 +162,7 @@
     "description": "Chicken Kabsa is a traditional Arabic rice dish made with roasted chicken and fragrant basmati rice cooked in a rich blend of spices, tomatoes, and aromatic stock. It is a festive, flavorful dish commonly served on large platters for sharing.",
     "time": "1 hr 30 min, plus at least 1 hr marinating",
     "difficulty": "Hard",
-    "servings": "8 servings"
+    "servings": "6 servings"
   },
   {
     "id": 116,
