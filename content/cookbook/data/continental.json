@@ -214,10 +214,10 @@
     "category": "Continental",
     "file": "data/continental/meatballs-with-tomato-sauce.json",
     "image": "/cookbook/images/continental/meatballs-with-tomato-sauce.jpg",
-    "description": "Tender beef meatballs are browned in a skillet and gently simmered in a simple tomato, garlic, and herb sauce until cooked through. Serve with pasta, mashed potatoes, or crusty bread.",
+    "description": "Italian-American-style meatballs inspired by Italian polpette: seasoned beef or beef-and-pork balls with breadcrumbs, Parmesan, parsley and herbs are browned, then gently simmered in tomato sauce. This home-style version is served with pasta, mashed potatoes or crusty bread; the larger meatballs and pasta pairing reflect the Italian-American table.",
     "time": "50 min",
     "difficulty": "Medium",
-    "servings": "4–6 servings"
+    "servings": "4 servings"
   },
   {
     "id": 321,
@@ -386,11 +386,11 @@
   },
   {
     "id": 336,
-    "title": "Mutton Broth",
+    "title": "Mutton Stock (Clear Broth)",
     "category": "Continental",
     "file": "data/continental/mutton-broth.json",
     "image": "/cookbook/images/continental/mutton-broth.jpg",
-    "description": "A clear, deeply flavoured broth made by slowly simmering mutton bones and meat with root vegetables, herbs, and whole spices. Serve as a light soup or use as a base for other soups and stews.",
+    "description": "A Western-style clear mutton stock made by slowly simmering roasted mutton bones and optional meat with root vegetables, leek, herbs and whole spices. Strain it for a clean broth to use in soups, sauces and stews; unlike traditional British mutton broth, this stock is not thickened with barley or served as a chunky soup.",
     "time": "2 hr 45 min",
     "difficulty": "Medium",
     "servings": "About 1.5 litres, depending on simmering and straining"
@@ -485,11 +485,11 @@
   },
   {
     "id": 346,
-    "title": "Mini Chicken Shashliks",
+    "title": "Yogurt-Marinated Chicken Skewers (Shashlik-Inspired)",
     "category": "Continental",
     "file": "data/continental/mini-chicken-shashliks.json",
     "image": "/cookbook/images/continental/mini-chicken-shashliks.jpg",
-    "description": "Small skewers of yogurt-marinated chicken are grilled with colourful peppers, zucchini, and red onion, then brushed with a light balsamic-butter glaze. Serve as a party starter or with rice and salad for a main course.",
+    "description": "A modern restaurant-style chicken skewer inspired by shashlik traditions of the Caucasus and Central Asia. This version uses a yogurt, Dijon, ginger-garlic and herb marinade with peppers and zucchini, then finishes with a balsamic-butter glaze; it is a fusion-style adaptation rather than a traditional shashlik formula.",
     "time": "2 hr 45 min, including 2 hr marinating",
     "difficulty": "Medium",
     "servings": "4 servings"
