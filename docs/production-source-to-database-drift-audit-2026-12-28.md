@@ -561,3 +561,27 @@ All ten returned rows still carry the expected exact `githubId` values. The fres
 This query is a current-state re-verification, not a write preview with optimistic-lock values. Before any future apply operation, a purpose-built guarded transaction must re-read every candidate row and compare all fields it intends to change against the approved baseline; it must abort the entire transaction if any target identity or precondition differs. It must update only the approved fields, leave image paths, slugs, timing, difficulty, featured/favorite flags, serving suggestions and chef tips untouched unless explicitly listed, and verify the post-write values in the same transaction. The general cookbook importer is not suitable for this targeted update.
 
 No production data was changed by this query. No importer was run, no source file or image was modified, and no deployment was triggered.
+
+
+## Guarded content-sync runner implementation
+
+A separate runner now exists at `scripts/apply-approved-recipe-content-sync.mjs`. It is deliberately not connected to the general cookbook importer and does not contain a hard-coded production update list.
+
+The runner accepts a versioned JSON manifest. Each entry must specify:
+- the exact production `databaseId` and source `sourceId`;
+- an `expectedBefore` object containing the exact current values to compare;
+- a `desired` object with the same field set, limited to title, description, servings, yield label, serving suggestions, chef tips, ingredient sections and instruction sections.
+
+The manifest must explicitly identify approval status, approver and reason. Entries must have unique database/source IDs and be ordered by database ID. Slugs, image URLs/paths, prep/cook times, time-estimation flags, difficulty, category, featured/favorite flags and unrelated metadata are not in the write allowlist.
+
+Execution safeguards:
+1. Without `--apply`, the command validates the manifest only and does not connect to the database.
+2. Write mode additionally requires `RECIPE_CONTENT_SYNC_APPROVED=true`.
+3. It opens one database transaction and locks each recipe and its existing ingredient/instruction section and item rows in deterministic order.
+4. It verifies every source ID and every approved before-state before applying any update.
+5. It applies the full batch in that same transaction and re-reads every target to verify all desired values.
+6. Any identity mismatch, before-state drift, SQL error or post-write mismatch aborts and rolls back the entire transaction.
+
+The manifest validator has a dedicated test command, `npm run test:approved-recipe-content-sync`, now included in the GitHub quality workflow.
+
+**Important status:** no approved manifest has been created, no production write command has been run, and this runner has not been executed against production. The nine-record candidate list remains an editorial proposal, not an approved manifest. The runner's presence does not change the production data-write gate.
