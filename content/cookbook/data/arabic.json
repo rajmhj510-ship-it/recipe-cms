@@ -181,7 +181,7 @@
     "category": "Arabic",
     "file": "data/arabic/mansaf.json",
     "image": "/cookbook/images/arabic/mansaf.jpg",
-    "description": "Mansaf is a traditional Jordanian Arabic dish made with tender lamb cooked in aromatic spices and served over rice with a rich fermented jameed yogurt sauce. It is a celebratory dish known for its deep flavor and communal presentation.",
+    "description": "Mansaf is Jordan's celebrated communal dish: tender lamb served with rice and a tangy sauce made from fermented dried yogurt (jameed), traditionally layered over thin shrak or markook bread. This home-style recipe offers thick Greek yogurt as a convenient substitute, but it does not reproduce jameed's distinctive flavour.",
     "time": "2 hr 30 min",
     "difficulty": "Hard",
     "servings": "8 servings"
@@ -192,7 +192,7 @@
     "category": "Arabic",
     "file": "data/arabic/mandi.json",
     "image": "/cookbook/images/arabic/mandi.jpg",
-    "description": "Mandi is a traditional Yemeni Arabic dish made with fragrant basmati rice and tender slow-cooked chicken or lamb, infused with aromatic spices and finished with a signature charcoal-smoked aroma. It is a celebratory dish known for its depth of flavor and restaurant-style presentation.",
+    "description": "A home-style adaptation of Yemeni mandi, the Hadhramaut rice-and-meat dish traditionally cooked in a taboon (underground clay oven) with meat suspended above the rice. This stovetop version simmers the meat separately, cooks basmati in the strained stock, then adds a controlled charcoal-smoking finish.",
     "time": "About 3 hr with chicken or 4 hr 15 min with lamb (includes at least 1 hr marination)",
     "difficulty": "Hard",
     "servings": "6–8 servings"
@@ -206,7 +206,7 @@
     "description": "Kofta is a classic Arabic dish made from seasoned minced lamb or beef, shaped into skewers or logs and grilled or pan-seared until juicy and charred. It is typically served with bread, rice, sauces, and grilled vegetables for a complete meal.",
     "time": "1 hr 30 min",
     "difficulty": "Medium",
-    "servings": "4 servings"
+    "servings": "3 servings"
   },
   {
     "id": 120,
