@@ -608,3 +608,22 @@ Sources:
 - The Locavore, Chef Gresham Fernandes, “Pork Vindaloo”: https://thelocavore.in/2026/06/24/pork-vindaloo/
 
 No recipe JSON, index, image, or image path was changed.
+
+
+## Source-backed technique follow-up — Dosa (ID 506, 2026-12-28)
+
+Compared the catalogue's South Indian dosa batter with Tarla Dalal's standard batter and plain dosa method, Dassana's classic dosa recipe, a Hawkins cookery booklet, and other South Indian batter references.
+
+- The 3:1 total rice-to-urad ratio (3 cups combined parboiled/raw rice to 1 cup urad dal) is within established dosa ratios. Chana dal for colour/crispness, poha for a softer interior, and fenugreek for aroma/fermentation are all documented additions.
+- Separately soaking and grinding urad dal to a fluffy batter and rice to a slightly coarser paste is a sound approach. The 4–6 hour soak and 8–12 hour fermentation ranges are consistent with published methods; fermentation duration appropriately varies with room temperature and is judged by rise, bubbles and a mildly fermented aroma rather than the clock alone.
+- Salt is added before fermentation in many published batter recipes, so the catalogue's sequence is acceptable. The text correctly warns against excessive heat and against using batter with mould or a rotten smell.
+- The tawa instructions—water sizzle test, wipe/grease, spread in a spiral, add oil/ghee, and cook until crisp and released—are consistent with dosa technique. The heat-control tip recognizes that a pan too hot for spreading can cause sticking or uneven browning.
+- The title is plain “Dosa,” and the recipe is not presented as a single narrowly regional style. No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Tarla Dalal, “How to Make a Perfect Dosa Batter”: https://www.youtube.com/watch?v=9geY93nM1eA
+- Tarla Dalal, “Sada Dosa”: https://www.youtube.com/watch?v=am6hELSFets
+- Dassana's Veg Recipes, “Classic Dosa Recipe”: https://www.vegrecipesofindia.com/dosa-recipe-dosa-batter-recipe/
+- Hawkins Cookers, “Traditional South Indian Dosa”: https://www.hawkinscookers.com/Cookbooks/NSDosaTavaIM_English.pdf
+
+No recipe JSON, index, image, or image path was changed.
