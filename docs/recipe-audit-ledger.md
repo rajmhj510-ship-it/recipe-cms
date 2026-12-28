@@ -1189,3 +1189,8 @@ A source-backed review covered Thai Chicken Satay, Gaeng Garee Curry Paste, Gai 
 ## Thai regional identity source review — batch 2 (2026-12-28)
 
 A source-backed review covered Khao Soi Kai, Green Curry Paste, Pad Thai, Por Pia Tod and Red Curry Paste. Khao Soi's Northern Thai identity and boiled/fried egg-noodle presentation are retained; bone-in chicken increased to 1 kg for 4 servings and broth to 800 ml. Pad Thai now includes optional dried shrimp and sweet preserved radish, uses Chinese chives or spring onion, and keeps lime as a table condiment rather than adding it to the sauce; optional chicken increased to 300 g for 2 servings. Green/red curry pastes and Por Pia Tod align with Thai sources and were retained. No images or production data changed. See [Thai regional identity source review — batch 2](thai-regional-identity-source-review-batch-2-2026-12-28.md).
+
+
+## Thai regional identity source review — batch 3 (completion) (2026-12-28)
+
+The final Thai source-review batch covered Sweet Eggplant and Oyster Mushroom Stir-Fry, Tofu Larb, Tom Kha Gai and Tom Yum Gai. Tofu Larb's method now consistently uses light soy or vegan fish sauce. Tom Kha Gai and Tom Yum Gai are clarified as four starter portions. Tom Yum Nam Khon now uses evaporated milk, not coconut milk, which would move the soup toward tom kha. The eggplant/mushroom stir-fry remains a flexible home-style Thai vegetable dish. This completes the source-backed regional identity review of all 14 Thai-directory recipes (3 batches). No images or production data changed. See [Thai regional identity source review — batch 3](thai-regional-identity-source-review-batch-3-2026-12-28.md).
