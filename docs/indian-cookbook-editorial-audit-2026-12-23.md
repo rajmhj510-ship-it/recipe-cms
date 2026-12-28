@@ -698,3 +698,22 @@ Sources:
 - SHARAN, “Sambar Masala”: https://sharan-india.org/wp-content/uploads/woocommerce_uploads/SHARAN-Recipe-Book.pdf
 
 No recipe JSON, index, image, or image path was changed.
+
+
+## Source-backed technique follow-up — Medu Vada (ID 455, 2026-12-28)
+
+Compared the catalogue's urad-dal medu vada with Chef Ranveer Brar's recipe, Tarla Dalal's South Indian medu vada, Dassana's Veg Recipes and South Indian food-technology references.
+
+- Whole/skinned urad dal soaked, drained thoroughly and ground with minimal water into a thick, fluffy batter is the defining technique. The catalogue's wet-grinder preference and warning against excess water are consistent with the references.
+- Ginger, green chilli, curry leaves, coriander, black pepper and cumin are common flavourings. Chopped onion is a recognized optional variation; rice flour may be used for extra crispness or to correct a slightly loose batter, though classic versions can be made without it.
+- Wet hands, a central hole, and deep-frying at a steady medium temperature until golden and cooked through are consistent with the traditional shape and method. The recipe correctly warns that excessively hot oil can brown the outside before the centre cooks.
+- The water-float test is explicitly described as only a rough clue, not a guarantee; this is a useful correction to a common overconfident kitchen test.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Chef Ranveer Brar, “Medu Vada”: https://www.youtube.com/watch?v=ng3_Q8G6KGs
+- Tarla Dalal, “Medu Vada”: https://www.youtube.com/watch?v=SQ96ScSXVlY
+- Dassana's Veg Recipes, “Medu Vada”: https://www.vegrecipesofindia.com/medu-vada-recipe-medu-vada/
+- Bharathidasan University, “Pulse Based Fermented Foods,” Vadai: https://www.bdu.ac.in/schools/biotechnology-and-genetic-engineering/biotechnology/sekardb/pdf/food/3.pdf
+
+No recipe JSON, index, image, or image path was changed.
