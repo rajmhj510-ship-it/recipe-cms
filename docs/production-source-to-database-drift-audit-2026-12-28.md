@@ -624,3 +624,12 @@ A focused read-only review compared source ID `527` with production Recipe row `
 ## Production identity inventory recheck (2026-12-28)
 
 A fresh read-only aggregate SELECT against production main confirms 365 recipe rows, 365 non-null githubId values and 365 distinct githubId values. There are zero null source IDs, zero duplicate source IDs, zero blank titles and zero blank image references. A separate duplicate-group SELECT returned no rows. This confirms production catalogue cardinality and source-ID uniqueness remain intact after the editorial work; it does not imply that all recipe text fields match current GitHub source. No writes were performed.
+
+
+## Plain Rice cooked-rice safety wording review — source ID 518 (2026-12-28)
+
+A focused read-only comparison was completed for source record 518 and production Recipe row 676, matched by both database primary key and exact `githubId`. The production row contains the expected seven ingredient/method sections and the same ingredient quantities and cooking method as the current GitHub source. The only field-level difference in this comparison is `chefTips`.
+
+The current GitHub source advises rapidly cooling leftover rice in a shallow container, refrigerating within 1 hour at 4°C or below, using within 24 hours, reheating only once until steaming hot throughout, and not leaving cooked rice at room temperature. Production currently says to cool quickly in a shallow container, refrigerate within 2 hours, reheat until steaming hot throughout, and avoid leaving it at room temperature for an extended period. The source therefore provides more specific and stricter storage guidance.
+
+**Disposition:** retain the source wording as the reviewed editorial reference, but do not change production automatically. This is food-safety advice and any production update must be included in a newly generated, exact-before-state guarded manifest and separately approved. No source or production content was modified; the production query was SELECT-only.
