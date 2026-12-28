@@ -1026,3 +1026,8 @@ A source-backed review covered Aloo Tikki, Aloo Chaat, Samosa, Onion Pakoda and 
 ## Indian regional identity source review — batch 15 (chaat and curries) (2026-12-28)
 
 A source-backed review covered Pani Puri, Pani Puri Masala, Chana Masala, Dahi Aloo, and Gobi Masala. The pani puri recipe clearly separates crisp shells, potato/chickpea filling and regional pani variations; the masala blend fits common cumin/coriander/black-salt/amchur-based spice blends. Chana masala is retained as a general North Indian chickpea curry, distinct from specific Punjabi chole. Dahi Aloo and Gobi Masala match documented home/restaurant variations. No recipe or index changes were justified; no images or production data changed. See [Indian regional identity source review — batch 15](indian-regional-identity-source-review-batch-15-2026-12-28.md).
+
+
+## Validation correction — Kulfi JSON (2026-12-28)
+
+The first CI run for the Kulfi description/index update failed at cookbook time validation and index audit because the description replacement omitted a trailing JSON comma before the category field. The error was isolated to content/cookbook/data/indian/kulfi.json and did not affect other recipe records. The missing comma was restored in commit e98a52847654cf6ff9b4ebddaa53c16b88133f1c; the next full workflow must pass before the batch is considered validated.
