@@ -1219,3 +1219,8 @@ A source-backed review covered Classic Loaded Nachos, Vegetarian Loaded Nachos, 
 ## Mexican regional identity source review — batch 4 (guacamole, salads and arroz rojo) (2026-12-28)
 
 A source-backed review covered Guacamole, Mexican Chicken Salad, Mexican Chopped Salad, Mexican Street Corn Salad/Esquites and Mexican Rice. Guacamole's optional tomato and cumin are retained because Mexican regional versions vary. Mexican Chicken Salad and Mexican Chopped Salad are now described as modern Mexican-American/Southwestern restaurant-style salads; chicken increased to 600 g for 4 servings. Mexican Street Corn Salad is qualified as a charred-corn home variation of esquites. Arroz Rojo follows the documented rinse/toast/tomato-base method. No images or production data changed. See [Mexican regional identity source review — batch 4](mexican-regional-identity-source-review-batch-4-2026-12-28.md).
+
+
+## Mexican regional identity source review — batch 5 (completion) (2026-12-28)
+
+The final Mexican source-review batch covered Mushroom Burrito, Mushroom Tostadas, Paneer Enchiladas, Quick Mexican Crema and Spicy Black Beans with Tortilla Chips. Mushroom Burrito is now identified as a Northern Mexican flour-tortilla base with a modern vegetarian filling. Mushroom Tostadas' optional soy sauce is labelled a fusion-style addition. Paneer Enchiladas remains clearly identified as Mexican-Indian fusion; sour-cream crema and spicy beans already disclose their home-style/substitute status. This completes the source-backed regional identity review of all 25 Mexican-directory recipes (5 batches). No images or production data changed. See [Mexican regional identity source review — batch 5](mexican-regional-identity-source-review-batch-5-2026-12-28.md).
