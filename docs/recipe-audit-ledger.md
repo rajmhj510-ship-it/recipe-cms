@@ -1249,3 +1249,8 @@ A source-backed review covered Chilled Watermelon & Feta Soup, Cilantro Yogurt C
 ## Continental regional identity source review — batch 5 (American classics and French techniques) (2026-12-28)
 
 A source-backed review covered Classic French Toast, Classic Hamburger, Club Sandwich, Cornflakes-Coated Chicken and Court Bouillon. Pain Perdu is now distinguished from the modern brioche/challah maple-berry brunch variation. Hamburger, Club Sandwich and cornflake-coated chicken are identified as American-origin/home-style preparations, not Continental regional classics. Court-bouillon remains consistent with French poaching technique. No images or production data changed. See [Continental regional identity source review — batch 5](continental-regional-identity-source-review-batch-5-2026-12-28.md).
+
+
+## Continental regional identity source review — batch 6 (classical cream-soup methods) (2026-12-28)
+
+A source-backed review covered Cream of Green Peas, Cream of Mushroom, Cream of Spinach, Cream of Tomato and Creamy Cauliflower Soup. All five align with recognized cream-soup/purée techniques: sweat aromatics/vegetables, simmer until tender, purée/strain as appropriate, and finish with cream without boiling. Mushroom uses a roux; green peas, spinach and cauliflower use purée/starch body; tomato uses a roux-thickened tomato-stock base. No changes were justified. See [Continental regional identity source review — batch 6](continental-regional-identity-source-review-batch-6-2026-12-28.md).
