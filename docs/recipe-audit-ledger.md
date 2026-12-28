@@ -1031,3 +1031,8 @@ A source-backed review covered Pani Puri, Pani Puri Masala, Chana Masala, Dahi A
 ## Validation correction — Kulfi JSON (2026-12-28)
 
 The first CI run for the Kulfi description/index update failed at cookbook time validation and index audit because the description replacement omitted a trailing JSON comma before the category field. The error was isolated to content/cookbook/data/indian/kulfi.json and did not affect other recipe records. The missing comma was restored in commit e98a52847654cf6ff9b4ebddaa53c16b88133f1c; the next full workflow must pass before the batch is considered validated.
+
+
+## Indian regional identity source review — batch 16 (mains) (2026-12-28)
+
+A source-backed review covered Matar Paneer, Aloo Gobi, Malai Kofta Curry, Chicken Curry, and Chicken Biryani. Paneer/peas tomato gravy, potato-cauliflower sabzi, fried paneer-potato koftas in creamy gravy, and yogurt-marinated chicken in onion-tomato masala all match documented home/restaurant forms. The general Chicken Biryani is correctly kept distinct from the explicitly Hyderabadi kacchi-dum recipe; its layered partially cooked rice and chicken dum method is source-supported. No recipe or index changes were justified; no images or production data changed. See [Indian regional identity source review — batch 16](indian-regional-identity-source-review-batch-16-2026-12-28.md).
