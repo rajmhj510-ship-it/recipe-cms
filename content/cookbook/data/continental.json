@@ -38,7 +38,7 @@
     "category": "Continental",
     "file": "data/continental/scrambled-eggs.json",
     "image": "/cookbook/images/continental/scrambled-eggs.jpg",
-    "description": "Eggs are gently cooked in butter over low heat and folded into soft, tender curds. Finish with chives or parsley and serve immediately with toast, sautéed mushrooms, or smoked salmon.",
+    "description": "French-style soft scrambled eggs are gently cooked in butter over low heat and folded into small, tender curds, often finished with a little cream or milk. Add chives or parsley and serve immediately with toast, sautéed mushrooms, or smoked salmon.",
     "time": "10 min",
     "difficulty": "Easy",
     "servings": "2 servings"
@@ -379,7 +379,7 @@
     "category": "Continental",
     "file": "data/continental/russian-salad.json",
     "image": "/cookbook/images/continental/russian-salad.jpg",
-    "description": "A chilled salad of diced potatoes, carrots, peas, pickles, hard-cooked eggs, and optional cooked chicken or ham, folded through a creamy mustard mayonnaise dressing. Cut the ingredients evenly for the classic balanced texture.",
+    "description": "A modern Russian/Soviet-style Olivier salad, descended from Lucien Olivier's elaborate 1860s Moscow restaurant creation. Today's home version combines diced potatoes, carrots, peas, pickles and eggs in mayonnaise, with cooked chicken or ham as an optional addition; cut everything evenly for the classic balanced texture.",
     "time": "45 min, plus chilling",
     "difficulty": "Easy",
     "servings": "4 servings"
@@ -925,11 +925,11 @@
   },
   {
     "id": 390,
-    "title": "Tomate Sauce (French Tomato Mother Sauce)",
+    "title": "French-Style Tomato Sauce (Sauce Tomate)",
     "category": "Continental",
     "file": "data/continental/tomato-sauce.json",
     "image": "/cookbook/images/continental/tomate-sauce.jpg",
-    "description": "A classic French mother sauce made by slowly cooking tomatoes with mirepoix, herbs, and stock. The finished sauce is strained or blended for a smooth texture and can be used as a base for a range of French tomato-based preparations.",
+    "description": "A lighter home-style French sauce tomate inspired by the classical French mother sauce. Tomatoes are slowly cooked with mirepoix, garlic, herbs and stock, then strained or blended smooth. Unlike Escoffier's classical mother-sauce formula, this version omits the roux and pork fat for a simpler, olive-oil-based tomato sauce.",
     "time": "1 hr 15 min",
     "difficulty": "Easy",
     "servings": "About 500–600 ml"
