@@ -183,4 +183,4 @@ FoodSafety.gov guidance says seafood and other perishable foods should be marina
 
 ## Additional catalogue naming note
 
-- **Restaurant-Style Mushroom Masala with Matar (ID 524):** The record is stored as `signature-curry-formula.json`. Its filename is generic and does not identify the recipe. Confirm the canonical slug and cuisine-index reference before renaming it; no path or index was changed in this pass.
+- **Restaurant-Style Mushroom Masala with Matar (ID 524), rechecked 2026-12-28:** The recipe title, description, ingredients, and method consistently describe a mushroom-and-pea curry; the Indian cuisine index correctly mirrors the title and points to `data/indian/signature-curry-formula.json` and `/cookbook/images/indian/signature-curry-formula.jpg`. The generic filename/image basename is stale naming, not a content mismatch. The cooking sequence is internally aligned: cook the onion-tomato masala, incorporate curd/cashew, simmer peas, then add mushrooms briefly. Keep the existing source path and image unchanged pending a deliberate slug/asset migration that updates all references together.
