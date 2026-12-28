@@ -1636,3 +1636,62 @@ Sources:
 - Government of India, Department of Food & Public Distribution, “Flavours of the Indian Food,” Mysore Pak: https://dfe.gov.in/uploads/documents/flavours_of_the_indian_food_coimbatore.pdf
 
 No recipe JSON, index, image, or image path was changed for these four reviews.
+
+## Regional technique and food-safety follow-up — Nargisi Kofta (ID 499, 2026-12-28)
+
+Compared the catalogue's egg-centred minced-meat koftas with NDTV Food's Nargisi Kofta recipes and Awadhi/Mughlai preparations.
+
+- Hard-boiled eggs wrapped completely in seasoned minced meat, browned or fried, then served in a spiced gravy are the defining Nargisi kofta form. Four eggs to 500 g mince gives a substantial but plausible meat layer.
+- The catalogue's grated onion, ginger-garlic, green chilli, coriander and warm spices are coherent seasoning; optional besan is used only if the mixture needs binding. Onion-tomato gravy with cream or yogurt is a common household/restaurant variation.
+- **Food-safety strength:** The meat coating is not assumed cooked after browning. The method finishes it in simmering gravy and explicitly checks the thickest centre for 71°C, appropriate for ground lamb/beef. The eggs are fully hard-boiled before wrapping.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- NDTV Food, “Nargisi Kofta”: https://food.ndtv.com/recipe-nargisi-kofta-217995
+- NDTV Food, “Kesari Nargisi Koftas”: https://food.ndtv.com/recipe-nargisi-koftas-1-468443
+
+## Regional technique follow-up — Neer Dosa (ID 504, 2026-12-28)
+
+Compared the catalogue's unfermented rice-only batter with Subbus Kitchen, Deliciously Indian, My Food Story and Mangalorean neer dosa methods.
+
+- Neer dosa is a Mangalorean/Udupi coastal rice crepe made from soaked raw rice, sometimes coconut, water and salt, without urad dal or fermentation. The catalogue accurately distinguishes it from fermented dosa batter.
+- Two cups rice with 3–4 cups water gives the required very thin, buttermilk-like batter; published ratios vary by rice and grinding method. Resting the batter briefly and stirring before each pour are practical because rice settles quickly.
+- Pouring onto a hot greased tawa, allowing a lacy pattern with small holes, covering briefly and not flipping are all supported methods. The 18–20-piece yield is plausible for this double-cup batch.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Subbus Kitchen, “Neer Dosa”: https://www.subbuskitchen.com/neer-dosa/
+- Deliciously Indian, “Panpolay / Neer Dosa”: https://deliciouslyindian.net/panpolay-neer-dosa/
+- My Food Story, “Neer Dosa”: https://myfoodstory.com/neer-dosa-recipe/
+
+## Technique and ratio follow-up — Pakoda (Onion Base) (ID 411, 2026-12-28)
+
+Compared the catalogue's onion pakoda with Dassana's Veg Recipes, Swasthi's Recipes, Subbus Kitchen and Sharmis Passions.
+
+- Thinly sliced onions salted briefly to draw moisture, then coated with besan, rice flour, ajwain, cumin, chilli and herbs before being dropped as loose clusters into hot oil is a recognized onion-pakoda method.
+- The 1 cup besan for two medium onions is supported by North Indian references; other South Indian versions use ½ cup besan with more rice flour. These are style and texture differences, not a demonstrated quantity error. The recipe's 3–5 tbsp water is added sparingly after onion moisture begins binding the flour.
+- The 170–175°C target and 4–5-minute batch fry are reasonable for irregular clusters; the method warns against overcrowding and browning before the centre cooks.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Dassana's Veg Recipes, “Onion Pakoda”: https://www.vegrecipesofindia.com/onion-pakoda/
+- Swasthi's Recipes, “Onion Pakoda”: https://www.indianhealthyrecipes.com/crispy-onion-pakoda-pakora-recipe/
+- Subbus Kitchen, “Onion Pakoda”: https://www.subbuskitchen.com/onion-pakoda/
+- Sharmis Passions, “Onion Pakoda”: https://www.sharmispassions.com/onion-pakoda-recipe/
+
+## Technique and regional follow-up — Palak Paneer (ID 479, 2026-12-28)
+
+Compared the catalogue's spinach puree, onion-tomato masala and paneer finish with Hebbars Kitchen, Kunal Kapur, Aarti Madan and additional North Indian palak paneer methods.
+
+- Briefly blanching 500 g spinach, shocking it in cold water, squeezing excess moisture and blending to a puree is a standard approach to preserve colour and reduce raw spinach flavour. A 1–2-minute blanch is supported by published methods.
+- 250 g paneer for 500 g fresh spinach is a common home-style ratio. Onion-tomato gravy, ginger, garlic, green chilli, cumin and garam masala are familiar variants; some restaurant recipes use much less onion/tomato to emphasize spinach, so this catalogue's richer masala is a style choice.
+- The method accounts for the separate masala oil, optional paneer sauté fat and finishing butter/ghee. Gentle finishing with cream or yogurt and avoiding a hard boil are sensible controls.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Hebbars Kitchen, “Palak Paneer”: https://hebbarskitchen.com/palak-paneer-recipe/
+- Chef Kunal Kapur, “Palak Paneer”: https://www.youtube.com/watch?v=vCDy7vjbz_M
+- Aarti Madan, “Palak Paneer”: https://aartimadan.com/palak-paneer/
+- Farmah's, “Palak Paneer”: https://indiensupermarkt.com/palak-paneer/
+
+No recipe JSON, index, image, or image path was changed for these four reviews.
