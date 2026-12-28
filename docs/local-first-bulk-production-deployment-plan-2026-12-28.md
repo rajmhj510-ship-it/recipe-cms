@@ -14,13 +14,16 @@ This supersedes earlier deployment notes that suggested retrying a Vercel deploy
 
 ## Source and CI checkpoint
 
-- Catalogue source-backed regional identity review: 365/365 existing recipes across 15 cuisine groups.
-- Focused recipe JSON/ingredient-formatting consistency audit: 365/365.
-- Cookbook validation and index/editorial audits: passed in GitHub Actions.
-- The earlier full quality workflow #3482 passed on `1e8fdbfe7e068c6998fa4784cdae8f52c4bc1177`. The latest application/test code commit `4aba25193cea34c2465f3369436d4b657a7ab309` passed [Project quality checks #3485](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52260617083).
-- All 36 substantive steps in run #3485 passed, including strict guarded-manifest validation, dependency audit, auth/security tests, Prisma generation and CI migrations, importer/timing tests, duplicate/source-identity checks, image audit, JSON/image validation, index/ID/cuisine audit, editorial audit, lint, typecheck, Next.js production build and social-image smoke test.
-- The user's earlier local production build on `0a1cd1554cb94a9289b21cd64c6371489e228192` passed. The user should pull current main and repeat local validation before any release.
-- Current main includes the guarded manifest-driven production content-sync runner and test. This runner has not been used against production.
+- Current main at the latest readiness review: `a0477aa999b784fa02cc011a390862954d207084`; the release checkpoint documentation was subsequently reconciled in commit `2fc6019d4edf1806e2c38f7985e2498dd456a5de`.
+- Latest full GitHub quality workflow: [#3511](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52271639915), completed successfully for the current application commit. Workflow #3509 also validated the admin source-identity quality check.
+- The catalogue contains 365 recipe JSON records across 15 cuisine indexes. Cookbook validation, index/source-ID/cuisine reconciliation, editorial completeness, image audits, lint, typecheck and production build pass in GitHub Actions.
+- Audit ledger reconciliation confirms 365 checked entries, zero unchecked entries and zero filename mismatches. Duplicate basenames are valid only when their cuisine paths differ; use stable source IDs for production identity.
+- The user's last reported local production build was on older commit `0a1cd1554cb94a9289b21cd64c6371489e228192`. Current main still requires local validation in `~/Projects/recipe-cms`.
+- The production database currently has 365 recipes and 365 distinct, non-null GitHub source IDs, with zero unlinked records in the latest read-only aggregate check.
+- The earlier full production content-sync plan is stale. Nine Indian rows have since been reviewed as a subset, and the full comparison must be regenerated to include current scalar fields plus ingredient and instruction sections.
+- Kadai Mushroom (source ID 527) has a material method divergence; Churros (source ID 2001) has distinct dough-method variants. Both remain held for editorial identity decisions, not automatic sync.
+- The guarded manifest-driven sync runner exists and is tested, but no production manifest has been approved or applied. Production import remains disabled.
+- See [the current release-readiness checkpoint](release-readiness-checkpoint-2026-12-28.md) and [the detailed source-to-database drift audit](production-source-to-database-drift-audit-2026-12-28.md) for the authoritative outstanding gates.
 
 ## Local validation sequence
 
