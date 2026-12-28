@@ -1550,3 +1550,6 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 - **Indian ID 495 Chicken 65 source check (2026-12-28):** Compared yogurt/egg-white marinade, rice/corn flour coating, deep-frying and garlic/chilli/curry-leaf tempering with Your Food Lab, Sanjeev Kapoor, Pankaj Bhadouria and Sailu's Kitchen. 74°C poultry endpoint and refrigerated marination retained; no recipe or image change.
 - **Indian ID 490 Chicken Vindaloo regional check (2026-12-28):** Compared vinegar-led chilli/garlic/spice paste and Goan adaptations with historical, culinary and UOU references. Recipe correctly labels chicken as a Goan-inspired adaptation and onion-tomato/coconut as home-style variations; no recipe or image change.
+
+
+- **CI verification (2026-12-28):** GitHub Actions run [#3494](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52262969662) completed successfully for the recipe-code commit containing the Baingan Bharta roasting safety correction. Subsequent work in this continuation has been documentation-only; no recipe JSON changes since that validated recipe commit.
