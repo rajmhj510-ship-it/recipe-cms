@@ -1076,3 +1076,8 @@ A source-backed review covered Suji Halwa, Churma Ladoo, Rava Coconut Laddu, Por
 ## Indian regional identity source review — batch 24 (2026-12-28)
 
 A source-backed review covered Tandoori Chicken (Two-Stage Marinade), Fish Curry, Special Masala Fish Curry, Dosa and Bhature. Tandoori Chicken's ¾ tsp second-marinade/¼ tsp finishing chaat-masala quantities are now explicit. Fish Curry remains a broadly described home-style coconut-milk/tomato variant rather than a single regional canonical recipe. Special Masala Fish Curry is now identified as Bengali-inspired based on its mustard oil, panch-phoron-like five-seed tempering, poppy paste and fried-fish method; the Indian index was synchronized. Dosa and Bhature align with documented South Indian fermentation and Punjabi leavened-bread methods. No images or production data changed. See [Indian regional identity source review — batch 24](indian-regional-identity-source-review-batch-24-2026-12-28.md).
+
+
+## Indian regional identity source review — batch 25 (2026-12-28)
+
+A source-backed review covered Aloo Paratha, Puri Bhaji, Curd Rice, Tomato Rice and Lemon Rice. Curd Rice now specifies Ponni/short-medium grain as preferred, with basmati as a substitute. Tomato Rice's description now distinguishes its richer restaurant-style basmati pulao method from traditional South Indian thakkali sadam, and the index was synchronized. Lemon Rice water is specified by rice variety (about 1½ cups for aged basmati, up to 2 cups for Sona Masoori). Aloo Paratha and Puri Bhaji align with North Indian breakfast forms. No images or production data changed. See [Indian regional identity source review — batch 25](indian-regional-identity-source-review-batch-25-2026-12-28.md).
