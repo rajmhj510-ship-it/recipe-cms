@@ -452,3 +452,23 @@ Sources:
 - Nigella Lawson, “Kerala Fish Curry”: https://www.nigella.com/recipes/kerala-fish-curry
 - Onmanorama, Chef Aswini Geetha Gopalakrishnan, “Tamarind-coconut fish curry”: https://www.onmanorama.com/food/recipe/2019/02/28/tamarind-coconut-fish-curry-recipe.amp.html
 - FDA, “Safe Food Handling”: https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling
+
+
+## Regional identity follow-up — Chicken Vindaloo (ID 490, 2026-12-28)
+
+Compared the catalogue's chicken adaptation with Maunika Gowardhan's Goan Pork Vindaloo, Archana's Kitchen's Goan Chicken Vindaloo, ItsGoa's chicken and pork versions, the Goan Association of Victoria recipe book, and America's Test Kitchen's history/technique overview.
+
+- The defining vindaloo profile is present: vinegar-led acidity, dried red chillies, garlic, ginger, cumin, pepper and warm whole spices. The vinegar marinade is refrigerated, and the chicken is simmered until the thickest pieces reach 74°C.
+- The recipe is explicitly titled “Chicken Vindaloo (Goan-Style)” and its description accurately calls it a Goan-inspired adaptation of the pork vindaloo tradition. This is important: chicken versions are adaptations, while pork remains the historically rooted form. The wording does not falsely claim to be the original pork preparation.
+- Onion and tomato appear in several documented Goan chicken adaptations, including recipes published by Archana's Kitchen and ItsGoa. Other traditional pork versions rely more heavily on the vinegar-spice paste and may use little or no tomato. The optional coconut is a house variation, not a defining vindaloo ingredient.
+- The catalogue's masala roasts the dried chillies and spices before grinding with tomato, optional coconut and water. This is a different but documented contemporary home-style sequence; it does not undermine the dish's vinegar/chilli/garlic identity. The 2–3 hour marinade is shorter than some pork preparations but reasonable for chicken pieces.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe identity and image; do not relabel it as canonical pork vindaloo or silently remove the onion/tomato adaptation.
+
+Sources:
+- Maunika Gowardhan, “Goan Pork Vindaloo”: https://maunikagowardhan.co.uk/cook-in-a-curry/curry-trail-of-a-goan-pork-vindaloo/
+- Archana's Kitchen, “Goan Chicken Vindaloo”: https://www.archanaskitchen.com/recipe/goan-chicken-vindaloo-recipe
+- ItsGoa, “Goan Chicken Vindaloo”: https://itsgoa.com/food/goan-chicken-vindaloo-greatcurryrecipes
+- Goan Association of Victoria, “Goan Cooking Recipe Book,” Pork Vindalho: https://www.goav.org.au/documents/Goan%20Cooking%20Recipe%20Book-%202010.pdf
+- America's Test Kitchen, “The Original Vindaloo”: https://www.americastestkitchen.com/articles/2188-the-original-vindaloo
+
+No recipe JSON, index, image, or image path was changed.
