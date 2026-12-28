@@ -1527,3 +1527,7 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 
 - **Indian ID 478 Matar Paneer source check (2026-12-28):** Compared onion-tomato gravy, peas cooking, optional paneer sauté, late paneer addition and cream/yogurt finish with Kunal Kapur, Your Food Lab, Swasthi's Recipes and Binjal's Veg Kitchen. Variations in cashew/besan and paneer handling are normal; no recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
+
+
+- **Indian ID 409 Aloo Chaat source check (2026-12-28):** Compared parboiled-and-pan-fried potato method, chaat spices, chutney/yogurt toppings and immediate assembly with Dassana's Veg Recipes, Hebbars Kitchen, Sanjeev Kapoor, NDTV and Maneet Chauhan. Boiled-then-fried and raw-fried potatoes are both established variants; no recipe or image change.
+- **Indian ID 434 Bengali-Style Chenna Rasgulla (Angoor) source check (2026-12-28):** Compared fresh moist chenna, draining/kneading, crack-free small balls, steady-boil syrup cooking and refrigeration with peer-reviewed rasgulla research and dairy technology references. Portion and cooking ranges are supported; Bengali-style framing appropriately acknowledges Odisha's parallel heritage. No recipe or image change.
