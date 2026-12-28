@@ -1813,3 +1813,64 @@ Sources:
 - Spice Up The Curry, “Maharashtrian Poori Bhaji”: https://www.spiceupthecurry.com/poori-bhaji-recipe/
 
 No recipe JSON, index, image, or image path was changed for these four reviews.
+
+## Technique follow-up — Puri (Deep-Fried Bread) (ID 403, 2026-12-28)
+
+Compared the catalogue's whole-wheat puri dough and frying method with Swasthi's Recipes, Piping Pot Curry, Prima Flour, Sang's Kitchen and traditional Indian puri methods.
+
+- Whole-wheat atta, a small optional amount of semolina, salt, a little oil/ghee and water added gradually to a firm dough are standard puri ingredients. The catalogue's ¾ cup water for 2 cups/250 g flour is within published ranges; the method correctly says to stop when the dough is firm and non-sticky rather than forcing all the water in.
+- Rolling evenly, using oil rather than loose flour on the rolling surface, frying around 175–180°C and pressing gently to puff are supported methods. The 20-piece yield and 4–5-inch size are plausible.
+- Resting 15–20 minutes is somewhat longer than some puri specialists recommend for maximum puff, but other recipes rest dough 10–30 minutes. It is not a clear defect.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Swasthi's Recipes, “Poori Recipe”: https://www.indianhealthyrecipes.com/poori-recipe-puri-recipe/
+- Piping Pot Curry, “Poori Recipe”: https://pipingpotcurry.com/wprm_print/puri-recipe-how-to-make-poori
+- Prima Flour, “Poori”: https://www.primaflour.com/recipes/poori/
+- Sang's Kitchen, “Poori Recipe”: https://sangskitchen.com/poori-recipe/
+
+## Regional technique follow-up — Ragi Mudde (ID 500, 2026-12-28)
+
+Compared the catalogue's finger-millet dough balls with FSSAI's Eat Right India Thali recipe, TNAU's ragi information, Dassana's Veg Recipes and Kannamma Cooks.
+
+- One cup ragi flour to about two cups water is a directly documented Karnataka-style ratio. Salt and a little ghee are optional; the dough is cooked until cohesive and thoroughly done, then shaped while hot with wet hands.
+- The catalogue's optional brief dry-roast is a household technique variation. Its gradual flour addition and continuous stirring prevent lumps; the covered 5–7-minute finish is consistent with methods that cook the flour thoroughly before shaping.
+- The description correctly identifies Karnataka as the staple region and mentions saaru/bassaru as traditional accompaniments. Serving hot is important because the mudde firms as it cools.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- FSSAI, “Eat Right India Thali — Special Millet Recipe of Karnataka: Ragi Mudde”: https://fssai.gov.in/docs/knowledge-hub/books/Eat-Right-India-Thali-English.pdf
+- Tamil Nadu Agricultural University, “Ragi Mudde”: https://www.agritech.tnau.ac.in/expert_system/ragi/postharvest.html
+- Dassana's Veg Recipes, “Ragi Mudde”: https://www.vegrecipesofindia.com/ragi-mudde/
+- Kannamma Cooks, “Ragi Mudde / Ragi Kali”: https://www.kannammacooks.com/ragi-mudde-ragi-kali-recipe/
+
+## Technique and dairy-storage follow-up — Raita (ID 461, 2026-12-28)
+
+Compared the catalogue's cucumber-herb yogurt raita with Dassana's Veg Recipes, Subbus Kitchen, Nicky's Kitchen Sanctuary and Indiaphile.
+
+- Thick unsweetened yogurt, deseeded cucumber, mint/coriander, roasted cumin and salt are a standard cucumber-raita base. Onion, tomato and green chilli are optional household variations.
+- Whisking the yogurt smooth, draining/deseeding watery cucumber, folding herbs through and chilling before service are supported techniques. The optional water/milk loosens the yogurt without changing the recipe's identity.
+- The 1–2-day refrigerated leftover guidance is conservative. Raita is a fresh dairy preparation and should remain chilled; the recipe does not imply room-temperature holding.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Dassana's Veg Recipes, “Cucumber Raita”: https://www.vegrecipesofindia.com/cucumber-raita-recipe/
+- Subbus Kitchen, “Cucumber Raita”: https://www.subbuskitchen.com/cucumber-raita-recipe-cucumber-yogurt-dip/
+- Nicky's Kitchen Sanctuary, “Raita”: https://www.kitchensanctuary.com/raita/
+- Indiaphile, “Cucumber Raita”: https://indiaphile.info/cucumber-raita/
+
+## Food-safety and regional technique follow-up — Rajma Masala (ID 469, 2026-12-28)
+
+Compared the catalogue's North Indian kidney-bean curry with Health Canada's dry red-kidney-bean guidance, Hong Kong Centre for Food Safety, USDA/food-safety references and North Indian rajma methods.
+
+- Soaking, discarding soak water, cooking beans fully until creamy, then simmering them in onion-tomato masala is consistent with rajma-chawal methods. The 1½ cups dried beans for four servings is plausible.
+- **Food-safety strength:** The stovetop method requires a vigorous rolling boil for at least 10 minutes before simmering, warns against low-temperature slow cookers, and calls for completely tender beans. This addresses phytohaemagglutinin (lectin) risk in undercooked red kidney beans.
+- The recipe's high-altitude note directs cooks to use a pressure cooker where water boils below 100°C rather than relying on a lower-temperature stovetop simmer. This is a particularly important precaution at elevated locations.
+- The pressure-cooker method follows the appliance instructions and uses full tenderness as the endpoint. No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Health Canada, “Lectins in Dry Legumes”: https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html
+- Hong Kong Centre for Food Safety, “Phytohaemagglutinin Poisoning”: https://www.cfs.gov.hk/english/multimedia/multimedia_pub/files/FSF208_2023_11_15.pdf
+- Utah State University Extension, “Killer Kidney Beans”: https://extension.usu.edu/nutrition/research/killer-kidney-beans
+
+No recipe JSON, index, image, or image path was changed for these four reviews.
