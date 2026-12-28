@@ -1449,3 +1449,6 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 
 - **Indian ID 419 Chicken Tikka source check (2026-12-28):** Compared boneless thigh pieces, yogurt/hung-curd marinade, ginger-garlic, Kashmiri chilli, mustard oil, kasuri methi, skewering and high-heat cooking with Pankaj Bhadouria, Mrs Balbir Singh and Maunika Gowardhan references. Two-stage marinade is a valid variation; refrigerated marination and the measured 74°C/165°F endpoint are sound. No recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
+
+
+- **Indian ID 486 Chicken Tikka Masala source check (2026-12-28):** Confirmed the separate yogurt-marinated, charred chicken tikka plus tomato-onion cream gravy structure against Chef Sanjyot Keer, Andy Cooks, Swasthi's Recipes and Great British Chefs. The fully cooked 74°C chicken is added near the end and simmered briefly; ingredient alternatives are consistently accounted for. No recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
