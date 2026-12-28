@@ -1473,3 +1473,6 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 
 - **Indian ID 496 Fish Curry source check (2026-12-28):** Compared the general coconut-milk fish curry with Kerala Tourism, Kannamma Cooks, Nigella Lawson and Onmanorama. The technique is coherent and 63°C is the finfish endpoint; regional Kerala/Malabar variants more often include coconut oil, curry leaves and kodampuli/tamarind. Since the catalogue correctly uses a broad “Indian-style” label rather than claiming a specific region, retained as a general house-style curry. No recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
+
+
+- **Indian ID 490 Chicken Vindaloo regional identity check (2026-12-28):** Confirmed the vinegar/chilli/garlic/ginger/whole-spice profile against Maunika Gowardhan and Goan references. Kept the “Goan-style” adaptation wording: chicken is an adaptation of the historically pork-based dish; onion/tomato appear in documented chicken variants and optional coconut remains a house variation. 74°C chicken endpoint and refrigerated marination are explicit. No recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
