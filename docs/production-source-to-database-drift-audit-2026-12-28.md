@@ -434,7 +434,7 @@ No source JSON, production data, images, or other assets were changed in this ba
 
 ## Complete changed-record inventory from the supplied sync-plan output (2026-12-28)
 
-A fresh line-by-line inventory of the user's complete 42,629-byte pasted sync-plan output identified 11 records in its `changes` array: 10 records with one or more differences and one unchanged record (Chicken Thenthuk, source ID 208). The excerpt starts inside the first record, so Churros' production database ID is not recoverable from this copy; its source ID is 2001 and its exact source path is `content/cookbook/data/spanish/churros.json`. The remaining ten records and their IDs are visible in full.
+A fresh line-by-line inventory of the user's complete 42,629-byte pasted sync-plan output identified 11 records in its `changes` array: 10 records with one or more differences and one unchanged record (Chicken Thenthuk, source ID 208). The excerpt starts inside the first record, so Churros' production database ID was not visible in the pasted copy; a separate read-only production lookup later confirmed database row 776, source ID 2001, and exact source path `content/cookbook/data/spanish/churros.json`. The remaining ten records and their IDs are visible in full.
 
 | Source ID | Recipe | Fields reported as different |
 | ---: | --- | --- |
@@ -454,7 +454,7 @@ The 10 changed records account for 28 field-level differences in the pasted outp
 
 ### Churros identity clarification
 
-The source-side identity is confirmed: source ID 2001, Spanish cuisine index, `data/spanish/churros.json`. Only the production database row ID is absent because the pasted terminal output begins midway through the first record. The method divergence remains unresolved and is not eligible for automatic synchronization.
+The source-side identity is confirmed: source ID 2001, Spanish cuisine index, `data/spanish/churros.json`. The production row was independently resolved by a read-only query: database ID 776, source ID 2001, title `Churros`. The method divergence remains unresolved and is not eligible for automatic synchronization.
 
 ### Completion boundary
 
@@ -497,3 +497,8 @@ The implementation at `scripts/plan-cookbook-content-sync.mjs` was opened and re
 - The focused test covers exact-ID matching, differences in ingredient and instruction sections, serving-yield conversion, unchanged records, missing/unlinked rows, duplicate IDs, slug candidates, identity conflicts and excluded image/featured fields.
 
 This implementation review supports the safety and scope statements for the full comparison. It does not replace CI execution; the current code commit's latest successful quality workflow is recorded earlier in the project status, while the commits in this audit section are documentation-only and the workflow ignores Markdown-only changes.
+
+
+### Churros production row identity resolved (read-only)
+
+A separate SELECT-only query against the production `main` branch returned exactly one row for `githubId = 2001`: database ID `776`, `githubId` `2001`, title `Churros`. This resolves the missing identifier from the truncated terminal excerpt without relying on slug or title matching. No data was changed.
