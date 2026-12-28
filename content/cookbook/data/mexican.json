@@ -5,7 +5,7 @@
     "category": "Mexican",
     "file": "data/mexican/chimichanga.json",
     "image": "/cookbook/images/mexican/chimichanga.jpg",
-    "description": "Large flour tortillas are filled with seasoned cooked chicken or beef, sautéed peppers and onions, and cheese, then folded into secure parcels and fried until crisp and golden. Serve with guacamole, crema, salsa, and lime.",
+    "description": "A Southwestern/Tex-Mex-style deep-fried burrito made by filling a large flour tortilla with seasoned cooked meat, peppers, onions and cheese, then folding it into a sealed parcel and frying until crisp. Chimichanga origin stories are disputed, but the dish is strongly associated with Arizona and the U.S. Southwest rather than traditional Mexican regional cooking.",
     "time": "45 min",
     "difficulty": "Medium",
     "servings": "4 servings (1 chimichanga per serving)"
@@ -181,10 +181,10 @@
     "category": "Mexican",
     "file": "data/mexican/chicken-quesadillas.json",
     "image": "/cookbook/images/mexican/chicken-quesadillas.jpg",
-    "description": "Seasoned chicken, sautéed peppers and onions, and melting cheese are folded inside flour tortillas and toasted until crisp and golden. Cut into wedges and serve with salsa, guacamole, crema, and lime.",
+    "description": "A Northern Mexican/Tex-Mex-inspired restaurant-style chicken quesadilla: seasoned chicken, sautéed peppers and onions, and melting cheese are folded inside large flour tortillas and toasted until crisp. Corn-tortilla quesadillas with Oaxaca cheese are common in central Mexico; this flour-tortilla version is a convenient home adaptation.",
     "time": "40 min",
     "difficulty": "Easy",
-    "servings": "2–4 servings (4 quesadillas)"
+    "servings": "4 servings (4 quesadillas)"
   },
   {
     "id": 618,
