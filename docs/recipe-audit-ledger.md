@@ -1299,3 +1299,8 @@ A source-backed review covered Pan-Seared Seabass with Lemon Butter Sauce, Butte
 ## Continental regional identity source review — batch 15 (poached dishes and French potato preparations) (2026-12-28)
 
 A source-backed review covered Poached Eggs, Poached Fish Florentine, Pomme Purée, Potage Parmentier and Potato Croquettes. Poached Fish Florentine now clarifies that à la Florentine is a French spinach preparation term, not necessarily a Florence origin. Pomme Purée and Potage Parmentier follow classical French methods; potato croquettes are correctly treated as a flexible international preparation. Poached Eggs is a general technique with appropriate food-safety guidance. No other changes were justified. See [Continental regional identity source review — batch 15](continental-regional-identity-source-review-batch-15-2026-12-28.md).
+
+
+## Continental regional identity source review — batch 16 (Vichyssoise and prawn classics) (2026-12-28)
+
+A source-backed review covered Potato Egg Salad, Vichyssoise, Prawn Bisque, Prawn Cocktail and Roasted White Fish with Orange-Ginger Butter Sauce. Vichyssoise is now identified as Louis Diat's 1917 New York/Ritz-Carlton creation inspired by French potato-leek soup. Prawn Bisque is qualified as a modern French-style roux-thickened version. Prawn Cocktail is identified as the British Marie Rose version that evolved from American seafood cocktail. Potato Egg Salad and orange-ginger fish remain accurately generic/contemporary. No images or production data changed. See [Continental regional identity source review — batch 16](continental-regional-identity-source-review-batch-16-2026-12-28.md).
