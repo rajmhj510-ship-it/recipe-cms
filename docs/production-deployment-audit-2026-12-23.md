@@ -158,3 +158,12 @@ The inspection also found historical ledger irregularities that should be unders
 These facts establish duplicate historical entries and one orphaned historical migration name; they do not establish why those rows were recorded. Do not delete or edit rows in _prisma_migrations, recreate migrations, or use migrate resolve as a cleanup shortcut. No production schema or ledger writes were made during this inspection.
 
 **Release gate:** before a future production deployment that introduces a new migration, run npx prisma migrate status from the user's validated local checkout against the intended production connection and capture the exact result. If Prisma reports failed, divergent, or unapplied history, stop and review the migration history with the user before deploying. The current audit has not established a migration failure, and this historical anomaly alone is not evidence that the schema is incorrect.
+
+
+## Current Vercel alias recheck (2026-12-28)
+
+A read-only Vercel API inspection confirmed that `rcms26.vercel.app` still resolves to deployment `dpl_EDowJjfv4tnc8UG2nvA8zJJ9qiH9`. The deployment is READY and targets production, but its Git source is main commit `a0998a93af6094f800e05f20ca92aa75adace699`, which predates the current validated source/test commit `28af2aa5c5fa866f8a53ea1fba5554ccf3b00506`.
+
+Recent deployment records for commits `0827d424666f2f36978bf9f0124a3d9522d4fecb` and `6aed15da3a32e4542d53290b5e55008d577a3553` are CANCELED and do not own the production alias. No current main deployment was created, no alias was assigned, and no production deployment was triggered by this audit.
+
+**Release gate remains unchanged:** the final consolidated deployment requires the user's explicit authorization after pulling and validating current main locally. Keep cookbook import disabled and do not combine a code-only deployment with a production recipe-content sync.
