@@ -1154,3 +1154,8 @@ A source-backed review covered Homemade Chinese Noodles with Stir-Fried Vegetabl
 ## Chinese regional identity source review — batch 8 (restaurant salads, soups and Sichuan potato) (2026-12-28)
 
 A source-backed review covered Chinese Chicken Salad, Honey Glazed Mushrooms, Hot and Sour Soup, Vegetarian/Vegan Hot and Sour Soup and Sichuan Sour-Spicy Potato Strips. Chinese Chicken Salad is now identified as a California-origin Chinese-American restaurant salad popularized by Madame Wu; creamy mayo/yogurt is a modern variation. Honey Glazed Mushrooms is qualified as a modern restaurant-style dish. Both hot-and-sour soups are labelled as Chinese restaurant-style, with the vegan recipe explicitly a plant-based adaptation. Sichuan potato serving suggestions now pair it with rice and Sichuan/Chinese mains, not Hakka noodles/Indo-Chinese dishes. No images or production data changed. See [Chinese regional identity source review — batch 8](chinese-regional-identity-source-review-batch-8-2026-12-28.md).
+
+
+## Chinese regional identity source review — batch 9 (completion) (2026-12-28)
+
+The final Chinese source-review batch covered Soft Fried Chicken with Hot Bean Sauce and Vegetable Manchurian. The doubanjiang chicken description now identifies it as a Sichuan-inspired home/restaurant preparation and its chicken quantity increased from 500 g to 600 g for 4 servings. Vegetable Manchurian is explicitly identified as an Indo-Chinese creation, not a Chinese regional dish. This completes the source-backed regional identity pass across all 42 Chinese-directory recipes (9 documented batches). No images or production data changed. See [Chinese regional identity source review — batch 9](chinese-regional-identity-source-review-batch-9-2026-12-28.md).
