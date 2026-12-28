@@ -1254,3 +1254,8 @@ A source-backed review covered Classic French Toast, Classic Hamburger, Club San
 ## Continental regional identity source review — batch 6 (classical cream-soup methods) (2026-12-28)
 
 A source-backed review covered Cream of Green Peas, Cream of Mushroom, Cream of Spinach, Cream of Tomato and Creamy Cauliflower Soup. All five align with recognized cream-soup/purée techniques: sweat aromatics/vegetables, simmer until tender, purée/strain as appropriate, and finish with cream without boiling. Mushroom uses a roux; green peas, spinach and cauliflower use purée/starch body; tomato uses a roux-thickened tomato-stock base. No changes were justified. See [Continental regional identity source review — batch 6](continental-regional-identity-source-review-batch-6-2026-12-28.md).
+
+
+## Continental regional identity source review — batch 7 (American brunch, British fish fingers and French sauce) (2026-12-28)
+
+A source-backed review covered Crispy Chicken Strips with Garlic-Herb Aioli, Egg Mayonnaise, Eggs Benedict, Espagnole Sauce and Fish Fingers. Chicken strips are now identified as American buttermilk fried chicken, and the egg-yolk sauce as a modern aioli-style mayonnaise. Eggs Benedict is identified as an American/New York brunch dish with disputed origin stories. Fish Fingers is identified as a British-style product reference launched in the UK in 1955, while clarifying that the recipe is a fresh-fish home version. Egg mayonnaise and Espagnole remain source-consistent. No images or production data changed. See [Continental regional identity source review — batch 7](continental-regional-identity-source-review-batch-7-2026-12-28.md).
