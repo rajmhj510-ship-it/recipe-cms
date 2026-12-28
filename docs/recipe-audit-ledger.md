@@ -1491,3 +1491,6 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 
 - **Indian ID 422 Reshmi Kabab source check (2026-12-28):** Compared the two-stage lemon/salt and yogurt/cream/cashew marinades, mild spice profile and tandoor/oven/stovetop cooking with Smita Deo, Salma the Chef, Awesome Cuisine and poultry technology material. The 74°C endpoint and refrigerated marination are sound. No recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
+
+
+- **Indian ID 498 Kashmiri Rogan Josh (Pandit Style) regional identity check (2026-12-28):** Confirmed mustard oil, yogurt, Kashmiri chilli, fennel, dry ginger and hing with FSSAI and regional references; onion, garlic and tomato are intentionally absent in the Pandit tradition. The gradual yogurt incorporation and fluid slow-braised gravy are coherent. No recipe or image change. Preserve this explicit regional distinction from Muslim/restaurant styles. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
