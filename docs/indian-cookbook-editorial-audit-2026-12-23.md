@@ -627,3 +627,17 @@ Sources:
 - Hawkins Cookers, “Traditional South Indian Dosa”: https://www.hawkinscookers.com/Cookbooks/NSDosaTavaIM_English.pdf
 
 No recipe JSON, index, image, or image path was changed.
+
+
+## Food-safety correction — Idli and Dosa batter (IDs 501 and 506, 2026-12-28)
+
+A review against the BC Centre for Disease Control / Public Health Ontario fermented-food guidance identified an important control missing from the catalogue's soaking instructions. The guidance says rice and black gram should be soaked in potable water at 4°C or below; if soaking at room temperature, the soak must be limited to a maximum of four hours. The previous Idli recipe specified a six-hour rice soak without refrigeration, and the Dosa recipe allowed 4–6 hours or overnight without temperature control.
+
+Both recipes now explicitly require refrigeration at 4°C or below for any soak longer than four hours, with a four-hour maximum for room-temperature soaking. The Idli recipe now adds salt before fermentation, aligning with the guidance's stated fermentation control; its prior climate-dependent instruction could direct salt to be added after fermentation in warm climates. The Idli steaming step now includes the guidance's minimum internal cooking control of 74°C for at least 15 seconds. The Dosa cooking step also explicitly requires the cooked dosa to reach 74°C for 15 seconds.
+
+Both recipes now add a food-safety tip to use potable water and clean, sanitized equipment, refrigerate fermented batter promptly if not cooked within 24 hours, hold at 4°C or below, and use within 5–7 days. These changes do not alter the rice/dal ratios, flavour profile, expected yield, or images.
+
+Primary source:
+- BC Centre for Disease Control / Public Health Ontario, *Safety of Fermented Foods — Section 3.4 Dosa & Idli* (updated December 2024), especially pages 5, 7–9: https://www.bccdc.ca/resource-gallery/Documents/Educational%20Materials/EH/FPS/Food/Fermented/Fermented%20Foods%20Guideline%20-%203.4%20Dosa%20and%20Idli.pdf
+
+The two recipe JSON files were updated; their index entries, images and image paths were not changed.
