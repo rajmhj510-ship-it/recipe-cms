@@ -1455,3 +1455,6 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 
 - **Indian ID 489 Chicken Biryani source check (2026-12-28):** Identified the method as pakki-style dum biryani (partly cooked chicken and separately parboiled rice layered and finished under seal), distinct from kacchi biryani. Compared the rice preparation, fried onion/herb/saffron layers, sealed dum and final temperature check with Your Food Lab, Swasthi's Recipes, Ministry of Curry and hospitality literature. The 74°C/165°F chicken endpoint and conditional rice-tenderness check are explicit. No recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
+
+
+- **Indian ID 485 Chicken Curry source check (2026-12-28):** Compared bone-in yogurt-marinated curry and onion-tomato masala sequence with Sanjeev Kapoor, Swasthi's Recipes, Khin's Kitchen and BBC Radio Scotland references. Duplicate spice use is intentional across the separate marinade/base sections; chicken is simmered until the thickest pieces reach 74°C rather than relying on a fixed time. No recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
