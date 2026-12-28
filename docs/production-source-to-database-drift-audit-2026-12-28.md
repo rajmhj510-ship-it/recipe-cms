@@ -256,6 +256,30 @@ The complete 39-row review-candidate set is below. Production values are not aut
 
 Do not coerce piece, roll, dosa, flatbread, or sauce yields into numeric serving counts. Keep numeric servings distinct from descriptive yield labels. Review the 39 semantic differences before any data write; do not infer or overwrite a yield solely from ingredient quantities.
 
+## Remaining cuisine yield-candidate review
+
+The remaining Chinese, Continental, Mexican, Thai, Vietnamese and American candidates were checked against their complete source JSON records.
+
+| Source ID | Recipe | Source JSON evidence | Assessment |
+| ---: | --- | --- | --- |
+| 214 | Chicken Fried Rice | 450 g chicken and 3 cups cooked rice; source yield 3 servings. | Production's 3–4 versus source 3 is a small range difference. Keep the source label as the review reference. |
+| 320 | Meatballs with Tomato Sauce | 600 g ground beef or beef/pork mix; source yield 4 servings. | Production's 4–6 versus source 4 is a range mismatch. Review the portion convention before synchronization. |
+| 392 | Mayonnaise | 150 ml neutral oil plus a pasteurized egg yolk; source yield about 180 ml. | Production's about 150 ml versus source about 180 ml is a volume difference. The source estimate includes the emulsified yolk and other ingredients; do not replace it with the oil volume alone. |
+| 617 | Chicken Quesadillas | Four large tortillas and 4 assembled quesadillas; source yield 4 servings (4 quesadillas). | Production's 2–4 servings is broader than the source. Preserve the explicit four-quesadilla count in any display or sync review. |
+| 814 | Gai Thod (Thai Fried Chicken) | 1 kg chicken; source yield 4 servings. | Production's 4–6 versus source 4 is a range difference; no source quantity or method contradiction was identified. |
+| 807 | Tom Kha Gai | Source yield 4 starter portions; 300 g chicken with 600 ml stock and 400 ml coconut milk. | Production's 4 servings loses the starter-portion context. Preserve “4 starter portions.” |
+| 805 | Tom Yum Gai | Source yield 4 starter portions; 200–250 g chicken with 500 ml stock and 250 ml water. The description explicitly says coconut milk is not used in this version. | A method step incorrectly mentioned coconut milk although the ingredients offered only evaporated milk for the optional creamy variation. Corrected the step to mention only listed evaporated milk; the description and ingredient list remain unchanged. |
+| 1403 | Vietnamese Fresh Spring Rolls (Gỏi Cuốn) | Eight rice-paper wrappers and eight shrimp; source yield 8 rolls. | Production's “8 servings” loses the unit and should not be interpreted as eight full meal portions. Preserve “8 rolls.” |
+| 1401 | Baked Macaroni and Cheese | 400 g pasta and the listed cheese sauce; source yield 4–6 servings. | Production and source both say 4–6 servings; no yield drift remains for this candidate. |
+
+### Confirmed Thai recipe correction
+
+In `content/cookbook/data/thai/tom-yam-kai.json`, the optional Tom Yum Nam Khon step said “evaporated milk or coconut milk,” although the ingredient list includes evaporated milk only and the recipe description explicitly distinguishes this version from coconut-milk soups. The step now refers only to evaporated milk. No ingredient, quantity, yield, image, or other method step was changed.
+
+Correction commit: `d67dbc9f8ea8e35dc6b98318a00b26b740340d1b`.
+
+No production database records were changed in this review.
+
 ### Twelve alternate image paths
 
 Twelve production `image` paths differ from their source-index paths. For every one of the 12 pairs:
