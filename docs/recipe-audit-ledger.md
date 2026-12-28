@@ -1464,3 +1464,6 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 
 - **Indian ID 480 Paneer Butter Masala source check (2026-12-28):** Compared the tomato-cashew butter/cream gravy, blended/strained texture, paneer handling and kasuri methi finish with Your Food Lab, Chef Neha Deepak Shah, Dassana's Veg Recipes and Sandhya's Kitchen. The current method is coherent; optional paneer sauté and hot-water softening cover common preparation variations. No recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
+
+
+- **Indian ID 479 Palak Paneer source check (2026-12-28):** Compared brief spinach blanch/ice bath, onion-tomato masala, paneer handling and short final simmer with Pankaj Bhadouria, Ranveer Brar, Dassana's Veg Recipes and Swasthi's Recipes. The method's short blanch and gentle finish are coherent; no recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
