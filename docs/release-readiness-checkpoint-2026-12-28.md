@@ -71,3 +71,18 @@ The guarded recipe content-sync runner was refined so section-only updates to in
 - All 36 substantive steps passed, including strict manifest tests, migration lock retry, lint, typecheck, 365-recipe JSON/index/editorial audits, production build and social-image smoke test.
 
 This supersedes #3485 as the latest complete CI result. The latest code has not yet been revalidated in the user's local checkout. No production content write, migration or Vercel deployment was performed.
+
+
+## Follow-up validation and food-safety drift review (2026-12-28)
+
+The follow-up GitHub quality workflow completed successfully after the guarded-sync SQL-level timestamp tests were added:
+
+- Workflow: [Project quality checks #3508](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52270128841)
+- Run ID: `52270128841`
+- Validated commit: `42253ff15cc178925a3320be807a3ff15c55af6e`
+- Conclusion: `success`
+- All 36 substantive steps passed, including production-source identity and sync-plan tests, guarded manifest tests, image audit, lint, typecheck, 365-recipe JSON/index/editorial audits, migration lock retry, production build and social-image smoke test.
+
+A further SELECT-only review of Plain Rice (source ID 518 / production row 676) confirmed the only current field difference in that row is `chefTips`. The source specifies rapid cooling in a shallow container, refrigeration within one hour at 4°C or below, use within 24 hours, and one thorough reheating. Production has less specific two-hour refrigeration wording. This is recorded in the drift audit as a food-safety editorial discrepancy; it has not been written to production.
+
+This CI result does not complete the Recipe CMS project. Full editorial reconciliation and the current full 365-row sync-plan refresh remain outstanding; the user's local checkout still needs current-main validation; any exact production content sync remains separately gated; and the consolidated Vercel deployment has not been authorized or triggered. No production recipe write, import, migration, image deletion or deployment occurred.
