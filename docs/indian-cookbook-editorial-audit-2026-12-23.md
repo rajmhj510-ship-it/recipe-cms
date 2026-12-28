@@ -850,3 +850,47 @@ Sources:
 - Dassana's Veg Recipes, “Dum Aloo Recipe (Restaurant Style)”: https://www.vegrecipesofindia.com/dum-aloo-recipe/
 
 No recipe JSON, index, image, or image path was changed for these three reviews.
+
+
+## Regional identity follow-up — Bengali Aloo Chop (ID 417, 2026-12-28)
+
+Compared the catalogue's Bengali aloo chop with Dassana's Veg Recipes' Aloo Chop / Alur Chop and additional Bengali aloo chop references.
+
+- Spiced mashed potato shaped into discs/ovals, coated in a seasoned besan batter and deep-fried is consistent with Bengali aloo chop. The recipe's panch phoron (fenugreek, nigella, cumin, mustard and fennel) is a meaningful Bengali flavour marker; substituting cumin alone would create a simpler non-identical variation, which the description correctly distinguishes.
+- Mustard oil, green chilli, ginger, turmeric, coriander and kasundi accompaniment are coherent with the regional profile. The potato filling is cooked before shaping and cooled; the batter is medium-thick and allowed a short rest.
+- The 170–175°C frying target is a practical measurable range for the pre-cooked filling and besan shell. Batch frying and restoring oil temperature are explicitly addressed. The mustard-oil handling avoids leaving hot oil unattended or allowing it to smoke heavily.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Dassana's Veg Recipes, “Aloo Chop Recipe | Alur Chop | Aloor Chop”: https://www.vegrecipesofindia.com/aloo-chop-recipe/
+- Bengali recipe archive, “Aloor Chop”: https://www.bongcookbook.com/2010/10/aloor-chop.html
+
+## Source-backed technique follow-up — Aloo Matar Bhaji (ID 467, 2026-12-28)
+
+Compared the catalogue's relatively dry potato-and-pea bhaji with Cooking With Sapana's dry Aloo Matar, Swasthi's Aloo Matar, Jeyashri's Kitchen and North Indian home-style formulations.
+
+- Potato and green peas cooked with onion, tomato, ginger-garlic, cumin, coriander, turmeric, chilli and garam masala are standard aloo matar ingredients. Dry and gravy versions are both established; the catalogue explicitly identifies this as a relatively dry bhaji.
+- The covered low-medium cook with only 2–3 tbsp initial water and small additions as needed is consistent with a dry sabzi approach. Even ½-inch potato cubes, occasional stirring and the tender-but-intact endpoint are sensible; the 12–15 minute estimate is subordinate to doneness.
+- Fresh and frozen peas are both suitable. Briefly thawing frozen peas is optional rather than necessary, but does not compromise the method. Mustard seed is explicitly optional and regional/household tempering varies.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Cooking With Sapana, “Aloo Matar ~ Dry Version”: https://cookingwithsapana.com/aloo-matar-dry-version/
+- Swasthi's Recipes, “Aloo Matar”: https://www.indianhealthyrecipes.com/aloo-matar-recipe-aloo-mutter-recipe/
+- Jeyashri's Kitchen, “Aloo Matar Masala”: https://www.jeyashriskitchen.com/aloo-mutter-masala-side-dish-for-roti/
+
+## Source-backed technique follow-up — Stuffed Bread Pakoda (ID 414, 2026-12-28)
+
+Compared the catalogue's potato-stuffed bread pakoda with Dassana's Veg Recipes' Punjabi/Delhi-style stuffed Bread Pakora, Nish Kitchen's stuffed Bread Pakora and other North Indian preparations.
+
+- The sandwich construction with spiced mashed potato, besan batter, deep-frying and hot service with chutney is consistent with stuffed North Indian bread pakora. Mustard/cumin tempering in the filling and hing in the batter are valid household variations.
+- The recipe's 1 cup besan is within the same measured quantity used by Dassana's tested recipe for a smaller bread batch; the catalogue scales the bread and potato filling up, so batter quantity may need to be adjusted by actual coating demand. The current instruction says water is added as needed but does not promise an exact batter volume. Record as a scale-sensitive point, not a proven defect: no unsupported quantity edit made.
+- The 170–175°C oil target is slightly lower than some general deep-frying references but can suit a large stuffed sandwich so the centre heats before the coating over-colours. The recipe correctly says to lower the heat if the exterior browns too quickly and to check that the sandwich is hot throughout. Avoid prolonged soaking in batter; coat immediately before frying.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Dassana's Veg Recipes, “Bread Pakora Recipe (Stuffed Bread Pakoda)”: https://www.vegrecipesofindia.com/bread-pakora/
+- Nish Kitchen, “Stuffed Bread Pakora”: https://nishkitchen.com/stuffed-bread-pakora-video/
+- The Great Indian Taste, “Bread Pakora — Stuffed Potato”: https://thegreatindiantaste.com/bread-pakora/
+
+No recipe JSON, index, image, or image path was changed for these three reviews.
