@@ -803,3 +803,50 @@ Sources:
 - Peer-reviewed review, “Rasgulla—the ethnic Indian sweetmeat delicacy and its evolutionary journey through contemporary research”: https://link.springer.com/article/10.1186/s42779-021-00091-7
 - e-PG Pathshala / INFLIBNET, “Dairy Products: Rasogolla manufacture and BIS syrup requirements”: https://epgp.inflibnet.ac.in/epgpdata/uploads/epgp_content/S000015FT/P000357/M002919/ET/1472445667Pp07Mdl14TextRevised.pdf
 - Dairy Confectionery technical text, “Production of Rasogolla”: https://www.doc-developpement-durable.org/file/Elevages/fabricationFromageBeurreProduitsLaitiers/Dairy%20Confectionary.pdf
+
+
+## Source-backed technique follow-up — Balushahi (ID 525, 2026-12-28)
+
+Compared the catalogue's North Indian balushahi with MasterChef Pankaj Bhadouria, Sanjeev Kapoor Khazana, Dassana's Veg Recipes, Nisha Madhulika and Uttarakhand Open University's regional cuisine teaching material.
+
+- Maida, a high proportion of ghee rubbed in as moyan, yogurt, a small amount of leavening, minimal mixing, a covered rest, shallow central depression, slow deep-frying and sugar-syrup coating are all supported by established balushahi methods.
+- The recipe's 125 g ghee for 500 g flour is a rich but plausible moyan ratio; published versions vary substantially in ghee and yogurt amounts. The 35–40 g portions produce a large halwai-style piece, explaining the lower piece count compared with smaller home versions.
+- Slow frying at 140–150°C is a useful measurable control consistent with the low-heat instruction in the sources. Published frying durations differ with portion size and fryer control, so the catalogue correctly treats 12–18 minutes as approximate and prioritizes a deeply golden, evenly cooked centre rather than time alone.
+- Syrup thickness varies across recipes from one-string to two-string. The catalogue explicitly targets a light coating and a brief dip followed by surface crystallization; this is a coherent lighter-glaze variant, not a defect. It also avoids unsafe hot-finger syrup testing.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- MasterChef Pankaj Bhadouria, “Halwai Jaisi Balushahi”: https://www.youtube.com/watch?v=dCMgeeUIMLg
+- Sanjeev Kapoor Khazana, “Balushahi”: https://www.youtube.com/watch?v=iVsUKXQjtj8
+- Dassana's Veg Recipes, “Balushahi Recipe | Badusha Sweet”: https://www.vegrecipesofindia.com/balushahi-recipe-badusha-recipe/
+- Nisha Madhulika, “Balushahi Recipe”: https://nishamadhulika.com/en/269-balushahi-balu-shahi.html
+- Uttarakhand Open University, “Regional Cuisines of India-II,” Balushahi: https://www.uou.ac.in/sites/default/files/slm/BHM-602AT.pdf
+
+## Source-backed technique follow-up — Besan Barfi (ID 444, 2026-12-28)
+
+Compared the catalogue's besan barfi with Nitha Kitchen's reduced-ghee besan burfi, Sher Atta's besan barfi, and Indian confectionery formulations.
+
+- Slowly roasting sifted besan in ghee until evenly aromatic and nutty is the essential technique. Ratios of ghee, sugar and besan vary substantially by regional and household style; the catalogue's 150 g ghee to 200 g besan and 300 g sugar is a rich, sweet, sliceable formulation rather than an obvious quantity error.
+- One-string sugar syrup is a documented approach for besan burfi. The recipe's 105–110°C target, careful gradual syrup addition, continuous stirring and quick tray setting are consistent with confectionery practice.
+- The saffron milk is explicitly optional and listed in the ingredient section; cardamom is added to the syrup. The storage note appropriately avoids an unsupported fixed shelf-life claim and directs refrigeration for longer storage.
+- The recipe does not include milk solids/khoya, but this is a recognized simpler besan-only style. No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Nitha Kitchen, “Besan Ki Burfi”: https://www.nithaskitchen.com/2015/11/besan-ki-burfi-gram-flour-fudge-reduced.html
+- Sher Atta, “Besan Barfi”: https://sherbrarmills.com/recipes/besan-barfi/
+- Zero Therapy, “Besan Ki Barfi / Laddu”: https://zerotherapy.com/books/Recipes%20Book.pdf
+
+## Source-backed technique follow-up — Aloo Dum (ID 473, 2026-12-28)
+
+Compared the catalogue's home-style onion-tomato potato curry with Swasthi's restaurant-style Dum Aloo and Dassana's North Indian restaurant-style Dum Aloo.
+
+- The catalogue uses a broad home-style approach: boil and lightly brown the potatoes, prepare a whole-spice onion-tomato masala, then simmer the potatoes covered in gravy. Onion-tomato Dum Aloo variations are well established; other regional versions use yogurt, cashew, fennel, chilli, or no onion/garlic/tomato.
+- The title does not claim Kashmiri or a narrowly defined regional preparation, and the description accurately identifies the recipe as a home-style potato curry rather than claiming a strict sealed-pot dum technique. The method's covered low simmer lets the potatoes absorb the gravy but is less elaborate than traditional sealed-pot dum cooking; no misleading regional claim is present.
+- The two separate 2 tbsp oil additions are correctly reflected in the potato and gravy stages. Potato size guidance, gentle mixing and the optional blended gravy are practical.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Swasthi's Recipes, “Dum Aloo Recipe (Restaurant Style)”: https://www.indianhealthyrecipes.com/dum-aloo-recipe/
+- Dassana's Veg Recipes, “Dum Aloo Recipe (Restaurant Style)”: https://www.vegrecipesofindia.com/dum-aloo-recipe/
+
+No recipe JSON, index, image, or image path was changed for these three reviews.
