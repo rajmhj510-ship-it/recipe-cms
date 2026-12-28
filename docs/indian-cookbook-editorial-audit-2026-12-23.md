@@ -252,3 +252,15 @@ Sources:
 - Hong Kong Centre for Food Safety, “Low-temperature Slow-cooking Not for Beans” (2026): https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fse_202602.html
 
 The recipe identity, ingredients, yield, and image are unchanged; only the kidney-bean cooking safety instructions were clarified.
+
+
+## Food-safety correction — Rajma Masala (ID 469, 2026-12-28)
+
+A follow-up safety check found the same omission previously corrected in Dal Makhani: the stovetop kidney-bean method said to simmer until tender but did not specify the vigorous initial boil. Updated the method to distinguish pressure-cooker and stovetop paths. The stovetop method now requires a vigorous rolling boil in fresh water for at least 10 minutes before the longer simmer; at high elevations where water boils below 100°C, the recipe directs cooks to use a pressure cooker according to its manufacturer's instructions rather than relying on the stovetop boil-and-simmer method alone. It also warns against serving firm/undercooked beans and against relying solely on a low-temperature slow cooker.
+
+This follows Health Canada guidance on lectins in dry legumes and Hong Kong Centre for Food Safety guidance on phytohaemagglutinin, low-temperature cooking and high-altitude conditions:
+- https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html
+- https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fsf_208_01.html
+- https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fse_202602.html
+
+The ingredient list, yield, recipe identity, masala method, and image remain unchanged.
