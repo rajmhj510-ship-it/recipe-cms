@@ -1754,3 +1754,62 @@ Sources:
 - Bawarchi Rasoi, “Milk Peda”: https://www.bawarchirasoi.com/recipe/recipe-milk-peda-dudh-peda/
 
 No recipe images or image paths were changed in this review group.
+
+## Modern presentation and regional technique follow-up — Poriyal (Restaurant-Style Presentation) (ID 466, 2026-12-28)
+
+Compared the catalogue's beans/carrot/bell-pepper poriyal with NDTV Food, AskNestlé, Ministry of Curry, South Indian poriyal methods and restaurant vegetable-side techniques.
+
+- Mustard seeds, urad dal, chana dal, chillies, curry leaves, coconut oil and grated coconut are consistent with South Indian poriyal tempering. The catalogue's beans-and-carrot base is a documented combination; bell pepper, sesame, lime and microgreens are a clearly stated restaurant-style variation.
+- Blanching the denser vegetables separately, shocking/cooling them, then briefly tossing them in tempering is a sound way to keep colour and a tender-crisp texture. The 25-minute estimate is plausible for small-cut vegetables.
+- The title accurately calls this a restaurant-style presentation rather than a canonical regional poriyal. No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- NDTV Food, “Beans Poriyal”: https://food.ndtv.com/recipe-beans-poriyal-957574
+- AskNestlé, “Carrot and Beans Poriyal”: https://www.asknestle.in/recipes/carrot-beans-poriyal
+- Ministry of Curry, “Beans Poriyal”: https://ministryofcurry.com/beans-poriyal/
+- South Indian Foods, “Beans Poriyal”: https://southindianfoods.in/beans-poriyal.html
+
+## Regional technique follow-up — Poriyal (ID 465, 2026-12-28)
+
+Compared the catalogue's basic vegetable poriyal with Subbus Kitchen, Dassana's Veg Recipes, NDTV Food, Ministry of Curry and other Tamil/South Indian methods.
+
+- Green beans (or carrot/cabbage variations), mustard seeds, urad dal, dried chilli, curry leaves, turmeric and fresh coconut are a standard poriyal structure. Optional chana dal adds crunch and is common in several regional versions.
+- The recipe's quick blanch, thorough draining and short toss in tempering are a practical restaurant/home shortcut compared with direct covered pan-cooking. Coconut is folded in off heat, preserving its fresh aroma.
+- The 2 tsp oil is lower than some reference recipes, but blanching reduces the need for more cooking fat; the quantity is not a proven error. The recipe correctly describes the dish as a vegetable side, not a full curry.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Subbus Kitchen, “Beans Poriyal”: https://www.subbuskitchen.com/beans-poriyal/
+- Dassana's Veg Recipes, “Avarakkai Poriyal”: https://www.vegrecipesofindia.com/avarakkai-poriyal-recipe/
+- NDTV Food, “Beans Poriyal”: https://food.ndtv.com/recipe-beans-poriyal-957574
+- Ministry of Curry, “Beans Poriyal”: https://ministryofcurry.com/beans-poriyal/
+
+## Regional identity and food-safety follow-up — Pork Vindaloo (ID 493, 2026-12-28)
+
+Compared the catalogue's Goan-style pork curry with Goan Association of Victoria's Goan Cooking booklet, Maunika Gowardhan, ItsGoa and traditional Goan pork vindalho recipes.
+
+- Pork marinated in garlic, ginger, red chilli, cumin, warm spices and vinegar is the defining Goan vindaloo/vindalho profile, derived from Portuguese carne de vinha d'alhos. Goan toddy/palm vinegar is a regional marker; white wine vinegar is an explicit practical substitute.
+- The catalogue includes onion and tomato for a fuller home-style curry base and labels that variation honestly. Goan household recipes vary on onion, tamarind, jaggery and vinegar amounts; the listed 3 tbsp vinegar for 1 kg pork is less acidic than some recipes but not a proven defect given the optional acidity adjustment and home-style framing.
+- **Food-safety strength:** Raw pork is marinated under refrigeration. The recipe checks whole pork pieces at 63°C and rests for three minutes, matching USDA guidance for whole cuts; this does not apply to ground pork, which requires 71°C.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Goan Association of Victoria, “Goan Cooking Recipe Book,” Pork Vindalho: https://www.goav.org.au/documents/Goan%20Cooking%20Recipe%20Book-%202010.pdf
+- Maunika Gowardhan, “Goan Pork Vindaloo”: https://maunikagowardhan.co.uk/cook-in-a-curry/curry-trail-of-a-goan-pork-vindaloo/
+- ItsGoa, “Goan Pork Vindalho”: https://itsgoa.com/food/goan-pork-vindalho-xantilicious
+- USDA FSIS, “Is it safe to consume undercooked pork?”: https://ask.fsis.usda.gov/article/Is-it-safe-to-consume-undercooked-pork
+
+## Regional technique follow-up — Puri Bhaji (ID 510, 2026-12-28)
+
+Compared the catalogue's whole-wheat puri and simple potato bhaji with Dassana's Veg Recipes and Spice Up The Curry's Maharashtrian poori-bhaji methods.
+
+- Whole-wheat flour, a little semolina for crispness, firm dough, short rest, moderately thick rolling and deep-frying at 175–180°C are established puri techniques. Pressing the puri gently under the oil encourages puffing.
+- Boiled potatoes finished with cumin, optional mustard, ginger, green chilli, turmeric, salt, coriander and amchur/lemon are a plausible simple bhaji. Some Maharashtrian versions use onion, curry leaves and more mustard tempering; this catalogue presents a simpler household variant rather than claiming a strict regional canonical recipe.
+- The 45-minute total is plausible for parallel dough resting, potato cooking and frying. The method correctly directs immediate service so puris remain crisp.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Dassana's Veg Recipes, “Puri Bhaji | Batata Bhaji”: https://www.vegrecipesofindia.com/poori-bhaji/
+- Spice Up The Curry, “Maharashtrian Poori Bhaji”: https://www.spiceupthecurry.com/poori-bhaji-recipe/
+
+No recipe JSON, index, image, or image path was changed for these four reviews.
