@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { validateSyncManifest } from "./apply-approved-recipe-content-sync.mjs";
+import { hasSectionOnlyChanges, validateSyncManifest } from "./apply-approved-recipe-content-sync.mjs";
 
 const baseEntry = {
   databaseId: 10,
@@ -30,6 +30,21 @@ const baseManifest = {
 };
 
 assert.equal(validateSyncManifest(baseManifest), baseManifest);
+assert.equal(hasSectionOnlyChanges({
+  desired: { ingredientSections: [{ title: "Dough", items: ["2 cups flour"] }] },
+}), true);
+assert.equal(hasSectionOnlyChanges({
+  desired: { instructionSections: [{ title: "Method", steps: ["Mix"] }] },
+}), true);
+assert.equal(hasSectionOnlyChanges({
+  desired: {
+    title: "Updated title",
+    ingredientSections: [{ title: "Dough", items: ["2 cups flour"] }],
+  },
+}), false);
+assert.equal(hasSectionOnlyChanges({
+  desired: { description: "Updated description" },
+}), false);
 assert.throws(
   () => validateSyncManifest({ ...baseManifest, approval: { status: "pending", approvedBy: "x", reason: "x" } }),
   /explicit approval/,
