@@ -19,7 +19,7 @@ This supersedes earlier deployment notes that suggested retrying a Vercel deploy
 - Cookbook validation and index/editorial audits: passed in GitHub Actions.
 - Latest full quality workflow: run #3476, [GitHub Actions run 52258818900](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52258818900), completed successfully on code commit `0a1cd1554cb94a9289b21cd64c6371489e228192`.
 - The user pulled that commit, reran `npm run build`, and confirmed `git status -sb` was clean and `git diff --check` had no output. The generated Prisma whitespace normalizer is therefore reproducible.
-- Current `main` includes subsequent documentation-only commits, most recently `3d8aa9a83c166a8946c672f456b9ccb6c21cfb7e`; no application code, recipe JSON, image assets, Prisma schema, or migrations changed after the validated code commit.
+- Current `main` includes subsequent documentation-only commits, most recently `782501cbd9ed615ab53305530c647c48c44b46c4`; these clarify production importer behavior and record a fresh read-only verification of all ten candidate/held production recipe rows. No application code, recipe JSON, image assets, Prisma schema, or migrations changed after the validated code commit.
 - CI includes dependency audit, auth/security tests, Prisma generation and CI migrations, importer/timing tests, duplicate/source-identity checks, image audit, JSON/image validation, index/ID/cuisine audit, editorial audit, lint, typecheck, Next.js production build and social-image smoke test.
 
 ## Local validation sequence
@@ -81,3 +81,12 @@ A new read-only source-to-production comparison found that the current productio
 The current source indexes differ from production in 13 titles, 130 descriptions, 4 combined-time labels, and 39 semantically different yield values (plus 112 representation-only yield differences). Twelve alternate image paths are byte-identical to their current source assets. The full details are in [Production source-to-database drift audit](production-source-to-database-drift-audit-2026-12-28.md).
 
 **Important:** the single Vercel deployment in this plan is a code/assets release, not a recipe-data synchronization. Production cookbook import remains disabled by default. Before deciding whether recipe JSON corrections should be reflected in the live database, run the existing read-only full comparison locally with `npm run cookbook:sync-plan -- --json`, review ingredient/instruction and editorial-field differences, and prepare a separate guarded sync proposal. Do not run `cookbook:import`, enable `ENABLE_PRODUCTION_COOKBOOK_IMPORT`, or perform production data writes without explicit approval of that exact operation.
+
+
+## Fresh production state check (2026-12-28)
+
+The production Vercel alias was inspected again: `https://rcms26.vercel.app` resolves to a READY deployment whose Git source is `main` at commit `a0998a93af6094f800e05f20ca92aa75adace699`. This predates the validated code commit `0a1cd1554cb94a9289b21cd64c6371489e228192` and the subsequent documentation-only main commits. The alias has not been moved by this audit.
+
+A fresh read-only Neon query against production branch `main` returned the ten candidate/held rows documented in the drift audit, with exact expected `githubId` identity matches. This confirms the prior allowlist target IDs and current yield representations remain present. It does not authorize a write.
+
+The code-only release and production recipe-content update are separate operations. A future code deployment must keep cookbook import disabled. A future content update must be a dedicated, guarded transaction with exact before-state checks, an explicit field allowlist, Churros excluded, and after-state verification. No production write or deployment occurred during this checkpoint.
