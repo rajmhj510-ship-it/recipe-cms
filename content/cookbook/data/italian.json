@@ -60,7 +60,7 @@
     "category": "Italian",
     "file": "data/italian/enriched-pizza-dough.json",
     "image": "/cookbook/images/italian/enriched-pizza-dough.jpg",
-    "description": "A moderately enriched pizza dough made with 00 flour, water, milk, yeast, sugar, salt, and olive oil. Its softer crumb suits thicker, tender pizza bases.",
+    "description": "A moderately enriched, home-style pizza dough made with 00 flour, water, milk, yeast, sugar, salt, olive oil, butter and optional egg yolk. Its softer crumb suits thicker, tender pizza bases; it is not a traditional Neapolitan pizza dough formula.",
     "time": "28–54 hr, including 24–48 hr cold fermentation, bulk rest, final proof and baking.",
     "difficulty": "Medium",
     "servings": "7 dough balls of about 265 g each"
@@ -71,7 +71,7 @@
     "category": "Italian",
     "file": "data/italian/hawaiian-pizza.json",
     "image": "/cookbook/images/italian/hawaiian-pizza.jpg",
-    "description": "A sweet-savoury pizza topped with tomato, mozzarella, cooked ham, and lightly charred pineapple. This popular modern pizza is baked on a hot stone or steel until the crust is crisp and the cheese is bubbling.",
+    "description": "A Canadian-origin modern pizza style, widely attributed to Sam Panopoulos in Chatham, Ontario, in 1962. Tomato sauce, mozzarella, cooked ham and pineapple create its signature sweet-savoury topping on an Italian-style pizza dough; bake on a hot stone or steel until crisp and bubbling.",
     "time": "16–23 hr, including 12–18 hr cold fermentation",
     "difficulty": "Medium",
     "servings": "1 large 30 cm pizza (2–3 servings)"
@@ -159,7 +159,7 @@
     "category": "Italian",
     "file": "data/italian/fresh-pasta-dough.json",
     "image": "/cookbook/images/italian/fresh-pasta-dough.jpg",
-    "description": "A classic Italian egg pasta dough made with finely milled 00 flour and fresh eggs. After kneading and resting, it can be rolled into tagliatelle, fettuccine, lasagne sheets, or thin sheets for ravioli and other filled pasta.",
+    "description": "A home-style fresh egg pasta dough inspired by the Emilian sfoglia tradition, using finely milled 00 flour and whole eggs. This version includes a little salt and optional olive oil; traditional Emilian dough is often made with just flour and eggs. After kneading and resting, roll it into tagliatelle, fettuccine, lasagne sheets or thin sheets for filled pasta.",
     "time": "1 hr",
     "difficulty": "Medium",
     "servings": "About 4–6 servings, depending on pasta shape"
@@ -192,7 +192,7 @@
     "category": "Italian",
     "file": "data/italian/fettuccine-with-basil-pesto.json",
     "image": "/cookbook/images/italian/fettuccine-with-basil-pesto.jpg",
-    "description": "Fettuccine is tossed with a fresh basil pesto made from pine nuts, garlic, Parmigiano-Reggiano, Pecorino Romano, and extra-virgin olive oil. The pesto is mixed with hot pasta off the heat to preserve its bright herbal flavour.",
+    "description": "Fettuccine is tossed with a home-style Pesto alla Genovese-inspired sauce of basil, pine nuts, garlic, Parmigiano-Reggiano, Pecorino Romano and extra-virgin olive oil. Traditional Genovese pesto is pounded in a mortar; this version uses a food processor, with optional lemon as a modern brightening variation.",
     "time": "25 min",
     "difficulty": "Easy",
     "servings": "4 servings"
@@ -225,7 +225,7 @@
     "category": "Italian",
     "file": "data/italian/italian-seasoning.json",
     "image": "/cookbook/images/italian/italian-seasoning.jpg",
-    "description": "A versatile dried-herb blend inspired by the herbs commonly used in Italian cooking. Mix oregano, basil, thyme, marjoram, rosemary, and sage for an easy seasoning for tomato sauces, pizza, roasted vegetables, marinades, and dressings.",
+    "description": "An American-style dried-herb blend inspired by herbs commonly used in Italian cooking, not a fixed traditional Italian regional mixture. Combine oregano, basil, thyme, marjoram, rosemary and sage for an easy seasoning for tomato sauces, pizza, roasted vegetables, marinades and dressings.",
     "time": "5 min",
     "difficulty": "Easy",
     "servings": "About 1 cup"
