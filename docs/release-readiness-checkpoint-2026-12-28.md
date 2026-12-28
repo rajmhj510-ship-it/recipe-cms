@@ -8,6 +8,7 @@ Latest application commit validated by CI: `a0477aa999b784fa02cc011a390862954d20
 ## Current validation status
 
 - Latest full GitHub quality workflow: [Project quality checks #3511](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52271639915), run ID `52271639915`, completed successfully for commit `a0477aa999b784fa02cc011a390862954d207084`.
+- Newer full GitHub quality workflow: [Project quality checks #3512](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52272972841), run ID `52272972841`, completed successfully for test commit `3af53f7f44ee4a8088c2620fd4d21b7e131e71ae`. It adds regression coverage ensuring `15 pieces` and `3–4 servings` remain explicit yield labels while `4 servings` normalizes to numeric 4.
 - The preceding source-identity/admin-quality implementation was validated by [workflow #3509](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52271110644), also successful.
 - The latest full workflow includes the repository's lint, typecheck, cookbook JSON/index/editorial checks, image checks, database integration/security tests, Prisma migration tests, Next.js production build and social-image smoke test.
 - The user has not yet reported a local validation run against current `main`. The earlier local production build was on commit `0a1cd1554cb94a9289b21cd64c6371489e228192`; it is not evidence that the current main commit has been locally validated.
