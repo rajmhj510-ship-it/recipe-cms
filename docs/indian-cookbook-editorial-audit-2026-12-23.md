@@ -2226,3 +2226,61 @@ Sources:
 - Rajeshree Gandhi's Kitchen, “Vegetable Cutlet”: https://rajeshreegandhi.com/2023/03/06/199vegetable-cutlet/
 
 No recipe JSON, index, image, or image path was changed for these four reviews.
+
+## Regional technique follow-up — Vegetable Jalfrezi (ID 482, 2026-12-28)
+
+Compared the catalogue's crisp-tender mixed-vegetable stir-fry with Your Food Lab, Chef Kunal Kapur, Swasthi's Recipes, NHS and established restaurant-style jalfrezi methods.
+
+- Jalfrezi is a high-heat stir-fry/curry of mixed vegetables in a cooked onion-tomato masala. Bell peppers, carrots, beans and cauliflower are common; zucchini is a reasonable seasonal substitution. The recipe's separate blanched cauliflower and staged addition of denser vegetables before peppers support the crisp-tender result.
+- The 2-onion/2-tomato base, tomato paste, ginger-garlic, cumin/coriander, Kashmiri chilli and kasuri methi are consistent with restaurant-style versions. Paneer is explicitly optional.
+- The method uses a brief covered finish with a tenderness check for carrot and cauliflower rather than assuming all vegetables cook at the same rate. No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Chef Sanjyot Keer / Your Food Lab, “Veg Jalfrezi”: https://www.youtube.com/watch?v=NrYmeJSNmVU
+- Chef Kunal Kapur, “Veg Jalfrezi”: https://www.youtube.com/watch?v=KU9tGnf0xEU
+- Swasthi's Recipes, “Vegetable Jalfrezi”: https://www.indianhealthyrecipes.com/vegetable-jalfrezi/
+- NHS, “Vegetable Jalfrezi”: https://www.nhs.uk/healthier-families/recipes/vegetable-jalfrezi/
+
+## Regional technique follow-up — Vegetable Korma (ID 481, 2026-12-28)
+
+Compared the catalogue's nut-and-dairy vegetable korma with Swasthi's Recipes, Deliciously Indian, Cooking and Me and Mrs Balbir Singh's cashew vegetable korma.
+
+- Mixed vegetables, onion, cashew, ginger/garlic, green chilli, whole spices, yogurt and coconut milk/cream are all established korma components. Regional versions vary: South Indian kurma often emphasizes coconut and fennel, while North Indian restaurant korma may use cashew, melon seeds, poppy, yogurt and cream.
+- The recipe explicitly offers coconut milk or cream, with optional melon/poppy seeds and saffron; it therefore describes a rich house-style korma rather than claiming one regional canonical recipe.
+- Blanching dense vegetables first and simmering until tender is a practical way to avoid overcooking the sauce. Lowering heat before whisked yogurt is added is an appropriate curdling control. The quantities are rich but plausible for 4–6 servings.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Swasthi's Recipes, “Vegetable Kurma”: https://www.indianhealthyrecipes.com/veg-kurma-recipe-vegetable-korma-recipe/
+- Deliciously Indian, “Vegetable Kurma/Korma”: https://deliciouslyindian.net/vegetable-kurma-korma/
+- Cooking and Me, “Veg Kurma”: https://www.cookingandme.com/vegetable-kurma-kurma-recipe/
+- Mrs Balbir Singh, “Cashew Nut & Vegetable Korma”: https://mrsbalbirsingh.com/blogs/recipes/mrs-balbir-singhs-cashew-nut-vegetable-korma
+
+## Technique and ratio follow-up — Vegetable Pakoda (Onion, Potato & Spinach) (ID 412, 2026-12-28)
+
+Compared the catalogue's onion-potato-spinach pakodas with Nitra Foods, Binjal's Veg Kitchen, Manjula's Kitchen and other mixed-vegetable pakora methods.
+
+- One cup besan plus 2 tbsp rice flour for onion, potato and spinach is a documented ratio. Nitra's formulation uses the same besan/rice-flour amounts for a similar vegetable set and about ½ cup water; the catalogue's 70–90 ml is added gradually and the cook is told to add more besan if onion moisture loosens the mix.
+- Salt resting for 5–7 minutes to draw moisture, a thick coating batter, 170–175°C oil and 3–5-minute small-batch frying are sound. The 18–22 yield is plausible for medium portions.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Nitra Foods, “Crispy Mixed Vegetable Pakora”: https://nitrafoods.com/pages/recipe/crispy-mixed-vegetable-pakora
+- Binjal's Veg Kitchen, “Mix Vegetable Pakora”: https://binjalsvegkitchen.com/mix-vegetable-pakora/
+- Manjula's Kitchen, “Spinach Potato Pakora”: https://www.youtube.com/watch?v=eijP8DodF0g
+
+## Technique and ratio follow-up — Vegetable Pakoda (Cabbage, Cauliflower & Carrot) (ID 413, 2026-12-28)
+
+Compared the catalogue's shredded-vegetable fritters with Swasthi's Recipes, Binjal's Veg Kitchen, I Knead to Eat and mixed-vegetable pakora references.
+
+- One cup besan, 2 tbsp rice flour and approximately 1½–2 cups shredded/chopped vegetables is a plausible thick-batter ratio. The method first coats vegetables in the dry spices, then adds only 1–2 tbsp water because cabbage and other vegetables release moisture.
+- The instruction to use irregular loose handfuls rather than compact balls is consistent with crisp pakoda texture. Frying at 170–175°C in small batches for 3–5 minutes with a tender-vegetable endpoint is reasonable.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Swasthi's Recipes, “Vegetable Pakora”: https://www.indianhealthyrecipes.com/pakora-recipe-vegetable-pakora-pakoda/
+- Binjal's Veg Kitchen, “Mix Vegetable Pakora”: https://binjalsvegkitchen.com/mix-vegetable-pakora/
+- I Knead to Eat, “Crispy Mixed Vegetable Pakora”: https://ikneadtoeat.com/mixed-vegetable-pakora/
+- RSSB, “Pakoras (Deep-Fried Vegetables in Batter)”: https://rssb.org/pdfs/Greenway%20to%20Healthy%20Living.pdf
+
+No recipe JSON, index, image, or image path was changed for these four reviews.
