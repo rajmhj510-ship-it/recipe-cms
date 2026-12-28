@@ -396,3 +396,22 @@ Sources:
 - Sandhya's Kitchen, “Restaurant-Style Paneer Butter Masala”: https://sandhyahariharan.co.uk/restaurant-style-paneer-butter-masala/
 
 No recipe JSON, index, image, or image path was changed in this follow-up.
+
+
+## Source-backed technique follow-up — Palak Paneer (ID 479, 2026-12-28)
+
+Compared the catalogue's spinach blanching, onion-tomato masala, paneer handling and finishing with MasterChef Pankaj Bhadouria, Chef Ranveer Brar, Dassana's Veg Recipes and Swasthi's Recipes.
+
+- Briefly blanching spinach and immediately cooling it in cold/ice water to preserve colour is consistently supported. The catalogue's 1–2 minute blanch is at the shorter end of documented 1–4 minute methods, but remains plausible for chopped leaves and helps avoid overcooking.
+- A separately cooked onion-tomato masala combined with spinach purée is a recognized North Indian restaurant/home-style formulation. Some references blend spinach with aromatics directly or use a simpler tomato-onion base; these are variants, not contradictions.
+- The short final spinach simmer and brief paneer warming help preserve colour and paneer texture. Optional gentle paneer sauté, cream/yogurt finish, lemon adjustment and a butter/ghee finish are all within documented practice.
+- The recipe includes an ice-cold-water step, drains and squeezes excess spinach water, avoids hard boiling after dairy is added, and warns against overcooking the greens. No source-backed safety or technique defect was found.
+- No recipe edit is justified. Preserve the recipe and image.
+
+Sources:
+- MasterChef Pankaj Bhadouria, “Dhaba Style Palak Paneer”: https://www.youtube.com/watch?v=x7iuxh9-aHs
+- Chef Ranveer Brar, “Palak Paneer”: https://www.youtube.com/watch?v=5lVLxEr_qgM
+- Dassana's Veg Recipes, “Palak Paneer”: https://www.vegrecipesofindia.com/palak-paneer/
+- Swasthi's Recipes, “Palak Paneer”: https://www.indianhealthyrecipes.com/palak-paneer-recipe-easy-paneer-recipes-step-by-step-pics/
+
+No recipe JSON, index, image, or image path was changed in this follow-up.
