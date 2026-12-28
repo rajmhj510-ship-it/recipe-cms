@@ -1036,3 +1036,8 @@ The first CI run for the Kulfi description/index update failed at cookbook time 
 ## Indian regional identity source review — batch 16 (mains) (2026-12-28)
 
 A source-backed review covered Matar Paneer, Aloo Gobi, Malai Kofta Curry, Chicken Curry, and Chicken Biryani. Paneer/peas tomato gravy, potato-cauliflower sabzi, fried paneer-potato koftas in creamy gravy, and yogurt-marinated chicken in onion-tomato masala all match documented home/restaurant forms. The general Chicken Biryani is correctly kept distinct from the explicitly Hyderabadi kacchi-dum recipe; its layered partially cooked rice and chicken dum method is source-supported. No recipe or index changes were justified; no images or production data changed. See [Indian regional identity source review — batch 16](indian-regional-identity-source-review-batch-16-2026-12-28.md).
+
+
+## Indian regional identity source review — batch 17 (gravy bases) (2026-12-28)
+
+A source-backed review covered Brown Gravy, Red Gravy, Makhani Gravy, White Gravy (Shahi/Korma Base), and Yellow Gravy. Brown Gravy matches Hari Ghotra's North Indian/Sindhi-associated brown onion masala; red gravy is retained as a roasted-tomato house variation; makhani and white gravies align with their tomato-butter-cashew and pale onion-nut/cream base families. Yellow Gravy's description was narrowed from “classic Indian curry base” to a North Indian-style yogurt-besan base with a kadhi-like profile, and the index was synchronized. No images or production data changed. See [Indian regional identity source review — batch 17](indian-regional-identity-source-review-batch-17-2026-12-28.md).
