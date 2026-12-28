@@ -971,3 +971,8 @@ A source-backed review covered Ragi Mudde, Kori Gassi, Pork Vindaloo, Kashmiri R
 ## Indian regional identity source review — batch 4 (2026-12-28)
 
 A source-backed review covered Chicken 65, Chicken Vindaloo, Rasam, Idiyappam, and Sambar. Chicken 65's title was qualified from “Authentic” to “Restaurant-Style,” while its Chennai/Buhari Hotel association and curry-leaf-finished fried chicken format were retained. Chicken Vindaloo's description now clearly identifies it as a Goan-inspired chicken adaptation of the pork vindaloo tradition and labels the current onion/tomato formula home-style. Rasam, Idiyappam and Sambar were consistent with regional references and retained. Indian index entries were synchronized. No images or production data changed; no new recipes were added. See [Indian regional identity source review — batch 4](indian-regional-identity-source-review-batch-4-2026-12-28.md).
+
+
+## Indian regional identity source review — batch 5 (sweets) (2026-12-28)
+
+A source-backed review covered Sandesh, Bengali Chenna Rasgulla (Angoor), Mysore Pak, Rava Kesari, and Motichoor Ladoo. Sandesh, Mysore Pak, Rava Kesari and Motichoor Ladoo matched their regional/technique references. Rasgulla's Bengal/Odisha heritage and disputed historical origin were made explicit: title and description now identify the current formula as Bengali-style rather than implying exclusive origin. The Indian index was synchronized. No images or production data changed; no new recipes were added. See [Indian regional identity source review — batch 5](indian-regional-identity-source-review-batch-5-2026-12-28.md).
