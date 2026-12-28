@@ -61,3 +61,11 @@ For Mustang Aloo served as a side dish, use **200 g raw potatoes per person** as
 ## 2026-12-23 application note
 
 A further manual pass applied the meat and fish references to main-course recipes where the listed serving range materially diluted the per-person quantity. The following current source yields were normalized: Fish Curry (600 g fish / 4), Hyderabadi Dum Biryani (1 kg bone-in chicken / 4), Reshmi Kabab (700 g boneless chicken / 4), Pork Vindaloo (1 kg boneless pork / 5–6), Seekh Kebab (1 kg minced meat / 6), and Tandoori Chicken (1.2 kg bone-in chicken / 4). These are editorial portion calculations based on raw ingredient weights; the edits are not represented as new weighed kitchen trials. Starter-size kebabs, mixed dishes with substantial egg/dal/vegetable components, and count-based snack yields were retained where a direct meat-per-person comparison would misrepresent the dish.
+
+## Preparation and cooking time metadata
+
+- Preserve the existing human-readable `time` label when the source recipe provides only a total duration.
+- Populate numeric `prepTime` and `cookTime` only when the recipe source gives a defensible split or an editor has reviewed the individual steps and documented an estimate.
+- When numeric values are editorial estimates rather than measured timings, set `timeIsEstimated` to true. Do not present estimated durations as verified structured recipe data.
+- Do not divide a total duration into prep and cooking portions using a generic ratio. Resting, chilling, marinating, proofing, simmering, and unattended cooking make that approach unreliable.
+- Until a recipe has a reviewed split, omit numeric timing metadata. The existing textual total-time label remains the reader-facing timing value; missing numeric fields are preferable to fabricated precision.
