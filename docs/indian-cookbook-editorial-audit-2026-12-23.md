@@ -2053,3 +2053,60 @@ Sources:
 - Subbus Kitchen, “Kashmiri Pulao”: https://www.subbuskitchen.com/kashmiri-pulao/
 
 No recipe JSON, index, image, or image path was changed for these four reviews.
+
+## Technique and dairy-storage follow-up — Kulfi (ID 438, 2026-12-28)
+
+Compared the catalogue's condensed-milk-enriched kulfi with traditional slow-reduced kulfi and home-style condensed-milk versions.
+
+- Full-fat milk reduced to concentrate, cardamom, saffron, nuts and frozen in molds are the defining kulfi elements. The catalogue clearly identifies condensed milk and optional cream as time-saving enrichments rather than presenting them as the only traditional method.
+- The 1 L milk, 200 g condensed milk and optional 100 ml cream are plausible for eight dense kulfis. Sugar is explicitly optional/adjustable because condensed milk is already sweetened.
+- Cooling the milk base promptly, chilling it before molding, freezing for 6–8 hours and keeping molds covered are appropriate texture and food-handling steps. The recipe correctly warns against refreezing fully thawed kulfi.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Dassana's Veg Recipes, “Kulfi Recipe”: https://www.vegrecipesofindia.com/kulfi-recipe/
+- Swasthi's Recipes, “Kulfi Recipe”: https://www.indianhealthyrecipes.com/kulfi-recipe/
+- Hebbars Kitchen, “Kulfi Recipe”: https://hebbarskitchen.com/kulfi-recipe-malai-kulfi-recipe/
+
+## Technique and identity follow-up — Paneer Shami Kebab (ID 424, 2026-12-28)
+
+Compared the catalogue's vegetarian paneer/chana-dal shami-style patties with vegetarian shami-kebab and paneer-kebab methods.
+
+- Chana dal cooked until fully tender, ground coarsely, combined with paneer, onion, ginger, garlic, herbs and warm spices, then shaped and shallow-fried is a coherent vegetarian shami-style adaptation. It is not represented as the traditional minced-meat Awadhi shami kebab.
+- The 50 g chana dal to 250 g paneer gives the paneer the leading role while the dal provides body. The recipe correctly dries the cooked dal before grinding and offers either besan or breadcrumbs as the binder, not both.
+- The 8–10 kebab yield and 2 cm thickness are plausible for the listed mixture. The 15-minute chilled rest helps firm the patties before shallow-frying.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Tarla Dalal, “Paneer Shami Kebab”: https://www.tarladalal.com/paneer-shami-kebab-42005r
+- Sanjeev Kapoor Khazana, “Paneer Shami Kebab”: https://www.youtube.com/watch?v=3b6ZKqQf6fM
+- Hebbars Kitchen, “Paneer Kebab”: https://hebbarskitchen.com/paneer-kebab-recipe/
+
+## Technique and food-safety follow-up — Paneer Tikka (ID 418, 2026-12-28)
+
+Compared the catalogue's yogurt-besan-mustard-oil marinade and paneer skewers with Dassana's Veg Recipes, Swasthi's Recipes, Sanjeev Kapoor and restaurant-style tandoori methods.
+
+- Thick yogurt, besan, ginger-garlic, chilli, coriander, garam masala, chaat masala, lemon and mustard oil form a documented paneer-tikka marinade. Onion and capsicum chunks are standard skewer additions; cherry tomatoes are a plausible optional vegetable.
+- The 1-hour refrigerated marinade is appropriate; overnight marination is possible but should remain refrigerated and is best kept within the recipe's one-day limit because the yogurt/lemon mixture can soften paneer over time.
+- Oven, grill and stovetop paths all use high heat and short cooking to char the outside without drying the paneer. The instruction not to overcook paneer is technically important; unlike raw meat, paneer does not require a meat-style internal temperature endpoint.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Dassana's Veg Recipes, “Paneer Tikka”: https://www.vegrecipesofindia.com/paneer-tikka-recipe/
+- Swasthi's Recipes, “Paneer Tikka”: https://www.indianhealthyrecipes.com/paneer-tikka-recipe/
+- Sanjeev Kapoor, “Paneer Tikka”: https://www.sanjeevkapoor.com/Recipe/Paneer-Tikka.html
+
+## Technique and food-safety correction — Plain Rice (ID 518, 2026-12-28)
+
+Compared the catalogue's absorption-cooked basmati with standard rinsing/soaking and absorption methods, plus rice-specific food-safety guidance.
+
+- One cup soaked basmati with 1½–1¾ cups water, optional ghee/spices, covered low simmer and a covered rest are plausible absorption-cooking proportions. The recipe correctly distinguishes soaked rice from the higher water quantities used for unsoaked rice.
+- **Correction:** Tightened leftover handling from the generic two-hour window to rice-specific guidance: cool rapidly in a shallow container, refrigerate within one hour at 4°C or below, use within 24 hours and reheat only once until steaming hot throughout. This aligns with UK Food Standards Agency and Food Standards Scotland advice because *Bacillus cereus* spores can survive normal cooking and toxins may not be destroyed by reheating.
+- No other source-backed defect requiring a recipe edit was found. Preserve image and image path.
+
+Sources:
+- UK Food Standards Agency, “Home food fact checker — Rice”: https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker
+- Food Standards Scotland, “Food storage — Rice”: https://www.foodstandards.gov.scot/consumer-advice/food-safety/food-safety-in-the-kitchen/food-storage
+- New Zealand Ministry for Primary Industries, “Bacillus cereus bacteria in rice and other starchy food”: https://www.mpi.govt.nz/food-safety-home/food-poisoning-symptoms-causes/bacillus-cereus-bacteria-rice-starchy-food
+
+No image files or image paths were changed in this review group.
