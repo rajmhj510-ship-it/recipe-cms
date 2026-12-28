@@ -74,6 +74,19 @@ These are source/database differences, not an automatic instruction to rename pr
 
 The Jeri and Bara differences materially affect planning time. The source labels include fermentation/soaking detail that is not present in the production labels.
 
+## Nepali-first evidence review of source JSON
+
+The following four Nepali records were opened and checked directly in the current recipe JSON files, including their ingredient lists and method steps. This is a focused review of the candidates most relevant to the Nepali-first editorial priority; it is not a substitute for the full 365-record field-level sync plan.
+
+| Recipe / source ID | Source JSON evidence | Drift interpretation |
+| --- | --- | --- |
+| Newari Bara (Wo) / 710 | The source label is about 7–9 hr. The ingredients require 6–8 hr soaking; the method then rests the ground batter 30–60 min before cooking. | The production label of about 1 hr 30 min omits the essential overnight soak. The source time is supported by its own method and should be retained as the editorial reference. |
+| Jeri / 707 | The source label specifies 8–12 hr fermentation at 22–26°C. Its method says cooler rooms can require 12–16 hr and warmer rooms should be checked earlier. | Production's generic 12–16 hr label is a conservative cooler-room estimate, but it loses the temperature condition. Preserve the source's conditional wording rather than treating either value as universally correct. |
+| Buff Steamed Mo:Mo / 702 | The description says approximately 40 momos or 4 servings of 10 pieces. The shaping step divides the dough into about 40 portions; the chef tip repeats 10 pieces per person; the source yield is 4 servings. | Production's value of 6 conflicts with several mutually consistent source statements. The source record supports 4 servings; do not silently overwrite production until the approved sync review. |
+| Lal Mohan / 705 | The source yield is 12 pieces and the shaping step explicitly divides the dough into 12 equal portions. | Production's numeric 12 matches the count but drops the unit. Treat this as a representation issue: preserve “12 pieces,” not “12 servings.” |
+
+No source recipe was changed and no production data was written during this review.
+
 ### Yield/serving differences
 
 The source and database differ in 151 parsed yield-field comparisons. Normalizing straightforward numeric labels such as `4 servings` distinguishes **112 representation-only differences** from **39 remaining review candidates**. The latter bucket includes true quantity/count differences as well as cases where one side adds context or piece-count detail; it is not a claim that all 39 are incorrect.
