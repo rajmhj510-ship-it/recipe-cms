@@ -377,3 +377,22 @@ Sources:
 - Raksha's Kitchen, “Chicken Chettinad”: https://www.rakshaskitchen.com/chicken-chettinad/
 
 No recipe JSON, index, image, or image path was changed in this follow-up.
+
+
+## Source-backed technique follow-up — Paneer Butter Masala (ID 480, 2026-12-28)
+
+Compared the catalogue's restaurant-style paneer butter masala with Chef Sanjyot Keer's Your Food Lab hotel-style preparation, Chef Neha Deepak Shah's restaurant-style method, Dassana's Veg Recipes, and Sandhya's Kitchen.
+
+- The tomato, onion, cashew and butter/cream gravy; soaking and blending cashews; cooking tomato until its raw flavour is gone; straining for a smooth restaurant texture; and finishing with paneer, garam masala and crushed kasuri methi are all supported by the references.
+- Paneer treatment varies: some chefs briefly sauté it, others soak it in warm water, and some add it directly. The catalogue makes sautéing optional and advises against hard frying; it also provides a hot-water softening tip for firm paneer. These are compatible choices.
+- The method's cooling step before blending, small-batch/steam-vent caution, fine-sieve step, gradual water adjustment and gentle post-cream heat are sound practical instructions.
+- Onion quantity, tomato-to-cashew ratio, spice levels and whether the base is cooked as a paste or chopped mixture vary between restaurant and home formulations. The current 250 g paneer / 3 tomatoes / ¼ cup cashews / ½ cup cream formulation is internally coherent; no adjustment is justified from source comparison alone.
+- No source-backed defect requiring a recipe edit was found. Preserve the recipe and image.
+
+Sources:
+- Chef Sanjyot Keer / Your Food Lab, “Paneer Butter Masala — Hotel Style”: https://www.youtube.com/watch?v=bUounn_Bmy4
+- Chef Neha Deepak Shah, “Paneer Butter Masala: Restaurant-Style”: https://www.youtube.com/watch?v=_jDIZy8cdbY
+- Dassana's Veg Recipes, “Paneer Butter Masala”: https://www.vegrecipesofindia.com/paneer-butter-masala/
+- Sandhya's Kitchen, “Restaurant-Style Paneer Butter Masala”: https://sandhyahariharan.co.uk/restaurant-style-paneer-butter-masala/
+
+No recipe JSON, index, image, or image path was changed in this follow-up.
