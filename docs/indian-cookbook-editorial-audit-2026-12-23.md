@@ -511,3 +511,23 @@ Sources:
 - Hindustan Times, “Murgh Ka Shorba”: https://www.hindustantimes.com/lifestyle/recipe/murgh-ka-shorba-recipe-a-protein-rich-indian-bone-broth-chicken-soup-for-winter-days-101765520444078.html
 
 No recipe JSON, index, image, or image path was changed.
+
+
+## Source-backed technique follow-up — Chicken Boti Kabab (ID 423, 2026-12-28)
+
+Compared the catalogue's boneless chicken boti kabab with NDTV Food's Chicken Boti Kebab, Spoons of Flavor, Epicurious' Shayma O. Saadat chicken boti kebabs, and other grilled boti preparations.
+
+- Boneless thigh cubes, thick yogurt/hung curd, ginger-garlic, Kashmiri chilli, cumin, coriander, garam masala, mustard oil and roasted gram flour are all documented boti-kebab ingredients. Cream and the catalogue's two-stage lemon/chilli then yogurt-spice marinade create a richer house formulation; they do not conflict with the dish's identity.
+- The recipe's 1½-inch cubes, 4-hour refrigerated marinade, skewer grilling and oven/tandoor alternatives are coherent. The 74°C endpoint is explicit in every cooking path and is more reliable than the estimated minutes or surface char.
+- The two-stage marinade's quantities are internally accounted for: 2 tbsp lemon juice and 2 tsp Kashmiri chilli are divided between the first and second stages; roasted gram flour is listed once and cooled before mixing into the dairy marinade.
+- The optional charcoal-smoke step is explicitly restricted to outdoors and requires heatproof tongs, a heatproof tray and removal of the charcoal before serving. This is a safer instruction than an unqualified indoor dhungar method; do not move burning charcoal indoors.
+- No source-backed defect requiring a recipe edit was found. Preserve the recipe and image.
+
+Sources:
+- NDTV Food, “Chicken Boti Kebab”: https://food.ndtv.com/recipe-chicken-boti-kebab-956343
+- Spoons of Flavor, “Easy Chicken Boti Kabab”: https://spoonsofflavor.com/chicken-boti-kabab/
+- Epicurious, Shayma O. Saadat, “Chicken Boti Kebabs”: https://www.epicurious.com/recipes/food/views/chicken-boti-kebabs-shayma-sadaat
+- Sobeys, “How to Grill Skewers and Kabobs”: https://www.sobeys.com/articles/how-to-cook-kabobs-on-the-grill
+- Health Canada, “Safe Internal Cooking Temperatures”: https://www.canada.ca/en/health-canada/services/general-food-safety-tips/safe-internal-cooking-temperatures.html
+
+No recipe JSON, index, image, or image path was changed.
