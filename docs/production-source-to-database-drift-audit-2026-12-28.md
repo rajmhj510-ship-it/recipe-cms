@@ -254,6 +254,12 @@ The complete 39-row review-candidate set is below. Production values are not aut
 | 767 | 702 | Buff Steamed Mo:Mo | 6 | 4 servings |
 | 771 | 705 | Lal Mohan | 12 | 12 pieces |
 
+### Review completion status
+
+**39/39 yield/serving candidates have now been checked against their full source recipe JSON**, including ingredient quantities and instruction sections. Coverage: Nepali (2), Indian (22), Arabic (5), Chinese (1), Continental (2), Mexican (1), Thai (3), Vietnamese (1), American (1), and Italian (1).
+
+The review separated unit/representation differences from actual count/range/volume differences. It did not authorize production overwrites. Two source JSON corrections were made where the method text had clear internal contradictions or repetition: the duplicate Lal Mohan serving step and the Tom Yum optional-milk wording. All other candidate records were left unchanged pending any required portion/yield measurement or editorial decision.
+
 Do not coerce piece, roll, dosa, flatbread, or sauce yields into numeric serving counts. Keep numeric servings distinct from descriptive yield labels. Review the 39 semantic differences before any data write; do not infer or overwrite a yield solely from ingredient quantities.
 
 ## Remaining cuisine yield-candidate review
