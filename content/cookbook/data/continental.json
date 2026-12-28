@@ -82,7 +82,7 @@
     "category": "Continental",
     "file": "data/continental/eggs-benedict.json",
     "image": "/cookbook/images/continental/eggs-benedict.jpg",
-    "description": "Toasted English muffin halves are topped with warm Canadian bacon, softly poached eggs, and a rich lemon Hollandaise. Serve immediately for a classic brunch dish.",
+    "description": "An American brunch classic associated with New York City, though competing origin stories credit Delmonico's and the Waldorf Hotel. Toasted English muffins are topped with Canadian bacon or ham, poached eggs and lemon Hollandaise; serve immediately while warm.",
     "time": "35 min",
     "difficulty": "Medium",
     "servings": "2 servings (4 muffin halves)"
@@ -412,7 +412,7 @@
     "category": "Continental",
     "file": "data/continental/fish-fingers.json",
     "image": "/cookbook/images/continental/fish-fingers.jpg",
-    "description": "Firm white fish is cut into even batons, coated in seasoned panko breadcrumbs, and fried until crisp and golden. Serve hot with tartar sauce, lemon wedges, and a fresh salad.",
+    "description": "Homemade British-style fish fingers, inspired by the frozen convenience food introduced to the UK by Birds Eye in 1955. Fresh white fish is cut into batons, coated in seasoned panko breadcrumbs and fried until crisp; this recipe is a fresh-fish home version with optional Parmesan.",
     "time": "40 min",
     "difficulty": "Easy",
     "servings": "4 servings"
@@ -808,7 +808,7 @@
     "category": "Continental",
     "file": "data/continental/egg-mayonnaise.json",
     "image": "/cookbook/images/continental/egg-mayonnaise.jpg",
-    "description": "A simple Continental starter of firm-boiled eggs served with smooth homemade mayonnaise, capers, cornichons, and fresh herbs. The mayonnaise is made with pasteurized egg yolks and kept chilled until serving.",
+    "description": "A European café-style cold starter of firm-boiled eggs served with smooth homemade mayonnaise, capers, cornichons and fresh herbs. The mayonnaise is made with pasteurized egg yolks and kept chilled until serving.",
     "time": "30 min",
     "difficulty": "Easy",
     "servings": "4 servings"
@@ -852,7 +852,7 @@
     "category": "Continental",
     "file": "data/continental/crispy-chicken-strips-with-garlic-herb-aioli.json",
     "image": "/cookbook/images/continental/crispy-chicken-strips-with-garlic-herb-aioli.jpg",
-    "description": "Tender chicken strips are marinated in seasoned buttermilk, coated in a crisp flour-and-cornstarch crust, and fried until golden. Serve with a fresh garlic-herb aioli and lemon wedges.",
+    "description": "American-style buttermilk fried chicken tenders: chicken strips are marinated, coated in a crisp flour-and-cornstarch crust, and fried until golden. Serve with a modern garlic-herb aioli-style mayonnaise made from pasteurized egg yolks, olive oil, lemon and fresh herbs.",
     "time": "2 hr 45 min, including 2 hr marinating",
     "difficulty": "Medium",
     "servings": "4 servings"
