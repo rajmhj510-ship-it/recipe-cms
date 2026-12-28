@@ -115,7 +115,7 @@
     "category": "Continental",
     "file": "data/continental/hash-brown-potato.json",
     "image": "/cookbook/images/continental/hash-brown-potato.jpg",
-    "description": "Grated potatoes are squeezed dry, seasoned simply, and pan-fried until the outside is crisp and golden and the centre is tender. Serve hot as a breakfast side or as a base for eggs and smoked fish.",
+    "description": "American diner-style hash brown patties made from raw grated potatoes, squeezed dry, seasoned and pan-fried until crisp and golden. This is distinct from Swiss rösti, which is commonly made with parboiled potatoes and formed into a larger, thicker cake.",
     "time": "35 min",
     "difficulty": "Easy",
     "servings": "4 hash-brown patties"
@@ -148,7 +148,7 @@
     "category": "Continental",
     "file": "data/continental/hamburger.json",
     "image": "/cookbook/images/continental/hamburger.jpg",
-    "description": "A straightforward beef burger with a juicy homemade patty, melted cheddar or Gruyère, fresh tomato, lettuce, pickles, and a tangy herb mayonnaise. Serve in toasted brioche buns with fries or a crisp salad.",
+    "description": "An American-style hamburger with a juicy ground-beef patty, melted cheddar or Gruyère, fresh tomato, lettuce, pickles and tangy herb mayonnaise. Serve in toasted brioche buns with fries or a crisp salad; toppings vary widely across modern diner and restaurant versions.",
     "time": "35 min",
     "difficulty": "Medium",
     "servings": "4 burgers"
@@ -654,7 +654,7 @@
     "category": "Continental",
     "file": "data/continental/grilled-steaks-with-hollandaise-sauce.json",
     "image": "/cookbook/images/continental/grilled-steaks-with-hollandaise-sauce.jpg",
-    "description": "Grilled beef steaks are served with a rich, lemony Hollandaise sauce made by emulsifying warm butter with egg yolks. Add asparagus or potatoes for a classic Continental main course.",
+    "description": "A contemporary steakhouse pairing of grilled beef steaks with classic French Hollandaise, an egg-yolk and warm-butter emulsion brightened with lemon or vinegar. Add asparagus or potatoes for a rich restaurant-style main course; the steak-and-Hollandaise combination is a modern pairing rather than a traditional regional dish.",
     "time": "45 min",
     "difficulty": "Hard",
     "servings": "2 servings"
@@ -720,7 +720,7 @@
     "category": "Continental",
     "file": "data/continental/greek-salad-horiatiki.json",
     "image": "/cookbook/images/continental/greek-salad.jpg",
-    "description": "A traditional Greek village salad of ripe tomatoes, cucumber, green pepper, red onion, Kalamata olives, and a thick piece of feta. Finished simply with extra-virgin olive oil, red-wine vinegar, and dried oregano.",
+    "description": "A traditional Greek village salad (horiatiki) of ripe tomatoes, cucumber, green pepper, red onion, Kalamata olives and a thick slab of feta. It is dressed simply with extra-virgin olive oil and dried oregano; red-wine vinegar is an optional variation, as many Greek versions rely on the salted tomato juices for acidity.",
     "time": "20 min",
     "difficulty": "Easy",
     "servings": "4 servings"
