@@ -1,7 +1,7 @@
 {
   "id": 109,
   "title": "Grilled Vegetable Pita",
-  "description": "Grilled Vegetable Pita is a wholesome Arabic wrap filled with smoky grilled vegetables, creamy garlic yogurt sauce, fresh herbs, and warm pita bread. It's perfect for a light lunch, dinner, or part of a mezze spread.",
+  "description": "A modern Middle Eastern-inspired vegetarian pita filled with smoky grilled vegetables, garlic-yogurt sauce and fresh herbs. Sumac and za’atar add a Levantine flavour profile; serve as a quick lunch or part of a mezze-style spread.",
   "category": "Arabic",
   "time": "40 min",
   "difficulty": "Easy",
@@ -36,9 +36,7 @@
     {
       "title": "For the Pita",
       "items": [
-        "4 large fresh pita breads",
-        "Fresh herbs: parsley or cilantro, chopped",
-        "Optional: pickled turnips or cucumbers for extra authenticity"
+        "Optional: pickled turnips or cucumbers, for tang and crunch"
       ]
     }
   ],
