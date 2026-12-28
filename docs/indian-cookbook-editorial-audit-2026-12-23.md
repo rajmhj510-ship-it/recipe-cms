@@ -264,3 +264,22 @@ This follows Health Canada guidance on lectins in dry legumes and Hong Kong Cent
 - https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fse_202602.html
 
 The ingredient list, yield, recipe identity, masala method, and image remain unchanged.
+
+
+## Source-backed technique follow-up — Tandoori Chicken (ID 492, 2026-12-28)
+
+Compared the catalogue's two-stage tandoori chicken method with Hari Ghotra's family-region account and recipe, MasterChef Pankaj Bhadouria's two-stage preparation, Sanjeev Kapoor Khazana's recipe, and the Singapore Health Promotion Board recipe developed with Chef Sakthivel Karrupaiah.
+
+- The first salt/acid rub followed by a thick yogurt-spice marinade is a documented traditional approach. Hari Ghotra explicitly describes a distinct two-stage marinade; other chefs use the same core combination of yogurt, ginger, garlic, Kashmiri chilli, mustard oil, garam masala and fenugreek.
+- Deep slits, hung curd, mustard oil, Kashmiri chilli, kasuri methi, skewering, high-heat cooking and a charred finish are all consistent with documented preparations. Marinade duration and exact spice proportions vary substantially; the catalogue's refrigerated 6–8 hour second marinade is a reasonable longer-marination version.
+- Tandoor, oven, and grill methods are separated rather than pretending their cooking times are interchangeable. All paths require a measured 74°C internal temperature; the recipe correctly warns that surface colour is not a reliable doneness test.
+- Raw chicken remains refrigerated during both marinade stages. No unsafe room-temperature marination instruction was found. The optional smoked-paprika variation is clearly labelled as a variation, not a defining traditional ingredient.
+- No source-backed defect requiring a recipe edit was found. Preserve the recipe and image.
+
+Sources:
+- Hari Ghotra, “Tandoori Chicken”: https://www.harighotra.co.uk/indian-recipes/courses/mains/tandoori-chicken
+- MasterChef Pankaj Bhadouria, “Tandoori Chicken without Tandoor or Oven”: https://www.youtube.com/watch?v=SE0y69w9cWE
+- Sanjeev Kapoor Khazana, “Tandoori Chicken”: https://www.youtube.com/watch?v=qh5WFrZN5Cs
+- Singapore Health Promotion Board / Singapore Heart Foundation, “Tandoori Chicken”: https://syn-p-001.sitecorecontenthub.cloud/api/public/content/cbe0acb09ffe49abb1b3c18a9f78a195?v=cd43db29#page=15
+
+No recipe JSON, index, image, or image path was changed in this follow-up.
