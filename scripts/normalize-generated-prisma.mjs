@@ -33,5 +33,5 @@ const count = await normalizeDirectory(root);
 console.log(
   count === 0
     ? "Generated Prisma TypeScript files already have clean line endings."
-    : \`Normalized trailing whitespace in \${count} generated Prisma TypeScript files.\`,
+    : "Normalized trailing whitespace in " + count + " generated Prisma TypeScript files.",
 );
