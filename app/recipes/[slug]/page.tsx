@@ -4,7 +4,6 @@ import type { Metadata } from "next";
 import { cookies } from "next/headers";
 import { prisma } from "../../../lib/prisma";
 import FavoriteButton from "./FavoriteButton";
-import IngredientScaler from "./IngredientScaler";
 import RecipeActions from "./RecipeActions";
 import { COOKIE_NAME, verifyAdminSession } from "../../../lib/admin-auth";
 import PublicHeader from "../../components/PublicHeader";
@@ -244,25 +243,21 @@ export default async function RecipePage({ params }: RecipePageProps) {
               <div className="mt-10 grid gap-8 md:mt-12 md:grid-cols-[0.8fr_1.2fr] print:hidden">
                 <section id="ingredients" className="scroll-mt-24">
                   <h2 className="text-2xl font-bold text-gray-900">Ingredients</h2>
-                  {recipe.servings && recipe.servings > 0 ? (
-                    <IngredientScaler sections={recipe.ingredientSections} originalServings={recipe.servings} />
-                  ) : (
-                    <div className="mt-5 space-y-8">
-                      {recipe.ingredientSections.map((section) => (
-                        <div key={section.id} className="rounded-2xl bg-gray-50 p-6">
-                          <h3 className="text-lg font-bold text-gray-900">{section.title}</h3>
-                          <ul className="mt-4 space-y-3">
-                            {section.items.map((item) => (
-                              <li key={item.id} className="flex gap-3 leading-7 text-gray-700">
-                                <span className="mt-3 h-2 w-2 shrink-0 rounded-full bg-orange-500" />
-                                <span>{item.text}</span>
-                              </li>
-                            ))}
-                          </ul>
-                        </div>
-                      ))}
-                    </div>
-                  )}
+                  <div className="mt-5 space-y-8">
+                    {recipe.ingredientSections.map((section) => (
+                      <div key={section.id} className="rounded-2xl bg-gray-50 p-6">
+                        <h3 className="text-lg font-bold text-gray-900">{section.title}</h3>
+                        <ul className="mt-4 space-y-3">
+                          {section.items.map((item) => (
+                            <li key={item.id} className="flex gap-3 leading-7 text-gray-700">
+                              <span className="mt-3 h-2 w-2 shrink-0 rounded-full bg-orange-500" />
+                              <span>{item.text}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    ))}
+                  </div>
                 </section>
 
                 <section id="instructions" className="scroll-mt-24">
