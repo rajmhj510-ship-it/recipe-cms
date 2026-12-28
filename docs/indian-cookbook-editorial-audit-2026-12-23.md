@@ -302,3 +302,22 @@ Sources:
 - Skinnytaste, “Chicken Tikka Kebab”: https://www.skinnytaste.com/chicken-tikka-kebab/
 
 No recipe JSON, index, image, or image path was changed in this follow-up.
+
+
+## Source-backed technique follow-up — Chicken Tikka Masala (ID 486, 2026-12-28)
+
+Compared the recipe's separate charred chicken tikka and tomato-onion cream gravy with Chef Sanjyot Keer's Your Food Lab restaurant-style method, Andy Cooks' published recipe, Swasthi's Recipes, and Great British Chefs.
+
+- The two-component structure—yogurt-spiced chicken cooked separately, then briefly folded into a rich tomato-based gravy—is the defining technique in the references and in the catalogue record.
+- The catalogue's boneless thigh meat, thick yogurt, ginger-garlic, lemon, Kashmiri chilli, mustard oil, cumin/coriander/garam masala, and high-heat char are well supported. Its tomato purée plus tomato paste, onion, cream, butter/ghee, optional cashew paste and kasuri methi form a coherent restaurant-style gravy. Published recipes vary between smooth makhani bases, onion-tomato masala, cashew-thickened sauce, and combinations of these; the current version is a valid formulation rather than an inconsistency.
+- The chicken is cooked separately to 74°C before it enters the gravy, and the final simmer is deliberately brief. This prevents the common ambiguity of partially cooking chicken in one stage and assuming the gravy will finish it safely.
+- Ingredient alternatives for ghee versus neutral oil/butter are clearly stated; the method accounts for the separate butter addition. No arithmetic or ingredient-use discrepancy was found.
+- No source-backed defect requiring a recipe edit was found. Preserve the recipe and image.
+
+Sources:
+- Chef Sanjyot Keer / Your Food Lab, “Chicken Tikka Masala Restaurant Style”: https://www.youtube.com/watch?v=wm5vqZcl8BQ
+- Andy Cooks, “Chicken Tikka Masala”: https://www.andy-cooks.com/blogs/recipes/chicken-tikka-masala
+- Swasthi's Recipes, “Chicken Tikka Masala”: https://www.indianhealthyrecipes.com/chicken-tikka-masala/
+- Great British Chefs, “Chicken Tikka Masala”: https://www.greatbritishchefs.com/recipes/chicken-tikka-masala-recipe
+
+No recipe JSON, index, image, or image path was changed in this follow-up.
