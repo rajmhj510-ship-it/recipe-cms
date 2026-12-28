@@ -1011,3 +1011,8 @@ A source-backed review covered Peda, Badam Barfi, Doodh Barfi, Kaju Katli, and K
 ## Indian regional identity source review — batch 12 (chutneys and salads) (2026-12-28)
 
 A source-backed review covered Mint Chutney, Dhaniya Chutney, Tomato Chutney, Kachumber Salad, and Mixed Vegetable Salad. The herb chutneys match common mint/coriander preparations; tomato chutney is retained as one of several South Indian cooked variations; kachumber and mixed salad match raw chopped vegetable side-dish patterns. Their descriptions and methods were retained. No images or production data changed. See [Indian regional identity source review — batch 12](indian-regional-identity-source-review-batch-12-2026-12-28.md).
+
+
+## Indian regional identity source review — batch 13 (mithai) (2026-12-28)
+
+A source-backed review covered Jalebi, Kulfi, Besan Barfi, Kopra Paak, and Rasmalai. Jalebi, besan barfi, kopra paak and rasmalai align with their documented batter/frying/syrup, roasted gram flour, coconut-khoya and chhena/rabri techniques. Kulfi's description was qualified to distinguish traditional slow-reduced milk kulfi from the recipe's condensed-milk/optional-cream home shortcut; the index was synchronized. No other recipe changes or image/production data changes were made. See [Indian regional identity source review — batch 13](indian-regional-identity-source-review-batch-13-2026-12-28.md).
