@@ -1512,3 +1512,6 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 
 - **Indian ID 505 Masala Dosa food-safety correction (2026-12-28):** Aligned rice/urad soaking with BC Centre for Disease Control / Public Health Ontario guidance (≤4°C for soaks longer than 4 hours; room-temperature maximum 4 hours), moved salt addition to before fermentation, added 74°C for 15 seconds cooking endpoint and refrigerated batter storage guidance (≤4°C, use within 5–7 days if not cooked within 24 hours). Filling, ratios, yield and image unchanged. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
+
+
+- **Indian ID 511 Sambar source check (2026-12-28):** Compared separately cooked toor dal, tamarind/vegetable simmer, freshly roasted spice blend and mustard/curry-leaf/hing tempering with Tarla Dalal, Pankaj Bhadouria and South Indian home-style references. The simpler no-roasted-dal masala is a valid variation; no recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
