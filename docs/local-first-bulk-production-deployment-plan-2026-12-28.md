@@ -66,3 +66,8 @@ After the single deployment reaches READY, verify the production alias, homepage
 - No production database import/sync is included.
 - No new recipes are added during the existing-catalogue audit.
 - Existing generated images are preserved; no image is regenerated, replaced or deleted.
+
+
+## Automatic Git deployment safeguard (2026-12-28)
+
+The repository root `vercel.json` now sets `git.deploymentEnabled` to `false`, preventing pushes to any Git branch from automatically creating Vercel deployments. This preserves the agreed workflow: GitHub main and CI remain the source of truth, while the user performs one production deployment from the locally validated checkout using the Vercel CLI. The Vercel project's Ignored Build Step was reset to automatic because an ignored/canceled Git build still consumes deployment quota. The CLI deployment method is separate from automatic Git deployments; do not re-enable Git deployments or use the Vercel deployment API for intermediate commits.
