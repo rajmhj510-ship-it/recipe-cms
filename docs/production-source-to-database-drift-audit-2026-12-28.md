@@ -110,6 +110,20 @@ The following four Nepali records were opened and checked directly in the curren
 
 No source recipe was changed and no production data was written during this review.
 
+## Indian cuisine yield-candidate review — batch 2
+
+Five Indian sweet recipes were opened and checked at the full JSON level. In all five, the source yield includes a unit (pieces) while the production values in the drift table are bare counts. These are representation-only differences, not evidence of a serving-count mismatch.
+
+| Source ID | Recipe | Source JSON evidence | Assessment |
+| ---: | --- | --- | --- |
+| 444 | Besan Barfi | 200 g besan, 150 g ghee and 300 g sugar; source yield 20 pieces. The method sets the slab before cutting into squares/diamonds but does not specify a count in the cutting step. | Preserve the source's 20-piece label; do not translate it to 20 servings. |
+| 442 | Classic Bengali Sandesh | 1.5 L milk is curdled into chenna; source yield 14 pieces. The method divides the cooked chenna into equal portions but does not repeat the count there. | The 14-piece label is descriptive; the database's bare 14 is a unit-loss issue only. |
+| 440 | Doodh Barfi | 1 L milk is reduced to milk solids; source yield 20 pieces. The method cuts the cooled slab into squares without specifying a count. | Preserve 20 pieces as the source yield; the recipe does not establish 20 servings. |
+| 439 | Badam Barfi | 250 g almonds and 200 g sugar; source yield 20 pieces. The method spreads the slab to 1–1.5 cm and cuts diamonds but does not independently count them. | The bare production value 20 loses the piece unit; no evidence supports treating it as servings. |
+| 441 | Kaju Katli | 250 g cashews and 125 g sugar; source yield 24 pieces. The method rolls to 3–5 mm and cuts diamonds without stating a separate count. | Preserve 24 pieces; do not infer a serving count from the number of diamonds. |
+
+No recipe source or production data was changed in this batch.
+
 ## Indian cuisine yield-candidate review — batch 1
 
 Five high-impact Indian candidates were opened at the full recipe-JSON level. Ingredients and method steps were checked against the source-index yield and time labels. The production values below come from the existing 39-row drift table; source values come from the current recipe JSON/index records.
