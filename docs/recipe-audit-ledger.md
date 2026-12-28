@@ -991,3 +991,8 @@ A source-backed review covered Classic Chole, Rajma Masala, Dal Tadka, Palak Pan
 ## Indian regional identity source review — batch 8 (2026-12-28)
 
 A source-backed review covered Paneer Butter Masala, Chicken Shahi Korma, Vegetable Korma, Vegetable Jalfrezi, and Aloo Dum. Paneer Butter Masala and Shahi Korma match their restaurant/Mughlai profiles; Vegetable Korma and Jalfrezi are retained as broadly titled variants without unsupported single-origin claims. Aloo Dum's generic home-style recipe had an unsupported “Bengali-style meal” serving label; this was removed and broad pairings retained. No other recipe or index changes were justified. No images or production data changed. See [Indian regional identity source review — batch 8](indian-regional-identity-source-review-batch-8-2026-12-28.md).
+
+
+## Indian regional identity source review — batch 9 (2026-12-28)
+
+A source-backed review covered Raita, Boondi Raita, Coconut Chutney, Poriyal, and Aloo Matar Bhaji. Raita, boondi raita and aloo matar were consistent with common home-style preparations. Coconut Chutney's oil-choice tip was broadened to acknowledge regional/household variation rather than assigning oils by state. Poriyal's oil ingredient/tip now allow coconut, sesame/gingelly or neutral vegetable oil rather than implying one exclusive authentic choice. No cuisine index changes were required; no images or production data changed. See [Indian regional identity source review — batch 9](indian-regional-identity-source-review-batch-9-2026-12-28.md).
