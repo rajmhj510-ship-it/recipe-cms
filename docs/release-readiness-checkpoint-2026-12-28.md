@@ -3,7 +3,8 @@
 Date: 2026-12-28  
 Repository: `rajmhj510-ship-it/recipe-cms`  
 Branch: `main`  
-Current main commit at this checkpoint: `a0477aa999b784fa02cc011a390862954d207084`
+Latest application commit validated by CI: `a0477aa999b784fa02cc011a390862954d207084`  
+Current `main` head after documentation reconciliation: `46eee3761db0992b9499147b32d6edeb82dea22e` (documentation-only commits after the validated application commit).
 
 ## Current validation status
 
