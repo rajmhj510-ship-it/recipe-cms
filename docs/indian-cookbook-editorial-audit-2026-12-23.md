@@ -735,3 +735,18 @@ Sources:
 - Chef Sanjyot Keer / Your Food Lab, “Homestyle Aloo Gobi”: https://www.youtube.com/watch?v=lqcAEuwtm0A
 - Hebbars Kitchen, “Aloo Gobi Dry”: https://hebbarskitchen.com/aloo-gobi-dry-recipe-aloo-gobhi-ki-sabji/
 - British Dietetic Association, “Aloo Gobi”: https://www.bda.uk.com/static/a3ed6145-5f4c-44f1-aea04949bc61318b/BDA303AlooGobi.pdf
+
+
+## Safety correction — Baingan Bharta (ID 475, 2026-12-28)
+
+Compared the catalogue's whole-eggplant roasting method with Sanjeev Kapoor Khazana, Chef Sanjyot Keer's Your Food Lab, Dassana's Veg Recipes, Cook With Manali and other Punjabi bharta methods. The flame/oven roasting, turning until the flesh collapses, peeling/mashing by hand, and cooking the pulp in onion-tomato masala are all consistent.
+
+One practical safety omission was found: the recipe roasted whole eggplants without first piercing or slitting the skin. Multiple established methods explicitly prick or cut the eggplant before direct-flame roasting. Added a clear instruction to prick each eggplant several times or make shallow slits so steam can escape during roasting. No other recipe formulation, method, yield or image change was made.
+
+Sources:
+- Sanjeev Kapoor Khazana, “Baingan Bharta”: https://www.youtube.com/watch?v=4K0Icc-oAbw
+- Chef Sanjyot Keer / Your Food Lab, “Baingan Ka Bharta”: https://www.youtube.com/watch?v=exp-Fo1H57U
+- Dassana's Veg Recipes, “Baingan Bharta”: https://www.vegrecipesofindia.com/baingan-bharta-recipe-punjabi-baingan-bharta-recipe/
+- Cook With Manali, “Baingan Bharta”: https://www.cookwithmanali.com/baingan-bharta/
+
+No index, image, or image path was changed.
