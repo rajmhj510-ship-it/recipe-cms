@@ -34,8 +34,27 @@ function same(left, right) {
   return JSON.stringify(stable(left)) === JSON.stringify(stable(right));
 }
 
+function assertExactKeys(value, allowed, label) {
+  if (!value || typeof value !== "object" || Array.isArray(value)) throw new Error(`${label} must be an object.`);
+  const unexpected = Object.keys(value).find((key) => !allowed.has(key));
+  if (unexpected) throw new Error(`${label} contains unsupported property: ${unexpected}.`);
+}
+
+function validateFieldValue(field, value, label) {
+  if (field === "title" && (typeof value !== "string" || !value.trim())) throw new Error(`${label} must be a non-empty string.`);
+  if (field === "description" && value !== null && typeof value !== "string") throw new Error(`${label} must be a string or null.`);
+  if (field === "servings" && value !== null && (!Number.isInteger(value) || value <= 0)) throw new Error(`${label} must be a positive integer or null.`);
+  if (field === "yieldLabel" && value !== null && (typeof value !== "string" || !value.trim())) throw new Error(`${label} must be a non-empty string or null.`);
+  if (field === "servingSuggestions" && value !== null) {
+    assertExactKeys(value, new Set(["title", "items"]), label);
+    if (typeof value.title !== "string" || !value.title.trim() || !Array.isArray(value.items) || !value.items.length || value.items.some((item) => typeof item !== "string" || !item.trim())) throw new Error(`${label} must contain a non-empty title and non-empty string items.`);
+  }
+  if (field === "chefTips" && value !== null && (!Array.isArray(value) || value.some((tip) => typeof tip !== "string" || !tip.trim()))) throw new Error(`${label} must be an array of non-empty strings or null.`);
+  if (field === "ingredientSections") validateSections(value, "items", label);
+  if (field === "instructionSections") validateSections(value, "steps", label);
+}
 function validateSections(value, childKey, label) {
-  if (!Array.isArray(value)) throw new Error(`${label} must be an array.`);
+  if (!Array.isArray(value) || value.length === 0) throw new Error(`${label} must be a non-empty array.`);
   for (const [index, section] of value.entries()) {
     if (!section || typeof section !== "object" || Array.isArray(section)) {
       throw new Error(`${label}[${index}] must be an object.`);
@@ -43,7 +62,7 @@ function validateSections(value, childKey, label) {
     if (typeof section.title !== "string" || !section.title.trim()) {
       throw new Error(`${label}[${index}].title must be a non-empty string.`);
     }
-    if (!Array.isArray(section[childKey])) {
+    if (!Array.isArray(section[childKey]) || section[childKey].length === 0) {
       throw new Error(`${label}[${index}].${childKey} must be an array.`);
     }
     for (const [itemIndex, item] of section[childKey].entries()) {
@@ -59,9 +78,9 @@ function validateSections(value, childKey, label) {
 }
 
 export function validateSyncManifest(manifest) {
-  if (!manifest || manifest.schemaVersion !== 1) {
-    throw new Error("Manifest schemaVersion must be 1.");
-  }
+  assertExactKeys(manifest, new Set(["schemaVersion", "approval", "entries"]), "Manifest");
+  if (manifest.schemaVersion !== 1) throw new Error("Manifest schemaVersion must be 1.");
+  assertExactKeys(manifest.approval, new Set(["status", "approvedBy", "reason"]), "Manifest approval");
   if (manifest.approval?.status !== "approved"
     || typeof manifest.approval.approvedBy !== "string"
     || !manifest.approval.approvedBy.trim()
@@ -78,6 +97,7 @@ export function validateSyncManifest(manifest) {
   let previousDatabaseId = 0;
   for (const [index, entry] of manifest.entries.entries()) {
     const label = `entries[${index}]`;
+    assertExactKeys(entry, new Set(["databaseId", "sourceId", "expectedBefore", "desired"]), label);
     if (!Number.isInteger(entry.databaseId) || entry.databaseId <= 0
       || !Number.isInteger(entry.sourceId) || entry.sourceId <= 0) {
       throw new Error(`${label} requires positive integer databaseId and sourceId.`);
@@ -92,35 +112,16 @@ export function validateSyncManifest(manifest) {
     databaseIds.add(entry.databaseId);
     sourceIds.add(entry.sourceId);
 
-    if (!entry.expectedBefore || !entry.desired
-      || typeof entry.expectedBefore !== "object" || typeof entry.desired !== "object") {
-      throw new Error(`${label} requires expectedBefore and desired objects.`);
-    }
+    assertExactKeys(entry.expectedBefore, ALLOWED_FIELDS, `${label}.expectedBefore`);
+    assertExactKeys(entry.desired, ALLOWED_FIELDS, `${label}.desired`);
     const beforeKeys = Object.keys(entry.expectedBefore).sort();
     const desiredKeys = Object.keys(entry.desired).sort();
     if (!beforeKeys.length || !same(beforeKeys, desiredKeys)) {
       throw new Error(`${label} expectedBefore and desired must contain the same non-empty field set.`);
     }
     for (const field of beforeKeys) {
-      if (!ALLOWED_FIELDS.has(field)) throw new Error(`${label} contains forbidden field: ${field}`);
-    }
-    if (Object.hasOwn(entry.desired, "servings")
-      && entry.desired.servings !== null
-      && (!Number.isInteger(entry.desired.servings) || entry.desired.servings <= 0)) {
-      throw new Error(`${label}.desired.servings must be a positive integer or null.`);
-    }
-    if (Object.hasOwn(entry.desired, "yieldLabel")
-      && entry.desired.yieldLabel !== null
-      && (typeof entry.desired.yieldLabel !== "string" || !entry.desired.yieldLabel.trim())) {
-      throw new Error(`${label}.desired.yieldLabel must be a non-empty string or null.`);
-    }
-    if (Object.hasOwn(entry.desired, "ingredientSections")) {
-      validateSections(entry.desired.ingredientSections, "items", `${label}.desired.ingredientSections`);
-      validateSections(entry.expectedBefore.ingredientSections, "items", `${label}.expectedBefore.ingredientSections`);
-    }
-    if (Object.hasOwn(entry.desired, "instructionSections")) {
-      validateSections(entry.desired.instructionSections, "steps", `${label}.desired.instructionSections`);
-      validateSections(entry.expectedBefore.instructionSections, "steps", `${label}.expectedBefore.instructionSections`);
+      validateFieldValue(field, entry.expectedBefore[field], `${label}.expectedBefore.${field}`);
+      validateFieldValue(field, entry.desired[field], `${label}.desired.${field}`);
     }
   }
   return manifest;
