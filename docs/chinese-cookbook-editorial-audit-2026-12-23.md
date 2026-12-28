@@ -81,3 +81,55 @@ USDA Food Safety and Inspection Service guidance says poultry should be marinate
 ## Change-control summary
 
 Only the six listed source JSON corrections and this tracking document are part of this Chinese review batch. No recipes were added or deleted, no IDs were changed, and no image assets or image paths were modified.
+
+## Source-backed regional technique review — Batch 1 (2026-12-28)
+
+### Bean Curd Soup (Doufu Tang) (ID 211)
+
+- Compared the light tofu/shiitake/carrot broth with The Woks of Life, Women's Weekly Food and a Chinese tofu-mushroom soup method.
+- Soft or silken tofu, mushrooms, carrot, ginger, garlic, scallion and light soy in chicken or vegetable broth form a coherent Chinese home-style soup. The optional cooked chicken/shrimp/pork is clearly separated from the vegetarian base.
+- The recipe correctly requires optional meat to be cooked separately before adding, and the optional dried-shiitake soaking liquid is only used if strained and boiled. The 6-cup stock for four servings is consistent with published tofu soups that yield about 7 cups for four.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- The Woks of Life, “Tofu Soup”: https://thewoksoflife.com/tofu-soup/
+- Women's Weekly Food, “Chinese Noodle, Tofu and Vegetable Soup”: https://www.womensweeklyfood.com.au/recipe/dinner/chinese-noodle-tofu-and-vegetable-soup-29231/
+- Savory China, “Easy Tofu Mushroom Soup”: https://savorychina.com/easy-tofu-mushroom-soup
+
+### Bok Choy with Black Mushrooms (ID 223)
+
+- Compared the baby bok choy/rehydrated shiitake stir-fry with Food Network, China Sichuan Food and Scruff & Steph.
+- Dried shiitake soaking, reserving strained mushroom liquid, briefly blanching bok choy and finishing with oyster/soy sauce plus cornstarch slurry are documented techniques. The 12–15 dried mushrooms for 500 g bok choy are within the range of reference recipes.
+- The 30–45-second blanch is shorter than some recipes' 2-minute blanch, but the catalogue uses baby bok choy and finishes it in the wok; tender-crisp is the intended endpoint. The 3 tbsp soaking liquid gives a concentrated glaze rather than a saucy braise.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Food Network, “Stir-fried Baby Bok Choy with Shiitake Mushrooms”: https://www.foodnetwork.com/recipes/stir-fried-baby-bok-choy-with-shiitake-mushrooms-1960843
+- China Sichuan Food, “Bok Choy and Mushroom Stir Fry”: https://www.chinasichuanfood.com/bok-choy-and-mushroom/
+- Scruff & Steph, “Bok Choy and Shiitake Mushroom Stir Fry”: https://scruffandsteph.com/2020/02/21/bok-choy-and-shiitake-mushroom-stir-fry/
+
+### Braised Chicken Drumsticks (ID 216)
+
+- Compared the soy/rock-sugar braise with Lee Kum Kee's Hong Shao Ji, The Woks of Life's red-braised chicken and a Hong Kong braised-drumstick method.
+- Bone-in chicken seared before braising with ginger, garlic, scallions, light/dark soy, Shaoxing wine and sugar is a coherent Chinese home-style red-braise. The catalogue uses oyster sauce as an umami variation and keeps the sauce quantity relatively concentrated.
+- The 25–35-minute covered braise is appropriate for whole drumsticks and is controlled by the 74°C thickest-part endpoint, not time alone. The raw-chicken marinade is explicitly refrigerated.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Lee Kum Kee, “Chinese Style Red Braised Chicken (Hong Shao Ji)”: https://usa.lkk.com/en/recipes/chinese-style-red-braised-chicken-recipe---hong-shao-ji
+- The Woks of Life, “Red Braised Chicken (Hongshao Ji)”: https://thewoksoflife.com/red-braised-chicken-hongshao-ji/
+- Krumpli, “Chinese Soy Sauce Braised Chicken Legs”: https://www.krumpli.co.uk/soy-sauce-chicken/
+
+### Cabbage Salad (ID 246)
+
+- Compared the recipe's shredded cabbage/carrot/pepper salad with Chinese cabbage slaw and sesame-soy dressing references.
+- Cabbage, carrot, scallion, soy sauce, rice vinegar, sesame oil, ginger and garlic form a familiar Chinese-inspired slaw profile. Red cabbage, bell pepper, cilantro, nuts and chilli oil are contemporary salad additions, and the description correctly says “Chinese-inspired” rather than claiming a canonical traditional dish.
+- The optional fish sauce is explicitly labelled Southeast Asian-inspired and omitted for the Chinese-style dressing. Dressing just before service, adding nuts at the end and washing produce before cutting are sound practices.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Moorlands Eater, “Chinese Coleslaw Salad”: https://moorlandseater.com/chinese-coleslaw-salad/
+- Mosh, “Chinese Cabbage Salad”: https://mosh.com.sg/chinese-cabbage-salad-recipe/
+- Lauren's Latest, “Chinese Cabbage Salad with Sesame Dressing”: https://laurenslatest.com/chinese-cabbage-salad-with-sesame-dressing/
+
+No recipe JSON, index, image, or image path was changed in this batch.
