@@ -1,7 +1,7 @@
 {
   "id": 815,
   "title": "Khao Moo Daeng (Thai Red BBQ Pork with Rice)",
-  "description": "Thai red barbecue pork is marinated with five-spice, garlic, soy, honey, and red bean curd, roasted until glazed and tender, then sliced over jasmine rice with a savoury red gravy, cucumber, and hard-cooked egg.",
+  "description": "Khao moo daeng is a Thai-Chinese street-food plate of red roast pork over jasmine rice, adapted from Cantonese char siu and served with a savoury-sweet gravy. This home-style version uses five-spice, honey, soy and red fermented bean curd in the pork marinade, with Thai fermented soybean sauce (tao jiew) and toasted sesame in the gravy.",
   "category": "Thai",
   "time": "1 hr 15 min, plus 6–12 hr marinating",
   "difficulty": "Medium",
@@ -28,11 +28,13 @@
       "title": "For the Red Gravy",
       "items": [
         "250 ml unsalted chicken stock",
-        "2 tbsp light soy sauce",
-        "1 tbsp oyster sauce",
-        "1 tbsp hoisin sauce",
+        "1 tbsp light soy sauce",
+        "1 tbsp Thai fermented soybean sauce (tao jiew)",
+        "1 tsp oyster sauce (optional home-style variation)",
+        "1 tsp hoisin sauce (optional home-style variation)",
         "1 tbsp honey or palm sugar",
         "1 tsp sesame oil",
+        "1 tbsp toasted white sesame seeds",
         "1½ tsp cornstarch mixed with 2 tbsp cold water",
         "A pinch of white pepper"
       ]
@@ -69,8 +71,8 @@
     {
       "title": "Make the Red Gravy",
       "steps": [
-        "Combine the chicken stock, soy sauce, oyster sauce, hoisin, honey, sesame oil, and white pepper in a saucepan.",
-        "Bring to a gentle simmer and cook for 2–3 minutes.",
+        "Combine the chicken stock, light soy sauce, tao jiew, oyster sauce and hoisin if using, honey or palm sugar, sesame oil, toasted sesame seeds, and white pepper in a saucepan.",
+        "Bring to a gentle simmer and cook for 2–3 minutes so the flavours combine.",
         "Whisk the cornstarch slurry again and add gradually, stirring until the gravy is glossy and lightly thickened.",
         "Taste and adjust the seasoning."
       ]
