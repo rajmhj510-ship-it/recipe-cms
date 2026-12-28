@@ -1,7 +1,7 @@
 {
   "id": 801,
   "title": "Pad Thai",
-  "description": "Thailand's iconic stir-fried rice noodles are tossed with a balanced tamarind, fish sauce, and palm sugar dressing, then combined with shrimp, tofu, egg, bean sprouts, and spring onion. Finish with crushed peanuts, lime, and chilli to taste.",
+  "description": "A home-style Pad Thai inspired by central Thai street-food cooking: rice noodles are stir-fried with a balanced tamarind, fish sauce and palm sugar sauce, tofu, shrimp, egg, dried shrimp and sweet preserved radish. Finish with Chinese chives or spring onion, bean sprouts, crushed peanuts, lime and chilli; chicken is an optional alternative to shrimp.",
   "category": "Thai",
   "time": "35 min",
   "difficulty": "Medium",
@@ -14,7 +14,6 @@
         "2 tbsp tamarind paste",
         "2 tbsp fish sauce",
         "1½ tbsp palm sugar or brown sugar",
-        "1 tbsp fresh lime juice",
         "1 tsp light soy sauce, optional"
       ]
     },
@@ -25,9 +24,11 @@
         "2 tbsp neutral oil",
         "2 garlic cloves, minced",
         "2 shallots, thinly sliced",
+        "1 tbsp dried shrimp, rinsed and finely chopped (optional but traditional in many versions)",
+        "1 tbsp sweet preserved radish (chai po), rinsed and finely chopped (optional)",
         "150 g raw shrimp, peeled and deveined",
         "100 g firm tofu, cut into small cubes",
-        "150 g boneless chicken breast or thigh, thinly sliced (optional alternative to shrimp)",
+        "300 g boneless chicken breast or thigh, thinly sliced (optional alternative to shrimp)",
         "2 large eggs, lightly beaten"
       ]
     },
@@ -35,7 +36,7 @@
       "title": "For the Vegetables and Garnish",
       "items": [
         "1 cup bean sprouts",
-        "3 spring onions, cut into short lengths",
+        "½ cup Chinese chives, cut into 3 cm lengths (or spring onions)",
         "¼ cup roasted peanuts, crushed",
         "2 tbsp chopped fresh cilantro",
         "Lime wedges",
@@ -56,7 +57,7 @@
     {
       "title": "Make the Sauce",
       "steps": [
-        "Combine the tamarind paste, fish sauce, palm sugar, lime juice, and soy sauce if using.",
+        "Combine the tamarind paste, fish sauce, and palm sugar. Add soy sauce if using.",
         "Stir until the sugar dissolves. Taste and adjust so the sauce is balanced between sour, salty, and sweet."
       ]
     },
@@ -73,6 +74,7 @@
       "steps": [
         "Add the remaining oil to the wok.",
         "Add the garlic and shallots and stir-fry for about 30 seconds until fragrant.",
+        "Add the dried shrimp and sweet preserved radish if using; stir-fry briefly to release their aroma.",
         "Push the aromatics to one side and pour in the beaten eggs.",
         "Scramble gently until just set."
       ]
@@ -89,7 +91,7 @@
       "title": "Finish the Pad Thai",
       "steps": [
         "Return the cooked tofu and shrimp or chicken to the wok.",
-        "Add the bean sprouts and spring onions and toss for 30–60 seconds. For diners at higher risk from foodborne illness, cook the sprouts thoroughly rather than leaving them crisp or lightly cooked.",
+        "Add the bean sprouts and Chinese chives or spring onions and toss for 30–60 seconds. For diners at higher risk from foodborne illness, cook the sprouts thoroughly rather than leaving them crisp or lightly cooked.",
         "Remove from the heat and fold in half of the crushed peanuts and all the chopped cilantro."
       ]
     },
