@@ -99,3 +99,12 @@ A dedicated manifest-driven runner has been added at `scripts/apply-approved-rec
 The validator tests are exposed as `npm run test:approved-recipe-content-sync` and are part of the quality workflow. The first GitHub quality run #3481 (ID `52259726728`) exposed a negative-test fixture error. The test fixture was corrected in commit `1e8fdbfe7e068c6998fa4784cdae8f52c4bc1177`; full quality run #3482 (ID `52260062255`) completed successfully with all 36 substantive steps passing.
 
 No production manifest has been created or approved. No production database writes or deployments were performed. The runner is infrastructure for a future reviewed operation, not an instruction to apply the nine-record proposal.
+
+
+## Latest guarded-sync runner validation (2026-12-28)
+
+The runner now refreshes the parent Recipe `updatedAt` timestamp when an approved update changes only ingredient sections, only instruction sections, or both section types without scalar recipe fields. Focused tests also verify that mixed scalar/section changes and scalar-only changes are not misclassified as section-only updates. Implementation commit `b374bc8`; test commit `28af2aa`.
+
+The latest full GitHub quality workflow is [#3506](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52269653970), run ID `52269653970`, validated commit `28af2aa5c5fa866f8a53ea1fba5554ccf3b00506`. All 36 substantive steps passed, including strict manifest tests, lint, typecheck, complete cookbook audits, production build and social-image smoke test.
+
+This is CI validation only. The runner has not been executed against production; no manifest has been approved; no production rows, migrations, or deployment were changed. The user must still pull current main and repeat local validation before the final deployment gate.
