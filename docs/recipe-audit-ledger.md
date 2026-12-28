@@ -1476,3 +1476,6 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 
 - **Indian ID 490 Chicken Vindaloo regional identity check (2026-12-28):** Confirmed the vinegar/chilli/garlic/ginger/whole-spice profile against Maunika Gowardhan and Goan references. Kept the “Goan-style” adaptation wording: chicken is an adaptation of the historically pork-based dish; onion/tomato appear in documented chicken variants and optional coconut remains a house variation. 74°C chicken endpoint and refrigerated marination are explicit. No recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
+
+
+- **Indian ID 484 Chicken Shahi Korma source check (2026-12-28):** Compared yogurt-marinated bone-in chicken, browned onion, cashew/melon-seed paste, cream, whole spices, saffron and rose water with Sanjeev Kapoor, Swasthi's Recipes, Kaiser Lashkari's restaurant recipe and BonG Eats. Nut choices and onion-paste sequencing vary; current Mughlai-style method is coherent and checks chicken to 74°C. No recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
