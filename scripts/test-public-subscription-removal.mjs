@@ -3,6 +3,7 @@ import { access, readFile } from "node:fs/promises";
 
 const home = await readFile(new URL("../app/page.tsx", import.meta.url), "utf8");
 const header = await readFile(new URL("../app/components/PublicHeader.tsx", import.meta.url), "utf8");
+const favorites = await readFile(new URL("../app/favorites/page.tsx", import.meta.url), "utf8");
 const admin = await readFile(new URL("../app/admin/page.tsx", import.meta.url), "utf8");
 const readme = await readFile(new URL("../README.md", import.meta.url), "utf8");
 const envExample = await readFile(new URL("../.env.example", import.meta.url), "utf8");
@@ -22,6 +23,7 @@ console.log("PASS: subscriber administration UI is absent; existing database rec
 
 assert.doesNotMatch(header, /getAuth|isMemberAuthConfigured|auth\/sign-in|SignOutButton|My Account/);
 assert.doesNotMatch(header, /href=["']\/admin["']|>Admin</);
+assert.doesNotMatch(favorites, /href=["']\/admin(?:\/|["'])|admin dashboard|Manage Recipes/);
 for (const route of [
   "../app/auth/sign-in/page.tsx",
   "../app/auth/sign-up/page.tsx",
@@ -36,4 +38,4 @@ const authApi = await readFile(new URL("../app/api/auth/[...path]/route.ts", imp
 assert.match(authApi, /status: 404/);
 assert.doesNotMatch(authApi, /getAuth|createNeonAuth/);
 console.log("PASS: public member sign-in, sign-up, account, recovery, and auth API routes are disabled.");
-console.log("PASS: public navigation contains no admin login CTA; the admin route remains directly protected.");
+console.log("PASS: public navigation and favorites empty state contain no admin login CTA.");
