@@ -110,6 +110,20 @@ The following four Nepali records were opened and checked directly in the curren
 
 No source recipe was changed and no production data was written during this review.
 
+## Indian cuisine yield-candidate review — batch 4
+
+Five more Indian recipe JSON records were inspected, including ingredient quantities and all titled method sections.
+
+| Source ID | Recipe | Source JSON evidence | Assessment |
+| ---: | --- | --- | --- |
+| 422 | Reshmi Kabab | 700 g chicken; source yield 4 servings. Method gives a 20-minute first tenderizing rest, then 4–6 hours or overnight in the main marinade. Tandoor/grill, oven and stovetop are separate alternative cooking sections. | Production 4–5 versus source 4 is a modest range mismatch. The method's 6–8-hour total label is consistent with the marinade and preparation stages. |
+| 433 | Sandesh | 1 L milk is converted to chhena, then kneaded, sweetened and shaped; source yield 12 pieces. The shaping method does not specify a count. | Production's bare 12 is a unit-loss difference only; preserve 12 pieces, not 12 servings. |
+| 450 | Rava Coconut Laddu | Source yield 18 ladoos. The four tablespoons of ghee are accounted for across roasting rava, roasting nuts/coconut and greasing hands. | The source yield is descriptive and ingredient allocation is internally accounted for. Do not interpret 18 as servings. |
+| 445 | Kopra Paak (Coconut Burfi) | Source yield 20 pieces; ingredients use fresh coconut, khoya, sugar and milk. The method sets the slab and cuts it after cooling. | Production's bare 20 loses the unit; this is not 20 servings. |
+| 438 | Kulfi | Source yield 8 kulfi; the method fills molds and freezes at least 6–8 hours or overnight. | Production's bare 8 loses the frozen-unit label. Preserve “8 kulfi,” not 8 servings. |
+
+No recipe or production record was changed in this batch.
+
 ## Indian cuisine yield-candidate review — batch 3
 
 Five further Indian candidates were checked against their complete source JSON. The yield differences in this batch are principally unit-preservation or modest range differences; no automatic production correction is justified.
