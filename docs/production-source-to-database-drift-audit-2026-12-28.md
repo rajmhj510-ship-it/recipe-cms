@@ -76,7 +76,7 @@ The Jeri and Bara differences materially affect planning time. The source labels
 
 ### Yield/serving differences
 
-The source and database differ in 151 parsed yield-field comparisons. A semantic normalization distinguishes **39 actual value/meaning differences** from **112 representation-only differences** (for example, a source numeric serving count stored as a text label such as `4 servings` in production).
+The source and database differ in 151 parsed yield-field comparisons. Normalizing straightforward numeric labels such as `4 servings` distinguishes **112 representation-only differences** from **39 remaining review candidates**. The latter bucket includes true quantity/count differences as well as cases where one side adds context or piece-count detail; it is not a claim that all 39 are incorrect.
 
 Examples of actual differences requiring editorial review include:
 
@@ -90,6 +90,52 @@ Examples of actual differences requiring editorial review include:
 - Tom Kha Gai and Tom Yum Gai: production 4 servings; source 4 starter portions.
 - Vietnamese Fresh Spring Rolls: production 8 servings; source 8 rolls.
 - Lal Mohan: production 12 servings; source 12 pieces.
+
+
+
+The complete 39-row review-candidate set is below. Production values are not automatically preferred over source values, or vice versa.
+
+| DB row | Source ID | Recipe | Production value | Current source value |
+| ---: | ---: | --- | --- | --- |
+| 600 | 444 | Besan Barfi (Gram Flour Fudge) | 20 | 20 pieces |
+| 620 | 442 | Classic Bengali Sandesh | 14 | 14 pieces |
+| 629 | 440 | Doodh Barfi (Milk Fudge) | 20 | 20 pieces |
+| 630 | 506 | Dosa | About 10–12 dosas | About 20–24 medium dosas |
+| 639 | 488 | Hyderabadi Dum Biryani (Chicken) | 4–5 servings | 4 servings |
+| 596 | 439 | Badam Barfi (Almond Fudge) | 20 | 20 pieces |
+| 646 | 441 | Kaju Katli (Cashew Fudge) | 24 | 24 pieces |
+| 647 | 443 | Kalakand (Milk Cake) | 15 | 15 pieces |
+| 661 | 436 | Motichoor Ladoo | 25 | 25 small ladoos |
+| 664 | 451 | Mysore Pak | 16 | 16 pieces |
+| 672 | 430 | Pani Puri (Golgappa) | 4 | 4 servings (about 20–24 puris) |
+| 673 | 431 | Pani Puri Masala | 10 | About 10 servings of pani |
+| 679 | 493 | Pork Vindaloo | 4–6 servings | 5–6 servings |
+| 687 | 450 | Rava Coconut Laddu | 18 | 18 ladoos |
+| 690 | 422 | Reshmi Kabab | 4–5 servings | 4 servings |
+| 693 | 433 | Sandesh | 12 | 12 pieces |
+| 694 | 420 | Seekh Kebab | 6–8 servings | 6 servings |
+| 696 | 524 | Restaurant-Style Mushroom Masala with Matar | 6 | 3–4 servings |
+| 700 | 492 | Tandoori Chicken (Two-Stage Marinade) | 3–4 servings | 4 servings |
+| 650 | 445 | Kopra Paak (Coconut Burfi) | 20 | 20 pieces |
+| 652 | 438 | Kulfi | 8 | 8 kulfi |
+| 619 | 449 | Churma Ladoo | 15 | 15 ladoos |
+| 436 | 115 | Chicken Kabsa (Spiced Rice with Chicken) | 8 | 6 servings |
+| 443 | 110 | Khubz (Arabic Flatbread) | 8 | 8 flatbreads |
+| 445 | 119 | Kofta | 4 | 3 servings |
+| 447 | 116 | Maklouba (Upside-Down Rice with Meat & Vegetables) | 8 servings (chicken version) | 8 servings |
+| 448 | 118 | Mandi – Spiced Rice with Meat | 6–8 servings (chicken version) | 6–8 servings |
+| 463 | 214 | Chicken Fried Rice | 3–4 servings | 3 servings |
+| 554 | 320 | Meatballs with Tomato Sauce | 4–6 servings | 4 servings |
+| 743 | 617 | Chicken Quesadillas | 2–4 servings (4 quesadillas) | 4 servings (4 quesadillas) |
+| 552 | 392 | Mayonnaise | About 150 ml | About 180 ml |
+| 780 | 814 | Gai Thod (Thai Fried Chicken) | 4–6 servings | 4 servings |
+| 789 | 807 | Tom Kha Gai (Thai Coconut Chicken Soup) | 4 servings | 4 starter portions |
+| 790 | 805 | Tom Yum Gai (Thai Spicy and Sour Chicken Soup) | 4 servings | 4 starter portions |
+| 798 | 1403 | Vietnamese Fresh Spring Rolls (Gỏi Cuốn) | 8 servings | 8 rolls |
+| 434 | 1401 | Baked Macaroni and Cheese | 4–6 | 4–6 servings |
+| 728 | 921 | Italian Herb Seasoning | About ½ cup | About 1 cup |
+| 767 | 702 | Buff Steamed Mo:Mo | 6 | 4 servings |
+| 771 | 705 | Lal Mohan | 12 | 12 pieces |
 
 Do not coerce piece, roll, dosa, flatbread, or sauce yields into numeric serving counts. Keep numeric servings distinct from descriptive yield labels. Review the 39 semantic differences before any data write; do not infer or overwrite a yield solely from ingredient quantities.
 
