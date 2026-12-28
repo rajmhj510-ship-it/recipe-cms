@@ -1434,3 +1434,6 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 
 - **Indian ID 509 Aloo Paratha source check (2026-12-28):** Compared the dough/resting, potato filling, stuffing/rolling, tawa cooking and serving technique with documented methods from Rohit Ghai, Tarla Dalal and Ranveer Brar. The current method is coherent; spice blends and raw-versus-cooked onion/filling variants differ across sources and do not prove a defect. The modest 1–2 tbsp filling instruction is conservative but should not be changed without tested filling weights. No recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
+
+
+- **Indian ID 472 Chana Masala source check (2026-12-28):** Compared the chickpea cooking, onion-tomato bhunao, reserved cooking-liquid simmer and finishing technique with Food Network Kitchen, Dassana's Veg Recipes and Chef Sanjyot Keer. Clarified the optional black tea bag as a colour aid and black cardamom as an aromatic option; these are not interchangeable for the same purpose. No other recipe formulation or image changes. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
