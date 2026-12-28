@@ -1574,3 +1574,65 @@ Sources:
 - Swasthi's Recipes, “Vegetable Salad”: https://www.indianhealthyrecipes.com/vegetable-salad/
 
 No image files or image paths were changed in this review group.
+
+## Technique and food-storage follow-up — Motichoor Ladoo (ID 436, 2026-12-28)
+
+Compared the catalogue's fine besan boondi, syrup absorption and ladoo shaping with Dassana's Veg Recipes, Hebbars Kitchen, Subbus Kitchen and IFB's motichoor-laddu method.
+
+- One cup besan with approximately ¾ cup water makes a flowing batter for tiny boondi; the exact water varies with flour. A perforated boondi ladle, moderate frying and stopping before the pearls become crisp are central to the soft motichoor texture.
+- One cup sugar to ½ cup water cooked to a light one-thread stage is supported by IFB and Dassana. The catalogue's saffron, cardamom and optional rose water are standard flavourings.
+- The 25-small-ladoo yield is plausible for the stated one-cup besan batch; published yields vary with pearl size and portioning. The recipe includes saffron-infused milk and correctly directs prompt cooling and covered refrigeration rather than claiming an ambient shelf life.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Dassana's Veg Recipes, “Motichoor Ladoo”: https://www.vegrecipesofindia.com/motichoor-ladoo-recipe-motichur-laddu/
+- IFB, “How to Make Motichoor Ladoo at Home”: https://www.ifbappliances.com/blog/how-to-make-motichoor-laddu
+- Hebbars Kitchen, “Motichoor Ladoo”: https://hebbarskitchen.com/motichoor-ladoo-recipe-motichoor-laddu/
+- Subbus Kitchen, “Motichoor Ladoo”: https://www.subbuskitchen.com/motichoor-ladoo-recipe/
+
+## Regional history and technique follow-up — Mulligatawny Soup (ID 426, 2026-12-28)
+
+Compared the catalogue's red-lentil, vegetable, apple and coconut-milk soup with NDTV Food's Anglo-Indian history/recipe, the British Dietetic Association's mulligatawny soup, Clove Garden and historical Anglo-Indian cookery sources.
+
+- The description correctly frames mulligatawny as an Anglo-Indian soup whose name derives from Tamil “milagu thanni” (pepper water), related to South Indian rasam traditions. The soup evolved into many versions, including lentil, vegetable, apple, chicken and coconut-milk variations.
+- Red lentils, carrot, apple, onion, garlic, ginger, warm spices, stock and coconut milk/cream are all documented in modern Anglo-Indian variants. The catalogue's fully vegetarian base with optional cooked chicken or tofu is clearly identified as a version, not a single canonical recipe.
+- A 25–30-minute gentle simmer is appropriate for red lentils and diced vegetables; blending to a smooth or textured finish is an established choice. The recipe includes safe blender venting instructions and prompt leftover cooling/reheating guidance.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- NDTV Food, “Mulligatawny Soup: How Soup Met Rasam”: https://food.ndtv.com/food-drinks/mulligatawny-soup-how-soup-met-rasam-and-became-a-favourite-anglo-indian-dish-1730457
+- British Dietetic Association, “Mulligatawny Soup”: https://www.bda.uk.com/static/0287822d-b8e1-4bef-a2ec2b4cc8ad21e8/BDA407MulligatawnySoup.pdf
+- Clove Garden, “Mulligatawny Soup”: https://www.clovegarden.com/recipes/boc_mullig1.html
+- Pfeiffer Family, “Mulligatawny”: https://cookbook.pfeiffer.net.au/mulligatawny/
+
+## Regional authenticity and technique follow-up — Kashmiri Rogan Josh (Pandit Style) (ID 498, 2026-12-28)
+
+Compared the catalogue's no-onion/no-garlic/no-tomato mutton curry with Uttarakhand Open University's Regional Cuisines of India-I, Nalini Moti Sadhu's family recipe as published by Mint Lounge, Piping Pot Curry and other Kashmiri Pandit-style references.
+
+- Bone-in mutton, mustard oil, yogurt, Kashmiri chilli, fennel, dry ginger, asafoetida and whole spices are supported elements of the Pandit-style profile. Omitting onion, garlic and tomato is an important distinction from many restaurant adaptations.
+- The 2 tbsp fennel and 1 tbsp dry ginger are assertive quantities; published formulations vary widely, from a few teaspoons to several tablespoons of fennel per kilogram. The catalogue's 2 tbsp is therefore not demonstrably erroneous.
+- The recipe uses Kashmiri chilli powder for colour rather than ratan jot/mawal. This is a documented practical substitute when the traditional colourant is unavailable; the method does not falsely claim to use ratan jot.
+- Gradual yogurt incorporation over low heat, gentle covered braising and a relatively fluid finish are consistent with the style. The 75–100-minute simmer is adjusted for the cut and age of mutton.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Uttarakhand Open University, “Regional Cuisines of India-I,” Roganjosh: https://www.uou.ac.in/sites/default/files/slm/BHM-502AT.pdf
+- Mint Lounge, Nalini Moti Sadhu's “Mutton Roganjosh”: https://www.livemint.com/mint-lounge/features/recipe-reclaiming-a-kashmiri-pandit-sunday-lunch-staple-after-lockdown/amp-11597231880413.html
+- Piping Pot Curry, “Rogan Josh”: https://pipingpotcurry.com/rogan-josh/
+- Free Press Journal, “The Truth About Rogan Josh”: https://www.freepressjournal.in/food/the-truth-about-rogan-josh
+
+## Regional technique follow-up — Mysore Pak (ID 451, 2026-12-28)
+
+Compared the catalogue's besan-ghee-sugar sweet with Karnataka Tourism's regional-cuisine recipe, Hebbars Kitchen and food-technology descriptions of the traditional Mysore pak process.
+
+- Equal-volume besan, ghee and sugar with water for syrup is a recognized home-style Mysore pak formula. Karnataka Tourism and other sources show richer formulations with more ghee and sugar; this is a legitimate lighter home batch, not an incorrect ratio.
+- Lightly roasting/sieving besan, dissolving sugar to one-thread consistency, gradually incorporating besan and adding ghee in stages until the mixture becomes porous and leaves the pan are established steps.
+- Cutting while warm and allowing the pieces to firm as they cool is appropriate for this style. The recipe correctly avoids a fixed shelf-life promise and advises refrigeration in hot or humid conditions.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Karnataka Tourism, “Cuisine of Karnataka,” Mysore Pak: https://karnatakatourism.org/wp-content/uploads/2020/05/Karnataka-Cuisine.pdf
+- Hebbars Kitchen, “Ghee Mysore Pak”: https://hebbarskitchen.com/GHEE-MYSORE-PAK-RECIPE-SOFT-MYSORE-PAK/
+- Government of India, Department of Food & Public Distribution, “Flavours of the Indian Food,” Mysore Pak: https://dfe.gov.in/uploads/documents/flavours_of_the_indian_food_coimbatore.pdf
+
+No recipe JSON, index, image, or image path was changed for these four reviews.
