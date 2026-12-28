@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { hasSectionOnlyChanges, validateSyncManifest } from "./apply-approved-recipe-content-sync.mjs";
+import { applyEntry, hasSectionOnlyChanges, validateSyncManifest } from "./apply-approved-recipe-content-sync.mjs";
 
 const baseEntry = {
   databaseId: 10,
@@ -45,6 +45,51 @@ assert.equal(hasSectionOnlyChanges({
 assert.equal(hasSectionOnlyChanges({
   desired: { description: "Updated description" },
 }), false);
+
+async function runApplyEntry(entry) {
+  const statements = [];
+  const client = {
+    async query(sql) {
+      statements.push(sql);
+      if (sql.includes("RETURNING id")) return { rows: [{ id: 99 }] };
+      return { rows: [] };
+    },
+  };
+  await applyEntry(client, entry);
+  return statements;
+}
+
+const ingredientOnlyStatements = await runApplyEntry({
+  databaseId: 10,
+  desired: { ingredientSections: [{ title: "Dough", items: ["2 cups flour"] }] },
+});
+assert.equal(ingredientOnlyStatements.filter((sql) => sql.includes('UPDATE public."Recipe"')).length, 1);
+assert.match(ingredientOnlyStatements.at(-1), /"updatedAt" = NOW\(\)/);
+
+const instructionOnlyStatements = await runApplyEntry({
+  databaseId: 10,
+  desired: { instructionSections: [{ title: "Method", steps: ["Mix"] }] },
+});
+assert.equal(instructionOnlyStatements.filter((sql) => sql.includes('UPDATE public."Recipe"')).length, 1);
+assert.match(instructionOnlyStatements.at(-1), /"updatedAt" = NOW\(\)/);
+
+const mixedStatements = await runApplyEntry({
+  databaseId: 10,
+  desired: {
+    title: "Updated title",
+    ingredientSections: [{ title: "Dough", items: ["2 cups flour"] }],
+  },
+});
+assert.equal(mixedStatements.filter((sql) => sql.includes('UPDATE public."Recipe"')).length, 1);
+assert.match(mixedStatements.find((sql) => sql.includes('UPDATE public."Recipe"')), /"updatedAt" = NOW\(\)/);
+
+const scalarOnlyStatements = await runApplyEntry({
+  databaseId: 10,
+  desired: { description: "Updated description" },
+});
+assert.equal(scalarOnlyStatements.filter((sql) => sql.includes('UPDATE public."Recipe"')).length, 1);
+assert.match(scalarOnlyStatements[0], /"updatedAt" = NOW\(\)/);
+
 assert.throws(
   () => validateSyncManifest({ ...baseManifest, approval: { status: "pending", approvedBy: "x", reason: "x" } }),
   /explicit approval/,
