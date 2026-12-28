@@ -990,3 +990,60 @@ Sources:
 - Hebbars Kitchen, “Punjabi Bhatura”: https://hebbarskitchen.com/bhatura-bhature-recipe-restaurant-style/
 
 No recipe JSON, index, image, or image path was changed.
+
+## Source-backed technique follow-up — Aloo Gobi (ID 477, 2026-12-28)
+
+Compared the catalogue's mostly dry potato-and-cauliflower sabzi with British Dietetic Association's Aloo Gobi teaching recipe, SBS Food's aloo gobhi sabzi and additional North Indian home-style methods.
+
+- Potato-first sequencing, optional separate parboiling, a covered low-to-medium cook and small measured water additions are coherent ways to finish both vegetables without turning the dish into a wet curry. Published methods vary between parboiling, direct pan cooking and roasting; the catalogue clearly labels parboiling as optional.
+- The 1-inch potato pieces and medium cauliflower florets, with a 5-minute potato head start and a 15–20-minute covered finish, are plausible. The instructions correctly prioritize complete potato tenderness and intact cauliflower over a rigid timer.
+- Onion-tomato masala, cumin, turmeric, coriander, chilli and garam masala are established home-style flavourings. The description accurately identifies a relatively dry version rather than claiming a single canonical regional formula.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- British Dietetic Association, “Aloo Gobi”: https://www.bda.uk.com/static/a3ed6145-5f4c-44f1-aea04949bc61318b/BDA303AlooGobi.pdf
+- SBS Food, “Aloo gobhi sabzi (Dry curry of cauliflower and potato)”: https://www.sbs.com.au/food/the-cook-up-with-adam-liaw/recipe/aloo-gobhi-sabzi/m3g3vaykz
+
+## Source-backed technique follow-up — Badam Barfi (ID 439, 2026-12-28)
+
+Compared the catalogue's almond barfi with AskNestlé's Badam Barfi and a traditional home-style almond burfi formulation.
+
+- Finely ground blanched almonds cooked into one-thread sugar syrup, followed by ghee and cardamom, is a documented almond-burfi method. Published almond-to-sugar ratios vary substantially; the catalogue's 250 g almonds to 200 g sugar is a less-sweet formulation, not an evident quantity error.
+- The 120 ml measured water is divided between grinding and syrup, and the method explicitly reserves the remainder for the syrup. Saffron milk is listed and added during cooking; pistachios and silver leaf are garnish options.
+- The syrup temperature range of approximately 105–110°C is a practical guide, while the recipe also gives the one-string texture cue. Cooling before cutting and refrigeration for this moist almond preparation are sensible.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- AskNestlé, “Badam Barfi”: https://www.asknestle.in/recipes/badam-barfi
+- Malas-Kitchen, “Badam Burfi | Almond Burfi / Fudge”: https://www.malas-kitchen.com/2014/10/badam-burfi-almond-burfi.html
+
+## Source-backed technique follow-up — Boondi Raita (ID 462, 2026-12-28)
+
+Compared the catalogue's homemade boondi and yogurt assembly with Niru Gupta's Boondi ka Raita, Hebbars Kitchen's North Indian boondi raita, Indiaphile and Food Trails.
+
+- Besan batter at a flowing/drop consistency, passed through a perforated spoon into hot oil and fried briefly to pale golden, is a recognized homemade boondi technique. The catalogue's ½ cup besan and approximately ¼ cup water are a plausible small batch for four servings.
+- The yogurt base, roasted/tempered cumin, chilli, coriander, mint, chaat masala and optional black salt are consistent with common North Indian raita variations. A small ghee tempering is optional rather than essential.
+- The two assembly paths are useful and both documented: soak and drain boondi for a softer result, or add dry boondi shortly before serving for more texture. Keeping components chilled and separate for make-ahead preparation is appropriate.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Niru Gupta, “Boondi ka Raita”: https://www.niruskitchen.com/recipes/details.asp?category_id=26&recipe_id=201
+- Hebbars Kitchen, “Boondi Raita”: https://hebbarskitchen.com/boondi-raita-recipe-boondi-ka-raita/
+- Indiaphile, “Boondi Raita”: https://indiaphile.info/boondi-raita/
+- Food Trails, “Boondi Raita”: https://foodtrails25.com/boondi-raita/
+
+## Source-backed technique follow-up — Brown Gravy (ID 404, 2026-12-28)
+
+Compared the catalogue's concentrated brown onion masala with chef Hari Ghotra's Brown Masala Sauce (Daag), the specifically identified source formulation.
+
+- The ingredient list closely follows the source: 2 tbsp oil, 4 onions, 6 garlic cloves, 800 g plum tomatoes, an 8 cm ginger piece, turmeric, green chillies, chilli powder, coriander stalks/leaves and garam masala.
+- The key technique—briefly starting onions over higher heat, then slowly cooking with garlic for at least 30 minutes to deep golden brown before adding tomatoes, ginger and spices—is retained. The catalogue's 5–10-minute tomato reduction produces the thick concentrated masala described by the source.
+- The source describes a yield of at least eight portions; the catalogue's “At least 8 portions” yield is aligned. The 50-minute estimate is a rounded cooking estimate and may be tight once preparation is included, but not a substantive method defect.
+- The description accurately calls this a thick curry base, not a finished pourable gravy. The cooling/portioning guidance is consistent with make-ahead use; refrigerate promptly and freeze portions for longer storage.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Hari Ghotra, “Brown Masala Sauce”: https://www.harighotra.co.uk/indian-recipes/courses/mains/brown-masala-sauce
+- Hari Ghotra, “Brown Masala Sauce” (recipe method): https://www.harighotra.co.uk/brown-masala-sauce-recipe/amp
+
+No recipe JSON, index, image, or image path was changed for these four reviews.
