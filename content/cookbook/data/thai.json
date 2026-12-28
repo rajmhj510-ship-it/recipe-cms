@@ -16,7 +16,7 @@
     "category": "Thai",
     "file": "data/thai/gaeng-garee.json",
     "image": "/cookbook/images/thai/gaeng-garee.jpg",
-    "description": "A fragrant Thai yellow curry paste made with dried red chillies, lemongrass, galangal, shallots, garlic, warm spices, turmeric, and a little shrimp paste. Use it as the flavour base for Thai yellow chicken curry, seafood curry, or vegetable curry.",
+    "description": "A Thai Muslim-influenced gaeng garee (yellow curry) paste made with dried red chillies, lemongrass, galangal, shallots, garlic, turmeric, coriander, cumin, white pepper and shrimp paste. The warm dried spices and optional curry powder reflect the South Asian influence that distinguishes gaeng garee from fresher Thai red and green curry pastes.",
     "time": "35 min",
     "difficulty": "Medium",
     "servings": "About ½ cup curry paste"
@@ -38,7 +38,7 @@
     "category": "Thai",
     "file": "data/thai/chicken-satay-with-peanut-sauce.json",
     "image": "/cookbook/images/thai/thai-chicken-satay-with-peanut-sauce.jpg",
-    "description": "Tender chicken strips are marinated with coconut milk, curry paste, turmeric, and warm spices, threaded onto skewers, and grilled until lightly charred. Serve with a creamy peanut dipping sauce and a refreshing cucumber relish.",
+    "description": "Thai-style chicken satay is an adopted Southeast Asian skewer tradition, served with Thai peanut satay sauce and ajad cucumber relish. This home/overseas restaurant version marinates chicken in coconut milk, curry paste and turmeric; pork satay is more commonly eaten within Thailand, while chicken is especially familiar on Thai restaurant menus abroad.",
     "time": "45 min, plus 2–4 hr marinating",
     "difficulty": "Medium",
     "servings": "4 servings"
@@ -126,10 +126,10 @@
     "category": "Thai",
     "file": "data/thai/gai-thod.json",
     "image": "/cookbook/images/thai/gai-thod.jpg",
-    "description": "Thai-style fried chicken is marinated with garlic, coriander root, white pepper, fish sauce, and soy, then coated in a crisp rice-flour and tapioca crust. Serve with sticky rice and a tangy nam jim jaew dipping sauce.",
+    "description": "Thai-style fried chicken marinated with garlic, coriander root, white pepper, fish sauce and soy, then coated in crisp rice flour and tapioca starch. This home-style version is served with an Isan-inspired nam jim jaew dipping sauce; it is distinct from Southern Thai Hat Yai fried chicken, which is commonly topped with crispy fried shallots and served with sticky rice.",
     "time": "1 hr 30 min, plus 2–4 hr marinating",
     "difficulty": "Medium",
-    "servings": "4–6 servings"
+    "servings": "4 servings"
   },
   {
     "id": 815,
@@ -137,7 +137,7 @@
     "category": "Thai",
     "file": "data/thai/khao-moo-daeng.json",
     "image": "/cookbook/images/thai/khao-moo-daeng.jpg",
-    "description": "Thai red barbecue pork is marinated with five-spice, garlic, soy, honey, and red bean curd, roasted until glazed and tender, then sliced over jasmine rice with a savoury red gravy, cucumber, and hard-cooked egg.",
+    "description": "Khao moo daeng is a Thai-Chinese street-food plate of red roast pork over jasmine rice, adapted from Cantonese char siu and served with a savoury-sweet gravy. This home-style version uses five-spice, honey, soy and red fermented bean curd in the pork marinade, with Thai fermented soybean sauce (tao jiew) and toasted sesame in the gravy.",
     "time": "1 hr 15 min, plus 6–12 hr marinating",
     "difficulty": "Medium",
     "servings": "4–6 servings"
