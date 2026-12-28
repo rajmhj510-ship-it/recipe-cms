@@ -2110,3 +2110,61 @@ Sources:
 - New Zealand Ministry for Primary Industries, “Bacillus cereus bacteria in rice and other starchy food”: https://www.mpi.govt.nz/food-safety-home/food-poisoning-symptoms-causes/bacillus-cereus-bacteria-rice-starchy-food
 
 No image files or image paths were changed in this review group.
+
+## Regional technique and dairy-storage follow-up — Sandesh (ID 433, 2026-12-28)
+
+Compared this fresh-chhena Bengali sandesh with Dassana's Veg Recipes, Cook With Manali, Spice Up The Curry and regional sweet-making references.
+
+- Freshly curdled full-fat milk, rinsing the chhena to remove acid, draining until moist but not dripping, kneading smooth, then gently cooking with sugar until soft are established sandesh techniques. The catalogue's 5–8-minute knead and 5–7-minute low-heat cook fall within published variations.
+- The ¼–⅓ cup sugar per litre of milk is a moderate-sweetness formulation; recipes vary in sweetness and whether sugar is added before or during cooking. Cardamom, saffron, rose/kewra and nut garnish are optional flavour variations.
+- Prompt cooling, refrigeration and a 2–3-day use window are appropriate for fresh chhena sweets. No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Dassana's Veg Recipes, “Sandesh Recipe”: https://www.vegrecipesofindia.com/sandesh-recipe-for-durga-pooja/
+- Cook With Manali, “Sandesh — Bengali Sweet”: https://www.cookwithmanali.com/sandesh-bengali-sweet/
+- Spice Up The Curry, “Sandesh Recipe”: https://www.spiceupthecurry.com/sandesh-recipe/
+
+## Technique and portion follow-up — Restaurant-Style Mushroom Masala with Matar (ID 524, 2026-12-28)
+
+Compared the catalogue's mushroom-pea curry with Traditionally Modern Food, My Food Story, Sharmis Passions and Chef Sanjyot Keer's Your Food Lab mushroom masala.
+
+- Mushroom, green peas, onion-tomato base, Kitchen King masala, cashew paste, curd and kasuri methi are supported restaurant-style matar-mushroom components. The mustard/curry-leaf tempering is a contemporary Indian house variation rather than a claim of one regional canonical formula.
+- The 200 g mushrooms and ½ cup peas for 3–4 servings are plausible. The ½ cup water is divided between the initial pea simmer and final gravy adjustment; all measured liquid is accounted for.
+- **Correction:** Increased the mushroom cook window from 2–3 to about 4–5 minutes, with piece-size and tenderness cues. This better reflects methods that cook a similar 200 g mushroom batch for several minutes after adding it to the gravy, while preserving the stated juicy texture.
+- No image or image path was changed.
+
+Sources:
+- Traditionally Modern Food, “Mushroom Masala | Matar Mushroom Gravy”: https://traditionallymodernfood.com/mushroom_peas_masala/
+- My Food Story, “Restaurant Style Mushroom Masala with Matar”: https://myfoodstory.com/mushroom-masala/0/
+- Chef Sanjyot Keer / Your Food Lab, “Mushroom Masala”: https://www.youtube.com/watch?v=3UC7hyRyV-I
+- Sharmis Passions, “Matar Mushroom Masala”: https://www.sharmispassions.com/matar-mushroom-masala-recipe/
+
+## Regional technique follow-up — South Indian Coconut-Based Gravy (ID 520, 2026-12-28)
+
+Compared the catalogue's coconut-shallot paste and mustard/fenugreek tempering with Malabar fish curry, Tamil coconut-paste curries and Kerala coastal gravy methods.
+
+- Fresh coconut, shallots, green chilli, ginger/garlic, coconut oil, mustard seeds, fenugreek, curry leaves and tamarind are supported components of South Indian coastal gravies. Exact combinations vary across Kerala, Tamil Nadu and coastal Karnataka.
+- The recipe's 1 cup water is fully allocated: about ½ cup for grinding and up to ½ cup for the simmer/consistency adjustment. Cooking the ground paste gently before adding tamarind and final water is a reasonable way to remove raw coconut flavour without scorching.
+- The description accurately labels this a flexible coastal-style base rather than a single named fish curry. Seafood is added only near the end in the serving guidance, avoiding overcooking.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Onmanorama, “Malabar Fish Curry: A Traditional Preparation Enriched with Coconut Milk”: https://www.onmanorama.com/food/recipe/2023/12/06/malabar-fish-curry-coconut-milk-recipe.html
+- Onmanorama, “Special Pomfret Curry in Coconut Paste”: https://www.onmanorama.com/food/recipe/2021/07/29/special-pomfret-curry-coconut-paste.html
+- Kannamma Cooks, “Tamil Nadu Fish Curry / Meen Kuzhambu”: https://www.kannammacooks.com/tamilnadu-fish-curry-recipe-meen-kuzhambu/
+
+## Technique and optional-ingredient follow-up — Suji Halwa (ID 446, 2026-12-28)
+
+Compared the catalogue's semolina halwa with Swasthi's Recipes, Patel Brothers, PM POSHAN/Obéroi school-food recipes and other suji halwa methods.
+
+- One cup fine semolina, ½ cup ghee, 1 cup sugar and 2½ cups water is a documented rich suji halwa ratio. Some sources use 3–4 cups water depending on semolina coarseness; the catalogue's 2½ cups produces a thicker, glossy halwa and gives a hot-water adjustment if it tightens before the grains soften.
+- Roasting the semolina until aromatic, adding hot syrup slowly while stirring, and cooking until fully tender are correct process controls. Cashews, almonds, raisins and cardamom are conventional additions.
+- **Correction:** Marked saffron optional in the ingredient list, matching the method's “if using” instruction. The warm milk is used only to infuse saffron, not a required extra liquid.
+- No image or image path was changed.
+
+Sources:
+- Swasthi's Recipes, “Sooji Halwa”: https://www.indianhealthyrecipes.com/halwa/
+- Patel Brothers, “Suji Halwa Recipe”: https://www.patelbros.com/indian-recipes/suji-sooji-halwa-recipe-creamy-suji-halwa-with-milk
+- PM POSHAN, “Suji Ka Halwa”: https://pmposhan.education.gov.in/Files/School%20Health%20Programme/Nutrition_Support/Recipes-by-Oberio.pdf
+
+No recipe images or image paths were changed in this review group.
