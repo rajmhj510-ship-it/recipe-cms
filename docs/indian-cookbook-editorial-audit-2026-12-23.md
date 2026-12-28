@@ -472,3 +472,23 @@ Sources:
 - America's Test Kitchen, “The Original Vindaloo”: https://www.americastestkitchen.com/articles/2188-the-original-vindaloo
 
 No recipe JSON, index, image, or image path was changed.
+
+
+## Source-backed technique follow-up — Chicken Shahi Korma (ID 484, 2026-12-28)
+
+Compared the catalogue's Mughlai-style chicken shahi korma with Sanjeev Kapoor Khazana's Shahi Murgh Korma, Swasthi's Shahi Korma and Chicken Korma, the Houston Chronicle's restaurant recipe from Kaiser Lashkari of Himalaya Restaurant, and other Mughlai korma references.
+
+- Yogurt-marinated bone-in chicken, ghee, whole cardamom/clove/cinnamon, browned onion, cashew and melon-seed paste, cream, saffron and rose/kewra aromatics are all documented in shahi/Mughlai korma formulations.
+- The catalogue's sequence of browning onions, adding chicken and spices, then enriching with nut paste and dairy is a valid braised korma approach. Other recipes blend the browned onions into a paste before adding them, or add yogurt directly during cooking; these are technique variants.
+- Nut/seed choices vary between cashew, almond, poppy seed and melon seed. The catalogue's optional melon seeds and cashew base are coherent. Rose water is optional and the chef tip warns to use it sparingly; saffron milk is explicitly reserved from the measured milk, so ingredient accounting is consistent.
+- The gravy is simmered gently while the thickest chicken pieces are checked to 74°C; adding hot water if the nut paste thickens too early is practical. The final saffron/rose-water addition is brief and does not require vigorous boiling.
+- The recipe is appropriately framed as Mughlai-style and shahi, rather than claiming one fixed court recipe. No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Sanjeev Kapoor Khazana, “Shahi Murgh Korma”: https://www.youtube.com/watch?v=bPMYQTQLZho
+- Swasthi's Recipes, “Shahi Korma”: https://www.indianhealthyrecipes.com/shahi-korma/
+- Swasthi's Recipes, “Chicken Korma”: https://www.indianhealthyrecipes.com/chicken-korma-recipe/
+- Houston Chronicle, Kaiser Lashkari of Himalaya Restaurant, “Mughlai Chicken Korma”: https://www.houstonchronicle.com/lifestyle/article/Recipe-Kaiser-Lashkari-s-Mughlai-Chicken-Korma-15681409.php
+- BonG Eats, “Mughlai Chicken Korma”: https://www.bongeats.com/recipe/mughlai-chicken-korma/
+
+No recipe JSON, index, image, or image path was changed.
