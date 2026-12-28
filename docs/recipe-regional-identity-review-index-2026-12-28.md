@@ -6,30 +6,30 @@ Branch: `main`
 
 ## Completion summary
 
-**365 of 365 existing recipe records received a source-backed regional identity/editorial review.**
+**365 of 365 existing recipe records received a source-backed regional identity/editorial review, documented in 76 unique review files.**
 
 This review supplements the previously completed 365/365 recipe JSON consistency and focused ingredient/method audit. It does not mean that all 365 recipes are canonical traditional dishes: where a recipe is a modern home adaptation, restaurant-style interpretation, fusion dish, or dish with disputed origins, its description was qualified rather than forcing it into a false regional identity.
 
-| Catalogue cuisine | Existing recipe records reviewed | Review documents |
+| Catalogue cuisine | Existing recipe records reviewed |
 |---|---:|---:|
-| Arabic | 22 | 4 |
-| Chinese | 42 | 9 |
-| Continental | 89 | 18 |
-| Indian | 126 | 26 |
-| Italian | 21 | 4 |
-| Mexican | 25 | 5 |
-| Nepali | 10 | 3 |
-| Thai | 14 | 3 |
-| Turkish | 6 | 1 |
-| Indo-Chinese | 5 | 2 |
-| Malaysian | 1 | 1 |
-| Spanish | 1 | 1 |
-| Tibetan | 1 | 1 |
-| Vietnamese | 1 | 1 |
-| American | 1 | 1 (included in small-cuisines review) |
-| **Total** | **365** | **80 cuisine-level/batch records** |
+| Arabic | 22 |
+| Chinese | 42 |
+| Continental | 89 |
+| Indian | 126 |
+| Italian | 21 |
+| Mexican | 25 |
+| Nepali | 10 |
+| Thai | 14 |
+| Turkish | 6 |
+| Indo-Chinese | 5 |
+| Malaysian | 1 |
+| Spanish | 1 |
+| Tibetan | 1 |
+| Vietnamese | 1 |
+| American | 1 |
+| **Total** | **365** |
 
-The 80 documentation records include the four small single-recipe cuisine reviews (Malaysian, Spanish, Tibetan and Vietnamese), the small-cuisines combined review (American and the first Indo-Chinese record), and the additional Indo-Chinese completion batch. The table's per-cuisine document count is a coverage summary; the combined small-cuisines document is shared by several rows.
+There are 76 unique review documents: 4 Arabic, 9 Chinese, 18 Continental, 26 Indian, 4 Italian, 5 Mexican, 3 Nepali, 3 Thai, 1 Turkish, 1 combined small-cuisines review, and 1 additional Indo-Chinese completion batch. The combined small-cuisines document covers the American, Malaysian, Spanish, Tibetan and Vietnamese single-recipe entries plus the first Indo-Chinese record; the second Indo-Chinese document covers its remaining four records.
 
 ## Review documentation
 
