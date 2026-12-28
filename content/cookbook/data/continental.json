@@ -280,7 +280,7 @@
     "category": "Continental",
     "file": "data/continental/chicken-hawaii-salad.json",
     "image": "/cookbook/images/continental/chicken-hawaii-salad.jpg",
-    "description": "A fresh, colourful salad of cooked chicken, sweet pineapple, crisp lettuce, cucumber, celery, and bell pepper. A tangy mayonnaise-and-yogurt dressing brings the ingredients together for a light lunch or starter.",
+    "description": "A retro Continental-style chicken-and-pineapple salad, sometimes called Hawaii salad, rather than a traditional Hawaiian dish. Cooked chicken, sweet pineapple, crisp lettuce, cucumber, celery and bell pepper are dressed with a tangy mayonnaise-yogurt sauce for a light lunch or starter.",
     "time": "35 min",
     "difficulty": "Easy",
     "servings": "2–3 servings"
@@ -731,18 +731,18 @@
     "category": "Continental",
     "file": "data/continental/chicken-schnitzel.json",
     "image": "/cookbook/images/continental/chicken-schnitzel.jpg",
-    "description": "Thin chicken cutlets are coated in seasoned breadcrumbs and shallow-fried until crisp and golden. Serve hot with lemon wedges, parsley, and a simple potato or green salad.",
+    "description": "Central European-style chicken schnitzel, a chicken adaptation of the Austrian Wiener Schnitzel. Traditional Wiener Schnitzel is made with veal; this version uses thin chicken cutlets coated in flour, egg and breadcrumbs, then shallow-fried until crisp and golden. Serve with lemon, parsley and potato or cucumber salad.",
     "time": "35 min",
     "difficulty": "Medium",
     "servings": "4 servings"
   },
   {
     "id": 372,
-    "title": "Chicken Goulash",
+    "title": "Hungarian Chicken Paprikash (Paprikás Csirke)",
     "category": "Continental",
     "file": "data/continental/chicken-goulash.json",
     "image": "/cookbook/images/continental/chicken-goulash.jpg",
-    "description": "A paprika-rich chicken stew with softened onions, bell peppers, tomatoes, and caraway. This comforting goulash-style dish is finished with a spoonful of sour cream and is delicious with spaetzle, mashed potatoes, or rice.",
+    "description": "A Hungarian chicken paprikash (paprikás csirke), not a traditional beef goulash: chicken thighs are braised with softened onions, sweet Hungarian paprika, peppers and tomato, then finished with sour cream. This home-style version adds optional white wine, caraway and thyme; serve with nokedli/spaetzle, egg noodles or potatoes.",
     "time": "1 hr 20 min",
     "difficulty": "Medium",
     "servings": "4 servings"
@@ -962,7 +962,7 @@
     "category": "Continental",
     "file": "data/continental/chicken-supreme-with-supreme-sauce.json",
     "image": "/cookbook/images/continental/chicken-supreme.jpg",
-    "description": "Pan-seared chicken supreme is served with a delicate cream-enriched velouté sauce, golden sautéed potatoes, and seasonal vegetables. A refined Continental main course for a special meal.",
+    "description": "A contemporary Continental restaurant-style chicken suprême: skin-on chicken breast is pan-seared and oven-finished, then served with a classic cream-enriched chicken velouté Supreme sauce, sautéed potatoes and seasonal vegetables. The Worcestershire-rosemary marinade is a modern house variation.",
     "time": "90 min",
     "difficulty": "Medium",
     "servings": "4 servings"
