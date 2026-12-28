@@ -1,7 +1,7 @@
 {
   "id": 370,
   "title": "Greek Salad (Horiatiki)",
-  "description": "A traditional Greek village salad of ripe tomatoes, cucumber, green pepper, red onion, Kalamata olives, and a thick piece of feta. Finished simply with extra-virgin olive oil, red-wine vinegar, and dried oregano.",
+  "description": "A traditional Greek village salad (horiatiki) of ripe tomatoes, cucumber, green pepper, red onion, Kalamata olives and a thick slab of feta. It is dressed simply with extra-virgin olive oil and dried oregano; red-wine vinegar is an optional variation, as many Greek versions rely on the salted tomato juices for acidity.",
   "category": "Continental",
   "time": "20 min",
   "difficulty": "Easy",
@@ -23,7 +23,7 @@
       "title": "For the Dressing",
       "items": [
         "60 ml extra-virgin olive oil",
-        "1 tbsp red-wine vinegar",
+        "1 tbsp red-wine vinegar, optional (many traditional versions use olive oil and tomato juices only)",
         "½ tsp dried oregano, plus extra for garnish",
         "Freshly ground black pepper, to taste",
         "A little salt, only if needed"
@@ -48,7 +48,7 @@
     {
       "title": "Dress and Finish",
       "steps": [
-        "Drizzle the olive oil and red-wine vinegar over the vegetables and feta.",
+        "Drizzle the olive oil over the vegetables and feta; add red-wine vinegar if using.",
         "Sprinkle with dried oregano and freshly ground black pepper.",
         "Taste the vegetables before adding salt because feta and olives are already salty.",
         "Serve immediately with crusty bread to mop up the dressing."
