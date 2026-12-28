@@ -225,7 +225,7 @@ export function hasSectionOnlyChanges(entry) {
   return hasSectionChanges && !hasRecipeColumnChanges;
 }
 
-async function applyEntry(client, entry) {
+export async function applyEntry(client, entry) {
   const columns = Object.keys(entry.desired).filter((field) => RECIPE_COLUMNS.has(field));
   if (columns.length) {
     const values = columns.map((field) => entry.desired[field]);
