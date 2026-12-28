@@ -769,3 +769,37 @@ Sources:
 - Binjal's Veg Kitchen, “Restaurant Style Creamy Matar Paneer”: https://binjalsvegkitchen.com/restaurant-style-creamy-matar-paneer-recipe/
 
 No recipe JSON, index, image, or image path was changed.
+
+
+## Source-backed technique follow-up — Aloo Chaat (ID 409, 2026-12-28)
+
+Compared the catalogue's boiled-then-pan-fried potato chaat with Dassana's Street Style Aloo Chaat, Hebbars Kitchen's aloo chaat, Sanjeev Kapoor Khazana's Chatpata Aloo Chaat, NDTV Food and Maneet Chauhan's Food Network recipe.
+
+- The catalogue's parboil, thorough draining/drying, pan-frying to crisp, seasoning with cumin/chilli/chaat masala, and immediate assembly with onion, tomato, herbs, chutneys, optional yogurt, sev and pomegranate are all supported by North Indian street-style variants.
+- Some versions fry raw potato cubes directly; others boil or parboil first and then shallow-fry. Both are established methods. The catalogue explicitly uses the lower-oil boiled-then-pan-fried route and does not misrepresent it as the only traditional method.
+- The instruction to assemble immediately is important: wet chutneys and yogurt soften the crisp potatoes and sev. Keeping toppings separate until service is sound.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Dassana's Veg Recipes, “Aloo Chaat Recipe (Street Style)”: https://www.vegrecipesofindia.com/aloo-chaat-recipe/
+- Hebbars Kitchen, “Spicy Aloo Chaat”: https://hebbarskitchen.com/SPICY-ALOO-CHAAT-RECIPE-POTATO-CHAAT/
+- Sanjeev Kapoor Khazana, “Chatpata Aloo Chaat”: https://www.youtube.com/watch?v=azE2qhw5m38
+- NDTV Food, “Aloo Ki Chaat”: https://food.ndtv.com/recipe-aloo-ki-chaat-951151
+- Food Network, Maneet Chauhan, “Aloo Chaat with Green Chutney”: https://www.foodnetwork.com/fnk/recipes/aloo-chaat-with-green-chutney-9431176
+
+No recipe JSON, index, image, or image path was changed.
+
+## Source-backed technique follow-up — Bengali-Style Chenna Rasgulla (Angoor) (ID 434, 2026-12-28)
+
+Compared the catalogue's small-batch Bengali-style chenna rasgulla with a peer-reviewed review of rasgulla manufacture, an Indian food-technology teaching resource citing BIS syrup requirements, and dairy-confectionery production guidance.
+
+- Fresh full-fat milk coagulated with diluted lemon juice, rinsing the chenna, draining while retaining moisture, kneading to a smooth paste and shaping crack-free balls are consistent with established chhana/rasgulla manufacture. The catalogue's 20–30 minute drain is controlled by the tactile endpoint (moist, not dripping), which is preferable to pressing the chenna completely dry.
+- The small 10–12 g portions and 12–15 minute cooking time are within documented production ranges: technical references describe 10–12 g balls and cooking for approximately 15–20 minutes, while other dairy guidance gives 10–15 minutes depending on process. The catalogue correctly calls its output small rasgullas and specifies a steady boil and sufficient pan space.
+- Cooling in syrup and refrigeration are consistent with chilled rasgulla service. The recipe explicitly says to refrigerate once cooled and its chef tip repeats prompt refrigeration. No source-backed defect requiring a recipe edit was found.
+- Historical origin is contested between Bengal and Odisha; the recipe's description explicitly acknowledges this and labels its method Bengali-style rather than claiming exclusive origin. Preserve this careful framing.
+- No recipe JSON, index, image, or image path was changed.
+
+Sources:
+- Peer-reviewed review, “Rasgulla—the ethnic Indian sweetmeat delicacy and its evolutionary journey through contemporary research”: https://link.springer.com/article/10.1186/s42779-021-00091-7
+- e-PG Pathshala / INFLIBNET, “Dairy Products: Rasogolla manufacture and BIS syrup requirements”: https://epgp.inflibnet.ac.in/epgpdata/uploads/epgp_content/S000015FT/P000357/M002919/ET/1472445667Pp07Mdl14TextRevised.pdf
+- Dairy Confectionery technical text, “Production of Rasogolla”: https://www.doc-developpement-durable.org/file/Elevages/fabricationFromageBeurreProduitsLaitiers/Dairy%20Confectionary.pdf
