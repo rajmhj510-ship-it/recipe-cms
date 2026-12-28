@@ -1453,3 +1453,63 @@ Sources:
 - Archana's Kitchen, “Kori Gassi Recipe”: https://www.archanaskitchen.com/recipe/kori-gassi-mangalorean-style-chicken-curry-in-coconut-gravy
 
 No recipe images or image paths were changed in this review group.
+
+## Food-safety and regional technique follow-up — Lemon Rice (ID 514, 2026-12-28)
+
+Compared the catalogue's freshly cooked lemon rice with Subbus Kitchen, Archana's Kitchen, Tarla Dalal and South Indian elumichai sadam/chitranna methods, plus cooked-rice safety guidance already applied in the Curd Rice audit.
+
+- Mustard seeds, curry leaves, dried and green chillies, turmeric, peanuts, sesame oil and fresh lemon juice are a well-established South Indian lemon-rice tempering. Optional cumin and optional sugar are acceptable household variations.
+- The raw-rice water range distinguishes aged basmati from Sona Masoori; the recipe correctly allows adjustment by variety. Adding lemon after the tempering and rice are combined and removing the pan from heat preserves fresh citrus aroma.
+- **Food-safety strength:** The method spreads cooked rice in a shallow dish and refrigerates within one hour if not mixed/served promptly; it explicitly states lemon juice does not make cooked rice safe at room temperature. Chilled rice is reheated until steaming hot throughout before serving.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Subbus Kitchen, “Lemon Rice”: https://www.subbuskitchen.com/lemon-rice/
+- Archana's Kitchen, “Lemon Rice / Elumichai Sadam / Chitranna”: https://www.archanaskitchen.com/recipe/lemon-rice-recipe-elumichai-sadam-chitranna
+- New Zealand Ministry for Primary Industries, “Bacillus cereus bacteria in rice and other starchy food”: https://www.mpi.govt.nz/food-safety-home/food-poisoning-symptoms-causes/bacillus-cereus-bacteria-rice-starchy-food
+
+## Source-backed technique follow-up — Makhani Gravy (ID 406, 2026-12-28)
+
+Compared the catalogue's tomato-cashew butter gravy with Uttarakhand Open University's Indian cookery material, Indian hotel-management teaching resources and NDTV Food's makhani gravy formulation.
+
+- A boiled/blanched tomato base, cashew paste, butter, whole spices, red chilli, kasuri methi and optional cream are standard makhani-gravy components. The catalogue's cashews are softened with the tomatoes before blending, which is a practical alternative to separately soaking and grinding them.
+- The 1½ tbsp butter is accounted for as ½ tbsp in the initial tempering and 1 tbsp at the finish. Oil is separately listed to prevent the butter from browning too quickly.
+- The 4–5-minute blanch, gentle 10-minute simmer and final butter/cream enrichment are plausible for this small 1½-cup batch. The description accurately states that cream is optional and the gravy is a base for several dishes, not a complete curry by itself.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Uttarakhand Open University, “Introduction to Indian Cookery,” Makhni Gravy: https://www.uou.ac.in/sites/default/files/slm/BHM-401T.pdf
+- CBSE Skill Education, “Food Production XII,” Makhani Gravy: https://skilleducation.cbseit.in/web_material/publications/2020-2021/srsec/809_FOOD_PRODUCTION-XII.pdf
+- NDTV Food, “Makhani Gravy Recipe”: https://food.ndtv.com/recipe-makhani-gravy-952364
+
+## Technique and assembly follow-up — Malai Kofta Curry (ID 483, 2026-12-28)
+
+Compared the catalogue's paneer-potato koftas and cashew-tomato cream gravy with Dassana's Veg Recipes, Cook With Manali, Maunika Gowardhan, Tarla Dalal and other restaurant-style methods.
+
+- Paneer and boiled potato bound with flour/cornstarch, optionally enriched with nuts and raisins, then deep-fried until golden is a well-established malai-kofta style. The catalogue's test-kofta procedure and reserved binder are particularly useful controls against breakage.
+- Onion-tomato masala, soaked cashew paste, cream, garam masala and a gentle simmer are consistent with common North Indian restaurant gravies. Published recipes vary in whether koftas are stuffed or nuts/raisins are mixed into the outer mixture; the catalogue clearly uses the latter.
+- The instruction to keep koftas separate and add only at plating is supported by sources that warn soft paneer-potato dumplings can disintegrate if left simmering in gravy. The 1 hr 15 min estimate is plausible for frying plus gravy preparation.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Dassana's Veg Recipes, “Malai Kofta”: https://www.vegrecipesofindia.com/malai-kofta/
+- Cook With Manali, “Malai Kofta”: https://www.cookwithmanali.com/malai-kofta/
+- Maunika Gowardhan, “Mughlai Malai Kofta”: https://maunikagowardhan.co.uk/cook-in-a-curry/mughlai-malai-kofta/
+- Tarla Dalal, “Malai Kofta”: https://www.youtube.com/watch?v=7iPcKpxcQ4M
+
+## Fermentation and regional technique follow-up — Masala Dosa (ID 505, 2026-12-28)
+
+Compared the catalogue's rice/urad/poha batter and potato masala with South Indian dosa methods and institutional/established recipe references.
+
+- Separate soaking and grinding of rice and urad dal, optional chana dal, fenugreek, poha for softness, warm fermentation until visibly risen, and a thin spread on a hot tawa are established dosa techniques. Exact ratios and fermentation time vary by rice, dal and ambient temperature.
+- The recipe's refrigerator control for soaking beyond four hours is conservative. It correctly uses visible rise, bubbles and pleasant tang rather than clock time alone; batter is folded gently after fermentation and thinned only as needed for spreading.
+- The potato filling's mustard, dals, curry leaves, onion, chilli and turmeric is a conventional masala-dosa filling. Serving with chutneys and sambar is appropriate. The recipe correctly keeps each dosa crisp by serving immediately.
+- The 74°C/15-second internal-temperature check is more conservative than most dosa recipes require, but it is not harmful and does not create a cooking defect.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Archana's Kitchen, “Masala Dosa”: https://www.archanaskitchen.com/masala-dosa-recipe
+- Cook With Manali, “Masala Dosa”: https://www.cookwithmanali.com/masala-dosa/
+- Hawkins Cookers, “Idli” (rice/urad batter ratio and steaming method): https://www.hawkinscookers.com/Cookbooks/IM%20153%20-%20HAWKINS%20IDLI%20STAND.pdf
+
+No recipe JSON, index, image, or image path was changed for these four reviews.
