@@ -104,7 +104,7 @@
     "category": "Continental",
     "file": "data/continental/classic-french-toast.json",
     "image": "/cookbook/images/continental/classic-french-toast.jpg",
-    "description": "Thick slices of day-old brioche or challah are dipped in a vanilla-scented egg custard and pan-cooked until golden outside and tender inside. Finish with berries, maple syrup, and a light dusting of icing sugar.",
+    "description": "French pain perdu (\"lost bread\") is a way to revive stale bread by soaking it in an egg-and-milk custard and browning it in butter. This brioche/challah version with vanilla, cinnamon, berries and maple syrup is a modern brunch-style adaptation rather than a strict traditional French preparation.",
     "time": "25 min",
     "difficulty": "Easy",
     "servings": "4 servings"
@@ -137,7 +137,7 @@
     "category": "Continental",
     "file": "data/continental/club-sandwich.json",
     "image": "/cookbook/images/continental/club-sandwich.jpg",
-    "description": "A triple-decker toasted sandwich layered with cooked chicken, crisp bacon, lettuce, tomato, egg, and mayonnaise. Cut into neat triangles and serve with fries or a small salad for a classic café-style lunch.",
+    "description": "An American club sandwich, popularized in late-19th-century private clubs and hotels, typically built as a triple-decker with toasted bread, chicken or turkey, bacon, lettuce, tomato and mayonnaise. This version adds egg and cheese as common café-style variations; the sandwich's exact origin remains disputed.",
     "time": "20 min",
     "difficulty": "Easy",
     "servings": "1 triple-decker sandwich"
@@ -159,7 +159,7 @@
     "category": "Continental",
     "file": "data/continental/classic-hamburger.json",
     "image": "/cookbook/images/continental/classic-hamburger.jpg",
-    "description": "A homemade beef burger with a well-seasoned patty, melted Swiss-style cheese, crisp bacon, caramelized onions, fresh lettuce, tomato, and a quick garlic-Dijon mayonnaise. Serve in toasted brioche buns with fries or salad.",
+    "description": "An American-style gourmet hamburger built on a ground-beef patty in a toasted bun, with Swiss-style cheese, bacon, caramelized onions, lettuce, tomato, pickles and garlic-Dijon mayonnaise. The hamburger's exact U.S. origin story is disputed; this is a modern restaurant-style build rather than a historical first-generation burger.",
     "time": "35 min",
     "difficulty": "Medium",
     "servings": "4 burgers"
@@ -533,7 +533,7 @@
     "category": "Continental",
     "file": "data/continental/cornflakes-coated-chicken.json",
     "image": "/cookbook/images/continental/cornflakes-coated-chicken.jpg",
-    "description": "Chicken breast fillets are coated in seasoned crushed cornflakes and cooked until crisp and golden. This crunchy alternative to breadcrumb coating can be fried or oven-baked and is served with lemon and a simple dipping sauce.",
+    "description": "American home-style crispy chicken coated in seasoned crushed cornflakes rather than breadcrumbs. The cereal crust can be shallow-fried or oven-baked for a crunchy golden finish; serve with lemon and a simple dipping sauce.",
     "time": "55 min, including marinating",
     "difficulty": "Easy",
     "servings": "4 servings"
