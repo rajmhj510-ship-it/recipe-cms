@@ -5,7 +5,7 @@
     "category": "Continental",
     "file": "data/continental/fried-fish-with-tartar-sauce.json",
     "image": "/cookbook/images/continental/fried-fish-with-tartar-sauce.jpg",
-    "description": "Firm white-fish fillets are coated in a light, crisp batter and fried until golden. Serve with a tangy homemade tartar sauce, lemon wedges, and fries or a fresh salad.",
+    "description": "Western pub-style battered fish inspired by British fish-and-chip traditions: firm white-fish fillets are coated in a light, crisp sparkling-water batter and fried until golden. Serve with homemade tartar sauce, lemon wedges and fries or a fresh salad.",
     "time": "50 min",
     "difficulty": "Medium",
     "servings": "4 servings"
@@ -577,7 +577,7 @@
     "category": "Continental",
     "file": "data/continental/fish-florentine.json",
     "image": "/cookbook/images/continental/fish-florentine.jpg",
-    "description": "Tender white fish is baked over a creamy spinach base and topped with a cheese-enriched Mornay sauce. The dish is finished in the oven until the sauce is bubbling and the fish is cooked through.",
+    "description": "A French-style fish à la Florentine: white fish is baked over creamy spinach and topped with cheese-enriched Mornay sauce. In classical French cuisine, “à la Florentine” refers to a spinach preparation and does not necessarily mean the dish originated in Florence.",
     "time": "45 min",
     "difficulty": "Medium",
     "servings": "4 servings"
@@ -606,11 +606,11 @@
   },
   {
     "id": 358,
-    "title": "Fried Ravioli",
+    "title": "St. Louis-Style Toasted Ravioli (Fried Ravioli)",
     "category": "Continental",
     "file": "data/continental/fried-ravioli.json",
     "image": "/cookbook/images/continental/fried-ravioli.jpg",
-    "description": "Fresh ricotta-and-spinach ravioli are cooked until just tender, cooled, coated in breadcrumbs, and fried until crisp and golden. Serve as a starter with roasted tomato sauce or a garlic-herb dip.",
+    "description": "An Italian-American appetizer created and popularized in St. Louis, Missouri, in the 1940s. Ravioli—here filled with ricotta, spinach and Parmesan—are cooked, cooled, breaded and deep-fried until crisp, then served with marinara. Despite the name, they are fried rather than toasted; the exact restaurant of origin is disputed.",
     "time": "1 hr 10 min",
     "difficulty": "Medium",
     "servings": "4 servings"
