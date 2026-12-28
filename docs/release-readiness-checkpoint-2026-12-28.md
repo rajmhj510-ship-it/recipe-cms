@@ -51,3 +51,15 @@ No open GitHub issues were returned for this repository at the time of this chec
 ## Current disposition
 
 The current application/test source commit has passed the complete GitHub quality workflow, but the latest strict-manifest changes have not yet been revalidated in the user's local checkout. The earlier local production build applies to commit `0a1cd1554cb94a9289b21cd64c6371489e228192` only. Remaining release gates are: pull current `main` and repeat local validation; separately review and explicitly approve any production content-sync operation (Churros remains excluded pending an editorial identity decision); and obtain the user's authorization for the single consolidated deployment.
+
+## Latest full quality validation — workflow #3506 (2026-12-28)
+
+The guarded recipe content-sync runner was refined so section-only updates to ingredient or instruction sections also refresh the parent Recipe `updatedAt` timestamp. The helper and focused tests cover ingredient-only, instruction-only, mixed scalar/section changes, and scalar-only changes. Commits: `b374bc8` (implementation) and `28af2aa` (tests).
+
+- Workflow: [Project quality checks #3506](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52269653970)
+- Run ID: `52269653970`
+- Validated source commit: `28af2aa5c5fa866f8a53ea1fba5554ccf3b00506`
+- Conclusion: `success`
+- All 36 substantive steps passed, including strict manifest tests, migration lock retry, lint, typecheck, 365-recipe JSON/index/editorial audits, production build and social-image smoke test.
+
+This supersedes #3485 as the latest complete CI result. The latest code has not yet been revalidated in the user's local checkout. No production content write, migration or Vercel deployment was performed.
