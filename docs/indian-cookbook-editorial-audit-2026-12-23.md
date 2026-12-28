@@ -550,3 +550,22 @@ Sources:
 - IFB Appliances, “Seekh Kebabs” recipe booklet: https://www.ifbappliances.com/content/dam/ifbindustrieslimitedprogram/in/en/ifb-appliances/pdf/receipe-booklet/Receipe_booklet.pdf#page=70
 
 No recipe JSON, index, image, or image path was changed.
+
+
+## Source-backed technique follow-up — Reshmi Kabab (ID 422, 2026-12-28)
+
+Compared the catalogue's creamy chicken reshmi kabab with Get Curried's Smita Deo recipe, Salma the Chef's OTG method, Awesome Cuisine's Reshmi Murgh Kebab, and Indian poultry-processing course material on reshmi kebab.
+
+- Boneless chicken cubes, a two-stage marinade, yogurt/hung curd, cream, cashew paste, ginger-garlic, green chilli, white pepper, cardamom, butter and gentle grilling are all documented reshmi/malai kebab elements. The catalogue's first lemon/salt tenderizing stage followed by the creamy nut marinade is a valid variation; sources differ on whether to add lemon and aromatics in one stage or split them.
+- Cashew paste and cream are directly supported by the references; some versions add almond, cheese, coriander, mint or roasted gram flour. Their absence here is not a defect. The mild pale creamy profile is consistent with reshmi's silky character.
+- Tandoor/grill, oven and stovetop options are clearly separated. The 74°C internal endpoint takes precedence over the estimated 12–18 minutes, and the optional broil is only for colour after the chicken is safely cooked.
+- The recipe accounts separately for marinade butter and the butter/cream basting mixture. Raw chicken remains refrigerated during the 4–6 hour/overnight marination.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Smita Deo / Get Curried, “Chicken Reshmi Kebab”: https://www.youtube.com/watch?v=yu6AGHbx-k4
+- Salma the Chef, “Chicken Reshmi Kebab — OTG method”: https://recipe.salmathechef.com/starters-grills/reshmi-kabab
+- Awesome Cuisine, “Reshmi Murgh Kebab”: https://www.awesomecuisine.com/recipes/21993/reshmi-murgh-kebab/
+- IGNOU eGyanKosh, “Poultry Meat Products” (reshmi kebab method): https://egyankosh.ac.in/bitstream/123456789/10748/1/Unit-10.pdf
+
+No recipe JSON, index, image, or image path was changed.
