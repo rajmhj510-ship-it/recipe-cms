@@ -43,15 +43,8 @@ export default async function FavoritesPage() {
             </h2>
 
             <p className="mt-2 text-gray-600">
-              Mark recipes as favorites from the admin dashboard.
+              Favorite recipes will appear here when they are added.
             </p>
-
-            <Link
-              href="/admin/recipes"
-              className="mt-6 inline-block rounded-lg bg-orange-600 px-5 py-3 font-semibold text-white hover:bg-orange-700"
-            >
-              Manage Recipes
-            </Link>
           </div>
         ) : (
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
