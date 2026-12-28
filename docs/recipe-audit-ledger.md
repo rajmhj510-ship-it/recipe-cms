@@ -1244,3 +1244,8 @@ A source-backed review covered Chicken Goulash, Chicken Hawaii Salad, Chicken Sc
 ## Continental regional identity source review — batch 4 (Caesar, ballotine and modern preparations) (2026-12-28)
 
 A source-backed review covered Chilled Watermelon & Feta Soup, Cilantro Yogurt Chicken, Classic Caesar Salad, Classic Chicken Ballotine and Classic French-style Omelet. Caesar Salad is now described as a Tijuana, Mexico, creation associated with Caesar Cardini in 1924, with anchovies/garlic/Dijon/lemon identified as later common additions. Watermelon-Feta Soup is qualified as a modern Mediterranean-inspired chilled starter; Cilantro Yogurt Chicken as a contemporary fusion preparation. Ballotine and French omelet methods align with classical French technique. No images or production data changed. See [Continental regional identity source review — batch 4](continental-regional-identity-source-review-batch-4-2026-12-28.md).
+
+
+## Continental regional identity source review — batch 5 (American classics and French techniques) (2026-12-28)
+
+A source-backed review covered Classic French Toast, Classic Hamburger, Club Sandwich, Cornflakes-Coated Chicken and Court Bouillon. Pain Perdu is now distinguished from the modern brioche/challah maple-berry brunch variation. Hamburger, Club Sandwich and cornflake-coated chicken are identified as American-origin/home-style preparations, not Continental regional classics. Court-bouillon remains consistent with French poaching technique. No images or production data changed. See [Continental regional identity source review — batch 5](continental-regional-identity-source-review-batch-5-2026-12-28.md).
