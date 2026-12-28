@@ -27,7 +27,7 @@ The latest SELECT-only production identity aggregate returned 365 recipes, 365 n
 The detailed comparison is maintained in [the production source-to-database drift audit](production-source-to-database-drift-audit-2026-12-28.md). Important findings:
 
 - The earlier full sync-plan snapshot is stale because source records have changed since it was generated. A fresh full 365-row read-only plan is still required before any production content proposal.
-- A fresh subset review found nine Indian production rows with 15 field-level source differences.
+- A fresh subset review found nine Indian production rows with 19 field-level source differences.
 - The earlier index comparison identified 13 title differences, 130 description differences, four combined-time differences, and 39 semantically meaningful yield differences (112 additional raw yield differences were representation-only).
 - Ingredient and instruction section parity still needs to be included in the regenerated full plan.
 - Plain Rice (source ID 518 / production row 676) has a food-safety wording discrepancy: source guidance is more specific about rapid cooling, refrigeration within one hour at 4°C or below, use within 24 hours and reheating once. This is documented for review, not written to production.
