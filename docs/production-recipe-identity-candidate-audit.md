@@ -1,5 +1,7 @@
 # Production recipe source-identity candidate audit
 
+> **Historical snapshot warning (2026-12-28):** This report records the 2026-12-21 production snapshot of 428 rows and 363 source records. It is superseded for current identity status by [Production source-to-database drift audit](production-source-to-database-drift-audit-2026-12-28.md), which rechecked the live production branch and found 365/365 current source IDs linked exactly once, zero source-ID mismatches, and one filename ambiguity resolved by the linked source ID. The 42-row collision chain below is historical, not a current production repair queue.
+
 Audit date: 2026-12-21
 
 ## Scope and method

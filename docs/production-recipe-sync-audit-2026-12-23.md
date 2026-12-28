@@ -1,5 +1,7 @@
 # Production recipe source-sync audit
 
+> **Current-state follow-up (2026-12-28):** The checks and nine guarded corrections recorded here were verified on 2026-12-23. Source editorial updates since then have introduced additional title, description, time, and yield drift. The current read-only comparison is documented in [Production source-to-database drift audit](production-source-to-database-drift-audit-2026-12-28.md); do not assume the 2026-12-23 field-difference counts remain current.
+
 Audit date: 2026-12-23  
 Database: Neon project `neon-citrine-dog`, production branch `main`  
 Method: read-only SQL queries plus comparison with all 15 GitHub cuisine indexes and the tracked Git image tree.

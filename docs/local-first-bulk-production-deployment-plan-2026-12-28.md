@@ -17,8 +17,8 @@ This supersedes earlier deployment notes that suggested retrying a Vercel deploy
 - Catalogue source-backed regional identity review: 365/365 existing recipes across 15 cuisine groups.
 - Focused recipe JSON/ingredient-formatting consistency audit: 365/365.
 - Cookbook validation and index/editorial audits: passed in GitHub Actions.
-- Latest full quality workflow: run #3459, [GitHub Actions run 52230316135](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52230316135), completed successfully on code commit `efe82a84b0437332203c983d38ed5edc2f15b36a`.
-- Current `main` at the time of this plan: `e87b4892c588e5889d55f1fb45eb2a54f6f96537`; commits after the tested code SHA are documentation-only.
+- Latest full quality workflow: run #3465, [GitHub Actions run 52241585336](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52241585336), completed successfully on code commit `2fad6680e65e8dd34bbcd4c49206aae8ba5a6060`.
+- Current `main` at this documentation checkpoint: `f55ad7fd0475198966eb4d3ee29690c5a09413e7`; the later commit is documentation-only. The public Admin CTA removal, favorites empty-state correction, regression test, and Vercel Git-deployment safeguard are included in the tested code commit.
 - CI includes dependency audit, auth/security tests, Prisma generation and CI migrations, importer/timing tests, duplicate/source-identity checks, image audit, JSON/image validation, index/ID/cuisine audit, editorial audit, lint, typecheck, Next.js production build and social-image smoke test.
 
 ## Local validation sequence
@@ -71,3 +71,12 @@ After the single deployment reaches READY, verify the production alias, homepage
 ## Automatic Git deployment safeguard (2026-12-28)
 
 The repository root `vercel.json` now sets `git.deploymentEnabled` to `false`, preventing pushes to any Git branch from automatically creating Vercel deployments. This preserves the agreed workflow: GitHub main and CI remain the source of truth, while the user performs one production deployment from the locally validated checkout using the Vercel CLI. The Vercel project's Ignored Build Step was reset to automatic because an ignored/canceled Git build still consumes deployment quota. The CLI deployment method is separate from automatic Git deployments; do not re-enable Git deployments or use the Vercel deployment API for intermediate commits.
+
+
+## Production database content-sync gate (2026-12-28)
+
+A new read-only source-to-production comparison found that the current production database has 365 recipes and all 365 current GitHub source IDs are linked exactly once; there are zero source-ID mismatches. The older 2026-12-21 428-row collision-chain report is historical and must not be treated as current.
+
+The current source indexes differ from production in 13 titles, 130 descriptions, 4 combined-time labels, and 39 semantically different yield values (plus 112 representation-only yield differences). Twelve alternate image paths are byte-identical to their current source assets. The full details are in [Production source-to-database drift audit](production-source-to-database-drift-audit-2026-12-28.md).
+
+**Important:** the single Vercel deployment in this plan is a code/assets release, not a recipe-data synchronization. Production cookbook import remains disabled by default. Before deciding whether recipe JSON corrections should be reflected in the live database, run the existing read-only full comparison locally with `npm run cookbook:sync-plan -- --json`, review ingredient/instruction and editorial-field differences, and prepare a separate guarded sync proposal. Do not run `cookbook:import`, enable `ENABLE_PRODUCTION_COOKBOOK_IMPORT`, or perform production data writes without explicit approval of that exact operation.

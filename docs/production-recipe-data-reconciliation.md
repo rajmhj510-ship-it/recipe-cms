@@ -1,5 +1,7 @@
 # Production recipe data reconciliation
 
+> **Historical snapshot warning (2026-12-28):** The 428-row counts and identity findings in this document describe the 2026-12-21 snapshot and the earlier interrupted-import investigation. Current production has 365 rows, all 365 current source IDs linked exactly once, and zero source-ID mismatches. See [Production source-to-database drift audit](production-source-to-database-drift-audit-2026-12-28.md) for current source-field drift. Historical incident details below remain part of the audit trail.
+
 Snapshot date: 2026-12-21
 
 ## Observed counts
