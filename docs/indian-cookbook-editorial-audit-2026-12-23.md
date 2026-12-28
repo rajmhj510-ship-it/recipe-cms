@@ -1936,3 +1936,62 @@ Sources:
 - Ammini Aunty's A Pinch of Kerala, “Rava Kesari”: https://aaapinchofkerala.com/rava-kesari/
 
 No recipe JSON, index, image, or image path was changed for these four reviews.
+
+## Technique and storage follow-up — Red Gravy (ID 405, 2026-12-28)
+
+Compared the catalogue's tomato-onion curry base with restaurant-style North Indian red-gravy preparations and published multipurpose gravy-base methods.
+
+- A tomato-forward onion masala with ginger-garlic, chilli, coriander, cumin, turmeric, kasuri methi and garam masala is a recognized red curry base. Roasting/peeling tomatoes before blending is a valid flavour and texture variation; other restaurant bases use blanched or simply cooked tomatoes.
+- The listed 6 tbsp fat is generous but consistent with a large batch of restaurant-style base and slow onion browning. The recipe accounts for gradual water/stock adjustment and does not claim the gravy is a finished curry without adding the chosen main ingredient.
+- The 90-minute estimate is plausible for slowly browning onions and reducing 8–10 tomatoes. Cooling in shallow containers, prompt refrigeration, freezing in portions and reheating thoroughly are appropriate storage controls.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Super Duper Kitchen, “Red Gravy Base for Restaurant Style North Indian Curries”: https://superduper-kitchen.com/index.php/2018/03/27/red-gravy-base-for-restaurant-style-north-indian-curries/dadpinfo/
+- Motions and Emotions, “Indian Base Gravy”: https://motionsandemotions.com/indian-base-gravy-curry-base/
+
+## Regional technique and food-safety follow-up — Reshmi Kabab (ID 422, 2026-12-28)
+
+Compared the catalogue's creamy chicken skewers with Awesome Cuisine's Reshmi Murgh Kebab, Sanjeev Kapoor's chicken reshmi kebab and other Mughlai-style methods.
+
+- Boneless chicken marinated in yogurt, cream, cashew paste, ginger-garlic, mild spices and herbs is a recognized reshmi-kebab profile. The cashew/cream combination explains the silky texture; chicken thighs are a sensible juicier choice than breast.
+- A short lemon-salt first stage followed by a longer refrigerated dairy marinade is a reasonable two-stage method. The 4–6-hour/overnight window is supported by recipes that marinate for 3–4 hours or longer.
+- The tandoor, grill, oven and stovetop paths all include a 74°C internal endpoint. This is consistent with FoodSafety.gov guidance for all chicken, and is more reliable than relying on char or surface colour. Raw chicken remains refrigerated during marination.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Awesome Cuisine, “Reshmi Murgh Kebab”: https://www.awesomecuisine.com/recipes/21993/reshmi-murgh-kebab/
+- Sanjeev Kapoor, “Chicken Reshmi Kebab”: https://www.sanjeevkapoor.com/Recipe/Chicken-Reshmi-Kebab.html
+- FoodSafety.gov, “Safe Minimum Internal Temperatures”: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+
+## Technique and food-safety follow-up — Seekh Kebab (ID 420, 2026-12-28)
+
+Compared the catalogue's minced lamb/beef skewers with Food Network UK, Vivek Singh/BBC Food, Nish Kitchen, NDTV Food and Indian restaurant-cooking methods.
+
+- Finely minced lamb/mutton or beef with squeezed onion, ginger-garlic, green chilli, coriander, mint and warm spices, mixed until cohesive, chilled and pressed around skewers is a well-established seekh-kebab method.
+- The 20%-fat meat recommendation, moisture removal and gram-flour binder are supported by sources that emphasize non-lean mince, squeezed onion and optional besan. The catalogue's herb quantity is generous but within the variation of green seekh styles.
+- Grill, tandoor and oven methods all include a measured centre-temperature endpoint: 71°C for ground lamb/beef and 74°C for chicken mince. These align with FoodSafety.gov guidance for ground meats and poultry. The 240°C oven method is high but short and includes a thermometer check and optional brief browning only after the meat is cooked.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Food Network UK, “Seekh Kebabs”: https://foodnetwork.co.uk/recipes/seekh-kebabs
+- Vivek Singh, “Lamb Seekh Kebab” (BBC Food archive): https://beebrecipes.co.uk/recipe/lamb_seekh_kebab_07913
+- Nish Kitchen, “Seekh Kebab”: https://nishkitchen.com/seekh-kebab-spicy-grilled-ground-minced-meat-skewers-video/
+- FoodSafety.gov, “Safe Minimum Internal Temperatures”: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+
+## Regional technique and dairy-storage follow-up — Shahi Tukda (ID 454, 2026-12-28)
+
+Compared the catalogue's ghee-fried bread, light syrup and khoya-enriched rabri with Dassana's Veg Recipes, Al Jazeera's family recipe, Hebbars Kitchen, Subbus Kitchen and Mughlai/Awadhi shahi tukda methods.
+
+- Ghee-fried bread slices, briefly coated in cardamom/rose sugar syrup and topped with reduced milk rabri, nuts and saffron are the defining Shahi Tukda structure. Khoya enrichment is a richer variation; the catalogue's description correctly distinguishes it from the simpler milk-only rabri.
+- One litre milk reduced by about half, then enriched with 100–150 g khoya, gives a thick but pourable topping. Published recipes reduce milk further or use more khoya; this is a texture variation rather than a defect.
+- Brief 3–5-second syrup dipping preserves some bread structure; other recipes soak longer. The catalogue correctly advises assembling near service because the bread softens as it sits.
+- Prompt refrigeration and a 2–3-day use window are appropriate for the milk/khoya rabri. No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Dassana's Veg Recipes, “Shahi Tukda”: https://www.vegrecipesofindia.com/shahi-tukra-recipe-shahi-tukda/
+- Al Jazeera, “Ramadan recipe: Sweet shahi tukda and Indian family bonds”: https://www.aljazeera.com/features/2023/4/14/ramadan-recipe-sweet-shahi-tukda-and-indian-family-bonds
+- Hebbars Kitchen, “Shahi Tukda / Double Ka Meetha”: https://hebbarskitchen.com/shahi-tukda-recipe-double-ka-meetha/
+- Subbus Kitchen, “Shahi Tukda”: https://www.subbuskitchen.com/shahi-tukda-recipe/
+
+No recipe JSON, index, image, or image path was changed for these four reviews.
