@@ -1452,3 +1452,6 @@ After the current 365-record editorial and source-to-production drift reviews we
 
 
 - **Indian ID 486 Chicken Tikka Masala source check (2026-12-28):** Confirmed the separate yogurt-marinated, charred chicken tikka plus tomato-onion cream gravy structure against Chef Sanjyot Keer, Andy Cooks, Swasthi's Recipes and Great British Chefs. The fully cooked 74°C chicken is added near the end and simmered briefly; ingredient alternatives are consistently accounted for. No recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
+
+
+- **Indian ID 489 Chicken Biryani source check (2026-12-28):** Identified the method as pakki-style dum biryani (partly cooked chicken and separately parboiled rice layered and finished under seal), distinct from kacchi biryani. Compared the rice preparation, fried onion/herb/saffron layers, sealed dum and final temperature check with Your Food Lab, Swasthi's Recipes, Ministry of Curry and hospitality literature. The 74°C/165°F chicken endpoint and conditional rice-tenderness check are explicit. No recipe or image change. See [Indian editorial audit](indian-cookbook-editorial-audit-2026-12-23.md).
