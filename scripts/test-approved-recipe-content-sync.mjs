@@ -37,7 +37,11 @@ assert.throws(
 assert.throws(
   () => validateSyncManifest({
     ...baseManifest,
-    entries: [{ ...baseEntry, desired: { ...baseEntry.desired, slug: "new-slug" } }],
+    entries: [{
+      ...baseEntry,
+      expectedBefore: { ...baseEntry.expectedBefore, slug: "old-slug" },
+      desired: { ...baseEntry.desired, slug: "new-slug" },
+    }],
   }),
   /forbidden field: slug/,
 );
