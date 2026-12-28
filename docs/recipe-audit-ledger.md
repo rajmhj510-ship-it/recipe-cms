@@ -1021,3 +1021,8 @@ A source-backed review covered Jalebi, Kulfi, Besan Barfi, Kopra Paak, and Rasma
 ## Indian regional identity source review — batch 14 (street snacks) (2026-12-28)
 
 A source-backed review covered Aloo Tikki, Aloo Chaat, Samosa, Onion Pakoda and Vegetable Pakoda. Their potato patty/chaat, spiced potato-pea pastry, onion besan fritter and mixed-vegetable besan fritter formats align with North Indian street-food references. No recipe or index changes were justified; no images or production data changed. See [Indian regional identity source review — batch 14](indian-regional-identity-source-review-batch-14-2026-12-28.md).
+
+
+## Indian regional identity source review — batch 15 (chaat and curries) (2026-12-28)
+
+A source-backed review covered Pani Puri, Pani Puri Masala, Chana Masala, Dahi Aloo, and Gobi Masala. The pani puri recipe clearly separates crisp shells, potato/chickpea filling and regional pani variations; the masala blend fits common cumin/coriander/black-salt/amchur-based spice blends. Chana masala is retained as a general North Indian chickpea curry, distinct from specific Punjabi chole. Dahi Aloo and Gobi Masala match documented home/restaurant variations. No recipe or index changes were justified; no images or production data changed. See [Indian regional identity source review — batch 15](indian-regional-identity-source-review-batch-15-2026-12-28.md).
