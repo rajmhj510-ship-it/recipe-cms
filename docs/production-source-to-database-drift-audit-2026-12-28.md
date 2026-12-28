@@ -110,6 +110,20 @@ The following four Nepali records were opened and checked directly in the curren
 
 No source recipe was changed and no production data was written during this review.
 
+## Indian cuisine yield-candidate review — batch 3
+
+Five further Indian candidates were checked against their complete source JSON. The yield differences in this batch are principally unit-preservation or modest range differences; no automatic production correction is justified.
+
+| Source ID | Recipe | Source JSON evidence | Assessment |
+| ---: | --- | --- | --- |
+| 443 | Kalakand (Milk Cake) | The recipe uses 1 L milk for reduction plus a separate optional 1 L only when making paneer from scratch; source yield is 15 pieces. | The method explicitly distinguishes the optional paneer milk from the milk used for reduction. Preserve this distinction and the 15-piece yield. |
+| 436 | Motichoor Ladoo | Source yield is 25 small ladoos; the method forms small boondi, absorbs syrup, then shapes small balls. | Production's bare 25 loses the “small ladoos” unit. This is not 25 servings. |
+| 451 | Mysore Pak | Source yield is 16 pieces; the method pours a slab and cuts it into desired shapes but does not count them separately. | Preserve 16 pieces; do not reinterpret as 16 servings. |
+| 431 | Pani Puri Masala | The recipe prepares 1.5 L pani and labels the yield about 10 servings; instructions mix the prepared spice blend into chilled water and chill before service. | The source's approximate 10-pani-serving label is plausible as a beverage/condiment yield. Keep it descriptive rather than coercing it into food servings. |
+| 420 | Seekh Kebab | The recipe uses 1 kg minced meat and gives a source yield of 6 servings. Grill/tandoor and oven cooking are already separated into distinct titled method sections. | The production 6–8 versus source 6 is a range difference. The two cooking sections are alternative methods, not sequential stages; preserve their separate headings. |
+
+No recipe or production record was changed in this batch.
+
 ## Indian cuisine yield-candidate review — batch 2
 
 Five Indian sweet recipes were opened and checked at the full JSON level. In all five, the source yield includes a unit (pieces) while the production values in the drift table are bare counts. These are representation-only differences, not evidence of a serving-count mismatch.
