@@ -1016,3 +1016,8 @@ A source-backed review covered Mint Chutney, Dhaniya Chutney, Tomato Chutney, Ka
 ## Indian regional identity source review — batch 13 (mithai) (2026-12-28)
 
 A source-backed review covered Jalebi, Kulfi, Besan Barfi, Kopra Paak, and Rasmalai. Jalebi, besan barfi, kopra paak and rasmalai align with their documented batter/frying/syrup, roasted gram flour, coconut-khoya and chhena/rabri techniques. Kulfi's description was qualified to distinguish traditional slow-reduced milk kulfi from the recipe's condensed-milk/optional-cream home shortcut; the index was synchronized. No other recipe changes or image/production data changes were made. See [Indian regional identity source review — batch 13](indian-regional-identity-source-review-batch-13-2026-12-28.md).
+
+
+## Indian regional identity source review — batch 14 (street snacks) (2026-12-28)
+
+A source-backed review covered Aloo Tikki, Aloo Chaat, Samosa, Onion Pakoda and Vegetable Pakoda. Their potato patty/chaat, spiced potato-pea pastry, onion besan fritter and mixed-vegetable besan fritter formats align with North Indian street-food references. No recipe or index changes were justified; no images or production data changed. See [Indian regional identity source review — batch 14](indian-regional-identity-source-review-batch-14-2026-12-28.md).
