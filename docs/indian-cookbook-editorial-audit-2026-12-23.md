@@ -750,3 +750,22 @@ Sources:
 - Cook With Manali, “Baingan Bharta”: https://www.cookwithmanali.com/baingan-bharta/
 
 No index, image, or image path was changed.
+
+
+## Source-backed technique follow-up — Matar Paneer (ID 478, 2026-12-28)
+
+Compared the catalogue's North Indian matar paneer with Chef Kunal Kapur's restaurant-style method, Chef Sanjyot Keer's dhaba-style recipe, Swasthi's Recipes, and other established North Indian formulations.
+
+- Paneer and green peas in an onion-tomato gravy, with cumin, turmeric, chilli, coriander, garam masala and kasuri methi, are core matar paneer elements. The catalogue's use of tomato purée and a simple onion masala is a valid home-style approach; restaurant versions may add cashew paste, besan, whole spices or a blended gravy.
+- Lightly sautéing paneer is optional and the recipe correctly avoids prolonged cooking after it enters the gravy. Other sources use paneer directly, briefly fry it, or soak fried cubes in water to retain softness.
+- Fresh peas are blanched separately; frozen peas may be thawed or added directly to the gravy. The 5–8 minute simmer is an estimate and can vary with pea maturity, while paneer is added near the end and warmed only briefly.
+- Cream and yogurt are presented as alternatives, with a distinct low-heat instruction for yogurt to reduce splitting. The ingredients and method account for both options without adding unlisted fat or dairy.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Chef Kunal Kapur, “Matar Paneer”: https://www.youtube.com/watch?v=AYpuNjgMrXQ
+- Chef Sanjyot Keer / Your Food Lab, “Dhaba Style Matar Paneer”: https://www.youtube.com/watch?v=f2oVTs-bRGg
+- Swasthi's Recipes, “Matar Paneer”: https://www.indianhealthyrecipes.com/matar-paneer-mutter-masala/
+- Binjal's Veg Kitchen, “Restaurant Style Creamy Matar Paneer”: https://binjalsvegkitchen.com/restaurant-style-creamy-matar-paneer-recipe/
+
+No recipe JSON, index, image, or image path was changed.
