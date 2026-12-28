@@ -49,10 +49,10 @@
     "category": "Thai",
     "file": "data/thai/tom-yam-kai.json",
     "image": "/cookbook/images/thai/tom-yam-kai.jpg",
-    "description": "A bold Thai chicken soup infused with lemongrass, galangal, makrut lime leaves, shallots, and fresh chillies, then seasoned with fish sauce and lime. Add Thai chilli jam and a little evaporated milk for the creamy Nam Khon variation.",
+    "description": "A bold Thai chicken soup infused with lemongrass, galangal, makrut lime leaves, shallots and fresh chillies, then seasoned with fish sauce and lime. Serve clear (Nam Sai), or add Thai chilli jam and a little evaporated milk for the creamy Nam Khon variation; coconut milk is not used in this version.",
     "time": "35 min",
     "difficulty": "Medium",
-    "servings": "4 servings"
+    "servings": "4 starter portions"
   },
   {
     "id": 806,
@@ -74,7 +74,7 @@
     "description": "A fragrant Thai soup of chicken, coconut milk, mushrooms, lemongrass, galangal, and makrut lime leaves, balanced with fish sauce and fresh lime. Its creamy, aromatic broth is gently simmered rather than boiled.",
     "time": "35 min",
     "difficulty": "Medium",
-    "servings": "4 servings"
+    "servings": "4 starter portions"
   },
   {
     "id": 808,
