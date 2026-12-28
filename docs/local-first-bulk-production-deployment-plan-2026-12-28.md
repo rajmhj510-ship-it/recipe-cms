@@ -17,8 +17,9 @@ This supersedes earlier deployment notes that suggested retrying a Vercel deploy
 - Catalogue source-backed regional identity review: 365/365 existing recipes across 15 cuisine groups.
 - Focused recipe JSON/ingredient-formatting consistency audit: 365/365.
 - Cookbook validation and index/editorial audits: passed in GitHub Actions.
-- Latest full quality workflow: run #3465, [GitHub Actions run 52241585336](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52241585336), completed successfully on code commit `2fad6680e65e8dd34bbcd4c49206aae8ba5a6060`.
-- Current `main` at this documentation checkpoint: `f55ad7fd0475198966eb4d3ee29690c5a09413e7`; the later commit is documentation-only. The public Admin CTA removal, favorites empty-state correction, regression test, and Vercel Git-deployment safeguard are included in the tested code commit.
+- Latest full quality workflow: run #3476, [GitHub Actions run 52258818900](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52258818900), completed successfully on code commit `0a1cd1554cb94a9289b21cd64c6371489e228192`.
+- The user pulled that commit, reran `npm run build`, and confirmed `git status -sb` was clean and `git diff --check` had no output. The generated Prisma whitespace normalizer is therefore reproducible.
+- Current `main` includes subsequent documentation-only commits, most recently `3d8aa9a83c166a8946c672f456b9ccb6c21cfb7e`; no application code, recipe JSON, image assets, Prisma schema, or migrations changed after the validated code commit.
 - CI includes dependency audit, auth/security tests, Prisma generation and CI migrations, importer/timing tests, duplicate/source-identity checks, image audit, JSON/image validation, index/ID/cuisine audit, editorial audit, lint, typecheck, Next.js production build and social-image smoke test.
 
 ## Local validation sequence
