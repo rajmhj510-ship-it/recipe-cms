@@ -92,6 +92,36 @@ assert.throws(
   /Duplicate database githubId/,
 );
 
+const yieldNormalization = buildCookbookContentSyncPlan([
+  { id: 944, githubId: 443, title: "Kalakand", servings: 15, yieldLabel: null },
+  { id: 945, githubId: 524, title: "Mushroom Masala", servings: 6, yieldLabel: null },
+  { id: 946, githubId: 446, title: "Suji Halwa", servings: 4, yieldLabel: null },
+], [
+  { id: 443, title: "Kalakand", servings: "15 pieces", file: "data/indian/kalakand.json" },
+  { id: 524, title: "Mushroom Masala", servings: "3–4 servings", file: "data/indian/signature-curry-formula.json" },
+  { id: 446, title: "Suji Halwa", servings: "4 servings", file: "data/indian/suji-halawa.json" },
+]);
+assert.deepEqual(
+  yieldNormalization.matched.map((row) => ({
+    sourceId: row.sourceId,
+    fields: row.changes.map((change) => change.field),
+  })),
+  [
+    { sourceId: 443, fields: ["servings", "yieldLabel"] },
+    { sourceId: 524, fields: ["servings", "yieldLabel"] },
+    { sourceId: 446, fields: [] },
+  ],
+  "Piece counts and serving ranges must remain explicit labels; an exact numeric serving label should normalize to servings.",
+);
+assert.equal(
+  yieldNormalization.matched[0].changes.find((change) => change.field === "yieldLabel").source,
+  "15 pieces",
+);
+assert.equal(
+  yieldNormalization.matched[1].changes.find((change) => change.field === "yieldLabel").source,
+  "3–4 servings",
+);
+
 console.log("Cookbook content sync plan tests passed.");
 
 const legacyCandidate = buildCookbookContentSyncPlan([{
