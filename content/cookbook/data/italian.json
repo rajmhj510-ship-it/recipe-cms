@@ -93,18 +93,18 @@
     "category": "Italian",
     "file": "data/italian/pizza-margherita.json",
     "image": "/cookbook/images/italian/pizza-margherita.jpg",
-    "description": "A classic Neapolitan-inspired pizza topped with uncooked crushed tomatoes, fresh mozzarella, basil, and extra-virgin olive oil. A simple topping and well-fermented dough let the crust and ingredients shine.",
+    "description": "A Neapolitan-inspired Margherita pizza topped with uncooked crushed tomatoes, fresh mozzarella, basil and extra-virgin olive oil. Optional garlic is a home-style accent; a simple topping and well-fermented dough let the crust and ingredients shine.",
     "time": "28–52 hr, including 24–48 hr cold fermentation, bulk rest, final proof and baking.",
     "difficulty": "Medium",
     "servings": "2 medium pizzas of about 250 g dough each"
   },
   {
     "id": 909,
-    "title": "Neapolitan Pizza (Pizza Napoletana)",
+    "title": "Neapolitan-Style Pizza (Home-Oven Adaptation)",
     "category": "Italian",
     "file": "data/italian/neapolitan-pizza.json",
     "image": "/cookbook/images/italian/pizza-napoletana.jpg",
-    "description": "A traditional Neapolitan-style pizza with a soft, airy rim, a thin centre, simple raw tomato sauce, fresh mozzarella, and basil. The dough ferments slowly before being hand-stretched and baked at very high heat.",
+    "description": "A home-oven adaptation inspired by Neapolitan pizza, with a soft, airy rim, thin centre, simple raw tomato sauce, fresh mozzarella and basil. The dough uses a long fermentation and hand-stretching, but the hydration, proofing schedule and home-oven bake are not the strict Pizza Napoletana TSG specification.",
     "time": "Fermentation: 9–14 hr at room temperature, or up to 24 hr refrigerated; add shaping, preheating and baking time.",
     "difficulty": "Medium",
     "servings": "4 pizzas of about 250 g dough each"
