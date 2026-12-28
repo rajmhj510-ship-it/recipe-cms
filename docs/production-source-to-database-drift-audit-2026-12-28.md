@@ -586,34 +586,35 @@ The manifest validator has a dedicated test command, `npm run test:approved-reci
 
 **Important status:** no approved manifest has been created, no production write command has been run, and this runner has not been executed against production. The nine-record candidate list remains an editorial proposal, not an approved manifest. The runner's presence does not change the production data-write gate.
 
-## Incremental production drift recheck after Indian editorial corrections (2026-12-28)
+## Fresh exact-field production drift recheck — nine Indian records (2026-12-28)
 
-After the source-backed Indian review, a second read-only comparison was run against the Neon production default branch main for the nine Indian recipe records edited during this continuation. The query selected recipe metadata plus ordered ingredient sections/items and instruction sections/steps by exact githubId; every statement was SELECT. The query returned exactly nine rows, was not truncated, and every expected source ID mapped to one production row.
+A new read-only comparison was run against the current GitHub source files and Neon production rows for the nine Indian records previously reviewed. Source JSON was fetched from the 15-cuisine index paths; production metadata, serving fields, chef tips, ordered ingredient sections/items and ordered instruction sections/steps were selected by exact `githubId`. All nine source records matched exactly one production row. Object-key ordering was normalized before comparison, so JSON property order alone is not reported as drift.
 
-| Source ID | DB row | Fields still differing from current GitHub source | Interpretation |
+| Source ID | DB row | Exact fields differing | Current interpretation |
 | ---: | ---: | --- | --- |
-| 501 Idli | 641 | chefTips, instructions | Source now includes refrigerated/short-room-temperature soak guidance, potable-water wording and a clearer salt/fermentation sequence. Production retains older soak and salt instructions. |
-| 527 Kadai Mushroom | 645 | description, ingredients, instructions | This is a material method divergence, not just the onion-petal correction: current source uses freshly roasted kadai masala, separately sautéed mushrooms and a more detailed onion-tomato base; production retains the earlier blended-onion/tomato paste method. Keep on manual editorial review; do not blind-sync. |
-| 443 Kalakand | 647 | ingredients, instructions | Source marks edible silver leaf optional and makes application conditional; production still presents it as required. |
-| 456 Mint Chutney | 659 | instructions | Source consolidates duplicate freezing advice; production retains the two repeated instructions. |
-| 435 Peda | 675 | ingredients | Source removes a duplicate 1 tbsp warm-milk ingredient already included in the saffron-infused milk line; production retains the duplicate. |
-| 518 Plain Rice | 676 | chefTips | Source tightens cooked-rice handling to rapid cooling, refrigeration within one hour at 4°C or below, use within 24 hours and one reheating; production retains the generic two-hour instruction. |
-| 524 Mushroom Masala with Matar | 696 | description, instructions | Source clarifies this as a contemporary Indian restaurant-style variant and increases the mushroom cook window from 2–3 to 4–5 minutes with a tenderness cue. |
-| 446 Suji Halwa | 699 | title, ingredients | Source spelling is “Suji Halwa” (production “Suji Halawa”); source also marks saffron optional, matching the method. |
+| 435 Peda | 675 | ingredients | Source removes a duplicate 1 tbsp warm-milk ingredient already accounted for in the saffron-infused milk line; production retains the duplicate. |
+| 443 Kalakand | 647 | ingredients, instructions, servings, yieldLabel | Source makes edible silver leaf optional and conditional. Source yield is 15 pieces; production stores numeric servings 15, losing the piece unit. Preserve the unit rather than assuming these are 15 full servings. |
+| 446 Suji Halwa | 699 | title, ingredients | Source spelling is “Suji Halwa” (production “Suji Halawa”); source also marks saffron optional. The source “4 servings” and production numeric 4 normalize to the same serving count. |
+| 456 Mint Chutney | 659 | instructions | Source consolidates duplicate freezing advice; production retains repeated instructions. |
+| 501 Idli | 641 | instructions, chefTips | Source now includes refrigerated/short-room-temperature soak guidance, potable-water wording and a clearer salt/fermentation sequence. Production retains older soak and salt instructions. |
+| 518 Plain Rice | 676 | chefTips | Source tightens cooked-rice handling to rapid cooling, refrigeration within one hour at 4°C or below, use within 24 hours and one reheating; production retains generic two-hour wording. |
 | 519 Yellow Gravy | 713 | description | Source removes the overly narrow “North Indian-style” label and describes the gravy as Indian/kadhi-inspired. |
+| 524 Mushroom Masala with Matar | 696 | description, instructions, servings, yieldLabel | Source clarifies a contemporary Indian restaurant-style variant and increases the mushroom cook window from 2–3 to 4–5 minutes with a tenderness cue. Source yield is 3–4 servings; production stores numeric 6, so the yield requires editorial review rather than automatic replacement. |
+| 527 Kadai Mushroom | 645 | description, ingredients, instructions | This is a material method divergence: current source uses freshly roasted kadai masala and separately sautéed mushrooms; production retains the earlier blended onion-tomato paste method. Keep on manual editorial review; do not blind-sync. |
 
-**Incremental difference count:** 9 production rows, 15 field-level differences. The count is limited to these nine edited Indian records and is not a newly generated full 365-row sync-plan result. The previous full sync-plan inventory (10 changed records / 28 fields) is therefore no longer a complete current snapshot. Any future production update must first regenerate the full read-only sync plan against the then-current GitHub main.
+**Fresh subset result:** 9/9 exact-ID matches; all 9 rows have differences; 19 field-level differences (description 3, title 1, ingredients 4, instructions 5, chefTips 2, servings 2, yieldLabel 2). Serving-suggestion objects and category values match after stable JSON comparison. This is still a nine-record subset, not a regenerated full 365-row sync plan. The earlier 10-record/28-field full-plan snapshot remains stale.
 
-### Identity and image checks
+### Identity, method and asset checks
 
-- All nine rows were found by exact source IDs; no missing or duplicate source-ID matches were observed in this subset.
-- Recipe image paths were not part of the changed-field set. No image file or path was changed by the source edits.
-- Kadai Mushroom's method difference is substantial enough to require an explicit editorial decision before any production sync; the other eight records are narrower wording, optionality, safety or duplicate-content corrections.
+- All nine source IDs were matched exactly once; the SELECT result contained exactly nine production rows and was not truncated.
+- No source recipe JSON, index, image path or image asset was changed during this comparison.
+- Kadai Mushroom's method difference is substantial enough to require an explicit editorial decision before any production sync.
+- Kalakand and Mushroom Masala with Matar require yield-unit/range review; do not silently convert pieces or ranges into numeric serving counts.
+- The comparison did not find serving-suggestion or category drift for these nine records.
 
 ### Disposition and safety
 
-This was a read-only SELECT-only comparison against production main. No production row, ingredient, instruction, category, image reference or migration record was modified. No importer was run. The earlier 9-record proposed allowlist must not be reused as a current manifest; it covers a different source-diff snapshot. The guarded sync runner still requires a new exact before/after manifest and explicit approval of the exact production operation. Churros remains separately excluded pending its method-identity decision.
-
+This was a SELECT-only comparison against production main. No production row, ingredient, instruction, category, image reference or migration record was modified. No importer was run. The prior 9-record proposed allowlist must not be reused; the current exact difference set is 19 fields and includes yield changes. The guarded sync runner still requires a newly reviewed exact before/after manifest and explicit approval of the exact production operation. Churros remains separately excluded pending its method-identity decision.
 
 ## Kadai Mushroom editorial hold — method comparison (2026-12-28)
 
