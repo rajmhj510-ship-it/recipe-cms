@@ -1224,3 +1224,8 @@ A source-backed review covered Guacamole, Mexican Chicken Salad, Mexican Chopped
 ## Mexican regional identity source review — batch 5 (completion) (2026-12-28)
 
 The final Mexican source-review batch covered Mushroom Burrito, Mushroom Tostadas, Paneer Enchiladas, Quick Mexican Crema and Spicy Black Beans with Tortilla Chips. Mushroom Burrito is now identified as a Northern Mexican flour-tortilla base with a modern vegetarian filling. Mushroom Tostadas' optional soy sauce is labelled a fusion-style addition. Paneer Enchiladas remains clearly identified as Mexican-Indian fusion; sour-cream crema and spicy beans already disclose their home-style/substitute status. This completes the source-backed regional identity review of all 25 Mexican-directory recipes (5 batches). No images or production data changed. See [Mexican regional identity source review — batch 5](mexican-regional-identity-source-review-batch-5-2026-12-28.md).
+
+
+## Continental regional identity source review — batch 1 (French foundations and Buffalo wings) (2026-12-28)
+
+A source-backed review covered Baked Fish with Orange-Ginger Gel, Béchamel Sauce, Boiled Eggs, Bouquet Garni and Buffalo Wings. Béchamel and bouquet garni align with French culinary references; boiled eggs are a general method and the orange-ginger fish is a contemporary plated dish. Buffalo Wings' description now identifies its Buffalo, New York origin and distinguishes the home-style sauce from the exact Anchor Bar formula. No images or production data changed. See [Continental regional identity source review — batch 1](continental-regional-identity-source-review-batch-1-2026-12-28.md).
