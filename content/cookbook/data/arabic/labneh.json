@@ -1,7 +1,7 @@
 {
   "id": 107,
   "title": "Labneh",
-  "description": "Labneh is a traditional Arabic strained yogurt cheese known for its thick, creamy texture and tangy flavor. Made by draining Greek yogurt, it is commonly served as a dip, spread, or part of a mezze platter with olive oil, herbs, and spices.",
+  "description": "Labneh is a traditional Levantine strained-yogurt cheese with a thick, tangy texture. This convenient home-style version starts with full-fat Greek yogurt and strains it further for a spreadable consistency; yield varies with the yogurt's solids and draining time.",
   "category": "Arabic",
   "time": "24–48 hr",
   "difficulty": "Easy",
@@ -9,7 +9,7 @@
   "image": "/cookbook/images/arabic/labneh.jpg",
   "ingredients": [
     {
-      "title": "Ingredients (Yield: ~500g Labneh)",
+      "title": "Ingredients (estimated yield: about 500 g)",
       "items": [
         "1 kg full-fat, unsweetened Greek yogurt",
         "1–1½ tsp sea salt (adjust to taste)",
