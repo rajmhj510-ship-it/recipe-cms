@@ -1338,3 +1338,8 @@ A source-backed review covered Classic French Toast (Pain Perdu), Classic Hambur
 ## American regional identity source review (2026-12-28)
 
 The final single-recipe cuisine review covered Baked Macaroni and Cheese. Its American baked-casserole identity and current cheddar/roux/panko formula are source-consistent; the description already avoids claiming Jefferson invented the dish. Historical sources trace earlier European pasta-and-cheese antecedents, the 1802 White House macaroni pie and Mary Randolph's 1824 recipe. No recipe change was justified. See [American regional identity source review](american-regional-identity-source-review-2026-12-28.md).
+
+
+## Continental culinary-method source review — batch 6 (five cream and purée soups) (2026-12-28)
+
+A source-backed technique review covered Cream of Green Peas, Cream of Mushroom, Cream of Spinach, Cream of Tomato and Creamy Cauliflower soups. All five follow sound cream/purée soup methods: controlled vegetable cooking, puréeing, optional straining and dairy finishing without boiling. Spinach blanching and the tomato soup's pale roux are supported by professional culinary references. No recipe/index edits were justified; no images or production data changed. See [Continental culinary-method source review — batch 6](continental-culinary-method-source-review-batch-6-2026-12-28.md).
