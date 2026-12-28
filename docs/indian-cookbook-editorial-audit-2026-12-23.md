@@ -2345,3 +2345,35 @@ Sources:
 - AmateurProChef, “Mughlai White Chicken Curry”: https://amateurprochef.com/2025/12/15/mughlai-white-chicken-curry-royal/
 
 No recipe JSON, index, image, or image path was changed for these four reviews.
+
+## Technique and blend-identity follow-up — Homemade Kitchen King Masala (ID 523, 2026-12-28)
+
+Compared the catalogue's roasted whole-spice blend plus dried onion/garlic/tomato powders with Sanjeev Kapoor, Hebbars Kitchen, Roopaks and other Indian Kitchen King formulations.
+
+- Kitchen King is a proprietary-style all-purpose curry blend with no single fixed home formula. Coriander, cumin, fennel, pepper, dried chillies, cinnamon, cloves, green/black cardamom, nutmeg, mace, ginger and turmeric are supported core aromatics. Some published versions add mustard, fenugreek, amchur, kasuri methi, black salt or salt.
+- Onion and garlic powders are used in commercial blends and are explicitly allowed in Hebbars Kitchen's homemade version. Tomato powder is less common but a plausible house variation; the description identifies this as a quick version using prepared dry powders, not fresh ingredients ground wet.
+- The low-heat 2–3-minute roast, full cooling before grinding/sealing and moisture-free storage are appropriate. No fixed shelf-life is claimed; the recipe directs discarding any blend exposed to moisture or mould.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Sanjeev Kapoor, “Kitchen King Masala”: https://www.sanjeevkapoor.com/Recipe/kitchen-king-masala-8700271
+- Hebbars Kitchen, “Homemade Kitchen King Masala”: https://hebbarskitchen.com/homemade-kitchen-king-masala-recipe/
+- Roopaks, “Kitchen King Masala”: https://roopaks.com/products/kitchen-king-masala
+- Tweak India, “Homemade Masala Recipes,” Kitchen King: https://tweakindia.com/living/food/indian-homemade-masala-recipes/
+
+## Regional identity and technique follow-up — Yellow Gravy (Yogurt-Besan Gravy) (ID 519, 2026-12-28)
+
+Compared the catalogue's yogurt-besan base with Uttarakhand Open University's Gujarati Kadhi recipe, institutional kadhi formulas, Cook With Manali and Swasthi's Recipes.
+
+- One cup yogurt with 3 tbsp besan is a directly documented Gujarati kadhi ratio. Cumin, hing, ginger, turmeric, chilli and a gentle simmer are compatible with a simplified kadhi-style base; traditional regional versions may add mustard, fenugreek, curry leaves, whole spices and more water.
+- The catalogue uses only 1–1½ cups water and cooks the besan mixture in two stages, giving a thicker gravy suitable for adapting with vegetables or paneer rather than a thin kadhi served over rice.
+- **Correction:** Removed the narrower “North Indian-style” label and described it as an Indian yogurt-besan gravy with a kadhi-inspired profile. This better reflects the broad Gujarati/other regional kadhi family and avoids overclaiming a specific regional origin.
+- The recipe correctly lowers heat before adding yogurt-besan, stirs to prevent lumps/curdling and cooks long enough for the raw besan taste to disappear. No image or image path was changed.
+
+Sources:
+- Uttarakhand Open University, “Regional Cuisines of India-I,” Gujarati Kadhi: https://uou.ac.in/sites/default/files/slm/BHM-502AT.pdf
+- Cook With Manali, “Punjabi Kadhi Pakora”: https://www.cookwithmanali.com/punjabi-kadhi-pakora/
+- Swasthi's Recipes, “Kadhi Pakora”: https://www.indianhealthyrecipes.com/kadhi-pakora-recipe/
+- Government of New Zealand / Te Whatu Ora, “Kadhi” (1 cup yogurt, 2–3 tbsp besan): https://www.cdhb.health.nz/wp-content/uploads/886705b2-tewhatuora-hnz-cantnews-monday-27-march-2023.pdf
+
+No other recipe JSON, index, image, or image path was changed in this review group.
