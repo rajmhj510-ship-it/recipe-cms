@@ -531,3 +531,22 @@ Sources:
 - Health Canada, “Safe Internal Cooking Temperatures”: https://www.canada.ca/en/health-canada/services/general-food-safety-tips/safe-internal-cooking-temperatures.html
 
 No recipe JSON, index, image, or image path was changed.
+
+
+## Source-backed technique follow-up — Chicken Seekh Kabab (ID 421, 2026-12-28)
+
+Compared the catalogue's minced-chicken seekh with Chef Smita Deo's Get Curried recipe, NDTV Food's seekh kebab, Indian poultry-processing/food-technology teaching references, and other chicken seekh methods.
+
+- Finely minced chicken kneaded with aromatics, herbs and spices, egg and roasted gram flour, chilled, pressed around skewers and grilled/roasted is a documented preparation. Egg and besan are both established binders; other recipes use one or the other, and proportions vary.
+- The recipe's squeezed grated onion addresses excess moisture, while 8–10 minutes of mixing develops a sticky cohesive mince. Chilling before shaping is appropriate and supports skewer retention.
+- The 6–7 inch even cylinders and three cooking alternatives (tandoor/grill, oven, pan) are practical. Each path requires the centre to reach 74°C, which is appropriate for minced poultry; browning and estimated cooking time are not treated as sufficient proof of doneness.
+- The optional smoky finish is restricted to outdoors, with heatproof handling and an explicit warning against carrying burning charcoal indoors. This is retained as a carbon-monoxide safety control.
+- No source-backed defect requiring a recipe edit was found. Preserve recipe and image.
+
+Sources:
+- Chef Smita Deo / Get Curried, “Homemade Chicken Seekh Kabab”: https://www.youtube.com/watch?v=FD9HwjSUzew
+- NDTV Food, “Seekh Kebabs”: https://food.ndtv.com/recipe-seekh-kebabs-232842
+- Consortium for Educational Communication, “Chicken seekh and shami kababs”: https://cec.nic.in/webpath/curriculum/Module/FDTECH/Paper03/5/downloads/script.pdf#page=15
+- IFB Appliances, “Seekh Kebabs” recipe booklet: https://www.ifbappliances.com/content/dam/ifbindustrieslimitedprogram/in/en/ifb-appliances/pdf/receipe-booklet/Receipe_booklet.pdf#page=70
+
+No recipe JSON, index, image, or image path was changed.
