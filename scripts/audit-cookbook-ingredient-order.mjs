@@ -7,7 +7,8 @@ let recipeCount = 0;
 let ingredientCount = 0;
 
 // Conservative pattern: quantity must follow the ingredient name and end the entry.
-// This avoids matching secondary measurements in correctly formatted ingredients.
+// Quantity-first lines can contain secondary measurements near the end; exclude them.
+const leadingQuantity = /^(?:about\\s+)?(?:\\d|[¼½¾⅓⅔⅛⅜⅝])/iu;
 const trailingQuantity = /^.{2,90}?\s+(?:\d+(?:[.,]\d+)?|\d+\s*[-–]\s*\d+|\d+\s*\/\s*\d+|[¼½¾⅓⅔⅛⅜⅝])\s*(?:kg|g|mg|lb|lbs|oz|ml|l|lit(?:er|re)s?|tbsp|tsp|tablespoons?|teaspoons?|cups?|cloves?|pieces?|slices?|bunch(?:es)?|sprigs?|stalks?|cans?|packets?|pinches?)(?:\s*[.!])?$/iu;
 
 function walk(directory) {
@@ -38,7 +39,7 @@ for (const file of walk(dataRoot)) {
       ingredientCount++;
       const value = item.trim().replace(/^[-•]\s*/, "");
       if (/^(?:salt|pepper|water|oil|ghee|butter|sugar|flour|as needed|to taste|for garnish|optional)\b.*(?:to taste|as needed|for garnish|optional)?$/iu.test(value)) continue;
-      if (trailingQuantity.test(value)) candidates.push({
+      if (!leadingQuantity.test(value) && trailingQuantity.test(value)) candidates.push({
         file: relative, title: recipe.title ?? path.basename(file),
         section: section.title ?? "Untitled section", item: value,
       });
