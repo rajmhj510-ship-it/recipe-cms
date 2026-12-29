@@ -1,6 +1,7 @@
 import "dotenv/config";
 import fs from "fs";
 import path from "path";
+import { findDuplicateJsonKeys } from "./json-duplicate-keys.mjs";
 import { PrismaPg } from "@prisma/adapter-pg";
 import { PrismaClient } from "../generated/prisma/client.ts";
 
@@ -118,6 +119,11 @@ async function main() {
   for (const file of files) {
     try {
       const raw = fs.readFileSync(file, "utf8");
+      const duplicateKeys = findDuplicateJsonKeys(raw);
+      if (duplicateKeys.length) {
+        const details = duplicateKeys.map(({ key, line }) => `"${key}" at line ${line}`).join(", ");
+        throw new Error(`duplicate JSON object key(s): ${details}`);
+      }
       const recipe = JSON.parse(raw);
 
       // Category index files contain arrays, not individual recipes.
