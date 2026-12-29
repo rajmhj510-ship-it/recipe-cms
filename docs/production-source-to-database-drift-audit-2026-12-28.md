@@ -778,3 +778,16 @@ A fresh SELECT-only aggregate against production `public."Recipe"` confirms the 
 This is a production representation inventory, not the source-to-production yield reconciliation. The local sync plan separately classifies 151 recipes and 290 field differences for yield review (142 numeric `servings` differences and 148 `yieldLabel` differences, with overlap). The two datasets answer different questions and must not be conflated.
 
 Yield review must preserve the distinction between person servings and physical batch output (for example, 20 dumplings, 12 rolls, 500 ml sauce, or 1 litre stock). A numeric servings field is appropriate only when the recipe supports a defensible number of people served; descriptive labels should retain counts, weights, volumes, and batch units. Where both a piece count and person-serving count are useful, express both explicitly in `yieldLabel` and do not turn pieces into numeric servings. No production values were modified.
+
+
+## Yield review — complete 151-recipe export examined (2026-12-29)
+
+The user supplied the full 151-recipe yield-review export from the local read-only plan. A dedicated record is now maintained at `docs/yield-review-ledger-2026-12-29.md`. Classification:
+
+- 112 exact numeric equivalences (e.g. numeric 4 vs descriptive “4 servings”): representation-only, no recipe quantity change indicated.
+- 8 serving-range differences: conservative nominal counts and ranges reviewed against source ingredient quantities where available.
+- 3 numeric count disagreements: source counts of 6 (Chicken Kabsa), 3 (Kofta), and 4 (Buff Steamed Mo:Mo) preferred as conservative baselines over production values 8, 4, and 6 respectively.
+- 19 source descriptive yields currently represented by production numeric values: includes flatbreads, pieces, ladoos, kulfi, rolls, pani puri batch/portion context, and a 3–4-person mushroom curry yield. These must not all be treated as people-served counts.
+- 9 descriptive-label-only differences: key outcomes include generic 6–8 servings for Mandi; 5–6 for Pork Vindaloo; about 20–24 medium dosas; about 180 ml finished mayonnaise; four quesadilla servings; and four starter portions each for Tom Yum Gai and Tom Kha Gai. Italian Herb Seasoning yield remains held pending ingredient-yield verification; Baked Macaroni and Cheese simply gains the explicit “servings” unit.
+
+The 112 exact-equivalence IDs and all individual disputed records are listed in the yield review ledger. The ledger is editorial guidance only. ID 524 (Mushroom Masala with Matar) and ID 921 (Italian Herb Seasoning) remain quantity-verification holds. Application rendering of simultaneous numeric `servings` and descriptive `yieldLabel` also needs checking before a final manifest is approved. No production rows, recipe JSON, indexes, images or deployment were changed.
