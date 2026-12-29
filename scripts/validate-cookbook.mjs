@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { findDuplicateJsonKeys } from "./json-duplicate-keys.mjs";
 
 const dataRoot = path.resolve(
   process.env.COOKBOOK_DATA_DIR ?? "content/cookbook/data",
