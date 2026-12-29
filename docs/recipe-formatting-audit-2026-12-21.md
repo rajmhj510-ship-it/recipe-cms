@@ -47,3 +47,9 @@ Workflow: https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/507504090
 ## Limits and unresolved editorial work
 
 This audit establishes structural and presentation consistency. The user separately confirmed that all existing catalogue recipes are kitchen verified. That confirmation does not mean every quantity, regional-authenticity claim, or culinary technique has undergone a separate source-backed editorial review. The current repository-wide editorial audit reports non-empty text yield labels for 365/365 recipes; this supersedes the historical blank-yield wording in this dated report. No new recipe records were added.
+
+## Current-main quantity-order verification (2026-12-29)
+
+The current `scripts/validate-cookbook.mjs` includes a dedicated ingredient quantity-order check. It scans every ingredient item in every recipe JSON and rejects recognized name-first patterns with an example of the required quantity-first form (for example, `1 tbsp salt`). The user's latest local `npm run cookbook:validate` completed successfully as part of the full validation run, so the current validator reported no blocking ingredient-formatting issues across the catalogue. This complements, rather than replaces, the 2026-12-21 manual quantity-order review. The check is pattern-based and should not be described as a semantic culinary-quantity review; unusual free-text ingredients still require editorial judgment.
+
+No recipe files were changed as part of this verification.
