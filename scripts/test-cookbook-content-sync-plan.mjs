@@ -217,6 +217,22 @@ assert.throws(
   "A textual zero serving count must not be accepted as a valid numeric yield.",
 );
 
+assert.throws(
+  () => buildCookbookContentSyncPlan([], [{ ...source[0], servings: -2 }]),
+  /Source recipe servings must be a positive integer/,
+  "Negative numeric serving counts must be rejected.",
+);
+assert.throws(
+  () => buildCookbookContentSyncPlan([], [{ ...source[0], servings: 2.5 }]),
+  /Source recipe servings must be a positive integer/,
+  "Fractional numeric serving counts must be rejected.",
+);
+assert.throws(
+  () => buildCookbookContentSyncPlan([], [{ ...source[0], servings: "-2 servings" }]),
+  /Source recipe servings must be a positive integer/,
+  "Negative textual serving counts must be rejected.",
+);
+
 
 const legacyCandidate = buildCookbookContentSyncPlan([{
   id: 902, githubId: null, title: "Tabouleh", slug: "tabouleh",
