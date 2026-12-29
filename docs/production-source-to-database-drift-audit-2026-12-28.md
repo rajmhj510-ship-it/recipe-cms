@@ -806,3 +806,10 @@ The source quantities for both previously held records have now been inspected:
 - ID 921, Italian Herb Seasoning: source blend contains 10 g oregano, 8 g basil, 6 g thyme, 5 g marjoram, 4 g rosemary and 3 g sage (plus optional ingredients). Prefer about 1 cup over production's about ½ cup.
 
 The two quantity-verification holds are closed. All 151 records in the supplied yield export now have an editorial disposition. This still does not approve a production write: the next synchronization proposal must be based on a newly generated full read-only plan and exact guarded manifest.
+
+
+## Source-content overlap review — 20 recipes (2026-12-29)
+
+The full editorial-review export also contained source-content differences for 20 of those 27 recipes: 35 fields (11 descriptions, 11 ingredient sections and 13 instruction sections). Their decisions are documented in `docs/source-content-overlap-review-2026-12-29.md`. Key decisions include preferring the traditional Spanish flour-water-salt Churros source over production's egg-enriched choux-style adaptation; preferring the 600 g chicken quantity for Sweet and Sour Chicken; correcting the Masala Dosa fenugreek quantity from 2 tsp to ½ tsp; and retaining conservative refrigerated soaking guidance for Idli/Dosa batters. The Buff Mo:Mo source's 40-piece batch and 30 g approximate piece reference are retained provisionally; no per-piece quantity adjustment was made.
+
+This is only the source-content subset embedded in the editorial-review export. The complete plan summary reports 201 source-content recipes / 295 field differences (82 instructions, 130 descriptions, 70 ingredients, 13 titles). The other 181 source-content recipes still require their exact before/after records; this track is not complete. No recipe JSON or production data was changed.
