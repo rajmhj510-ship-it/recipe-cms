@@ -135,6 +135,12 @@ jobs:
       - name: Test editorial audit cross-section duplicate detection
         run: npm run test:cookbook-editorial-audit
 
+      - name: Audit ingredient quantity ordering (read-only)
+        run: npm run cookbook:audit-ingredient-order
+
+      - name: Test ingredient quantity-order audit
+        run: npm run test:cookbook-ingredient-order-audit
+
       - name: Test cookbook validator failure cases
         run: node scripts/test-validate-cookbook.mjs
 
