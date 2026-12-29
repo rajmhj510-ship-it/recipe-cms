@@ -109,3 +109,11 @@ No production writes, imports, migrations, or deployments were performed during 
 The user successfully reran `npm run cookbook:sync-plan -- --json` locally and reviewed the generated JSON summary. The result reproduces the existing 365-recipe comparison exactly: 365 database rows, 365 source recipes, 365 exact-ID matches, 271 changed and 94 unchanged; zero missing source rows, unmatched/unlinked database rows, ambiguous slug candidates or identity conflicts. The 615 field differences reproduce by field: 82 instructions, 130 descriptions, 70 ingredients, 142 servings, 148 yield labels, 22 chef tips, 8 serving suggestions and 13 titles. The changed source-ID list is the same 271-record set as the existing full audit.
 
 This closes the local read-only plan reproduction gate. It does not create or approve a production manifest. The next production-content step, if ever separately authorized, must still review exact current before/after values and use the guarded manifest runner. No production writes, importer, migrations or deployment were performed.
+
+
+### Local main synchronization confirmation (2026-12-29)
+
+- The user fast-forwarded `~/Projects/recipe-cms` from `7d35a03e` to `0c07455b` with `git pull --ff-only origin main`. Git reported a fast-forward affecting only three Markdown release/audit documents; no application, recipe JSON, index, image, or migration file changed in this pull.
+- The subsequent `git status -sb` output was `## main...origin/main`, confirming the local `main` branch is clean and synchronized with `origin/main` at that point.
+- The local read-only sync-plan reproduction was run against the same recipe source tree and returned the previously documented 365/365 exact matches, 271 changed and 94 unchanged recipes, 615 field differences, and zero identity gaps/conflicts. This is a repeatability check; it is not a production write approval.
+- The application tree remains the one already covered by successful CI workflow #3582 and the user's reported local build. The latest pull was documentation-only, so it did not invalidate those application checks. No production content, schema, assets, or Vercel deployment were changed.
