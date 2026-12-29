@@ -12,6 +12,7 @@ const { normalizeRecipeTitle, selectCanonicalRecipes } = await import(
 
 assert.equal(normalizeRecipeTitle("Crème brûlée"), "creme-brulee");
 assert.equal(normalizeRecipeTitle("  Chicken ’65  "), "chicken-65");
+assert.equal(normalizeRecipeTitle("a\u1ab0b"), "ab");
 
 const legacy = { title: "Chicken 65", slug: "chicken-65-legacy", githubId: null, marker: "legacy" };
 const sourceLinked = { title: "Chicken 65", slug: "chicken-65", githubId: 6501, marker: "source" };
