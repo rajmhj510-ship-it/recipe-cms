@@ -70,8 +70,8 @@ export default async function RecipePage({ params }: RecipePageProps) {
     // Resolve a normalized title to the existing canonical record instead
     // of leaving a valid recipe title at a 404 URL.
     const candidates = await prisma.recipe.findMany({
-      select: { title: true, slug: true, githubId: true, createdAt: true },
-      orderBy: { createdAt: "desc" },
+      select: { title: true, slug: true, githubId: true, createdAt: true, id: true },
+      orderBy: [{ createdAt: "desc" }, { id: "asc" }],
     });
     const matches = candidates.filter(
       (candidate) => normalizeRecipeTitle(candidate.title) === slug,
@@ -95,8 +95,9 @@ export default async function RecipePage({ params }: RecipePageProps) {
       categoryId: true,
       image: true,
       description: true,
+      id: true,
     },
-    orderBy: { createdAt: "desc" },
+    orderBy: [{ createdAt: "desc" }, { id: "asc" }],
   });
   const canonicalCatalogue = selectCanonicalRecipes(catalogueRows);
   const canonicalSibling = canonicalCatalogue.find(
