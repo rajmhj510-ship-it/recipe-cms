@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { findDuplicateJsonKeys } from "./json-duplicate-keys.mjs";
 
 const root = path.resolve(process.env.COOKBOOK_DATA_DIR ?? path.join(process.cwd(), "content/cookbook/data"));
 const files = [];
@@ -17,7 +18,13 @@ const errors = [];
 for (const file of files) {
   let value;
   try {
-    value = JSON.parse(fs.readFileSync(file, "utf8"));
+    const source = fs.readFileSync(file, "utf8");
+    const duplicates = findDuplicateJsonKeys(source);
+    if (duplicates.length) {
+      const details = duplicates.map(({ key, line }) => `"${key}" at line ${line}`).join(", ");
+      throw new Error(`duplicate JSON object key(s): ${details}`);
+    }
+    value = JSON.parse(source);
   } catch (error) {
     errors.push(path.relative(process.cwd(), file) + ": invalid JSON (" + error.message + ")");
     continue;
