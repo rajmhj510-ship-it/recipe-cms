@@ -4,6 +4,35 @@ Date: 2026-12-29
 Repository: `rajmhj510-ship-it/recipe-cms`  
 Branch: `main`
 
+## Current release-readiness status — 2026-12-29
+
+**This dated status supersedes earlier incomplete-review statements and validation snapshots in the historical sections below.** Historical notes are retained to preserve the audit trail.
+
+### Editorial reconciliation — all review tracks complete
+
+- **Source content:** all 201 affected recipes and all 295 source-content field differences have explicit dispositions. This includes 82 instruction, 130 description, 70 ingredient and 13 title differences. The consolidated ledger is `docs/source-content-overlap-review-2026-12-29.md`; completion was merged in PR #261.
+- **Yield and servings:** all 151 affected recipes and all 290 field differences have editorial dispositions. The ledger is `docs/yield-review-ledger-2026-12-29.md`. Representation-only differences were separated from genuine quantity, range, volume and batch-yield decisions; the two quantity-verification holds (IDs 524 and 921) are closed.
+- **Editorial guidance:** all 27 affected recipes and all 30 chef-tip/serving-suggestion field differences have dispositions in `docs/production-source-to-database-drift-audit-2026-12-28.md` and the recipe audit ledger.
+- **Ingredient quantity order:** PR #247 merged at `8e24465216586136e2c53d21e7cb95d691c5c0fe`. Its importer integration and project quality workflows both passed on audit head `810fb7c503baa0032039ff47299792a4627b7776`. The read-only catalogue audit covered 365 recipes and 5,997 ingredient entries and reported zero potential name-first quantity candidates; its regression test verifies recipe files remain unchanged.
+
+### Current code validation
+
+- Latest application-code quality run: GitHub Actions run `52495832244` passed on code commit `b9eeed6b9113231927c40c0c8c841a7b4eaa7d54`. The job completed successfully, including dependency audit, tests, importer transaction/timing checks, sync-planner and guarded-manifest tests, cookbook JSON/index/editorial/image audits, ingredient-order audit, lint, typecheck, Prisma client generation, Next.js production build and social-image smoke test.
+- Current `main` is `dd5efbfeebc9f6719e230a35c1858a2c1d1f3225`; PR #261 is a documentation-only merge after the validated application-code commit. PR #262 is the documentation-only release-readiness update currently in review; no application-code PR is open.
+
+### Production and deployment gates remain in force
+
+- The full read-only source-to-production comparison still reports 365 exact-ID recipe matches, 271 changed recipes, 94 unchanged recipes and 615 field differences across source content, yield and editorial guidance. Those differences are now reviewed and classified; **review completion is not permission to overwrite production**.
+- No approved production sync manifest has been applied. Before any write, regenerate the full read-only plan from current `main`, inspect every exact before/after value, prepare a fresh guarded manifest, and obtain explicit approval for the precise production operation. Do not run a production import, migration or SQL write without that approval.
+- No production migration, importer, recipe-data write, image replacement/deletion, Vercel production deployment, promotion or alias movement has been performed as part of this review.
+- Keep the consolidated release strategy: one controlled production deployment after local validation and explicit release approval. The previously recorded Vercel Hobby daily deployment API limit remains a deployment constraint; do not attempt repeated deployments or change billing/plan settings.
+
+### Remaining release work
+
+The editorial review tracks are complete. Remaining work is operational release preparation only: perform a fresh local validation on the latest application commit, create and review a current exact guarded production-sync proposal if the user chooses to synchronize, and obtain separate approval for any production data operation and final deployment. Until then, retain production data and the current production alias unchanged.
+
+---
+
 ## Current validation status
 
 - **Latest application commit validated by CI:** `5508eda7a7101b1601b72febba31fad999e5bffc`. GitHub Actions quality workflow [#3605](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52488490968) completed successfully with all 40 job steps passed, including sync-planner regression tests, guarded-manifest tests, cookbook JSON/index/editorial/image audits, lint, typecheck, Next.js production build and social-image smoke test. CI migrations ran only against the isolated PostgreSQL service database.
