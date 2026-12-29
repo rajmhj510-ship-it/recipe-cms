@@ -21,18 +21,18 @@ This supersedes earlier deployment notes that suggested retrying a Vercel deploy
 - Audit ledger reconciliation confirms 365 checked entries, zero unchecked entries and zero filename mismatches. Duplicate basenames are valid only when their cuisine paths differ; use stable source IDs for production identity.
 - The user's last reported local production build was on older commit `0a1cd1554cb94a9289b21cd64c6371489e228192`. Current `main`, with application code validated through `d7723673f0771b2e93ce853ec9d553f769eaeaa4`, still requires local validation in `~/Projects/recipe-cms`.
 - The production database currently has 365 recipes and 365 distinct, non-null GitHub source IDs, with zero unlinked records in the latest read-only aggregate check.
-- The earlier full production content-sync plan is stale. Nine Indian rows have since been reviewed as a subset, and the full comparison must be regenerated to include current scalar fields plus ingredient and instruction sections.
+- A fresh full source-to-production comparison was completed read-only on 2026-12-29 across all 365 recipe JSONs and 365 exact-ID production matches: 271 recipes differ, 94 are unchanged, and 615 field-level differences were recorded. Field counts: 13 title, 130 description, 70 ingredients, 82 instructions, 8 serving suggestions, 22 chef tips, 142 numeric servings and 148 yield labels; category differences are zero. The full details are in the drift audit. No production write or approved manifest exists.
 - Kadai Mushroom (source ID 527) has a material method divergence; Churros (source ID 2001) has distinct dough-method variants. Both remain held for editorial identity decisions, not automatic sync.
 - The guarded manifest-driven sync runner exists and is tested, but no production manifest has been approved or applied. Production import remains disabled.
 - See [the current release-readiness checkpoint](release-readiness-checkpoint-2026-12-28.md) and [the detailed source-to-database drift audit](production-source-to-database-drift-audit-2026-12-28.md) for the authoritative outstanding gates.
 
 ## Full read-only production content comparison
 
-After the current source has been pulled, run the sync-plan command from the repository root with the intended production database connection configured in the local environment. The script prefers `DATABASE_URL_UNPOOLED` and executes its query inside an explicit `BEGIN READ ONLY` transaction. Do not paste or print the connection string.
+A fresh full comparison was completed on 2026-12-29 by reading all current source JSON files from GitHub `main` and querying the matching production rows through the connected Neon read-only interface. It reproduced the field mapping and normalization in `lib/cookbook-content-sync-plan.mjs`; the complete results are summarized in the drift audit. After the current `main` has been pulled into the local checkout, rerun the command below to reproduce the plan from local files and the intended production database connection. The script prefers `DATABASE_URL_UNPOOLED` and executes its query inside an explicit `BEGIN READ ONLY` transaction. Do not paste or print the connection string.
 
 ```bash
 cd ~/Projects/recipe-cms
-npm run cookbook:sync-plan -- --json > /tmp/recipe-cms-sync-plan-2026-12-28.json
+npm run cookbook:sync-plan -- --json > /tmp/recipe-cms-sync-plan-2026-12-29.json
 ```
 
 The command only reads production recipe rows and local cookbook JSON; it does not apply changes. Review the summary and every changed record, including ingredient and instruction sections. Keep the generated JSON report local because it contains production recipe content. Confirm all identity counts (source records, database records, exact-ID matches, unmatched IDs, unlinked rows and slug conflicts) before interpreting field differences. If the report is truncated or the command fails, do not prepare a production manifest from a partial result.
@@ -131,7 +131,7 @@ This is CI validation only. The runner has not been executed against production;
 
 - Current GitHub main source/test commit `28af2aa5c5fa866f8a53ea1fba5554ccf3b00506` passed quality workflow #3506 in full.
 - Production alias `rcms26.vercel.app` remains on READY deployment `dpl_EDowJjfv4tnc8UG2nvA8zJJ9qiH9`, source commit `a0998a93af6094f800e05f20ca92aa75adace699`. No deployment or alias change was made.
-- The previous 10-row/28-field production sync plan is stale. A read-only incremental comparison of nine edited Indian recipes found 19 field differences; Kalakand and Mushroom Masala with Matar also need yield-unit/range review, while Kadai Mushroom (ID 527) needs a manual method-identity decision. Generate a new full sync plan after local pull/validation and do not reuse the old allowlist.
+- The previous 10-row/28-field production sync plan and nine-row Indian incremental comparison are historical subsets, superseded by the full 365-row comparison completed 2026-12-29. Kalakand and Mushroom Masala with Matar remain yield-unit/range review items; Kadai Mushroom (ID 527) remains held for a manual method-identity decision. Do not reuse any old allowlist or prepare an apply manifest from the summary counts.
 - The section-only sync timestamp fix is included in main and covered by CI; it updates Recipe.updatedAt when only ingredient/instruction sections change.
 - The final production data sync and Vercel deployment remain separate approval-gated operations. No production write or import was performed.
 
