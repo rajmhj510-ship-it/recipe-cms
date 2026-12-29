@@ -122,6 +122,42 @@ assert.equal(
   "3–4 servings",
 );
 
+assert.throws(
+  () => buildCookbookContentSyncPlan([{
+    ...database[0],
+    ingredientSections: [{ title: "Ingredients", items: ["1 cup flour", ""] }],
+  }], source),
+  /database ingredientSections\\[0\\]\\.items\\[1\\] must be a non-empty string/,
+  "Blank database ingredient entries must not be silently filtered.",
+);
+assert.throws(
+  () => buildCookbookContentSyncPlan([{
+    ...database[0],
+    instructionSections: [{ title: "Method", steps: ["Mix"] }],
+  }], [{
+    ...source[0],
+    instruction: [{ title: "Method", steps: ["Mix", null] }],
+  }]),
+  /source instruction\\[0\\]\\.steps\\[1\\] must be a non-empty string/,
+  "Non-string source steps must not be coerced to text.",
+);
+assert.throws(
+  () => buildCookbookContentSyncPlan([{
+    ...database[0],
+    ingredientSections: null,
+  }], source),
+  /database ingredientSections must be an array/,
+  "Missing database sections must not be treated as an empty list.",
+);
+assert.throws(
+  () => buildCookbookContentSyncPlan([{
+    ...database[0],
+    instructionSections: [{ title: "Method", steps: [] }],
+  }], source),
+  /database instructionSections\\[0\\]\\.steps must not be empty/,
+  "Empty instruction sections must not be normalized as valid content.",
+);
+
 console.log("Cookbook content sync plan tests passed.");
 
 const legacyCandidate = buildCookbookContentSyncPlan([{
