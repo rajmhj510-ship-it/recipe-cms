@@ -127,3 +127,8 @@ The user's local summary of the `ownership` field independently classifies the r
 ### Editorial review completion — 27 recipes / 30 fields (2026-12-29)
 
 The user supplied the exact local dry-run plan records for all 27 recipes classified as editorial-review. All 22 chef-tip and 8 serving-suggestion differences have received an editorial disposition, documented in `docs/production-source-to-database-drift-audit-2026-12-28.md` and summarized in the recipe audit ledger. Decisions preserve useful regional specificity, strengthen charcoal/cooked-rice safety guidance, avoid unsupported fermented-batter shelf-life claims, and distinguish momo piece counts from servings. This closes the editorial review decision track only. It does not authorize or perform source JSON edits, production database synchronization, migrations, imports, image changes or deployment. The 151-recipe yield track and 201-recipe source-content track remain open; production sync still requires a fresh full dry-run, exact before/after manifest and separate explicit approval.
+
+
+### Production yield representation inventory (2026-12-29)
+
+A fresh read-only aggregate SELECT against the 365 production Recipe rows found 69 rows with numeric `servings` only and 296 rows with descriptive `yieldLabel` only; none populate both or neither. This is not the source comparison. The reproduced local plan still reports 151 recipes / 290 yield-field differences (142 servings and 148 yield labels, with overlap). The yield-review track must preserve pieces, rolls, loaves, weights, volumes and batch yields rather than converting them indiscriminately into person servings. No production values were changed.
