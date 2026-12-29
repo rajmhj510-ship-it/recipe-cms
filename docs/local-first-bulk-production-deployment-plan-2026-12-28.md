@@ -3,8 +3,8 @@
 Date: 2026-12-29  
 Repository: `rajmhj510-ship-it/recipe-cms`  
 Local checkout: `~/Projects/recipe-cms`  
-Vercel project/team: `recipe-cms`  
-Production alias: `https://rcms26.vercel.app`
+Vercel team: `recipe-cms`; linked project: `recipes`  
+Production alias: `https://rcms26.vercel.app` (currently on older READY deployment `dpl_EDowJjfv4tnc8UG2nvA8zJJ9qiH9`, commit `a0998a93af6094f800e05f20ca92aa75adace699`)
 
 ## Non-negotiable deployment rule
 
