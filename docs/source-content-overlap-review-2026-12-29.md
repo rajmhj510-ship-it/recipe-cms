@@ -2,7 +2,7 @@
 
 ## Scope
 
-This is a focused review of source-content differences visible in the 27-recipe editorial-review export supplied by the user. It covers 20 recipes and 35 source-content field differences (11 descriptions, 11 ingredient sections and 13 instruction sections). It is **not** the complete 201-recipe source-content review; the remaining source-content records were not included in that export.
+This review records exact source-content differences assessed against the current GitHub recipe JSON and the matching production row selected by exact `githubId`. The original focused export covered 20 recipes and 35 source-content field differences (11 descriptions, 11 ingredient sections and 13 instruction sections). A subsequent read-only recheck added five Arabic recipes and six source-content field differences. The review now covers 25 recipes and 41 source-content field differences; it is still **not** the complete 201-recipe source-content review. The remaining source-content records require their exact before/after values to be retrieved and reviewed in batches.
 
 ## Dispositions
 
@@ -28,6 +28,15 @@ This is a focused review of source-content differences visible in the 27-recipe 
 | 707 | Jeri | Description, instructions | Prefer the source's neutral description as a Nepali sweet in the wider South Asian jalebi family; remove the unsupported fixed flower-pattern claim. Prefer the temperature-aware fermentation instructions, which avoid a duplicate conflicting 12–16-hour instruction in warm conditions. Retain the source compact connected-coil piping direction. |
 | 708 | Mustang Aloo (Thakali Ghee & Jimbu Potatoes) | Description, ingredients, instructions | Prefer the source spelling “timur” and its explicit 800 g raw potato / 4 side-portion reference (about 200 g per person). The source's serving endpoint makes the batch size reproducible. |
 | 2001 | Churros | Description, ingredients, instructions | Retain the GitHub source's traditional Spanish flour-water-salt dough. The production egg/milk/butter-enriched dough is a distinct choux-style adaptation and should not replace the canonical traditional recipe for this source ID. Keep the safe piping-over-oil warning and controlled frying guidance. |
+| 101 | Falafel | Instructions | Prefer the source's single complete soaking instruction. Production contains an additional second step repeating that the chickpeas must not be cooked; the first source step already states this clearly. Treat the production-only duplicate as redundant, not as a missing source step. |
+| 103 | Chicken Shawarma | Description | Prefer the source description, which correctly identifies this as a home-style oven/skillet adaptation and explicitly distinguishes it from vertical-rotisserie shawarma. This avoids implying that the home method reproduces the traditional rotisserie process. |
+| 104 | Tahini Paste | Instructions | Prefer the source's descriptive section heading, “Toast, Blend, and Store the Tahini.” The instruction steps themselves are identical; this is a clarity improvement rather than a method change. |
+| 107 | Labneh | Description, ingredients | Prefer the source description, which distinguishes a convenient Greek-yogurt home version from traditional Levantine labneh and notes that the finished yield varies with yogurt solids and draining time. Prefer the source ingredient heading “estimated yield: about 500 g”; ingredient quantities and equipment entries are otherwise identical. |
+| 108 | Pita Bread | Instructions | Prefer the source's 85–110 g dough-portion range depending on whether the batch makes 8 or 10 pitas. With the listed ingredients the dough is approximately 867 g before handling loss, so a fixed 80–90 g range does not describe the full 8-pita option. The rest of the method is identical. |
+
+## Additional Arabic source-content review — batch 1 (2026-12-29)
+
+The five records above were checked directly against current GitHub `main` recipe JSON and production rows queried read-only from the Neon production branch. Production records were selected only by exact `githubId`; ingredient and instruction sections were normalized by ordered section title and ordered item/step text before comparison. The source schema uses `instruction` with `steps`, while production stores these as related instruction sections/steps; comparing the wrong property name would create false differences. The six dispositions in this batch are source-content only. No yield decision was made in this batch, and no production or source recipe data was changed.
 
 ## Review cautions
 
