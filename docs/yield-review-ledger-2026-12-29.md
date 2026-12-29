@@ -61,7 +61,7 @@ The 112 exact-equivalence source IDs are: 201, 202, 207, 212, 213, 215, 217, 218
 | 449 | Churma Ladoo | 15 ladoos | Clear numeric servings; retain “15 ladoos”. |
 | 450 | Rava Coconut Laddu | 18 ladoos | Clear numeric servings; retain “18 ladoos”. |
 | 451 | Mysore Pak | 16 pieces | Clear numeric servings; retain “16 pieces”. |
-| 524 | Restaurant-Style Mushroom Masala with Matar | 3–4 servings | Replace numeric 6 with a descriptive 3–4-serving yield; source recipe content needs a final quantity cross-check before any source edit. |
+| 524 | Restaurant-Style Mushroom Masala with Matar | 3–4 servings | Replace numeric 6 with a descriptive 3–4-serving yield. The canonical source has 200 g mushrooms and ½ cup peas, supporting 3–4 portions rather than six. |
 | 705 | Lal Mohan | 12 pieces | Clear numeric servings; retain “12 pieces”. |
 | 1403 | Vietnamese Fresh Spring Rolls (Gỏi Cuốn) | 8 rolls | Clear numeric servings; retain “8 rolls”. The recipe uses eight wrappers and eight shrimp, so this is a direct batch count. |
 
@@ -76,7 +76,7 @@ The 112 exact-equivalence source IDs are: 201, 202, 207, 212, 213, 215, 217, 218
 | 617 | Chicken Quesadillas | 2–4 servings (4 quesadillas) → 4 servings (4 quesadillas) | Prefer 4 servings; one large quesadilla per serving is explicit and the recipe contains four tortillas. |
 | 805 | Tom Yum Gai | 4 servings → 4 starter portions | Preserve “4 starter portions”; distinguish starter portions from main-course servings. |
 | 807 | Tom Kha Gai | 4 servings → 4 starter portions | Preserve “4 starter portions”; the recipe's 300 g chicken and 1 L combined stock/coconut milk make this serving context meaningful. |
-| 921 | Italian Herb Seasoning | About ½ cup → about 1 cup | Hold for ingredient-yield verification before choosing; do not assume the source label is correct. |
+| 921 | Italian Herb Seasoning | About ½ cup → about 1 cup | Prefer about 1 cup: the canonical source combines 10 g oregano, 8 g basil, 6 g thyme, 5 g marjoram, 4 g rosemary and 3 g sage, plus optional savory. |
 | 1401 | Baked Macaroni and Cheese | 4–6 → 4–6 servings | Same quantity range; retain the source's explicit unit “servings”. |
 
 ## Exact-equivalence group: canonical handling
