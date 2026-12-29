@@ -3,11 +3,13 @@
 Date: 2026-12-29  
 Repository: `rajmhj510-ship-it/recipe-cms`  
 Branch: `main`  
-Latest application commit validated by CI: `dc30b69d1e178fafdd4a7381b8478fc93c8b470e`.
+Latest application commit validated by CI: `d7723673f0771b2e93ce853ec9d553f769eaeaa4`.
 
 ## Current validation status
 
-- Current `main` application commit: `dc30b69d1e178fafdd4a7381b8478fc93c8b470e` (`fix: exclude empty categories from sitemap`). Full quality workflow [#3560](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52465183367) completed successfully on 2026-12-29: 42/42 steps passed, including lint, typecheck, Prisma client, image manifest, cookbook audits and production build.
+- Current `main` application commit: `d7723673f0771b2e93ce853ec9d553f769eaeaa4` (`fix: deduplicate favorite recipe listings`). Full quality workflow [#3572](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52470385686) completed successfully on 2026-12-29: all 42 steps passed, including lint, typecheck, Prisma client, image manifest, cookbook audits, security tests and production build.
+- The current public catalogue now applies canonical recipe selection consistently across homepage featured/latest/search surfaces, category/search results, favorites, sitemap entries, duplicate detail-route redirects and related-recipe cards. Filtering occurs after canonical selection so duplicate imports cannot reappear merely because a category or search filter excludes the canonical row.
+- The earlier homepage-only correction [#3564](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52469316324) and detail/catalogue correction [#3570](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52470136002) also passed their full quality workflows.
 - CI maintenance commit `280fa2d77726f71777253c4bb230dffda37578ce` updated checkout to `actions/checkout@v7.0.1` and setup-node to `actions/setup-node@v7.2.0`; workflow [#3559](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52464847564) passed.
 - Sitemap now excludes categories with no associated recipes, keeping category sitemap URLs aligned with populated public category filters.
 - `main` remains unprotected (`protected: false`); no repository rulesets are configured. Current GitHub connection cannot administer branch protection.
@@ -49,7 +51,7 @@ No production recipe row has been synchronized. The guarded manifest runner is i
 - Production source identity was checked using read-only queries. No production recipe writes, cookbook imports or migrations were performed during this audit.
 - The production importer remains opt-in and disabled by default. Never set `ENABLE_PRODUCTION_COOKBOOK_IMPORT=true` as part of routine deployment.
 - Historical duplicate/orphaned migration-ledger-name anomalies remain documented. Prisma previously reported the database schema up to date with seven migrations found. Do not manually edit `_prisma_migrations`, recreate migration history or use `migrate resolve` as a shortcut.
-- Existing recipe JSON, indexes and all 365 generated cookbook images are preserved. The cleanup review found no demonstrably obsolete, unreferenced file safe to delete; no files were removed.
+- Existing recipe JSON and indexes are preserved. The image audit covered 398 image files (114.44 MB): zero unreadable files, 13 exact duplicate-content groups and 20 recognizable unreferenced/future-catalogue images; all were retained. No recipe images were deleted or replaced. The cleanup review found no demonstrably obsolete file safe to delete.
 - The production alias `https://rcms26.vercel.app` was last observed pointing to READY deployment `dpl_EDowJjfv4tnc8UG2nvA8zJJ9qiH9`, built from older commit `a0998a93af6094f800e05f20ca92aa75adace699`. No deployment was triggered.
 
 ## Remaining release gates
