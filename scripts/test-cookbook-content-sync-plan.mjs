@@ -114,13 +114,13 @@ assert.throws(
 );
 
 const yieldNormalization = buildCookbookContentSyncPlan([
-  { id: 944, githubId: 443, title: "Kalakand", servings: 15, yieldLabel: null },
-  { id: 945, githubId: 524, title: "Mushroom Masala", servings: 6, yieldLabel: null },
-  { id: 946, githubId: 446, title: "Suji Halwa", servings: 4, yieldLabel: null },
+  { id: 944, githubId: 443, title: "Kalakand", ingredientSections: [{ title: "Ingredients", items: ["1 cup milk"] }], instructionSections: [{ title: "Method", steps: ["Cook gently."] }], servings: 15, yieldLabel: null },
+  { id: 945, githubId: 524, title: "Mushroom Masala", ingredientSections: [{ title: "Ingredients", items: ["200 g mushrooms"] }], instructionSections: [{ title: "Method", steps: ["Cook gently."] }], servings: 6, yieldLabel: null },
+  { id: 946, githubId: 446, title: "Suji Halwa", ingredientSections: [{ title: "Ingredients", items: ["1 cup semolina"] }], instructionSections: [{ title: "Method", steps: ["Cook gently."] }], servings: 4, yieldLabel: null },
 ], [
-  { id: 443, title: "Kalakand", servings: "15 pieces", file: "data/indian/kalakand.json" },
-  { id: 524, title: "Mushroom Masala", servings: "3–4 servings", file: "data/indian/signature-curry-formula.json" },
-  { id: 446, title: "Suji Halwa", servings: "4 servings", file: "data/indian/suji-halawa.json" },
+  { id: 443, title: "Kalakand", ingredients: [{ title: "Ingredients", items: ["1 cup milk"] }], instruction: [{ title: "Method", steps: ["Cook gently."] }], servings: "15 pieces", file: "data/indian/kalakand.json" },
+  { id: 524, title: "Mushroom Masala", ingredients: [{ title: "Ingredients", items: ["200 g mushrooms"] }], instruction: [{ title: "Method", steps: ["Cook gently."] }], servings: "3–4 servings", file: "data/indian/signature-curry-formula.json" },
+  { id: 446, title: "Suji Halwa", ingredients: [{ title: "Ingredients", items: ["1 cup semolina"] }], instruction: [{ title: "Method", steps: ["Cook gently."] }], servings: "4 servings", file: "data/indian/suji-halawa.json" },
 ]);
 assert.deepEqual(
   yieldNormalization.matched.map((row) => ({
