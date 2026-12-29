@@ -109,12 +109,12 @@ await applyEntry({
   },
 });
 assert.deepEqual(
-  exactSectionCalls.find((call) => call.sql.includes("INSERT INTO public.\\\"IngredientSection\\\"")).params,
+  exactSectionCalls.find((call) => call.sql.includes('INSERT INTO public."IngredientSection"')).params,
   [" Dough ", 0, 10],
   "Approved section titles must be stored exactly as reviewed.",
 );
 assert.deepEqual(
-  exactSectionCalls.find((call) => call.sql.includes("INSERT INTO public.\\\"IngredientItem\\\"")).params,
+  exactSectionCalls.find((call) => call.sql.includes('INSERT INTO public."IngredientItem"')).params,
   [" 1 cup flour ", 0, 101],
   "Approved ingredient text must be stored exactly as reviewed.",
 );
