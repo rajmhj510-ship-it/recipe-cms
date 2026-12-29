@@ -2,12 +2,17 @@
 
 ## Scope
 
-This is a focused review of source-content differences visible in the 27-recipe editorial-review export supplied by the user. It covers 20 recipes and 35 source-content field differences (11 descriptions, 11 ingredient sections and 13 instruction sections). It is **not** the complete 201-recipe source-content review; the remaining source-content records were not included in that export.
+This review records exact source-content differences assessed against the current GitHub recipe JSON and the matching production row selected by exact `githubId`. The original focused export covered 20 recipes and 35 source-content field differences (11 descriptions, 11 ingredient sections and 13 instruction sections). A subsequent read-only recheck added five Arabic recipes and six source-content field differences. The review now covers 25 recipes and 41 source-content field differences; it is still **not** the complete 201-recipe source-content review. The remaining source-content records require their exact before/after values to be retrieved and reviewed in batches.
 
 ## Dispositions
 
 | ID | Recipe | Fields reviewed | Disposition |
 |---:|---|---|---|
+| 101 | Falafel | Instructions | Prefer the source's single complete soaking instruction. Production contains an additional second step repeating that the chickpeas must not be cooked; the first source step already states this clearly. Treat the production-only duplicate as redundant, not as a missing source step. |
+| 103 | Chicken Shawarma | Description | Prefer the source description, which correctly identifies this as a home-style oven/skillet adaptation and explicitly distinguishes it from vertical-rotisserie shawarma. This avoids implying that the home method reproduces the traditional rotisserie process. |
+| 104 | Tahini Paste | Instructions | Prefer the source's descriptive section heading, “Toast, Blend, and Store the Tahini.” The instruction steps themselves are identical; this is a clarity improvement rather than a method change. |
+| 107 | Labneh | Description, ingredients | Prefer the source description, which distinguishes a convenient Greek-yogurt home version from traditional Levantine labneh and notes that the finished yield varies with yogurt solids and draining time. Prefer the source ingredient heading “estimated yield: about 500 g”; ingredient quantities and equipment entries are otherwise identical. |
+| 108 | Pita Bread | Instructions | Prefer the source's 85–110 g dough-portion range depending on whether the batch makes 8 or 10 pitas. With the listed ingredients the dough is approximately 867 g before handling loss, so a fixed 80–90 g range does not describe the full 8-pita option. The rest of the method is identical. |
 | 118 | Mandi – Spiced Rice with Meat | Description | Prefer the source description: identify it as a home-style Hadhramaut/Yemeni adaptation and explain the stovetop method rather than presenting the recipe as the traditional taboon method. Retain the separate outdoor-only charcoal safety warning from the editorial review. |
 | 210 | Spring Rolls | Description | Prefer the source description: identify Chinese-style spring rolls, distinguish store-bought skins from optional scratch-made home-style wrappers, and state that filling must be cooled before wrapping. |
 | 215 | Sweet and Sour Chicken | Description, ingredients | Prefer the Chinese-American takeout-style description and source ingredient quantity of 600 g chicken (the production value is 500 g). The sauce wording “optional, for extra fruitiness” is clearer than “for authentic sweetness”; retain. |
@@ -29,6 +34,10 @@ This is a focused review of source-content differences visible in the 27-recipe 
 | 708 | Mustang Aloo (Thakali Ghee & Jimbu Potatoes) | Description, ingredients, instructions | Prefer the source spelling “timur” and its explicit 800 g raw potato / 4 side-portion reference (about 200 g per person). The source's serving endpoint makes the batch size reproducible. |
 | 2001 | Churros | Description, ingredients, instructions | Retain the GitHub source's traditional Spanish flour-water-salt dough. The production egg/milk/butter-enriched dough is a distinct choux-style adaptation and should not replace the canonical traditional recipe for this source ID. Keep the safe piping-over-oil warning and controlled frying guidance. |
 
+## Additional Arabic source-content review — batch 1 (2026-12-29)
+
+The five records above were checked directly against current GitHub `main` recipe JSON and production rows queried read-only from the Neon production branch. Production records were selected only by exact `githubId`; ingredient and instruction sections were normalized by ordered section title and ordered item/step text before comparison. The source schema uses `instruction` with `steps`, while production stores these as related instruction sections/steps; comparing the wrong property name would create false differences. The six dispositions in this batch are source-content only. No yield decision was made in this batch, and no production or source recipe data was changed.
+
 ## Review cautions
 
 - Food-safety language should be accurate and proportionate. The source's refrigerated long-soak guidance for rice/dal is conservative and suitable for a warm climate; do not convert it into an unsupported guarantee of batter shelf life.
@@ -38,10 +47,10 @@ This is a focused review of source-content differences visible in the 27-recipe 
 
 ## Remaining source-content review
 
-The complete plan summary reports 201 recipes and 295 source-content field differences (82 instruction, 130 description, 70 ingredient, 13 title differences). This focused export covers only the 20 recipes above. The remaining 181 source-content recipes still need their exact before/after records exported and reviewed before the source-content track can be called complete.
+The complete plan summary reports 201 recipes and 295 source-content field differences (82 instruction, 130 description, 70 ingredient, 13 title differences). Exact source and production values have now been reviewed for 25 recipes and 41 source-content field differences. The remaining 176 recipes and 254 source-content field differences still need their exact before/after records retrieved and reviewed before the source-content track can be called complete.
 
 No recipe JSON, production row, index, image, migration or deployment was changed in this review.
 
 ## Complete source-content export generated (2026-12-29)
 
-The user has now run the local export command against the complete read-only sync plan. The terminal output confirms **201 recipes and 295 source-content field differences** in `/tmp/recipe-source-content-review.json`. This closes the export-generation step, but the file itself has not yet been attached to the review conversation, so its individual before/after values are not yet available for inspection. The 181 previously outstanding recipes remain unreviewed until that exact export is received and assessed. No source recipe, production row, index, image, migration or deployment was changed by generating the export.
+The user has now run the local export command against the complete read-only sync plan. The terminal output confirms **201 recipes and 295 source-content field differences** in `/tmp/recipe-source-content-review.json`. This closes the export-generation step, but the file itself has not yet been attached to the review conversation, so its individual before/after values are not yet available for inspection. The 176 remaining recipes are still unreviewed. Five Arabic records (IDs 101, 103, 104, 107 and 108) were independently retrieved from GitHub and the read-only production database and assessed in the additional batch above; this did not require or modify the user's local export file. No source recipe, production row, index, image, migration or deployment was changed by generating the export.
