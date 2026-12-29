@@ -120,8 +120,7 @@ for (const file of files) {
     }
     recipe = JSON.parse(source);
   } catch (error) {
-    if (error.message.includes("duplicate JSON object key")) throw error;
-    continue;
+    throw new Error(`Invalid or ambiguous recipe JSON in ${file}: ${error.message}`, { cause: error });
   }
   if (!recipe || Array.isArray(recipe) || typeof recipe !== "object" ||
       typeof recipe.title !== "string" || !recipe.title.trim()) continue;
