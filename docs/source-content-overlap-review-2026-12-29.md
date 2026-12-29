@@ -2,7 +2,7 @@
 
 ## Scope
 
-This review records exact source-content differences assessed against the current GitHub recipe JSON and the matching production row selected by exact `githubId`. The original focused export covered 20 recipes and 35 source-content field differences (11 descriptions, 11 ingredient sections and 13 instruction sections). Subsequent read-only rechecks added eleven Arabic recipes and seventeen source-content field differences across two batches, followed by twenty-five Chinese recipes and forty source-content field differences across three batches. The review now covers 56 recipes and 92 source-content field differences; it is still **not** the complete 201-recipe source-content review. The remaining source-content records require their exact before/after values to be retrieved and reviewed in batches.
+This review records exact source-content differences assessed against the current GitHub recipe JSON and the matching production row selected by exact `githubId`. The original focused export covered 20 recipes and 35 source-content field differences (11 descriptions, 11 ingredient sections and 13 instruction sections). Subsequent read-only rechecks added eleven Arabic recipes and seventeen source-content field differences across two batches, followed by twenty-seven Chinese recipes and forty-two source-content field differences across four batches. The review now covers 58 recipes and 94 source-content field differences; it is still **not** the complete 201-recipe source-content review. The remaining source-content records require their exact before/after values to be retrieved and reviewed in batches.
 
 ## Dispositions
 
@@ -44,6 +44,8 @@ This review records exact source-content differences assessed against the curren
 | 235 | Honey Glazed Mushrooms | Description | Prefer the source's more specific Chinese restaurant-style appetizer/side description and its direct account of the honey, soy, oyster-sauce and rice-vinegar glaze. Ingredients and instructions are identical. |
 | 237 | Hot and Sour Soup (Suān Là Tāng) | Description, instructions | Prefer the source's clear restaurant-style description and the selected chicken-or-vegetable-stock option, which preserves the vegetarian variation; production's broth step specifies chicken stock. The source description now also mentions the delicate egg ribbons that are present in the ingredients and method. |
 | 238 | Vegetarian / Vegan Hot and Sour Soup | Description | Prefer the source's explicit plant-based adaptation description, naming the kombu-shiitake stock and confirming that the recipe contains no egg or dairy. This is more informative than production's shorter plant-based summary. Ingredients and instructions are identical. |
+| 246 | Cabbage Salad | Ingredients | Prefer the source's note that fish sauce is an optional Southeast Asian-inspired variation and should be omitted for the Chinese-style dressing. Production's “optional, for extra umami” loses the regional distinction. All ingredient quantities are otherwise identical. |
+| 247 | Chinese Chicken Salad with Sesame Dressing | Description | Prefer the source's Chinese-American restaurant-style framing and its California popularization context. The production description is more generic and omits the cuisine's Chinese-American identity. Ingredient and instruction sections are identical. |
 | 118 | Mandi – Spiced Rice with Meat | Description | Prefer the source description: identify it as a home-style Hadhramaut/Yemeni adaptation and explain the stovetop method rather than presenting the recipe as the traditional taboon method. Retain the separate outdoor-only charcoal safety warning from the editorial review. |
 | 210 | Spring Rolls | Description | Prefer the source description: identify Chinese-style spring rolls, distinguish store-bought skins from optional scratch-made home-style wrappers, and state that filling must be cooled before wrapping. |
 | 215 | Sweet and Sour Chicken | Description, ingredients | Prefer the Chinese-American takeout-style description and source ingredient quantity of 600 g chicken (the production value is 500 g). The sauce wording “optional, for extra fruitiness” is clearer than “for authentic sweetness”; retain. |
@@ -85,6 +87,10 @@ Nine further Chinese records (IDs 212–220, 224 and 225) were checked against c
 
 Nine further Chinese records (IDs 226–228, 231–233, 235, 237 and 238) were compared against current GitHub recipe JSON and read-only production rows selected by exact `githubId`. The Vegetable Manchurian source method corrects a production sequence error that attempted frying before shaping and repeated the fry step. Fried-rice source methods specify prompt cooling/refrigeration and a one-time reheat limit. The Hot and Sour Soup source preserves a vegetable-stock option for the vegetarian variation; its description was also updated to mention egg ribbons already present in the ingredient list and method. No other recipe JSON changes were needed in this batch.
 
+## Additional Chinese source-content review — batch 4 (2026-12-29)
+
+Two further Chinese records (IDs 246 and 247) were checked against current GitHub recipe JSON and read-only production rows matched by exact `githubId`. The Cabbage Salad source distinguishes fish sauce as a Southeast Asian-inspired optional variation rather than an unqualified Chinese dressing ingredient. The Chinese Chicken Salad source provides more accurate Chinese-American/California context than the generic production description. No recipe JSON changes were needed in this batch.
+
 ## Review cautions
 
 - Food-safety language should be accurate and proportionate. The source's refrigerated long-soak guidance for rice/dal is conservative and suitable for a warm climate; do not convert it into an unsupported guarantee of batter shelf life.
@@ -94,7 +100,7 @@ Nine further Chinese records (IDs 226–228, 231–233, 235, 237 and 238) were c
 
 ## Remaining source-content review
 
-The complete plan summary reports 201 recipes and 295 source-content field differences (82 instruction, 130 description, 70 ingredient, 13 title differences). Exact source and production values have now been reviewed for 56 recipes and 92 source-content field differences. The remaining 145 recipes and 203 source-content field differences still need their exact before/after records retrieved and reviewed before the source-content track can be called complete.
+The complete plan summary reports 201 recipes and 295 source-content field differences (82 instruction, 130 description, 70 ingredient, 13 title differences). Exact source and production values have now been reviewed for 58 recipes and 94 source-content field differences. The remaining 143 recipes and 201 source-content field differences still need their exact before/after records retrieved and reviewed before the source-content track can be called complete.
 
 No recipe JSON, production row, index, image, migration or deployment was changed in this review.
 
