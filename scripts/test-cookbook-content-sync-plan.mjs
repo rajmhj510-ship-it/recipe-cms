@@ -166,7 +166,6 @@ assert.throws(
   "Empty instruction sections must not be normalized as valid content.",
 );
 
-console.log("Cookbook content sync plan tests passed.");
 
 const legacyCandidate = buildCookbookContentSyncPlan([{
   id: 902, githubId: null, title: "Tabouleh", slug: "tabouleh",
@@ -194,3 +193,5 @@ assert.equal(
   1,
   "Slug candidate normalization must remove Unicode combining marks beyond U+036F.",
 );
+
+console.log("Cookbook content sync plan tests passed.");
