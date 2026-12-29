@@ -765,3 +765,16 @@ The user supplied the full output of the local read-only sync plan, including th
 The table resolves the editorial direction for all 30 classified field differences. Where existing production wording is more regionally specific or more useful (Aloo Dum and Rogan Josh), retain it rather than replacing it merely because the source omits it. Where the source makes a safety claim, use conservative wording and avoid unsupported storage-life guarantees. The idli/dosa batter notes above deliberately do not adopt a fixed 5–7-day shelf-life claim without a separately validated food-safety source.
 
 This review does not itself alter the GitHub recipe JSON, production rows, recipe indexes or images. Before any content sync, regenerate the complete read-only plan, review all current before/after values and create a fresh exact guarded manifest. Production writes, migrations, imports, asset changes and deployments remain unperformed and separately gated.
+
+
+## Production yield-field inventory — read-only check (2026-12-29)
+
+A fresh SELECT-only aggregate against production `public."Recipe"` confirms the current representation split across all 365 rows:
+
+- 69 rows have a numeric `servings` value and no `yieldLabel`.
+- 296 rows have a descriptive `yieldLabel` and no numeric `servings` value.
+- Zero rows populate both fields; zero rows leave both fields empty.
+
+This is a production representation inventory, not the source-to-production yield reconciliation. The local sync plan separately classifies 151 recipes and 290 field differences for yield review (142 numeric `servings` differences and 148 `yieldLabel` differences, with overlap). The two datasets answer different questions and must not be conflated.
+
+Yield review must preserve the distinction between person servings and physical batch output (for example, 20 dumplings, 12 rolls, 500 ml sauce, or 1 litre stock). A numeric servings field is appropriate only when the recipe supports a defensible number of people served; descriptive labels should retain counts, weights, volumes, and batch units. Where both a piece count and person-serving count are useful, express both explicitly in `yieldLabel` and do not turn pieces into numeric servings. No production values were modified.
