@@ -43,11 +43,38 @@ function validate(recipe, args = []) {
   });
 }
 
+function validateRaw(raw) {
+  writeFileSync(recipePath, raw);
+  return spawnSync(process.execPath, [validatorPath], {
+    cwd: process.cwd(),
+    encoding: "utf8",
+    env: { ...process.env, COOKBOOK_DATA_DIR: dataRoot, COOKBOOK_IMAGE_DIR: imageRoot },
+  });
+}
+
 try {
   const valid = validate(baseRecipe);
   assert.equal(valid.status, 0, valid.stderr);
   assert.match(valid.stdout, /Cookbook validation passed/);
   console.log("PASS: complete recipes are accepted.");
+
+  const duplicateRootRaw = JSON.stringify(baseRecipe, null, 2).replace(
+    '"title": "Validator Fixture",',
+    '"title": "Validator Fixture",\\n  "title": "Duplicate title",',
+  );
+  const duplicateRoot = validateRaw(duplicateRootRaw);
+  assert.equal(duplicateRoot.status, 1, duplicateRoot.stderr);
+  assert.match(duplicateRoot.stderr, /duplicate JSON object key "title"/);
+  console.log("PASS: duplicate root-level JSON keys are rejected.");
+
+  const duplicateNestedRaw = JSON.stringify(baseRecipe, null, 2).replace(
+    '"title": "Ingredients",',
+    '"title": "Ingredients",\\n      "title": "Duplicate section title",',
+  );
+  const duplicateNested = validateRaw(duplicateNestedRaw);
+  assert.equal(duplicateNested.status, 1, duplicateNested.stderr);
+  assert.match(duplicateNested.stderr, /duplicate JSON object key "title"/);
+  console.log("PASS: duplicate nested JSON keys are rejected.");
 
   const legacyImage = validate({ ...baseRecipe, image: "assets/images/valid.jpg" });
   assert.equal(legacyImage.status, 1, legacyImage.stderr);
