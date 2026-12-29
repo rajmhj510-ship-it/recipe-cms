@@ -13,7 +13,7 @@ The source JSON was checked against ingredient quantities for representative and
 | Exact serving equivalence | 112 | Source numeric count equals the production label (e.g. numeric 4 vs “4 servings”). No quantity correction is indicated. Prefer one canonical numeric serving value; remove a redundant duplicate label only in a separately approved sync. |
 | Serving-range disagreement | 8 | Requires a range/conservative-count decision; see below. |
 | Numeric count disagreement | 3 | Source and production disagree numerically; source quantities support the source count as the safer baseline. |
-| Physical-output count vs people served | 19 | Numeric production values include counts of pieces, rolls, flatbreads or other units. Preserve these as descriptive batch yields, not people served. |
+| Descriptive yield vs numeric people-served field | 19 | Source labels include physical batch counts, condiment portions and a recipe-serving range. Do not treat every numeric production value as people served. |
 | Label-only differences | 9 | Retain the meaningful unit or serving context; see below. |
 
 The 112 exact-equivalence source IDs are: 201, 202, 207, 212, 213, 215, 217, 218, 223, 228, 230, 233, 234, 236, 239, 245, 246, 247, 402, 418, 423, 428, 459, 460, 467, 468, 469, 478, 479, 480, 482, 487, 494, 497, 499, 502, 508, 510, 516, 520, 301, 302, 310, 312, 316, 317, 318, 319, 322, 323, 327, 328, 329, 331, 333, 334, 335, 338, 339, 340, 343, 345, 346, 351, 352, 353, 354, 355, 356, 358, 360, 362, 364, 366, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 393, 614, 618, 619, 801, 804, 806, 812, 813, 361, 901, 912, 914, 917, 918, 919, 920, 1001, 1002, 1004, 3002, 3003, 3006, 1402.
@@ -41,7 +41,7 @@ The 112 exact-equivalence source IDs are: 201, 202, 207, 212, 213, 215, 217, 218
 | 320 | Meatballs with Tomato Sauce | “4–6 servings” → 4 | Keep 4 as the conservative count for 600 g ground meat; 6 would imply smaller portions and sides. |
 | 814 | Gai Thod (Thai Fried Chicken) | “4–6 servings” → 4 | Keep 4 as the conservative count for 1 kg chicken; 4–6 is portion-size dependent. |
 
-### Physical output incorrectly represented as numeric people served
+### Descriptive yields represented as numeric people served
 
 | ID | Recipe | Source yield | Disposition |
 |---:|---|---|---|
