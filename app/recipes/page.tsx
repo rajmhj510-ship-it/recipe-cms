@@ -52,30 +52,10 @@ export default async function RecipesPage({ searchParams }: RecipesPageProps) {
     orderBy: { name: "asc" },
   });
 
+  // Canonicalize the complete catalogue before applying filters. Filtering
+  // first can accidentally reveal a duplicate when its canonical record is
+  // in another category or does not match the search text.
   const recipes = await prisma.recipe.findMany({
-    where: {
-      ...(search
-        ? {
-            OR: [
-              { title: { contains: search, mode: "insensitive" } },
-              { description: { contains: search, mode: "insensitive" } },
-              { category: { name: { contains: search, mode: "insensitive" } } },
-              {
-                ingredientSections: {
-                  some: {
-                    items: {
-                      some: { text: { contains: search, mode: "insensitive" } },
-                    },
-                  },
-                },
-              },
-            ],
-          }
-        : {}),
-      ...(selectedCategory
-        ? { category: { slug: selectedCategory } }
-        : {}),
-    },
     include: {
       category: true,
       ingredientSections: {
@@ -85,7 +65,26 @@ export default async function RecipesPage({ searchParams }: RecipesPageProps) {
     orderBy: { createdAt: "desc" },
   });
 
-  const visibleRecipes = selectCanonicalRecipes(recipes);
+  const canonicalRecipes = selectCanonicalRecipes(recipes);
+  const normalizedSearch = search.toLowerCase();
+  const visibleRecipes = canonicalRecipes.filter((recipe) => {
+    if (selectedCategory && recipe.category?.slug !== selectedCategory) {
+      return false;
+    }
+    if (!normalizedSearch) return true;
+
+    const searchableText = [
+      recipe.title,
+      recipe.description || "",
+      recipe.category?.name || "",
+      ...recipe.ingredientSections.flatMap((section) =>
+        section.items.map((item) => item.text)
+      ),
+    ];
+    return searchableText.some((value) =>
+      value.toLowerCase().includes(normalizedSearch)
+    );
+  });
 
   const activeCategory = categories.find(
     (category) => category.slug === selectedCategory
