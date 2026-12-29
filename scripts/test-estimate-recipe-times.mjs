@@ -304,6 +304,14 @@ try {
   rmSync(duplicateKeyFile, { force: true });
   console.log("PASS: time estimator rejects duplicate JSON object keys.");
 
+  const malformedFile = path.join(data, "malformed.json");
+  writeFileSync(malformedFile, '{"title":"Truncated recipe"');
+  const malformedRun = run();
+  assert.notEqual(malformedRun.status, 0, malformedRun.stdout);
+  assert.match(malformedRun.stderr + malformedRun.stdout, /Invalid or ambiguous recipe JSON/);
+  rmSync(malformedFile);
+  console.log("PASS: time estimator rejects malformed JSON instead of silently skipping it.");
+
   const dryRun = run();
   assert.equal(dryRun.status, 0, dryRun.stderr);
   assert.match(dryRun.stdout, /Recipes updated: \d+ \(dry run/);
