@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { findDuplicateJsonKeys } from "./json-duplicate-keys.mjs";
 
 const dataRoot = path.resolve(
   process.env.COOKBOOK_DATA_DIR ?? "content/cookbook/data",
@@ -41,8 +42,15 @@ for (const file of walk(dataRoot)) {
   if (path.dirname(file) === dataRoot) continue;
   let recipe;
   try {
-    recipe = JSON.parse(fs.readFileSync(file, "utf8"));
-  } catch {
+    const source = fs.readFileSync(file, "utf8");
+    const duplicates = findDuplicateJsonKeys(source);
+    if (duplicates.length) {
+      const details = duplicates.map(({ key, line }) => `"${key}" at line ${line}`).join(", ");
+      throw new Error(`duplicate JSON object key(s): ${details}`);
+    }
+    recipe = JSON.parse(source);
+  } catch (error) {
+    warnings.push(`${path.relative(process.cwd(), file)}: invalid or ambiguous JSON (${error.message})`);
     continue;
   }
   if (!recipe || Array.isArray(recipe) || typeof recipe !== "object") continue;
