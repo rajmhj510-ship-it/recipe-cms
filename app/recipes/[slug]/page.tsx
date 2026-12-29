@@ -42,6 +42,9 @@ export async function generateMetadata({ params }: RecipePageProps): Promise<Met
   return {
     title: recipe.title,
     description: recipe.description || `Learn how to make ${recipe.title} with Recipe CMS.`,
+    alternates: {
+      canonical: `/recipes/${encodeURIComponent(recipe.slug)}`,
+    },
     openGraph: {
       title: recipe.title,
       description: recipe.description || `Learn how to make ${recipe.title} with Recipe CMS.`,
