@@ -190,7 +190,7 @@ This review records exact source-content differences assessed against the curren
 | 909 | Neapolitan-Style Pizza (Home-Oven Adaptation) | Description | Prefer the source's explicit home-oven-adaptation framing and its clarification that the hydration, proofing schedule and bake do not claim strict Pizza Napoletana TSG compliance. |
 | 910 | Chicken Pizza (Pizza con Pollo) | Ingredients | Prefer 300 g chicken breast rather than production's 200 g for the listed topping and pizza batch. |
 | 912 | Spaghetti Carbonara | Ingredients | Prefer the source's balanced 200 g pasta ratio: 50 g guanciale, one pasteurized yolk plus one pasteurized whole egg, and 35 g Pecorino Romano. Production doubles guanciale, yolks and cheese for the same pasta quantity. |
-| 915 | Fresh Egg Pasta Dough | Description | Prefer the source's home-style Emilian-sfogliа-inspired framing and its distinction that salt and optional olive oil are additions; traditional Emilian dough is often just flour and eggs. |
+| 915 | Fresh Egg Pasta Dough | Description | Prefer the source's home-style Emilian-sfoglia-inspired framing and its distinction that salt and optional olive oil are additions; traditional Emilian dough is often just flour and eggs. |
 | 918 | Fettuccine with Basil Pesto | Description, ingredients | Prefer the source's Pesto alla Genovese-inspired context, noting the traditional mortar method and that a food processor is the home adaptation. The optional lemon juice should be identified as a modern variation, not part of traditional Pesto Genovese. |
 | 920 | Chicken Piccata | Description | Prefer the source's Italian-American adaptation framing, distinguishing it from Italian piccata/scaloppine while retaining the same lemon, wine, caper and butter method. |
 
