@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { Client } from "pg";
 import { auditRecipeSourceIdentities } from "../lib/recipe-source-identity-audit.mjs";
+import { findDuplicateJsonKeys } from "./json-duplicate-keys.mjs";
 
 const cookbookRoot = path.resolve("content/cookbook");
 const dataRoot = path.join(cookbookRoot, "data");
@@ -15,7 +16,13 @@ if (!connectionString) {
 }
 
 function readJson(file) {
-  return JSON.parse(fs.readFileSync(file, "utf8"));
+  const source = fs.readFileSync(file, "utf8");
+  const duplicates = findDuplicateJsonKeys(source);
+  if (duplicates.length) {
+    const details = duplicates.map(({ key, line }) => `"${key}" at line ${line}`).join(", ");
+    throw new Error(`Duplicate JSON object key(s) in ${file}: ${details}`);
+  }
+  return JSON.parse(source);
 }
 
 function safePath(root, relativePath) {
