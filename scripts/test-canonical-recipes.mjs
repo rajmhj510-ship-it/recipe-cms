@@ -23,4 +23,6 @@ const canonical = selectCanonicalRecipes([legacy, sourceLinked, newestLegacy, ol
 assert.deepEqual(canonical.map((recipe) => recipe.slug), ["chicken-65", "momo-new", "chow-mein"]);
 assert.equal(canonical[0].marker, "source");
 assert.equal(canonical[1].marker, "newest");
+const reversedCanonical = selectCanonicalRecipes([sourceLinked, legacy]);
+assert.equal(reversedCanonical[0].marker, "source");
 console.log("PASS: canonical recipe selection matches public listing rules and prefers source-linked records.");
