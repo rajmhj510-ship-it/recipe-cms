@@ -45,6 +45,26 @@ try {
     /repeated instruction across recipe sections "Prepare" and "Finish"/,
   );
   console.log("Editorial audit detects repeated steps across sections without flagging repeated ingredients across sections.");
+
+  fs.writeFileSync(
+    path.join(cuisineDir, "duplicate-key.json"),
+    '{"id":999002,"title":"Ambiguous fixture","title":"Shadowed title"}',
+  );
+  const ambiguous = spawnSync(
+    process.execPath,
+    [path.resolve("scripts/audit-cookbook-editorial.mjs")],
+    {
+      cwd: process.cwd(),
+      env: { ...process.env, COOKBOOK_DATA_DIR: tempRoot },
+      encoding: "utf8",
+    },
+  );
+  assert.equal(ambiguous.status, 1, ambiguous.stderr || ambiguous.stdout);
+  assert.match(
+    ambiguous.stderr + ambiguous.stdout,
+    /invalid or ambiguous JSON \(duplicate JSON object key/,
+  );
+  console.log("Editorial audit fails closed when recipe JSON is malformed or contains duplicate keys.");
 } finally {
   fs.rmSync(tempRoot, { recursive: true, force: true });
 }
