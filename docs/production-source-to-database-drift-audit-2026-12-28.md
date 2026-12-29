@@ -707,3 +707,20 @@ The user regenerated the complete plan locally with `npm run cookbook:sync-plan 
 This is a user-reported successful local execution of the read-only planner. The planner uses `BEGIN READ ONLY` and SELECT statements. It did not create a manifest or modify production. The result verifies that the previously documented comparison can be reproduced; it does not approve any of the 271 changes for production.
 
 **Editorial hold reconciliation:** the earlier Kadai Mushroom and Churros hold language in the initial audit sections is superseded by the explicit source-catalogue decisions in “Editorial dispositions — Kadai Mushroom and Churros (2026-12-29)”. Their canonical GitHub source versions are selected; production synchronization remains separately gated.
+
+
+## Review-ownership classification — local plan reproduction (2026-12-29)
+
+The user ran the full read-only sync-plan command locally and summarized the `ownership` value on every changed field. This independently reproduces the full comparison and classifies all 615 differences:
+
+| Ownership | Recipes with at least one such difference | Field differences | Fields |
+|---|---:|---:|---|
+| `source-content` | 201 | 295 | instructions 82, description 130, ingredients 70, title 13 |
+| `yield-review` | 151 | 290 | numeric servings 142, yieldLabel 148 |
+| `editorial-review` | 27 | 30 | chefTips 22, servingSuggestions 8 |
+
+These recipe counts are intentionally non-additive: one recipe may have differences in more than one ownership class. The field-difference counts are additive and total 615. The three ownership classes account for every changed field; no unclassified ownership bucket appeared in the user's output.
+
+This is a classification of the plan, not an approval of source values for production. The 295 source-content differences still require source-to-source editorial review before any database manifest is approved. The 290 yield differences require unit-aware review that preserves batch, piece, roll, loaf, and person-serving distinctions; no numerical servings should be inferred merely to normalize formatting. The 30 editorial differences require a separate review of practical serving suggestions and chef tips. Existing cuisine yield reviews and catalogue-wide completeness audits do not, by themselves, prove that every current production value is ready to replace.
+
+No production writes, migrations, asset changes, or deployments were performed as part of this classification.
