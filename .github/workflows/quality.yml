@@ -81,6 +81,8 @@ jobs:
 
       - name: Test recipe time estimator
         run: npm run test:recipe-time-estimator
+      - name: Test recipe metadata completion JSON integrity
+        run: npm run test:cookbook-json-completion
       - name: Test partial estimated recipe timing validation
         run: npm run test:recipe-time-validator
 
