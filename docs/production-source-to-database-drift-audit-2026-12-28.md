@@ -796,3 +796,13 @@ The 112 exact-equivalence IDs and all individual disputed records are listed in 
 ### Recipe yield UI semantics verified (2026-12-29)
 
 The current `app/recipes/[slug]/page.tsx` displays `yieldLabel` in preference to numeric `servings` and labels it “Yield”; the admin edit form stores both fields independently and describes `yieldLabel` as the field for item counts or batch yields that are not serving counts. Thus both fields can coexist for structured data, but the public page shows only the descriptive label when present. Mixed yields such as Pani Puri should retain numeric `servings=4` and use a complete display label such as “4 servings (about 20–24 puris)”. Item-only yields (flatbreads, pieces, ladoos, kulfi, rolls) should clear numeric servings and retain the item count in `yieldLabel`. This resolves the previous UI-semantics hold; quantity verification holds for IDs 524 and 921 remain.
+
+
+### Final two yield-quantity checks closed (2026-12-29)
+
+The source quantities for both previously held records have now been inspected:
+
+- ID 524, Restaurant-Style Mushroom Masala with Matar: source batch contains 200 g mushrooms and ½ cup peas and declares 3–4 servings. Prefer the descriptive 3–4-serving yield; production's numeric 6 is unsupported by the source quantity.
+- ID 921, Italian Herb Seasoning: source blend contains 10 g oregano, 8 g basil, 6 g thyme, 5 g marjoram, 4 g rosemary and 3 g sage (plus optional ingredients). Prefer about 1 cup over production's about ½ cup.
+
+The two quantity-verification holds are closed. All 151 records in the supplied yield export now have an editorial disposition. This still does not approve a production write: the next synchronization proposal must be based on a newly generated full read-only plan and exact guarded manifest.
