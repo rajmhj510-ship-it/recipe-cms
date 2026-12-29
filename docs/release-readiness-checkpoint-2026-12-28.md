@@ -1,0 +1,190 @@
+# Recipe CMS release-readiness checkpoint
+
+Date: 2026-12-29  
+Repository: `rajmhj510-ship-it/recipe-cms`  
+Branch: `main`  
+Latest application commit validated by CI: `580d0c36fadc54c9ab2240fc377aa6615472080c`.
+
+## Current validation status
+
+- Current `main` application commit: `580d0c36fadc54c9ab2240fc377aa6615472080c` (`fix: redirect invalid public recipe categories`). Full quality workflow [#3581](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52475559440) completed successfully on 2026-12-29: all 40 job steps passed, including dependency audit, admin/member security tests, Prisma client and CI database migrations, importer/timing/canonical-selection tests, cookbook/index/editorial/image audits, lint, typecheck, Next.js production build and social-image smoke test.
+- Canonical recipe ordering is now stable across homepage, catalogue, favorites, sitemap and duplicate detail-route resolution: newest first, then database ID ascending. Unicode title normalization removes all combining marks (`\\p{M}`), with an extended combining-mark regression test. Invalid public category slugs now redirect to `/recipes` rather than rendering an empty catalogue. These changes are covered by workflow #3580 and #3581.
+- The current public catalogue now applies canonical recipe selection consistently across homepage featured/latest/search surfaces, category/search results, favorites, sitemap entries, duplicate detail-route redirects and related-recipe cards. Filtering occurs after canonical selection so duplicate imports cannot reappear merely because a category or search filter excludes the canonical row.
+- A fresh read-only query on the Neon production `main` branch reconfirmed 365 recipes, 365 non-null and distinct source IDs, and zero unlinked rows. It also found zero blank titles/slugs/descriptions/images/yield labels, zero recipes without ingredient or instruction sections, zero empty sections/items/steps, zero uncategorized recipes, zero normalized duplicate-title groups and zero nonpositive numeric servings. Production content counts: 972 ingredient sections / 5,999 ingredient items and 1,760 instruction sections / 5,599 instruction steps. These were SELECT-only checks; no production data was changed.
+- The same read-only category check found 16 database categories: 15 populated cuisine categories and one empty `Salad` category. Public category filters and the sitemap already exclude empty categories; the empty database category is retained for admin data and was not deleted.
+- A full read-only cross-check of all 365 production recipe image paths against the current Git tree found 365/365 assets present; no missing or unparseable image paths. The 12 alternate source/database image-path pairs also resolve to identical Git blob content.
+- All 365 production recipes have a non-empty human-readable `time` label. Structured `prepTime` and `cookTime` remain unset for all 365 rows, and `timeIsEstimated` is false throughout; do not silently invent structured durations or write estimates to production without editorial review.
+- The earlier homepage-only correction [#3564](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52469316324) and detail/catalogue correction [#3570](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52470136002) also passed their full quality workflows.
+- CI maintenance commit `280fa2d77726f71777253c4bb230dffda37578ce` updated checkout to `actions/checkout@v7.0.1` and setup-node to `actions/setup-node@v7.2.0`; workflow [#3559](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52464847564) passed.
+- Sitemap now excludes categories with no associated recipes, keeping category sitemap URLs aligned with populated public category filters.
+- `main` remains unprotected (`protected: false`); no repository rulesets are configured. Current GitHub connection cannot administer branch protection.
+- No production database writes, imports, migrations, recipe image deletions/replacements, or Vercel deployment were performed during this continuation.
+
+- Local validation was completed by the user on 2026-12-29 from `~/Projects/recipe-cms` at exact `main` HEAD `f4406a1c316c303ea214d3c242e351d4b6443548`, synchronized with `origin/main`. `npm ci` completed with zero reported vulnerabilities; Prisma Client generation, lint, typecheck, cookbook validation (365 records), index audit (365/365 references across 15 cuisines), editorial audit (365 records), image audit (398 assets; zero unreadable), Prisma generated-file normalization, `git diff --check`, and `VERCEL_ENV=preview npm run build` all completed successfully. The Next.js build compiled, typechecked and generated 16 static pages. The final `git status -sb` was `## main...origin/main` with no changes, and `git diff --check` returned no output. The local build explicitly skipped production database migrations.
+
+- The user subsequently fast-forwarded the local checkout to documentation-only `main` HEAD `63661101a8e1808a36cfb183d8ee17fd59883600` on 2026-12-29. Their `git status -sb` output was `## main...origin/main`, confirming a clean, synchronized checkout. The application tree is unchanged from the locally built `f4406a1` tree; the two commits pulled contain only updates to these release documents. No additional application build was run after this docs-only pull.
+
+## Catalogue and audit ledger
+
+- The source catalogue contains 365 recipe records across 15 cuisine indexes.
+- Cookbook validation, index/ID/cuisine reconciliation and editorial completeness checks pass in CI.
+- The audit ledger reconciliation corrected six stale/misspelled checklist slugs. A section-aware comparison against all 15 cuisine indexes confirms 365 checked entries, zero unchecked entries and zero filename mismatches.
+- The repeated basenames `potato-chili` and `tomato-sauce` are valid because they occur in different cuisine folders; source identity must use cuisine path and stable source ID, not basename alone.
+- All 10 Nepali recipes have received the focused Nepali-first review. The catalogue-wide editorial audit confirms required metadata and serving guidance coverage; it does not replace the pending production content reconciliation.
+
+## Production source identity and content drift
+
+The latest SELECT-only production identity aggregate returned 365 recipes, 365 non-null GitHub source IDs, 365 distinct source IDs and zero unlinked recipes. Exact source-ID matching remains mandatory; do not match by title or slug alone.
+
+The detailed comparison is maintained in [the production source-to-database drift audit](production-source-to-database-drift-audit-2026-12-28.md). Important findings:
+
+- A fresh full source-to-production content comparison was completed read-only on 2026-12-29 across all 365 recipe JSONs and production rows: 271 matched recipes have at least one field difference, 94 are unchanged, and 615 field-level differences were counted (13 title, 130 description, 70 ingredients, 82 instructions, 8 serving suggestions, 22 chef tips, 142 numeric servings and 148 yield labels; category differences 0). No approved manifest exists and no production content was changed.
+- A fresh subset review found nine Indian production rows with 19 field-level source differences.
+- The earlier index comparison identified 13 title differences, 130 description differences, seven combined-time differences, and 39 semantically meaningful yield differences (112 additional raw yield differences were representation-only).
+- The 2026-12-29 full comparison includes ordered ingredient sections/items and instruction sections/steps; the current sync-plan implementation compares these structures by exact `githubId`.
+- Plain Rice (source ID 518 / production row 676) has a food-safety wording discrepancy: source guidance is more specific about rapid cooling, refrigeration within one hour at 4°C or below, use within 24 hours and reheating once. This is documented for review, not written to production.
+- Kadai Mushroom (source ID 527 / production row 645): the canonical source decision is resolved in favor of the current GitHub source method. Production remains different; any update still requires an exact guarded manifest and explicit operation approval.
+- Churros (source ID 2001 / production row 776): the canonical source decision is resolved in favor of the current traditional Spanish flour-water-salt recipe. Production remains a distinct egg-enriched adaptation; any update still requires an exact guarded manifest and explicit operation approval.
+- Other candidate differences include Nepali Buff Steamed Mo:Mo yield (source supports four servings, production currently says six), Newari Bara/Jeri timing context, and multiple unit-preservation differences where piece/flatbread/item counts must not be converted into serving counts.
+
+No production recipe row has been synchronized. The guarded manifest runner is infrastructure only; there is no approved production manifest.
+
+## Database, migration and asset safety
+
+- Production source identity was checked using read-only queries. No production recipe writes, cookbook imports or migrations were performed during this audit.
+- The production importer remains opt-in and disabled by default. Never set `ENABLE_PRODUCTION_COOKBOOK_IMPORT=true` as part of routine deployment.
+- Historical duplicate/orphaned migration-ledger-name anomalies remain documented. Prisma previously reported the database schema up to date with seven migrations found. Do not manually edit `_prisma_migrations`, recreate migration history or use `migrate resolve` as a shortcut.
+- Existing recipe JSON and indexes are preserved. The image audit covered 398 image files (114.44 MB): zero unreadable files, 13 exact duplicate-content groups and 20 recognizable unreferenced/future-catalogue images; all were retained. No recipe images were deleted or replaced. The cleanup review found no demonstrably obsolete file safe to delete.
+- Vercel team slug is `recipe-cms`; the linked Vercel project is named `recipes` (project ID `prj_wfuZUBWZKlp1bwIVLckX4v0HsQFj`). The production alias `https://rcms26.vercel.app` still points to READY deployment `dpl_EDowJjfv4tnc8UG2nvA8zJJ9qiH9`, built from older commit `a0998a93af6094f800e05f20ca92aa75adace699`; recent production-target deployment attempts for commits `0827d42` and `6aed15d` are CANCELED. Current application commit `580d0c3` has not been deployed. Git-triggered deployments remain disabled; no deployment was triggered during this continuation.
+- Vercel's production runtime-error summary reported no runtime errors in the preceding seven days. This observation applies to the currently deployed older build, not the un-deployed latest `main` code.
+
+## Remaining release gates
+
+1. After pulling current `main`, rerun the read-only source-to-production plan locally using `npm run cookbook:sync-plan -- --json` to reproduce the 2026-12-29 comparison from the checkout and review the exact proposed before/after values for scalar fields, ingredient sections and instruction sections. This is a verification step, not authorization to apply.
+2. The Kadai Mushroom and Churros canonical-source decisions are complete. Review their exact current production before/after values as part of the fresh manifest; do not reopen the editorial hold unless new evidence emerges.
+3. Review all candidate source/production content differences and prepare an exact guarded manifest only for changes that are editorially approved. Any production content write requires the user's explicit approval of that exact operation.
+4. Pull current `main` into `~/Projects/recipe-cms` and run the local validation sequence in [the local-first deployment plan](local-first-bulk-production-deployment-plan-2026-12-28.md). Do not claim local validation until the user reports its result.
+5. After local validation, obtain the user's explicit authorization before the single consolidated Vercel production deployment. Git-triggered deployments remain disabled.
+
+## Safety boundary
+
+This checkpoint records audit and release readiness; it does not authorize production database writes, imports, migrations, image changes/deletions, or deployment. Keep those operations gated as described above.
+
+## 2026-12-29 continuation checkpoint
+
+- GitHub Actions quality workflow [#3583](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52478099848) completed successfully on main commit `512478c83e6e58c36fda3a96170bb8a1ef01747d`. The workflow passed dependency audit, member-auth/public-subscription gates, admin-session security, importer transaction/timing tests, recipe metadata/time/duplicate/canonical selection tests, production source-identity and read-only sync-plan tests, guarded-sync manifest tests, cookbook JSON/index/editorial/image audits, lint, typecheck, Next.js build, and social-image smoke test. CI migrations ran only against its isolated CI database.
+- The Unicode slug-candidate normalization now uses NFKD plus Unicode combining-mark removal, with a regression test for a combining mark beyond U+036F. Exact `githubId` remains the only production content identity key; slug matching is diagnostic only.
+- The user reported a successful local validation run: `npm ci` installed 525 packages with zero vulnerabilities; Prisma generation, lint, typecheck, cookbook validation (365 recipes and 16 index/non-recipe JSON files), index audit (365/365), editorial audit (365/365 core metadata and yield labels), image audit (398 readable files), and Next.js production build all completed. The pasted terminal sequence did not include `git rev-parse HEAD`, so the exact local commit tested is not established. `git diff --check` was run before the build normalized generated Prisma files; a post-build clean diff/status check is still needed.
+- Public member routes appearing in the Next.js route manifest are intentionally disabled: sign-in, sign-up, account and password-recovery pages return `notFound()`, and the catch-all member-auth API returns 404. The CI public-subscription removal test verifies this; the only intended management entry point remains admin login.
+- No production database content was synchronized, no production migration was run, and no Vercel deployment or alias movement was performed. Source-to-production editorial differences remain review data only; the user's direction to continue source editorial work does not authorize a production database write or deployment.
+
+### Editorial decision update (2026-12-29)
+
+The two previously documented editorial holds are resolved for the canonical GitHub source catalogue: ID 527 Kadai Mushroom remains the current freshly roasted kadai-masala/separately sautéed-mushroom recipe; ID 2001 Churros remains the current traditional Spanish flour-water-salt recipe. Their older production variants are not selected as canonical. Both source JSON files, titles, indexes and images remain unchanged because the existing source records are already coherent and supported by culinary references. See the dated dispositions in `docs/production-source-to-database-drift-audit-2026-12-28.md` and `docs/recipe-audit-ledger.md`.
+
+This closes the editorial decision gate, not the production synchronization gate. Generate a fresh full 365-record read-only sync plan and review its exact manifest before any proposed production operation. No production write, import, migration or Vercel deployment is authorized or performed by this decision.
+
+### Live production identity recheck (2026-12-29)
+
+A fresh read-only SELECT on Neon production main confirms 365 recipe rows, 365 non-null and distinct source IDs, zero null IDs, zero blank titles and zero blank image references. The full field-level source comparison remains the 2026-12-29 365-row audit (271 changed recipes, 94 unchanged, 615 field differences); no recipe content was written. This fresh aggregate does not replace or expand the field-level comparison.
+
+### Live Vercel production alias recheck (2026-12-29)
+
+A fresh read-only Vercel lookup confirms `rcms26.vercel.app` still maps to READY deployment `dpl_EDowJjfv4tnc8UG2nvA8zJJ9qiH9`, built from old source commit `a0998a93af6094f800e05f20ca92aa75adace699`. The latest GitHub `main` documentation checkpoint is not deployed, and the application code at `512478c` has not been deployed. No deployment, promotion, alias movement, or production database operation was performed.
+
+### Sync-plan and guarded-runner code review (2026-12-29)
+
+Reviewed the current `main` implementations of `lib/cookbook-content-sync-plan.mjs`, `scripts/plan-cookbook-content-sync.mjs`, and `scripts/apply-approved-recipe-content-sync.mjs` against their tests.
+
+- The plan runner opens an explicit `BEGIN READ ONLY` transaction and selects recipe scalar fields, category, ordered ingredient sections/items and ordered instruction sections/steps. It matches source records only by exact integer source ID / production `githubId`; slug candidates are diagnostic and never used to apply content.
+- The plan's field comparison covers title, description, category, ingredients, instructions, serving suggestions, chef tips, numeric servings and yield label. Image references, timing, difficulty, slug, featured and favorite values are deliberately excluded.
+- The apply runner has a narrow field allowlist. It validates an explicit approved manifest, exact before-state and source identity, applies one transaction, re-reads desired values, and rolls back on any failure. Write mode requires both `--apply` and `RECIPE_CONTENT_SYNC_APPROVED=true`.
+- The latest recipe-source content commit is `8e785dac5ab33cbe793a10085b87d0d805687fe8` at 2026-12-29 03:54:20 UTC; the documented full 365-record comparison was recorded at 07:26:28 UTC the same day. No later recipe-source commit appears in the source path history checked for this review. This supports that the documented full comparison includes the latest source recipe edits at that time; it does not guarantee production has not changed since the SELECT snapshot.
+- Existing CI tests cover the pure plan builder and guarded manifest validation, but the plan test is not a live database integration test. Local reproduction with `npm run cookbook:sync-plan -- --json` remains the next verification step. Do not run `cookbook:sync-approved -- --apply` or the general importer as part of this check.
+
+No production writes, imports, migrations, or deployments were performed during this code review.
+
+### Reproduced full read-only sync plan (2026-12-29)
+
+The user successfully reran `npm run cookbook:sync-plan -- --json` locally and reviewed the generated JSON summary. The result reproduces the existing 365-recipe comparison exactly: 365 database rows, 365 source recipes, 365 exact-ID matches, 271 changed and 94 unchanged; zero missing source rows, unmatched/unlinked database rows, ambiguous slug candidates or identity conflicts. The 615 field differences reproduce by field: 82 instructions, 130 descriptions, 70 ingredients, 142 servings, 148 yield labels, 22 chef tips, 8 serving suggestions and 13 titles. The changed source-ID list is the same 271-record set as the existing full audit.
+
+This closes the local read-only plan reproduction gate. It does not create or approve a production manifest. The next production-content step, if ever separately authorized, must still review exact current before/after values and use the guarded manifest runner. No production writes, importer, migrations or deployment were performed.
+
+
+### Local main synchronization confirmation (2026-12-29)
+
+- The user fast-forwarded `~/Projects/recipe-cms` from `7d35a03e` to `0c07455b` with `git pull --ff-only origin main`. Git reported a fast-forward affecting only three Markdown release/audit documents; no application, recipe JSON, index, image, or migration file changed in this pull.
+- The subsequent `git status -sb` output was `## main...origin/main`, confirming the local `main` branch is clean and synchronized with `origin/main` at that point.
+- The local read-only sync-plan reproduction was run against the same recipe source tree and returned the previously documented 365/365 exact matches, 271 changed and 94 unchanged recipes, 615 field differences, and zero identity gaps/conflicts. This is a repeatability check; it is not a production write approval.
+- The application tree remains the one already covered by successful CI workflow #3583 and the user's reported local build. The latest pull was documentation-only, so it did not invalidate those application checks. No production content, schema, assets, or Vercel deployment were changed.
+
+
+### Full sync-plan ownership classification (2026-12-29)
+
+The user's local summary of the `ownership` field independently classifies the reproduced 615 differences: `source-content` = 295 differences across 201 recipes (82 instructions, 130 descriptions, 70 ingredients, 13 titles); `yield-review` = 290 differences across 151 recipes (142 numeric servings, 148 yield labels); `editorial-review` = 30 differences across 27 recipes (22 chef tips, 8 serving suggestions). The recipe counts overlap and must not be summed. All 615 field differences are classified. This does not approve any production update: source content, unit-aware yields, and editorial guidance remain separate review tracks. Existing cookbook completeness and cuisine yield audits are not a substitute for this source-to-production reconciliation. No production write, migration, asset change, or deployment occurred.
+
+
+### Editorial review completion — 27 recipes / 30 fields (2026-12-29)
+
+The user supplied the exact local dry-run plan records for all 27 recipes classified as editorial-review. All 22 chef-tip and 8 serving-suggestion differences have received an editorial disposition, documented in `docs/production-source-to-database-drift-audit-2026-12-28.md` and summarized in the recipe audit ledger. Decisions preserve useful regional specificity, strengthen charcoal/cooked-rice safety guidance, avoid unsupported fermented-batter shelf-life claims, and distinguish momo piece counts from servings. This closes the editorial review decision track only. It does not authorize or perform source JSON edits, production database synchronization, migrations, imports, image changes or deployment. The 151-recipe yield track and 201-recipe source-content track remain open; production sync still requires a fresh full dry-run, exact before/after manifest and separate explicit approval.
+
+
+### Production yield representation inventory (2026-12-29)
+
+A fresh read-only aggregate SELECT against the 365 production Recipe rows found 69 rows with numeric `servings` only and 296 rows with descriptive `yieldLabel` only; none populate both or neither. This is not the source comparison. The reproduced local plan still reports 151 recipes / 290 yield-field differences (142 servings and 148 yield labels, with overlap). The yield-review track must preserve pieces, rolls, loaves, weights, volumes and batch yields rather than converting them indiscriminately into person servings. No production values were changed.
+
+
+### Yield-review pass — 151 recipes (2026-12-29)
+
+The complete user-supplied 151-recipe yield export has been examined and dispositions recorded in `docs/yield-review-ledger-2026-12-29.md`. It separates 112 representation-only matches, 8 range differences, 3 numeric count disagreements, 19 descriptive-yield-to-numeric mismatches, and 9 label-only differences. Piece/roll/flatbread/batch counts are not person servings. Conservative source counts were preferred for Chicken Kabsa (6), Kofta (3), and Buff Steamed Mo:Mo (4). ID 524 and ID 921 remain held for source-quantity verification, and UI behavior for dual servings/yieldLabel needs checking. This closes the review of the supplied export, not production synchronization. No production writes, recipe JSON edits, imports, migrations, image changes or deployments were performed.
+
+
+### Yield display behavior verified
+
+Recipe detail rendering prioritizes `yieldLabel` over numeric `servings`; the admin editor stores both separately and describes `yieldLabel` as the field for non-serving item/batch output. Mixed yields should retain the numeric people-served value and show the full combined count in the label (e.g. Pani Puri: 4 servings, about 20–24 puris). Item-only outputs should not be stored as people-served counts. The UI-semantics hold is closed; ID 524 and ID 921 still require source-quantity verification. No application code was changed.
+
+
+### Yield review fully dispositioned
+
+The remaining source-quantity checks are closed: Mushroom Masala with Matar (ID 524) is a 3–4-serving batch from 200 g mushrooms and ½ cup peas; Italian Herb Seasoning (ID 921) is about 1 cup based on the listed dried-herb blend. All 151 records in the supplied yield export now have a disposition. The remaining gate is procedural: regenerate the current full dry-run and prepare an exact guarded before/after manifest before any proposed production synchronization. No production content has been written.
+
+
+### Source-content overlap review (partial)
+
+Source-content differences were reviewed for the 20 recipes that also appeared in the editorial-review export (35 fields). The decisions are in `docs/source-content-overlap-review-2026-12-29.md`. The complete plan summary reports 201 source-content recipes / 295 field differences, so 181 recipes remain unreviewed until their full before/after records are exported. Do not mark source-content review complete or prepare a production sync manifest from this subset.
+
+### Latest continuation checkpoint (2026-12-29)
+
+- GitHub main has 23 documentation-only commits beyond the user's last reported local revision `0c07455b366dbf2e4abeaf2109feaa83503b5523`. The current compare confirms zero application-code, recipe JSON, index, image, migration or configuration changes in that range. The user has not yet reported pulling these latest documentation commits.
+- The user generated the complete source-content review export locally. Their terminal output confirms 201 exact-ID matched recipes and 295 source-content field differences in `/tmp/recipe-source-content-review.json`. The export bytes have not yet been attached to this conversation, so only generation is confirmed; the 181 previously outstanding records remain unreviewed. See `docs/source-content-overlap-review-2026-12-29.md`.
+- The latest application-code quality workflow independently rechecked is GitHub Actions run [#3583](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52478099848), completed successfully on commit `512478c83e6e58c36fda3a96170bb8a1ef01747d`. The newer commits after that code checkpoint are documentation-only.
+- No production content sync, import, production migration, image operation, Vercel deployment, promotion or alias movement was performed. All production write and deployment gates remain in force.
+
+### Read-only production and deployment recheck (2026-12-29)
+
+- A fresh Neon production-main aggregate query against `Recipe` returned 365 rows, 365 non-null `githubId` values, 365 distinct source IDs, zero null IDs, zero blank titles and zero blank image paths. This was a single SELECT; no production content or schema was modified.
+- A fresh Vercel deployment lookup confirms `rcms26.vercel.app` is an alias of READY production deployment `dpl_EDowJjfv4tnc8UG2nvA8zJJ9qiH9`, still built from application commit `a0998a93af6094f800e05f20ca92aa75adace699`. The latest two production-target attempts remain CANCELED; no alias movement or deployment was initiated.
+- Vercel's seven-day runtime-error query returned no runtime errors for project `recipes`. This observation applies to the currently deployed older build, not the un-deployed latest `main` application code.
+- These checks do not replace the 365-row source-content comparison or the pending review of the 201-recipe / 295-field export. No production sync, import, migration, image operation, promotion or deployment was performed.
+
+
+### Sync-plan normalization limitation identified (2026-12-29)
+
+A further code-level review of `lib/cookbook-content-sync-plan.mjs` identified a comparison-integrity limitation in `cleanSections`: it trims section/item values, coerces non-string item values with `String(...)`, and filters empty item strings. A non-array section collection is normalized to an empty array. Consequently, malformed or blank database/source section data can be hidden by normalization and may compare equal to a clean representation. The guarded apply runner validates manifest section arrays and rejects blank item strings, but that validation does not restore malformed values already discarded by the planner.
+
+This is a review finding, not evidence that current production rows contain malformed sections: the latest read-only production aggregate reported no empty sections/items/steps. Before relying on future plans for content reconciliation, add regression tests that prove malformed structures are surfaced as validation errors or explicit differences rather than silently normalized. Keep normalization that is intentionally needed for harmless whitespace separate from structural validation. Re-run the planner tests and the full read-only plan after any fix. No production writes, recipe JSON changes, migration, asset change or deployment was performed.
+
+
+### Strict sync-plan section validation (2026-12-29)
+
+The planner's section normalizer was hardened after review found that it silently filtered blank entries and coerced non-string values. `cleanSections` now rejects missing or empty section arrays, non-object sections, blank/non-string section titles, missing/non-array child collections, empty child collections, and blank/non-string ingredient or instruction entries. Whitespace trimming remains limited to valid string values. Regression cases were added to `scripts/test-cookbook-content-sync-plan.mjs` for blank database ingredients, non-string source steps, missing section arrays, empty section arrays and empty instruction steps.
+
+Commits: `cee1a912` (strict validation), `aabec6b6` (regression tests), `add714ef` (non-empty section collections), `9e2e86de` (empty-section regression). GitHub Actions quality workflow run [#52486093368](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52486093368) was queued for final commit `9e2e86def862eda1cbdf3c7b6e333babc06ef3df` at the time of this checkpoint; no successful result is claimed yet. Earlier runs for intermediate commits were canceled by the workflow's cancel-in-progress policy and are not test failures. This change is comparison validation only; it does not touch production data, source recipe JSON, images or deployment.
+
+
+### Strict section-text preservation and CI completion (2026-12-29)
+
+- Follow-up review found that the strict section validator still trimmed otherwise-valid strings. The planner now validates nonblank strings but preserves their exact original values, so whitespace-only differences remain visible in the plan instead of being normalized away. The guarded apply runner likewise passes approved section titles and item text to SQL without trimming.
+- Regression coverage verifies that a whitespace-only section-title difference is reported and that the exact approved section/item strings, including surrounding whitespace, reach the guarded SQL inserts unchanged. The yield-normalization fixtures were also completed with valid ingredient and instruction sections so they satisfy the planner's strict input contract.
+- Final application commit: `f3850fff16c172d3a8be57caf2c473160182a264`. GitHub Actions quality workflow [#52486706335](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52486706335) completed successfully on this commit. All job steps passed, including read-only sync planning, guarded-manifest validation, cookbook image audit, lint, typecheck, JSON/index/editorial audits, Next.js production build, and generated social-image smoke test. CI database migrations ran only against the isolated CI database.
+- This validates the planner/apply code and CI suite; it does not mean a production sync manifest has been approved or applied. The full source-content review remains incomplete: the 201-recipe export has been generated locally, but its contents have not yet been supplied for review. No production writes, imports, production migrations, image changes or Vercel deployment were performed.
