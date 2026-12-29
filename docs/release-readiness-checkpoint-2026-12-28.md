@@ -142,3 +142,8 @@ The complete user-supplied 151-recipe yield export has been examined and disposi
 ### Yield display behavior verified
 
 Recipe detail rendering prioritizes `yieldLabel` over numeric `servings`; the admin editor stores both separately and describes `yieldLabel` as the field for non-serving item/batch output. Mixed yields should retain the numeric people-served value and show the full combined count in the label (e.g. Pani Puri: 4 servings, about 20–24 puris). Item-only outputs should not be stored as people-served counts. The UI-semantics hold is closed; ID 524 and ID 921 still require source-quantity verification. No application code was changed.
+
+
+### Yield review fully dispositioned
+
+The remaining source-quantity checks are closed: Mushroom Masala with Matar (ID 524) is a 3–4-serving batch from 200 g mushrooms and ½ cup peas; Italian Herb Seasoning (ID 921) is about 1 cup based on the listed dried-herb blend. All 151 records in the supplied yield export now have a disposition. The remaining gate is procedural: regenerate the current full dry-run and prepare an exact guarded before/after manifest before any proposed production synchronization. No production content has been written.
