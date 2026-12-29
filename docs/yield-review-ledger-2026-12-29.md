@@ -89,3 +89,8 @@ For the 112 IDs listed above, the exported plan shows the same numeric count on 
 2. Confirm how the application renders simultaneous `servings` and `yieldLabel` values before choosing to store both (especially Pani Puri).
 3. Regenerate the full read-only plan immediately before any proposed synchronization; the current 151-record export is tied to the snapshot from which it was generated.
 4. Create and review an exact guarded before/after manifest. No production write, recipe JSON edit, import, migration, image change or deployment is authorized by this ledger.
+
+
+## Application display behavior verified
+
+The current recipe detail page computes the displayed yield as `recipe.yieldLabel || recipe.servings` and labels it “Yield” whenever a yield label exists. The admin editor has separate numeric `servings` and optional `yieldLabel` fields; its help text explicitly directs item counts and non-serving batch yields into `yieldLabel`. Therefore both fields can coexist for structured data, but the public recipe page displays the label in preference to the numeric count. For mixed cases (e.g. Pani Puri), keep `servings=4` for people served and use a complete `yieldLabel` such as “4 servings (about 20–24 puris)” so the displayed yield does not hide the person-serving context. For item-only yields, leave numeric `servings` empty and populate `yieldLabel`.
