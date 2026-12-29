@@ -689,3 +689,7 @@ The prior editorial holds are resolved at the **source-catalogue editorial level
 ### Sync consequence
 
 For any future production sync plan, the current source JSON remains authoritative for IDs 527 and 2001. Include their exact current source-to-production field differences in a newly generated dry-run plan and exact before/after manifest; never reuse the stale nine-record or earlier ten-record allowlists. No production write, importer run, image change or deployment is authorized or performed by these editorial dispositions.
+
+## Live production identity recheck — 2026-12-29
+
+A fresh read-only aggregate SELECT was executed against the Neon project's default `main` branch (`br-wispy-breeze-awbseixd`), database `neondb`, table `public."Recipe"`. Result: 365 recipe rows, 365 non-null `githubId` values, 365 distinct `githubId` values, zero null source IDs, zero blank titles and zero blank image references. This confirms the production identity inventory remains aligned in cardinality with the 365-file source catalogue. It is an aggregate identity check, not a rerun of the 615-field content comparison. No production data was modified.
