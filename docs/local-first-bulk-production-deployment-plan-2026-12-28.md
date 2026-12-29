@@ -14,11 +14,12 @@ This supersedes earlier deployment notes that suggested retrying a Vercel deploy
 
 ## Source and CI checkpoint
 
-- Current main at the latest readiness review: `a0477aa999b784fa02cc011a390862954d207084`; the release checkpoint documentation was subsequently reconciled in commit `2fc6019d4edf1806e2c38f7985e2498dd456a5de`.
-- Latest full GitHub quality workflow: [#3511](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52271639915), completed successfully for the current application commit. Workflow #3509 also validated the admin source-identity quality check.
+- Current `main` documentation commit: `cd85f648c4f36b11a029d197c1520902ec837a1e`; latest application commit validated by CI: `d7723673f0771b2e93ce853ec9d553f769eaeaa4`.
+- Latest full GitHub quality workflow: [#3572](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52470385686), completed successfully on 2026-12-29 with all 42 steps passing. This includes lint, typecheck, cookbook and image audits, security tests, Prisma migration tests and the production build.
+- The current public catalogue applies canonical recipe selection before homepage featured/latest/search display, category/search filtering, favorites, sitemap generation, duplicate detail-route redirects and related-recipe recommendations.
 - The catalogue contains 365 recipe JSON records across 15 cuisine indexes. Cookbook validation, index/source-ID/cuisine reconciliation, editorial completeness, image audits, lint, typecheck and production build pass in GitHub Actions.
 - Audit ledger reconciliation confirms 365 checked entries, zero unchecked entries and zero filename mismatches. Duplicate basenames are valid only when their cuisine paths differ; use stable source IDs for production identity.
-- The user's last reported local production build was on older commit `0a1cd1554cb94a9289b21cd64c6371489e228192`. Current main still requires local validation in `~/Projects/recipe-cms`.
+- The user's last reported local production build was on older commit `0a1cd1554cb94a9289b21cd64c6371489e228192`. Current `main` (`cd85f648c4f36b11a029d197c1520902ec837a1e`, with application code validated through `d7723673f0771b2e93ce853ec9d553f769eaeaa4`) still requires local validation in `~/Projects/recipe-cms`.
 - The production database currently has 365 recipes and 365 distinct, non-null GitHub source IDs, with zero unlinked records in the latest read-only aggregate check.
 - The earlier full production content-sync plan is stale. Nine Indian rows have since been reviewed as a subset, and the full comparison must be regenerated to include current scalar fields plus ingredient and instruction sections.
 - Kadai Mushroom (source ID 527) has a material method divergence; Churros (source ID 2001) has distinct dough-method variants. Both remain held for editorial identity decisions, not automatic sync.
@@ -67,7 +68,7 @@ If any validation command fails, stop before deployment and resolve the failure 
 
 ## One bulk production deployment
 
-Only after all local checks pass, from the linked project root, make one production deployment:
+Only after all local checks pass, and only after the user explicitly approves this exact production deployment, from the linked project root, make one production deployment:
 
 ```bash
 vercel --prod --scope recipe-cms
