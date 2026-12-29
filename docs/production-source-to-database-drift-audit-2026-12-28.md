@@ -693,3 +693,17 @@ For any future production sync plan, the current source JSON remains authoritati
 ## Live production identity recheck — 2026-12-29
 
 A fresh read-only aggregate SELECT was executed against the Neon project's default `main` branch (`br-wispy-breeze-awbseixd`), database `neondb`, table `public."Recipe"`. Result: 365 recipe rows, 365 non-null `githubId` values, 365 distinct `githubId` values, zero null source IDs, zero blank titles and zero blank image references. This confirms the production identity inventory remains aligned in cardinality with the 365-file source catalogue. It is an aggregate identity check, not a rerun of the 615-field content comparison. No production data was modified.
+
+## Reproduced full read-only sync plan — 2026-12-29
+
+The user regenerated the complete plan locally with `npm run cookbook:sync-plan -- --json`, writing JSON to `/tmp/recipe-sync-plan.json`, then inspected its aggregate and changed-record summary. The reproduced result matches the documented full comparison exactly:
+
+- 365 production rows; 365 source recipes; 365 exact-ID matches.
+- 271 changed matched recipes; 94 unchanged.
+- Zero source recipes missing from production; zero unmatched, unlinked or ambiguous database rows; zero identity conflicts.
+- Field-difference counts: 82 instructions, 130 descriptions, 70 ingredients, 142 numeric servings, 148 yield labels, 22 chef tips, 8 serving suggestions and 13 titles (615 field differences total).
+- The changed-record list contains the same 271 source IDs represented in the existing full audit; no new identity anomaly or aggregate drift was reported by the rerun.
+
+This is a user-reported successful local execution of the read-only planner. The planner uses `BEGIN READ ONLY` and SELECT statements. It did not create a manifest or modify production. The result verifies that the previously documented comparison can be reproduced; it does not approve any of the 271 changes for production.
+
+**Editorial hold reconciliation:** the earlier Kadai Mushroom and Churros hold language in the initial audit sections is superseded by the explicit source-catalogue decisions in “Editorial dispositions — Kadai Mushroom and Churros (2026-12-29)”. Their canonical GitHub source versions are selected; production synchronization remains separately gated.
