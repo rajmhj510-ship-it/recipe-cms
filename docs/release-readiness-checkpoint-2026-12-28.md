@@ -20,7 +20,7 @@ Latest application commit validated by CI: `580d0c36fadc54c9ab2240fc377aa6615472
 - `main` remains unprotected (`protected: false`); no repository rulesets are configured. Current GitHub connection cannot administer branch protection.
 - No production database writes, imports, migrations, recipe image deletions/replacements, or Vercel deployment were performed during this continuation.
 
-- The user has not yet reported a local validation run against current `main`. The earlier local production build was on commit `0a1cd1554cb94a9289b21cd64c6371489e228192`; it is not evidence that the current main commit has been locally validated.
+- Local validation was completed by the user on 2026-12-29 from `~/Projects/recipe-cms` at exact `main` HEAD `f4406a1c316c303ea214d3c242e351d4b6443548`, synchronized with `origin/main`. `npm ci` completed with zero reported vulnerabilities; Prisma Client generation, lint, typecheck, cookbook validation (365 records), index audit (365/365 references across 15 cuisines), editorial audit (365 records), image audit (398 assets; zero unreadable), Prisma generated-file normalization, `git diff --check`, and `VERCEL_ENV=preview npm run build` all completed successfully. The Next.js build compiled, typechecked and generated 16 static pages. The final `git status -sb` was `## main...origin/main` with no changes, and `git diff --check` returned no output. The local build explicitly skipped production database migrations.
 
 ## Catalogue and audit ledger
 
