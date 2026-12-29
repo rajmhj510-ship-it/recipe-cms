@@ -1,6 +1,7 @@
 import "dotenv/config";
 import fs from "node:fs";
 import path from "node:path";
+import { findDuplicateJsonKeys } from "./json-duplicate-keys.mjs";
 import { Client } from "pg";
 
 const ALLOWED_FIELDS = new Set([
@@ -267,7 +268,13 @@ async function main() {
   const manifestArg = process.argv.find((arg) => arg.startsWith("--manifest="));
   if (!manifestArg) throw new Error("Pass --manifest=/absolute/or/relative/path.json.");
   const manifestPath = path.resolve(manifestArg.slice("--manifest=".length));
-  const manifest = validateSyncManifest(JSON.parse(fs.readFileSync(manifestPath, "utf8")));
+  const manifestSource = fs.readFileSync(manifestPath, "utf8");
+  const duplicateKeys = findDuplicateJsonKeys(manifestSource);
+  if (duplicateKeys.length) {
+    const details = duplicateKeys.map(({ key, line }) => `"${key}" at line ${line}`).join(", ");
+    throw new Error(`Duplicate JSON object key(s) in sync manifest: ${details}`);
+  }
+  const manifest = validateSyncManifest(JSON.parse(manifestSource));
 
   if (!apply) {
     console.log("Manifest validation passed. No database connection or writes were attempted.");
