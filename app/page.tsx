@@ -37,13 +37,14 @@ export default async function Home() {
       title: true,
       slug: true,
       githubId: true,
+      createdAt: true,
       image: true,
       category: { select: { name: true } },
       ingredientSections: {
         select: { items: { select: { text: true } } },
       },
     },
-    orderBy: { title: "asc" },
+    orderBy: [{ createdAt: "desc" }, { title: "asc" }],
   });
 
   const canonicalSearchRecipes = selectCanonicalRecipes(searchRecipes);
