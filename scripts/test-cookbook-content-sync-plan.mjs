@@ -136,3 +136,17 @@ const conflictingIdentity = buildCookbookContentSyncPlan([{
 assert.equal(conflictingIdentity.identityConflictCount, 1);
 assert.equal(conflictingIdentity.identityConflicts[0].currentSourceId, 999);
 assert.equal(conflictingIdentity.identityConflicts[0].candidateSourceId, 112);
+
+const extendedCombiningMarkSource = [{
+  id: 1200,
+  title: "Extended Diacritic Recipe",
+  file: "data/arabic/taboule\u1ab0h.json",
+}];
+const extendedCombiningMarkCandidate = buildCookbookContentSyncPlan([{
+  id: 904, githubId: null, title: "Extended Diacritic Recipe", slug: "tabouleh",
+}], extendedCombiningMarkSource);
+assert.equal(
+  extendedCombiningMarkCandidate.unlinkedSlugCandidateCount,
+  1,
+  "Slug candidate normalization must remove Unicode combining marks beyond U+036F.",
+);
