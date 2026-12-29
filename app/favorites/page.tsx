@@ -2,12 +2,10 @@ export const dynamic = "force-dynamic";
 import Link from "next/link";
 import { prisma } from "../../lib/prisma";
 import RecipeImage from "../components/RecipeImage";
+import { selectCanonicalRecipes } from "@/lib/canonical-recipes";
 
 export default async function FavoritesPage() {
-  const recipes = await prisma.recipe.findMany({
-    where: {
-      favorite: true,
-    },
+  const allRecipes = await prisma.recipe.findMany({
     include: {
       category: true,
     },
@@ -15,6 +13,9 @@ export default async function FavoritesPage() {
       createdAt: "desc",
     },
   });
+  const recipes = selectCanonicalRecipes(allRecipes).filter(
+    (recipe) => recipe.favorite,
+  );
 
   return (
     <main className="min-h-screen bg-gray-50">
