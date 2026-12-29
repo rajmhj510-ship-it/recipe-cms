@@ -207,13 +207,13 @@ async function replaceSections(client, databaseId, sections, table, childTable, 
   for (const [sectionIndex, section] of sections.entries()) {
     const inserted = await client.query(
       `INSERT INTO ${sectionTable} (title, position, "recipeId") VALUES ($1, $2, $3) RETURNING id`,
-      [section.title.trim(), sectionIndex, databaseId],
+      [section.title, sectionIndex, databaseId],
     );
     const sectionId = inserted.rows[0].id;
     for (const [itemIndex, text] of section[childKey].entries()) {
       await client.query(
         `INSERT INTO ${itemTable} (text, position, "sectionId") VALUES ($1, $2, $3)`,
-        [text.trim(), itemIndex, sectionId],
+        [text, itemIndex, sectionId],
       );
     }
   }
