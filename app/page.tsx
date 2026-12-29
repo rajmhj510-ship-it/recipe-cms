@@ -12,7 +12,7 @@ export const dynamic = "force-dynamic";
 export default async function Home() {
   const allRecipes = await prisma.recipe.findMany({
     include: { category: true },
-    orderBy: { createdAt: "desc" },
+    orderBy: [{ createdAt: "desc" }, { id: "asc" }],
   });
 
   const canonicalRecipes = selectCanonicalRecipes(allRecipes);
@@ -39,7 +39,7 @@ export default async function Home() {
         select: { items: { select: { text: true } } },
       },
     },
-    orderBy: [{ createdAt: "desc" }, { title: "asc" }],
+    orderBy: [{ createdAt: "desc" }, { id: "asc" }],
   });
 
   const canonicalSearchRecipes = selectCanonicalRecipes(searchRecipes);
