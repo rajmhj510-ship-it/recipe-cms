@@ -5,6 +5,8 @@ Repository: `rajmhj510-ship-it/recipe-cms`
 Production database: Neon project `recipe-cms`, default production branch `main`  
 Source: current GitHub `main`, all 15 cuisine index JSON files
 
+> **Current-vs-historical note:** The 2026-12-29 source-index and full-JSON comparison sections in this report are authoritative. Later sections dated 2026-12-28 preserve earlier user-supplied plan excerpts and focused reviews; their 10-record/28-field and 9-record/19-field counts are historical subsets and are superseded by the full 365-record, 271-changed-recipe, 615-field comparison above. Do not use the old subset counts or allowlists for a current sync.
+
 ## Safety and scope
 
 This was a read-only comparison. All database statements were `SELECT` statements; no production rows, categories, image references, or schema objects were changed. No cookbook importer was run. No recipe or image assets were added, replaced, moved, or deleted. The 2026-12-29 follow-up rechecked source-index metadata, exact-ID coverage, production section integrity and image-path blob identity, then reconstructed the complete content comparison from all 365 current recipe JSON files and their matching production rows using the field mapping and normalization in `lib/cookbook-content-sync-plan.mjs`. The full comparison is current as of this audit date; no approved apply manifest was created.
