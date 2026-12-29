@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { redirect } from "next/navigation";
 import type { Metadata } from "next";
 import RecipeListSearch from "../RecipeListSearch";
 import { prisma } from "../../lib/prisma";
@@ -51,6 +52,11 @@ export default async function RecipesPage({ searchParams }: RecipesPageProps) {
     where: { recipes: { some: {} } },
     orderBy: { name: "asc" },
   });
+
+  // A stale or invalid category slug should not render an empty "All Recipes" page.
+  if (selectedCategory && !categories.some((category) => category.slug === selectedCategory)) {
+    redirect("/recipes");
+  }
 
   // Canonicalize the complete catalogue before applying filters. Filtering
   // first can accidentally reveal a duplicate when its canonical record is
