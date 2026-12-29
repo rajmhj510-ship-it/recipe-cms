@@ -103,3 +103,9 @@ Reviewed the current `main` implementations of `lib/cookbook-content-sync-plan.m
 - Existing CI tests cover the pure plan builder and guarded manifest validation, but the plan test is not a live database integration test. Local reproduction with `npm run cookbook:sync-plan -- --json` remains the next verification step. Do not run `cookbook:sync-approved -- --apply` or the general importer as part of this check.
 
 No production writes, imports, migrations, or deployments were performed during this code review.
+
+### Reproduced full read-only sync plan (2026-12-29)
+
+The user successfully reran `npm run cookbook:sync-plan -- --json` locally and reviewed the generated JSON summary. The result reproduces the existing 365-recipe comparison exactly: 365 database rows, 365 source recipes, 365 exact-ID matches, 271 changed and 94 unchanged; zero missing source rows, unmatched/unlinked database rows, ambiguous slug candidates or identity conflicts. The 615 field differences reproduce by field: 82 instructions, 130 descriptions, 70 ingredients, 142 servings, 148 yield labels, 22 chef tips, 8 serving suggestions and 13 titles. The changed source-ID list is the same 271-record set as the existing full audit.
+
+This closes the local read-only plan reproduction gate. It does not create or approve a production manifest. The next production-content step, if ever separately authorized, must still review exact current before/after values and use the guarded manifest runner. No production writes, importer, migrations or deployment were performed.
