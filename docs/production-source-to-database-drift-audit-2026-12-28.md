@@ -673,3 +673,19 @@ A focused read-only comparison was completed for source record 518 and productio
 The current GitHub source advises rapidly cooling leftover rice in a shallow container, refrigerating within 1 hour at 4°C or below, using within 24 hours, reheating only once until steaming hot throughout, and not leaving cooked rice at room temperature. Production currently says to cool quickly in a shallow container, refrigerate within 2 hours, reheat until steaming hot throughout, and avoid leaving it at room temperature for an extended period. The source therefore provides more specific and stricter storage guidance.
 
 **Disposition:** retain the source wording as the reviewed editorial reference, but do not change production automatically. This is food-safety advice and any production update must be included in a newly generated, exact-before-state guarded manifest and separately approved. No source or production content was modified; the production query was SELECT-only.
+
+## Editorial dispositions — Kadai Mushroom and Churros (2026-12-29)
+
+The prior editorial holds are resolved at the **source-catalogue editorial level**. These decisions identify the canonical GitHub recipe; they do not authorize a production database write.
+
+### Kadai Mushroom — source ID 527
+
+**Decision: retain the current GitHub source recipe as the canonical version; do not create a second catalogue recipe or alter its title.** The source's fresh-roasted kadai masala, separately browned mushrooms, onion-tomato base and staged capsicum finish are supported by multiple independent recipe references. Dassana Amit's Kadai Mushroom method explicitly roasts and grinds whole spices, sautés mushrooms separately, cooks the onion-tomato masala and returns the mushrooms near the end ([Veg Recipes of India, updated 2025-07-03](https://www.vegrecipesofindia.com/kadai-mushroom-recipe/)). Chef Nilesh Limaye's published version follows the same staged method ([Kalnirnay, 2022-10-01](https://www.kalnirnay.com/blog/october-2022/the-most-incredible-recipe-about-kadai-mushroom-youll-ever-read/)). The production row's blended-paste/cumin-tempering method is a distinct preparation, but it is not the version selected for source ID 527. Preserve the existing GitHub JSON and image unchanged.
+
+### Churros — source ID 2001
+
+**Decision: retain the current GitHub recipe as the canonical traditional Spanish-style version; do not create a second catalogue recipe or change its title.** Its flour-water-salt dough, boiling-water method, ridged extrusion and frying are consistent with Spanish churro references. The Spanish Food and Nutrition Foundation describes boiling water with salt (and a little oil), adding flour, forming a thick dough, extruding through a star-shaped churro maker and frying ([FEN, *Churros*, PDF](https://fen.org.es/MercadoAlimentosFEN/pdfs/churros.pdf)). The Guardian's technique review likewise describes the simplest churros as flour and water ([The Guardian, 2021-06-30](https://www.theguardian.com/food/2021/jun/30/how-to-make-churros-recipe)); Rick Bayless distinguishes traditional street-vendor dough from richer cream-puff/choux-style versions ([Rick Bayless, *Churros*](https://www.rickbayless.com/recipe/churros/)). The production row's egg-enriched dough is a separate adaptation and is not the canonical recipe selected for source ID 2001. Preserve the current GitHub JSON and image unchanged.
+
+### Sync consequence
+
+For any future production sync plan, the current source JSON remains authoritative for IDs 527 and 2001. Include their exact current source-to-production field differences in a newly generated dry-run plan and exact before/after manifest; never reuse the stale nine-record or earlier ten-record allowlists. No production write, importer run, image change or deployment is authorized or performed by these editorial dispositions.
