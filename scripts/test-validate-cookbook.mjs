@@ -69,7 +69,7 @@ try {
 
   const duplicateNestedRaw = JSON.stringify(baseRecipe, null, 2).replace(
     '"title": "Ingredients",',
-    '"title": "Ingredients",\\n      "title": "Duplicate section title",',
+    '"title": "Ingredients",\n      "title": "Duplicate section title",',
   );
   const duplicateNested = validateRaw(duplicateNestedRaw);
   assert.equal(duplicateNested.status, 1, duplicateNested.stderr);
