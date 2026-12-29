@@ -37,6 +37,13 @@ try {
   assert.equal(readFileSync(validFile, "utf8"), original, "dry-run and failed scan must not modify valid recipe data");
 
   rmSync(duplicateFile);
+  const malformedFile = path.join(cuisine, "malformed.json");
+  writeFileSync(malformedFile, '{"title":"Truncated recipe"');
+  const malformed = run();
+  assert.notEqual(malformed.status, 0, malformed.stdout);
+  assert.match(malformed.stderr + malformed.stdout, /Invalid or ambiguous recipe JSON/);
+  rmSync(malformedFile);
+
   const clean = run();
   assert.equal(clean.status, 0, clean.stderr || clean.stdout);
   assert.match(clean.stdout, /Recipe records reviewed: 1/);
