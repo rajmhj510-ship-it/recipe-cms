@@ -150,6 +150,18 @@ try {
   });
   console.log("PASS: dry-run reports work without writing records.");
 
+  const duplicateKeyFile = path.join(fixtureDir, "duplicate-json-key.json");
+  writeFileSync(
+    duplicateKeyFile,
+    '{"id":900010,"title":"Duplicate Key Fixture","title":"Conflicting Title","category":"Test","ingredients":[{"title":"Ingredients","items":["1 test ingredient"]}],"instruction":[{"title":"Instructions","steps":["Cook the test recipe."]}]}',
+  );
+  const duplicateKeyImport = runImporter();
+  assert.equal(duplicateKeyImport.status, 1, duplicateKeyImport.output);
+  assert.match(duplicateKeyImport.output, /duplicate JSON object key\(s\): "title"/);
+  assert.match(duplicateKeyImport.output, /Failed: 1/);
+  rmSync(duplicateKeyFile, { force: true });
+  console.log("PASS: importer rejects duplicate JSON object keys before any recipe write.");
+
   await client.query(`
     CREATE FUNCTION reject_test_ingredient_item()
     RETURNS trigger
