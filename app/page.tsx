@@ -5,6 +5,7 @@ import HomeSearch from "./HomeSearch";
 import PublicHeader from "./components/PublicHeader";
 import PublicFooter from "./components/PublicFooter";
 import RecipeImage from "./components/RecipeImage";
+import { selectCanonicalRecipes } from "@/lib/canonical-recipes";
 
 export const dynamic = "force-dynamic";
 
@@ -16,20 +17,26 @@ export default async function Home() {
   });
 
   const latestRecipes = await prisma.recipe.findMany({
-    take: 6,
     include: { category: true },
     orderBy: { createdAt: "desc" },
   });
 
+  const canonicalFeaturedRecipes = selectCanonicalRecipes(featuredRecipes);
+  const canonicalLatestRecipes = selectCanonicalRecipes(latestRecipes).slice(0, 6);
+
   // If no recipes are explicitly featured, keep the homepage useful by
-  // presenting the latest published recipes instead of an empty carousel.
-  const homepageRecipes = featuredRecipes.length > 0 ? featuredRecipes : latestRecipes;
+  // presenting the latest canonical recipes instead of duplicate imports.
+  const homepageRecipes =
+    canonicalFeaturedRecipes.length > 0
+      ? canonicalFeaturedRecipes
+      : canonicalLatestRecipes;
 
   const searchRecipes = await prisma.recipe.findMany({
     select: {
       id: true,
       title: true,
       slug: true,
+      githubId: true,
       image: true,
       category: { select: { name: true } },
       ingredientSections: {
@@ -38,6 +45,8 @@ export default async function Home() {
     },
     orderBy: { title: "asc" },
   });
+
+  const canonicalSearchRecipes = selectCanonicalRecipes(searchRecipes);
 
   // Do not advertise categories that currently have no published recipes.
   const categories = await prisma.category.findMany({
@@ -62,7 +71,7 @@ export default async function Home() {
           </p>
           <div className="mt-6 sm:mt-8">
             <HomeSearch
-              recipes={searchRecipes.map((recipe) => ({
+              recipes={canonicalSearchRecipes.map((recipe) => ({
                 ...recipe,
                 ingredientSearchText: recipe.ingredientSections
                   .flatMap((section) => section.items.map((item) => item.text))
@@ -77,7 +86,7 @@ export default async function Home() {
         <div className="mb-7 flex items-end justify-between sm:mb-10">
           <div>
             <p className="text-xs font-bold uppercase tracking-widest text-orange-600 sm:text-sm">Our picks</p>
-            <h2 className="mt-1 text-3xl font-black tracking-[-0.04em] sm:mt-2 sm:text-4xl">{featuredRecipes.length > 0 ? "Featured Recipes" : "Latest Recipes"}</h2>
+            <h2 className="mt-1 text-3xl font-black tracking-[-0.04em] sm:mt-2 sm:text-4xl">{canonicalFeaturedRecipes.length > 0 ? "Featured Recipes" : "Latest Recipes"}</h2>
           </div>
           <Link href="/recipes" className="hidden font-semibold text-orange-600 transition hover:text-orange-700 sm:block">
             View all →
@@ -101,7 +110,7 @@ export default async function Home() {
         <div className="mt-10 sm:mt-16">
           <div className="mb-6 sm:mb-10">
             <p className="text-xs font-bold uppercase tracking-widest text-orange-600 sm:text-sm">Explore the collection</p>
-            <h2 className="mt-1 text-2xl font-bold tracking-tight sm:mt-2 sm:text-4xl">{featuredRecipes.length > 0 ? "More Featured Recipes" : "Explore Recipes"}</h2>
+            <h2 className="mt-1 text-2xl font-bold tracking-tight sm:mt-2 sm:text-4xl">{canonicalFeaturedRecipes.length > 0 ? "More Featured Recipes" : "Explore Recipes"}</h2>
           </div>
 
           {homepageRecipes.length === 0 ? (
@@ -139,9 +148,9 @@ export default async function Home() {
             </Link>
           </div>
 
-          {latestRecipes.length > 0 ? (
+          {canonicalLatestRecipes.length > 0 ? (
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {latestRecipes.map((recipe) => (
+              {canonicalLatestRecipes.map((recipe) => (
                 <Link
                   key={recipe.id}
                   href={`/recipes/${recipe.slug}`}
