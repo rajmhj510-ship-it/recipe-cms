@@ -187,6 +187,36 @@ assert.throws(
   "Empty instruction sections must not be normalized as valid content.",
 );
 
+assert.throws(
+  () => buildCookbookContentSyncPlan([{
+    ...database[0],
+    ingredientSections: [{ title: "Ingredients", items: ["1 cup flour"], note: "unexpected" }],
+  }], source),
+  /database ingredientSections.*unsupported property/,
+  "Unexpected database section properties must not be silently discarded.",
+);
+assert.throws(
+  () => buildCookbookContentSyncPlan([{
+    ...database[0],
+    ingredientSections: source[0].ingredients,
+  }], [{
+    ...source[0],
+    ingredients: [{ title: "Herbs", items: ["3 bunches parsley", "½ cup mint"], extra: true }],
+  }]),
+  /source ingredients.*unsupported property/,
+  "Unexpected source section properties must not be silently discarded.",
+);
+assert.throws(
+  () => buildCookbookContentSyncPlan([], [{ ...source[0], servings: 0 }]),
+  /Source recipe servings must be a positive integer/,
+  "A numeric zero serving count must not silently become an empty yield.",
+);
+assert.throws(
+  () => buildCookbookContentSyncPlan([], [{ ...source[0], servings: "0 servings" }]),
+  /Source recipe servings must be a positive integer/,
+  "A textual zero serving count must not be accepted as a valid numeric yield.",
+);
+
 
 const legacyCandidate = buildCookbookContentSyncPlan([{
   id: 902, githubId: null, title: "Tabouleh", slug: "tabouleh",
