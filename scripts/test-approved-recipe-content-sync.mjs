@@ -95,6 +95,30 @@ const scalarOnlyStatements = await runApplyEntry({
 assert.equal(scalarOnlyStatements.filter((sql) => sql.includes('UPDATE public."Recipe"')).length, 1);
 assert.match(scalarOnlyStatements[0], /"updatedAt" = NOW\(\)/);
 
+const exactSectionCalls = [];
+await applyEntry({
+  async query(sql, params = []) {
+    exactSectionCalls.push({ sql, params });
+    if (sql.includes("RETURNING id")) return { rows: [{ id: 101 }] };
+    return { rows: [] };
+  },
+}, {
+  databaseId: 10,
+  desired: {
+    ingredientSections: [{ title: " Dough ", items: [" 1 cup flour "] }],
+  },
+});
+assert.deepEqual(
+  exactSectionCalls.find((call) => call.sql.includes("INSERT INTO public.\\\"IngredientSection\\\"")).params,
+  [" Dough ", 0, 10],
+  "Approved section titles must be stored exactly as reviewed.",
+);
+assert.deepEqual(
+  exactSectionCalls.find((call) => call.sql.includes("INSERT INTO public.\\\"IngredientItem\\\"")).params,
+  [" 1 cup flour ", 0, 101],
+  "Approved ingredient text must be stored exactly as reviewed.",
+);
+
 assert.throws(
   () => validateSyncManifest({ ...baseManifest, approval: { status: "pending", approvedBy: "x", reason: "x" } }),
   /explicit approval/,
