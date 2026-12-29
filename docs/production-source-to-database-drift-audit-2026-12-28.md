@@ -813,3 +813,15 @@ The two quantity-verification holds are closed. All 151 records in the supplied 
 The full editorial-review export also contained source-content differences for 20 of those 27 recipes: 35 fields (11 descriptions, 11 ingredient sections and 13 instruction sections). Their decisions are documented in `docs/source-content-overlap-review-2026-12-29.md`. Key decisions include preferring the traditional Spanish flour-water-salt Churros source over production's egg-enriched choux-style adaptation; preferring the 600 g chicken quantity for Sweet and Sour Chicken; correcting the Masala Dosa fenugreek quantity from 2 tsp to ½ tsp; and retaining conservative refrigerated soaking guidance for Idli/Dosa batters. The Buff Mo:Mo source's 40-piece batch and 30 g approximate piece reference are retained provisionally; no per-piece quantity adjustment was made.
 
 This is only the source-content subset embedded in the editorial-review export. The complete plan summary reports 201 source-content recipes / 295 field differences (82 instructions, 130 descriptions, 70 ingredients, 13 titles). The other 181 source-content recipes still require their exact before/after records; this track is not complete. No recipe JSON or production data was changed.
+
+
+## Current review-track reconciliation — 2026-12-29
+
+**This addendum supersedes the earlier “remaining work” and “not complete” statements above.** Those paragraphs accurately record the state at their original dates but are historical snapshots, not current blockers.
+
+- **Source content:** complete. All 201 affected recipes and all 295 field differences (82 instructions, 130 descriptions, 70 ingredient sections and 13 titles) have explicit dispositions in `docs/source-content-overlap-review-2026-12-29.md`; completion merged in PR #261.
+- **Yield:** complete. All 151 affected recipes and all 290 numeric-serving/yield-label field differences have dispositions in `docs/yield-review-ledger-2026-12-29.md`. The two quantity-verification holds (IDs 524 and 921) are closed.
+- **Editorial guidance:** complete. All 27 affected recipes and all 30 chef-tip/serving-suggestion field differences have explicit dispositions in this document.
+- **Combined reconciliation:** all 615 differences across the 271 changed production recipes are classified and reviewed. The recipe counts overlap across the three ownership tracks and must not be summed.
+
+These completions are editorial approvals of the preferred canonical values, not production-write approvals. Production remains unchanged. Any synchronization requires a fresh exact-ID read-only plan, complete before/after inspection, a new guarded manifest, and separate explicit approval for the exact production operation. No production SQL write, importer, migration, asset mutation or deployment is authorized by this addendum.
