@@ -1,5 +1,10 @@
 import assert from "node:assert/strict";
 import { applyEntry, hasSectionOnlyChanges, validateSyncManifest } from "./apply-approved-recipe-content-sync.mjs";
+import { findDuplicateJsonKeys } from "./json-duplicate-keys.mjs";
+
+assert.deepEqual(findDuplicateJsonKeys('{"title":"A","title":"B"}'), [{ key: "title", line: 1 }]);
+assert.deepEqual(findDuplicateJsonKeys('{"outer":{"name":"A","\\u006eame":"B"}}'), [{ key: "name", line: 1 }]);
+assert.deepEqual(findDuplicateJsonKeys('{"title":"A","description":"B"}'), []);
 
 const baseEntry = {
   databaseId: 10,
