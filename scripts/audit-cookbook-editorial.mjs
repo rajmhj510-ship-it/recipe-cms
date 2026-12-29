@@ -155,7 +155,7 @@ console.log(`Non-Nepali recipes with serving guidance: ${servingSuggestionsCompl
 console.log(`Non-Nepali recipes with chef tips: ${chefTipsComplete}/${nonNepaliRecipeCount}.`);
 
 if (requiredSectionErrors.length) {
-  console.error(`\\nRequired editorial sections missing (${requiredSectionErrors.length}):`);
+  console.error(`\\nRequired editorial/data integrity checks failed (${requiredSectionErrors.length}):`);
   for (const error of requiredSectionErrors) console.error(`- ${error}`);
   process.exitCode = 1;
 }
