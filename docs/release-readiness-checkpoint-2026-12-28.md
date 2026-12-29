@@ -87,3 +87,7 @@ This closes the editorial decision gate, not the production synchronization gate
 ### Live production identity recheck (2026-12-29)
 
 A fresh read-only SELECT on Neon production main confirms 365 recipe rows, 365 non-null and distinct source IDs, zero null IDs, zero blank titles and zero blank image references. The full field-level source comparison remains the 2026-12-29 365-row audit (271 changed recipes, 94 unchanged, 615 field differences); no recipe content was written. This fresh aggregate does not replace or expand the field-level comparison.
+
+### Live Vercel production alias recheck (2026-12-29)
+
+A fresh read-only Vercel lookup confirms `rcms26.vercel.app` still maps to READY deployment `dpl_EDowJjfv4tnc8UG2nvA8zJJ9qiH9`, built from old source commit `a0998a93af6094f800e05f20ca92aa75adace699`. The latest GitHub `main` documentation checkpoint is not deployed, and the application code at `512478c` has not been deployed. No deployment, promotion, alias movement, or production database operation was performed.
