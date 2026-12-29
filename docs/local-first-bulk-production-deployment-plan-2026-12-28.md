@@ -6,6 +6,8 @@ Local checkout: `~/Projects/recipe-cms`
 Vercel team: `recipe-cms`; linked project: `recipes`  
 Production alias: `https://rcms26.vercel.app` (currently on older READY deployment `dpl_EDowJjfv4tnc8UG2nvA8zJJ9qiH9`, commit `a0998a93af6094f800e05f20ca92aa75adace699`)
 
+> **Current-vs-historical note:** The 2026-12-29 source/CI checkpoint and full 365-record comparison near the top of this plan are current. Later sections preserve earlier 2026-12-28 snapshots, partial sync-plan results and deployment-quota history; treat those as historical context, not the current change counts or release state.
+
 ## Non-negotiable deployment rule
 
 Do not create preview or production deployments from individual GitHub commits during the catalogue audit. Do not call Vercel deployment APIs as a substitute for local validation. The complete, tested source must first be pulled into the user's local checkout, validated there, and deployed once as a consolidated production build.
