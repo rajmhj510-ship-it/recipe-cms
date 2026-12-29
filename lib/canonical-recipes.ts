@@ -7,7 +7,7 @@ export type RecipeIdentity = {
 export function normalizeRecipeTitle(title: string): string {
   return title
     .normalize("NFKD")
-    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/\p{M}/gu, "")
     .toLowerCase()
     .trim()
     .replace(/['’]/g, "")
