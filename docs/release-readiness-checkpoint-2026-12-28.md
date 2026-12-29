@@ -132,3 +132,8 @@ The user supplied the exact local dry-run plan records for all 27 recipes classi
 ### Production yield representation inventory (2026-12-29)
 
 A fresh read-only aggregate SELECT against the 365 production Recipe rows found 69 rows with numeric `servings` only and 296 rows with descriptive `yieldLabel` only; none populate both or neither. This is not the source comparison. The reproduced local plan still reports 151 recipes / 290 yield-field differences (142 servings and 148 yield labels, with overlap). The yield-review track must preserve pieces, rolls, loaves, weights, volumes and batch yields rather than converting them indiscriminately into person servings. No production values were changed.
+
+
+### Yield-review pass — 151 recipes (2026-12-29)
+
+The complete user-supplied 151-recipe yield export has been examined and dispositions recorded in `docs/yield-review-ledger-2026-12-29.md`. It separates 112 representation-only matches, 8 range differences, 3 numeric count disagreements, 19 descriptive-yield-to-numeric mismatches, and 9 label-only differences. Piece/roll/flatbread/batch counts are not person servings. Conservative source counts were preferred for Chicken Kabsa (6), Kofta (3), and Buff Steamed Mo:Mo (4). ID 524 and ID 921 remain held for source-quantity verification, and UI behavior for dual servings/yieldLabel needs checking. This closes the review of the supplied export, not production synchronization. No production writes, recipe JSON edits, imports, migrations, image changes or deployments were performed.
