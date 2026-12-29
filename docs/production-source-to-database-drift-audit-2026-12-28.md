@@ -724,3 +724,44 @@ These recipe counts are intentionally non-additive: one recipe may have differen
 This is a classification of the plan, not an approval of source values for production. The 295 source-content differences still require source-to-source editorial review before any database manifest is approved. The 290 yield differences require unit-aware review that preserves batch, piece, roll, loaf, and person-serving distinctions; no numerical servings should be inferred merely to normalize formatting. The 30 editorial differences require a separate review of practical serving suggestions and chef tips. Existing cuisine yield reviews and catalogue-wide completeness audits do not, by themselves, prove that every current production value is ready to replace.
 
 No production writes, migrations, asset changes, or deployments were performed as part of this classification.
+
+
+## Editorial-review reconciliation — 27 recipes / 30 fields (2026-12-29)
+
+The user supplied the full output of the local read-only sync plan, including the exact current production values and GitHub source values for all records classified as `editorial-review`. The 27 recipes contain 22 chef-tip differences and 8 serving-suggestion differences. The following dispositions are editorial decisions for the canonical source-to-production review; they do not authorize a production write.
+
+| Source ID | Recipe | Editorial disposition |
+|---:|---|---|
+| 118 | Mandi – Spiced Rice with Meat | Prefer the stricter charcoal warning: outdoor use only, away from buildings/openings; never burn charcoal indoors or in enclosed/partly enclosed spaces, even with ventilation. Indoor alternative: omit charcoal and use smoked paprika. |
+| 210 | Spring Rolls | Prefer the source tip that store-bought wrappers give the thinnest, crispest skin; retain the existing no-overfilling and serving tips. Do not prescribe double-frying as a requirement. |
+| 215 | Sweet and Sour Chicken | Retain the thigh, vegetable-texture and sauce-balance tips; remove the blanket double-frying tip. |
+| 221 | Sichuan Sour-Spicy Potato Strips | Use Sichuan-specific serving suggestions (rice, tofu, mapo-style dishes and other Sichuan mains), not Indo-Chinese pairings. |
+| 234 | Chinese Cucumber Salad | Keep the existing substantive tips and food-temperature/time guidance; the only difference is trailing whitespace. Normalize whitespace only. |
+| 244 | Homemade Chinese Noodles with Stir-Fried Vegetables | Qualify the wok-hei claim: a home stove can give a lightly seared wok aroma but may not reproduce the intense wok hei of a powerful restaurant burner. |
+| 427 | Chicken Shorba | Correct the two “sorba” misspellings to “shorba”; retain the other cooking tips. |
+| 463 | Jodhpuri Mirchi Vada | Prefer the source wording that large mild thick-walled green chilies are suitable and Bhavnagri/banana peppers are practical substitutes; retain the remaining filling, batter and frying advice. |
+| 464 | Coconut Chutney | Replace the universal regional-oil claim with the source's inclusive options: coconut, sesame/gingelly, groundnut or neutral vegetable oil, depending on household/regional preference. Retain prompt refrigeration guidance. |
+| 465 | Poriyal | Prefer coconut or sesame/gingelly oil for traditional aroma while allowing neutral vegetable oil; do not claim one oil is universally authentic. |
+| 473 | Aloo Dum | Retain the existing explicitly Bengali-style luchi/kachori/paratha pairing; the source's generic puri/paratha alternative is less regionally informative. Keep the rice pairing. |
+| 493 | Pork Vindaloo | Prefer Goan toddy/palm vinegar for regional character; white wine vinegar is a practical substitute. Retain the remaining meat, oil-separation and make-ahead tips. |
+| 498 | Kashmiri Rogan Josh (Pandit Style) | Retain the existing light-garnish/no-heavy-cream note as useful recipe-specific guidance; its omission from the source is not a reason to discard it. |
+| 500 | Ragi Mudde | Prefer the Karnataka-specific saaru/bassaru accompaniment, with sambar or another spicy curry as an alternative; retain optional ghee. |
+| 501 | Idli | Retain existing technique tips and add conservative fermented-batter handling: clean equipment and potable water, prompt refrigeration at 4°C or below when not cooking soon, and discard mouldy or spoiled-smelling batter. Do not publish an unsupported fixed 5–7-day shelf life. |
+| 503 | Goan Sannas | Prefer Goan parboiled red ukda rice wording and the broader Goan curry pairings (sorpotel, xacuti, chicken or seafood curry); retain the food-grade toddy/yeast safety note. |
+| 505 | Masala Dosa | Retain the current technique tips and add conservative clean-water/equipment and prompt refrigerated-batter handling; do not publish an unsupported fixed 5–7-day shelf life. |
+| 506 | Dosa | Same fermented-batter handling disposition as Idli and Masala Dosa; preserve the existing heat-control and tawa guidance. |
+| 515 | Kashmiri Pulao | Clarify pineapple as an optional restaurant-style variation; keep pomegranate and apple raw for freshness and allow omission of pineapple for a restrained garnish. |
+| 518 | Plain Rice | Prefer the stricter cooked-rice guidance: cool rapidly in a shallow container, refrigerate within 1 hour at 4°C or below, use within 24 hours, reheat only once until steaming hot, and do not leave at room temperature. |
+| 520 | South Indian Coconut-Based Gravy | Keep coconut oil as the pronounced coastal-style aroma, while allowing gingelly or neutral oil in other regional variations. |
+| 526 | Coconut-Based Gravy (Thengai Kuzhambu Style) | Replace the universal “most authentic” coconut-oil claim with coconut, sesame/gingelly or neutral oil according to regional style and preferred flavor. |
+| 701 | Jhol Mo:Mo (Soup Mo:Mo) | Include the explicit reference of 10 regular-size momos per person; retain timur-chilli achar and fresh green chilli as optional heat accompaniments. The source batch reference is 40 momos / 4 servings. |
+| 702 | Buff Steamed Mo:Mo | Include the explicit reference of 10 regular-size momos per person and approximately 30 g assembled weight; source batch reference is about 40 momos / 4 servings. Retain safe ground-buff cooking guidance. |
+| 707 | Jeri | Prefer the connected, compact-coil piping guidance over a fixed flower-shaped pattern; retain fermentation, 165–170°C frying and brief syrup-soaking guidance. |
+| 708 | Mustang Aloo (Thakali Ghee & Jimbu Potatoes) | Add the explicit side-dish yield reference: 800 g raw potatoes, about 4 portions at approximately 200 g raw potato per person. Use “timur” spelling. |
+| 2001 | Churros | Retain the already-selected traditional Spanish flour-water-salt source recipe and its source-aligned tips; production's egg-enriched/choux-style tips are a different adaptation and are not canonical for this ID. Do not create a duplicate recipe. |
+
+### Review safeguards and remaining work
+
+The table resolves the editorial direction for all 30 classified field differences. Where existing production wording is more regionally specific or more useful (Aloo Dum and Rogan Josh), retain it rather than replacing it merely because the source omits it. Where the source makes a safety claim, use conservative wording and avoid unsupported storage-life guarantees. The idli/dosa batter notes above deliberately do not adopt a fixed 5–7-day shelf-life claim without a separately validated food-safety source.
+
+This review does not itself alter the GitHub recipe JSON, production rows, recipe indexes or images. Before any content sync, regenerate the complete read-only plan, review all current before/after values and create a fresh exact guarded manifest. Production writes, migrations, imports, asset changes and deployments remain unperformed and separately gated.
