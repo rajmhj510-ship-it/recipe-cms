@@ -41,10 +41,10 @@ The detailed comparison is maintained in [the production source-to-database drif
 - A fresh full source-to-production content comparison was completed read-only on 2026-12-29 across all 365 recipe JSONs and production rows: 271 matched recipes have at least one field difference, 94 are unchanged, and 615 field-level differences were counted (13 title, 130 description, 70 ingredients, 82 instructions, 8 serving suggestions, 22 chef tips, 142 numeric servings and 148 yield labels; category differences 0). No approved manifest exists and no production content was changed.
 - A fresh subset review found nine Indian production rows with 19 field-level source differences.
 - The earlier index comparison identified 13 title differences, 130 description differences, seven combined-time differences, and 39 semantically meaningful yield differences (112 additional raw yield differences were representation-only).
-- Ingredient and instruction section parity still needs to be included in the regenerated full plan.
+- The 2026-12-29 full comparison includes ordered ingredient sections/items and instruction sections/steps; the current sync-plan implementation compares these structures by exact `githubId`.
 - Plain Rice (source ID 518 / production row 676) has a food-safety wording discrepancy: source guidance is more specific about rapid cooling, refrigeration within one hour at 4°C or below, use within 24 hours and reheating once. This is documented for review, not written to production.
-- Kadai Mushroom (source ID 527 / production row 645) has materially different but individually coherent cooking methods. Do not automatically overwrite either version.
-- Churros (source ID 2001 / production row 776) has distinct dough-method variants. It remains excluded from automatic synchronization until the editorial identity decision is resolved.
+- Kadai Mushroom (source ID 527 / production row 645): the canonical source decision is resolved in favor of the current GitHub source method. Production remains different; any update still requires an exact guarded manifest and explicit operation approval.
+- Churros (source ID 2001 / production row 776): the canonical source decision is resolved in favor of the current traditional Spanish flour-water-salt recipe. Production remains a distinct egg-enriched adaptation; any update still requires an exact guarded manifest and explicit operation approval.
 - Other candidate differences include Nepali Buff Steamed Mo:Mo yield (source supports four servings, production currently says six), Newari Bara/Jeri timing context, and multiple unit-preservation differences where piece/flatbread/item counts must not be converted into serving counts.
 
 No production recipe row has been synchronized. The guarded manifest runner is infrastructure only; there is no approved production manifest.
@@ -61,7 +61,7 @@ No production recipe row has been synchronized. The guarded manifest runner is i
 ## Remaining release gates
 
 1. After pulling current `main`, rerun the read-only source-to-production plan locally using `npm run cookbook:sync-plan -- --json` to reproduce the 2026-12-29 comparison from the checkout and review the exact proposed before/after values for scalar fields, ingredient sections and instruction sections. This is a verification step, not authorization to apply.
-2. Resolve the Kadai Mushroom method divergence and Churros variant/identity decision before preparing any production content manifest.
+2. The Kadai Mushroom and Churros canonical-source decisions are complete. Review their exact current production before/after values as part of the fresh manifest; do not reopen the editorial hold unless new evidence emerges.
 3. Review all candidate source/production content differences and prepare an exact guarded manifest only for changes that are editorially approved. Any production content write requires the user's explicit approval of that exact operation.
 4. Pull current `main` into `~/Projects/recipe-cms` and run the local validation sequence in [the local-first deployment plan](local-first-bulk-production-deployment-plan-2026-12-28.md). Do not claim local validation until the user reports its result.
 5. After local validation, obtain the user's explicit authorization before the single consolidated Vercel production deployment. Git-triggered deployments remain disabled.
