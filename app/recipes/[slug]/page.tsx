@@ -10,6 +10,7 @@ import PublicHeader from "../../components/PublicHeader";
 import PublicFooter from "../../components/PublicFooter";
 import RecipeImage from "../../components/RecipeImage";
 import { resolveRecipeImageUrl } from "../../../lib/recipe-image-url";
+import { selectCanonicalRecipes } from "@/lib/canonical-recipes";
 
 type RecipePageProps = {
   params: Promise<{ slug: string }>;
@@ -80,13 +81,14 @@ export default async function RecipePage({ params }: RecipePageProps) {
     // of leaving a valid recipe title at a 404 URL.
     const candidates = await prisma.recipe.findMany({
       select: { title: true, slug: true, githubId: true, createdAt: true },
+      orderBy: { createdAt: "desc" },
     });
     const matches = candidates.filter(
       (candidate) => normalizeRecipeSlug(candidate.title) === slug,
     );
     const canonical =
       matches.find((candidate) => candidate.githubId !== null) ??
-      matches.sort((a, b) => a.createdAt.getTime() - b.createdAt.getTime())[0];
+      matches[0];
 
     if (canonical) redirect(`/recipes/${canonical.slug}`);
     notFound();
@@ -98,7 +100,7 @@ export default async function RecipePage({ params }: RecipePageProps) {
     const siblings = await prisma.recipe.findMany({
       where: { title: { equals: recipe.title, mode: "insensitive" } },
       select: { slug: true, githubId: true, createdAt: true },
-      orderBy: { createdAt: "asc" },
+      orderBy: { createdAt: "desc" },
     });
     const canonical =
       siblings.find((sibling) => sibling.githubId !== null) ?? siblings[0];
@@ -108,15 +110,22 @@ export default async function RecipePage({ params }: RecipePageProps) {
     }
   }
 
-  const relatedRecipes = await prisma.recipe.findMany({
+  const relatedRecipeRows = await prisma.recipe.findMany({
     where: {
       slug: { not: recipe.slug },
       ...(recipe.categoryId ? { categoryId: recipe.categoryId } : {}),
     },
-    select: { slug: true, title: true, image: true, description: true },
+    select: {
+      slug: true,
+      title: true,
+      githubId: true,
+      createdAt: true,
+      image: true,
+      description: true,
+    },
     orderBy: { createdAt: "desc" },
-    take: 4,
   });
+  const relatedRecipes = selectCanonicalRecipes(relatedRecipeRows).slice(0, 4);
 
   const totalTime =
     recipe.prepTime !== null && recipe.cookTime !== null
