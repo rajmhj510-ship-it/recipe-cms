@@ -1,6 +1,6 @@
 # Production source-to-database drift audit
 
-Audit date: 2026-12-28  
+Audit date: 2026-12-29 (includes a 2026-12-29 read-only recheck)  
 Repository: `rajmhj510-ship-it/recipe-cms`  
 Production database: Neon project `recipe-cms`, default production branch `main`  
 Source: current GitHub `main`, all 15 cuisine index JSON files
@@ -37,11 +37,13 @@ The following counts compare the current 365 source-index records with productio
 | --- | ---: | --- |
 | Title | 13 | Exact text differences listed below. |
 | Description | 130 | Source descriptions differ; inspect before any update. |
-| Combined time label | 4 | Differences listed below; some include meaningful fermentation/soaking or active-time detail. |
+| Combined time label | 7 | Current source-index differences listed below; several include material fermentation/soaking or active-time context. |
 | Difficulty | 0 | All values match. |
 | Category | 0 | All values match. |
 | Yield/serving fields (raw parsed comparison) | 151 | 39 meaningfully different; 112 representation-only differences. |
-| Image path | 12 | All 12 alternate paths resolve to byte-identical image content. |
+| Image path | 12 | All 12 alternate file-path pairs resolve to byte-identical image content. |
+
+Raw image-path strings differ in 24 records: 12 are URL-encoding-only differences; the remaining 12 use alternate paths whose Git blob SHAs were checked and found byte-identical. No image replacement is indicated.
 
 ### Thirteen title differences
 
@@ -63,16 +65,19 @@ The following counts compare the current 365 source-index records with productio
 
 These are source/database differences, not an automatic instruction to rename production titles. Some are editorial clarifications that distinguish a home variation from a traditional dish; review the public title, canonical slug, and any metadata references before deciding whether to synchronize them.
 
-### Four combined-time differences
+### Seven combined-time differences
 
 | DB row | Source ID | Recipe | Production time | Current source time |
 | ---: | ---: | --- | --- | --- |
+| 443 | 110 | Khubz (Arabic Flatbread) | 1 hr 30 min | About 1 hr 45 min–2 hr 15 min |
+| 447 | 116 | Maklouba (Upside-Down Rice with Meat & Vegetables) | 2 hr 30 min | About 2 hr 30 min with lamb or 1 hr 45 min with chicken |
+| 449 | 117 | Mansaf – Lamb with Jameed Yogurt Sauce | 2 hr 30 min | About 2 hr 30 min, plus overnight soaking if using dried jameed |
 | 465 | 247 | Chinese Chicken Salad with Sesame Dressing | 35 min | 35 min active, plus chilling if serving cold |
 | 592 | 477 | Aloo Gobi | 35 min | About 45 min (about 35 min if the vegetables are parboiled) |
 | 769 | 707 | Jeri | 12–16 hr fermentation, plus preparation and cooking | About 8–12 hr fermentation at 22–26°C, plus preparation and frying |
 | 766 | 710 | Newari Bara (Wo) | About 1 hr 30 min, including 1 hr resting | About 7–9 hr, including 6–8 hr soaking and 30–60 min resting |
 
-The Jeri and Bara differences materially affect planning time. The source labels include fermentation/soaking detail that is not present in the production labels.
+The Jeri and Bara differences materially affect planning time. Khubz, Maklouba and Mansaf also have source labels that better preserve preparation or meat-dependent context. The source labels include fermentation/soaking detail that is not present in several production labels.
 
 ## Nepali recipe-JSON inspection batch
 
