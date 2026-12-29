@@ -1,11 +1,17 @@
 # Recipe CMS release-readiness checkpoint
 
-Date: 2026-12-28  
+Date: 2026-12-29  
 Repository: `rajmhj510-ship-it/recipe-cms`  
 Branch: `main`  
-Latest application commit validated by CI: `a0477aa999b784fa02cc011a390862954d207084`. Subsequent commits in this checkpoint update documentation only.
+Latest application commit validated by CI: `dc30b69d1e178fafdd4a7381b8478fc93c8b470e`.
 
 ## Current validation status
+
+- Current `main` application commit: `dc30b69d1e178fafdd4a7381b8478fc93c8b470e` (`fix: exclude empty categories from sitemap`). Full quality workflow [#3560](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52465183367) completed successfully on 2026-12-29: 42/42 steps passed, including lint, typecheck, Prisma client, image manifest, cookbook audits and production build.
+- CI maintenance commit `280fa2d77726f71777253c4bb230dffda37578ce` updated checkout to `actions/checkout@v7.0.1` and setup-node to `actions/setup-node@v7.2.0`; workflow [#3559](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52464847564) passed.
+- Sitemap now excludes categories with no associated recipes, keeping category sitemap URLs aligned with populated public category filters.
+- `main` remains unprotected (`protected: false`); no repository rulesets are configured. Current GitHub connection cannot administer branch protection.
+- No production database writes, imports, migrations, recipe image deletions/replacements, or Vercel deployment were performed during this continuation.
 
 - Latest full GitHub quality workflow: [Project quality checks #3511](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52271639915), run ID `52271639915`, completed successfully for commit `a0477aa999b784fa02cc011a390862954d207084`.
 - Newer full GitHub quality workflow: [Project quality checks #3512](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52272972841), run ID `52272972841`, completed successfully for test commit `3af53f7f44ee4a8088c2620fd4d21b7e131e71ae`. It adds regression coverage ensuring `15 pieces` and `3–4 servings` remain explicit yield labels while `4 servings` normalizes to numeric 4.
