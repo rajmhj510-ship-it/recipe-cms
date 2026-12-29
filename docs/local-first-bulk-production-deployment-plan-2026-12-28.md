@@ -28,6 +28,8 @@ This supersedes earlier deployment notes that suggested retrying a Vercel deploy
 - The guarded manifest-driven sync runner exists and is tested, but no production manifest has been approved or applied. Production import remains disabled.
 - See [the current release-readiness checkpoint](release-readiness-checkpoint-2026-12-28.md) and [the detailed source-to-database drift audit](production-source-to-database-drift-audit-2026-12-28.md) for the authoritative outstanding gates.
 
+- After the local build and validation at `f4406a1`, the user pulled the two documentation-only commits and confirmed local `main` is clean and synchronized at `63661101a8e1808a36cfb183d8ee17fd59883600` (`git status -sb`: `## main...origin/main`). Application source is unchanged by those two commits; no new build was run after the documentation-only pull.
+
 ## Full read-only production content comparison
 
 A fresh full comparison was completed on 2026-12-29 by reading all current source JSON files from GitHub `main` and querying the matching production rows through the connected Neon read-only interface. It reproduced the field mapping and normalization in `lib/cookbook-content-sync-plan.mjs`; the complete results are summarized in the drift audit. After the current `main` has been pulled into the local checkout, rerun the command below to reproduce the plan from local files and the intended production database connection. The script prefers `DATABASE_URL_UNPOOLED` and executes its query inside an explicit `BEGIN READ ONLY` transaction. Do not paste or print the connection string.
