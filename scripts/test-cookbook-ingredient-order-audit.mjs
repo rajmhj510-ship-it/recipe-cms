@@ -14,6 +14,8 @@ try {
     ingredients: [{ title: "Base", items: [
       "Vegetable oil 2 tbsp", "salt, to taste", "1 tsp cumin seeds",
       "Fresh coriander leaves, for garnish", "Chicken 500 g",
+      "325 ml (1 ⅓ cups) warm water", "1 tsp cornflour mixed with 1 tbsp water",
+      "About 4 cups neutral oil, or enough for deep-frying",
     ] }],
   }));
   const before = fs.readFileSync(fixture, "utf8");
@@ -21,14 +23,17 @@ try {
     cwd: process.cwd(), env: { ...process.env, COOKBOOK_DATA_DIR: tempRoot }, encoding: "utf8",
   });
   assert.equal(result.status, 0, result.stderr || result.stdout);
-  assert.match(result.stdout, /reviewed 1 recipes and 5 ingredient entries/);
+  assert.match(result.stdout, /reviewed 1 recipes and 8 ingredient entries/);
   assert.match(result.stdout, /Potential name-first quantity entries for manual review: 2/);
   assert.match(result.stdout, /Vegetable oil 2 tbsp/);
   assert.match(result.stdout, /Chicken 500 g/);
-  assert.doesNotMatch(result.stdout, /salt, to taste/);
-  assert.doesNotMatch(result.stdout, /1 tsp cumin seeds/);
+  for (const expectedNotToFlag of [
+    "salt, to taste", "1 tsp cumin seeds", "Fresh coriander leaves, for garnish",
+    "325 ml (1 ⅓ cups) warm water", "1 tsp cornflour mixed with 1 tbsp water",
+    "About 4 cups neutral oil, or enough for deep-frying",
+  ]) assert.doesNotMatch(result.stdout, new RegExp(expectedNotToFlag.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
   assert.equal(fs.readFileSync(fixture, "utf8"), before, "audit must not modify recipe data");
-  console.log("Ingredient-order audit flags likely name-first quantity entries and leaves recipe files unchanged.");
+  console.log("Ingredient-order audit flags trailing name-first quantities, ignores quantity-first/compound measurements, and leaves recipe files unchanged.");
 } finally {
   fs.rmSync(tempRoot, { recursive: true, force: true });
 }
