@@ -8,7 +8,7 @@ let ingredientCount = 0;
 
 // Conservative pattern: quantity must follow the ingredient name and end the entry.
 // Quantity-first lines can contain secondary measurements near the end; exclude them.
-const leadingQuantity = /^(?:about\\s+)?(?:\\d|[¼½¾⅓⅔⅛⅜⅝])/iu;
+const leadingQuantity = /^(?:about\s+)?(?:\d|[¼½¾⅓⅔⅛⅜⅝])/iu;
 const trailingQuantity = /^.{2,90}?\s+(?:\d+(?:[.,]\d+)?|\d+\s*[-–]\s*\d+|\d+\s*\/\s*\d+|[¼½¾⅓⅔⅛⅜⅝])\s*(?:kg|g|mg|lb|lbs|oz|ml|l|lit(?:er|re)s?|tbsp|tsp|tablespoons?|teaspoons?|cups?|cloves?|pieces?|slices?|bunch(?:es)?|sprigs?|stalks?|cans?|packets?|pinches?)(?:\s*[.!])?$/iu;
 
 function walk(directory) {
