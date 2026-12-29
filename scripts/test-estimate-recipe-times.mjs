@@ -293,6 +293,17 @@ function run(args = []) {
 }
 
 try {
+  const duplicateKeyFile = path.join(data, "duplicate-key.json");
+  writeFileSync(
+    duplicateKeyFile,
+    '{"title":"Ambiguous fixture","title":"Shadowed title","ingredients":[{"items":["1 test ingredient"]}],"instruction":[{"title":"Method","steps":["Cook for 5 minutes."]}]}',
+  );
+  const duplicateKeyRun = run();
+  assert.equal(duplicateKeyRun.status, 1, duplicateKeyRun.stderr || duplicateKeyRun.stdout);
+  assert.match(duplicateKeyRun.stderr + duplicateKeyRun.stdout, /duplicate JSON object key/);
+  rmSync(duplicateKeyFile, { force: true });
+  console.log("PASS: time estimator rejects duplicate JSON object keys.");
+
   const dryRun = run();
   assert.equal(dryRun.status, 0, dryRun.stderr);
   assert.match(dryRun.stdout, /Recipes updated: \d+ \(dry run/);
