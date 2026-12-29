@@ -50,7 +50,7 @@ for (const file of walk(dataRoot)) {
     }
     recipe = JSON.parse(source);
   } catch (error) {
-    warnings.push(`${path.relative(process.cwd(), file)}: invalid or ambiguous JSON (${error.message})`);
+    requiredSectionErrors.push(`${path.relative(process.cwd(), file)}: invalid or ambiguous JSON (${error.message})`);
     continue;
   }
   if (!recipe || Array.isArray(recipe) || typeof recipe !== "object") continue;
