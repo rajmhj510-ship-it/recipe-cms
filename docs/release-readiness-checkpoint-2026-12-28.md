@@ -117,3 +117,8 @@ This closes the local read-only plan reproduction gate. It does not create or ap
 - The subsequent `git status -sb` output was `## main...origin/main`, confirming the local `main` branch is clean and synchronized with `origin/main` at that point.
 - The local read-only sync-plan reproduction was run against the same recipe source tree and returned the previously documented 365/365 exact matches, 271 changed and 94 unchanged recipes, 615 field differences, and zero identity gaps/conflicts. This is a repeatability check; it is not a production write approval.
 - The application tree remains the one already covered by successful CI workflow #3583 and the user's reported local build. The latest pull was documentation-only, so it did not invalidate those application checks. No production content, schema, assets, or Vercel deployment were changed.
+
+
+### Full sync-plan ownership classification (2026-12-29)
+
+The user's local summary of the `ownership` field independently classifies the reproduced 615 differences: `source-content` = 295 differences across 201 recipes (82 instructions, 130 descriptions, 70 ingredients, 13 titles); `yield-review` = 290 differences across 151 recipes (142 numeric servings, 148 yield labels); `editorial-review` = 30 differences across 27 recipes (22 chef tips, 8 serving suggestions). The recipe counts overlap and must not be summed. All 615 field differences are classified. This does not approve any production update: source content, unit-aware yields, and editorial guidance remain separate review tracks. Existing cookbook completeness and cuisine yield audits are not a substitute for this source-to-production reconciliation. No production write, migration, asset change, or deployment occurred.
