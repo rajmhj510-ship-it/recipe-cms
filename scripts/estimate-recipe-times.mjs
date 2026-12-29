@@ -1,6 +1,7 @@
 import fs from "node:fs";
 // Generated durations remain estimates; refresh removes unsupported inferred fields.
 import path from "node:path";
+import { findDuplicateJsonKeys } from "./json-duplicate-keys.mjs";
 const root=path.resolve(process.env.COOKBOOK_DATA_DIR??"content/cookbook/data");
 const write=process.argv.includes("--write");
 const refreshEstimates=process.argv.includes("--refresh-estimates");
@@ -124,7 +125,7 @@ let scanned=0,updated=0,refreshed=0,unsupportedRemoved=0,skipped=0,withoutReliab
 const changes=[];
 for(const file of collectJson(root)){
  let recipe;
- try{recipe=JSON.parse(fs.readFileSync(file,"utf8"));}catch{skipped++;continue;}
+ try{const source=fs.readFileSync(file,"utf8");const duplicates=findDuplicateJsonKeys(source);if(duplicates.length)throw new Error(file+": duplicate JSON object key(s): "+duplicates.map(({key,line})=>`"${key}" at line ${line}`).join(", "));recipe=JSON.parse(source);}catch(error){if(error.message.includes("duplicate JSON object key"))throw error;skipped++;continue;}
  if(!recipe||Array.isArray(recipe)||typeof recipe!=="object"||typeof recipe.title!=="string"||!recipe.title.trim()||!Array.isArray(recipe.instruction)){skipped++;continue;}
  scanned++;
  const values=estimate(recipe);
