@@ -10,9 +10,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         slug: true,
         githubId: true,
         updatedAt: true,
+        id: true,
       },
       // Match the public listing's canonical selection order.
-      orderBy: { createdAt: "desc" },
+      orderBy: [{ createdAt: "desc" }, { id: "asc" }],
     }),
     prisma.category.findMany({
       // Keep sitemap category URLs aligned with the public category filters.
