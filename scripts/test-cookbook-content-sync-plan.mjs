@@ -146,8 +146,16 @@ assert.throws(
     ...database[0],
     ingredientSections: null,
   }], source),
-  /database ingredientSections must be an array/,
+  /database ingredientSections must be a non-empty array/,
   "Missing database sections must not be treated as an empty list.",
+);
+assert.throws(
+  () => buildCookbookContentSyncPlan([{
+    ...database[0],
+    ingredientSections: [],
+  }], source),
+  /database ingredientSections must be a non-empty array/,
+  "Missing all database ingredient sections must not be treated as valid content.",
 );
 assert.throws(
   () => buildCookbookContentSyncPlan([{
