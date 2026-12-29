@@ -9,9 +9,7 @@ export default async function FavoritesPage() {
     include: {
       category: true,
     },
-    orderBy: {
-      createdAt: "desc",
-    },
+    orderBy: [{ createdAt: "desc" }, { id: "asc" }],
   });
   const recipes = selectCanonicalRecipes(allRecipes).filter(
     (recipe) => recipe.favorite,
