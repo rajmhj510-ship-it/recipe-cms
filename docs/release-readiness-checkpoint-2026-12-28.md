@@ -147,3 +147,8 @@ Recipe detail rendering prioritizes `yieldLabel` over numeric `servings`; the ad
 ### Yield review fully dispositioned
 
 The remaining source-quantity checks are closed: Mushroom Masala with Matar (ID 524) is a 3–4-serving batch from 200 g mushrooms and ½ cup peas; Italian Herb Seasoning (ID 921) is about 1 cup based on the listed dried-herb blend. All 151 records in the supplied yield export now have a disposition. The remaining gate is procedural: regenerate the current full dry-run and prepare an exact guarded before/after manifest before any proposed production synchronization. No production content has been written.
+
+
+### Source-content overlap review (partial)
+
+Source-content differences were reviewed for the 20 recipes that also appeared in the editorial-review export (35 fields). The decisions are in `docs/source-content-overlap-review-2026-12-29.md`. The complete plan summary reports 201 source-content recipes / 295 field differences, so 181 recipes remain unreviewed until their full before/after records are exported. Do not mark source-content review complete or prepare a production sync manifest from this subset.
