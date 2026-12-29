@@ -35,7 +35,7 @@ The latest SELECT-only production identity aggregate returned 365 recipes, 365 n
 
 The detailed comparison is maintained in [the production source-to-database drift audit](production-source-to-database-drift-audit-2026-12-28.md). Important findings:
 
-- The earlier full sync-plan snapshot is stale because source records have changed since it was generated. A fresh full 365-row read-only plan is still required before any production content proposal.
+- A fresh full source-to-production content comparison was completed read-only on 2026-12-29 across all 365 recipe JSONs and production rows: 271 matched recipes have at least one field difference, 94 are unchanged, and 615 field-level differences were counted (13 title, 130 description, 70 ingredients, 82 instructions, 8 serving suggestions, 22 chef tips, 142 numeric servings and 148 yield labels; category differences 0). No approved manifest exists and no production content was changed.
 - A fresh subset review found nine Indian production rows with 19 field-level source differences.
 - The earlier index comparison identified 13 title differences, 130 description differences, seven combined-time differences, and 39 semantically meaningful yield differences (112 additional raw yield differences were representation-only).
 - Ingredient and instruction section parity still needs to be included in the regenerated full plan.
@@ -56,7 +56,7 @@ No production recipe row has been synchronized. The guarded manifest runner is i
 
 ## Remaining release gates
 
-1. Regenerate the complete read-only 365-record source-to-production sync plan from the user's local checkout using `npm run cookbook:sync-plan -- --json`; review scalar fields, ingredient sections and instruction sections.
+1. After pulling current `main`, rerun the read-only source-to-production plan locally using `npm run cookbook:sync-plan -- --json` to reproduce the 2026-12-29 comparison from the checkout and review the exact proposed before/after values for scalar fields, ingredient sections and instruction sections. This is a verification step, not authorization to apply.
 2. Resolve the Kadai Mushroom method divergence and Churros variant/identity decision before preparing any production content manifest.
 3. Review all candidate source/production content differences and prepare an exact guarded manifest only for changes that are editorially approved. Any production content write requires the user's explicit approval of that exact operation.
 4. Pull current `main` into `~/Projects/recipe-cms` and run the local validation sequence in [the local-first deployment plan](local-first-bulk-production-deployment-plan-2026-12-28.md). Do not claim local validation until the user reports its result.
