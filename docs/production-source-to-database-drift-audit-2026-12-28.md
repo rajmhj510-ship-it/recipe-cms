@@ -43,7 +43,7 @@ The following counts compare the current 365 source-index records with productio
 | Yield/serving fields (raw parsed comparison) | 151 | 39 meaningfully different; 112 representation-only differences. |
 | Image path | 12 | All 12 alternate file-path pairs resolve to byte-identical image content. |
 
-Raw image-path strings differ in 24 records: 12 are URL-encoding-only differences; the remaining 12 use alternate paths whose Git blob SHAs were checked and found byte-identical. No image replacement is indicated.
+Raw image-path strings differ in 24 records: 12 are URL-encoding-only differences; the remaining 12 use alternate paths whose Git blob SHAs were checked and found byte-identical. No image replacement is indicated. A separate read-only check resolved all 365 production recipe image paths to tracked assets in current `main`; zero paths were missing or unparseable.
 
 ### Thirteen title differences
 
