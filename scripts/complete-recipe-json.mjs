@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { findDuplicateJsonKeys } from "./json-duplicate-keys.mjs";
 
-const root = path.resolve("content/cookbook/data");
+const root = path.resolve(process.env.COOKBOOK_DATA_DIR ?? "content/cookbook/data");
 const fix = process.argv.includes("--fix");
 const imageFixes = new Map([
   ["assets/images/chinese/chicken-chili.jpg", "assets/images/chinese/chicken-chili-la-zi-ji-inspired.jpg"],
