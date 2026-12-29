@@ -68,6 +68,27 @@ const aligned = buildCookbookContentSyncPlan([{
 assert.equal(aligned.changedRecipeCount, 0);
 assert.equal(aligned.unchangedRecipeCount, 1);
 
+const whitespaceDifference = buildCookbookContentSyncPlan([{
+  ...database[0],
+  title: source[0].title,
+  description: source[0].description,
+  ingredientSections: [{ title: " Herbs ", items: ["3 bunches parsley", "½ cup mint"] }],
+  instructionSections: source[0].instruction,
+  servingSuggestions: source[0].servingSuggestions,
+  chefTips: source[0].chefTips,
+  servings: 6,
+}], source);
+assert.deepEqual(
+  whitespaceDifference.matched[0].changes.map((change) => change.field),
+  ["ingredients"],
+  "Section text whitespace differences must remain visible instead of being silently normalized.",
+);
+assert.equal(
+  whitespaceDifference.matched[0].changes[0].current[0].title,
+  " Herbs ",
+  "The dry-run plan must preserve the exact database value for review.",
+);
+
 const missing = buildCookbookContentSyncPlan([], source);
 assert.equal(missing.missingDatabaseCount, 1);
 assert.equal(missing.missingDatabase[0].sourceId, 112);
