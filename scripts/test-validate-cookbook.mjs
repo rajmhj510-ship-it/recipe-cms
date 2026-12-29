@@ -60,7 +60,7 @@ try {
 
   const duplicateRootRaw = JSON.stringify(baseRecipe, null, 2).replace(
     '"title": "Validator Fixture",',
-    '"title": "Validator Fixture",\\n  "title": "Duplicate title",',
+    '"title": "Validator Fixture",\n  "title": "Duplicate title",',
   );
   const duplicateRoot = validateRaw(duplicateRootRaw);
   assert.equal(duplicateRoot.status, 1, duplicateRoot.stderr);
