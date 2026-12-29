@@ -146,6 +146,8 @@ jobs:
 
       - name: Generate cookbook image manifest
         run: npm run generate:cookbook-images
+      - name: Verify generated cookbook image manifest is committed and current
+        run: git diff --exit-code -- content/cookbook/image-manifest.json
 
       - name: Build Next.js application
         run: npm run build
