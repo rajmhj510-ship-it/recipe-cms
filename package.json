@@ -41,7 +41,9 @@
     "test:recipe-content-sync-plan": "node scripts/test-cookbook-content-sync-plan.mjs",
     "cookbook:import:fresh": "npm run cookbook:audit-index && node --experimental-strip-types scripts/import-recipes.ts --apply --require-empty-database",
     "test:cookbook-editorial-audit": "node scripts/test-cookbook-editorial-audit.mjs",
-    "test:cookbook-json-completion": "node scripts/test-complete-recipe-json.mjs"
+    "test:cookbook-json-completion": "node scripts/test-complete-recipe-json.mjs",
+    "cookbook:audit-ingredient-order": "node scripts/audit-cookbook-ingredient-order.mjs",
+    "test:cookbook-ingredient-order-audit": "node scripts/test-cookbook-ingredient-order-audit.mjs"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",
