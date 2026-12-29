@@ -53,6 +53,7 @@ No production recipe row has been synchronized. The guarded manifest runner is i
 - Historical duplicate/orphaned migration-ledger-name anomalies remain documented. Prisma previously reported the database schema up to date with seven migrations found. Do not manually edit `_prisma_migrations`, recreate migration history or use `migrate resolve` as a shortcut.
 - Existing recipe JSON and indexes are preserved. The image audit covered 398 image files (114.44 MB): zero unreadable files, 13 exact duplicate-content groups and 20 recognizable unreferenced/future-catalogue images; all were retained. No recipe images were deleted or replaced. The cleanup review found no demonstrably obsolete file safe to delete.
 - Vercel team slug is `recipe-cms`; the linked Vercel project is named `recipes` (project ID `prj_wfuZUBWZKlp1bwIVLckX4v0HsQFj`). The production alias `https://rcms26.vercel.app` still points to READY deployment `dpl_EDowJjfv4tnc8UG2nvA8zJJ9qiH9`, built from older commit `a0998a93af6094f800e05f20ca92aa75adace699`; recent production-target deployment attempts for commits `0827d42` and `6aed15d` are CANCELED. Current application commit `d772367` has not been deployed. Git-triggered deployments remain disabled; no deployment was triggered during this continuation.
+- Vercel's production runtime-error summary reported no runtime errors in the preceding seven days. This observation applies to the currently deployed older build, not the un-deployed latest `main` code.
 
 ## Remaining release gates
 
