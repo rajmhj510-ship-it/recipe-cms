@@ -85,7 +85,7 @@ Nine further Chinese records (IDs 212–220, 224 and 225) were checked against c
 
 ## Additional Chinese source-content review — batch 3 (2026-12-29)
 
-Nine further Chinese records (IDs 226–228, 231–233, 235, 237 and 238) were compared against current GitHub recipe JSON and read-only production rows selected by exact `githubId`. The Vegetable Manchurian source method corrects a production sequence error that attempted frying before shaping and repeated the fry step. Fried-rice source methods specify prompt cooling/refrigeration and a one-time reheat limit. The Hot and Sour Soup source preserves a vegetable-stock option for the vegetarian variation; its description was also updated to mention egg ribbons already present in the ingredient list and method. No other recipe JSON changes were needed in this batch.
+Nine further Chinese records (IDs 226–228, 231–233, 235, 237 and 238) were compared against current GitHub recipe JSON and read-only production rows selected by exact `githubId`. The Vegetable Manchurian source method corrects a production sequence error that attempted frying before shaping and repeated the fry step. Fried-rice source methods specify prompt cooling/refrigeration and a one-time reheat limit. The Hot and Sour Soup source preserves a vegetable-stock option for the vegetarian variation; its description was updated to mention egg ribbons already present in the ingredient list and method, and the matching Chinese cuisine-index description was synchronized. No other recipe JSON changes were needed in this batch.
 
 ## Additional Chinese source-content review — batch 4 (2026-12-29)
 
