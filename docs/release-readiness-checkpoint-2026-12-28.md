@@ -91,3 +91,15 @@ A fresh read-only SELECT on Neon production main confirms 365 recipe rows, 365 n
 ### Live Vercel production alias recheck (2026-12-29)
 
 A fresh read-only Vercel lookup confirms `rcms26.vercel.app` still maps to READY deployment `dpl_EDowJjfv4tnc8UG2nvA8zJJ9qiH9`, built from old source commit `a0998a93af6094f800e05f20ca92aa75adace699`. The latest GitHub `main` documentation checkpoint is not deployed, and the application code at `512478c` has not been deployed. No deployment, promotion, alias movement, or production database operation was performed.
+
+### Sync-plan and guarded-runner code review (2026-12-29)
+
+Reviewed the current `main` implementations of `lib/cookbook-content-sync-plan.mjs`, `scripts/plan-cookbook-content-sync.mjs`, and `scripts/apply-approved-recipe-content-sync.mjs` against their tests.
+
+- The plan runner opens an explicit `BEGIN READ ONLY` transaction and selects recipe scalar fields, category, ordered ingredient sections/items and ordered instruction sections/steps. It matches source records only by exact integer source ID / production `githubId`; slug candidates are diagnostic and never used to apply content.
+- The plan's field comparison covers title, description, category, ingredients, instructions, serving suggestions, chef tips, numeric servings and yield label. Image references, timing, difficulty, slug, featured and favorite values are deliberately excluded.
+- The apply runner has a narrow field allowlist. It validates an explicit approved manifest, exact before-state and source identity, applies one transaction, re-reads desired values, and rolls back on any failure. Write mode requires both `--apply` and `RECIPE_CONTENT_SYNC_APPROVED=true`.
+- The latest recipe-source content commit is `8e785dac5ab33cbe793a10085b87d0d805687fe8` at 2026-12-29 03:54:20 UTC; the documented full 365-record comparison was recorded at 07:26:28 UTC the same day. No later recipe-source commit appears in the source path history checked for this review. This supports that the documented full comparison includes the latest source recipe edits at that time; it does not guarantee production has not changed since the SELECT snapshot.
+- Existing CI tests cover the pure plan builder and guarded manifest validation, but the plan test is not a live database integration test. Local reproduction with `npm run cookbook:sync-plan -- --json` remains the next verification step. Do not run `cookbook:sync-approved -- --apply` or the general importer as part of this check.
+
+No production writes, imports, migrations, or deployments were performed during this code review.
