@@ -83,3 +83,7 @@ This checkpoint records audit and release readiness; it does not authorize produ
 The two previously documented editorial holds are resolved for the canonical GitHub source catalogue: ID 527 Kadai Mushroom remains the current freshly roasted kadai-masala/separately sautéed-mushroom recipe; ID 2001 Churros remains the current traditional Spanish flour-water-salt recipe. Their older production variants are not selected as canonical. Both source JSON files, titles, indexes and images remain unchanged because the existing source records are already coherent and supported by culinary references. See the dated dispositions in `docs/production-source-to-database-drift-audit-2026-12-28.md` and `docs/recipe-audit-ledger.md`.
 
 This closes the editorial decision gate, not the production synchronization gate. Generate a fresh full 365-record read-only sync plan and review its exact manifest before any proposed production operation. No production write, import, migration or Vercel deployment is authorized or performed by this decision.
+
+### Live production identity recheck (2026-12-29)
+
+A fresh read-only SELECT on Neon production main confirms 365 recipe rows, 365 non-null and distinct source IDs, zero null IDs, zero blank titles and zero blank image references. The full field-level source comparison remains the 2026-12-29 365-row audit (271 changed recipes, 94 unchanged, 615 field differences); no recipe content was written. This fresh aggregate does not replace or expand the field-level comparison.
