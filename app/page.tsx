@@ -10,19 +10,14 @@ import { selectCanonicalRecipes } from "@/lib/canonical-recipes";
 export const dynamic = "force-dynamic";
 
 export default async function Home() {
-  const featuredRecipes = await prisma.recipe.findMany({
-    where: { featured: true },
+  const allRecipes = await prisma.recipe.findMany({
     include: { category: true },
     orderBy: { createdAt: "desc" },
   });
 
-  const latestRecipes = await prisma.recipe.findMany({
-    include: { category: true },
-    orderBy: { createdAt: "desc" },
-  });
-
-  const canonicalFeaturedRecipes = selectCanonicalRecipes(featuredRecipes);
-  const canonicalLatestRecipes = selectCanonicalRecipes(latestRecipes).slice(0, 6);
+  const canonicalRecipes = selectCanonicalRecipes(allRecipes);
+  const canonicalFeaturedRecipes = canonicalRecipes.filter((recipe) => recipe.featured);
+  const canonicalLatestRecipes = canonicalRecipes.slice(0, 6);
 
   // If no recipes are explicitly featured, keep the homepage useful by
   // presenting the latest canonical recipes instead of duplicate imports.
