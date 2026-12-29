@@ -69,7 +69,7 @@ try {
 
   const escapedDuplicateRaw = JSON.stringify(baseRecipe, null, 2).replace(
     '"title": "Validator Fixture",',
-    '"title": "Validator Fixture",\\n  "ti\\\\u0074le": "Escaped duplicate title",',
+    '"title": "Validator Fixture",\n  "ti\\u0074le": "Escaped duplicate title",',
   );
   const escapedDuplicate = validateRaw(escapedDuplicateRaw);
   assert.equal(escapedDuplicate.status, 1, escapedDuplicate.stderr);
