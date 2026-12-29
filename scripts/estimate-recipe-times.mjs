@@ -125,7 +125,7 @@ let scanned=0,updated=0,refreshed=0,unsupportedRemoved=0,skipped=0,withoutReliab
 const changes=[];
 for(const file of collectJson(root)){
  let recipe;
- try{const source=fs.readFileSync(file,"utf8");const duplicates=findDuplicateJsonKeys(source);if(duplicates.length)throw new Error(file+": duplicate JSON object key(s): "+duplicates.map(({key,line})=>`"${key}" at line ${line}`).join(", "));recipe=JSON.parse(source);}catch(error){if(error.message.includes("duplicate JSON object key"))throw error;skipped++;continue;}
+ try{const source=fs.readFileSync(file,"utf8");const duplicates=findDuplicateJsonKeys(source);if(duplicates.length)throw new Error(file+": duplicate JSON object key(s): "+duplicates.map(({key,line})=>`"${key}" at line ${line}`).join(", "));recipe=JSON.parse(source);}catch(error){throw new Error("Invalid or ambiguous recipe JSON in "+file+": "+error.message,{cause:error});}
  if(!recipe||Array.isArray(recipe)||typeof recipe!=="object"||typeof recipe.title!=="string"||!recipe.title.trim()||!Array.isArray(recipe.instruction)){skipped++;continue;}
  scanned++;
  const values=estimate(recipe);
