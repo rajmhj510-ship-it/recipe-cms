@@ -7,11 +7,11 @@ Source: current GitHub `main`, all 15 cuisine index JSON files
 
 ## Safety and scope
 
-This was a read-only comparison. All database statements were `SELECT` statements; no production rows, categories, image references, or schema objects were changed. No cookbook importer was run. No recipe or image assets were added, replaced, moved, or deleted. The 2026-12-29 follow-up rechecked source-index metadata, exact-ID coverage, production section integrity and image-path blob identity; it did not regenerate the full JSON/ingredient/instruction sync plan. That full plan remains stale and must be regenerated before any content-sync proposal.
+This was a read-only comparison. All database statements were `SELECT` statements; no production rows, categories, image references, or schema objects were changed. No cookbook importer was run. No recipe or image assets were added, replaced, moved, or deleted. The 2026-12-29 follow-up rechecked source-index metadata, exact-ID coverage, production section integrity and image-path blob identity, then reconstructed the complete content comparison from all 365 current recipe JSON files and their matching production rows using the field mapping and normalization in `lib/cookbook-content-sync-plan.mjs`. The full comparison is current as of this audit date; no approved apply manifest was created.
 
 The comparison covered the current source-index fields available in all 365 cuisine-index records: source ID, title, category, description, combined time label, difficulty, serving/yield value, and image path. Production rows were matched by their stable `githubId`, not by title or filename. Image-path differences were checked against the recursive Git tree and exact blob SHA.
 
-The section below records the refreshed source-index comparison. An earlier full read-only sync-plan run is documented later in this report; it is historical and now stale: the script loads every recipe JSON referenced by the master index, reads all production recipe rows and their ingredient/instruction sections inside a `BEGIN READ ONLY` transaction, and matches records by exact `githubId`. It compares title, description, category, ingredient sections/items, instruction sections/steps, serving suggestions, chef tips, numeric servings and descriptive yield labels. Timing, difficulty, image references, slugs and other excluded fields remain covered by the separate index/image audit or are intentionally excluded from the content plan.
+The source-index comparison is followed by a fresh full JSON content comparison completed on 2026-12-29. All 365 recipe JSON files in current GitHub `main` were read, and their matching production rows were queried by exact `githubId`. The comparison uses the same field mapping and normalization as `lib/cookbook-content-sync-plan.mjs`: title, description, category, ingredient sections/items, instruction sections/steps, serving suggestions, chef tips, numeric servings and descriptive yield labels. Timing, difficulty, image references, slugs and other excluded fields remain covered by the separate index/image audit or are intentionally excluded from the content plan.
 
 ## Current source identity
 
@@ -78,6 +78,38 @@ These are source/database differences, not an automatic instruction to rename pr
 | 766 | 710 | Newari Bara (Wo) | About 1 hr 30 min, including 1 hr resting | About 7–9 hr, including 6–8 hr soaking and 30–60 min resting |
 
 The Jeri and Bara differences materially affect planning time. Khubz, Maklouba and Mansaf also have source labels that better preserve preparation or meat-dependent context. The source labels include fermentation/soaking detail that is not present in several production labels.
+
+## Full JSON content-sync comparison — 2026-12-29
+
+The 365 recipe JSON files were compared with all 365 production rows in batches, with each database row selected by exact `githubId`. The comparison reproduced the current sync-plan script's `cleanSections`, `sourceYield` and stable JSON equality rules.
+
+| Measure | Result |
+| --- | ---: |
+| Current source recipe JSON files | 365 |
+| Production recipe rows | 365 |
+| Exact source-ID matches | 365 |
+| Missing production matches | 0 |
+| Changed matched recipes | 271 |
+| Unchanged matched recipes | 94 |
+| Total changed field comparisons | 615 |
+
+| Compared field | Differences |
+| --- | ---: |
+| Title | 13 |
+| Description | 130 |
+| Category | 0 |
+| Ingredients (section titles/items) | 70 |
+| Instructions (section titles/steps) | 82 |
+| Serving suggestions | 8 |
+| Chef tips | 22 |
+| Numeric servings | 142 |
+| Descriptive yield labels | 148 |
+
+The 142 numeric-serving and 148 descriptive-yield field differences overlap; they are not additive recipe counts. The earlier 39-row yield review remains the manual review set: 112 of the 151 yield-affected records are representation-only differences, while 39 require editorial judgement about quantity, unit or context.
+
+These are source/database differences, not instructions to overwrite production. Ingredient and instruction differences in particular require review because a source update may be a correction, an alternate method, or a materially different recipe variant. Existing holds for Kadai Mushroom and Churros remain in force. No source JSON was changed during this comparison, no production content was written, and no approved sync manifest exists.
+
+
 
 ## Nepali recipe-JSON inspection batch
 
