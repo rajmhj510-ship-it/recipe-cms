@@ -137,3 +137,8 @@ A fresh read-only aggregate SELECT against the 365 production Recipe rows found 
 ### Yield-review pass — 151 recipes (2026-12-29)
 
 The complete user-supplied 151-recipe yield export has been examined and dispositions recorded in `docs/yield-review-ledger-2026-12-29.md`. It separates 112 representation-only matches, 8 range differences, 3 numeric count disagreements, 19 descriptive-yield-to-numeric mismatches, and 9 label-only differences. Piece/roll/flatbread/batch counts are not person servings. Conservative source counts were preferred for Chicken Kabsa (6), Kofta (3), and Buff Steamed Mo:Mo (4). ID 524 and ID 921 remain held for source-quantity verification, and UI behavior for dual servings/yieldLabel needs checking. This closes the review of the supplied export, not production synchronization. No production writes, recipe JSON edits, imports, migrations, image changes or deployments were performed.
+
+
+### Yield display behavior verified
+
+Recipe detail rendering prioritizes `yieldLabel` over numeric `servings`; the admin editor stores both separately and describes `yieldLabel` as the field for non-serving item/batch output. Mixed yields should retain the numeric people-served value and show the full combined count in the label (e.g. Pani Puri: 4 servings, about 20–24 puris). Item-only outputs should not be stored as people-served counts. The UI-semantics hold is closed; ID 524 and ID 921 still require source-quantity verification. No application code was changed.
