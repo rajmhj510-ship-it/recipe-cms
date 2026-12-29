@@ -1,6 +1,7 @@
 // Full-cookbook metadata completion is derived only from each recipe's existing source fields.
 import fs from "node:fs";
 import path from "node:path";
+import { findDuplicateJsonKeys } from "./json-duplicate-keys.mjs";
 
 const root = path.resolve("content/cookbook/data");
 const fix = process.argv.includes("--fix");
@@ -111,8 +112,17 @@ visit(root);
 const entries = [];
 for (const file of files) {
   let recipe;
-  try { recipe = JSON.parse(fs.readFileSync(file, "utf8")); }
-  catch { continue; }
+  try {
+    const source = fs.readFileSync(file, "utf8");
+    const duplicates = findDuplicateJsonKeys(source);
+    if (duplicates.length) {
+      throw new Error(`${file}: duplicate JSON object key(s): ${duplicates.map(({ key, line }) => `"${key}" at line ${line}`).join(", ")}`);
+    }
+    recipe = JSON.parse(source);
+  } catch (error) {
+    if (error.message.includes("duplicate JSON object key")) throw error;
+    continue;
+  }
   if (!recipe || Array.isArray(recipe) || typeof recipe !== "object" ||
       typeof recipe.title !== "string" || !recipe.title.trim()) continue;
   entries.push({ file, recipe, changed: false });
