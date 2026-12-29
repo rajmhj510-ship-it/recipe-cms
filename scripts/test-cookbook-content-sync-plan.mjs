@@ -127,7 +127,7 @@ assert.throws(
     ...database[0],
     ingredientSections: [{ title: "Ingredients", items: ["1 cup flour", ""] }],
   }], source),
-  /database ingredientSections\\[0\\]\\.items\\[1\\] must be a non-empty string/,
+  /database ingredientSections.*items.*1.*must be a non-empty string/,
   "Blank database ingredient entries must not be silently filtered.",
 );
 assert.throws(
@@ -138,7 +138,7 @@ assert.throws(
     ...source[0],
     instruction: [{ title: "Method", steps: ["Mix", null] }],
   }]),
-  /source instruction\\[0\\]\\.steps\\[1\\] must be a non-empty string/,
+  /source instruction.*steps.*1.*must be a non-empty string/,
   "Non-string source steps must not be coerced to text.",
 );
 assert.throws(
@@ -162,7 +162,7 @@ assert.throws(
     ...database[0],
     instructionSections: [{ title: "Method", steps: [] }],
   }], source),
-  /database instructionSections\\[0\\]\\.steps must not be empty/,
+  /database instructionSections.*steps must not be empty/,
   "Empty instruction sections must not be normalized as valid content.",
 );
 
