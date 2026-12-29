@@ -62,7 +62,7 @@ export default async function RecipesPage({ searchParams }: RecipesPageProps) {
         select: { items: { select: { text: true } } },
       },
     },
-    orderBy: { createdAt: "desc" },
+    orderBy: [{ createdAt: "desc" }, { id: "asc" }],
   });
 
   const canonicalRecipes = selectCanonicalRecipes(recipes);
