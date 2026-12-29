@@ -15,6 +15,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       orderBy: { createdAt: "desc" },
     }),
     prisma.category.findMany({
+      // Keep sitemap category URLs aligned with the public category filters.
+      where: { recipes: { some: {} } },
       select: {
         slug: true,
         updatedAt: true,
