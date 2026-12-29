@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { Metadata } from "next";
 import RecipeListSearch from "../RecipeListSearch";
 import { prisma } from "../../lib/prisma";
 import PublicHeader from "../components/PublicHeader";
@@ -11,6 +12,34 @@ type RecipesPageProps = {
     search?: string;
   }>;
 };
+
+export async function generateMetadata({ searchParams }: RecipesPageProps): Promise<Metadata> {
+  const params = await searchParams;
+  const category = params.category
+    ? await prisma.category.findFirst({
+        where: {
+          slug: params.category,
+          recipes: { some: {} },
+        },
+        select: { name: true, slug: true, description: true },
+      })
+    : null;
+
+  const title = category ? `${category.name} Recipes` : "All Recipes";
+  const description =
+    category?.description || "Discover delicious recipes for every occasion.";
+
+  return {
+    title,
+    description,
+    alternates: {
+      // Search terms are intentionally excluded to avoid indexing query variants.
+      canonical: category
+        ? `/recipes?category=${encodeURIComponent(category.slug)}`
+        : "/recipes",
+    },
+  };
+}
 
 export default async function RecipesPage({ searchParams }: RecipesPageProps) {
   const params = await searchParams;
