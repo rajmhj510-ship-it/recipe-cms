@@ -101,21 +101,21 @@ export default async function RecipePage({ params }: RecipePageProps) {
   }
 
   const relatedRecipeRows = await prisma.recipe.findMany({
-    where: {
-      slug: { not: recipe.slug },
-      ...(recipe.categoryId ? { categoryId: recipe.categoryId } : {}),
-    },
+    where: { slug: { not: recipe.slug } },
     select: {
       slug: true,
       title: true,
       githubId: true,
       createdAt: true,
+      categoryId: true,
       image: true,
       description: true,
     },
     orderBy: { createdAt: "desc" },
   });
-  const relatedRecipes = selectCanonicalRecipes(relatedRecipeRows).slice(0, 4);
+  const relatedRecipes = selectCanonicalRecipes(relatedRecipeRows)
+    .filter((related) => !recipe.categoryId || related.categoryId === recipe.categoryId)
+    .slice(0, 4);
 
   const totalTime =
     recipe.prepTime !== null && recipe.cookTime !== null
