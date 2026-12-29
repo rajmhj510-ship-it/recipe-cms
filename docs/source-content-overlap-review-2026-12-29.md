@@ -41,3 +41,7 @@ This is a focused review of source-content differences visible in the 27-recipe 
 The complete plan summary reports 201 recipes and 295 source-content field differences (82 instruction, 130 description, 70 ingredient, 13 title differences). This focused export covers only the 20 recipes above. The remaining 181 source-content recipes still need their exact before/after records exported and reviewed before the source-content track can be called complete.
 
 No recipe JSON, production row, index, image, migration or deployment was changed in this review.
+
+## Complete source-content export generated (2026-12-29)
+
+The user has now run the local export command against the complete read-only sync plan. The terminal output confirms **201 recipes and 295 source-content field differences** in `/tmp/recipe-source-content-review.json`. This closes the export-generation step, but the file itself has not yet been attached to the review conversation, so its individual before/after values are not yet available for inspection. The 181 previously outstanding recipes remain unreviewed until that exact export is received and assessed. No source recipe, production row, index, image, migration or deployment was changed by generating the export.
