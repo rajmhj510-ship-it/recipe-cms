@@ -22,6 +22,8 @@ Latest application commit validated by CI: `580d0c36fadc54c9ab2240fc377aa6615472
 
 - Local validation was completed by the user on 2026-12-29 from `~/Projects/recipe-cms` at exact `main` HEAD `f4406a1c316c303ea214d3c242e351d4b6443548`, synchronized with `origin/main`. `npm ci` completed with zero reported vulnerabilities; Prisma Client generation, lint, typecheck, cookbook validation (365 records), index audit (365/365 references across 15 cuisines), editorial audit (365 records), image audit (398 assets; zero unreadable), Prisma generated-file normalization, `git diff --check`, and `VERCEL_ENV=preview npm run build` all completed successfully. The Next.js build compiled, typechecked and generated 16 static pages. The final `git status -sb` was `## main...origin/main` with no changes, and `git diff --check` returned no output. The local build explicitly skipped production database migrations.
 
+- The user subsequently fast-forwarded the local checkout to documentation-only `main` HEAD `63661101a8e1808a36cfb183d8ee17fd59883600` on 2026-12-29. Their `git status -sb` output was `## main...origin/main`, confirming a clean, synchronized checkout. The application tree is unchanged from the locally built `f4406a1` tree; the two commits pulled contain only updates to these release documents. No additional application build was run after this docs-only pull.
+
 ## Catalogue and audit ledger
 
 - The source catalogue contains 365 recipe records across 15 cuisine indexes.
