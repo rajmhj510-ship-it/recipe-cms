@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { findDuplicateJsonKeys } from "./json-duplicate-keys.mjs";
 
 const cookbookRoot = path.resolve("content/cookbook");
 const dataRoot = path.join(cookbookRoot, "data");
@@ -11,7 +12,13 @@ const recipeIds = new Map();
 
 function readJson(file, label) {
   try {
-    return JSON.parse(fs.readFileSync(file, "utf8"));
+    const source = fs.readFileSync(file, "utf8");
+    const duplicates = findDuplicateJsonKeys(source);
+    if (duplicates.length) {
+      const details = duplicates.map(({ key, line }) => `"${key}" at line ${line}`).join(", ");
+      throw new Error(`duplicate JSON object key(s): ${details}`);
+    }
+    return JSON.parse(source);
   } catch (error) {
     errors.push(`${label}: invalid JSON (${error.message})`);
     return null;
