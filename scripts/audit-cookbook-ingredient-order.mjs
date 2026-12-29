@@ -6,8 +6,9 @@ const candidates = [];
 let recipeCount = 0;
 let ingredientCount = 0;
 
-// High-confidence name-first quantity patterns only. This report is read-only.
-const trailingQuantity = /^.{2,90}?\s+(?:\d+(?:[.,]\d+)?|\d+\s*[-–]\s*\d+|\d+\s*\/\s*\d+|[¼½¾⅓⅔⅛⅜⅝])\s*(?:kg|g|mg|lb|lbs|oz|ml|l|lit(?:er|re)s?|tbsp|tsp|tablespoons?|teaspoons?|cups?|cloves?|pieces?|slices?|bunch(?:es)?|sprigs?|stalks?|cans?|packets?|pinches?)\b/iu;
+// Conservative pattern: quantity must follow the ingredient name and end the entry.
+// This avoids matching secondary measurements in correctly formatted ingredients.
+const trailingQuantity = /^.{2,90}?\\s+(?:\\d+(?:[.,]\\d+)?|\\d+\\s*[-–]\\s*\\d+|\\d+\\s*\\/\\s*\\d+|[¼½¾⅓⅔⅛⅜⅝])\\s*(?:kg|g|mg|lb|lbs|oz|ml|l|lit(?:er|re)s?|tbsp|tsp|tablespoons?|teaspoons?|cups?|cloves?|pieces?|slices?|bunch(?:es)?|sprigs?|stalks?|cans?|packets?|pinches?)(?:\\s*[.!])?$/iu;
 
 function walk(directory) {
   if (!fs.existsSync(directory)) return [];
@@ -35,8 +36,8 @@ for (const file of walk(dataRoot)) {
     for (const item of Array.isArray(section?.items) ? section.items : []) {
       if (typeof item !== "string" || !item.trim()) continue;
       ingredientCount++;
-      const value = item.trim().replace(/^[-•]\s*/, "");
-      if (/^(?:salt|pepper|water|oil|ghee|butter|sugar|flour|as needed|to taste|for garnish|optional)\b.*(?:to taste|as needed|for garnish|optional)?$/iu.test(value)) continue;
+      const value = item.trim().replace(/^[-•]\\s*/, "");
+      if (/^(?:salt|pepper|water|oil|ghee|butter|sugar|flour|as needed|to taste|for garnish|optional)\\b.*(?:to taste|as needed|for garnish|optional)?$/iu.test(value)) continue;
       if (trailingQuantity.test(value)) candidates.push({
         file: relative, title: recipe.title ?? path.basename(file),
         section: section.title ?? "Untitled section", item: value,
