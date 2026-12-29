@@ -67,6 +67,15 @@ try {
   assert.match(duplicateRoot.stderr, /duplicate JSON object key "title"/);
   console.log("PASS: duplicate root-level JSON keys are rejected.");
 
+  const escapedDuplicateRaw = JSON.stringify(baseRecipe, null, 2).replace(
+    '"title": "Validator Fixture",',
+    '"title": "Validator Fixture",\\n  "ti\\\\u0074le": "Escaped duplicate title",',
+  );
+  const escapedDuplicate = validateRaw(escapedDuplicateRaw);
+  assert.equal(escapedDuplicate.status, 1, escapedDuplicate.stderr);
+  assert.match(escapedDuplicate.stderr, /duplicate JSON object key "title" at line 3/);
+  console.log("PASS: escaped JSON key spellings are compared by their decoded key value.");
+
   const duplicateNestedRaw = JSON.stringify(baseRecipe, null, 2).replace(
     '"title": "Ingredients",',
     '"title": "Ingredients",\n      "title": "Duplicate section title",',
