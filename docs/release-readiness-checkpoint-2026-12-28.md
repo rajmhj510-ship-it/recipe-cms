@@ -159,3 +159,10 @@ Source-content differences were reviewed for the 20 recipes that also appeared i
 - The user generated the complete source-content review export locally. Their terminal output confirms 201 exact-ID matched recipes and 295 source-content field differences in `/tmp/recipe-source-content-review.json`. The export bytes have not yet been attached to this conversation, so only generation is confirmed; the 181 previously outstanding records remain unreviewed. See `docs/source-content-overlap-review-2026-12-29.md`.
 - The latest application-code quality workflow independently rechecked is GitHub Actions run [#3583](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/52478099848), completed successfully on commit `512478c83e6e58c36fda3a96170bb8a1ef01747d`. The newer commits after that code checkpoint are documentation-only.
 - No production content sync, import, production migration, image operation, Vercel deployment, promotion or alias movement was performed. All production write and deployment gates remain in force.
+
+### Read-only production and deployment recheck (2026-12-29)
+
+- A fresh Neon production-main aggregate query against `Recipe` returned 365 rows, 365 non-null `githubId` values, 365 distinct source IDs, zero null IDs, zero blank titles and zero blank image paths. This was a single SELECT; no production content or schema was modified.
+- A fresh Vercel deployment lookup confirms `rcms26.vercel.app` is an alias of READY production deployment `dpl_EDowJjfv4tnc8UG2nvA8zJJ9qiH9`, still built from application commit `a0998a93af6094f800e05f20ca92aa75adace699`. The latest two production-target attempts remain CANCELED; no alias movement or deployment was initiated.
+- Vercel's seven-day runtime-error query returned no runtime errors for project `recipes`. This observation applies to the currently deployed older build, not the un-deployed latest `main` application code.
+- These checks do not replace the 365-row source-content comparison or the pending review of the 201-recipe / 295-field export. No production sync, import, migration, image operation, promotion or deployment was performed.
