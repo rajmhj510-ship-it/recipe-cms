@@ -7,11 +7,11 @@ Source: current GitHub `main`, all 15 cuisine index JSON files
 
 ## Safety and scope
 
-This was a read-only comparison. All database statements were `SELECT` statements; no production rows, categories, image references, or schema objects were changed. No cookbook importer was run. No recipe or image assets were added, replaced, moved, or deleted.
+This was a read-only comparison. All database statements were `SELECT` statements; no production rows, categories, image references, or schema objects were changed. No cookbook importer was run. No recipe or image assets were added, replaced, moved, or deleted. The 2026-12-29 follow-up rechecked source-index metadata, exact-ID coverage, production section integrity and image-path blob identity; it did not regenerate the full JSON/ingredient/instruction sync plan. That full plan remains stale and must be regenerated before any content-sync proposal.
 
 The comparison covered the current source-index fields available in all 365 cuisine-index records: source ID, title, category, description, combined time label, difficulty, serving/yield value, and image path. Production rows were matched by their stable `githubId`, not by title or filename. Image-path differences were checked against the recursive Git tree and exact blob SHA.
 
-The initial section below records the source-index comparison. A subsequent full read-only sync-plan run is documented later in this report: the script loads every recipe JSON referenced by the master index, reads all production recipe rows and their ingredient/instruction sections inside a `BEGIN READ ONLY` transaction, and matches records by exact `githubId`. It compares title, description, category, ingredient sections/items, instruction sections/steps, serving suggestions, chef tips, numeric servings and descriptive yield labels. Timing, difficulty, image references, slugs and other excluded fields remain covered by the separate index/image audit or are intentionally excluded from the content plan.
+The section below records the refreshed source-index comparison. An earlier full read-only sync-plan run is documented later in this report; it is historical and now stale: the script loads every recipe JSON referenced by the master index, reads all production recipe rows and their ingredient/instruction sections inside a `BEGIN READ ONLY` transaction, and matches records by exact `githubId`. It compares title, description, category, ingredient sections/items, instruction sections/steps, serving suggestions, chef tips, numeric servings and descriptive yield labels. Timing, difficulty, image references, slugs and other excluded fields remain covered by the separate index/image audit or are intentionally excluded from the content plan.
 
 ## Current source identity
 
