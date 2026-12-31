@@ -22,6 +22,12 @@ enum RecipeGitHubSyncStatus {
   CANCELLED
 }
 
+model RecipeGitHubIdSequence {
+  id        Int      @id
+  nextValue Int
+  updatedAt DateTime @updatedAt
+}
+
 model RecipeGitHubSyncEvent {
   id                 String                    @id @default(cuid())
   recipeId           Int?
