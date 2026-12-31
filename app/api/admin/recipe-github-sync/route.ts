@@ -55,7 +55,7 @@ async function claimNextEvent(workerId: string) {
           ("status" IN ('PENDING'::"RecipeGitHubSyncStatus", 'FAILED'::"RecipeGitHubSyncStatus") AND "availableAt" <= NOW())
           OR ("status" = 'PROCESSING'::"RecipeGitHubSyncStatus" AND "lockedAt" < NOW() - INTERVAL '15 minutes')
         )
-        ORDER BY "createdAt" ASC
+        ORDER BY "createdAt" ASC, "id" ASC
         FOR UPDATE SKIP LOCKED
         LIMIT 1
       )
