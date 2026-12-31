@@ -1,6 +1,17 @@
 CREATE TYPE "RecipeGitHubSyncOperation" AS ENUM ('UPSERT', 'DELETE');
 CREATE TYPE "RecipeGitHubSyncStatus" AS ENUM ('PENDING', 'PROCESSING', 'PR_OPEN', 'MERGED', 'FAILED', 'CONFLICT', 'CANCELLED');
 
+CREATE TABLE "RecipeGitHubIdSequence" (
+  "id" INTEGER NOT NULL,
+  "nextValue" INTEGER NOT NULL,
+  "updatedAt" TIMESTAMP(3) NOT NULL,
+  CONSTRAINT "RecipeGitHubIdSequence_pkey" PRIMARY KEY ("id")
+);
+
+-- Read-only scan of 15 cuisine indexes found 365 unique recipe IDs, max 3006.
+INSERT INTO "RecipeGitHubIdSequence" ("id", "nextValue", "updatedAt")
+VALUES (1, 3007, CURRENT_TIMESTAMP);
+
 CREATE TABLE "RecipeGitHubSyncEvent" (
   "id" TEXT NOT NULL,
   "recipeId" INTEGER,
