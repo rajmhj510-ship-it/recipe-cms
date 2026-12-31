@@ -1,8 +1,10 @@
 import assert from "node:assert/strict";
-import { PrismaClient } from "@prisma/client";
+import { PrismaPg } from "@prisma/adapter-pg";
+import { PrismaClient } from "../generated/prisma/client";
 import { allocateNextRecipeGitHubId } from "../lib/recipe-github-id-allocator.mjs";
 
-const prisma = new PrismaClient();
+const adapter = new PrismaPg({ connectionString: process.env.DATABASE_URL });
+const prisma = new PrismaClient({ adapter });
 try {
   const sequence = await prisma.recipeGitHubIdSequence.findUnique({ where: { id: 1 } });
   assert.ok(sequence, "The recipe GitHub ID sequence must be seeded by the migration.");
