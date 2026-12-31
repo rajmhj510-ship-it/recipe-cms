@@ -116,6 +116,21 @@ const verifyFetch = async (url) => {
 const verified = await verifyRecipeGitHubSourceOnMain({ token: "test-token", repository: "owner/repo", snapshot, fetchImpl: verifyFetch });
 assert.equal(verified.verified, true);
 assert.equal(verified.mainSha, "verified-main-sha");
+const wrongPathIndex = [{ ...verifiedIndex[0], file: "data/indian/other-recipe.json" }];
+const wrongPathFetch = async (url) => {
+  if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "verified-main-sha" } });
+  if (url.includes("/contents/content/cookbook/data/index.json?ref=verified-main-sha")) {
+    return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedMaster)).toString("base64") });
+  }
+  if (url.includes("/contents/content/cookbook/data/indian.json?ref=verified-main-sha")) {
+    return response({ type: "file", content: Buffer.from(JSON.stringify(wrongPathIndex)).toString("base64") });
+  }
+  throw new Error("Verification should reject an unexpected recipe path before reading it: " + url);
+};
+await assert.rejects(
+  () => verifyRecipeGitHubSourceOnMain({ token: "test-token", repository: "owner/repo", snapshot, fetchImpl: wrongPathFetch }),
+  (error) => error instanceof RecipeGitHubPublishConflict && /unsafe or unexpected recipe path/.test(error.message),
+);
 const ambiguousVerifiedMaster = [
   { category: "Indian", file: "data/indian.json" },
   { category: " indian ", file: "data/indian-copy.json" },
