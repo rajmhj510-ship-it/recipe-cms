@@ -22,6 +22,14 @@ assert.equal(result.id, 9001);
 assert.equal(result.category, "Indian");
 assert.equal(result.ingredients[0].items[0], "1 tbsp oil");
 assert.equal(result.instruction[0].steps.length, 2);
+const databaseSnapshot = {
+  ...valid,
+  ingredientSections: [{ title: "Ingredients", items: [{ text: "1 tbsp oil" }, { text: "2 tomatoes" }] }],
+  instructionSections: [{ title: "Instructions", steps: [{ text: "Heat oil." }, { text: "Add tomatoes." }] }],
+};
+const databaseResult = serializeRecipeForCookbook(databaseSnapshot);
+assert.equal(databaseResult.ingredients[0].items[0], "1 tbsp oil");
+assert.equal(databaseResult.instruction[0].steps[1], "Add tomatoes.");
 assert.equal(result.servings, "4 servings");
 assert.throws(() => serializeRecipeForCookbook({ ...valid, githubId: null }), /no verified GitHub source ID/);
 assert.throws(() => serializeRecipeForCookbook({ ...valid, image: "https://example.com/image.jpg" }), /local \/cookbook\/images/);
