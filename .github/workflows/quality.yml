@@ -109,6 +109,9 @@ jobs:
       - name: Test GitHub recipe ID allocator
         run: npm run test:recipe-github-id-allocator
 
+      - name: Test database-backed GitHub recipe ID allocator
+        run: npm run test:recipe-github-id-allocator-db
+
       - name: Test GitHub publisher conflict handling
         run: npm run test:recipe-github-publisher
 
