@@ -42,7 +42,7 @@ Create/update the recipe and its outbox event in the same Prisma transaction. Th
 
 ## Serialization and index updates
 
-The publisher must serialize the full source recipe structure: metadata, ingredient sections/items, instruction sections/steps, chef tips, serving suggestions, and the supported yield/time fields. It must preserve the established source JSON field names and quantity-first ingredient text.
+The publisher must serialize the full source recipe structure: metadata, ingredient sections/items, instruction sections/steps, chef tips, serving suggestions, and the supported yield/time fields. Prisma relation records are converted from their nested `{ text }` item/step shape into the string arrays expected by the cookbook JSON schema. New and edited admin records must include a description, time summary, difficulty, and a local `/cookbook/images/` image. It must preserve the established source JSON field names and quantity-first ingredient text.
 
 For a create:
 1. Resolve the category to exactly one registered cuisine in `content/cookbook/data/index.json`.
