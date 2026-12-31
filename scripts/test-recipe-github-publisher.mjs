@@ -116,4 +116,19 @@ const verifyFetch = async (url) => {
 const verified = await verifyRecipeGitHubSourceOnMain({ token: "test-token", repository: "owner/repo", snapshot, fetchImpl: verifyFetch });
 assert.equal(verified.verified, true);
 assert.equal(verified.mainSha, "verified-main-sha");
+const ambiguousVerifiedMaster = [
+  { category: "Indian", file: "data/indian.json" },
+  { category: " indian ", file: "data/indian-copy.json" },
+];
+const ambiguousVerifyFetch = async (url) => {
+  if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "verified-main-sha" } });
+  if (url.includes("/contents/content/cookbook/data/index.json?ref=verified-main-sha")) {
+    return response({ type: "file", content: Buffer.from(JSON.stringify(ambiguousVerifiedMaster)).toString("base64") });
+  }
+  throw new Error("Merge verification should reject an ambiguous registry before reading cuisine files: " + url);
+};
+await assert.rejects(
+  () => verifyRecipeGitHubSourceOnMain({ token: "test-token", repository: "owner/repo", snapshot, fetchImpl: ambiguousVerifyFetch }),
+  (error) => error instanceof RecipeGitHubPublishConflict && /duplicate category or cuisine file path/.test(error.message),
+);
 console.log("Recipe GitHub publisher and merge verification tests passed.");
