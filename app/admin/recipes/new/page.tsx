@@ -175,7 +175,7 @@ async function createRecipe(formData: FormData) {
       data: {
         recipeId: recipe.id,
         operation: "UPSERT",
-        payload: JSON.parse(JSON.stringify({ version: 1, recipe: snapshot })),
+        payload: JSON.parse(JSON.stringify({ version: 1, isNew: true, recipe: snapshot })),
       },
     });
   });
