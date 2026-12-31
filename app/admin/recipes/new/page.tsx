@@ -38,6 +38,8 @@ async function createRecipe(formData: FormData) {
   }
 
   const categoryId = categoryIdValue ? Number(categoryIdValue) : null;
+  if (categoryId === null) throw new Error("Choose a cookbook cuisine/category.");
+  if (servings === null && !yieldLabel) throw new Error("Enter servings or a yield label for the cookbook source.");
   const prepTime = prepTimeValue ? Number(prepTimeValue) : null;
   const cookTime = cookTimeValue ? Number(cookTimeValue) : null;
   const servings = servingsValue ? Number(servingsValue) : null;
@@ -239,6 +241,7 @@ export default async function NewRecipePage() {
               name="categoryId"
               className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none focus:border-black"
               defaultValue=""
+              required
             >
               <option value="">Select a category</option>
 
