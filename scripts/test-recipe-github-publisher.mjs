@@ -96,9 +96,9 @@ const verifiedMaster = [{ category: "Indian", file: "data/indian.json" }];
 const verifiedIndex = [{ id: expectedSource.id, title: expectedSource.title, category: expectedSource.category, file: "data/indian/test-recipe.json", image: expectedSource.image, time: expectedSource.time, difficulty: expectedSource.difficulty, description: expectedSource.description, servings: expectedSource.servings }];
 const verifyFetch = async (url) => {
   if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "verified-main-sha" } });
-  if (url.includes("/contents/content/cookbook/data/index.json?ref=verified-main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedMaster)).toString("base64") });
-  if (url.includes("/contents/content/cookbook/data/indian.json?ref=verified-main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedIndex)).toString("base64") });
-  if (url.includes("/contents/content/cookbook/data/indian/test-recipe.json?ref=verified-main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(expectedSource, null, 2) + "\n").toString("base64") });
+  if (url.includes("/contents/content/cookbook/data/index.json?ref=main")) return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedMaster)).toString("base64") });
+  if (url.includes("/contents/content/cookbook/data/indian.json?ref=main")) return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedIndex)).toString("base64") });
+  if (url.includes("/contents/content/cookbook/data/indian/test-recipe.json?ref=main")) return response({ type: "file", content: Buffer.from(JSON.stringify(expectedSource, null, 2) + "\n").toString("base64") });
   throw new Error("Unexpected verification GitHub API call: " + url);
 };
 const verified = await verifyRecipeGitHubSourceOnMain({ token: "test-token", repository: "owner/repo", snapshot, fetchImpl: verifyFetch });
