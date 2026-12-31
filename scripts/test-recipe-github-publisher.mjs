@@ -29,6 +29,7 @@ await assert.rejects(
   /safe local \/cookbook\/images\//,
 );
 assert.equal(networkCalls, 0);
+const response = (body, status = 200) => ({ ok: status >= 200 && status < 300, status, json: async () => body });
 const duplicateRegistry = [{ category: "Indian", file: "data/indian.json" }, { category: " indian ", file: "data/indian-copy.json" }];
 const duplicateRegistryFetch = async (url) => {
   if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "main-sha" } });
@@ -43,7 +44,6 @@ await assert.rejects(
 );
 const apiCalls = [];
 const masterIndex = [{ category: "Indian", file: "data/indian.json" }];
-const response = (body, status = 200) => ({ ok: status >= 200 && status < 300, status, json: async () => body });
 const fetchMock = async (url, options = {}) => {
   apiCalls.push({ url, options });
   if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "main-sha" } });
