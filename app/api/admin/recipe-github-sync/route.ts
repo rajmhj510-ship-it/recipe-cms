@@ -62,20 +62,17 @@ async function claimNextEvent(workerId: string) {
     if (event.operation !== "UPSERT") return { ...event, claimError: "Delete publishing is not enabled; manual review is required." };
     if (!event.recipeId || !event.payload || typeof event.payload !== "object" || !event.payload.recipe) return { ...event, claimError: "Outbox event does not contain a valid recipe snapshot." };
     const snapshot = { ...event.payload.recipe };
-    let isNew = snapshot.githubId == null;
-    if (isNew) {
-      const current = await tx.recipe.findUnique({ where: { id: event.recipeId }, select: { githubId: true } });
-      if (!current) return { ...event, claimError: "The recipe referenced by this outbox event no longer exists." };
+    const current = await tx.recipe.findUnique({ where: { id: event.recipeId }, select: { githubId: true, githubSourceCreated: true } });
+    if (!current) return { ...event, claimError: "The recipe referenced by this outbox event no longer exists." };
+    const isNew = !current.githubSourceCreated;
+    if (snapshot.githubId == null) {
       const githubId = current.githubId ?? await allocateNextRecipeGitHubId(tx);
-      if (current.githubId == null) {
-        await tx.recipe.update({ where: { id: event.recipeId }, data: { githubId } });
-      } else { isNew = false; }
+      if (current.githubId == null) await tx.recipe.update({ where: { id: event.recipeId }, data: { githubId } });
       snapshot.githubId = githubId;
       const payload = { ...event.payload, recipe: snapshot };
       await tx.recipeGitHubSyncEvent.update({ where: { id: event.id }, data: { payload: payload as never } });
-    } else {
-      const current = await tx.recipe.findUnique({ where: { id: event.recipeId }, select: { githubId: true } });
-      if (!current || current.githubId !== snapshot.githubId) return { ...event, claimError: "The recipe GitHub source ID no longer matches the immutable sync snapshot." };
+    } else if (current.githubId !== snapshot.githubId) {
+      return { ...event, claimError: "The recipe GitHub source ID no longer matches the immutable sync snapshot." };
     }
     return { ...event, payload: { ...event.payload, recipe: snapshot }, isNew };
   });
