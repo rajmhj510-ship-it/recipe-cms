@@ -18,8 +18,22 @@ async function deleteRecipe(formData: FormData) {
     return;
   }
 
-  await prisma.recipe.delete({
-    where: { id },
+  await prisma.$transaction(async (tx) => {
+    const recipe = await tx.recipe.findUnique({ where: { id }, select: { githubId: true } });
+    if (!recipe) return;
+    if (recipe.githubId !== null) {
+      throw new Error("This recipe is linked to GitHub source JSON. Delete publishing is not enabled yet, so it cannot be deleted from admin.");
+    }
+    const activeEvent = await tx.recipeGitHubSyncEvent.findFirst({
+      where: { recipeId: id, status: { in: ["PROCESSING", "PR_OPEN"] } },
+      select: { id: true },
+    });
+    if (activeEvent) throw new Error("This recipe has an active GitHub sync. Wait for it to finish before deleting.");
+    await tx.recipeGitHubSyncEvent.updateMany({
+      where: { recipeId: id, status: "PENDING" },
+      data: { status: "CANCELLED", lastError: "Recipe deleted before GitHub publishing began." },
+    });
+    await tx.recipe.delete({ where: { id } });
   });
 
   redirect("/admin/recipes");
