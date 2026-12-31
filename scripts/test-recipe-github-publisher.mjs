@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
-import { createRecipeGitHubPullRequest, RecipeGitHubPublishConflict } from "../lib/recipe-github-publisher.mjs";
+import { createRecipeGitHubPullRequest, verifyRecipeGitHubSourceOnMain, RecipeGitHubPublishConflict } from "../lib/recipe-github-publisher.mjs";
+import { serializeRecipeForCookbook } from "../lib/recipe-github-serializer.mjs";
 
 const snapshot = {
   githubId: 3007, slug: "test-recipe", title: "Test Recipe", description: "A complete test recipe.",
@@ -53,4 +54,50 @@ assert.deepEqual(treeBody.tree.map((entry) => entry.path).sort(), [
 ].sort());
 const pullRequestRequest = apiCalls.find((call) => call.url.endsWith("/pulls"));
 assert.equal(JSON.parse(pullRequestRequest.options.body).draft, true);
-console.log("Recipe GitHub publisher tests passed.");
+const updateSnapshot = { ...snapshot, category: { name: "Arabic" }, slug: "renamed-recipe", title: "Updated Test Recipe", image: "/cookbook/images/arabic/renamed-recipe.jpg" };
+const updateCalls = [];
+const oldIndexEntry = { id: 3007, title: "Test Recipe", category: "Indian", file: "data/indian/old-recipe.json", image: snapshot.image, time: "30 min", difficulty: "Medium", description: snapshot.description, servings: "2" };
+const masterWithTwoCuisines = [{ category: "Indian", file: "data/indian.json" }, { category: "Arabic", file: "data/arabic.json" }];
+const updateFetch = async (url, options = {}) => {
+  updateCalls.push({ url, options });
+  if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "main-sha" } });
+  if (url.endsWith("/git/commits/main-sha")) return response({ tree: { sha: "base-tree-sha" } });
+  if (url.includes("/git/trees/base-tree-sha?recursive=1")) return response({ truncated: false, tree: [
+    { type: "blob", path: "public/cookbook/images/arabic/renamed-recipe.jpg" },
+    { type: "blob", path: "content/cookbook/data/indian/old-recipe.json" },
+  ] });
+  if (url.includes("/contents/content/cookbook/data/index.json?ref=main")) return response({ type: "file", content: Buffer.from(JSON.stringify(masterWithTwoCuisines)).toString("base64") });
+  if (url.includes("/contents/content/cookbook/data/indian.json?ref=main")) return response({ type: "file", content: Buffer.from(JSON.stringify([oldIndexEntry])).toString("base64") });
+  if (url.includes("/contents/content/cookbook/data/arabic.json?ref=main")) return response({ type: "file", content: Buffer.from("[]").toString("base64") });
+  if (url.includes("/contents/content/cookbook/data/indian/old-recipe.json?ref=main")) return response({ type: "file", content: Buffer.from(JSON.stringify({ id: 3007 })).toString("base64") });
+  if (url.endsWith("/git/ref/heads/recipe-sync/evt-456")) return response({ message: "Not Found" }, 404);
+  if (url.endsWith("/git/blobs")) return response({ sha: "update-blob-" + updateCalls.length });
+  if (url.endsWith("/git/trees")) return response({ sha: "update-tree-sha" });
+  if (url.endsWith("/git/commits")) return response({ sha: "update-commit-sha" });
+  if (url.endsWith("/git/refs")) return response({ ref: "refs/heads/recipe-sync/evt-456" });
+  if (url.endsWith("/pulls")) return response({ number: 124, html_url: "https://github.com/owner/repo/pull/124", head: { sha: "update-commit-sha" } });
+  throw new Error("Unexpected update GitHub API call: " + url);
+};
+const updated = await createRecipeGitHubPullRequest({ token: "test-token", repository: "owner/repo", eventId: "evt-456", snapshot: updateSnapshot, isNew: false, fetchImpl: updateFetch });
+assert.equal(updated.pullRequestNumber, 124);
+const updateTreeRequest = updateCalls.find((call) => call.url.endsWith("/git/trees"));
+const updateTreeEntries = JSON.parse(updateTreeRequest.options.body).tree;
+assert(updateTreeEntries.some((entry) => entry.path === "content/cookbook/data/arabic/renamed-recipe.json" && entry.sha));
+assert(updateTreeEntries.some((entry) => entry.path === "content/cookbook/data/indian/old-recipe.json" && entry.sha === null));
+assert(updateTreeEntries.some((entry) => entry.path === "content/cookbook/data/indian.json"));
+assert(updateTreeEntries.some((entry) => entry.path === "content/cookbook/data/arabic.json"));
+
+const expectedSource = serializeRecipeForCookbook(snapshot);
+const verifiedMaster = [{ category: "Indian", file: "data/indian.json" }];
+const verifiedIndex = [{ id: expectedSource.id, title: expectedSource.title, category: expectedSource.category, file: "data/indian/test-recipe.json", image: expectedSource.image, time: expectedSource.time, difficulty: expectedSource.difficulty, description: expectedSource.description, servings: expectedSource.servings }];
+const verifyFetch = async (url) => {
+  if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "verified-main-sha" } });
+  if (url.includes("/contents/content/cookbook/data/index.json?ref=main")) return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedMaster)).toString("base64") });
+  if (url.includes("/contents/content/cookbook/data/indian.json?ref=main")) return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedIndex)).toString("base64") });
+  if (url.includes("/contents/content/cookbook/data/indian/test-recipe.json?ref=main")) return response({ type: "file", content: Buffer.from(JSON.stringify(expectedSource, null, 2) + "\\n").toString("base64") });
+  throw new Error("Unexpected verification GitHub API call: " + url);
+};
+const verified = await verifyRecipeGitHubSourceOnMain({ token: "test-token", repository: "owner/repo", snapshot, fetchImpl: verifyFetch });
+assert.equal(verified.verified, true);
+assert.equal(verified.mainSha, "verified-main-sha");
+console.log("Recipe GitHub publisher and merge verification tests passed.");
