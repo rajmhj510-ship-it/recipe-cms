@@ -14,6 +14,10 @@ await assert.rejects(
   () => createRecipeGitHubPullRequest({ token: "", repository: "owner/repo", eventId: "evt", snapshot }),
   /configuration is incomplete/,
 );
+await assert.rejects(
+  () => createRecipeGitHubPullRequest({ token: "test", repository: "owner/../repo", eventId: "evt", snapshot }),
+  (error) => error instanceof RecipeGitHubPublishConflict && /repository configuration is invalid/.test(error.message),
+);
 let networkCalls = 0;
 await assert.rejects(
   () => createRecipeGitHubPullRequest({ token: "test", repository: "owner/repo", eventId: "evt", snapshot: { ...snapshot, slug: "../unsafe" }, fetchImpl: async () => { networkCalls += 1; throw new Error("unexpected network call"); } }),
