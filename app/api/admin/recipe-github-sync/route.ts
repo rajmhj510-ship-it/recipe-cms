@@ -40,7 +40,7 @@ async function claimNextEvent(workerId: string) {
             WHERE prior."recipeId" = event."recipeId"
               AND prior."createdAt" < event."createdAt"
               AND prior."attempts" < 5
-              AND prior."status" IN ('PENDING'::"RecipeGitHubSyncStatus", 'PROCESSING'::"RecipeGitHubSyncStatus", 'PR_OPEN'::"RecipeGitHubSyncStatus", 'FAILED'::"RecipeGitHubSyncStatus", 'CONFLICT'::"RecipeGitHubSyncStatus")
+              AND prior."status" IN ('PENDING'::"RecipeGitHubSyncStatus", 'PROCESSING'::"RecipeGitHubSyncStatus", 'PR_OPEN'::"RecipeGitHubSyncStatus", 'FAILED'::"RecipeGitHubSyncStatus")
           )
           AND (
           ("status" IN ('PENDING'::"RecipeGitHubSyncStatus", 'FAILED'::"RecipeGitHubSyncStatus") AND "availableAt" <= NOW())
