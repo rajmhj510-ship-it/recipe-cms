@@ -39,10 +39,10 @@ async function createRecipe(formData: FormData) {
 
   const categoryId = categoryIdValue ? Number(categoryIdValue) : null;
   if (categoryId === null) throw new Error("Choose a cookbook cuisine/category.");
-  if (servings === null && !yieldLabel) throw new Error("Enter servings or a yield label for the cookbook source.");
   const prepTime = prepTimeValue ? Number(prepTimeValue) : null;
   const cookTime = cookTimeValue ? Number(cookTimeValue) : null;
   const servings = servingsValue ? Number(servingsValue) : null;
+  if (servings === null && !yieldLabel) throw new Error("Enter servings or a yield label for the cookbook source.");
 
   if (!/^[-a-z0-9]+$/.test(slug) || slug.length > 180) {
     throw new Error("Slug must contain only lowercase letters, numbers, and hyphens.");
