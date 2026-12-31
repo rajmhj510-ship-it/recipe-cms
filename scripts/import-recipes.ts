@@ -272,7 +272,7 @@ async function main() {
           if (applyChanges) {
             await prisma.recipe.update({
               where: { id: existing.id },
-              data: { githubId: sourceId },
+              data: { githubId: sourceId, githubSourceCreated: true },
             });
             linkedSourceIds++;
           } else {
@@ -398,7 +398,7 @@ async function main() {
             data: {
               ...(sourceId !== undefined &&
               !(await tx.recipe.findUnique({ where: { githubId: sourceId } }))
-                ? { githubId: sourceId }
+                ? { githubId: sourceId, githubSourceCreated: true }
                 : {}),
               title,
               slug,
