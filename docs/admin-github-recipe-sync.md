@@ -1,0 +1,103 @@
+# Admin-to-GitHub recipe synchronization
+
+Status: implementation design / not enabled.
+
+## Goal
+
+Keep admin-managed Neon recipes and the version-controlled cookbook JSON aligned without allowing an admin save to write directly to `main`. Neon remains the transactional runtime store. GitHub remains the reviewed, version-controlled cookbook source.
+
+## Current behaviour confirmed on main
+
+- `Recipe.githubId` is nullable and unique; it is the source identity and must be used to match existing cookbook records.
+- The admin create action inserts a recipe and its ingredient/instruction sections in one Prisma transaction, but does not assign `githubId`.
+- The edit action updates the database recipe and sections; it does not publish JSON.
+- The source catalogue uses one recipe JSON file per recipe, cuisine index files such as `content/cookbook/data/indian.json`, and `content/cookbook/data/index.json` as the cuisine registry.
+- Existing scripts implement guarded source-to-database synchronization. They do not implement admin-to-source publishing.
+- Admin-only records with a null `githubId` must not be matched to a source file by title or slug automatically.
+
+## Required data model
+
+Add an outbox model in a new Prisma migration. Suggested fields:
+
+- `id`: UUID primary key.
+- `recipeId`: relation to Recipe; retain a scalar snapshot/reference for delete events if the relation is nullable.
+- `operation`: `CREATE`, `UPDATE`, or `DELETE`.
+- `status`: `PENDING`, `PROCESSING`, `PR_OPEN`, `SYNCED`, `RETRYABLE_FAILURE`, or `CONFLICT`.
+- `payload`: immutable JSON snapshot sufficient to render the cookbook recipe at the time of save.
+- `sourcePath`, `sourceBlobSha`, `sourceBaseSha`, `pullRequestUrl`, `pullRequestNumber`.
+- `attemptCount`, `lastError`, `createdAt`, `updatedAt`, `processedAt`.
+
+Create/update the recipe and its outbox event in the same Prisma transaction. The publisher must use the immutable event payload, not re-read mutable recipe state midway through a publish. Coalesce only events that have not started processing; preserve an auditable history of published events.
+
+## Source identity and allocation
+
+- Existing records: only update the source file identified by the exact non-null `githubId`. Verify that the JSON file ID and the cuisine index entry both agree before preparing a change.
+- Existing records with null `githubId`: mark `CONFLICT` / manual reconciliation required. Never infer identity from title or slug.
+- New records: allocate a globally unique source ID using a database-backed allocator protected by a transaction/unique constraint. Seed the allocator only after a read-only scan of all source recipe IDs. Do not assume the Prisma database ID or a hard-coded cuisine range is a valid source ID.
+- Reject duplicate IDs and ambiguous source paths before creating a PR.
+
+## Serialization and index updates
+
+The publisher must serialize the full source recipe structure: metadata, ingredient sections/items, instruction sections/steps, chef tips, serving suggestions, and the supported yield/time fields. It must preserve the established source JSON field names and quantity-first ingredient text.
+
+For a create:
+1. Resolve the category to exactly one registered cuisine in `content/cookbook/data/index.json`.
+2. Generate a safe lowercase slug and source path under `content/cookbook/data/<cuisine>/`.
+3. Validate image references against the local cookbook image library. Remote URLs must not be emitted as cookbook image paths.
+4. Add the complete summary record to the matching cuisine index.
+
+For an edit:
+1. Verify the current source JSON and cuisine index entry using the stored source ID.
+2. Update the recipe file and index metadata in the same Git commit.
+3. If the cuisine changes, remove the old index entry and add the new entry; move/rename the recipe file only after verifying the destination is unoccupied.
+4. If the slug changes, update the file path and index reference atomically.
+
+The master cuisine index changes only when a category is formally added or removed. A recipe create/edit must not alter it unnecessarily.
+
+For a delete, first use an explicit admin confirmation and create a reviewable deletion PR. Do not delete source files automatically as a side effect of a Neon delete. Prefer a soft-delete/tombstone state until the PR is merged and the database/source outcome is reconciled.
+
+## GitHub publishing and conflict protection
+
+- Use a server-only GitHub App installation token (preferred) or a narrowly scoped fine-grained token. Never expose credentials to browser code, logs, recipe payloads, or error messages.
+- Grant only repository Contents read/write and Pull Requests read/write permissions for this repository.
+- Create a dedicated branch from the current `main` for a publishing batch. Do not push to `main`.
+- Read each target file and retain its blob SHA. Before updating, ensure the base branch has not changed the target since it was read. A mismatch is a `CONFLICT`, not an overwrite opportunity.
+- Update recipe JSON and all affected cuisine index files in one commit/tree so the PR is atomic.
+- Open a draft PR with event IDs, recipe IDs, validation summary, and a concise change description. Do not auto-merge.
+- If main advances in unrelated files, refresh the branch; if a target file changed, re-plan from the new source and require a fresh conflict check.
+- Retry transient network/rate-limit failures with bounded exponential backoff. Never retry validation errors or identity conflicts blindly.
+
+## Validation gates
+
+Before a PR is opened:
+- Parse JSON and reject duplicate object keys.
+- Validate the complete recipe schema and required ingredient/instruction content.
+- Verify recipe ID uniqueness across the entire catalogue.
+- Verify each cuisine index has one entry per recipe, with matching ID, category, path, title, image, time, difficulty, description, and servings metadata.
+- Verify the master cuisine index is unchanged unless category registry work is explicitly part of the event.
+- Verify every local image path resolves to a file in `public/cookbook/images/`.
+- Run cookbook validation and index audit scripts against the proposed tree.
+- Verify the PR diff contains only the expected recipe JSON and index files.
+
+## Admin experience
+
+Display per-recipe status: Pending, Publishing, PR awaiting review, Synced, Failed (retry available), or Conflict (manual action required). Provide the PR link and last error without leaking credentials. A save succeeds when the database transaction succeeds; show GitHub publishing as a separate asynchronous status so a GitHub outage does not roll back a valid admin save.
+
+Do not label a record "Synced" until the PR is merged and the merged source content has been verified against the event payload. A PR merely being opened is not synchronization completion.
+
+## Worker and operational model
+
+Use a protected server-side worker/route or scheduled job to claim outbox rows with a lease/lock, process one batch, and persist status transitions. The worker must be idempotent: processing the same event twice must not create duplicate files, duplicate index entries, or duplicate PRs. Store the branch and PR identifiers before marking the event as awaiting review.
+
+The worker should batch nearby events into a single PR to avoid noisy review and excessive GitHub API calls, while preserving per-event status. Enforce a maximum batch size and deterministic ordering.
+
+## Rollout and safety
+
+1. Implement schema migration, outbox repository, serializer, validator, and worker on a feature branch.
+2. Add unit/integration tests with a temporary local PostgreSQL database and mocked GitHub API.
+3. Test end-to-end against a disposable GitHub branch and a non-production database.
+4. Confirm GitHub credentials are configured as server-only secrets.
+5. Deploy only after review; keep the feature disabled by default until a production canary is explicitly enabled.
+6. Do not backfill existing null-`githubId` rows automatically. Reconcile them through a separate, reviewed process.
+
+No production data changes, GitHub main changes, or deployment actions are part of this design.
