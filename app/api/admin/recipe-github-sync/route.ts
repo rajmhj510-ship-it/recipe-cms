@@ -5,6 +5,7 @@ import { COOKIE_NAME, verifyAdminSession } from "@/lib/admin-auth";
 import { prisma } from "@/lib/prisma";
 import { allocateNextRecipeGitHubId } from "@/lib/recipe-github-id-allocator.mjs";
 import { createRecipeGitHubPullRequest, RecipeGitHubPublishConflict } from "@/lib/recipe-github-publisher.mjs";
+import { scheduleRecipeGitHubSync } from "@/lib/schedule-recipe-github-sync";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
