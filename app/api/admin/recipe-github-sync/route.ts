@@ -37,7 +37,9 @@ async function claimNextEvent(workerId: string) {
           AND NOT EXISTS (
             SELECT 1 FROM "RecipeGitHubSyncEvent" AS prior
             WHERE prior."recipeId" = event."recipeId"
-              AND prior."status" = 'PR_OPEN'::"RecipeGitHubSyncStatus"
+              AND prior."createdAt" < event."createdAt"
+              AND prior."attempts" < 5
+              AND prior."status" IN ('PENDING'::"RecipeGitHubSyncStatus", 'PROCESSING'::"RecipeGitHubSyncStatus", 'PR_OPEN'::"RecipeGitHubSyncStatus", 'FAILED'::"RecipeGitHubSyncStatus")
           )
           AND (
           ("status" IN ('PENDING'::"RecipeGitHubSyncStatus", 'FAILED'::"RecipeGitHubSyncStatus") AND "availableAt" <= NOW())
@@ -101,7 +103,7 @@ export async function POST(request: NextRequest) {
       const delayMs = Math.min(60_000 * 2 ** Math.max(0, event.attempts - 1), 60 * 60 * 1000);
       await prisma.recipeGitHubSyncEvent.update({
         where: { id: event.id },
-        data: { status: conflict ? "CONFLICT" : "FAILED", availableAt: new Date(Date.now() + delayMs), lockedAt: null, lockedBy: null, lastError: message },
+        data: { status: conflict || event.attempts >= 5 ? "CONFLICT" : "FAILED", availableAt: new Date(Date.now() + delayMs), lockedAt: null, lockedBy: null, lastError: message },
       }).catch(() => undefined);
     }
     return NextResponse.json({ error: error instanceof Error ? error.message : "Recipe publishing failed.", eventId: event?.id }, { status: 500, headers: { "Cache-Control": "no-store" } });
