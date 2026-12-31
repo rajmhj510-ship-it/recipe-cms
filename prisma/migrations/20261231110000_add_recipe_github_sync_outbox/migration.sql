@@ -30,7 +30,7 @@ CREATE TABLE "RecipeGitHubSyncEvent" (
   "pullRequestUrl" TEXT,
   "publishedCommitSha" TEXT,
   "lastError" TEXT,
-  "createdAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  "createdAt" TIMESTAMP(6) NOT NULL DEFAULT clock_timestamp(),
   "updatedAt" TIMESTAMP(3) NOT NULL,
   CONSTRAINT "RecipeGitHubSyncEvent_pkey" PRIMARY KEY ("id")
 );
