@@ -42,6 +42,20 @@ await assert.rejects(
   () => createRecipeGitHubPullRequest({ token: "test-token", repository: "owner/repo", eventId: "evt-duplicate", snapshot, isNew: true, fetchImpl: duplicateRegistryFetch }),
   (error) => error instanceof RecipeGitHubPublishConflict && /duplicate category or cuisine file path/.test(error.message),
 );
+const invalidCuisineRegistry = [{ category: "Indian", file: "data/index.json" }];
+const invalidCuisineFetch = async (url) => {
+  if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "main-sha" } });
+  if (url.endsWith("/git/commits/main-sha")) return response({ tree: { sha: "base-tree-sha" } });
+  if (url.includes("/git/trees/base-tree-sha?recursive=1")) return response({ truncated: false, tree: [] });
+  if (url.includes("/contents/content/cookbook/data/index.json?ref=main-sha")) {
+    return response({ type: "file", content: Buffer.from(JSON.stringify(invalidCuisineRegistry)).toString("base64") });
+  }
+  throw new Error("Publisher should reject the master index as a cuisine index: " + url);
+};
+await assert.rejects(
+  () => createRecipeGitHubPullRequest({ token: "test-token", repository: "owner/repo", eventId: "evt-invalid-cuisine", snapshot, isNew: true, fetchImpl: invalidCuisineFetch }),
+  (error) => error instanceof RecipeGitHubPublishConflict && /invalid entry/.test(error.message),
+);
 const apiCalls = [];
 const masterIndex = [{ category: "Indian", file: "data/indian.json" }];
 const fetchMock = async (url, options = {}) => {
