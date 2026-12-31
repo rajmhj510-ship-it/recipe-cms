@@ -223,6 +223,25 @@ await assert.rejects(
   () => verifyRecipeGitHubSourceOnMain({ token: "test-token", repository: "owner/repo", snapshot, fetchImpl: orphanVerifyFetch }),
   (error) => error instanceof RecipeGitHubPublishConflict && /orphaned\/unindexed recipe file after merge/.test(error.message),
 );
+const duplicateVerifiedIndex = [
+  verifiedIndex[0],
+  { ...verifiedIndex[0], title: "Duplicate ID recipe", file: "data/indian/duplicate-id-recipe.json" },
+];
+const duplicateIdVerifyFetch = async (url) => {
+  if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "verified-main-sha" } });
+  if (url.endsWith("/git/commits/verified-main-sha")) return response({ tree: { sha: "verified-tree-sha" } });
+  if (url.includes("/git/trees/verified-tree-sha?recursive=1")) return response({ truncated: false, tree: [
+    { type: "blob", path: "content/cookbook/data/indian/test-recipe.json" },
+    { type: "blob", path: "content/cookbook/data/indian/duplicate-id-recipe.json" },
+  ] });
+  if (url.includes("/contents/content/cookbook/data/index.json?ref=verified-main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedMaster)).toString("base64") });
+  if (url.includes("/contents/content/cookbook/data/indian.json?ref=verified-main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(duplicateVerifiedIndex)).toString("base64") });
+  throw new Error("Unexpected duplicate-ID verification API call: " + url);
+};
+await assert.rejects(
+  () => verifyRecipeGitHubSourceOnMain({ token: "test-token", repository: "owner/repo", snapshot, fetchImpl: duplicateIdVerifyFetch }),
+  (error) => error instanceof RecipeGitHubPublishConflict && /duplicate recipe ID after merge/.test(error.message),
+);
 const wrongPathIndex = [{ ...verifiedIndex[0], file: "data/indian/other-recipe.json" }];
 const wrongPathTree = [{ type: "blob", path: "content/cookbook/data/indian/other-recipe.json" }];
 const wrongPathFetch = async (url) => {
