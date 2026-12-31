@@ -112,6 +112,9 @@ jobs:
       - name: Test GitHub publisher conflict handling
         run: npm run test:recipe-github-publisher
 
+      - name: Test GitHub webhook validation
+        run: npm run test:recipe-github-webhook
+
       - name: Test cookbook image audit
         run: npm run test:cookbook-image-audit
 
