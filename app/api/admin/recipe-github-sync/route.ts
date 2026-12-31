@@ -14,7 +14,7 @@ type ClaimedEvent = {
   id: string;
   recipeId: number | null;
   operation: "UPSERT" | "DELETE";
-  payload: { version?: number; recipe?: Record<string, unknown> };
+  payload: { version?: number; isNew?: boolean; recipe?: Record<string, unknown> };
   attempts: number;
   createdAt: Date;
   claimError?: string;
@@ -78,8 +78,11 @@ async function claimNextEvent(workerId: string) {
     const current = await tx.recipe.findUnique({ where: { id: event.recipeId }, select: { githubId: true, githubSourceCreated: true } });
     if (!current) return { ...event, claimError: "The recipe referenced by this outbox event no longer exists." };
     if (current.githubSourceCreated && current.githubId == null) return { ...event, claimError: "Recipe is marked as GitHub-published but has no source ID." };
-    const isNew = !current.githubSourceCreated;
+    const isNew = event.payload.isNew === true && !current.githubSourceCreated;
     if (snapshot.githubId == null) {
+      if (current.githubId == null && event.payload.isNew !== true) {
+        return { ...event, claimError: "This existing database recipe has no GitHub source ID; manual source reconciliation is required before publishing." };
+      }
       const githubId = current.githubId ?? await allocateNextRecipeGitHubId(tx);
       if (current.githubId == null) await tx.recipe.update({ where: { id: event.recipeId }, data: { githubId } });
       snapshot.githubId = githubId;
