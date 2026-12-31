@@ -103,6 +103,9 @@ jobs:
       - name: Test guarded recipe content sync manifest validation
         run: npm run test:approved-recipe-content-sync
 
+      - name: Test admin recipe GitHub serializer
+        run: npm run test:recipe-github-serializer
+
       - name: Test cookbook image audit
         run: npm run test:cookbook-image-audit
 
