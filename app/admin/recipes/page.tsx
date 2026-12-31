@@ -19,7 +19,15 @@ async function deleteRecipe(formData: FormData) {
   }
 
   await prisma.$transaction(async (tx) => {
-    const recipe = await tx.recipe.findUnique({ where: { id }, select: { githubId: true, githubSourceCreated: true } });
+    // Lock the recipe row before checking sync history. This serializes deletion
+    // with an admin edit that writes its outbox event in the same transaction.
+    const recipes = await tx.$queryRaw<{ id: number; githubId: number | null; githubSourceCreated: boolean }[]>\`
+      SELECT "id", "githubId", "githubSourceCreated"
+      FROM "Recipe"
+      WHERE "id" = ${id}
+      FOR UPDATE
+    \`;
+    const recipe = recipes[0];
     if (!recipe) return;
     if (recipe.githubSourceCreated || recipe.githubId !== null) {
       throw new Error("This recipe has a GitHub source ID or linked source JSON. Delete publishing is not enabled yet, so it cannot be deleted from admin.");
