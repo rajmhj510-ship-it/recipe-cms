@@ -124,7 +124,7 @@ async function updateRecipe(id: number, formData: FormData) {
   const result = await prisma.$transaction(async (tx) => {
     const existing = await tx.recipe.findUnique({
       where: { id },
-      select: { slug: true, prepTime: true, cookTime: true },
+      select: { slug: true, prepTime: true, cookTime: true, githubId: true, githubSourceCreated: true },
     });
 
     if (!existing) {
@@ -210,6 +210,13 @@ async function updateRecipe(id: number, formData: FormData) {
         instructionSections: { orderBy: { position: "asc" }, include: { steps: { orderBy: { position: "asc" } } } },
       },
     });
+    const priorSyncEvents = await tx.recipeGitHubSyncEvent.findMany({
+      where: { recipeId: id, operation: "UPSERT" },
+      select: { payload: true },
+    });
+    const isNewSource = existing.githubId == null && !existing.githubSourceCreated &&
+      priorSyncEvents.some((event) => (event.payload as { isNew?: boolean }).isNew === true);
+
     await tx.recipeGitHubSyncEvent.updateMany({
       where: { recipeId: id, status: { in: ["PENDING", "FAILED"] } },
       data: { status: "CANCELLED", lockedAt: null, lockedBy: null, lastError: "Superseded by a newer admin save." },
@@ -218,7 +225,7 @@ async function updateRecipe(id: number, formData: FormData) {
       data: {
         recipeId: id,
         operation: "UPSERT",
-        payload: JSON.parse(JSON.stringify({ version: 1, recipe: snapshot })),
+        payload: JSON.parse(JSON.stringify({ version: 1, isNew: isNewSource, recipe: snapshot })),
       },
     });
 
