@@ -94,18 +94,19 @@ export async function POST(request: NextRequest) {
     if (event.claimError) throw new RecipeGitHubPublishConflict(event.claimError);
     if (!event.payload.recipe) throw new RecipeGitHubPublishConflict("Outbox event has no recipe snapshot.");
     const result = await createRecipeGitHubPullRequest({ token, repository, eventId: event.id, snapshot: event.payload.recipe, isNew: event.isNew });
-    await prisma.recipeGitHubSyncEvent.update({
-      where: { id: event.id },
+    const completed = await prisma.recipeGitHubSyncEvent.updateMany({
+      where: { id: event.id, lockedBy: workerId, status: "PROCESSING" },
       data: { status: "PR_OPEN", branchName: result.branchName, pullRequestNumber: result.pullRequestNumber, pullRequestUrl: result.pullRequestUrl, publishedCommitSha: result.publishedCommitSha, lockedAt: null, lockedBy: null, lastError: null },
     });
+    if (completed.count !== 1) return NextResponse.json({ error: "Sync lease expired before the publisher could record its pull request." }, { status: 409, headers: { "Cache-Control": "no-store" } });
     return NextResponse.json({ processed: true, eventId: event.id, status: "PR_OPEN", pullRequestUrl: result.pullRequestUrl }, { headers: { "Cache-Control": "no-store" } });
   } catch (error) {
     if (event) {
       const conflict = error instanceof RecipeGitHubPublishConflict;
       const message = error instanceof Error ? error.message.slice(0, 1000) : "Unknown publisher error.";
       const delayMs = Math.min(60_000 * 2 ** Math.max(0, event.attempts - 1), 60 * 60 * 1000);
-      await prisma.recipeGitHubSyncEvent.update({
-        where: { id: event.id },
+      await prisma.recipeGitHubSyncEvent.updateMany({
+        where: { id: event.id, lockedBy: workerId, status: "PROCESSING" },
         data: { status: conflict || event.attempts >= 5 ? "CONFLICT" : "FAILED", availableAt: new Date(Date.now() + delayMs), lockedAt: null, lockedBy: null, lastError: message },
       }).catch(() => undefined);
     }
