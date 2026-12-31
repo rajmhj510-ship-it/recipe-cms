@@ -28,6 +28,8 @@ async function createRecipe(formData: FormData) {
   const cookTimeValue = String(formData.get("cookTime") || "");
   const servingsValue = String(formData.get("servings") || "");
   const yieldLabel = String(formData.get("yieldLabel") || "").trim();
+  const time = String(formData.get("time") || "").trim();
+  const difficulty = String(formData.get("difficulty") || "").trim();
 
   if (!title || !slug || !ingredientsText || !instructionsText) {
     throw new Error(
@@ -42,6 +44,10 @@ async function createRecipe(formData: FormData) {
 
   if (!/^[-a-z0-9]+$/.test(slug) || slug.length > 180) {
     throw new Error("Slug must contain only lowercase letters, numbers, and hyphens.");
+  }
+
+  if (!time || time.length > 200 || !["Easy", "Medium", "Hard"].includes(difficulty)) {
+    throw new Error("A preparation/cooking time summary and valid difficulty are required for cookbook publishing.");
   }
 
   if (description.length > 5000 || title.length > 200 || yieldLabel.length > 120) {
@@ -109,6 +115,8 @@ async function createRecipe(formData: FormData) {
         cookTime,
         servings,
         yieldLabel: yieldLabel || null,
+        time,
+        difficulty,
         featured: formData.get("featured") === "on",
         favorite: formData.get("favorite") === "on",
         categoryId,
@@ -282,6 +290,10 @@ export default async function NewRecipePage() {
             </div>
           </div>
 
+          <div className="grid gap-6 sm:grid-cols-2">
+            <div><label className="mb-2 block text-sm font-medium text-gray-700">Difficulty</label><select name="difficulty" required defaultValue="Medium" className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none focus:border-black"><option value="Easy">Easy</option><option value="Medium">Medium</option><option value="Hard">Hard</option></select></div>
+            <div><label className="mb-2 block text-sm font-medium text-gray-700">Time summary</label><input type="text" name="time" required maxLength={200} placeholder="Prep: 15 min | Cooking: 30 min" className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none focus:border-black" /></div>
+          </div>
           <div>
             <label className="mb-2 block text-sm font-medium text-gray-700">Yield label (optional)</label>
             <input type="text" name="yieldLabel" maxLength={120} placeholder="Makes 6 medium parathas" className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none focus:border-black" />
