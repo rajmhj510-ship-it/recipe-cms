@@ -23,7 +23,9 @@ type ClaimedEvent = {
 async function authorized(request: NextRequest) {
   const secret = process.env.RECIPE_GITHUB_SYNC_SECRET;
   const supplied = request.headers.get("authorization")?.replace(/^Bearer\s+/i, "") || "";
-  if (secret && supplied.length === secret.length && timingSafeEqual(Buffer.from(supplied), Buffer.from(secret))) return true;
+  const suppliedBytes = Buffer.from(supplied);
+  const secretBytes = Buffer.from(secret || "");
+  if (secret && suppliedBytes.length > 0 && suppliedBytes.length === secretBytes.length && timingSafeEqual(suppliedBytes, secretBytes)) return true;
   const cookieStore = await cookies();
   return verifyAdminSession(cookieStore.get(COOKIE_NAME)?.value);
 }
