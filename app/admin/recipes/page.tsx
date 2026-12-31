@@ -19,9 +19,9 @@ async function deleteRecipe(formData: FormData) {
   }
 
   await prisma.$transaction(async (tx) => {
-    const recipe = await tx.recipe.findUnique({ where: { id }, select: { githubId: true } });
+    const recipe = await tx.recipe.findUnique({ where: { id }, select: { githubId: true, githubSourceCreated: true } });
     if (!recipe) return;
-    if (recipe.githubId !== null) {
+    if (recipe.githubSourceCreated) {
       throw new Error("This recipe is linked to GitHub source JSON. Delete publishing is not enabled yet, so it cannot be deleted from admin.");
     }
     const activeEvent = await tx.recipeGitHubSyncEvent.findFirst({
@@ -311,7 +311,7 @@ export default async function AdminRecipesPage({
                           <td className="px-6 py-4">
                             {(() => {
                               const sync = latestSyncByRecipe.get(recipe.id);
-                              if (!sync) return <span className="text-sm text-gray-500">{recipe.githubId ? "Source linked" : "Not linked"}</span>;
+                              if (!sync) return <span className="text-sm text-gray-500">{recipe.githubSourceCreated ? "Source linked" : "Not published"}</span>;
                               const label = sync.status === "PR_OPEN" ? "PR awaiting review" : sync.status === "MERGED" ? "Merged" : sync.status === "PENDING" ? "Pending" : sync.status === "PROCESSING" ? "Publishing" : sync.status === "CONFLICT" ? "Conflict" : sync.status === "FAILED" ? "Failed" : sync.status;
                               return <div className="text-sm"><span className={sync.status === "CONFLICT" || sync.status === "FAILED" ? "font-medium text-red-600" : "text-gray-700"}>{label}</span>{sync.pullRequestUrl && <a href={sync.pullRequestUrl} target="_blank" rel="noreferrer" className="ml-2 underline">Open PR</a>}{sync.lastError && <p className="mt-1 max-w-xs text-xs text-red-600">{sync.lastError}</p>}</div>;
                             })()}
