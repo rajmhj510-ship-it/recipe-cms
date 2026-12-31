@@ -69,7 +69,7 @@ const orphanRecipeFetch = async (url) => {
 };
 await assert.rejects(
   () => createRecipeGitHubPullRequest({ token: "test-token", repository: "owner/repo", eventId: "evt-orphan", snapshot, isNew: true, fetchImpl: orphanRecipeFetch }),
-  (error) => error instanceof RecipeGitHubPublishConflict && /orphaned or unindexed recipe JSON/.test(error.message),
+  (error) => error instanceof RecipeGitHubPublishConflict && /orphaned\/unindexed recipe file/.test(error.message),
 );
 const nestedRecipeFetch = async (url) => {
   if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "main-sha" } });
