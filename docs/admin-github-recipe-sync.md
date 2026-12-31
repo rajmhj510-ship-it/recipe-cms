@@ -1,6 +1,6 @@
 # Admin-to-GitHub recipe synchronization
 
-Status: implementation design / not enabled.
+Status: implemented on the feature branch; not merged, migrated, deployed, or enabled in production.
 
 ## Goal
 
@@ -17,15 +17,15 @@ Keep admin-managed Neon recipes and the version-controlled cookbook JSON aligned
 
 ## Required data model
 
-Add an outbox model in a new Prisma migration. Suggested fields:
+The feature branch adds the outbox model and source-ID sequence in a new Prisma migration. The migration also adds `Recipe.githubSourceCreated`, defaulting false and backfilled true for existing rows with a non-null `githubId`. This distinguishes an allocated ID from a source record that has actually been merged and verified. Current fields include:
 
 - `id`: UUID primary key.
-- `recipeId`: relation to Recipe; retain a scalar snapshot/reference for delete events if the relation is nullable.
-- `operation`: `CREATE`, `UPDATE`, or `DELETE`.
-- `status`: `PENDING`, `PROCESSING`, `PR_OPEN`, `SYNCED`, `RETRYABLE_FAILURE`, or `CONFLICT`.
+- `recipeId`: nullable scalar reference, retained for audit history.
+- `operation`: `UPSERT` or `DELETE`.
+- `status`: `PENDING`, `PROCESSING`, `PR_OPEN`, `MERGED`, `FAILED`, `CONFLICT`, or `CANCELLED`.
 - `payload`: immutable JSON snapshot sufficient to render the cookbook recipe at the time of save.
-- `sourcePath`, `sourceBlobSha`, `sourceBaseSha`, `pullRequestUrl`, `pullRequestNumber`.
-- `attemptCount`, `lastError`, `createdAt`, `updatedAt`, `processedAt`.
+- `branchName`, `pullRequestUrl`, `pullRequestNumber`, `publishedCommitSha`.
+- `attempts`, `availableAt`, lease fields, `lastError`, `createdAt`, and `updatedAt`.
 
 Create/update the recipe and its outbox event in the same Prisma transaction. The publisher must use the immutable event payload, not re-read mutable recipe state midway through a publish. Coalesce only events that have not started processing; preserve an auditable history of published events.
 
@@ -73,21 +73,17 @@ For a delete, first use an explicit admin confirmation and create a reviewable d
 
 ## Validation gates
 
-Before a PR is opened:
-- Parse JSON and reject duplicate object keys.
-- Validate the complete recipe schema and required ingredient/instruction content.
-- Verify recipe ID uniqueness across the entire catalogue.
-- Verify each cuisine index has one entry per recipe, with matching ID, category, path, title, image, time, difficulty, description, and servings metadata.
-- Verify the master cuisine index is unchanged unless category registry work is explicitly part of the event.
-- Verify every local image path resolves to a file in `public/cookbook/images/`.
-- Run cookbook validation and index audit scripts against the proposed tree.
-- Verify the PR diff contains only the expected recipe JSON and index files.
+Before a PR is merged:
+- The serializer rejects incomplete recipe metadata, unsafe image paths, missing ingredient/instruction content, and invalid source IDs.
+- The publisher verifies unique source identity in cuisine indexes, existing recipe JSON ID agreement, registered cuisine, local image existence, safe destination paths, and occupied paths.
+- The generated recipe JSON and affected cuisine indexes are written atomically in one Git commit. The PR quality workflow then runs the repository cookbook validator and index audit against the proposed branch; a failed check must be resolved before merge.
+- The merge webhook re-fetches the merged recipe JSON and cuisine-index metadata from `main` and compares them to the immutable event snapshot before marking the event `MERGED` and the recipe source as created.
 
 ## Publisher implementation
 
-The worker is exposed as a Node.js POST route at `/api/admin/recipe-github-sync`, protected by the admin session or a bearer secret. A GitHub `pull_request` webhook, verified with `RECIPE_GITHUB_SYNC_WEBHOOK_SECRET`, moves an event to `MERGED` only after the merged source JSON and cuisine-index metadata are fetched from `main` and verified against the immutable event snapshot. Later events for a recipe wait while an earlier PR remains open. It claims one outbox row using `FOR UPDATE SKIP LOCKED`, allocates a source ID and persists it with the event snapshot in the same transaction, then calls the GitHub publisher. Configure `RECIPE_GITHUB_SYNC_SECRET`, `RECIPE_GITHUB_SYNC_TOKEN`, and optionally `RECIPE_GITHUB_SYNC_REPOSITORY` as server-only environment variables. No schedule or production secret is configured by this branch.
+The worker is exposed as a Node.js POST route at `/api/admin/recipe-github-sync`, protected by the admin session or a bearer secret. A GitHub `pull_request` webhook, verified with `RECIPE_GITHUB_SYNC_WEBHOOK_SECRET`, moves an event to `MERGED` only after the merged source JSON and cuisine-index metadata are fetched from `main` and verified against the immutable event snapshot. Later events for a recipe wait while an earlier PR remains open. It claims one outbox row using `FOR UPDATE SKIP LOCKED`, allocates a source ID and persists it with the event snapshot in the same transaction, then calls the GitHub publisher. Configure `RECIPE_GITHUB_SYNC_TOKEN` as a server-only secret. `RECIPE_GITHUB_SYNC_SECRET` is optional for bearer-authenticated scheduled calls; the admin session is also accepted. Configure `RECIPE_GITHUB_SYNC_WEBHOOK_SECRET` on both GitHub and the deployment for the `pull_request` webhook, and optionally set `RECIPE_GITHUB_SYNC_REPOSITORY`. No production secrets or webhook are configured by this branch.
 
-The server-side publisher reads the current `main` tree, validates source identity and the local image, writes the recipe JSON and affected cuisine indexes in one Git commit, creates an isolated branch, and opens a draft PR. It refuses duplicate/missing IDs, unknown cuisines, unsafe slugs or paths, missing image files, occupied destinations, and pre-existing orphan publishing branches. It never commits directly to `main` and never auto-merges.
+The admin recipe list includes a manual Process next GitHub sync control and per-recipe sync status. The server-side publisher reads the current `main` tree, validates source identity and the local image, writes the recipe JSON and affected cuisine indexes in one Git commit, creates an isolated branch, and opens a draft PR. It refuses duplicate/missing IDs, unknown cuisines, unsafe slugs or paths, missing image files, occupied destinations, and pre-existing orphan publishing branches. It never commits directly to `main` and never auto-merges.
 
 ## Admin experience
 
@@ -99,7 +95,7 @@ Do not label a record "Synced" until the PR is merged and the merged source cont
 
 Use a protected server-side worker/route or scheduled job to claim outbox rows with a lease/lock, process one batch, and persist status transitions. The worker must be idempotent: processing the same event twice must not create duplicate files, duplicate index entries, or duplicate PRs. Store the branch and PR identifiers before marking the event as awaiting review.
 
-The worker should batch nearby events into a single PR to avoid noisy review and excessive GitHub API calls, while preserving per-event status. Enforce a maximum batch size and deterministic ordering.
+The current worker processes one event per draft PR and serializes later events for the same recipe behind an earlier open PR. Batching multiple recipes into one PR is a future optimization, not part of this implementation.
 
 ## Rollout and safety
 
