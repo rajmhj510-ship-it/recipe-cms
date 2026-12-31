@@ -106,6 +106,9 @@ jobs:
       - name: Test admin recipe GitHub serializer
         run: npm run test:recipe-github-serializer
 
+      - name: Test GitHub recipe ID allocator
+        run: npm run test:recipe-github-id-allocator
+
       - name: Test cookbook image audit
         run: npm run test:cookbook-image-audit
 
