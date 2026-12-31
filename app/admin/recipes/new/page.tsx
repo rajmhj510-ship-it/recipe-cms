@@ -207,10 +207,10 @@ export default async function NewRecipePage() {
 
 
           <div role="note" className="mb-6 rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
-            <p className="font-semibold">Source-of-truth reminder</p>
-            <p className="mt-1">This form saves directly to the application database. It does not create a GitHub recipe JSON file or assign a GitHub source ID. For permanent cookbook additions, add and review the recipe in the version-controlled source first.</p>
+            <p className="font-semibold">GitHub source synchronization</p>
+            <p className="mt-1">Saving creates the recipe in the application database and records a pending GitHub sync event. Once the server-side publisher is configured, use the Process next GitHub sync control on Recipe Management to open a draft pull request. The source JSON changes only after that pull request is reviewed and merged.</p>
             <a href="https://github.com/rajmhj510-ship-it/recipe-cms/tree/main/content/cookbook/data" target="_blank" rel="noreferrer" className="mt-2 inline-block font-semibold underline">Open the GitHub cookbook source</a>
-            <p className="mt-1">The save also records a pending synchronization event. GitHub publishing is not active yet, so the source JSON and GitHub ID are not created by this form today.</p>
+            <p className="mt-1">A source ID is assigned safely by the publisher, not from the database recipe ID.</p>
           </div>
         <form
           action={createRecipe}
