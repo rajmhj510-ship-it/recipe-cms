@@ -148,6 +148,23 @@ async function createRecipe(formData: FormData) {
         sectionId: instructionSection.id,
       })),
     });
+
+    // Persist an immutable recipe snapshot in the same transaction as the admin save.
+    const snapshot = await tx.recipe.findUniqueOrThrow({
+      where: { id: recipe.id },
+      include: {
+        category: true,
+        ingredientSections: { orderBy: { position: "asc" }, include: { items: { orderBy: { position: "asc" } } } },
+        instructionSections: { orderBy: { position: "asc" }, include: { steps: { orderBy: { position: "asc" } } } },
+      },
+    });
+    await tx.recipeGitHubSyncEvent.create({
+      data: {
+        recipeId: recipe.id,
+        operation: "UPSERT",
+        payload: JSON.parse(JSON.stringify({ version: 1, recipe: snapshot })),
+      },
+    });
   });
 
   redirect("/admin/recipes");
