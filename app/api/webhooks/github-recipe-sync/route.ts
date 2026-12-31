@@ -23,7 +23,8 @@ export async function POST(request: NextRequest) {
   if (request.headers.get("x-github-event") !== "pull_request") return NextResponse.json({ received: true, ignored: true });
   let payload: { repository?: { full_name?: string }; action?: string; pull_request?: { number?: number; merged?: boolean; merge_commit_sha?: string | null; base?: { ref?: string }; head?: { repo?: { full_name?: string } | null } } };
   try { payload = JSON.parse(rawBody); } catch { return NextResponse.json({ error: "Invalid webhook JSON." }, { status: 400 }); }
-  const repository = process.env.RECIPE_GITHUB_SYNC_REPOSITORY || "rajmhj510-ship-it/recipe-cms";
+  const repository = process.env.RECIPE_GITHUB_SYNC_REPOSITORY;
+  if (!repository) return NextResponse.json({ error: "Webhook source repository is not configured." }, { status: 503 });
   if (payload.repository?.full_name !== repository || payload.pull_request?.head?.repo?.full_name !== repository) {
     return NextResponse.json({ error: "Webhook repository does not match the configured source repository." }, { status: 403 });
   }
