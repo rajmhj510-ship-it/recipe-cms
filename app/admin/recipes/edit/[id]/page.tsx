@@ -311,7 +311,7 @@ export default async function EditRecipePage({
 
         <div role="note" className="mb-6 rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
           <p className="font-semibold">Database-only edit</p>
-          <p className="mt-1">Saving this form changes the application database only. It does not update the version-controlled GitHub recipe JSON. Make durable cookbook corrections in the GitHub source and reconcile production separately; do not assume this edit is synchronized back to GitHub.</p>
+          <p className="mt-1">Saving this form updates the application database and records a pending synchronization event. GitHub publishing is not active yet, so the version-controlled recipe JSON is not updated by this save today.</p>
         </div>
 
         <form
