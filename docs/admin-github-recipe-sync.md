@@ -36,6 +36,10 @@ Create/update the recipe and its outbox event in the same Prisma transaction. Th
 - New records: allocate a globally unique source ID using a database-backed allocator protected by a transaction/unique constraint. Seed the allocator only after a read-only scan of all source recipe IDs. Do not assume the Prisma database ID or a hard-coded cuisine range is a valid source ID.
 - Reject duplicate IDs and ambiguous source paths before creating a PR.
 
+## Source ID allocator
+
+`RecipeGitHubIdSequence` is a singleton database row (`id = 1`). Its `nextValue` is seeded to 3007 from a read-only scan of all 15 cuisine index files: 365 unique positive IDs, with a maximum of 3006 and no duplicate index IDs. Allocation is an atomic database increment inside the worker transaction; the allocated ID is `updated.nextValue - 1`. The primary key and the existing unique constraint on `Recipe.githubId` are the final collision guards. The allocator fails closed if the seed row is absent or the returned value is invalid. Before creating a PR, the publisher must also verify that the chosen ID is unused in the current `main` source tree; if another source commit has taken that ID, mark the event `CONFLICT` rather than overwriting or guessing.
+
 ## Serialization and index updates
 
 The publisher must serialize the full source recipe structure: metadata, ingredient sections/items, instruction sections/steps, chef tips, serving suggestions, and the supported yield/time fields. It must preserve the established source JSON field names and quantity-first ingredient text.
