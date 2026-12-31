@@ -56,6 +56,21 @@ await assert.rejects(
   () => createRecipeGitHubPullRequest({ token: "test-token", repository: "owner/repo", eventId: "evt-invalid-cuisine", snapshot, isNew: true, fetchImpl: invalidCuisineFetch }),
   (error) => error instanceof RecipeGitHubPublishConflict && /invalid entry/.test(error.message),
 );
+const orphanRecipeFetch = async (url) => {
+  if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "main-sha" } });
+  if (url.endsWith("/git/commits/main-sha")) return response({ tree: { sha: "base-tree-sha" } });
+  if (url.includes("/git/trees/base-tree-sha?recursive=1")) return response({ truncated: false, tree: [
+    { type: "blob", path: "public/cookbook/images/indian/test-recipe.jpg" },
+    { type: "blob", path: "content/cookbook/data/indian/orphan.json" },
+  ] });
+  if (url.includes("/contents/content/cookbook/data/index.json?ref=main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(masterIndex)).toString("base64") });
+  if (url.includes("/contents/content/cookbook/data/indian.json?ref=main-sha")) return response({ type: "file", content: Buffer.from("[]").toString("base64") });
+  throw new Error("Publisher should reject an unindexed recipe JSON file: " + url);
+};
+await assert.rejects(
+  () => createRecipeGitHubPullRequest({ token: "test-token", repository: "owner/repo", eventId: "evt-orphan", snapshot, isNew: true, fetchImpl: orphanRecipeFetch }),
+  (error) => error instanceof RecipeGitHubPublishConflict && /orphaned or unindexed recipe JSON/.test(error.message),
+);
 const apiCalls = [];
 const masterIndex = [{ category: "Indian", file: "data/indian.json" }];
 const fetchMock = async (url, options = {}) => {
