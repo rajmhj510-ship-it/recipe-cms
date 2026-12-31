@@ -1,3 +1,4 @@
+import "server-only";
 import { after } from "next/server";
 import { cookies } from "next/headers";
 import { COOKIE_NAME } from "@/lib/admin-auth";
