@@ -21,9 +21,14 @@ export async function POST(request: NextRequest) {
   const rawBody = await request.text();
   if (!validSignature(rawBody, request.headers.get("x-hub-signature-256"), secret)) return NextResponse.json({ error: "Invalid webhook signature." }, { status: 401 });
   if (request.headers.get("x-github-event") !== "pull_request") return NextResponse.json({ received: true, ignored: true });
-  let payload: { action?: string; pull_request?: { number?: number; merged?: boolean; merge_commit_sha?: string | null } };
+  let payload: { repository?: { full_name?: string }; action?: string; pull_request?: { number?: number; merged?: boolean; merge_commit_sha?: string | null; base?: { ref?: string }; head?: { repo?: { full_name?: string } | null } } };
   try { payload = JSON.parse(rawBody); } catch { return NextResponse.json({ error: "Invalid webhook JSON." }, { status: 400 }); }
+  const repository = process.env.RECIPE_GITHUB_SYNC_REPOSITORY || "rajmhj510-ship-it/recipe-cms";
+  if (payload.repository?.full_name !== repository || payload.pull_request?.head?.repo?.full_name !== repository) {
+    return NextResponse.json({ error: "Webhook repository does not match the configured source repository." }, { status: 403 });
+  }
   if (payload.action !== "closed" || !Number.isSafeInteger(payload.pull_request?.number)) return NextResponse.json({ received: true, ignored: true });
+  if (payload.pull_request?.base?.ref !== "main") return NextResponse.json({ received: true, ignored: true });
   const pullRequestNumber = payload.pull_request!.number!;
   const events = await prisma.recipeGitHubSyncEvent.findMany({ where: { pullRequestNumber, status: "PR_OPEN" } });
   if (!events.length) return NextResponse.json({ received: true, matched: 0 });
