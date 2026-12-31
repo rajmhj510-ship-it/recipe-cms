@@ -153,6 +153,7 @@ async function updateRecipe(id: number, formData: FormData) {
       slug,
       description: description || null,
       image: image || null,
+        imagePath: image.startsWith("/cookbook/images/") ? image : null,
       prepTime,
       cookTime,
       ...(timingChanged ? { timeIsEstimated: false } : {}),
@@ -448,7 +449,7 @@ export default async function EditRecipePage({
 
           <div>
             <ImageUrlPreview
-              defaultValue={recipe.image || ""}
+              defaultValue={recipe.imagePath || recipe.image || ""}
               cookbookImages={cookbookImages}
             />
           </div>
