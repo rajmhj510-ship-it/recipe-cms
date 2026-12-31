@@ -16,6 +16,7 @@ type ClaimedEvent = {
   operation: "UPSERT" | "DELETE";
   payload: { version?: number; recipe?: Record<string, unknown> };
   attempts: number;
+  createdAt: Date;
   claimError?: string;
   isNew?: boolean;
 };
@@ -67,7 +68,7 @@ async function claimNextEvent(workerId: string) {
           "attempts" = event."attempts" + 1, "updatedAt" = NOW()
       FROM candidate
       WHERE event."id" = candidate."id"
-      RETURNING event."id", event."recipeId", event."operation", event."payload", event."attempts"
+      RETURNING event."id", event."recipeId", event."operation", event."payload", event."attempts", event."createdAt"
     `;
     const event = events[0];
     if (!event) return null;
@@ -114,10 +115,20 @@ export async function POST(request: NextRequest) {
     if (event) {
       const conflict = error instanceof RecipeGitHubPublishConflict;
       const message = error instanceof Error ? error.message.slice(0, 1000) : "Unknown publisher error.";
+      const newerEvent = event.recipeId === null ? null : await prisma.recipeGitHubSyncEvent.findFirst({
+        where: { recipeId: event.recipeId, createdAt: { gt: event.createdAt }, status: { in: ["PENDING", "FAILED"] } },
+        select: { id: true },
+      }).catch(() => null);
       const delayMs = Math.min(60_000 * 2 ** Math.max(0, event.attempts - 1), 60 * 60 * 1000);
       await prisma.recipeGitHubSyncEvent.updateMany({
         where: { id: event.id, lockedBy: workerId, status: "PROCESSING" },
-        data: { status: conflict || event.attempts >= 5 ? "CONFLICT" : "FAILED", availableAt: new Date(Date.now() + delayMs), lockedAt: null, lockedBy: null, lastError: message },
+        data: {
+          status: newerEvent ? "CANCELLED" : conflict || event.attempts >= 5 ? "CONFLICT" : "FAILED",
+          availableAt: new Date(Date.now() + delayMs),
+          lockedAt: null,
+          lockedBy: null,
+          lastError: newerEvent ? "Superseded by a newer admin save after this event failed." : message,
+        },
       }).catch(() => undefined);
     }
     return NextResponse.json({ error: error instanceof Error ? error.message : "Recipe publishing failed.", eventId: event?.id }, { status: 500, headers: { "Cache-Control": "no-store" } });
