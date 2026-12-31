@@ -1,0 +1,96 @@
+import { randomUUID, timingSafeEqual } from "node:crypto";
+import { NextRequest, NextResponse } from "next/server";
+import { prisma } from "@/lib/prisma";
+import { allocateNextRecipeGitHubId } from "@/lib/recipe-github-id-allocator.mjs";
+import { createRecipeGitHubPullRequest, RecipeGitHubPublishConflict } from "@/lib/recipe-github-publisher.mjs";
+
+export const runtime = "nodejs";
+export const dynamic = "force-dynamic";
+
+type ClaimedEvent = {
+  id: string;
+  recipeId: number | null;
+  operation: "UPSERT" | "DELETE";
+  payload: { version?: number; recipe?: Record<string, unknown> };
+  attempts: number;
+};
+
+function authorized(request: NextRequest) {
+  const secret = process.env.RECIPE_GITHUB_SYNC_SECRET;
+  const supplied = request.headers.get("authorization")?.replace(/^Bearer\s+/i, "") || "";
+  if (!secret || supplied.length !== secret.length) return false;
+  return timingSafeEqual(Buffer.from(supplied), Buffer.from(secret));
+}
+
+async function claimNextEvent(workerId: string) {
+  return prisma.$transaction(async (tx) => {
+    const events = await tx.$queryRaw<ClaimedEvent[]>`
+      WITH candidate AS (
+        SELECT "id"
+        FROM "RecipeGitHubSyncEvent"
+        WHERE "attempts" < 5 AND (
+          ("status" IN ('PENDING'::"RecipeGitHubSyncStatus", 'FAILED'::"RecipeGitHubSyncStatus") AND "availableAt" <= NOW())
+          OR ("status" = 'PROCESSING'::"RecipeGitHubSyncStatus" AND "lockedAt" < NOW() - INTERVAL '15 minutes')
+        )
+        ORDER BY "createdAt" ASC
+        FOR UPDATE SKIP LOCKED
+        LIMIT 1
+      )
+      UPDATE "RecipeGitHubSyncEvent" AS event
+      SET "status" = 'PROCESSING'::"RecipeGitHubSyncStatus",
+          "lockedAt" = NOW(), "lockedBy" = ${workerId},
+          "attempts" = event."attempts" + 1, "updatedAt" = NOW()
+      FROM candidate
+      WHERE event."id" = candidate."id"
+      RETURNING event."id", event."recipeId", event."operation", event."payload", event."attempts"
+    `;
+    const event = events[0];
+    if (!event) return null;
+    if (event.operation !== "UPSERT") throw new RecipeGitHubPublishConflict("Delete publishing is not enabled; manual review is required.");
+    if (!event.recipeId || !event.payload || typeof event.payload !== "object" || !event.payload.recipe) throw new RecipeGitHubPublishConflict("Outbox event does not contain a valid recipe snapshot.");
+    const snapshot = { ...event.payload.recipe };
+    let isNew = snapshot.githubId == null;
+    if (isNew) {
+      const current = await tx.recipe.findUnique({ where: { id: event.recipeId }, select: { githubId: true } });
+      if (!current) throw new RecipeGitHubPublishConflict("The recipe referenced by this outbox event no longer exists.");
+      const githubId = current.githubId ?? await allocateNextRecipeGitHubId(tx);
+      if (current.githubId == null) {
+        await tx.recipe.update({ where: { id: event.recipeId }, data: { githubId } });
+      } else { isNew = false; }
+      snapshot.githubId = githubId;
+      const payload = { ...event.payload, recipe: snapshot };
+      await tx.recipeGitHubSyncEvent.update({ where: { id: event.id }, data: { payload: payload as never } });
+    }
+    return { ...event, payload: { ...event.payload, recipe: snapshot }, isNew };
+  });
+}
+
+export async function POST(request: NextRequest) {
+  if (!authorized(request)) return NextResponse.json({ error: "Unauthorized" }, { status: 401, headers: { "Cache-Control": "no-store" } });
+  const token = process.env.RECIPE_GITHUB_SYNC_TOKEN;
+  const repository = process.env.RECIPE_GITHUB_SYNC_REPOSITORY || "rajmhj510-ship-it/recipe-cms";
+  if (!token) return NextResponse.json({ error: "Recipe GitHub publisher is not configured." }, { status: 503, headers: { "Cache-Control": "no-store" } });
+  const workerId = randomUUID();
+  let event: (ClaimedEvent & { isNew: boolean }) | null = null;
+  try {
+    event = await claimNextEvent(workerId);
+    if (!event) return NextResponse.json({ processed: false, message: "No pending recipe sync events." }, { headers: { "Cache-Control": "no-store" } });
+    const result = await createRecipeGitHubPullRequest({ token, repository, eventId: event.id, snapshot: event.payload.recipe!, isNew: event.isNew });
+    await prisma.recipeGitHubSyncEvent.update({
+      where: { id: event.id },
+      data: { status: "PR_OPEN", branchName: result.branchName, pullRequestNumber: result.pullRequestNumber, pullRequestUrl: result.pullRequestUrl, publishedCommitSha: result.publishedCommitSha, lockedAt: null, lockedBy: null, lastError: null },
+    });
+    return NextResponse.json({ processed: true, eventId: event.id, status: "PR_OPEN", pullRequestUrl: result.pullRequestUrl }, { headers: { "Cache-Control": "no-store" } });
+  } catch (error) {
+    if (event) {
+      const conflict = error instanceof RecipeGitHubPublishConflict;
+      const message = error instanceof Error ? error.message.slice(0, 1000) : "Unknown publisher error.";
+      const delayMs = Math.min(60_000 * 2 ** Math.max(0, event.attempts - 1), 60 * 60 * 1000);
+      await prisma.recipeGitHubSyncEvent.update({
+        where: { id: event.id },
+        data: { status: conflict ? "CONFLICT" : "FAILED", availableAt: new Date(Date.now() + delayMs), lockedAt: null, lockedBy: null, lastError: message },
+      }).catch(() => undefined);
+    }
+    return NextResponse.json({ error: error instanceof Error ? error.message : "Recipe publishing failed.", eventId: event?.id }, { status: 500, headers: { "Cache-Control": "no-store" } });
+  }
+}
