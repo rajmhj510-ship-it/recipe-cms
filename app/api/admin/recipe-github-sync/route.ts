@@ -85,13 +85,13 @@ export async function POST(request: NextRequest) {
   const repository = process.env.RECIPE_GITHUB_SYNC_REPOSITORY || "rajmhj510-ship-it/recipe-cms";
   if (!token) return NextResponse.json({ error: "Recipe GitHub publisher is not configured." }, { status: 503, headers: { "Cache-Control": "no-store" } });
   const workerId = randomUUID();
-  let event: (ClaimedEvent & { isNew: boolean }) | null = null;
+  let event: ClaimedEvent | null = null;
   try {
     event = await claimNextEvent(workerId);
     if (!event) return NextResponse.json({ processed: false, message: "No pending recipe sync events." }, { headers: { "Cache-Control": "no-store" } });
     if (event.claimError) throw new RecipeGitHubPublishConflict(event.claimError);
     if (!event.payload.recipe) throw new RecipeGitHubPublishConflict("Outbox event has no recipe snapshot.");
-    const result = await createRecipeGitHubPullRequest({ token, repository, eventId: event.id, snapshot: event.payload.recipe, isNew: event.isNew });
+    const result = await createRecipeGitHubPullRequest({ token, repository, eventId: event.id, snapshot: event.payload.recipe, isNew: event.isNew === true });
     const completed = await prisma.recipeGitHubSyncEvent.updateMany({
       where: { id: event.id, lockedBy: workerId, status: "PROCESSING" },
       data: { status: "PR_OPEN", branchName: result.branchName, pullRequestNumber: result.pullRequestNumber, pullRequestUrl: result.pullRequestUrl, publishedCommitSha: result.publishedCommitSha, lockedAt: null, lockedBy: null, lastError: null },
