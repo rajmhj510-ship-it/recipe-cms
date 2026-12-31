@@ -32,7 +32,7 @@ Create/update the recipe and its outbox event in the same Prisma transaction. Th
 ## Source identity and allocation
 
 - Existing records: only update the source file identified by the exact non-null `githubId`. Verify that the JSON file ID and the cuisine index entry both agree before preparing a change.
-- Existing records with null `githubId`: mark `CONFLICT` / manual reconciliation required. Never infer identity from title or slug.
+- Existing records with null `githubId`: mark `CONFLICT` / manual reconciliation required. Never infer identity from title or slug. New admin-created recipes carry an explicit `isNew` origin marker in their immutable outbox snapshot; later edits preserve that marker while the initial publish is pending. A legacy database-only recipe without that origin marker is never assigned a GitHub ID merely because it was edited.
 - New records: allocate a globally unique source ID using a database-backed allocator protected by a transaction/unique constraint. Seed the allocator only after a read-only scan of all source recipe IDs. Do not assume the Prisma database ID or a hard-coded cuisine range is a valid source ID.
 - Reject duplicate IDs and ambiguous source paths before creating a PR.
 
