@@ -18,7 +18,7 @@ Branch: `main`
 ### Current code validation
 
 - Latest application-code quality run: GitHub Actions run `52495832244` passed on code commit `b9eeed6b9113231927c40c0c8c841a7b4eaa7d54`. The job completed successfully, including dependency audit, tests, importer transaction/timing checks, sync-planner and guarded-manifest tests, cookbook JSON/index/editorial/image audits, ingredient-order audit, lint, typecheck, Prisma client generation, Next.js production build and social-image smoke test.
-- Current `main` is `a0311a52ecd44fed68f36cb95e26f7198d833848`; this documentation-only checkpoint was merged as PR #262 on top of `dd5efbfeebc9f6719e230a35c1858a2c1d1f3225`. PR #261 is the source-content completion documentation merge. No application-code PR is open.
+- Current `main` is `f3633fca3d72136a52f4938ad95850ded9741571`; the latest commit is documentation-only PR #263 (`docs: record merged release readiness checkpoint`), following PR #262. The latest application-code commit remains `b9eeed6b9113231927c40c0c8c841a7b4eaa7d54`, whose full quality workflow passed. The later documentation-only commits did not trigger a new application build; no application-code PR is open.
 
 ### Production and deployment gates remain in force
 
