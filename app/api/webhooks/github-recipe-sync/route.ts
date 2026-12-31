@@ -1,6 +1,7 @@
 import { createHmac, timingSafeEqual } from "node:crypto";
 import { NextRequest, NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
+import { scheduleRecipeGitHubSync } from "@/lib/schedule-recipe-github-sync";
 import { verifyRecipeGitHubSourceOnMain, RecipeGitHubPublishConflict } from "@/lib/recipe-github-publisher.mjs";
 
 export const runtime = "nodejs";
@@ -60,5 +61,6 @@ export async function POST(request: NextRequest) {
       });
     }
   }
+  if (verified > 0) await scheduleRecipeGitHubSync({ useBearerSecret: true });
   return NextResponse.json({ received: true, matched: events.length, verified });
 }
