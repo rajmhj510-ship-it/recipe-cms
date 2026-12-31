@@ -30,7 +30,7 @@ export async function POST(request: NextRequest) {
   if (!events.length) return NextResponse.json({ received: true, matched: 0 });
   if (!payload.pull_request?.merged) {
     await prisma.recipeGitHubSyncEvent.updateMany({
-      where: { pullRequestNumber, status: "PR_OPEN" },
+      where: { pullRequestNumber, branchName: payload.pull_request?.head?.ref, status: "PR_OPEN" },
       data: { status: "CONFLICT", lastError: "The draft pull request was closed without merging." },
     });
     await scheduleRecipeGitHubSync({ useBearerSecret: true });
@@ -44,21 +44,24 @@ export async function POST(request: NextRequest) {
       const payloadData = event.payload as { recipe?: Record<string, unknown> };
       if (!payloadData.recipe) throw new RecipeGitHubPublishConflict("Outbox event has no immutable recipe snapshot.");
       const result = await verifyRecipeGitHubSourceOnMain({ token, repository, snapshot: payloadData.recipe });
-      if (event.recipeId !== null) {
-        const linked = await prisma.recipe.updateMany({
-          where: { id: event.recipeId, githubId: payloadData.recipe.githubId as number },
-          data: { githubSourceCreated: true },
+      await prisma.$transaction(async (tx) => {
+        if (event.recipeId !== null) {
+          const linked = await tx.recipe.updateMany({
+            where: { id: event.recipeId, githubId: payloadData.recipe!.githubId as number },
+            data: { githubSourceCreated: true },
+          });
+          if (linked.count !== 1) throw new RecipeGitHubPublishConflict("The database source identity changed before merge verification completed.");
+        }
+        const completed = await tx.recipeGitHubSyncEvent.updateMany({
+          where: { id: event.id, pullRequestNumber, branchName: payload.pull_request?.head?.ref, status: "PR_OPEN" },
+          data: { status: "MERGED", publishedCommitSha: payload.pull_request?.merge_commit_sha || result.mainSha, lastError: null },
         });
-        if (linked.count !== 1) throw new RecipeGitHubPublishConflict("The database source identity changed before merge verification completed.");
-      }
-      await prisma.recipeGitHubSyncEvent.update({
-        where: { id: event.id },
-        data: { status: "MERGED", publishedCommitSha: payload.pull_request?.merge_commit_sha || result.mainSha, lastError: null },
+        if (completed.count !== 1) throw new RecipeGitHubPublishConflict("The sync event changed state before merge verification completed.");
       });
       verified += 1;
     } catch (error) {
-      await prisma.recipeGitHubSyncEvent.update({
-        where: { id: event.id },
+      await prisma.recipeGitHubSyncEvent.updateMany({
+        where: { id: event.id, pullRequestNumber, branchName: payload.pull_request?.head?.ref, status: "PR_OPEN" },
         data: { status: "CONFLICT", lastError: (error instanceof Error ? error.message : "Merged source verification failed.").slice(0, 1000) },
       });
     }
