@@ -24,15 +24,13 @@ async function deleteRecipe(formData: FormData) {
     if (recipe.githubSourceCreated || recipe.githubId !== null) {
       throw new Error("This recipe has a GitHub source ID or linked source JSON. Delete publishing is not enabled yet, so it cannot be deleted from admin.");
     }
-    const activeEvent = await tx.recipeGitHubSyncEvent.findFirst({
-      where: { recipeId: id, status: { in: ["PROCESSING", "PR_OPEN"] } },
-      select: { id: true },
+    const syncEvent = await tx.recipeGitHubSyncEvent.findFirst({
+      where: { recipeId: id },
+      select: { id: true, status: true },
     });
-    if (activeEvent) throw new Error("This recipe has an active GitHub sync. Wait for it to finish before deleting.");
-    await tx.recipeGitHubSyncEvent.updateMany({
-      where: { recipeId: id, status: { in: ["PENDING", "FAILED"] } },
-      data: { status: "CANCELLED", lastError: "Recipe deleted before GitHub publishing began." },
-    });
+    if (syncEvent) {
+      throw new Error("This recipe has a GitHub sync history. Deletion is blocked to prevent an outbox event from publishing after the recipe is removed.");
+    }
     await tx.recipe.delete({ where: { id } });
   });
 
