@@ -43,7 +43,8 @@
     "test:cookbook-editorial-audit": "node scripts/test-cookbook-editorial-audit.mjs",
     "test:cookbook-json-completion": "node scripts/test-complete-recipe-json.mjs",
     "cookbook:audit-ingredient-order": "node scripts/audit-cookbook-ingredient-order.mjs",
-    "test:cookbook-ingredient-order-audit": "node scripts/test-cookbook-ingredient-order-audit.mjs"
+    "test:cookbook-ingredient-order-audit": "node scripts/test-cookbook-ingredient-order-audit.mjs",
+    "test:recipe-github-serializer": "node --experimental-strip-types scripts/test-recipe-github-serializer.mjs"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",
