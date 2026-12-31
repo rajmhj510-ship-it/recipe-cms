@@ -98,8 +98,8 @@ async function claimNextEvent(workerId: string) {
 export async function POST(request: NextRequest) {
   if (!(await authorized(request))) return NextResponse.json({ error: "Unauthorized" }, { status: 401, headers: { "Cache-Control": "no-store" } });
   const token = process.env.RECIPE_GITHUB_SYNC_TOKEN;
-  const repository = process.env.RECIPE_GITHUB_SYNC_REPOSITORY || "rajmhj510-ship-it/recipe-cms";
-  if (!token) return NextResponse.json({ error: "Recipe GitHub publisher is not configured." }, { status: 503, headers: { "Cache-Control": "no-store" } });
+  const repository = process.env.RECIPE_GITHUB_SYNC_REPOSITORY;
+  if (!token || !repository) return NextResponse.json({ error: "Recipe GitHub publisher token and source repository must be explicitly configured." }, { status: 503, headers: { "Cache-Control": "no-store" } });
   const workerId = randomUUID();
   let event: ClaimedEvent | null = null;
   try {
