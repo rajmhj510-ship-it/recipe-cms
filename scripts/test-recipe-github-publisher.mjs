@@ -143,6 +143,23 @@ assert(updateTreeEntries.some((entry) => entry.path === "content/cookbook/data/a
 assert(updateTreeEntries.some((entry) => entry.path === "content/cookbook/data/indian/old-recipe.json" && entry.sha === null));
 assert(updateTreeEntries.some((entry) => entry.path === "content/cookbook/data/indian.json"));
 assert(updateTreeEntries.some((entry) => entry.path === "content/cookbook/data/arabic.json"));
+const crossCuisineOldIndex = [{ ...oldIndexEntry, file: "data/arabic/old-recipe.json" }];
+const crossCuisineFetch = async (url) => {
+  if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "main-sha" } });
+  if (url.endsWith("/git/commits/main-sha")) return response({ tree: { sha: "base-tree-sha" } });
+  if (url.includes("/git/trees/base-tree-sha?recursive=1")) return response({ truncated: false, tree: [
+    { type: "blob", path: "public/cookbook/images/arabic/renamed-recipe.jpg" },
+    { type: "blob", path: "content/cookbook/data/arabic/old-recipe.json" },
+  ] });
+  if (url.includes("/contents/content/cookbook/data/index.json?ref=main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(masterWithTwoCuisines)).toString("base64") });
+  if (url.includes("/contents/content/cookbook/data/indian.json?ref=main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(crossCuisineOldIndex)).toString("base64") });
+  if (url.includes("/contents/content/cookbook/data/arabic.json?ref=main-sha")) return response({ type: "file", content: Buffer.from("[]").toString("base64") });
+  throw new Error("Publisher should reject an existing recipe path outside its cuisine: " + url);
+};
+await assert.rejects(
+  () => createRecipeGitHubPullRequest({ token: "test-token", repository: "owner/repo", eventId: "evt-cross-cuisine-path", snapshot: updateSnapshot, isNew: false, fetchImpl: crossCuisineFetch }),
+  (error) => error instanceof RecipeGitHubPublishConflict && /does not belong to its registered cuisine index/.test(error.message),
+);
 
 const expectedSource = serializeRecipeForCookbook(snapshot);
 const verifiedMaster = [{ category: "Indian", file: "data/indian.json" }];
