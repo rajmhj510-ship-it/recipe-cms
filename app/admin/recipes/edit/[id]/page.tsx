@@ -205,6 +205,10 @@ async function updateRecipe(id: number, formData: FormData) {
         instructionSections: { orderBy: { position: "asc" }, include: { steps: { orderBy: { position: "asc" } } } },
       },
     });
+    await tx.recipeGitHubSyncEvent.updateMany({
+      where: { recipeId: id, status: "PENDING" },
+      data: { status: "CANCELLED", lastError: "Superseded by a newer admin save." },
+    });
     await tx.recipeGitHubSyncEvent.create({
       data: {
         recipeId: id,
