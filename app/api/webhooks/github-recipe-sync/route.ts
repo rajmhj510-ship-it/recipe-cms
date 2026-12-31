@@ -40,7 +40,6 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ received: true, matched: events.length, merged: false });
   }
   const token = process.env.RECIPE_GITHUB_SYNC_TOKEN;
-  const repository = process.env.RECIPE_GITHUB_SYNC_REPOSITORY || "rajmhj510-ship-it/recipe-cms";
   if (!token) return NextResponse.json({ error: "GitHub verification token is not configured." }, { status: 503 });
   let verified = 0;
   for (const event of events) {
