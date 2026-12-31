@@ -84,6 +84,33 @@ assert.deepEqual(treeBody.tree.map((entry) => entry.path).sort(), [
 ].sort());
 const pullRequestRequest = apiCalls.find((call) => call.url.endsWith("/pulls"));
 assert.equal(JSON.parse(pullRequestRequest.options.body).draft, true);
+const retryFetch = async (url) => {
+  if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "main-sha" } });
+  if (url.endsWith("/git/commits/main-sha")) return response({ tree: { sha: "base-tree-sha" } });
+  if (url.includes("/git/trees/base-tree-sha?recursive=1")) return response({ truncated: false, tree: [{ type: "blob", path: "public/cookbook/images/indian/test-recipe.jpg" }] });
+  if (url.includes("/contents/content/cookbook/data/index.json?ref=main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(masterIndex)).toString("base64") });
+  if (url.includes("/contents/content/cookbook/data/indian.json?ref=main-sha")) return response({ type: "file", content: Buffer.from("[]").toString("base64") });
+  if (url.endsWith("/git/ref/heads/recipe-sync/evt-retry")) return response({ object: { sha: "existing-commit-sha" } });
+  if (url.includes("/pulls?state=open&head=")) return response([{ number: 125, html_url: "https://github.com/owner/repo/pull/125", base: { ref: "main" }, head: { sha: "existing-commit-sha", repo: { full_name: "owner/repo" } } }]);
+  throw new Error("Unexpected retry GitHub API call: " + url);
+};
+const retried = await createRecipeGitHubPullRequest({ token: "test-token", repository: "owner/repo", eventId: "evt-retry", snapshot, isNew: true, fetchImpl: retryFetch });
+assert.equal(retried.pullRequestNumber, 125);
+assert.equal(retried.publishedCommitSha, "existing-commit-sha");
+const mismatchedRetryFetch = async (url) => {
+  if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "main-sha" } });
+  if (url.endsWith("/git/commits/main-sha")) return response({ tree: { sha: "base-tree-sha" } });
+  if (url.includes("/git/trees/base-tree-sha?recursive=1")) return response({ truncated: false, tree: [{ type: "blob", path: "public/cookbook/images/indian/test-recipe.jpg" }] });
+  if (url.includes("/contents/content/cookbook/data/index.json?ref=main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(masterIndex)).toString("base64") });
+  if (url.includes("/contents/content/cookbook/data/indian.json?ref=main-sha")) return response({ type: "file", content: Buffer.from("[]").toString("base64") });
+  if (url.endsWith("/git/ref/heads/recipe-sync/evt-retry")) return response({ object: { sha: "existing-commit-sha" } });
+  if (url.includes("/pulls?state=open&head=")) return response([{ number: 126, html_url: "https://github.com/owner/repo/pull/126", base: { ref: "main" }, head: { sha: "different-commit-sha", repo: { full_name: "owner/repo" } } }]);
+  throw new Error("Unexpected mismatched retry GitHub API call: " + url);
+};
+await assert.rejects(
+  () => createRecipeGitHubPullRequest({ token: "test-token", repository: "owner/repo", eventId: "evt-retry", snapshot, isNew: true, fetchImpl: mismatchedRetryFetch }),
+  (error) => error instanceof RecipeGitHubPublishConflict && /does not match the expected repository, base branch, or commit/.test(error.message),
+);
 const updateSnapshot = { ...snapshot, category: { name: "Arabic" }, slug: "renamed-recipe", title: "Updated Test Recipe", image: "/cookbook/images/arabic/renamed-recipe.jpg" };
 const updateCalls = [];
 const oldIndexEntry = { id: 3007, title: "Test Recipe", category: "Indian", file: "data/indian/old-recipe.json", image: snapshot.image, time: "30 min", difficulty: "Medium", description: snapshot.description, servings: "2" };
