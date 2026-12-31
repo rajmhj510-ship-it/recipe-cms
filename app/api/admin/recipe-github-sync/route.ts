@@ -122,11 +122,18 @@ export async function POST(request: NextRequest) {
     if (event) {
       const message = error instanceof Error ? error.message.slice(0, 1000) : "Unknown publisher error.";
       const newerEvent = event.recipeId === null ? null : await prisma.recipeGitHubSyncEvent.findFirst({
-        where: { recipeId: event.recipeId, createdAt: { gt: event.createdAt }, status: { in: ["PENDING", "FAILED"] } },
+        where: {
+          recipeId: event.recipeId,
+          status: { in: ["PENDING", "FAILED"] },
+          OR: [
+            { createdAt: { gt: event.createdAt } },
+            { createdAt: event.createdAt, id: { gt: event.id } },
+          ],
+        },
         select: { id: true },
       }).catch(() => null);
       const delayMs = Math.min(60_000 * 2 ** Math.max(0, event.attempts - 1), 60 * 60 * 1000);
-      await prisma.recipeGitHubSyncEvent.updateMany({
+      const released = await prisma.recipeGitHubSyncEvent.updateMany({
         where: { id: event.id, lockedBy: workerId, status: "PROCESSING" },
         data: {
           status: newerEvent ? "CANCELLED" : conflict || event.attempts >= 5 ? "CONFLICT" : "FAILED",
@@ -135,7 +142,10 @@ export async function POST(request: NextRequest) {
           lockedBy: null,
           lastError: newerEvent ? "Superseded by a newer admin save after this event failed." : message,
         },
-      }).catch(() => undefined);
+      }).catch(() => ({ count: 0 }));
+      if (newerEvent && released.count === 1) {
+        await scheduleRecipeGitHubSync({ useBearerSecret: true });
+      }
     }
     return NextResponse.json({ error: error instanceof Error ? error.message : "Recipe publishing failed.", eventId: event?.id }, { status: conflict ? 409 : 500, headers: { "Cache-Control": "no-store" } });
   }
