@@ -70,6 +70,7 @@ model Recipe {
   chefTips            Json?
   difficulty          String?
   githubId            Int?                 @unique
+  githubSourceCreated  Boolean              @default(false)
   imagePath           String?
   servingSuggestions  Json?
   time                String?
