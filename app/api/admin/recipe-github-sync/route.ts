@@ -115,8 +115,8 @@ export async function POST(request: NextRequest) {
     if (completed.count !== 1) return NextResponse.json({ error: "Sync lease expired before the publisher could record its pull request." }, { status: 409, headers: { "Cache-Control": "no-store" } });
     return NextResponse.json({ processed: true, eventId: event.id, status: "PR_OPEN", pullRequestUrl: result.pullRequestUrl }, { headers: { "Cache-Control": "no-store" } });
   } catch (error) {
+    const conflict = error instanceof RecipeGitHubPublishConflict;
     if (event) {
-      const conflict = error instanceof RecipeGitHubPublishConflict;
       const message = error instanceof Error ? error.message.slice(0, 1000) : "Unknown publisher error.";
       const newerEvent = event.recipeId === null ? null : await prisma.recipeGitHubSyncEvent.findFirst({
         where: { recipeId: event.recipeId, createdAt: { gt: event.createdAt }, status: { in: ["PENDING", "FAILED"] } },
