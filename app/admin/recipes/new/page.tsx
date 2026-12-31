@@ -210,7 +210,7 @@ export default async function NewRecipePage() {
             <p className="font-semibold">Source-of-truth reminder</p>
             <p className="mt-1">This form saves directly to the application database. It does not create a GitHub recipe JSON file or assign a GitHub source ID. For permanent cookbook additions, add and review the recipe in the version-controlled source first.</p>
             <a href="https://github.com/rajmhj510-ship-it/recipe-cms/tree/main/content/cookbook/data" target="_blank" rel="noreferrer" className="mt-2 inline-block font-semibold underline">Open the GitHub cookbook source</a>
-            <p className="mt-1">Database-only entries are flagged as missing a GitHub source ID in Recipe Quality until they are reconciled.</p>
+            <p className="mt-1">The save also records a pending synchronization event. GitHub publishing is not active yet, so the source JSON and GitHub ID are not created by this form today.</p>
           </div>
         <form
           action={createRecipe}
