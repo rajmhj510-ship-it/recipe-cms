@@ -1,5 +1,5 @@
-import { createHmac, timingSafeEqual } from "node:crypto";
 import { NextRequest, NextResponse } from "next/server";
+import { isValidRecipeGitHubWebhookSignature, matchesRecipeGitHubPullRequest } from "@/lib/recipe-github-webhook.mjs";
 import { prisma } from "@/lib/prisma";
 import { scheduleRecipeGitHubSync } from "@/lib/schedule-recipe-github-sync";
 import { verifyRecipeGitHubSourceOnMain, RecipeGitHubPublishConflict } from "@/lib/recipe-github-publisher.mjs";
@@ -8,27 +8,18 @@ export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 export const maxDuration = 60;
 
-function validSignature(body: string, signature: string | null, secret: string) {
-  if (!signature?.startsWith("sha256=")) return false;
-  const expected = Buffer.from("sha256=" + createHmac("sha256", secret).update(body).digest("hex"));
-  const received = Buffer.from(signature);
-  return expected.length === received.length && timingSafeEqual(expected, received);
-}
-
 export async function POST(request: NextRequest) {
   const secret = process.env.RECIPE_GITHUB_SYNC_WEBHOOK_SECRET;
   if (!secret) return NextResponse.json({ error: "Webhook is not configured." }, { status: 503 });
   const rawBody = await request.text();
-  if (!validSignature(rawBody, request.headers.get("x-hub-signature-256"), secret)) return NextResponse.json({ error: "Invalid webhook signature." }, { status: 401 });
+  if (!isValidRecipeGitHubWebhookSignature(rawBody, request.headers.get("x-hub-signature-256"), secret)) return NextResponse.json({ error: "Invalid webhook signature." }, { status: 401 });
   if (request.headers.get("x-github-event") !== "pull_request") return NextResponse.json({ received: true, ignored: true });
   let payload: { repository?: { full_name?: string }; action?: string; pull_request?: { number?: number; merged?: boolean; merge_commit_sha?: string | null; base?: { ref?: string; repo?: { full_name?: string } }; head?: { ref?: string; repo?: { full_name?: string } | null } } };
   try { payload = JSON.parse(rawBody); } catch { return NextResponse.json({ error: "Invalid webhook JSON." }, { status: 400 }); }
   const repository = process.env.RECIPE_GITHUB_SYNC_REPOSITORY;
   if (!repository) return NextResponse.json({ error: "Webhook source repository is not configured." }, { status: 503 });
-  if (payload.repository?.full_name !== repository ||
-      payload.pull_request?.base?.repo?.full_name !== repository ||
-      payload.pull_request?.head?.repo?.full_name !== repository) {
-    return NextResponse.json({ error: "Webhook repository does not match the configured source repository." }, { status: 403 });
+  if (!matchesRecipeGitHubPullRequest(payload, repository)) {
+    return NextResponse.json({ error: "Webhook repository or publishing branch does not match the configured source repository." }, { status: 403 });
   }
   if (payload.action !== "closed" || !Number.isSafeInteger(payload.pull_request?.number)) return NextResponse.json({ received: true, ignored: true });
   if (payload.pull_request?.base?.ref !== "main") return NextResponse.json({ received: true, ignored: true });
