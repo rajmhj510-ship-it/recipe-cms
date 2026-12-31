@@ -115,6 +115,7 @@ async function createRecipe(formData: FormData) {
         slug,
         description: description || null,
         image: image || null,
+        imagePath: image.startsWith("/cookbook/images/") ? image : null,
         prepTime,
         cookTime,
         servings,
