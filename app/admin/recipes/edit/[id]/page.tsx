@@ -214,7 +214,7 @@ async function updateRecipe(id: number, formData: FormData) {
       where: { recipeId: id, operation: "UPSERT" },
       select: { payload: true },
     });
-    const isNewSource = existing.githubId == null && !existing.githubSourceCreated &&
+    const isNewSource = !existing.githubSourceCreated &&
       priorSyncEvents.some((event) => (event.payload as { isNew?: boolean }).isNew === true);
 
     await tx.recipeGitHubSyncEvent.updateMany({
