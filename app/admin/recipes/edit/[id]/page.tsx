@@ -210,8 +210,8 @@ async function updateRecipe(id: number, formData: FormData) {
       },
     });
     await tx.recipeGitHubSyncEvent.updateMany({
-      where: { recipeId: id, status: "PENDING" },
-      data: { status: "CANCELLED", lastError: "Superseded by a newer admin save." },
+      where: { recipeId: id, status: { in: ["PENDING", "FAILED"] } },
+      data: { status: "CANCELLED", lockedAt: null, lockedBy: null, lastError: "Superseded by a newer admin save." },
     });
     await tx.recipeGitHubSyncEvent.create({
       data: {
