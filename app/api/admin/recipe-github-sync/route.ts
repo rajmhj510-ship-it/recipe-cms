@@ -8,6 +8,7 @@ import { createRecipeGitHubPullRequest, RecipeGitHubPublishConflict } from "@/li
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
+export const maxDuration = 60;
 
 type ClaimedEvent = {
   id: string;
