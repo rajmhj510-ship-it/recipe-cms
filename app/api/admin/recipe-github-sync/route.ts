@@ -64,6 +64,7 @@ async function claimNextEvent(workerId: string) {
     const snapshot = { ...event.payload.recipe };
     const current = await tx.recipe.findUnique({ where: { id: event.recipeId }, select: { githubId: true, githubSourceCreated: true } });
     if (!current) return { ...event, claimError: "The recipe referenced by this outbox event no longer exists." };
+    if (current.githubSourceCreated && current.githubId == null) return { ...event, claimError: "Recipe is marked as GitHub-published but has no source ID." };
     const isNew = !current.githubSourceCreated;
     if (snapshot.githubId == null) {
       const githubId = current.githubId ?? await allocateNextRecipeGitHubId(tx);
