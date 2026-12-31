@@ -134,6 +134,6 @@ export async function POST(request: NextRequest) {
         },
       }).catch(() => undefined);
     }
-    return NextResponse.json({ error: error instanceof Error ? error.message : "Recipe publishing failed.", eventId: event?.id }, { status: 500, headers: { "Cache-Control": "no-store" } });
+    return NextResponse.json({ error: error instanceof Error ? error.message : "Recipe publishing failed.", eventId: event?.id }, { status: conflict ? 409 : 500, headers: { "Cache-Control": "no-store" } });
   }
 }
