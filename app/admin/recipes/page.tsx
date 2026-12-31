@@ -30,7 +30,7 @@ async function deleteRecipe(formData: FormData) {
     });
     if (activeEvent) throw new Error("This recipe has an active GitHub sync. Wait for it to finish before deleting.");
     await tx.recipeGitHubSyncEvent.updateMany({
-      where: { recipeId: id, status: "PENDING" },
+      where: { recipeId: id, status: { in: ["PENDING", "FAILED"] } },
       data: { status: "CANCELLED", lastError: "Recipe deleted before GitHub publishing began." },
     });
     await tx.recipe.delete({ where: { id } });
