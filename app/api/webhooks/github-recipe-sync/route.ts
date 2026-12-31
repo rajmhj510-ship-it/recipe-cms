@@ -6,6 +6,7 @@ import { verifyRecipeGitHubSourceOnMain, RecipeGitHubPublishConflict } from "@/l
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
+export const maxDuration = 60;
 
 function validSignature(body: string, signature: string | null, secret: string) {
   if (!signature?.startsWith("sha256=")) return false;
