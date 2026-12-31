@@ -60,8 +60,8 @@ async function updateRecipe(id: number, formData: FormData) {
   const time = String(formData.get("time") || "").trim();
   const difficulty = String(formData.get("difficulty") || "").trim();
 
-  if (!title || !slug) {
-    throw new Error("Title and slug are required.");
+  if (!title || !slug || !description) {
+    throw new Error("Title, slug, and description are required.");
   }
 
   const categoryId = categoryIdValue ? Number(categoryIdValue) : null;
@@ -73,7 +73,7 @@ async function updateRecipe(id: number, formData: FormData) {
     throw new Error("Slug must contain only lowercase letters, numbers, and hyphens.");
   }
 
-  if (!time || time.length > 200 || !["Easy", "Medium", "Hard"].includes(difficulty)) {
+  if (!time || time.length > 200 || !["Easy", "Medium", "Hard", "Professional"].includes(difficulty)) {
     throw new Error("A preparation/cooking time summary and valid difficulty are required for cookbook publishing.");
   }
 
@@ -81,8 +81,8 @@ async function updateRecipe(id: number, formData: FormData) {
     throw new Error("Title, description, or yield label is too long.");
   }
 
-  if (image && !isValidRecipeImage(image)) {
-    throw new Error("Image must be a valid HTTP(S) URL or a local path beginning with /.");
+  if (!image || !image.startsWith("/cookbook/images/") || !isValidRecipeImage(image)) {
+    throw new Error("Choose an image from the local cookbook image library.");
   }
 
   if (
@@ -355,6 +355,7 @@ export default async function EditRecipePage({
               name="description"
               rows={4}
               defaultValue={recipe.description || ""}
+              required
               className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none focus:border-black"
             />
           </div>
@@ -423,7 +424,7 @@ export default async function EditRecipePage({
             </div>
           </div>
           <div className="grid gap-6 sm:grid-cols-2">
-            <div><label className="mb-2 block text-sm font-medium text-gray-700">Difficulty</label><select name="difficulty" required defaultValue={recipe.difficulty || "Medium"} className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none focus:border-black"><option value="Easy">Easy</option><option value="Medium">Medium</option><option value="Hard">Hard</option></select></div>
+            <div><label className="mb-2 block text-sm font-medium text-gray-700">Difficulty</label><select name="difficulty" required defaultValue={recipe.difficulty || "Medium"} className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none focus:border-black"><option value="Easy">Easy</option><option value="Medium">Medium</option><option value="Hard">Hard</option><option value="Professional">Professional</option></select></div>
             <div><label className="mb-2 block text-sm font-medium text-gray-700">Time summary</label><input type="text" name="time" required maxLength={200} defaultValue={recipe.time || ""} placeholder="Prep: 15 min | Cooking: 30 min" className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none focus:border-black" /></div>
           </div>
           <div>
