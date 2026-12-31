@@ -43,7 +43,7 @@ model RecipeGitHubSyncEvent {
   pullRequestUrl     String?
   publishedCommitSha String?
   lastError          String?
-  createdAt          DateTime                  @default(now())
+  createdAt          DateTime                  @default(dbgenerated("clock_timestamp()")) @db.Timestamp(6)
   updatedAt          DateTime                  @updatedAt
 
   @@index([status, availableAt])
