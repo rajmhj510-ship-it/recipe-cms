@@ -46,7 +46,8 @@
     "test:cookbook-ingredient-order-audit": "node scripts/test-cookbook-ingredient-order-audit.mjs",
     "test:recipe-github-serializer": "node --experimental-strip-types scripts/test-recipe-github-serializer.mjs",
     "test:recipe-github-id-allocator": "node scripts/test-recipe-github-id-allocator.mjs",
-    "test:recipe-github-publisher": "node scripts/test-recipe-github-publisher.mjs"
+    "test:recipe-github-publisher": "node scripts/test-recipe-github-publisher.mjs",
+    "test:recipe-github-webhook": "node scripts/test-recipe-github-webhook.mjs"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",
