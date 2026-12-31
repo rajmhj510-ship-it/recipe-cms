@@ -34,6 +34,13 @@ export default function PublicHeader({ active = "home" }: PublicHeaderProps) {
         </nav>
 
         <div className="flex items-center gap-2">
+          <Link
+            href="/admin/login"
+            className="hidden rounded-full bg-orange-600 px-4 py-2 text-sm font-bold text-white shadow-sm transition hover:bg-orange-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-2 md:inline-flex"
+          >
+            Admin Login
+          </Link>
+
           <details className="relative md:hidden">
             <summary className="flex h-10 w-10 cursor-pointer list-none items-center justify-center rounded-full border border-gray-200 bg-white text-gray-700 shadow-sm">
               <span className="sr-only">Open menu</span>
@@ -52,6 +59,7 @@ export default function PublicHeader({ active = "home" }: PublicHeaderProps) {
                 </Link>
               ))}
               <Link href="/#categories" className="block rounded-xl px-4 py-3 font-medium text-gray-700 hover:bg-orange-50 hover:text-orange-600">Categories</Link>
+              <Link href="/admin/login" className="mt-1 block rounded-xl bg-orange-600 px-4 py-3 font-bold text-white hover:bg-orange-700">Admin Login</Link>
             </nav>
           </details>
         </div>
