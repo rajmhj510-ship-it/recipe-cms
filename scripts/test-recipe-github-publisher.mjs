@@ -63,7 +63,7 @@ const orphanRecipeFetch = async (url) => {
     { type: "blob", path: "public/cookbook/images/indian/test-recipe.jpg" },
     { type: "blob", path: "content/cookbook/data/indian/orphan.json" },
   ] });
-  if (url.includes("/contents/content/cookbook/data/index.json?ref=main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(masterIndex)).toString("base64") });
+  if (url.includes("/contents/content/cookbook/data/index.json?ref=main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify([{ category: "Indian", file: "data/indian.json" }])).toString("base64") });
   if (url.includes("/contents/content/cookbook/data/indian.json?ref=main-sha")) return response({ type: "file", content: Buffer.from("[]").toString("base64") });
   throw new Error("Publisher should reject an unindexed recipe JSON file: " + url);
 };
