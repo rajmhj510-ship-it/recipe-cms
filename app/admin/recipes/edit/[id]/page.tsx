@@ -188,6 +188,23 @@ async function updateRecipe(id: number, formData: FormData) {
     }
   }
 
+    // Snapshot the complete post-save recipe before committing the outbox event.
+    const snapshot = await tx.recipe.findUniqueOrThrow({
+      where: { id },
+      include: {
+        category: true,
+        ingredientSections: { orderBy: { position: "asc" }, include: { items: { orderBy: { position: "asc" } } } },
+        instructionSections: { orderBy: { position: "asc" }, include: { steps: { orderBy: { position: "asc" } } } },
+      },
+    });
+    await tx.recipeGitHubSyncEvent.create({
+      data: {
+        recipeId: id,
+        operation: "UPSERT",
+        payload: JSON.parse(JSON.stringify({ version: 1, recipe: snapshot })),
+      },
+    });
+
     return { oldSlug: existing.slug };
   });
 
