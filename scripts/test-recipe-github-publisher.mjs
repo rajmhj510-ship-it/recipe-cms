@@ -196,6 +196,10 @@ const verifiedMaster = [{ category: "Indian", file: "data/indian.json" }];
 const verifiedIndex = [{ id: expectedSource.id, title: expectedSource.title, category: expectedSource.category, file: "data/indian/test-recipe.json", image: expectedSource.image, time: expectedSource.time, difficulty: expectedSource.difficulty, description: expectedSource.description, servings: expectedSource.servings }];
 const verifyFetch = async (url) => {
   if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "verified-main-sha" } });
+  if (url.endsWith("/git/commits/verified-main-sha")) return response({ tree: { sha: "verified-tree-sha" } });
+  if (url.includes("/git/trees/verified-tree-sha?recursive=1")) return response({ truncated: false, tree: [
+    { type: "blob", path: "content/cookbook/data/indian/test-recipe.json" },
+  ] });
   if (url.includes("/contents/content/cookbook/data/index.json?ref=verified-main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedMaster)).toString("base64") });
   if (url.includes("/contents/content/cookbook/data/indian.json?ref=verified-main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedIndex)).toString("base64") });
   if (url.includes("/contents/content/cookbook/data/indian/test-recipe.json?ref=verified-main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(expectedSource, null, 2) + "\n").toString("base64") });
@@ -204,9 +208,27 @@ const verifyFetch = async (url) => {
 const verified = await verifyRecipeGitHubSourceOnMain({ token: "test-token", repository: "owner/repo", snapshot, fetchImpl: verifyFetch });
 assert.equal(verified.verified, true);
 assert.equal(verified.mainSha, "verified-main-sha");
+const orphanVerifyFetch = async (url) => {
+  if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "verified-main-sha" } });
+  if (url.endsWith("/git/commits/verified-main-sha")) return response({ tree: { sha: "verified-tree-sha" } });
+  if (url.includes("/git/trees/verified-tree-sha?recursive=1")) return response({ truncated: false, tree: [
+    { type: "blob", path: "content/cookbook/data/indian/test-recipe.json" },
+    { type: "blob", path: "content/cookbook/data/indian/orphan.json" },
+  ] });
+  if (url.includes("/contents/content/cookbook/data/index.json?ref=verified-main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedMaster)).toString("base64") });
+  if (url.includes("/contents/content/cookbook/data/indian.json?ref=verified-main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedIndex)).toString("base64") });
+  throw new Error("Unexpected orphan verification API call: " + url);
+};
+await assert.rejects(
+  () => verifyRecipeGitHubSourceOnMain({ token: "test-token", repository: "owner/repo", snapshot, fetchImpl: orphanVerifyFetch }),
+  (error) => error instanceof RecipeGitHubPublishConflict && /orphaned\/unindexed recipe file after merge/.test(error.message),
+);
 const wrongPathIndex = [{ ...verifiedIndex[0], file: "data/indian/other-recipe.json" }];
+const wrongPathTree = [{ type: "blob", path: "content/cookbook/data/indian/other-recipe.json" }];
 const wrongPathFetch = async (url) => {
   if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "verified-main-sha" } });
+  if (url.endsWith("/git/commits/verified-main-sha")) return response({ tree: { sha: "verified-tree-sha" } });
+  if (url.includes("/git/trees/verified-tree-sha?recursive=1")) return response({ truncated: false, tree: wrongPathTree });
   if (url.includes("/contents/content/cookbook/data/index.json?ref=verified-main-sha")) {
     return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedMaster)).toString("base64") });
   }
@@ -225,6 +247,10 @@ const ambiguousVerifiedMaster = [
 ];
 const ambiguousVerifyFetch = async (url) => {
   if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "verified-main-sha" } });
+  if (url.endsWith("/git/commits/verified-main-sha")) return response({ tree: { sha: "verified-tree-sha" } });
+  if (url.includes("/git/trees/verified-tree-sha?recursive=1")) return response({ truncated: false, tree: [
+    { type: "blob", path: "content/cookbook/data/indian/test-recipe.json" },
+  ] });
   if (url.includes("/contents/content/cookbook/data/index.json?ref=verified-main-sha")) {
     return response({ type: "file", content: Buffer.from(JSON.stringify(ambiguousVerifiedMaster)).toString("base64") });
   }
