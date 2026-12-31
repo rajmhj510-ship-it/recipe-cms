@@ -1,3 +1,4 @@
+export const maxDuration = 60;
 import Link from "next/link";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
