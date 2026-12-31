@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { PrismaPg } from "@prisma/adapter-pg";
-import { PrismaClient } from "../generated/prisma/client";
+import { PrismaClient } from "../generated/prisma/client.ts";
 import { allocateNextRecipeGitHubId } from "../lib/recipe-github-id-allocator.mjs";
 
 const adapter = new PrismaPg({ connectionString: process.env.DATABASE_URL });
