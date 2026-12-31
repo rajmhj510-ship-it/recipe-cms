@@ -73,6 +73,9 @@ async function claimNextEvent(workerId: string) {
       snapshot.githubId = githubId;
       const payload = { ...event.payload, recipe: snapshot };
       await tx.recipeGitHubSyncEvent.update({ where: { id: event.id }, data: { payload: payload as never } });
+    } else {
+      const current = await tx.recipe.findUnique({ where: { id: event.recipeId }, select: { githubId: true } });
+      if (!current || current.githubId !== snapshot.githubId) return { ...event, claimError: "The recipe GitHub source ID no longer matches the immutable sync snapshot." };
     }
     return { ...event, payload: { ...event.payload, recipe: snapshot }, isNew };
   });
