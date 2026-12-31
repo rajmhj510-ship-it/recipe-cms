@@ -1,4 +1,5 @@
 export const dynamic = "force-dynamic";
+export const maxDuration = 60;
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { requireAdmin } from "@/lib/require-admin";
@@ -7,6 +8,7 @@ import RecipeTitleSlugFields from "./RecipeTitleSlugFields";
 import ImageUrlPreview from "../ImageUrlPreview";
 import { isValidRecipeImage } from "@/lib/recipe-image";
 import { getCookbookImages } from "@/lib/cookbook-images";
+import { scheduleRecipeGitHubSync } from "@/lib/schedule-recipe-github-sync";
 
 async function createRecipe(formData: FormData) {
   "use server";
@@ -177,6 +179,7 @@ async function createRecipe(formData: FormData) {
     });
   });
 
+  await scheduleRecipeGitHubSync();
   redirect("/admin/recipes");
 }
 
