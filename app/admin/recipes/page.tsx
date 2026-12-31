@@ -4,6 +4,7 @@ import { prisma } from "@/lib/prisma";
 import { requireAdmin } from "@/lib/require-admin";
 import DeleteRecipeButton from "./DeleteRecipeButton";
 import CategorySection from "./CategorySection";
+import SyncRecipesButton from "./SyncRecipesButton";
 
 export const dynamic = "force-dynamic";
 
@@ -85,6 +86,16 @@ export default async function AdminRecipesPage({
     }),
   ]);
 
+  const syncEvents = recipes.length ? await prisma.recipeGitHubSyncEvent.findMany({
+    where: { recipeId: { in: recipes.map((recipe) => recipe.id) } },
+    orderBy: { createdAt: "desc" },
+    select: { recipeId: true, status: true, pullRequestUrl: true, lastError: true },
+  }) : [];
+  const latestSyncByRecipe = new Map<number, (typeof syncEvents)[number]>();
+  for (const event of syncEvents) {
+    if (event.recipeId !== null && !latestSyncByRecipe.has(event.recipeId)) latestSyncByRecipe.set(event.recipeId, event);
+  }
+
   const groupedRecipes = recipes.reduce(
     (groups, recipe) => {
       const categoryName = recipe.category?.name || "Uncategorized";
@@ -130,6 +141,8 @@ export default async function AdminRecipesPage({
               )}
             </p>
           </div>
+
+          <SyncRecipesButton />
 
           <Link
             href="/admin/recipes/bulk"
@@ -252,6 +265,9 @@ export default async function AdminRecipesPage({
                           Recipe
                         </th>
                         <th className="px-6 py-4 text-sm font-semibold text-gray-700">
+                          GitHub sync
+                        </th>
+                        <th className="px-6 py-4 text-sm font-semibold text-gray-700">
                           Featured
                         </th>
                         <th className="px-6 py-4 text-sm font-semibold text-gray-700">
@@ -278,6 +294,14 @@ export default async function AdminRecipesPage({
                             </div>
                           </td>
 
+                          <td className="px-6 py-4">
+                            {(() => {
+                              const sync = latestSyncByRecipe.get(recipe.id);
+                              if (!sync) return <span className="text-sm text-gray-500">{recipe.githubId ? "Source linked" : "Not linked"}</span>;
+                              const label = sync.status === "PR_OPEN" ? "PR awaiting review" : sync.status === "MERGED" ? "Merged" : sync.status === "PENDING" ? "Pending" : sync.status === "PROCESSING" ? "Publishing" : sync.status === "CONFLICT" ? "Conflict" : sync.status === "FAILED" ? "Failed" : sync.status;
+                              return <div className="text-sm"><span className={sync.status === "CONFLICT" || sync.status === "FAILED" ? "font-medium text-red-600" : "text-gray-700"}>{label}</span>{sync.pullRequestUrl && <a href={sync.pullRequestUrl} target="_blank" rel="noreferrer" className="ml-2 underline">Open PR</a>}{sync.lastError && <p className="mt-1 max-w-xs text-xs text-red-600">{sync.lastError}</p>}</div>;
+                            })()}
+                          </td>
                           <td className="px-6 py-4">
                             {recipe.featured ? (
                               <span className="font-medium text-green-600">Yes</span>
