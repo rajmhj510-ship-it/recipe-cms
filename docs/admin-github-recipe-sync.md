@@ -85,6 +85,8 @@ Before a PR is opened:
 
 ## Publisher implementation
 
+The worker is exposed only as a bearer-secret-protected Node.js POST route at `/api/admin/recipe-github-sync`. It claims one outbox row using `FOR UPDATE SKIP LOCKED`, allocates a source ID and persists it with the event snapshot in the same transaction, then calls the GitHub publisher. Configure `RECIPE_GITHUB_SYNC_SECRET`, `RECIPE_GITHUB_SYNC_TOKEN`, and optionally `RECIPE_GITHUB_SYNC_REPOSITORY` as server-only environment variables. No schedule or production secret is configured by this branch.
+
 The server-side publisher reads the current `main` tree, validates source identity and the local image, writes the recipe JSON and affected cuisine indexes in one Git commit, creates an isolated branch, and opens a draft PR. It refuses duplicate/missing IDs, unknown cuisines, unsafe slugs or paths, missing image files, occupied destinations, and pre-existing orphan publishing branches. It never commits directly to `main` and never auto-merges.
 
 ## Admin experience
