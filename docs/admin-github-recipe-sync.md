@@ -77,7 +77,7 @@ Before a PR is merged:
 - The serializer rejects incomplete recipe metadata, unsafe image paths, missing ingredient/instruction content, and invalid source IDs.
 - The publisher verifies unique source identity in cuisine indexes, existing recipe JSON ID agreement, registered cuisine, local image existence, safe destination paths, and occupied paths.
 - The generated recipe JSON and affected cuisine indexes are written atomically in one Git commit. The PR quality workflow then runs the repository cookbook validator and index audit against the proposed branch; a failed check must be resolved before merge.
-- The merge webhook verifies the GitHub HMAC signature, configured base/head repository, dedicated `recipe-sync/` branch name, exact stored branch and PR number, and `main` base before re-fetching merged recipe JSON and cuisine-index metadata. It compares them to the immutable event snapshot and atomically marks the event `MERGED` and the recipe source as created. Duplicate webhook deliveries cannot overwrite a completed event.
+- The merge webhook verifies the GitHub HMAC signature, configured base/head repository, dedicated `recipe-sync/` branch name, exact stored branch and PR number, and `main` base before re-fetching merged recipe JSON and cuisine-index metadata. It scans the complete merged Git tree at one pinned `main` commit, rejecting truncated scans, orphaned/unindexed recipe JSON, invalid nested paths, missing references, and duplicate IDs or paths before comparing the target recipe to the immutable event snapshot. It then atomically marks the event `MERGED` and the recipe source as created. Duplicate webhook deliveries cannot overwrite a completed event.
 
 ## Publisher implementation
 
