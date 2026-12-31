@@ -158,7 +158,7 @@ const crossCuisineFetch = async (url) => {
 };
 await assert.rejects(
   () => createRecipeGitHubPullRequest({ token: "test-token", repository: "owner/repo", eventId: "evt-cross-cuisine-path", snapshot: updateSnapshot, isNew: false, fetchImpl: crossCuisineFetch }),
-  (error) => error instanceof RecipeGitHubPublishConflict && /does not belong to its registered cuisine index/.test(error.message),
+  (error) => error instanceof RecipeGitHubPublishConflict && /invalid recipe index entry/.test(error.message),
 );
 
 const expectedSource = serializeRecipeForCookbook(snapshot);
