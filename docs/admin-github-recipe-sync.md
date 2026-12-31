@@ -107,3 +107,17 @@ The current worker processes one event per draft PR and serializes later events 
 6. Do not backfill existing null-`githubId` rows automatically. Reconcile them through a separate, reviewed process.
 
 No production data changes, GitHub main changes, or deployment actions are part of this design.
+
+## Disposable end-to-end verification
+
+The GitHub Actions suite runs the migration against an ephemeral PostgreSQL service and exercises the serializer, ID allocator, publisher, path/index updates, conflict handling, and merged-source verification with a mocked GitHub API. A live end-to-end test must use a separate Neon branch and a disposable GitHub repository; do not point a preview deployment at production Neon or at the production cookbook repository.
+
+1. Create a disposable Neon branch from the current schema and configure the preview deployment's `DATABASE_URL` to that branch. Apply migrations only to this disposable database with `npx prisma migrate deploy`.
+2. Create a disposable GitHub repository with a `main` branch containing a minimal valid cookbook layout: `content/cookbook/data/index.json`, at least one cuisine index (for example `content/cookbook/data/indian.json`), and one local image under `public/cookbook/images/indian/`. Keep this repository separate from `rajmhj510-ship-it/recipe-cms`.
+3. Configure only the preview deployment with `RECIPE_GITHUB_SYNC_REPOSITORY=<owner>/<disposable-repository>`, `RECIPE_GITHUB_SYNC_TOKEN`, `RECIPE_GITHUB_SYNC_SECRET`, and `RECIPE_GITHUB_SYNC_WEBHOOK_SECRET`. Use a fine-grained token scoped to the disposable repository with Contents read/write and Pull requests read/write. Never place these values in client-side variables.
+4. Add a GitHub webhook on the disposable repository targeting `https://<preview-host>/api/webhooks/github-recipe-sync`, with JSON content type, the `pull_request` event, and the same webhook secret as the preview environment.
+5. Create a test recipe through the preview admin UI using the local image copied into the disposable repository. Confirm that the save succeeds, the event receives a source ID, and the worker opens a draft PR against the disposable repository's `main`. Inspect that the PR contains only the expected recipe JSON and cuisine index changes.
+6. Run the disposable repository's cookbook validation and index audit. Merge the PR only in the disposable repository. Confirm that the webhook verifies the merged JSON/index and changes the event to `MERGED`, setting the preview recipe's `githubSourceCreated` flag.
+7. Edit the same test recipe in preview and confirm that the next draft PR updates the same source ID rather than creating a duplicate. Finally, discard the Neon branch and disposable GitHub repository.
+
+Do not merge a test PR into the production repository's `main`, and do not use production database credentials for this test. A live end-to-end result remains unverified until this procedure is run with the isolated resources and secrets configured.
