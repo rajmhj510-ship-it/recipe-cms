@@ -37,8 +37,8 @@ const fetchMock = async (url, options = {}) => {
   if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "main-sha" } });
   if (url.endsWith("/git/commits/main-sha")) return response({ tree: { sha: "base-tree-sha" } });
   if (url.includes("/git/trees/base-tree-sha?recursive=1")) return response({ truncated: false, tree: [{ type: "blob", path: "public/cookbook/images/indian/test-recipe.jpg" }] });
-  if (url.includes("/contents/content/cookbook/data/index.json?ref=main")) return response({ type: "file", sha: "master-blob", content: Buffer.from(JSON.stringify(masterIndex)).toString("base64") });
-  if (url.includes("/contents/content/cookbook/data/indian.json?ref=main")) return response({ type: "file", sha: "indian-blob", content: Buffer.from("[]").toString("base64") });
+  if (url.includes("/contents/content/cookbook/data/index.json?ref=main-sha")) return response({ type: "file", sha: "master-blob", content: Buffer.from(JSON.stringify(masterIndex)).toString("base64") });
+  if (url.includes("/contents/content/cookbook/data/indian.json?ref=main-sha")) return response({ type: "file", sha: "indian-blob", content: Buffer.from("[]").toString("base64") });
   if (url.endsWith("/git/ref/heads/recipe-sync/evt-123")) return response({ message: "Not Found" }, 404);
   if (url.endsWith("/git/blobs")) return response({ sha: "blob-" + apiCalls.length });
   if (url.endsWith("/git/trees")) return response({ sha: "new-tree-sha" });
@@ -70,10 +70,10 @@ const updateFetch = async (url, options = {}) => {
     { type: "blob", path: "public/cookbook/images/arabic/renamed-recipe.jpg" },
     { type: "blob", path: "content/cookbook/data/indian/old-recipe.json" },
   ] });
-  if (url.includes("/contents/content/cookbook/data/index.json?ref=main")) return response({ type: "file", content: Buffer.from(JSON.stringify(masterWithTwoCuisines)).toString("base64") });
-  if (url.includes("/contents/content/cookbook/data/indian.json?ref=main")) return response({ type: "file", content: Buffer.from(JSON.stringify([oldIndexEntry])).toString("base64") });
-  if (url.includes("/contents/content/cookbook/data/arabic.json?ref=main")) return response({ type: "file", content: Buffer.from("[]").toString("base64") });
-  if (url.includes("/contents/content/cookbook/data/indian/old-recipe.json?ref=main")) return response({ type: "file", content: Buffer.from(JSON.stringify({ id: 3007 })).toString("base64") });
+  if (url.includes("/contents/content/cookbook/data/index.json?ref=main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(masterWithTwoCuisines)).toString("base64") });
+  if (url.includes("/contents/content/cookbook/data/indian.json?ref=main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify([oldIndexEntry])).toString("base64") });
+  if (url.includes("/contents/content/cookbook/data/arabic.json?ref=main-sha")) return response({ type: "file", content: Buffer.from("[]").toString("base64") });
+  if (url.includes("/contents/content/cookbook/data/indian/old-recipe.json?ref=main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify({ id: 3007 })).toString("base64") });
   if (url.endsWith("/git/ref/heads/recipe-sync/evt-456")) return response({ message: "Not Found" }, 404);
   if (url.endsWith("/git/blobs")) return response({ sha: "update-blob-" + updateCalls.length });
   if (url.endsWith("/git/trees")) return response({ sha: "update-tree-sha" });
@@ -96,9 +96,9 @@ const verifiedMaster = [{ category: "Indian", file: "data/indian.json" }];
 const verifiedIndex = [{ id: expectedSource.id, title: expectedSource.title, category: expectedSource.category, file: "data/indian/test-recipe.json", image: expectedSource.image, time: expectedSource.time, difficulty: expectedSource.difficulty, description: expectedSource.description, servings: expectedSource.servings }];
 const verifyFetch = async (url) => {
   if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "verified-main-sha" } });
-  if (url.includes("/contents/content/cookbook/data/index.json?ref=main")) return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedMaster)).toString("base64") });
-  if (url.includes("/contents/content/cookbook/data/indian.json?ref=main")) return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedIndex)).toString("base64") });
-  if (url.includes("/contents/content/cookbook/data/indian/test-recipe.json?ref=main")) return response({ type: "file", content: Buffer.from(JSON.stringify(expectedSource, null, 2) + "\n").toString("base64") });
+  if (url.includes("/contents/content/cookbook/data/index.json?ref=main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedMaster)).toString("base64") });
+  if (url.includes("/contents/content/cookbook/data/indian.json?ref=main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedIndex)).toString("base64") });
+  if (url.includes("/contents/content/cookbook/data/indian/test-recipe.json?ref=main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(expectedSource, null, 2) + "\n").toString("base64") });
   throw new Error("Unexpected verification GitHub API call: " + url);
 };
 const verified = await verifyRecipeGitHubSourceOnMain({ token: "test-token", repository: "owner/repo", snapshot, fetchImpl: verifyFetch });
