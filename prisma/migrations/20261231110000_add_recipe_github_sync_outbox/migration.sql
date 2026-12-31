@@ -1,3 +1,6 @@
+ALTER TABLE "Recipe" ADD COLUMN "githubSourceCreated" BOOLEAN NOT NULL DEFAULT false;
+UPDATE "Recipe" SET "githubSourceCreated" = true WHERE "githubId" IS NOT NULL;
+
 CREATE TYPE "RecipeGitHubSyncOperation" AS ENUM ('UPSERT', 'DELETE');
 CREATE TYPE "RecipeGitHubSyncStatus" AS ENUM ('PENDING', 'PROCESSING', 'PR_OPEN', 'MERGED', 'FAILED', 'CONFLICT', 'CANCELLED');
 
