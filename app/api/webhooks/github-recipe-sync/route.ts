@@ -41,6 +41,13 @@ export async function POST(request: NextRequest) {
       const payloadData = event.payload as { recipe?: Record<string, unknown> };
       if (!payloadData.recipe) throw new RecipeGitHubPublishConflict("Outbox event has no immutable recipe snapshot.");
       const result = await verifyRecipeGitHubSourceOnMain({ token, repository, snapshot: payloadData.recipe });
+      if (event.recipeId !== null) {
+        const linked = await prisma.recipe.updateMany({
+          where: { id: event.recipeId, githubId: payloadData.recipe.githubId as number },
+          data: { githubSourceCreated: true },
+        });
+        if (linked.count !== 1) throw new RecipeGitHubPublishConflict("The database source identity changed before merge verification completed.");
+      }
       await prisma.recipeGitHubSyncEvent.update({
         where: { id: event.id },
         data: { status: "MERGED", publishedCommitSha: payload.pull_request?.merge_commit_sha || result.mainSha, lastError: null },
