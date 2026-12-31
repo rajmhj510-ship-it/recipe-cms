@@ -37,6 +37,7 @@ export async function POST(request: NextRequest) {
       where: { pullRequestNumber, status: "PR_OPEN" },
       data: { status: "CONFLICT", lastError: "The draft pull request was closed without merging." },
     });
+    await scheduleRecipeGitHubSync({ useBearerSecret: true });
     return NextResponse.json({ received: true, matched: events.length, merged: false });
   }
   const token = process.env.RECIPE_GITHUB_SYNC_TOKEN;
@@ -66,6 +67,6 @@ export async function POST(request: NextRequest) {
       });
     }
   }
-  if (verified > 0) await scheduleRecipeGitHubSync({ useBearerSecret: true });
+  await scheduleRecipeGitHubSync({ useBearerSecret: true });
   return NextResponse.json({ received: true, matched: events.length, verified });
 }
