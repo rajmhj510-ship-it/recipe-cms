@@ -29,6 +29,18 @@ await assert.rejects(
   /safe local \/cookbook\/images\//,
 );
 assert.equal(networkCalls, 0);
+const duplicateRegistry = [{ category: "Indian", file: "data/indian.json" }, { category: " indian ", file: "data/indian-copy.json" }];
+const duplicateRegistryFetch = async (url) => {
+  if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "main-sha" } });
+  if (url.endsWith("/git/commits/main-sha")) return response({ tree: { sha: "base-tree-sha" } });
+  if (url.includes("/git/trees/base-tree-sha?recursive=1")) return response({ truncated: false, tree: [{ type: "blob", path: "public/cookbook/images/indian/test-recipe.jpg" }] });
+  if (url.includes("/contents/content/cookbook/data/index.json?ref=main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(duplicateRegistry)).toString("base64") });
+  throw new Error("Publisher should reject an ambiguous cuisine registry before reading cuisine files: " + url);
+};
+await assert.rejects(
+  () => createRecipeGitHubPullRequest({ token: "test-token", repository: "owner/repo", eventId: "evt-duplicate", snapshot, isNew: true, fetchImpl: duplicateRegistryFetch }),
+  (error) => error instanceof RecipeGitHubPublishConflict && /duplicate category or cuisine file path/.test(error.message),
+);
 const apiCalls = [];
 const masterIndex = [{ category: "Indian", file: "data/indian.json" }];
 const response = (body, status = 200) => ({ ok: status >= 200 && status < 300, status, json: async () => body });
