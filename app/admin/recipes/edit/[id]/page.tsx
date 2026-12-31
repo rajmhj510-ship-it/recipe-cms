@@ -6,6 +6,7 @@ import { requireAdmin } from "@/lib/require-admin";
 import ImageUrlPreview from "../../ImageUrlPreview";
 import { isValidRecipeImage } from "@/lib/recipe-image";
 import { getCookbookImages } from "@/lib/cookbook-images";
+import { scheduleRecipeGitHubSync } from "@/lib/schedule-recipe-github-sync";
 
 function parseRecipeSections(
   formData: FormData,
@@ -226,6 +227,7 @@ async function updateRecipe(id: number, formData: FormData) {
   revalidatePath("/recipes");
   revalidatePath(`/recipes/${result.oldSlug}`);
   revalidatePath(`/recipes/${slug}`);
+  await scheduleRecipeGitHubSync();
   redirect("/admin/recipes");
 }
 
