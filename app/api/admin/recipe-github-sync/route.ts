@@ -37,16 +37,19 @@ async function claimNextEvent(workerId: string) {
       WITH candidate AS (
         SELECT event."id"
         FROM "RecipeGitHubSyncEvent" AS event
-        WHERE "attempts" < 5
+        WHERE (
+            ("status" IN ('PENDING'::"RecipeGitHubSyncStatus", 'FAILED'::"RecipeGitHubSyncStatus") AND "attempts" < 5)
+            OR ("status" = 'PROCESSING'::"RecipeGitHubSyncStatus" AND "lockedAt" < NOW() - INTERVAL '15 minutes')
+          )
           AND NOT EXISTS (
             SELECT 1 FROM "RecipeGitHubSyncEvent" AS prior
             WHERE prior."recipeId" = event."recipeId"
               AND prior."id" <> event."id"
-              AND prior."attempts" < 5
               AND (
                 prior."status" IN ('PROCESSING'::"RecipeGitHubSyncStatus", 'PR_OPEN'::"RecipeGitHubSyncStatus")
                 OR (
-                  prior."status" IN ('PENDING'::"RecipeGitHubSyncStatus", 'FAILED'::"RecipeGitHubSyncStatus")
+                  prior."attempts" < 5
+                  AND prior."status" IN ('PENDING'::"RecipeGitHubSyncStatus", 'FAILED'::"RecipeGitHubSyncStatus")
                   AND (
                     prior."createdAt" < event."createdAt"
                     OR (prior."createdAt" = event."createdAt" AND prior."id" < event."id")
@@ -55,9 +58,9 @@ async function claimNextEvent(workerId: string) {
               )
           )
           AND (
-          ("status" IN ('PENDING'::"RecipeGitHubSyncStatus", 'FAILED'::"RecipeGitHubSyncStatus") AND "availableAt" <= NOW())
-          OR ("status" = 'PROCESSING'::"RecipeGitHubSyncStatus" AND "lockedAt" < NOW() - INTERVAL '15 minutes')
-        )
+            ("status" IN ('PENDING'::"RecipeGitHubSyncStatus", 'FAILED'::"RecipeGitHubSyncStatus") AND "attempts" < 5 AND "availableAt" <= NOW())
+            OR ("status" = 'PROCESSING'::"RecipeGitHubSyncStatus" AND "lockedAt" < NOW() - INTERVAL '15 minutes')
+          )
         ORDER BY "createdAt" ASC, "id" ASC
         FOR UPDATE SKIP LOCKED
         LIMIT 1
