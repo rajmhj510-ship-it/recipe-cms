@@ -31,9 +31,15 @@ async function claimNextEvent(workerId: string) {
   return prisma.$transaction(async (tx) => {
     const events = await tx.$queryRaw<ClaimedEvent[]>`
       WITH candidate AS (
-        SELECT "id"
-        FROM "RecipeGitHubSyncEvent"
-        WHERE "attempts" < 5 AND (
+        SELECT event."id"
+        FROM "RecipeGitHubSyncEvent" AS event
+        WHERE "attempts" < 5
+          AND NOT EXISTS (
+            SELECT 1 FROM "RecipeGitHubSyncEvent" AS prior
+            WHERE prior."recipeId" = event."recipeId"
+              AND prior."status" = 'PR_OPEN'::"RecipeGitHubSyncStatus"
+          )
+          AND (
           ("status" IN ('PENDING'::"RecipeGitHubSyncStatus", 'FAILED'::"RecipeGitHubSyncStatus") AND "availableAt" <= NOW())
           OR ("status" = 'PROCESSING'::"RecipeGitHubSyncStatus" AND "lockedAt" < NOW() - INTERVAL '15 minutes')
         )
