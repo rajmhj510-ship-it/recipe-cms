@@ -83,6 +83,10 @@ Before a PR is opened:
 - Run cookbook validation and index audit scripts against the proposed tree.
 - Verify the PR diff contains only the expected recipe JSON and index files.
 
+## Publisher implementation
+
+The server-side publisher reads the current `main` tree, validates source identity and the local image, writes the recipe JSON and affected cuisine indexes in one Git commit, creates an isolated branch, and opens a draft PR. It refuses duplicate/missing IDs, unknown cuisines, unsafe slugs or paths, missing image files, occupied destinations, and pre-existing orphan publishing branches. It never commits directly to `main` and never auto-merges.
+
 ## Admin experience
 
 Display per-recipe status: Pending, Publishing, PR awaiting review, Synced, Failed (retry available), or Conflict (manual action required). Provide the PR link and last error without leaking credentials. A save succeeds when the database transaction succeeds; show GitHub publishing as a separate asynchronous status so a GitHub outage does not roll back a valid admin save.
