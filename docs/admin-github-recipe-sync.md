@@ -58,7 +58,7 @@ For an edit:
 
 The master cuisine index changes only when a category is formally added or removed. A recipe create/edit must not alter it unnecessarily.
 
-For a delete, first use an explicit admin confirmation and create a reviewable deletion PR. Do not delete source files automatically as a side effect of a Neon delete. Prefer a soft-delete/tombstone state until the PR is merged and the database/source outcome is reconciled.
+**Deletion is not implemented in this release.** The admin delete action is blocked for any recipe with a GitHub source identity or any sync history, preventing a database delete from racing with an in-flight publisher or leaving the source catalogue inconsistent. Do not create `DELETE` outbox events or manually delete source files as part of this workflow. A future deletion feature must use an explicit confirmation and a reviewable PR, with a tombstone/reconciliation design; that workflow is not available today.
 
 ## GitHub publishing and conflict protection
 
