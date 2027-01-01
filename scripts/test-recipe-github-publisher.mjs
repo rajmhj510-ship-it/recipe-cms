@@ -279,4 +279,22 @@ await assert.rejects(
   () => verifyRecipeGitHubSourceOnMain({ token: "test-token", repository: "owner/repo", snapshot, fetchImpl: ambiguousVerifyFetch }),
   (error) => error instanceof RecipeGitHubPublishConflict && /duplicate category or cuisine file path/.test(error.message),
 );
+const invalidJsonVerifyFetch = async (url) => {
+  if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "verified-main-sha" } });
+  if (url.endsWith("/git/commits/verified-main-sha")) return response({ tree: { sha: "verified-tree-sha" } });
+  if (url.includes("/git/trees/verified-tree-sha?recursive=1")) return response({ truncated: false, tree: [
+    { type: "blob", path: "content/cookbook/data/indian/test-recipe.json" },
+  ] });
+  if (url.includes("/contents/content/cookbook/data/index.json?ref=verified-main-sha")) {
+    return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedMaster)).toString("base64") });
+  }
+  if (url.includes("/contents/content/cookbook/data/indian.json?ref=verified-main-sha")) {
+    return response({ type: "file", content: Buffer.from("not-json").toString("base64") });
+  }
+  throw new Error("Unexpected invalid JSON verification API call: " + url);
+};
+await assert.rejects(
+  () => verifyRecipeGitHubSourceOnMain({ token: "test-token", repository: "owner/repo", snapshot, fetchImpl: invalidJsonVerifyFetch }),
+  (error) => error instanceof RecipeGitHubPublishConflict && /contains invalid JSON/.test(error.message),
+);
 console.log("Recipe GitHub publisher and merge verification tests passed.");
