@@ -95,6 +95,8 @@ The recipe management page shows the latest event status and its PR link/error:
 - `MERGED`: merged source was verified.
 - `FAILED`: a retryable publisher error; the worker applies a delay before another attempt.
 - `CONFLICT`: requires human review; it is not eligible for automatic retry.
+
+**Orphan publishing branch recovery:** GitHub branch creation and pull-request creation are separate API operations. If the branch is created but the pull-request request fails (or its response is lost), a retry finds the deterministic `recipe-sync/<event-id>` branch but no matching open PR and deliberately moves the event to `CONFLICT`; it does not overwrite or force-push that branch. An administrator must inspect the event snapshot and branch commit in GitHub before deciding whether to discard the orphan branch or reconcile it. Do not simply open a PR manually: the database event has no recorded PR number yet, so the merge webhook cannot correlate that PR. Reconciliation must atomically record the verified branch/PR identity and restore the event to `PR_OPEN`, or safely remove the verified orphan branch and reset the event for a controlled retry. This recovery is a manual operational procedure, not an admin UI action in the current release.
 - `CANCELLED`: superseded by a newer save.
 
 The **Process next GitHub sync** control attempts one eligible event. It does not bypass `availableAt`, the five-attempt limit, or conflict checks. A failed event may therefore not be claimable immediately after an error; retry after its backoff has elapsed. The control is not a force-retry mechanism for `CONFLICT` events.
