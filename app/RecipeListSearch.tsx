@@ -29,6 +29,7 @@ export default function RecipeListSearch({
   initialSearch?: string;
 }) {
   const [search, setSearch] = useState(initialSearch);
+  const [searchExpanded, setSearchExpanded] = useState(Boolean(initialSearch));
   const [difficulty, setDifficulty] = useState("all");
   const [sort, setSort] = useState("newest");
   const [currentPage, setCurrentPage] = useState(1);
@@ -86,18 +87,34 @@ export default function RecipeListSearch({
     <div>
       <div className="recipe-search-shell mb-8 rounded-2xl bg-white p-4 shadow-sm sm:p-5">
         <div className="grid gap-3 md:grid-cols-[1fr_auto_auto]">
-          <input
-            type="search"
-            value={search}
-            onChange={(event) => {
-              setSearch(event.target.value);
-              setCurrentPage(1);
-            }}
-            placeholder="Search recipes, descriptions, or ingredients..."
-            autoComplete="off"
-            className="recipe-search-input w-full rounded-xl border border-gray-200 bg-white px-5 py-4 text-gray-900 shadow-sm outline-none transition focus:border-orange-500 focus:ring-2 focus:ring-orange-100"
-            aria-label="Search recipes"
-          />
+          <button
+            type="button"
+            aria-expanded={searchExpanded}
+            aria-controls="recipe-search-field"
+            onClick={() => setSearchExpanded((expanded) => !expanded)}
+            className="flex items-center justify-between rounded-xl border border-gray-200 bg-white px-4 py-3 text-sm font-semibold text-gray-700 shadow-sm transition hover:border-orange-300 hover:text-orange-700 md:hidden"
+          >
+            <span className="inline-flex items-center gap-2"><span aria-hidden="true">⌕</span>{search ? "Edit recipe search" : "Search recipes"}</span>
+            <span aria-hidden="true" className={`transition-transform duration-300 ${searchExpanded ? "rotate-180" : ""}`}>⌄</span>
+          </button>
+          <div
+            id="recipe-search-field"
+            className={`min-w-0 overflow-hidden transition-[max-height,opacity,transform] duration-300 ease-out motion-reduce:transition-none ${searchExpanded ? "max-h-24 translate-y-0 opacity-100" : "pointer-events-none max-h-0 -translate-y-2 opacity-0"} md:pointer-events-auto md:block md:max-h-24 md:translate-y-0 md:opacity-100`}
+          >
+            <input
+              type="search"
+              value={search}
+              onChange={(event) => {
+                setSearch(event.target.value);
+                setCurrentPage(1);
+              }}
+              placeholder="Search recipes, descriptions, or ingredients..."
+              autoComplete="off"
+              className="recipe-search-input w-full rounded-xl border border-gray-200 bg-white px-5 py-4 text-gray-900 shadow-sm outline-none transition focus:border-orange-500 focus:ring-2 focus:ring-orange-100"
+              aria-label="Search recipes"
+              tabIndex={searchExpanded ? 0 : -1}
+            />
+          </div>
 
           <select
             value={difficulty}
