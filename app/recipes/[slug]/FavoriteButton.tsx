@@ -61,16 +61,10 @@ export default function FavoriteButton({
             const bounds = event.currentTarget.getBoundingClientRect();
             const offsetX = (event.clientX - (bounds.left + bounds.width / 2)) / bounds.width;
             const offsetY = (event.clientY - (bounds.top + bounds.height / 2)) / bounds.height;
-            event.currentTarget.style.transform = "translate(" + offsetX * 5 + "px, " + offsetY * 5 + "px)";
+            event.currentTarget.style.translate = offsetX * 5 + "px " + offsetY * 5 + "px";
           }}
           onPointerLeave={(event) => {
-            event.currentTarget.style.transform = "";
-          }}
-          onPointerDown={(event) => {
-            event.currentTarget.style.transform += " scale(.96)";
-          }}
-          onPointerUp={(event) => {
-            event.currentTarget.style.transform = "";
+            event.currentTarget.style.translate = "";
           }}
           className={`recipe-toggle-squash rounded-full px-5 py-3 font-semibold transition ${
             favorite
