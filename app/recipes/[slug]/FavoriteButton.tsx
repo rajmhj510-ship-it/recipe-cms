@@ -57,7 +57,7 @@ export default function FavoriteButton({
           aria-pressed={favorite}
           aria-busy={loading}
           onPointerMove={(event) => {
-            if (event.pointerType === "touch") return;
+            if (event.pointerType === "touch" || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
             const bounds = event.currentTarget.getBoundingClientRect();
             const offsetX = (event.clientX - (bounds.left + bounds.width / 2)) / bounds.width;
             const offsetY = (event.clientY - (bounds.top + bounds.height / 2)) / bounds.height;
