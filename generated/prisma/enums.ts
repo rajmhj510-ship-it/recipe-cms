@@ -9,7 +9,22 @@
 * 🟢 You can import this file directly.
 */
 
+export const RecipeGitHubSyncOperation = {
+  UPSERT: 'UPSERT',
+  DELETE: 'DELETE'
+} as const
+
+export type RecipeGitHubSyncOperation = (typeof RecipeGitHubSyncOperation)[keyof typeof RecipeGitHubSyncOperation]
 
 
-// This file is empty because there are no enums in the schema.
-export {}
+export const RecipeGitHubSyncStatus = {
+  PENDING: 'PENDING',
+  PROCESSING: 'PROCESSING',
+  PR_OPEN: 'PR_OPEN',
+  MERGED: 'MERGED',
+  FAILED: 'FAILED',
+  CONFLICT: 'CONFLICT',
+  CANCELLED: 'CANCELLED'
+} as const
+
+export type RecipeGitHubSyncStatus = (typeof RecipeGitHubSyncStatus)[keyof typeof RecipeGitHubSyncStatus]

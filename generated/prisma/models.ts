@@ -8,6 +8,8 @@
  *
  * 🟢 You can import this file directly.
  */
+export type * from './models/RecipeGitHubIdSequence.ts'
+export type * from './models/RecipeGitHubSyncEvent.ts'
 export type * from './models/Recipe.ts'
 export type * from './models/Category.ts'
 export type * from './models/IngredientSection.ts'

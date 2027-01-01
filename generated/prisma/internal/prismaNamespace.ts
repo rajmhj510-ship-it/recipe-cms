@@ -397,6 +397,8 @@ type FieldRefInputType<Model, FieldType> = Model extends never ? never : FieldRe
 
 
 export const ModelName = {
+  RecipeGitHubIdSequence: 'RecipeGitHubIdSequence',
+  RecipeGitHubSyncEvent: 'RecipeGitHubSyncEvent',
   Recipe: 'Recipe',
   Category: 'Category',
   IngredientSection: 'IngredientSection',
@@ -420,10 +422,158 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
     omit: GlobalOmitOptions
   }
   meta: {
-    modelProps: "recipe" | "category" | "ingredientSection" | "ingredientItem" | "instructionSection" | "instructionStep" | "subscriber" | "rateLimitBucket"
+    modelProps: "recipeGitHubIdSequence" | "recipeGitHubSyncEvent" | "recipe" | "category" | "ingredientSection" | "ingredientItem" | "instructionSection" | "instructionStep" | "subscriber" | "rateLimitBucket"
     txIsolationLevel: TransactionIsolationLevel
   }
   model: {
+    RecipeGitHubIdSequence: {
+      payload: Prisma.$RecipeGitHubIdSequencePayload<ExtArgs>
+      fields: Prisma.RecipeGitHubIdSequenceFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.RecipeGitHubIdSequenceFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RecipeGitHubIdSequencePayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.RecipeGitHubIdSequenceFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RecipeGitHubIdSequencePayload>
+        }
+        findFirst: {
+          args: Prisma.RecipeGitHubIdSequenceFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RecipeGitHubIdSequencePayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.RecipeGitHubIdSequenceFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RecipeGitHubIdSequencePayload>
+        }
+        findMany: {
+          args: Prisma.RecipeGitHubIdSequenceFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RecipeGitHubIdSequencePayload>[]
+        }
+        create: {
+          args: Prisma.RecipeGitHubIdSequenceCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RecipeGitHubIdSequencePayload>
+        }
+        createMany: {
+          args: Prisma.RecipeGitHubIdSequenceCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        createManyAndReturn: {
+          args: Prisma.RecipeGitHubIdSequenceCreateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RecipeGitHubIdSequencePayload>[]
+        }
+        delete: {
+          args: Prisma.RecipeGitHubIdSequenceDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RecipeGitHubIdSequencePayload>
+        }
+        update: {
+          args: Prisma.RecipeGitHubIdSequenceUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RecipeGitHubIdSequencePayload>
+        }
+        deleteMany: {
+          args: Prisma.RecipeGitHubIdSequenceDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.RecipeGitHubIdSequenceUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateManyAndReturn: {
+          args: Prisma.RecipeGitHubIdSequenceUpdateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RecipeGitHubIdSequencePayload>[]
+        }
+        upsert: {
+          args: Prisma.RecipeGitHubIdSequenceUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RecipeGitHubIdSequencePayload>
+        }
+        aggregate: {
+          args: Prisma.RecipeGitHubIdSequenceAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateRecipeGitHubIdSequence>
+        }
+        groupBy: {
+          args: Prisma.RecipeGitHubIdSequenceGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.RecipeGitHubIdSequenceGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.RecipeGitHubIdSequenceCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.RecipeGitHubIdSequenceCountAggregateOutputType> | number
+        }
+      }
+    }
+    RecipeGitHubSyncEvent: {
+      payload: Prisma.$RecipeGitHubSyncEventPayload<ExtArgs>
+      fields: Prisma.RecipeGitHubSyncEventFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.RecipeGitHubSyncEventFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RecipeGitHubSyncEventPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.RecipeGitHubSyncEventFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RecipeGitHubSyncEventPayload>
+        }
+        findFirst: {
+          args: Prisma.RecipeGitHubSyncEventFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RecipeGitHubSyncEventPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.RecipeGitHubSyncEventFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RecipeGitHubSyncEventPayload>
+        }
+        findMany: {
+          args: Prisma.RecipeGitHubSyncEventFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RecipeGitHubSyncEventPayload>[]
+        }
+        create: {
+          args: Prisma.RecipeGitHubSyncEventCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RecipeGitHubSyncEventPayload>
+        }
+        createMany: {
+          args: Prisma.RecipeGitHubSyncEventCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        createManyAndReturn: {
+          args: Prisma.RecipeGitHubSyncEventCreateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RecipeGitHubSyncEventPayload>[]
+        }
+        delete: {
+          args: Prisma.RecipeGitHubSyncEventDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RecipeGitHubSyncEventPayload>
+        }
+        update: {
+          args: Prisma.RecipeGitHubSyncEventUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RecipeGitHubSyncEventPayload>
+        }
+        deleteMany: {
+          args: Prisma.RecipeGitHubSyncEventDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.RecipeGitHubSyncEventUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateManyAndReturn: {
+          args: Prisma.RecipeGitHubSyncEventUpdateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RecipeGitHubSyncEventPayload>[]
+        }
+        upsert: {
+          args: Prisma.RecipeGitHubSyncEventUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RecipeGitHubSyncEventPayload>
+        }
+        aggregate: {
+          args: Prisma.RecipeGitHubSyncEventAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateRecipeGitHubSyncEvent>
+        }
+        groupBy: {
+          args: Prisma.RecipeGitHubSyncEventGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.RecipeGitHubSyncEventGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.RecipeGitHubSyncEventCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.RecipeGitHubSyncEventCountAggregateOutputType> | number
+        }
+      }
+    }
     Recipe: {
       payload: Prisma.$RecipePayload<ExtArgs>
       fields: Prisma.RecipeFieldRefs
@@ -1055,6 +1205,37 @@ export const TransactionIsolationLevel = runtime.makeStrictEnum({
 export type TransactionIsolationLevel = (typeof TransactionIsolationLevel)[keyof typeof TransactionIsolationLevel]
 
 
+export const RecipeGitHubIdSequenceScalarFieldEnum = {
+  id: 'id',
+  nextValue: 'nextValue',
+  updatedAt: 'updatedAt'
+} as const
+
+export type RecipeGitHubIdSequenceScalarFieldEnum = (typeof RecipeGitHubIdSequenceScalarFieldEnum)[keyof typeof RecipeGitHubIdSequenceScalarFieldEnum]
+
+
+export const RecipeGitHubSyncEventScalarFieldEnum = {
+  id: 'id',
+  recipeId: 'recipeId',
+  operation: 'operation',
+  status: 'status',
+  payload: 'payload',
+  attempts: 'attempts',
+  availableAt: 'availableAt',
+  lockedAt: 'lockedAt',
+  lockedBy: 'lockedBy',
+  branchName: 'branchName',
+  pullRequestNumber: 'pullRequestNumber',
+  pullRequestUrl: 'pullRequestUrl',
+  publishedCommitSha: 'publishedCommitSha',
+  lastError: 'lastError',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type RecipeGitHubSyncEventScalarFieldEnum = (typeof RecipeGitHubSyncEventScalarFieldEnum)[keyof typeof RecipeGitHubSyncEventScalarFieldEnum]
+
+
 export const RecipeScalarFieldEnum = {
   id: 'id',
   title: 'title',
@@ -1074,6 +1255,7 @@ export const RecipeScalarFieldEnum = {
   chefTips: 'chefTips',
   difficulty: 'difficulty',
   githubId: 'githubId',
+  githubSourceCreated: 'githubSourceCreated',
   imagePath: 'imagePath',
   servingSuggestions: 'servingSuggestions',
   time: 'time'
@@ -1162,6 +1344,13 @@ export const SortOrder = {
 export type SortOrder = (typeof SortOrder)[keyof typeof SortOrder]
 
 
+export const JsonNullValueInput = {
+  JsonNull: JsonNull
+} as const
+
+export type JsonNullValueInput = (typeof JsonNullValueInput)[keyof typeof JsonNullValueInput]
+
+
 export const NullableJsonNullValueInput = {
   DbNull: DbNull,
   JsonNull: JsonNull
@@ -1216,27 +1405,6 @@ export type ListIntFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel,
 
 
 /**
- * Reference to a field of type 'String'
- */
-export type StringFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'String'>
-
-
-
-/**
- * Reference to a field of type 'String[]'
- */
-export type ListStringFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'String[]'>
-
-
-
-/**
- * Reference to a field of type 'Boolean'
- */
-export type BooleanFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Boolean'>
-
-
-
-/**
  * Reference to a field of type 'DateTime'
  */
 export type DateTimeFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'DateTime'>
@@ -1251,6 +1419,48 @@ export type ListDateTimeFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaM
 
 
 /**
+ * Reference to a field of type 'String'
+ */
+export type StringFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'String'>
+
+
+
+/**
+ * Reference to a field of type 'String[]'
+ */
+export type ListStringFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'String[]'>
+
+
+
+/**
+ * Reference to a field of type 'RecipeGitHubSyncOperation'
+ */
+export type EnumRecipeGitHubSyncOperationFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'RecipeGitHubSyncOperation'>
+
+
+
+/**
+ * Reference to a field of type 'RecipeGitHubSyncOperation[]'
+ */
+export type ListEnumRecipeGitHubSyncOperationFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'RecipeGitHubSyncOperation[]'>
+
+
+
+/**
+ * Reference to a field of type 'RecipeGitHubSyncStatus'
+ */
+export type EnumRecipeGitHubSyncStatusFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'RecipeGitHubSyncStatus'>
+
+
+
+/**
+ * Reference to a field of type 'RecipeGitHubSyncStatus[]'
+ */
+export type ListEnumRecipeGitHubSyncStatusFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'RecipeGitHubSyncStatus[]'>
+
+
+
+/**
  * Reference to a field of type 'Json'
  */
 export type JsonFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Json'>
@@ -1261,6 +1471,13 @@ export type JsonFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'J
  * Reference to a field of type 'QueryMode'
  */
 export type EnumQueryModeFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'QueryMode'>
+
+
+
+/**
+ * Reference to a field of type 'Boolean'
+ */
+export type BooleanFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Boolean'>
 
 
 
@@ -1428,6 +1645,8 @@ export interface PrismaClientOptionsWithAdapter extends PrismaClientBaseOptions 
  */
 export type PrismaClientOptions = PrismaClientOptionsWithAccelerateUrl | PrismaClientOptionsWithAdapter
 export type GlobalOmitConfig = {
+  recipeGitHubIdSequence?: Prisma.RecipeGitHubIdSequenceOmit
+  recipeGitHubSyncEvent?: Prisma.RecipeGitHubSyncEventOmit
   recipe?: Prisma.RecipeOmit
   category?: Prisma.CategoryOmit
   ingredientSection?: Prisma.IngredientSectionOmit

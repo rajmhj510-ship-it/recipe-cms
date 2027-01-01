@@ -18,6 +18,16 @@ export { Prisma }
 export * as $Enums from './enums.ts'
 export * from './enums.ts';
 /**
+ * Model RecipeGitHubIdSequence
+ *
+ */
+export type RecipeGitHubIdSequence = Prisma.RecipeGitHubIdSequenceModel
+/**
+ * Model RecipeGitHubSyncEvent
+ *
+ */
+export type RecipeGitHubSyncEvent = Prisma.RecipeGitHubSyncEventModel
+/**
  * Model Recipe
  *
  */

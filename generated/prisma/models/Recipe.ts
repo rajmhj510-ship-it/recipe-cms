@@ -62,6 +62,7 @@ export type RecipeMinAggregateOutputType = {
   categoryId: number | null
   difficulty: string | null
   githubId: number | null
+  githubSourceCreated: boolean | null
   imagePath: string | null
   time: string | null
 }
@@ -84,6 +85,7 @@ export type RecipeMaxAggregateOutputType = {
   categoryId: number | null
   difficulty: string | null
   githubId: number | null
+  githubSourceCreated: boolean | null
   imagePath: string | null
   time: string | null
 }
@@ -107,6 +109,7 @@ export type RecipeCountAggregateOutputType = {
   chefTips: number
   difficulty: number
   githubId: number
+  githubSourceCreated: number
   imagePath: number
   servingSuggestions: number
   time: number
@@ -150,6 +153,7 @@ export type RecipeMinAggregateInputType = {
   categoryId?: true
   difficulty?: true
   githubId?: true
+  githubSourceCreated?: true
   imagePath?: true
   time?: true
 }
@@ -172,6 +176,7 @@ export type RecipeMaxAggregateInputType = {
   categoryId?: true
   difficulty?: true
   githubId?: true
+  githubSourceCreated?: true
   imagePath?: true
   time?: true
 }
@@ -195,6 +200,7 @@ export type RecipeCountAggregateInputType = {
   chefTips?: true
   difficulty?: true
   githubId?: true
+  githubSourceCreated?: true
   imagePath?: true
   servingSuggestions?: true
   time?: true
@@ -306,6 +312,7 @@ export type RecipeGroupByOutputType = {
   chefTips: runtime.JsonValue | null
   difficulty: string | null
   githubId: number | null
+  githubSourceCreated: boolean
   imagePath: string | null
   servingSuggestions: runtime.JsonValue | null
   time: string | null
@@ -353,6 +360,7 @@ export type RecipeWhereInput = {
   chefTips?: Prisma.JsonNullableFilter<"Recipe">
   difficulty?: Prisma.StringNullableFilter<"Recipe"> | string | null
   githubId?: Prisma.IntNullableFilter<"Recipe"> | number | null
+  githubSourceCreated?: Prisma.BoolFilter<"Recipe"> | boolean
   imagePath?: Prisma.StringNullableFilter<"Recipe"> | string | null
   servingSuggestions?: Prisma.JsonNullableFilter<"Recipe">
   time?: Prisma.StringNullableFilter<"Recipe"> | string | null
@@ -380,6 +388,7 @@ export type RecipeOrderByWithRelationInput = {
   chefTips?: Prisma.SortOrderInput | Prisma.SortOrder
   difficulty?: Prisma.SortOrderInput | Prisma.SortOrder
   githubId?: Prisma.SortOrderInput | Prisma.SortOrder
+  githubSourceCreated?: Prisma.SortOrder
   imagePath?: Prisma.SortOrderInput | Prisma.SortOrder
   servingSuggestions?: Prisma.SortOrderInput | Prisma.SortOrder
   time?: Prisma.SortOrderInput | Prisma.SortOrder
@@ -410,6 +419,7 @@ export type RecipeWhereUniqueInput = Prisma.AtLeast<{
   categoryId?: Prisma.IntNullableFilter<"Recipe"> | number | null
   chefTips?: Prisma.JsonNullableFilter<"Recipe">
   difficulty?: Prisma.StringNullableFilter<"Recipe"> | string | null
+  githubSourceCreated?: Prisma.BoolFilter<"Recipe"> | boolean
   imagePath?: Prisma.StringNullableFilter<"Recipe"> | string | null
   servingSuggestions?: Prisma.JsonNullableFilter<"Recipe">
   time?: Prisma.StringNullableFilter<"Recipe"> | string | null
@@ -437,6 +447,7 @@ export type RecipeOrderByWithAggregationInput = {
   chefTips?: Prisma.SortOrderInput | Prisma.SortOrder
   difficulty?: Prisma.SortOrderInput | Prisma.SortOrder
   githubId?: Prisma.SortOrderInput | Prisma.SortOrder
+  githubSourceCreated?: Prisma.SortOrder
   imagePath?: Prisma.SortOrderInput | Prisma.SortOrder
   servingSuggestions?: Prisma.SortOrderInput | Prisma.SortOrder
   time?: Prisma.SortOrderInput | Prisma.SortOrder
@@ -469,6 +480,7 @@ export type RecipeScalarWhereWithAggregatesInput = {
   chefTips?: Prisma.JsonNullableWithAggregatesFilter<"Recipe">
   difficulty?: Prisma.StringNullableWithAggregatesFilter<"Recipe"> | string | null
   githubId?: Prisma.IntNullableWithAggregatesFilter<"Recipe"> | number | null
+  githubSourceCreated?: Prisma.BoolWithAggregatesFilter<"Recipe"> | boolean
   imagePath?: Prisma.StringNullableWithAggregatesFilter<"Recipe"> | string | null
   servingSuggestions?: Prisma.JsonNullableWithAggregatesFilter<"Recipe">
   time?: Prisma.StringNullableWithAggregatesFilter<"Recipe"> | string | null
@@ -491,6 +503,7 @@ export type RecipeCreateInput = {
   chefTips?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   difficulty?: string | null
   githubId?: number | null
+  githubSourceCreated?: boolean
   imagePath?: string | null
   servingSuggestions?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   time?: string | null
@@ -518,6 +531,7 @@ export type RecipeUncheckedCreateInput = {
   chefTips?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   difficulty?: string | null
   githubId?: number | null
+  githubSourceCreated?: boolean
   imagePath?: string | null
   servingSuggestions?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   time?: string | null
@@ -542,6 +556,7 @@ export type RecipeUpdateInput = {
   chefTips?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   difficulty?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   githubId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  githubSourceCreated?: Prisma.BoolFieldUpdateOperationsInput | boolean
   imagePath?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   servingSuggestions?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   time?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -569,6 +584,7 @@ export type RecipeUncheckedUpdateInput = {
   chefTips?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   difficulty?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   githubId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  githubSourceCreated?: Prisma.BoolFieldUpdateOperationsInput | boolean
   imagePath?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   servingSuggestions?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   time?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -595,6 +611,7 @@ export type RecipeCreateManyInput = {
   chefTips?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   difficulty?: string | null
   githubId?: number | null
+  githubSourceCreated?: boolean
   imagePath?: string | null
   servingSuggestions?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   time?: string | null
@@ -617,6 +634,7 @@ export type RecipeUpdateManyMutationInput = {
   chefTips?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   difficulty?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   githubId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  githubSourceCreated?: Prisma.BoolFieldUpdateOperationsInput | boolean
   imagePath?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   servingSuggestions?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   time?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -641,6 +659,7 @@ export type RecipeUncheckedUpdateManyInput = {
   chefTips?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   difficulty?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   githubId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  githubSourceCreated?: Prisma.BoolFieldUpdateOperationsInput | boolean
   imagePath?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   servingSuggestions?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   time?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -665,6 +684,7 @@ export type RecipeCountOrderByAggregateInput = {
   chefTips?: Prisma.SortOrder
   difficulty?: Prisma.SortOrder
   githubId?: Prisma.SortOrder
+  githubSourceCreated?: Prisma.SortOrder
   imagePath?: Prisma.SortOrder
   servingSuggestions?: Prisma.SortOrder
   time?: Prisma.SortOrder
@@ -697,6 +717,7 @@ export type RecipeMaxOrderByAggregateInput = {
   categoryId?: Prisma.SortOrder
   difficulty?: Prisma.SortOrder
   githubId?: Prisma.SortOrder
+  githubSourceCreated?: Prisma.SortOrder
   imagePath?: Prisma.SortOrder
   time?: Prisma.SortOrder
 }
@@ -719,6 +740,7 @@ export type RecipeMinOrderByAggregateInput = {
   categoryId?: Prisma.SortOrder
   difficulty?: Prisma.SortOrder
   githubId?: Prisma.SortOrder
+  githubSourceCreated?: Prisma.SortOrder
   imagePath?: Prisma.SortOrder
   time?: Prisma.SortOrder
 }
@@ -747,36 +769,8 @@ export type RecipeScalarRelationFilter = {
   isNot?: Prisma.RecipeWhereInput
 }
 
-export type StringFieldUpdateOperationsInput = {
-  set?: string
-}
-
-export type NullableStringFieldUpdateOperationsInput = {
-  set?: string | null
-}
-
-export type NullableIntFieldUpdateOperationsInput = {
-  set?: number | null
-  increment?: number
-  decrement?: number
-  multiply?: number
-  divide?: number
-}
-
 export type BoolFieldUpdateOperationsInput = {
   set?: boolean
-}
-
-export type DateTimeFieldUpdateOperationsInput = {
-  set?: Date | string
-}
-
-export type IntFieldUpdateOperationsInput = {
-  set?: number
-  increment?: number
-  decrement?: number
-  multiply?: number
-  divide?: number
 }
 
 export type RecipeCreateNestedManyWithoutCategoryInput = {
@@ -866,6 +860,7 @@ export type RecipeCreateWithoutCategoryInput = {
   chefTips?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   difficulty?: string | null
   githubId?: number | null
+  githubSourceCreated?: boolean
   imagePath?: string | null
   servingSuggestions?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   time?: string | null
@@ -891,6 +886,7 @@ export type RecipeUncheckedCreateWithoutCategoryInput = {
   chefTips?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   difficulty?: string | null
   githubId?: number | null
+  githubSourceCreated?: boolean
   imagePath?: string | null
   servingSuggestions?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   time?: string | null
@@ -946,6 +942,7 @@ export type RecipeScalarWhereInput = {
   chefTips?: Prisma.JsonNullableFilter<"Recipe">
   difficulty?: Prisma.StringNullableFilter<"Recipe"> | string | null
   githubId?: Prisma.IntNullableFilter<"Recipe"> | number | null
+  githubSourceCreated?: Prisma.BoolFilter<"Recipe"> | boolean
   imagePath?: Prisma.StringNullableFilter<"Recipe"> | string | null
   servingSuggestions?: Prisma.JsonNullableFilter<"Recipe">
   time?: Prisma.StringNullableFilter<"Recipe"> | string | null
@@ -968,6 +965,7 @@ export type RecipeCreateWithoutIngredientSectionsInput = {
   chefTips?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   difficulty?: string | null
   githubId?: number | null
+  githubSourceCreated?: boolean
   imagePath?: string | null
   servingSuggestions?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   time?: string | null
@@ -994,6 +992,7 @@ export type RecipeUncheckedCreateWithoutIngredientSectionsInput = {
   chefTips?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   difficulty?: string | null
   githubId?: number | null
+  githubSourceCreated?: boolean
   imagePath?: string | null
   servingSuggestions?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   time?: string | null
@@ -1033,6 +1032,7 @@ export type RecipeUpdateWithoutIngredientSectionsInput = {
   chefTips?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   difficulty?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   githubId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  githubSourceCreated?: Prisma.BoolFieldUpdateOperationsInput | boolean
   imagePath?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   servingSuggestions?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   time?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -1059,6 +1059,7 @@ export type RecipeUncheckedUpdateWithoutIngredientSectionsInput = {
   chefTips?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   difficulty?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   githubId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  githubSourceCreated?: Prisma.BoolFieldUpdateOperationsInput | boolean
   imagePath?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   servingSuggestions?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   time?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -1082,6 +1083,7 @@ export type RecipeCreateWithoutInstructionSectionsInput = {
   chefTips?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   difficulty?: string | null
   githubId?: number | null
+  githubSourceCreated?: boolean
   imagePath?: string | null
   servingSuggestions?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   time?: string | null
@@ -1108,6 +1110,7 @@ export type RecipeUncheckedCreateWithoutInstructionSectionsInput = {
   chefTips?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   difficulty?: string | null
   githubId?: number | null
+  githubSourceCreated?: boolean
   imagePath?: string | null
   servingSuggestions?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   time?: string | null
@@ -1147,6 +1150,7 @@ export type RecipeUpdateWithoutInstructionSectionsInput = {
   chefTips?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   difficulty?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   githubId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  githubSourceCreated?: Prisma.BoolFieldUpdateOperationsInput | boolean
   imagePath?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   servingSuggestions?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   time?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -1173,6 +1177,7 @@ export type RecipeUncheckedUpdateWithoutInstructionSectionsInput = {
   chefTips?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   difficulty?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   githubId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  githubSourceCreated?: Prisma.BoolFieldUpdateOperationsInput | boolean
   imagePath?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   servingSuggestions?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   time?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -1197,6 +1202,7 @@ export type RecipeCreateManyCategoryInput = {
   chefTips?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   difficulty?: string | null
   githubId?: number | null
+  githubSourceCreated?: boolean
   imagePath?: string | null
   servingSuggestions?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   time?: string | null
@@ -1219,6 +1225,7 @@ export type RecipeUpdateWithoutCategoryInput = {
   chefTips?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   difficulty?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   githubId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  githubSourceCreated?: Prisma.BoolFieldUpdateOperationsInput | boolean
   imagePath?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   servingSuggestions?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   time?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -1244,6 +1251,7 @@ export type RecipeUncheckedUpdateWithoutCategoryInput = {
   chefTips?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   difficulty?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   githubId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  githubSourceCreated?: Prisma.BoolFieldUpdateOperationsInput | boolean
   imagePath?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   servingSuggestions?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   time?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -1269,6 +1277,7 @@ export type RecipeUncheckedUpdateManyWithoutCategoryInput = {
   chefTips?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   difficulty?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   githubId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  githubSourceCreated?: Prisma.BoolFieldUpdateOperationsInput | boolean
   imagePath?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   servingSuggestions?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   time?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -1333,6 +1342,7 @@ export type RecipeSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs =
   chefTips?: boolean
   difficulty?: boolean
   githubId?: boolean
+  githubSourceCreated?: boolean
   imagePath?: boolean
   servingSuggestions?: boolean
   time?: boolean
@@ -1361,6 +1371,7 @@ export type RecipeSelectCreateManyAndReturn<ExtArgs extends runtime.Types.Extens
   chefTips?: boolean
   difficulty?: boolean
   githubId?: boolean
+  githubSourceCreated?: boolean
   imagePath?: boolean
   servingSuggestions?: boolean
   time?: boolean
@@ -1386,6 +1397,7 @@ export type RecipeSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Extens
   chefTips?: boolean
   difficulty?: boolean
   githubId?: boolean
+  githubSourceCreated?: boolean
   imagePath?: boolean
   servingSuggestions?: boolean
   time?: boolean
@@ -1411,12 +1423,13 @@ export type RecipeSelectScalar = {
   chefTips?: boolean
   difficulty?: boolean
   githubId?: boolean
+  githubSourceCreated?: boolean
   imagePath?: boolean
   servingSuggestions?: boolean
   time?: boolean
 }
 
-export type RecipeOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "title" | "slug" | "description" | "image" | "prepTime" | "cookTime" | "timeIsEstimated" | "servings" | "yieldLabel" | "featured" | "favorite" | "createdAt" | "updatedAt" | "categoryId" | "chefTips" | "difficulty" | "githubId" | "imagePath" | "servingSuggestions" | "time", ExtArgs["result"]["recipe"]>
+export type RecipeOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "title" | "slug" | "description" | "image" | "prepTime" | "cookTime" | "timeIsEstimated" | "servings" | "yieldLabel" | "featured" | "favorite" | "createdAt" | "updatedAt" | "categoryId" | "chefTips" | "difficulty" | "githubId" | "githubSourceCreated" | "imagePath" | "servingSuggestions" | "time", ExtArgs["result"]["recipe"]>
 export type RecipeInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   ingredientSections?: boolean | Prisma.Recipe$ingredientSectionsArgs<ExtArgs>
   instructionSections?: boolean | Prisma.Recipe$instructionSectionsArgs<ExtArgs>
@@ -1456,6 +1469,7 @@ export type $RecipePayload<ExtArgs extends runtime.Types.Extensions.InternalArgs
     chefTips: runtime.JsonValue | null
     difficulty: string | null
     githubId: number | null
+    githubSourceCreated: boolean
     imagePath: string | null
     servingSuggestions: runtime.JsonValue | null
     time: string | null
@@ -1903,6 +1917,7 @@ export interface RecipeFieldRefs {
   readonly chefTips: Prisma.FieldRef<"Recipe", 'Json'>
   readonly difficulty: Prisma.FieldRef<"Recipe", 'String'>
   readonly githubId: Prisma.FieldRef<"Recipe", 'Int'>
+  readonly githubSourceCreated: Prisma.FieldRef<"Recipe", 'Boolean'>
   readonly imagePath: Prisma.FieldRef<"Recipe", 'String'>
   readonly servingSuggestions: Prisma.FieldRef<"Recipe", 'Json'>
   readonly time: Prisma.FieldRef<"Recipe", 'String'>
