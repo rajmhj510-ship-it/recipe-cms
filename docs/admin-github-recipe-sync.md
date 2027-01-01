@@ -87,9 +87,27 @@ Admin create/edit actions automatically trigger the worker after the database sa
 
 ## Admin experience
 
-Display per-recipe status: Pending, Publishing, PR awaiting review, Synced, Failed (retry available), or Conflict (manual action required). Provide the PR link and last error without leaking credentials. A save succeeds when the database transaction succeeds; show GitHub publishing as a separate asynchronous status so a GitHub outage does not roll back a valid admin save.
+The recipe management page shows the latest event status and its PR link/error:
 
-Do not label a record "Synced" until the PR is merged and the merged source content has been verified against the event payload. A PR merely being opened is not synchronization completion.
+- `PENDING`: queued.
+- `PROCESSING`: currently being published.
+- `PR_OPEN`: draft PR awaiting review; use the PR link.
+- `MERGED`: merged source was verified.
+- `FAILED`: a retryable publisher error; the worker applies a delay before another attempt.
+- `CONFLICT`: requires human review; it is not eligible for automatic retry.
+- `CANCELLED`: superseded by a newer save.
+
+The **Process next GitHub sync** control attempts one eligible event. It does not bypass `availableAt`, the five-attempt limit, or conflict checks. A failed event may therefore not be claimable immediately after an error; retry after its backoff has elapsed. The control is not a force-retry mechanism for `CONFLICT` events.
+
+A save succeeds when the database transaction succeeds; GitHub publishing remains a separate asynchronous status. Do not label a record synced merely because a PR was opened.
+
+## Event recovery and webhook delivery
+
+Publisher failures use exponential backoff beginning at one minute and capped at one hour. The normal retry budget is five attempts; after that, the event becomes `CONFLICT`. A stale `PROCESSING` lease older than 15 minutes can be reclaimed, including after the normal attempt limit, so a crashed worker does not permanently hold a lease.
+
+The current implementation does not run a dedicated recurring cron for delayed retries. A retry becomes eligible when `availableAt` is reached and is processed when the worker is triggered again (for example, with the admin control or a subsequent save/webhook continuation). If the admin control reports no eligible event while a failed event is still in backoff, wait until the backoff has elapsed and trigger it again.
+
+For merged PRs, transient GitHub/API/database failures during source verification leave the event as `PR_OPEN`, record the error, schedule continuation, and return HTTP 503 so GitHub can redeliver the webhook. A deterministic source mismatch becomes `CONFLICT`. A PR closed without merging also becomes `CONFLICT`. These conflict states require inspection and must not be reset blindly.
 
 ## Worker and operational model
 
