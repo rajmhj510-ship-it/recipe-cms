@@ -6,6 +6,8 @@ import RecipeImage from "./components/RecipeImage";
 
 const PAGE_SIZE = 18;
 
+const pointerSamples = new WeakMap<HTMLElement, { x: number; y: number; time: number }>();
+
 type Recipe = {
   id: number;
   title: string;
