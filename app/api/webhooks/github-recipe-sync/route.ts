@@ -8,10 +8,40 @@ export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 export const maxDuration = 60;
 
+// GitHub pull_request webhook payloads are normally small. Bound memory use
+// before buffering/parsing the raw body used for HMAC verification.
+const MAX_WEBHOOK_BODY_BYTES = 1_000_000;
+
+async function readWebhookBody(request: NextRequest): Promise<string | null> {
+  const declaredLength = Number(request.headers.get("content-length"));
+  if (Number.isFinite(declaredLength) && declaredLength > MAX_WEBHOOK_BODY_BYTES) return null;
+  if (!request.body) return "";
+  const reader = request.body.getReader();
+  const decoder = new TextDecoder();
+  let totalBytes = 0;
+  let body = "";
+  try {
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      totalBytes += value.byteLength;
+      if (totalBytes > MAX_WEBHOOK_BODY_BYTES) {
+        await reader.cancel();
+        return null;
+      }
+      body += decoder.decode(value, { stream: true });
+    }
+    return body + decoder.decode();
+  } finally {
+    reader.releaseLock();
+  }
+}
+
 export async function POST(request: NextRequest) {
   const secret = process.env.RECIPE_GITHUB_SYNC_WEBHOOK_SECRET;
   if (!secret) return NextResponse.json({ error: "Webhook is not configured." }, { status: 503 });
-  const rawBody = await request.text();
+  const rawBody = await readWebhookBody(request);
+  if (rawBody === null) return NextResponse.json({ error: "Webhook payload exceeds the 1 MB limit." }, { status: 413, headers: { "Cache-Control": "no-store" } });
   if (!isValidRecipeGitHubWebhookSignature(rawBody, request.headers.get("x-hub-signature-256"), secret)) return NextResponse.json({ error: "Invalid webhook signature." }, { status: 401 });
   if (request.headers.get("x-github-event") !== "pull_request") return NextResponse.json({ received: true, ignored: true });
   let payload: { repository?: { full_name?: string }; action?: string; pull_request?: { number?: number; merged?: boolean; merge_commit_sha?: string | null; base?: { ref?: string; repo?: { full_name?: string } }; head?: { ref?: string; repo?: { full_name?: string } | null } } };
