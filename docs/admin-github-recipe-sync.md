@@ -15,6 +15,10 @@ Keep admin-managed Neon recipes and the version-controlled cookbook JSON aligned
 - Existing scripts implement guarded source-to-database synchronization. They do not implement admin-to-source publishing.
 - Admin-only records with a null `githubId` must not be matched to a source file by title or slug automatically.
 
+## Explicit publishing enablement
+
+The publisher is disabled unless `RECIPE_GITHUB_SYNC_ENABLED=true` is explicitly configured. Missing, empty, or any other value keeps automatic worker triggers off and makes the worker return HTTP 503 before claiming an outbox event. Admin create/edit actions can still persist durable pending outbox snapshots while publishing is disabled; those events remain queued for a later deliberate enablement. The webhook can still verify an already-open PR, but it will not trigger another worker pass while the gate is off. Configure this variable only after branch protection, isolated end-to-end testing, and server-side credentials are ready.
+
 ## Runtime database connection configuration
 
 The Prisma runtime resolver selects the first non-empty connection variable in this order: `DATABASE_URL`, `POSTGRES_PRISMA_URL`, then `POSTGRES_URL`. This supports local development through the conventional `DATABASE_URL` and Vercel environments that expose Neon-managed `POSTGRES_*` variables. The selected URL retains the repository's strict TLS normalization.
