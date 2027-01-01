@@ -50,7 +50,8 @@
     "test:recipe-github-webhook": "node scripts/test-recipe-github-webhook.mjs",
     "test:prisma-connection-config": "node --experimental-strip-types scripts/test-prisma-connection-config.mjs",
     "test:recipe-github-id-allocator-db": "node scripts/test-recipe-github-id-allocator-db.mjs",
-    "test:recipe-github-sync-ordering-db": "node scripts/test-recipe-github-sync-ordering-db.mjs"
+    "test:recipe-github-sync-ordering-db": "node scripts/test-recipe-github-sync-ordering-db.mjs",
+    "test:recipe-github-sync-feature-gate": "node --experimental-strip-types scripts/test-recipe-github-sync-feature-gate.mjs"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",
