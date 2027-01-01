@@ -14,6 +14,14 @@ assert.match(webhookRoute, /retryableFailures \+= 1/);
 assert.match(webhookRoute, /status: 503/);
 assert.match(webhookRoute, /data: \{ lastError: message \}/);
 
+// The worker must continue draining independent recipes after an event reaches
+// PR_OPEN or is released as FAILED/CONFLICT/CANCELLED. Otherwise one event per
+// admin trigger can leave unrelated outbox rows idle indefinitely.
+const workerRoute = await readFile(new URL("../app/api/admin/recipe-github-sync/route.ts", import.meta.url), "utf8");
+assert.match(workerRoute, /completed\.count !== 1[\s\S]*?scheduleRecipeGitHubSync/);
+assert.match(workerRoute, /if \(released\.length > 0\)[\s\S]*?scheduleRecipeGitHubSync/);
+assert.match(workerRoute, /Boolean\(process\.env\.RECIPE_GITHUB_SYNC_SECRET\)/);
+
 const secret = "test-webhook-secret";
 const body = JSON.stringify({ action: "closed" });
 const signature = "sha256=" + createHmac("sha256", secret).update(body).digest("hex");
