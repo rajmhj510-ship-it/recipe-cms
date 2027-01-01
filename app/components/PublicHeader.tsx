@@ -31,8 +31,8 @@ export default function PublicHeader({ active = "home" }: PublicHeaderProps) {
           </Link>
 
           <details className="recipe-origin-menu relative md:hidden">
-            <summary className="recipe-magnetic flex h-10 w-10 cursor-pointer list-none items-center justify-center rounded-full border border-gray-200 bg-white text-gray-700 shadow-sm">
-              <span className="sr-only">Open menu</span>
+            <summary className="recipe-magnetic flex h-10 w-10 cursor-pointer list-none items-center justify-center rounded-full border border-gray-200 bg-white text-gray-700 shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-2">
+              <span className="sr-only">Toggle navigation menu</span>
               <span aria-hidden="true" className="text-lg leading-none">☰</span>
             </summary>
 
