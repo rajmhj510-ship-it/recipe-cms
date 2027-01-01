@@ -73,6 +73,9 @@ jobs:
       - name: Test Prisma runtime connection configuration
         run: npm run test:prisma-connection-config
 
+      - name: Test recipe GitHub sync feature gate
+        run: npm run test:recipe-github-sync-feature-gate
+
       - name: Generate Prisma client
         run: npx prisma generate
 
