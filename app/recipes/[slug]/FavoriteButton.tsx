@@ -56,7 +56,7 @@ export default function FavoriteButton({
           disabled={loading}
           aria-pressed={favorite}
           aria-busy={loading}
-          className={`rounded-full px-5 py-3 font-semibold transition ${
+          className={`recipe-toggle-squash rounded-full px-5 py-3 font-semibold transition ${
             favorite
               ? "bg-orange-600 text-white"
               : "bg-gray-100 text-gray-700 hover:bg-orange-50"
@@ -64,8 +64,8 @@ export default function FavoriteButton({
         >
           {loading
             ? "Saving..."
-            : favorite
-              ? "♥ Favorited"
+             : favorite
+              ? <span className="inline-flex items-center gap-2"><span key="heart" className="recipe-heart-active inline-block">♥</span> Favorited</span>
               : "♡ Add to Favorites"}
         </button>
       ) : (
