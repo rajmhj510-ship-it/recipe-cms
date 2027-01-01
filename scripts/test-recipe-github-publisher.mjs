@@ -199,6 +199,7 @@ const verifyFetch = async (url) => {
   if (url.endsWith("/git/commits/verified-main-sha")) return response({ tree: { sha: "verified-tree-sha" } });
   if (url.includes("/git/trees/verified-tree-sha?recursive=1")) return response({ truncated: false, tree: [
     { type: "blob", path: "content/cookbook/data/indian/test-recipe.json" },
+    { type: "blob", path: "public/cookbook/images/indian/test-recipe.jpg" },
   ] });
   if (url.includes("/contents/content/cookbook/data/index.json?ref=verified-main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedMaster)).toString("base64") });
   if (url.includes("/contents/content/cookbook/data/indian.json?ref=verified-main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedIndex)).toString("base64") });
@@ -208,6 +209,20 @@ const verifyFetch = async (url) => {
 const verified = await verifyRecipeGitHubSourceOnMain({ token: "test-token", repository: "owner/repo", snapshot, fetchImpl: verifyFetch });
 assert.equal(verified.verified, true);
 assert.equal(verified.mainSha, "verified-main-sha");
+const missingImageVerifyFetch = async (url) => {
+  if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "verified-main-sha" } });
+  if (url.endsWith("/git/commits/verified-main-sha")) return response({ tree: { sha: "verified-tree-sha" } });
+  if (url.includes("/git/trees/verified-tree-sha?recursive=1")) return response({ truncated: false, tree: [
+    { type: "blob", path: "content/cookbook/data/indian/test-recipe.json" },
+  ] });
+  if (url.includes("/contents/content/cookbook/data/index.json?ref=verified-main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedMaster)).toString("base64") });
+  if (url.includes("/contents/content/cookbook/data/indian.json?ref=verified-main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedIndex)).toString("base64") });
+  throw new Error("Unexpected missing-image verification API call: " + url);
+};
+await assert.rejects(
+  () => verifyRecipeGitHubSourceOnMain({ token: "test-token", repository: "owner/repo", snapshot, fetchImpl: missingImageVerifyFetch }),
+  (error) => error instanceof RecipeGitHubPublishConflict && /Merged recipe image is missing/.test(error.message),
+);
 const orphanVerifyFetch = async (url) => {
   if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "verified-main-sha" } });
   if (url.endsWith("/git/commits/verified-main-sha")) return response({ tree: { sha: "verified-tree-sha" } });
