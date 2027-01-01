@@ -9,6 +9,11 @@ import {
 // Verify the HTTP handler distinguishes deterministic source conflicts from
 // transient verification failures so GitHub webhook redelivery can recover.
 const webhookRoute = await readFile(new URL("../app/api/webhooks/github-recipe-sync/route.ts", import.meta.url), "utf8");
+assert.match(webhookRoute, /MAX_WEBHOOK_BODY_BYTES = 1_000_000/);
+assert.match(webhookRoute, /content-length/);
+assert.match(webhookRoute, /totalBytes > MAX_WEBHOOK_BODY_BYTES/);
+assert.match(webhookRoute, /status: 413/);
+assert.match(webhookRoute, /readWebhookBody\(request\)/);
 assert.match(webhookRoute, /if \(error instanceof RecipeGitHubPublishConflict\)/);
 assert.match(webhookRoute, /retryableFailures \+= 1/);
 assert.match(webhookRoute, /status: 503/);
