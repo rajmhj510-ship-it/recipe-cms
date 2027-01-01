@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 
 type DeleteRecipeButtonProps = {
   recipeId: number;
@@ -12,12 +12,24 @@ export default function DeleteRecipeButton({
   deleteRecipe,
 }: DeleteRecipeButtonProps) {
   const [showConfirm, setShowConfirm] = useState(false);
+  const [held, setHeld] = useState(false);
+  const holdTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  function startHold() {
+    if (holdTimer.current) clearTimeout(holdTimer.current);
+    holdTimer.current = setTimeout(() => setHeld(true), 1100);
+  }
+
+  function cancelHold() {
+    if (holdTimer.current) clearTimeout(holdTimer.current);
+    holdTimer.current = null;
+  }
 
   return (
     <>
       <button
         type="button"
-        onClick={() => setShowConfirm(true)}
+        onClick={() => { setShowConfirm(true); setHeld(false); }}
         className="rounded-md border border-red-300 px-3 py-1.5 text-sm font-medium text-red-600 hover:bg-red-50"
       >
         Delete
@@ -44,16 +56,19 @@ export default function DeleteRecipeButton({
                 Cancel
               </button>
 
-              <form action={deleteRecipe}>
-                <input type="hidden" name="id" value={recipeId} />
-
-                <button
-                  type="submit"
-                  className="rounded-md bg-red-600 px-4 py-2 text-sm font-medium text-white hover:bg-red-700"
-                >
-                  Yes, delete
-                </button>
-              </form>
+              <div className="flex flex-col items-end gap-2">
+                {!held ? (
+                  <button type="button" onPointerDown={startHold} onPointerUp={cancelHold} onPointerLeave={cancelHold} onPointerCancel={cancelHold} onKeyDown={(event) => { if (event.key === "Enter" || event.key === " ") setHeld(true); }} className="rounded-md bg-red-600 px-4 py-2 text-sm font-semibold text-white hover:bg-red-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-500 focus-visible:ring-offset-2">
+                    Press and hold to unlock
+                  </button>
+                ) : (
+                  <form action={deleteRecipe}>
+                    <input type="hidden" name="id" value={recipeId} />
+                    <button type="submit" className="rounded-md bg-red-700 px-4 py-2 text-sm font-semibold text-white hover:bg-red-800">Confirm delete</button>
+                  </form>
+                )}
+                <p className="text-xs text-gray-500" aria-live="polite">{held ? "Confirmation unlocked." : "Hold for 1.1 seconds, or press Enter/Space."}</p>
+              </div>
             </div>
           </div>
         </div>
