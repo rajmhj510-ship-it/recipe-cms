@@ -15,6 +15,12 @@ Keep admin-managed Neon recipes and the version-controlled cookbook JSON aligned
 - Existing scripts implement guarded source-to-database synchronization. They do not implement admin-to-source publishing.
 - Admin-only records with a null `githubId` must not be matched to a source file by title or slug automatically.
 
+## Runtime database connection configuration
+
+The Prisma runtime resolver selects the first non-empty connection variable in this order: `DATABASE_URL`, `POSTGRES_PRISMA_URL`, then `POSTGRES_URL`. This supports local development through the conventional `DATABASE_URL` and Vercel environments that expose Neon-managed `POSTGRES_*` variables. The selected URL retains the repository's strict TLS normalization.
+
+Prisma CLI migrations use a separate configuration: `DATABASE_URL_UNPOOLED` is preferred for migration/session-level work, with `DATABASE_URL` as the fallback. Keep runtime and migration credentials scoped to the intended environment. Before a preview or production release, verify that the corresponding Neon connection variables exist in that Vercel environment; never point a preview deployment at the production database. The resolver does not create or modify environment variables.
+
 ## Required data model
 
 The feature branch adds the outbox model and source-ID sequence in a new Prisma migration. The migration also adds `Recipe.githubSourceCreated`, defaulting false and backfilled true for existing rows with a non-null `githubId`. This distinguishes an allocated ID from a source record that has actually been merged and verified. Current fields include:
