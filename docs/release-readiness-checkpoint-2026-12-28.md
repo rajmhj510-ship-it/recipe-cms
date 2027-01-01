@@ -1,3 +1,12 @@
+## Follow-up verification — 2027-01-01 (mobile navigation keyboard accessibility)
+
+- A final UI review identified that the mobile navigation menu trigger needed an explicit visible keyboard-focus indicator and a clearer accessible name. Commit `60f47dbddfaa710dea45e8b0bba7c160ee6a5f73` adds a visible focus ring and changes its screen-reader label to “Toggle navigation menu”.
+- Full quality workflow [#53122055007](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/53122055007) completed successfully on that application commit. Its quality job passed, including the production build.
+- The branch's current head is documentation checkpoint `8227ec752aa620320fcb434ee763e0b1404e6a52`; the latest application-code change is the accessibility fix above. No application code changed in the subsequent documentation checkpoint.
+- No merge, PR, branch-protection change, production content write, migration, sync activation, deployment, promotion or alias movement occurred.
+
+---
+
 ## Follow-up verification — 2027-01-01 (UI effects and full quality workflow)
 
 - The feature branch head validated by GitHub Actions is `1b854cceed82f6d3de2f430900996455cde477ae`. Quality workflow [#53121743963](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/53121743963) completed successfully. Its single job passed all 48 substantive steps, including dependency audit, security/session tests, recipe GitHub sync and webhook tests, isolated CI migrations, cookbook JSON/index/editorial/ingredient-order/image audits, lint, typecheck, Next.js production build, and recipe social-image smoke test.
