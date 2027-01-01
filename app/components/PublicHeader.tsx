@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import PublicNavigation from "./PublicNavigation";
 
 const links = [
   { href: "/", label: "Home" },
@@ -19,19 +20,7 @@ export default function PublicHeader({ active = "home" }: PublicHeaderProps) {
           <Image src="/logo.png" alt="Recipe CMS" width={44} height={44} className="h-10 w-10 rounded-xl object-cover shadow-sm sm:h-11 sm:w-11" />
         </Link>
 
-        <nav className="hidden items-center gap-7 md:flex" aria-label="Primary navigation">
-          {links.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              className={`relative py-2 font-semibold transition hover:text-orange-600 ${active === link.href.slice(1) || (active === "home" && link.href === "/") ? "text-orange-600" : "text-gray-600"}`}
-              aria-current={active === link.href.slice(1) || (active === "home" && link.href === "/") ? "page" : undefined}
-            >
-              {link.label}
-            </Link>
-          ))}
-          <Link href="/#categories" className="font-semibold text-gray-600 transition hover:text-orange-600">Categories</Link>
-        </nav>
+        <PublicNavigation active={active} />
 
         <div className="flex items-center gap-2">
           <Link
