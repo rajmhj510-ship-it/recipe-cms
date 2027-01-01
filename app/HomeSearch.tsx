@@ -47,7 +47,7 @@ export default function HomeSearch({ recipes }: { recipes: Recipe[] }) {
         action="/recipes"
         method="get"
         role="search"
-        className="flex flex-col overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-md sm:flex-row sm:rounded-full"
+        className="recipe-search-shell flex flex-col overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-md sm:flex-row sm:rounded-full"
       >
         <label htmlFor="home-recipe-search" className="sr-only">
           Search recipes
@@ -61,12 +61,12 @@ export default function HomeSearch({ recipes }: { recipes: Recipe[] }) {
           placeholder="Search recipes or ingredients..."
           autoComplete="off"
           enterKeyHint="search"
-          className="min-w-0 flex-1 px-5 py-4 text-gray-900 outline-none sm:px-6"
+          className="recipe-search-input min-w-0 flex-1 px-5 py-4 text-gray-900 outline-none sm:px-6"
           aria-controls="home-search-results"
         />
         <button
           type="submit"
-          className="bg-orange-600 px-6 py-3 font-semibold text-white transition hover:bg-orange-700 sm:px-8 sm:py-0"
+          className="recipe-magnetic bg-orange-600 px-6 py-3 font-semibold text-white transition hover:bg-orange-700 sm:px-8 sm:py-0"
         >
           Search
         </button>
