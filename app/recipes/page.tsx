@@ -123,11 +123,11 @@ export default async function RecipesPage({ searchParams }: RecipesPageProps) {
             </p>
           </div>
 
-          <div className="mb-8 flex flex-wrap gap-2 sm:mb-10 sm:gap-3">
+          <nav aria-label="Recipe categories" className="mb-8 flex flex-wrap gap-2 sm:mb-10 sm:gap-3">
             <Link
               href="/recipes"
               aria-current={!selectedCategory ? "page" : undefined}
-              className={`rounded-full border border-transparent px-5 py-2.5 text-sm font-semibold transition ${
+              className={`recipe-tab rounded-full border border-transparent px-5 py-2.5 text-sm font-semibold transition ${
                 !selectedCategory
                   ? "bg-orange-600 text-white"
                   : "bg-white text-gray-700 shadow-sm hover:bg-orange-50"
@@ -140,7 +140,7 @@ export default async function RecipesPage({ searchParams }: RecipesPageProps) {
                 href={`/recipes?category=${category.slug}`}
                 key={category.id}
                 aria-current={selectedCategory === category.slug ? "page" : undefined}
-                className={`rounded-full px-5 py-2.5 text-sm font-semibold transition ${
+                className={`recipe-tab rounded-full px-5 py-2.5 text-sm font-semibold transition ${
                   selectedCategory === category.slug
                     ? "bg-orange-600 text-white"
                     : "bg-white text-gray-700 shadow-sm hover:bg-orange-50"
