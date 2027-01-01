@@ -48,6 +48,7 @@
     "test:recipe-github-id-allocator": "node scripts/test-recipe-github-id-allocator.mjs",
     "test:recipe-github-publisher": "node scripts/test-recipe-github-publisher.mjs",
     "test:recipe-github-webhook": "node scripts/test-recipe-github-webhook.mjs",
+    "test:prisma-connection-config": "node --experimental-strip-types scripts/test-prisma-connection-config.mjs",
     "test:recipe-github-id-allocator-db": "node scripts/test-recipe-github-id-allocator-db.mjs",
     "test:recipe-github-sync-ordering-db": "node scripts/test-recipe-github-sync-ordering-db.mjs"
   },
