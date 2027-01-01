@@ -41,8 +41,8 @@ export default function PublicHeader({ active = "home" }: PublicHeaderProps) {
             Admin Login
           </Link>
 
-          <details className="relative md:hidden">
-            <summary className="flex h-10 w-10 cursor-pointer list-none items-center justify-center rounded-full border border-gray-200 bg-white text-gray-700 shadow-sm">
+          <details className="recipe-origin-menu relative md:hidden">
+            <summary className="recipe-magnetic flex h-10 w-10 cursor-pointer list-none items-center justify-center rounded-full border border-gray-200 bg-white text-gray-700 shadow-sm">
               <span className="sr-only">Open menu</span>
               <span aria-hidden="true" className="text-lg leading-none">☰</span>
             </summary>
