@@ -2,10 +2,12 @@ import "server-only";
 import { after } from "next/server";
 import { cookies } from "next/headers";
 import { COOKIE_NAME } from "@/lib/admin-auth";
+import { isRecipeGitHubSyncEnabled } from "@/lib/recipe-github-sync-feature-gate.mjs";
 
 type TriggerOptions = { useBearerSecret?: boolean };
 
 export async function scheduleRecipeGitHubSync(options: TriggerOptions = {}) {
+  if (!isRecipeGitHubSyncEnabled()) return;
   const requestHeaders: Record<string, string> = {};
   if (options.useBearerSecret) {
     const secret = process.env.RECIPE_GITHUB_SYNC_SECRET;
