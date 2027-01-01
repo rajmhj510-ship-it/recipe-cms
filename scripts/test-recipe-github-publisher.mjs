@@ -320,4 +320,19 @@ await assert.rejects(
   () => verifyRecipeGitHubSourceOnMain({ token: "test-token", repository: "owner/repo", snapshot, fetchImpl: invalidJsonVerifyFetch }),
   (error) => error instanceof RecipeGitHubPublishConflict && /contains invalid JSON/.test(error.message),
 );
+const truncatedVerifyFetch = async (url) => {
+  if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "verified-main-sha" } });
+  if (url.endsWith("/git/commits/verified-main-sha")) return response({ tree: { sha: "verified-tree-sha" } });
+  if (url.includes("/git/trees/verified-tree-sha?recursive=1")) {
+    return response({ truncated: true, tree: [
+      { type: "blob", path: "content/cookbook/data/indian/test-recipe.json" },
+      { type: "blob", path: "public/cookbook/images/indian/test-recipe.jpg" },
+    ] });
+  }
+  throw new Error("Truncated merge verification must fail before reading individual source files: " + url);
+};
+await assert.rejects(
+  () => verifyRecipeGitHubSourceOnMain({ token: "test-token", repository: "owner/repo", snapshot, fetchImpl: truncatedVerifyFetch }),
+  (error) => error instanceof RecipeGitHubPublishConflict && /source tree was truncated/.test(error.message),
+);
 console.log("Recipe GitHub publisher and merge verification tests passed.");
