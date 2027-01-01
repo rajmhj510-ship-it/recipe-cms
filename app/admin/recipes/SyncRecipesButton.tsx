@@ -26,8 +26,8 @@ export default function SyncRecipesButton() {
 
   return (
     <div className="flex flex-col items-start gap-1">
-      <button type="button" onClick={runSync} disabled={busy} className="inline-flex items-center justify-center rounded-xl border border-orange-300 px-5 py-3 font-semibold text-orange-800 transition hover:bg-orange-50 disabled:cursor-wait disabled:opacity-60">
-        {busy ? "Processing…" : "Process next GitHub sync"}
+      <button type="button" onClick={runSync} disabled={busy} className="recipe-magnetic relative inline-flex items-center justify-center overflow-hidden rounded-xl border border-orange-300 px-5 py-3 font-semibold text-orange-800 transition hover:bg-orange-50 disabled:cursor-wait disabled:opacity-60">
+        {busy ? <span className="flex flex-col items-center gap-1"><span>Processing…</span><span aria-hidden="true" className="recipe-progress-track h-1 w-28 rounded-full bg-orange-100" /></span> : "Process next GitHub sync"}
       </button>
       {message && <p role="status" className="max-w-xs text-xs text-gray-600">{message}{pullRequestUrl && <> <a href={pullRequestUrl} target="_blank" rel="noreferrer" className="underline">Review PR</a></>}</p>}
     </div>
