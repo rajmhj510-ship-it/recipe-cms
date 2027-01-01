@@ -99,7 +99,7 @@ export default function RecipeListSearch({
           </button>
           <div
             id="recipe-search-field"
-            className={`min-w-0 overflow-hidden transition-[max-height,opacity,transform] duration-300 ease-out motion-reduce:transition-none ${searchExpanded ? "max-h-24 translate-y-0 opacity-100" : "pointer-events-none max-h-0 -translate-y-2 opacity-0"} md:pointer-events-auto md:block md:max-h-24 md:translate-y-0 md:opacity-100`}
+            className={`min-w-0 ${searchExpanded ? "recipe-search-expanded" : "hidden"} md:block`}
           >
             <input
               type="search"
@@ -112,7 +112,6 @@ export default function RecipeListSearch({
               autoComplete="off"
               className="recipe-search-input w-full rounded-xl border border-gray-200 bg-white px-5 py-4 text-gray-900 shadow-sm outline-none transition focus:border-orange-500 focus:ring-2 focus:ring-orange-100"
               aria-label="Search recipes"
-              tabIndex={searchExpanded ? 0 : -1}
             />
           </div>
 
