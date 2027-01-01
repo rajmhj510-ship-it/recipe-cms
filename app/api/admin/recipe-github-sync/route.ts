@@ -117,6 +117,9 @@ export async function POST(request: NextRequest) {
       data: { status: "PR_OPEN", branchName: result.branchName, pullRequestNumber: result.pullRequestNumber, pullRequestUrl: result.pullRequestUrl, publishedCommitSha: result.publishedCommitSha, lockedAt: null, lockedBy: null, lastError: null },
     });
     if (completed.count !== 1) return NextResponse.json({ error: "Sync lease expired before the publisher could record its pull request." }, { status: 409, headers: { "Cache-Control": "no-store" } });
+    // Continue draining events for other recipes. An open PR blocks only later
+    // events for this recipe; it should not stall the rest of the outbox.
+    await scheduleRecipeGitHubSync({ useBearerSecret: Boolean(process.env.RECIPE_GITHUB_SYNC_SECRET) });
     return NextResponse.json({ processed: true, eventId: event.id, status: "PR_OPEN", pullRequestUrl: result.pullRequestUrl }, { headers: { "Cache-Control": "no-store" } });
   } catch (error) {
     const conflict = error instanceof RecipeGitHubPublishConflict;
@@ -157,8 +160,10 @@ export async function POST(request: NextRequest) {
           AND event."status" = 'PROCESSING'::"RecipeGitHubSyncStatus"
         RETURNING event."id", event."status"
       `.catch(() => []);
-      if (released[0]?.status === "CANCELLED") {
-        await scheduleRecipeGitHubSync({ useBearerSecret: true });
+      if (released.length > 0) {
+        // A failed/conflicted event blocks only its own recipe. Trigger another
+        // pass so unrelated recipes in the durable outbox can still progress.
+        await scheduleRecipeGitHubSync({ useBearerSecret: Boolean(process.env.RECIPE_GITHUB_SYNC_SECRET) });
       }
     }
     return NextResponse.json({ error: error instanceof Error ? error.message : "Recipe publishing failed.", eventId: event?.id }, { status: conflict ? 409 : 500, headers: { "Cache-Control": "no-store" } });
