@@ -1,5 +1,16 @@
 # Recipe CMS release-readiness checkpoint
 
+## Follow-up verification — 2027-01-01 (local test fix and CI completion)
+
+- The Kali checkout initially could not resolve `github.com`; the user restarted NetworkManager, DNS resolution recovered, and the checkout successfully fast-forwarded from `8ebdde7676390e751aefac87f911d6b14fd0a544` to `f0628d73cb0ed1f8e820638c082998666d2b566b`.
+- The local Prisma connection-config test now uses the installed TypeScript compiler API rather than Node's unavailable native TypeScript stripping support. The user confirmed `npm run test:prisma-connection-config` passes: `PASS: Prisma runtime resolves local and Vercel Neon connection variables safely.`
+- GitHub Actions quality run [#53102419739](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/53102419739) completed successfully on `f0628d73cb0ed1f8e820638c082998666d2b566b`. All 48 substantive workflow steps passed, including dependency audit, Prisma connection configuration, feature gate, isolated CI migrations, recipe GitHub publisher/allocator/webhook tests, cookbook JSON/index/editorial/ingredient-order/image audits, lint, typecheck, Next.js build and social-image smoke test.
+- The feature branch is 224 commits ahead of `main` and zero behind at this checkpoint. It remains unmerged and undeployed; the sync feature gate remains disabled. The latest successful CI run is validation evidence, not approval to merge, synchronize production content, or deploy.
+- The user's latest local output confirms the fixed test passes. The pasted output does not include a fresh full local validation rerun or a final `git status -sb` after pulling. The Prisma-generated files previously shown as modified/untracked should remain untouched until their expected generated state is compared; do not commit or discard them based only on that status.
+- Existing image audit warnings and duplicate groups remain advisory; no image or recipe content was changed. Production sync secrets remain unconfigured, and the one-bulk-deployment strategy and explicit deployment approval gate remain unchanged.
+
+---
+
 ## Follow-up verification — 2027-01-01 (feature branch)
 
 This follow-up supersedes the historical operational statements below where they conflict with the later verified state. It does not change the historical audit results or authorize a release operation.
