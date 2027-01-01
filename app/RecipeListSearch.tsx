@@ -148,6 +148,30 @@ export default function RecipeListSearch({
                 key={recipe.id}
                 href={"/recipes/" + recipe.slug}
                 className="recipe-tilt-card group block overflow-hidden rounded-xl bg-white shadow-sm"
+                onPointerMove={(event) => {
+                  if (event.pointerType === "touch") return;
+                  const card = event.currentTarget;
+                  const bounds = card.getBoundingClientRect();
+                  const x = (event.clientX - bounds.left) / bounds.width;
+                  const y = (event.clientY - bounds.top) / bounds.height;
+                  const now = Date.now();
+                  const previous = pointerSamples.get(card);
+                  const elapsed = previous ? Math.max(1, now - previous.time) : 16;
+                  const velocityX = previous
+                    ? Math.max(-1, Math.min(1, ((event.clientX - previous.x) / elapsed) * 16))
+                    : 0;
+                  const velocityY = previous
+                    ? Math.max(-1, Math.min(1, ((event.clientY - previous.y) / elapsed) * 16))
+                    : 0;
+                  pointerSamples.set(card, { x: event.clientX, y: event.clientY, time: now });
+                  const rotateY = (x - 0.5) * 5 + velocityX * 1.5;
+                  const rotateX = (0.5 - y) * 5 - velocityY * 1.5;
+                  card.style.transform = "perspective(900px) rotateX(" + rotateX + "deg) rotateY(" + rotateY + "deg) translateY(-4px)";
+                }}
+                onPointerLeave={(event) => {
+                  pointerSamples.delete(event.currentTarget);
+                  event.currentTarget.style.transform = "";
+                }}
               >
                 <RecipeImage src={recipe.image} alt={recipe.title} width={800} height={600} className="h-56 w-full object-cover" />
                 <div className="p-6">
