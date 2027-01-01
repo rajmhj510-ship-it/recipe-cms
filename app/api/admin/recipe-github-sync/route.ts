@@ -51,7 +51,7 @@ async function claimNextEvent(workerId: string) {
                 OR (prior."createdAt" = event."createdAt" AND prior."id" < event."id")
               )
               AND (
-                prior."status" IN ('PROCESSING'::"RecipeGitHubSyncStatus", 'PR_OPEN'::"RecipeGitHubSyncStatus")
+                prior."status" IN ('PROCESSING'::"RecipeGitHubSyncStatus", 'PR_OPEN'::"RecipeGitHubSyncStatus", 'CONFLICT'::"RecipeGitHubSyncStatus")
                 OR (
                   prior."attempts" < 5
                   AND prior."status" IN ('PENDING'::"RecipeGitHubSyncStatus", 'FAILED'::"RecipeGitHubSyncStatus")
