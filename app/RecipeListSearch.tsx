@@ -82,7 +82,7 @@ export default function RecipeListSearch({
 
   return (
     <div>
-      <div className="mb-8 rounded-2xl bg-white p-4 shadow-sm sm:p-5">
+      <div className="recipe-search-shell mb-8 rounded-2xl bg-white p-4 shadow-sm sm:p-5">
         <div className="grid gap-3 md:grid-cols-[1fr_auto_auto]">
           <input
             type="search"
@@ -93,7 +93,7 @@ export default function RecipeListSearch({
             }}
             placeholder="Search recipes, descriptions, or ingredients..."
             autoComplete="off"
-            className="w-full rounded-xl border border-gray-200 bg-white px-5 py-4 text-gray-900 shadow-sm outline-none transition focus:border-orange-500 focus:ring-2 focus:ring-orange-100"
+            className="recipe-search-input w-full rounded-xl border border-gray-200 bg-white px-5 py-4 text-gray-900 shadow-sm outline-none transition focus:border-orange-500 focus:ring-2 focus:ring-orange-100"
             aria-label="Search recipes"
           />
 
@@ -147,7 +147,7 @@ export default function RecipeListSearch({
               <Link
                 key={recipe.id}
                 href={"/recipes/" + recipe.slug}
-                className="group block overflow-hidden rounded-xl bg-white shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-lg"
+                className="recipe-tilt-card group block overflow-hidden rounded-xl bg-white shadow-sm"
               >
                 <RecipeImage src={recipe.image} alt={recipe.title} width={800} height={600} className="h-56 w-full object-cover" />
                 <div className="p-6">
