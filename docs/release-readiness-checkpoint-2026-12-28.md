@@ -11,6 +11,18 @@
 
 ---
 
+## Follow-up verification — 2027-01-01 (local fast-forward and production inventory)
+
+- The user fast-forwarded the Kali checkout from `c21b6333` to `07a620b5c11a8dd7a0dc0ced7a6e00fdb13af96e`; `git status -sb` reports the feature branch aligned with `origin/feat/admin-recipe-github-sync` and no local modifications.
+- A fresh Vercel production inventory confirms project `recipes` still serves `rcms26.vercel.app` from READY deployment `dpl_7H3x2sZ8oihaoqSzXBwu23avzv2F`, built from `main` at `8d54b84ba22cc5be09f2114b7c048363ef657254`. The verified custom-domain record remains attached to this project. No feature-branch deployment was created and `vercel.json` still has Git deployments disabled.
+- A non-decrypting production environment inventory lists 20 configured variable names. It confirms that `RECIPE_GITHUB_SYNC_TOKEN`, `RECIPE_GITHUB_SYNC_REPOSITORY`, `RECIPE_GITHUB_SYNC_SECRET`, `RECIPE_GITHUB_SYNC_WEBHOOK_SECRET`, and `RECIPE_GITHUB_SYNC_ENABLED` are all absent from the production target. No secret values were retrieved or changed. The feature therefore remains unconfigured and disabled.
+- The latest 24-hour Vercel runtime-error query returned no error clusters for the currently deployed production build. This does not validate the undeployed feature branch.
+- The generated-client CI success remains run [#53102896973](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/53102896973) on `c21b6333c835d35d0e40d0afd39655314fa780d8`; the subsequent `07a620b5` commit changes only this checkpoint document.
+- Branch protection on GitHub `main` remains unverified because the integration previously received HTTP 403. There is no open PR. Do not infer that required review/status checks are enforced.
+- No production environment variables, database rows/schema, cookbook records/images, Vercel deployment, alias, GitHub branch protection, or sync gate were changed by these checks.
+
+---
+
 ## Follow-up verification — 2027-01-01 (generated Prisma client and CI)
 
 - The user fast-forwarded the local feature branch to documentation checkpoint `e7261330`, ran `git diff --check` and `npm run typecheck` successfully, staged the expected generated Prisma client output, and committed/pushed `c21b6333c835d35d0e40d0afd39655314fa780d8` (`chore: sync generated Prisma client`). The commit adds generated model clients for `RecipeGitHubIdSequence` and `RecipeGitHubSyncEvent` and updates the associated generated types.
