@@ -112,6 +112,9 @@ jobs:
       - name: Test database-backed GitHub recipe ID allocator
         run: npm run test:recipe-github-id-allocator-db
 
+      - name: Test database-backed GitHub sync event ordering
+        run: npm run test:recipe-github-sync-ordering-db
+
       - name: Test GitHub publisher conflict handling
         run: npm run test:recipe-github-publisher
 
