@@ -10,7 +10,7 @@ const prisma = new PrismaClient({ adapter });
 // a future refactor cannot silently leave the test exercising a stale copy.
 const workerRoute = await readFile(new URL("../app/api/admin/recipe-github-sync/route.ts", import.meta.url), "utf8");
 assert.match(workerRoute, /newer\."createdAt" > event\."createdAt" OR \(newer\."createdAt" = event\."createdAt" AND newer\."id" > event\."id"\)/);
-assert.match(workerRoute, /prior\."createdAt" < event\."createdAt" OR \(prior\."createdAt" = event\."createdAt" AND prior\."id" < event\."id"\)[\s\S]*prior\."status" IN \('PROCESSING'::"RecipeGitHubSyncStatus", 'PR_OPEN'::"RecipeGitHubSyncStatus", 'CONFLICT'/);
+assert.match(workerRoute, /prior\."createdAt" < event\."createdAt"\s+OR\s+\(prior\."createdAt" = event\."createdAt" AND prior\."id" < event\."id"\)[\s\S]*prior\."status" IN \('PROCESSING'::"RecipeGitHubSyncStatus", 'PR_OPEN'::"RecipeGitHubSyncStatus", 'CONFLICT'/);
 assert.match(workerRoute, /event\."lockedBy" = \$\{workerId\}[\s\S]*event\."status" = 'PROCESSING'/);
 
 try {
