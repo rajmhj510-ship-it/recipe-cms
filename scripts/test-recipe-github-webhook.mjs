@@ -4,16 +4,61 @@ import { createHmac } from "node:crypto";
 import {
   isValidRecipeGitHubWebhookSignature,
   matchesRecipeGitHubPullRequest,
+  MAX_RECIPE_GITHUB_WEBHOOK_BODY_BYTES,
+  readRecipeGitHubWebhookBody,
 } from "../lib/recipe-github-webhook.mjs";
+
+function readableBody(chunks) {
+  return new ReadableStream({
+    start(controller) {
+      for (const chunk of chunks) controller.enqueue(chunk);
+      controller.close();
+    },
+  });
+}
+
+// Exercise the actual streamed-body limit, including multibyte UTF-8 split
+// across chunks, exact-boundary acceptance, declared-length rejection, and
+// chunked/unknown-length overflow.
+assert.equal(MAX_RECIPE_GITHUB_WEBHOOK_BODY_BYTES, 1_000_000);
+assert.equal(await readRecipeGitHubWebhookBody(null, null), "");
+assert.equal(await readRecipeGitHubWebhookBody(readableBody([Buffer.from("small")]), "5"), "small");
+const unicode = Buffer.from("नमस्ते");
+assert.equal(
+  await readRecipeGitHubWebhookBody(readableBody([unicode.subarray(0, 2), unicode.subarray(2)]), null),
+  "नमस्ते",
+);
+assert.equal(
+  (await readRecipeGitHubWebhookBody(readableBody([new Uint8Array(MAX_RECIPE_GITHUB_WEBHOOK_BODY_BYTES)]), null)).length,
+  MAX_RECIPE_GITHUB_WEBHOOK_BODY_BYTES,
+);
+assert.equal(
+  await readRecipeGitHubWebhookBody(readableBody([new Uint8Array(MAX_RECIPE_GITHUB_WEBHOOK_BODY_BYTES + 1)]), null),
+  null,
+);
+assert.equal(
+  await readRecipeGitHubWebhookBody(readableBody([Buffer.from("ignored")]), "1000001"),
+  null,
+);
+assert.equal(
+  await readRecipeGitHubWebhookBody(readableBody([Buffer.from("small")]), "invalid"),
+  "small",
+);
+const cancelFailure = new ReadableStream({
+  start(controller) {
+    controller.enqueue(new Uint8Array(MAX_RECIPE_GITHUB_WEBHOOK_BODY_BYTES + 1));
+  },
+  cancel() {
+    throw new Error("simulated stream cancellation failure");
+  },
+});
+assert.equal(await readRecipeGitHubWebhookBody(cancelFailure, null), null);
 
 // Verify the HTTP handler distinguishes deterministic source conflicts from
 // transient verification failures so GitHub webhook redelivery can recover.
 const webhookRoute = await readFile(new URL("../app/api/webhooks/github-recipe-sync/route.ts", import.meta.url), "utf8");
-assert.match(webhookRoute, /MAX_WEBHOOK_BODY_BYTES = 1_000_000/);
-assert.match(webhookRoute, /content-length/);
-assert.match(webhookRoute, /totalBytes > MAX_WEBHOOK_BODY_BYTES/);
+assert.match(webhookRoute, /readRecipeGitHubWebhookBody\(request\.body, request\.headers\.get\("content-length"\)\)/);
 assert.match(webhookRoute, /status: 413/);
-assert.match(webhookRoute, /readWebhookBody\(request\)/);
 assert.match(webhookRoute, /if \(error instanceof RecipeGitHubPublishConflict\)/);
 assert.match(webhookRoute, /retryableFailures \+= 1/);
 assert.match(webhookRoute, /status: 503/);
