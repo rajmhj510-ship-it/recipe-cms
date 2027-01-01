@@ -6,6 +6,7 @@ import { prisma } from "@/lib/prisma";
 import { allocateNextRecipeGitHubId } from "@/lib/recipe-github-id-allocator.mjs";
 import { createRecipeGitHubPullRequest, RecipeGitHubPublishConflict } from "@/lib/recipe-github-publisher.mjs";
 import { scheduleRecipeGitHubSync } from "@/lib/schedule-recipe-github-sync";
+import { isRecipeGitHubSyncEnabled } from "@/lib/recipe-github-sync-feature-gate.mjs";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -101,6 +102,7 @@ async function claimNextEvent(workerId: string) {
 
 export async function POST(request: NextRequest) {
   if (!(await authorized(request))) return NextResponse.json({ error: "Unauthorized" }, { status: 401, headers: { "Cache-Control": "no-store" } });
+  if (!isRecipeGitHubSyncEnabled()) return NextResponse.json({ error: "Recipe GitHub publishing is disabled." }, { status: 503, headers: { "Cache-Control": "no-store" } });
   const token = process.env.RECIPE_GITHUB_SYNC_TOKEN;
   const repository = process.env.RECIPE_GITHUB_SYNC_REPOSITORY;
   if (!token || !repository) return NextResponse.json({ error: "Recipe GitHub publisher token and source repository must be explicitly configured." }, { status: 503, headers: { "Cache-Control": "no-store" } });
