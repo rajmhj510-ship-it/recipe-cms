@@ -165,3 +165,23 @@ body {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .recipe-tilt-card:hover, .recipe-magnetic:hover { transform: none; }
 }
+
+
+/* Shared active-page indicator for the public desktop navigation. */
+.recipe-tab-pill {
+  position: absolute;
+  z-index: 0;
+  top: 50%;
+  left: 0;
+  height: 40px;
+  border-radius: 9999px;
+  background: rgb(255 237 213 / .9);
+  box-shadow: inset 0 0 0 1px rgb(234 88 12 / .12), 0 4px 12px rgb(234 88 12 / .08);
+  pointer-events: none;
+  transition: transform .34s cubic-bezier(.22, 1, .36, 1), width .34s cubic-bezier(.22, 1, .36, 1), opacity .16s ease;
+  translate: 0 -50%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .recipe-tab-pill { transition: none; }
+}
