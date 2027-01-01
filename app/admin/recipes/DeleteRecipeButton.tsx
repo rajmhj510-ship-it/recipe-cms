@@ -18,6 +18,7 @@ export default function DeleteRecipeButton({
   const triggerRef = useRef<HTMLButtonElement>(null);
   const cancelRef = useRef<HTMLButtonElement>(null);
   const dialogRef = useRef<HTMLDivElement>(null);
+  const dialogWasOpened = useRef(false);
 
   function startHold() {
     if (held) return;
@@ -38,8 +39,10 @@ export default function DeleteRecipeButton({
 
   useEffect(() => {
     if (showConfirm) {
+      dialogWasOpened.current = true;
       cancelRef.current?.focus();
-    } else {
+    } else if (dialogWasOpened.current) {
+      dialogWasOpened.current = false;
       triggerRef.current?.focus();
     }
   }, [showConfirm]);
