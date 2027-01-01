@@ -166,3 +166,8 @@ Recommended minimum rules for `main`:
 - Apply the rules to administrators as well, or explicitly document any bypass exception.
 
 Do not enable the production publisher until these rules are active and verified. The publisher deliberately opens draft PRs and never merges them; reviewers must inspect the recipe JSON and cuisine-index diff and wait for the required checks before merging. Branch protection is a repository setting and must be enabled separately by an authorized repository administrator.
+
+
+### Pull-request quality-check trigger verification — 2027-01-01
+
+The quality workflow's `pull_request` trigger no longer ignores Markdown-only changes. Push-trigger path filtering remains in place, so documentation-only branch pushes do not start unnecessary CI runs, while documentation-only PRs targeting `main` receive the required quality job. GitHub Actions run [#53114285061](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/53114285061) completed successfully on commit `7d41d0834d1a433d318cf876d506ee9fae5dbe01`. All 48 workflow steps passed, including dependency audit, security and sync tests, cookbook audits, lint, typecheck, Next.js build, and social-image smoke test. This verifies the workflow change and feature-branch code at that commit; it does not establish branch protection, run an isolated end-to-end publisher test, or authorize merge/deployment.
