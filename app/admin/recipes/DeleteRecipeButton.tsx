@@ -14,7 +14,6 @@ export default function DeleteRecipeButton({
   const [showConfirm, setShowConfirm] = useState(false);
   const [held, setHeld] = useState(false);
   const [holding, setHolding] = useState(false);
-  const [holding, setHolding] = useState(false);
   const holdTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   function startHold() {
