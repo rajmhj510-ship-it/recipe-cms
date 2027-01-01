@@ -17,6 +17,7 @@ export default function DeleteRecipeButton({
   const holdTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const triggerRef = useRef<HTMLButtonElement>(null);
   const cancelRef = useRef<HTMLButtonElement>(null);
+  const confirmRef = useRef<HTMLButtonElement>(null);
   const dialogRef = useRef<HTMLDivElement>(null);
   const dialogWasOpened = useRef(false);
 
@@ -46,6 +47,10 @@ export default function DeleteRecipeButton({
       triggerRef.current?.focus();
     }
   }, [showConfirm]);
+
+  useEffect(() => {
+    if (held && showConfirm) confirmRef.current?.focus();
+  }, [held, showConfirm]);
 
   useEffect(() => () => {
     if (holdTimer.current) clearTimeout(holdTimer.current);
@@ -162,6 +167,7 @@ export default function DeleteRecipeButton({
                   <form action={deleteRecipe}>
                     <input type="hidden" name="id" value={recipeId} />
                     <button
+                      ref={confirmRef}
                       type="submit"
                       className="rounded-md bg-red-700 px-4 py-2 text-sm font-semibold text-white hover:bg-red-800"
                     >
