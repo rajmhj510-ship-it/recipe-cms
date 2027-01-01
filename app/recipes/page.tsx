@@ -149,7 +149,7 @@ export default async function RecipesPage({ searchParams }: RecipesPageProps) {
                 {category.name}
               </Link>
             ))}
-          </div>
+          </nav>
 
           <RecipeListSearch recipes={visibleRecipes} initialSearch={search} />
         </div>
