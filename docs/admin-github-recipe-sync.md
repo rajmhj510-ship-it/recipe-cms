@@ -148,7 +148,7 @@ Recommended minimum rules for `main`:
 
 - Require changes to be submitted through a pull request; do not allow direct pushes.
 - Require at least one approving review from someone other than the author. Dismiss stale approvals when new commits are pushed.
-- Require the `Project quality checks / Lint, typecheck, build, Prisma client, and image manifest` status check to pass before merging. Confirm the exact check name shown by a recent successful run when configuring the rule.
+- Require the `Lint, typecheck, build, Prisma client, and image manifest` status check to pass before merging. Confirm the exact check name shown by a recent successful run when configuring the rule.
 - Require conversation resolution before merging.
 - Block force pushes and branch deletion.
 - Apply the rules to administrators as well, or explicitly document any bypass exception.
