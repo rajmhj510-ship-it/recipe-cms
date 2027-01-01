@@ -1,5 +1,21 @@
 import assert from "node:assert/strict";
-import { resolvePrismaConnectionString } from "../lib/prisma-connection-string.ts";
+import { readFile } from "node:fs/promises";
+import { createRequire } from "node:module";
+
+const require = createRequire(import.meta.url);
+const ts = require("typescript");
+const source = await readFile(
+  new URL("../lib/prisma-connection-string.ts", import.meta.url),
+  "utf8",
+);
+const { outputText } = ts.transpileModule(source, {
+  compilerOptions: {
+    module: ts.ModuleKind.ESNext,
+    target: ts.ScriptTarget.ES2022,
+  },
+});
+const moduleUrl = `data:text/javascript;base64,${Buffer.from(outputText).toString("base64")}`;
+const { resolvePrismaConnectionString } = await import(moduleUrl);
 
 assert.equal(
   resolvePrismaConnectionString({
