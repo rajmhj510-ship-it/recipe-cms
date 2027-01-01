@@ -10,6 +10,7 @@ const prisma = new PrismaClient({ adapter });
 // a future refactor cannot silently leave the test exercising a stale copy.
 const workerRoute = await readFile(new URL("../app/api/admin/recipe-github-sync/route.ts", import.meta.url), "utf8");
 assert.match(workerRoute, /newer\."createdAt" > event\."createdAt" OR \(newer\."createdAt" = event\."createdAt" AND newer\."id" > event\."id"\)/);
+assert.match(workerRoute, /prior\."createdAt" < event\."createdAt" OR \(prior\."createdAt" = event\."createdAt" AND prior\."id" < event\."id"\)[\s\S]*prior\."status" IN \('PROCESSING'/);
 assert.match(workerRoute, /event\."lockedBy" = \$\{workerId\}[\s\S]*event\."status" = 'PROCESSING'/);
 
 try {
@@ -34,8 +35,36 @@ try {
         ('tie-a', 2, '2027-01-01 09:00:01.000000', 'PROCESSING', 'worker-2'),
         ('tie-z', 2, '2027-01-01 09:00:01.000000', 'FAILED', NULL),
         ('wrong-lease', 3, '2027-01-01 09:00:02.000000', 'PROCESSING', 'other-worker'),
-        ('wrong-lease-newer', 3, '2027-01-01 09:00:02.000001', 'PENDING', NULL)
+        ('wrong-lease-newer', 3, '2027-01-01 09:00:02.000001', 'PENDING', NULL),
+        ('older-pending', 4, '2027-01-01 09:00:03.000000', 'PENDING', NULL),
+        ('newer-pr-open', 4, '2027-01-01 09:00:04.000000', 'PR_OPEN', NULL),
+        ('older-pr-open', 5, '2027-01-01 09:00:05.000000', 'PR_OPEN', NULL),
+        ('newer-pending', 5, '2027-01-01 09:00:06.000000', 'PENDING', NULL)
     `);
+    const eligible = await tx.$queryRaw`
+      SELECT event."id"
+      FROM "RecipeGitHubSyncOrderingTest" AS event
+      WHERE event."status" IN ('PENDING', 'FAILED')
+        AND event."attempts" < 5
+        AND NOT EXISTS (
+          SELECT 1 FROM "RecipeGitHubSyncOrderingTest" AS prior
+          WHERE prior."recipeId" = event."recipeId"
+            AND prior."id" <> event."id"
+            AND (
+              prior."createdAt" < event."createdAt"
+              OR (prior."createdAt" = event."createdAt" AND prior."id" < event."id")
+            )
+            AND (
+              prior."status" IN ('PROCESSING', 'PR_OPEN')
+              OR (prior."attempts" < 5 AND prior."status" IN ('PENDING', 'FAILED'))
+            )
+        )
+      ORDER BY event."createdAt", event."id"
+    `;
+    assert(eligible.some((row) => row.id === "older-pending"),
+      "A newer PR_OPEN event must not block an older pending event.");
+    assert(!eligible.some((row) => row.id === "newer-pending"),
+      "An older PR_OPEN event must block a later pending event.");
     const released = await tx.$queryRaw`
       UPDATE "RecipeGitHubSyncOrderingTest" AS event
       SET "status" = CASE
