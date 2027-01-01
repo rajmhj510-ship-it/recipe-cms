@@ -151,7 +151,7 @@ export default function RecipeListSearch({
                 href={"/recipes/" + recipe.slug}
                 className="recipe-tilt-card group block overflow-hidden rounded-xl bg-white shadow-sm"
                 onPointerMove={(event) => {
-                  if (event.pointerType === "touch") return;
+                  if (event.pointerType === "touch" || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
                   const card = event.currentTarget;
                   const bounds = card.getBoundingClientRect();
                   const x = (event.clientX - bounds.left) / bounds.width;
