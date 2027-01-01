@@ -200,6 +200,7 @@ const verifyFetch = async (url) => {
   if (url.includes("/git/trees/verified-tree-sha?recursive=1")) return response({ truncated: false, tree: [
     { type: "blob", path: "content/cookbook/data/indian/test-recipe.json" },
     { type: "blob", path: "public/cookbook/images/indian/test-recipe.jpg" },
+    { type: "blob", path: "public/cookbook/images/indian/test-recipe.jpg" },
   ] });
   if (url.includes("/contents/content/cookbook/data/index.json?ref=verified-main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedMaster)).toString("base64") });
   if (url.includes("/contents/content/cookbook/data/indian.json?ref=verified-main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedIndex)).toString("base64") });
@@ -228,6 +229,7 @@ const orphanVerifyFetch = async (url) => {
   if (url.endsWith("/git/commits/verified-main-sha")) return response({ tree: { sha: "verified-tree-sha" } });
   if (url.includes("/git/trees/verified-tree-sha?recursive=1")) return response({ truncated: false, tree: [
     { type: "blob", path: "content/cookbook/data/indian/test-recipe.json" },
+    { type: "blob", path: "public/cookbook/images/indian/test-recipe.jpg" },
     { type: "blob", path: "content/cookbook/data/indian/orphan.json" },
   ] });
   if (url.includes("/contents/content/cookbook/data/index.json?ref=verified-main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedMaster)).toString("base64") });
@@ -247,6 +249,7 @@ const duplicateIdVerifyFetch = async (url) => {
   if (url.endsWith("/git/commits/verified-main-sha")) return response({ tree: { sha: "verified-tree-sha" } });
   if (url.includes("/git/trees/verified-tree-sha?recursive=1")) return response({ truncated: false, tree: [
     { type: "blob", path: "content/cookbook/data/indian/test-recipe.json" },
+    { type: "blob", path: "public/cookbook/images/indian/test-recipe.jpg" },
     { type: "blob", path: "content/cookbook/data/indian/duplicate-id-recipe.json" },
   ] });
   if (url.includes("/contents/content/cookbook/data/index.json?ref=verified-main-sha")) return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedMaster)).toString("base64") });
@@ -284,6 +287,7 @@ const ambiguousVerifyFetch = async (url) => {
   if (url.endsWith("/git/commits/verified-main-sha")) return response({ tree: { sha: "verified-tree-sha" } });
   if (url.includes("/git/trees/verified-tree-sha?recursive=1")) return response({ truncated: false, tree: [
     { type: "blob", path: "content/cookbook/data/indian/test-recipe.json" },
+    { type: "blob", path: "public/cookbook/images/indian/test-recipe.jpg" },
   ] });
   if (url.includes("/contents/content/cookbook/data/index.json?ref=verified-main-sha")) {
     return response({ type: "file", content: Buffer.from(JSON.stringify(ambiguousVerifiedMaster)).toString("base64") });
@@ -299,6 +303,7 @@ const invalidJsonVerifyFetch = async (url) => {
   if (url.endsWith("/git/commits/verified-main-sha")) return response({ tree: { sha: "verified-tree-sha" } });
   if (url.includes("/git/trees/verified-tree-sha?recursive=1")) return response({ truncated: false, tree: [
     { type: "blob", path: "content/cookbook/data/indian/test-recipe.json" },
+    { type: "blob", path: "public/cookbook/images/indian/test-recipe.jpg" },
   ] });
   if (url.includes("/contents/content/cookbook/data/index.json?ref=verified-main-sha")) {
     return response({ type: "file", content: Buffer.from(JSON.stringify(verifiedMaster)).toString("base64") });
