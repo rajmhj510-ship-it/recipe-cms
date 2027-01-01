@@ -30,6 +30,16 @@ await assert.rejects(
 );
 assert.equal(networkCalls, 0);
 const response = (body, status = 200) => ({ ok: status >= 200 && status < 300, status, json: async () => body });
+const truncatedPublishFetch = async (url) => {
+  if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "main-sha" } });
+  if (url.endsWith("/git/commits/main-sha")) return response({ tree: { sha: "base-tree-sha" } });
+  if (url.includes("/git/trees/base-tree-sha?recursive=1")) return response({ truncated: true, tree: [] });
+  throw new Error("Truncated publish validation must fail before reading source files: " + url);
+};
+await assert.rejects(
+  () => createRecipeGitHubPullRequest({ token: "test-token", repository: "owner/repo", eventId: "evt-truncated", snapshot, isNew: true, fetchImpl: truncatedPublishFetch }),
+  (error) => error instanceof RecipeGitHubPublishConflict && /source tree was truncated/.test(error.message),
+);
 const duplicateRegistry = [{ category: "Indian", file: "data/indian.json" }, { category: " indian ", file: "data/indian-copy.json" }];
 const duplicateRegistryFetch = async (url) => {
   if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "main-sha" } });
