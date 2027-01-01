@@ -70,6 +70,9 @@ jobs:
       - name: Test admin session secret strength and integrity
         run: npm run test:admin-auth-security
 
+      - name: Test Prisma runtime connection configuration
+        run: npm run test:prisma-connection-config
+
       - name: Generate Prisma client
         run: npx prisma generate
 
