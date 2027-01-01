@@ -13,16 +13,19 @@ export default function DeleteRecipeButton({
 }: DeleteRecipeButtonProps) {
   const [showConfirm, setShowConfirm] = useState(false);
   const [held, setHeld] = useState(false);
+  const [holding, setHolding] = useState(false);
   const holdTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   function startHold() {
     if (holdTimer.current) clearTimeout(holdTimer.current);
-    holdTimer.current = setTimeout(() => setHeld(true), 1100);
+    setHolding(true);
+    holdTimer.current = setTimeout(() => { setHeld(true); setHolding(false); }, 1100);
   }
 
   function cancelHold() {
     if (holdTimer.current) clearTimeout(holdTimer.current);
     holdTimer.current = null;
+    setHolding(false);
   }
 
   return (
@@ -58,8 +61,9 @@ export default function DeleteRecipeButton({
 
               <div className="flex flex-col items-end gap-2">
                 {!held ? (
-                  <button type="button" onPointerDown={startHold} onPointerUp={cancelHold} onPointerLeave={cancelHold} onPointerCancel={cancelHold} onKeyDown={(event) => { if (event.key === "Enter" || event.key === " ") setHeld(true); }} className="rounded-md bg-red-600 px-4 py-2 text-sm font-semibold text-white hover:bg-red-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-500 focus-visible:ring-offset-2">
-                    Press and hold to unlock
+                  <button type="button" onPointerDown={startHold} onPointerUp={cancelHold} onPointerLeave={cancelHold} onPointerCancel={cancelHold} onKeyDown={(event) => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); setHeld(true); setHolding(false); } }} className="rounded-md bg-red-600 px-4 py-2 text-sm font-semibold text-white hover:bg-red-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-500 focus-visible:ring-offset-2">
+                    <span className="block">Press and hold to unlock</span>
+                    {holding && <span aria-hidden="true" className="recipe-hold-progress mt-1 block" />}
                   </button>
                 ) : (
                   <form action={deleteRecipe}>
