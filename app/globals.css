@@ -185,3 +185,26 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .recipe-tab-pill { transition: none; }
 }
+
+
+/* Mobile search expands into its own row; desktop remains permanently available. */
+@keyframes recipe-search-expand {
+  from { opacity: 0; transform: translateY(-8px) scaleY(.92); transform-origin: top; }
+  to { opacity: 1; transform: translateY(0) scaleY(1); transform-origin: top; }
+}
+.recipe-search-expanded { animation: recipe-search-expand .24s cubic-bezier(.22, 1, .36, 1) both; }
+
+/* A soft liquid squeeze gives the favorite mark a fluid, elastic arrival. */
+@keyframes recipe-heart-liquid {
+  0% { transform: scale(.35,.55) rotate(-12deg); filter: drop-shadow(0 0 0 rgb(255 255 255 / 0)); }
+  38% { transform: scale(1.28,.78) rotate(5deg); }
+  62% { transform: scale(.88,1.16) rotate(-2deg); }
+  82% { transform: scale(1.06,.96) rotate(1deg); }
+  100% { transform: scale(1); filter: drop-shadow(0 2px 5px rgb(255 255 255 / .28)); }
+}
+.recipe-heart-active { transform-origin: center; animation: recipe-heart-liquid .52s cubic-bezier(.2,.8,.2,1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .recipe-search-expanded { animation: none; }
+  .recipe-heart-active { animation: none; }
+}
