@@ -154,7 +154,7 @@ Do not merge a test PR into the production repository's `main`, and do not use p
 
 ## GitHub main-branch protection gate
 
-Before enabling this integration against the production cookbook repository, protect `main` in GitHub. The repository currently reports no branch protection on `main` and no repository rulesets, so the existence of a draft PR alone does not enforce review or CI.
+Before enabling this integration against the production cookbook repository, protect `main` in GitHub. An earlier read-only audit reported no branch protection on `main` and no repository rulesets. The latest verification attempt was denied by GitHub integration permissions (HTTP 403), so the current protection state is **unverified**; do not assume it is configured. The existence of a draft PR alone does not enforce review or CI.
 
 Recommended minimum rules for `main`:
 
