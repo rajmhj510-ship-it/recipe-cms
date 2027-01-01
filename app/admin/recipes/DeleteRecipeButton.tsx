@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 type DeleteRecipeButtonProps = {
   recipeId: number;
@@ -28,11 +28,15 @@ export default function DeleteRecipeButton({
     setHolding(false);
   }
 
+  useEffect(() => () => {
+    if (holdTimer.current) clearTimeout(holdTimer.current);
+  }, []);
+
   return (
     <>
       <button
         type="button"
-        onClick={() => { setShowConfirm(true); setHeld(false); }}
+        onClick={() => { setShowConfirm(true); setHeld(false); setHolding(false); }}
         className="rounded-md border border-red-300 px-3 py-1.5 text-sm font-medium text-red-600 hover:bg-red-50"
       >
         Delete
@@ -53,7 +57,7 @@ export default function DeleteRecipeButton({
             <div className="mt-6 flex justify-end gap-3">
               <button
                 type="button"
-                onClick={() => setShowConfirm(false)}
+                onClick={() => { cancelHold(); setShowConfirm(false); }}
                 className="rounded-md border border-gray-300 px-4 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50"
               >
                 Cancel
