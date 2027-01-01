@@ -1,9 +1,16 @@
 import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
 import { PrismaPg } from "@prisma/adapter-pg";
 import { PrismaClient } from "../generated/prisma/client.ts";
 
 const adapter = new PrismaPg({ connectionString: process.env.DATABASE_URL });
 const prisma = new PrismaClient({ adapter });
+
+// Keep this database regression test tied to the production worker query so
+// a future refactor cannot silently leave the test exercising a stale copy.
+const workerRoute = await readFile(new URL("../app/api/admin/recipe-github-sync/route.ts", import.meta.url), "utf8");
+assert.match(workerRoute, /newer\."createdAt" > event\."createdAt" OR \(newer\."createdAt" = event\."createdAt" AND newer\."id" > event\."id"\)/);
+assert.match(workerRoute, /event\."lockedBy" = \$\{workerId\}[\s\S]*event\."status" = 'PROCESSING'/);
 
 try {
   await prisma.$transaction(async (tx) => {
