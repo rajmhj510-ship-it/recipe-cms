@@ -1,3 +1,13 @@
+## Follow-up verification — 2027-01-01 (webhook streaming-limit tests)
+
+- The user fast-forwarded the Kali checkout from `90cbb0a7` to `dc5e9808` on `feat/admin-recipe-github-sync`. The user ran `npm run test:recipe-github-webhook`; it passed with `Recipe GitHub webhook validation tests passed.` The final `git status -sb` output showed the local branch aligned with `origin/feat/admin-recipe-github-sync` and no local modifications.
+- The latest application commit `dc5e98083300ce20a291d0d41e3d863ef046b853` has a successful full quality workflow, run [#53113225594](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/53113225594). The workflow includes lint, typecheck, build, Prisma client generation and image manifest checks; the webhook test suite now exercises the bounded streaming reader, chunked UTF-8, exact/over-limit payloads, declared lengths and cancellation.
+- Current compare: feature branch is 236 commits ahead of `main`, zero behind; `main` remains at `8d54b84ba22cc5be09f2114b7c048363ef657254`. No open pull requests were found. This checkpoint update is documentation-only and does not trigger the application workflow because Markdown paths are ignored.
+- The production sync feature remains unconfigured and disabled. The five required production variables remain absent; branch protection is still unverified because the GitHub integration lacks the required read permission. No secrets, branch settings, production database records, deployment, alias or feature gate were changed.
+- No merge, production data synchronization or final deployment is authorized by this verification. Keep the consolidated single-deployment plan and the established explicit approval boundary.
+
+---
+
 # Recipe CMS release-readiness checkpoint
 
 ## Follow-up verification — 2027-01-01 (local test fix and CI completion)
