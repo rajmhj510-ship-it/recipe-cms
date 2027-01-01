@@ -65,7 +65,7 @@ export default function FavoriteButton({
           {loading
             ? "Saving..."
              : favorite
-              ? <span className="inline-flex items-center gap-2"><span key="heart" className="recipe-heart-active inline-block">♥</span> Favorited</span>
+              ? <span className="inline-flex items-center gap-2"><span key={favorite ? "favorite-on" : "favorite-off"} className="recipe-heart-active inline-block">♥</span> Favorited</span>
               : "♡ Add to Favorites"}
         </button>
       ) : (
