@@ -11,6 +11,16 @@
 
 ---
 
+## Follow-up verification — 2027-01-01 (generated Prisma client and CI)
+
+- The user fast-forwarded the local feature branch to documentation checkpoint `e7261330`, ran `git diff --check` and `npm run typecheck` successfully, staged the expected generated Prisma client output, and committed/pushed `c21b6333c835d35d0e40d0afd39655314fa780d8` (`chore: sync generated Prisma client`). The commit adds generated model clients for `RecipeGitHubIdSequence` and `RecipeGitHubSyncEvent` and updates the associated generated types.
+- GitHub Actions quality workflow [#3816](https://github.com/rajmhj510-ship-it/recipe-cms/actions/runs/53102896973) completed successfully on `c21b6333c835d35d0e40d0afd39655314fa780d8`. All workflow steps passed, including dependency audit, Prisma generation, isolated CI database migrations, GitHub sync allocator/order/publisher/webhook tests, cookbook JSON/index/editorial/ingredient-order/image audits, lint, typecheck, Next.js production build, and social-image smoke test.
+- The branch is now 226 commits ahead of `main` and zero behind; `main` remains at `8d54b84ba22cc5be09f2114b7c048363ef657254`. The branch remains unmerged and undeployed. No PR was created.
+- This CI run validates the generated client commit; it does not authorize merge, production content synchronization, feature-gate activation, or deployment. Production sync credentials remain unconfigured, and final deployment remains separately approval-gated. Preserve the one-bulk-deployment plan and do not create a preview deployment against production data.
+- No recipe JSON, cuisine index, image, production database record, production schema or production Vercel deployment was changed by this checkpoint update.
+
+---
+
 ## Follow-up verification — 2027-01-01 (feature branch)
 
 This follow-up supersedes the historical operational statements below where they conflict with the later verified state. It does not change the historical audit results or authorize a release operation.
