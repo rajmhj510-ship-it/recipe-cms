@@ -1,6 +1,6 @@
 # Admin-to-GitHub recipe synchronization
 
-Status: implemented on the feature branch; not merged, migrated, deployed, or enabled in production.
+Status: implemented on the feature branch; the outbox schema migration is applied and verified in production. The feature branch is not merged or deployed, and recipe publishing remains disabled.
 
 ## Goal
 
@@ -136,7 +136,7 @@ The current worker processes one event per draft PR and serializes later events 
 5. Deploy only after review; keep the feature disabled by default until a production canary is explicitly enabled.
 6. Do not backfill existing null-`githubId` rows automatically. Reconcile them through a separate, reviewed process.
 
-No production data changes, GitHub main changes, or deployment actions are part of this design.
+The outbox schema migration has been applied and verified in the production database. It added the sync tables, enums, allocator sequence, and source-created flag, and backfilled that flag for the 365 existing source-linked recipes. It did not import or overwrite recipe content, publish changes to GitHub `main`, deploy the application, or enable the sync feature.
 
 ## Disposable end-to-end verification
 
