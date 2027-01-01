@@ -261,7 +261,10 @@ await assert.rejects(
   (error) => error instanceof RecipeGitHubPublishConflict && /duplicate recipe ID after merge/.test(error.message),
 );
 const wrongPathIndex = [{ ...verifiedIndex[0], file: "data/indian/other-recipe.json" }];
-const wrongPathTree = [{ type: "blob", path: "content/cookbook/data/indian/other-recipe.json" }];
+const wrongPathTree = [
+  { type: "blob", path: "content/cookbook/data/indian/other-recipe.json" },
+  { type: "blob", path: "public/cookbook/images/indian/test-recipe.jpg" },
+];
 const wrongPathFetch = async (url) => {
   if (url.endsWith("/git/ref/heads/main")) return response({ object: { sha: "verified-main-sha" } });
   if (url.endsWith("/git/commits/verified-main-sha")) return response({ tree: { sha: "verified-tree-sha" } });
