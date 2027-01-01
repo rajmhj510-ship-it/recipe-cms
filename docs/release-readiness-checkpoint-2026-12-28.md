@@ -1,5 +1,21 @@
 # Recipe CMS release-readiness checkpoint
 
+## Follow-up verification — 2027-01-01 (feature branch)
+
+This follow-up supersedes the historical operational statements below where they conflict with the later verified state. It does not change the historical audit results or authorize a release operation.
+
+- The production Neon migration `20261231110000_add_recipe_github_sync_outbox` was applied and its Prisma migration-history row was verified. The migration added the GitHub sync outbox schema and allocator, and backfilled `githubSourceCreated` for all 365 existing source-linked recipes. Verification found 365 recipes, 365 source-created flags set, an empty sync-event table, and the expected next ID of 3007. No recipe content was imported or overwritten.
+- The admin-to-GitHub sync implementation is on `feat/admin-recipe-github-sync`. It remains unmerged and undeployed. Its feature gate remains disabled; no publishing events have been created.
+- The latest full quality workflow before this documentation-only follow-up passed all 50 steps on commit `d433349ed99b117344ed99cb37a65d12b9e98e89`. A later docs-only commit records the production migration status.
+- Vercel has no Preview deployment for this feature branch. The current production deployment remains READY on `main` at `8d54b84ba22cc5be09f2114b7c048363ef657254`. No runtime error clusters were returned for the inspected 24-hour window.
+- Production Vercel environment inventory does not contain the GitHub sync token, repository setting, worker secret or webhook secret. Do not enable the feature until those values are configured and the webhook and worker are tested.
+- The repository currently has 218 commits ahead of `main` and zero commits behind. Do not merge or create a PR as part of this autonomous preparation. Branch-protection state could not be independently verified with the available GitHub integration permissions.
+- The final local validation and single bulk Vercel deployment remain outstanding. Follow the local-first deployment plan; do not create repeated Vercel deployments, point Preview at production data, or change the production alias without the required explicit release approval.
+- Production recipe-content reconciliation remains a separate guarded operation. The existing 365 source records and cookbook images remain preserved; this follow-up performs no recipe import, source-content rewrite, image change, or sync activation.
+
+---
+
+
 Date: 2026-12-29  
 Repository: `rajmhj510-ship-it/recipe-cms`  
 Branch: `main`
