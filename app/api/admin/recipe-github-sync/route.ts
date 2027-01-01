@@ -122,29 +122,42 @@ export async function POST(request: NextRequest) {
     const conflict = error instanceof RecipeGitHubPublishConflict;
     if (event) {
       const message = error instanceof Error ? error.message.slice(0, 1000) : "Unknown publisher error.";
-      const newerEvent = event.recipeId === null ? null : await prisma.recipeGitHubSyncEvent.findFirst({
-        where: {
-          recipeId: event.recipeId,
-          status: { in: ["PENDING", "FAILED"] },
-          OR: [
-            { createdAt: { gt: event.createdAt } },
-            { createdAt: event.createdAt, id: { gt: event.id } },
-          ],
-        },
-        select: { id: true },
-      }).catch(() => null);
       const delayMs = Math.min(60_000 * 2 ** Math.max(0, event.attempts - 1), 60 * 60 * 1000);
-      const released = await prisma.recipeGitHubSyncEvent.updateMany({
-        where: { id: event.id, lockedBy: workerId, status: "PROCESSING" },
-        data: {
-          status: newerEvent ? "CANCELLED" : conflict || event.attempts >= 5 ? "CONFLICT" : "FAILED",
-          availableAt: new Date(Date.now() + delayMs),
-          lockedAt: null,
-          lockedBy: null,
-          lastError: newerEvent ? "Superseded by a newer admin save after this event failed." : message,
-        },
-      }).catch(() => ({ count: 0 }));
-      if (newerEvent && released.count === 1) {
+      // Compare timestamps inside PostgreSQL. Prisma Date values have
+      // millisecond precision, while createdAt is stored to microseconds;
+      // a JS-side comparison can misclassify events created in the same ms.
+      const released = await prisma.$queryRaw<{ id: string; status: string }[]>`
+        UPDATE "RecipeGitHubSyncEvent" AS event
+        SET "status" = CASE
+              WHEN EXISTS (
+                SELECT 1 FROM "RecipeGitHubSyncEvent" AS newer
+                WHERE newer."recipeId" = event."recipeId"
+                  AND newer."id" <> event."id"
+                  AND newer."status" IN ('PENDING'::"RecipeGitHubSyncStatus", 'FAILED'::"RecipeGitHubSyncStatus")
+                  AND (newer."createdAt" > event."createdAt" OR (newer."createdAt" = event."createdAt" AND newer."id" > event."id"))
+              ) THEN 'CANCELLED'::"RecipeGitHubSyncStatus"
+              WHEN ${conflict} OR event."attempts" >= 5 THEN 'CONFLICT'::"RecipeGitHubSyncStatus"
+              ELSE 'FAILED'::"RecipeGitHubSyncStatus"
+            END,
+            "availableAt" = NOW() + (${delayMs} * INTERVAL '1 millisecond'),
+            "lockedAt" = NULL,
+            "lockedBy" = NULL,
+            "lastError" = CASE
+              WHEN EXISTS (
+                SELECT 1 FROM "RecipeGitHubSyncEvent" AS newer
+                WHERE newer."recipeId" = event."recipeId"
+                  AND newer."id" <> event."id"
+                  AND newer."status" IN ('PENDING'::"RecipeGitHubSyncStatus", 'FAILED'::"RecipeGitHubSyncStatus")
+                  AND (newer."createdAt" > event."createdAt" OR (newer."createdAt" = event."createdAt" AND newer."id" > event."id"))
+              ) THEN 'Superseded by a newer admin save after this event failed.'
+              ELSE ${message}
+            END
+        WHERE event."id" = ${event.id}
+          AND event."lockedBy" = ${workerId}
+          AND event."status" = 'PROCESSING'::"RecipeGitHubSyncStatus"
+        RETURNING event."id", event."status"
+      `.catch(() => []);
+      if (released[0]?.status === "CANCELLED") {
         await scheduleRecipeGitHubSync({ useBearerSecret: true });
       }
     }
