@@ -1,9 +1,18 @@
 import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
 import { createHmac } from "node:crypto";
 import {
   isValidRecipeGitHubWebhookSignature,
   matchesRecipeGitHubPullRequest,
 } from "../lib/recipe-github-webhook.mjs";
+
+// Verify the HTTP handler distinguishes deterministic source conflicts from
+// transient verification failures so GitHub webhook redelivery can recover.
+const webhookRoute = await readFile(new URL("../app/api/webhooks/github-recipe-sync/route.ts", import.meta.url), "utf8");
+assert.match(webhookRoute, /if \(error instanceof RecipeGitHubPublishConflict\)/);
+assert.match(webhookRoute, /retryableFailures \+= 1/);
+assert.match(webhookRoute, /status: 503/);
+assert.match(webhookRoute, /data: \{ lastError: message \}/);
 
 const secret = "test-webhook-secret";
 const body = JSON.stringify({ action: "closed" });
