@@ -285,3 +285,12 @@ Commits: `cee1a912` (strict validation), `aabec6b6` (regression tests), `add714e
 - The first `git diff --check` ran immediately after Prisma generation and reported generated-file trailing whitespace. The preview build normalized all 16 generated Prisma TypeScript files; `VERCEL_ENV=preview npm run build` then succeeded, generated 16 static pages and explicitly skipped production database migrations. The final `git diff --check` returned no output and the final working tree remained clean at `850f50884539dee4ff264bee1dd3dec16888473e`.
 - The npm deprecation notice for ESLint 9.39.5 was advisory and did not fail lint or build. This local validation supersedes the older local-revision notes above.
 - The 201-recipe / 295-field source-content export is still awaiting attachment for individual editorial review. No production recipe data, source JSON, indexes or images were changed; no production migration/import or Vercel deployment was performed.
+## Follow-up verification — 2027-01-01 (required CI check and branch-protection gate)
+
+- Reviewed `.github/workflows/quality.yml`: pushes to `feat/**` run the quality workflow, and pull requests targeting `main` run it as well. Markdown-only changes are excluded by `paths-ignore: '**/*.md'`; this explains why the latest checkpoint-only commit did not start another CI run.
+- The quality workflow has one job with the exact GitHub Actions job/check name `Lint, typecheck, build, Prisma client, and image manifest`. The last successful run (#53102896973) reports that job as `success`.
+- Before any future merge to `main`, branch protection or a repository ruleset should require pull requests and require the `Lint, typecheck, build, Prisma client, and image manifest` status check. Force pushes and branch deletion should be restricted. Do not assume these controls are active: the GitHub integration receives HTTP 403 when reading `main` branch protection, so an owner-level GitHub UI verification is still required.
+- No workflow, repository settings, or branch protection was changed during this review.
+
+---
+
